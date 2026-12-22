@@ -2,17 +2,33 @@
 
 ## Where things live
 
-| Path                     | Purpose                                              |
-| ------------------------ | ---------------------------------------------------- |
-| `src/main.tsx`           | Starts the app and loads fonts                       |
-| `src/app/routes.tsx`     | The list of pages. Start here                        |
-| `src/app/RootLayout.tsx` | Header, footer and focus handling around every page  |
-| `src/components/ui/`     | Small reusable pieces: button link, badge, container |
-| `src/components/layout/` | Header, footer, logo and shared navigation links     |
-| `src/features/<name>/`   | Everything for one feature, including its tests      |
-| `src/styles/index.css`   | Design tokens and base styles                        |
+| Path                     | Purpose                                                             |
+| ------------------------ | ------------------------------------------------------------------- |
+| `src/app/routes.tsx`     | The list of pages and who may open them. Start here                 |
+| `src/app/Providers.tsx`  | Data cache and signed-in person, available to every page            |
+| `src/lib/data.ts`        | `load`, `useAction` and `backend`: every request goes through these |
+| `src/lib/supabase.ts`    | The database client                                                 |
+| `src/components/ui/`     | Buttons, fields, messages, cards, lists, Markdown with maths        |
+| `src/components/layout/` | Public header and footer, and the frame of the signed-in area       |
+| `src/features/auth/`     | Log-in, registration, password reset, page guard                    |
+| `src/features/student/`  | Everything under `/app`                                             |
+| `src/features/teacher/`  | Everything under `/teach`                                           |
+| `src/features/admin/`    | Everything under `/admin`                                           |
+| `src/features/public/`   | About, Features, Contact, Privacy, Terms                            |
+| `src/styles/index.css`   | Design tokens and base styles                                       |
 
 **Rule of thumb:** code used by one feature stays in that feature's folder. Move it to `components/` only when a second feature needs it.
+
+## How a page works
+
+1. `useQuery` with `load(...)` reads data. `<Loaded query={...}>` shows the loading, error and "try again" states for you.
+2. `useAction` saves something, then refreshes the lists on screen. Show its error with `<ActionError>`.
+3. `Page`, `Section`, `Card`, `List` and `Empty` give every page the same look.
+4. Errors from the database become plain sentences in `explain()`. Never show a raw error.
+
+`RequireUser` sends people to the right place, but it is not security. The database refuses the data itself.
+
+Heavy parts load only when needed: each page, charts, maths and the PDF reader.
 
 ## Design system
 
@@ -41,6 +57,6 @@ It uses no AI and saves nothing.
 
 ## Add a page
 
-1. Create `src/features/<name>/<Name>Page.tsx` and call `usePageTitle('...')` in it.
-2. Add it to `src/app/routes.tsx`, copying the `lazy` pattern used by `/roadmap`.
-3. Add a test, and add the path to `scripts/browser-check.mjs`.
+1. Create the page in the right `src/features/` folder and wrap it in `<Page title="...">`.
+2. Add it to `src/app/routes.tsx`, using the `page(...)` helper.
+3. Add a test, or a step in `tests/journeys/run.ts`.

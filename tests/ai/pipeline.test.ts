@@ -77,6 +77,21 @@ describe('tutor', () => {
     ).toBe(405)
   })
 
+  it('refuses requests that come from another website', async () => {
+    api.context.allowedOrigins.push('https://ours.test')
+    const { access_token } = (await asStudent.auth.getSession()).data.session!
+    const from = (Origin: string) =>
+      api.fetch('http://test.local/functions/v1/tutor', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${access_token}`, Origin },
+        body: '{}',
+      })
+    expect((await from('https://other.test')).status).toBe(403)
+    expect((await from('https://ours.test')).status).toBe(400)
+    api.context.allowedOrigins.pop()
+    expect(ai.requests).toHaveLength(0)
+  })
+
   it('answers greetings from a template without using the AI', async () => {
     // The saved preference (English) comes before the language of the message.
     expect((await ask(await newSession(), 'নমস্কার')).last.answer).toContain('Hello')

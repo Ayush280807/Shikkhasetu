@@ -2,23 +2,41 @@
 
 Run every command in a terminal opened in `C:\dev\shikkhasetu`. In VS Code: **Terminal > New Terminal**.
 
-| Command                | What it does                                                            |
-| ---------------------- | ----------------------------------------------------------------------- |
-| `npm install`          | Downloads the packages. Run once, and again when `package.json` changes |
-| `npm run dev`          | Starts the site for development. Stop it with Ctrl+C                    |
-| `npm test`             | Runs the unit and component tests                                       |
-| `npm run typecheck`    | Finds type mistakes                                                     |
-| `npm run lint`         | Finds risky code patterns                                               |
-| `npm run format`       | Tidies code layout                                                      |
-| `npm run build`        | Creates the production site in `dist/`                                  |
-| `npm run test:browser` | Tests the production build in Chrome or Edge. Run `npm run build` first |
-| `npm run docs:pdf`     | Rebuilds the milestone PDF from the Markdown files                      |
+| Command                 | What it does                                                                     |
+| ----------------------- | -------------------------------------------------------------------------------- |
+| `npm install`           | Downloads the packages. Run once, and again when `package.json` changes          |
+| `npm run dev`           | Starts the site for development. Stop it with Ctrl+C                             |
+| `npm test`              | Runs the frontend, database, access-rule and AI tests                            |
+| `npm run test:journeys` | Uses the whole product in a real browser as a student, teacher and administrator |
+| `npm run test:browser`  | Checks the public pages of the production build. Run `npm run build` first       |
+| `npm run typecheck`     | Finds type mistakes                                                              |
+| `npm run lint`          | Finds risky code patterns                                                        |
+| `npm run format`        | Tidies code layout                                                               |
+| `npm run build`         | Creates the production site in `dist/`                                           |
+| `npm run docs:pdf`      | Rebuilds the milestone PDF from the Markdown files                               |
 
-On a PC with little memory, run these one at a time. Running the browser and unit tests together caused timeouts on the original 2-core machine.
+No account or key is needed for any of them. Without `.env.local`, the site runs but says that accounts are not open.
+
+On a PC with little memory, run these one at a time.
+
+## Where to find things
+
+| I want to change…                 | Look in                                                    |
+| --------------------------------- | ---------------------------------------------------------- |
+| A page                            | `src/app/routes.tsx` shows which file it is                |
+| What the tutor is told            | `supabase/functions/tutor/prompt.ts`                       |
+| Which language it answers in      | `supabase/functions/_shared/language.ts`                   |
+| Who may see or change something   | `supabase/migrations/`, and its tests in `tests/database/` |
+| AI models, prices, limits, budget | The admin area. No code needed                             |
+| Subjects, units and topics        | The admin area. No code needed                             |
+
+## How the tests work without Supabase
+
+`tests/support/` starts a real Postgres inside the test, applies our migrations, and puts a small copy of Supabase's web API in front of it. The real website, rules and functions run against it. `fakeProvider.ts` replaces the AI company with fixed text. None of this is part of the website or the deployed functions.
 
 ## Before each commit
 
-Run `npm run format`, `npm run lint`, `npm run typecheck`, `npm test` and `npm run build`. GitHub runs the same checks, plus the browser test, on each push to `main` and each pull request.
+Run `npm run format`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` and `npm run test:journeys`. GitHub runs the same checks on each push to `main` and each pull request.
 
 ## Secrets
 
@@ -26,8 +44,11 @@ Never put a password or API key in code, chat or a commit. This repository is pu
 
 ## Common problems
 
-| Problem                                           | Fix                                                  |
-| ------------------------------------------------- | ---------------------------------------------------- |
-| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev` |
-| Port 5173 is in use                               | Vite picks another port. Use the address it prints   |
-| `test:browser` can't find a browser               | Install Chrome or Edge                               |
+| Problem                                           | Fix                                                                               |
+| ------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev`                              |
+| Port 5173 is in use                               | Vite picks another port. Use the address it prints                                |
+| A browser test can't find a browser               | Install Chrome or Edge                                                            |
+| "Accounts are not open yet"                       | The two `VITE_` values are missing, or the site was not rebuilt after adding them |
+| The tutor says it is not available                | Check the `OPENAI_API_KEY` secret, then Admin > AI usage > Latest failures        |
+| Supabase does not answer                          | A free project pauses after a week. Open its dashboard and press Restore          |

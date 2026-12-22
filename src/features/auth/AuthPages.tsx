@@ -1,4 +1,4 @@
-import { useMutation } from '@tanstack/react-query'
+import { useMutation, useQuery } from '@tanstack/react-query'
 import { type FormEvent, type ReactNode, useState } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
 import { PageLoading } from '@/app/PageLoading'
@@ -68,7 +68,19 @@ function NotOpenYet() {
   )
 }
 
+/** Shown only when Google sign-in has been switched on in Supabase, so it always works. */
 function GoogleButton() {
+  const enabled = useQuery({
+    queryKey: ['google-sign-in'],
+    staleTime: Infinity,
+    queryFn: async () => {
+      const response = await fetch(`${import.meta.env.VITE_SUPABASE_URL}/auth/v1/settings`, {
+        headers: { apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? '' },
+      })
+      const settings = (await response.json()) as { external?: { google?: boolean } }
+      return settings.external?.google === true
+    },
+  })
   const google = useMutation({
     mutationFn: async () =>
       check(
@@ -80,6 +92,7 @@ function GoogleButton() {
         ).error,
       ),
   })
+  if (!enabled.data) return null
   return (
     <div className="grid gap-4">
       <ActionError error={google.error} />

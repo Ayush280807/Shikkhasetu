@@ -133,7 +133,7 @@ export function SampleLesson() {
       </div>
 
       <p className="mt-4 text-sm text-slate">
-        A pre-written sample of the teaching style. The AI tutor isn’t built yet.
+        A pre-written sample of the teaching style. It is not a live AI answer.
       </p>
     </section>
   )

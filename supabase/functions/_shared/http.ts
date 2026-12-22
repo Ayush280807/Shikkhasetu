@@ -66,6 +66,8 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers })
     try {
       if (request.method !== 'POST') throw new AppError(405, 'method', 'Use POST.')
+      // Stops other websites before anything is processed or paid for.
+      if (origin && !allowed) throw new AppError(403, 'origin', 'This website is not allowed.')
       const token = request.headers.get('authorization')?.replace(/^Bearer /i, '')
       const { data } = token ? await context.db.auth.getUser(token) : { data: { user: null } }
       if (!data.user) throw new AppError(401, 'signed_out', 'Please sign in again.')

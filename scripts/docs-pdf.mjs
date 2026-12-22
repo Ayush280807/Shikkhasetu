@@ -3,20 +3,29 @@ import { readFile } from 'node:fs/promises'
 import { marked } from 'marked'
 import { chromium } from 'playwright-core'
 
-const output = 'docs/milestones/phase-1.pdf'
+const output = 'docs/milestones/version-0.9.pdf'
 const files = [
   'PROJECT_OVERVIEW',
   'PROJECT_STATUS',
-  'ARCHITECTURE',
-  'FRONTEND_GUIDE',
-  'DEVELOPER_HANDBOOK',
-  'TESTING_REPORT',
   'DEPLOYMENT_GUIDE',
+  'ARCHITECTURE',
+  'DEVELOPER_HANDBOOK',
+  'FRONTEND_GUIDE',
+  'BACKEND_GUIDE',
+  'DATABASE_GUIDE',
+  'AI_ENGINE',
+  'RAG_AND_KNOWLEDGE_BASE',
+  'DATASET_INGESTION',
+  'MULTILINGUAL_SYSTEM',
+  'MEMORY_SYSTEM',
+  'SECURITY_GUIDE',
+  'TESTING_REPORT',
+  'LOAD_TESTING_REPORT',
 ]
 const sections = await Promise.all(
   files.map(async (name) => marked.parse(await readFile(`docs/${name}.md`, 'utf8'))),
 )
-const html = `<!doctype html><html lang="en"><meta charset="utf-8"><title>ShikkhaSetu: Phase 1</title><style>
+const html = `<!doctype html><html lang="en"><meta charset="utf-8"><title>ShikkhaSetu 0.9</title><style>
 body{font:10.5pt/1.55 'Segoe UI',sans-serif;color:#17293b}
 h1,h2,h3{color:#123b63;line-height:1.2;break-after:avoid}
 h1{font-size:21pt;margin:0 0 12pt}h2{font-size:14pt;margin:18pt 0 6pt}
@@ -39,7 +48,7 @@ try {
     displayHeaderFooter: true,
     headerTemplate: '<span></span>',
     footerTemplate:
-      '<div style="font-size:8px;width:100%;text-align:center;color:#465c71">ShikkhaSetu, Phase 1 &nbsp;·&nbsp; <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+      '<div style="font-size:8px;width:100%;text-align:center;color:#465c71">ShikkhaSetu 0.9 &nbsp;·&nbsp; <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
   })
 } finally {
   await browser.close()

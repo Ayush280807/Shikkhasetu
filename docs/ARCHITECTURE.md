@@ -1,36 +1,40 @@
 # Architecture
 
-Only the frontend exists today. Everything marked _planned_ is an approved design, not working code.
-
 ```
-Browser: React app                          BUILT (Phase 1)
-  |-- Supabase Auth, Postgres, Storage      planned (Phase 2)
-  `-- Supabase Edge Functions               planned (Phase 4)
-        `-- AI control unit
-              |-- provider adapter -> AI model
-              `-- search over approved documents (Phase 5)
-
-Document worker, separate from the above    planned (Phase 5)
+Browser (React, served by Vercel)
+  |-- Supabase Auth            sign-up, log-in, sessions
+  |-- Supabase Postgres        almost everything, through Row Level Security
+  |-- Supabase Storage         private buckets: uploads, documents
+  `-- Supabase Edge Functions  only what needs a secret or the AI
+        tutor    streamed answers
+        assist   write questions, mark answers, read pictures
+        ingest   prepare documents for search
+        account  delete an account
+          `-- AI control unit -> provider adapter -> OpenAI (or a compatible provider)
 ```
 
-## Approved decisions (22 December 2026)
+## Main ideas
 
-| Decision                                                         | Reason                                                                                                    |
-| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| Supabase Edge Functions are the first backend                    | One place for secrets and AI calls, close to the database                                                 |
-| Start with GPT-6 Luna, and GPT-6.1 Terra for harder tasks        | Low cost, image input and streaming                                                                       |
-| The AI provider stays replaceable                                | Provider and model names are configuration. App code calls our own interface, never a provider's directly |
-| Large documents are processed outside student requests           | Edge Functions have strict limits: 2 seconds of CPU time and 256 MB of memory                             |
-| Usage limits, budgets and usage logs ship with the AI in Phase 4 | The AI must never be live without cost protection                                                         |
-| Document approval ships with search in Phase 5                   | Search must not use unreviewed syllabus content                                                           |
+- **The database is the rulebook.** Access rules, marking, limits and budgets are enforced in Postgres. The website and the functions cannot skip them.
+- **The browser talks to the database directly** for ordinary reading and writing. This keeps the backend small.
+- **Steps that must happen together are database functions**, for example submitting a quiz: check the time, mark it, update progress.
+- **AI providers are replaceable.** Model names, prices and the provider are rows in `ai_models`, edited in the admin area. Keys are function secrets.
 
-## Document processing
+## Decisions
 
-A large PDF must not depend on one Edge Function call. The plan is a job table in the database: each document is split into small, repeatable steps, and a worker picks them up. Whether that worker is a scheduled function handling small batches or a separate service will be decided in Phase 5, after measuring real MAKAUT documents.
+| Decision                                               | Reason                                                                                                                      |
+| ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| Client-rendered React with Vite                        | Most of the product sits behind log-in                                                                                      |
+| Everyday model `gpt-6-luna`, stronger `gpt-6.1-terra`  | Low cost, with a better model for proofs and hard questions                                                                 |
+| Embeddings `text-embedding-3-large` at 1536 dimensions | Handles Bengali and Hindi, and fits pgvector's index limit                                                                  |
+| Documents are prepared in small batches                | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue |
+| PDF text is extracted in the admin's browser           | It costs nothing and avoids the function limits. Only scanned pages use the AI                                              |
+| React Router 7, TypeScript 6                           | Newer versions need a newer Node.js or are not supported by the linting tools yet                                           |
+| Tests run Postgres inside the test process             | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                        |
 
-## Phase 1 choices
+## More detail
 
-- **Client-rendered React with Vite.** Most of the product sits behind sign-in, where server rendering adds little.
-- **React Router 7, not 8.** Version 8 needs Node 22.22; this PC has 22.19.
-- **TypeScript 6, not 7.** The linting tools don't support version 7 yet.
-- **Supabase, Recharts and Framer Motion are not installed yet.** Each will be added in the phase that first needs it. CSS handles today's animation.
+- A question to the tutor, step by step: [AI_ENGINE](AI_ENGINE.md)
+- Tables and rules: [DATABASE_GUIDE](DATABASE_GUIDE.md)
+- Functions and secrets: [BACKEND_GUIDE](BACKEND_GUIDE.md)
+- Who can see what: [SECURITY_GUIDE](SECURITY_GUIDE.md)

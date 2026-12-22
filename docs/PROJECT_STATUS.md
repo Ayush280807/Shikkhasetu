@@ -1,50 +1,54 @@
 # Project status
 
-**Updated:** 23 December 2026
-**Now:** Phase 1 is built, tested and live at https://shikkhasetu-learn.vercel.app, and waiting for review. Phase 2 must not start without approval.
+**Updated:** 23 December 2026, version 0.9.0
 
-## Works today
+The complete product is built and tested on the development PC. **It is not usable by students yet**, because no database, sign-in service or AI key is connected. The live website still shows the older Phase 1 landing page until version 0.9 is deployed.
 
-- Landing page with a sample binary search lesson in Bengali, Hindi and English (pre-written, no AI)
-- Roadmap page, "page not found" page and error recovery page
-- Design system, automated tests and CI configuration
+## Completed and tested
 
-## Doesn't exist yet
+"Tested" means with the project's test server and a stand-in for the AI. See [TESTING_REPORT](TESTING_REPORT.md).
 
-Sign-in, database, dashboards, AI tutor, document search, learning memory, uploads, quizzes, teacher tools and admin panel.
+- **Public site:** landing page with sample lesson, About, Features, Contact, Privacy, Terms, and an honest "accounts are not open yet" state
+- **Accounts:** registration, log-in, log-out, page guards, roles, separate setup for students and teachers, suspended accounts
+- **Student:** dashboard, tutor with four modes, Snap & Learn, practice, timed tests, results, progress, history, subjects, classes, assignments, reports, settings, data export, account deletion
+- **Teacher:** application, classes, join codes, assignments, questions with AI drafts, quizzes, printable worksheets, submissions, feedback, corrected marks, class performance, resources, announcements
+- **Administrator:** overview, users, teacher approval, academic structure, documents, question bank with CSV import, AI models, limits and budget, usage, content reports, activity log, notice
+- **AI engine:** limits, budget, model choice, streaming, document search with citations, three languages, optional memory
+- **Database:** Row Level Security on every table
 
-## Phases
+## Blocked: needs an account, key or decision
 
-| Phase | Scope                                                      | Status          |
-| ----- | ---------------------------------------------------------- | --------------- |
-| 1     | Foundation, design system, landing page                    | Awaiting review |
-| 2     | Supabase, Google sign-in, roles                            | Not started     |
-| 3     | Student and teacher dashboards                             | Not started     |
-| 4     | AI engine, languages, **rate limits, budgets, usage logs** | Not started     |
-| 5     | Document search, **basic document approval**               | Not started     |
-| 6     | Learning memory, remaining AI controls                     | Not started     |
-| 7     | Snap & Learn                                               | Not started     |
-| 8     | Practice and assessment                                    | Not started     |
-| 9     | Teacher tools                                              | Not started     |
-| 10    | Admin panel                                                | Not started     |
-| 11    | Security, performance, load testing                        | Not started     |
-| 12    | Deployment and final documentation                         | Not started     |
+| #   | What                                    | Who and where                                                             | Cost                                   |
+| --- | --------------------------------------- | ------------------------------------------------------------------------- | -------------------------------------- |
+| 1   | **Supabase project**                    | Owner signs in at supabase.com. Then steps 1 to 3 of the deployment guide | Free for the pilot                     |
+| 2   | **OpenAI key** with a spending limit    | Owner, in the OpenAI dashboard and Supabase secrets. Step 4               | Paid by use. Our budget is $10 a month |
+| 3   | **Website settings and Git connection** | Owner, in Vercel. Step 5                                                  | Free                                   |
+| 4   | **Google sign-in** (optional)           | Owner, in Google Cloud. Step 3                                            | Free                                   |
+| 5   | **Email sender** for many sign-ups      | Owner chooses a service. Supabase's own sender is only for testing        | Often free at a small scale            |
+| 6   | **Syllabus verification**               | A person compares it with the official source                             | -                                      |
+| 7   | **Bengali and Hindi review**            | Fluent readers check the website's text and real answers                  | -                                      |
+| 8   | **Legal review** of privacy and terms   | A qualified person                                                        | Varies                                 |
+| 9   | **Staging project and load test**       | A second Supabase project                                                 | Free                                   |
 
-Bold items were moved earlier, as approved on 22 December 2026.
+## Known issues and limits
 
-## Open items
+- **Real AI quality is unknown.** Speed, cost, marking accuracy, reading handwriting, and Bengali and Hindi quality have never been measured with a real model.
+- **Email messages, password reset by email and Google sign-in** have not been tested end to end, because they need a live Supabase project.
+- **The pilot syllabus is not verified.** Official pages write some subject codes and names differently. The differences are noted in the admin area.
+- **The 18 starting questions** are AI-written drafts. Students cannot see them until a person approves them, so practice from the bank starts empty.
+- **No documents are loaded**, so the tutor cannot cite anything yet.
+- Menus are in English only.
+- Documents are processed only while an administrator keeps the page open.
+- The similarity limit for search (0.3) has not been tuned with real documents.
+- Students admitted in 2026 or later cannot join, because their syllabus has not been added.
+- The free Supabase plan pauses after a week without use and has no backups.
+- Vercel's free Hobby plan is only for personal, non-commercial use.
 
-1. **The syllabus for 2025 admission is not verified.** Documents found so far:
-   - AI & ML course structure and Semester IV syllabus, both marked 2020-21, on makautexam.net. Subject codes are written differently between the two.
-   - Newer files on the same site with "AllSem23" (AI) and "AllSem25" (CSIT) in their names. A search summary describes the CSIT one as a draft effective from 2025-26. Neither has been read yet.
-   - Autonomous colleges can publish their own syllabus, so the college matters as well as the year.
+## Next actions
 
-   Needed before Phase 5: the student's college, exact branch name and the syllabus their college gave them.
-
-2. **Bengali and Hindi sample text** needs review by fluent readers.
-3. **Automatic deployment is not connected.** Pushing to GitHub does not update the live site yet. See the deployment guide.
-4. **Node.js** 22.22.2 or newer would allow React Router 8 and the latest jsdom. Not urgent.
-
-## Documents to be written with their phase
-
-DATABASE_GUIDE, BACKEND_GUIDE and SECURITY_GUIDE (Phase 2), AI_ENGINE and MULTILINGUAL_SYSTEM (Phase 4), RAG_AND_KNOWLEDGE_BASE (Phase 5), MEMORY_SYSTEM (Phase 6), LOAD_TESTING_REPORT (Phase 11).
+1. Create the Supabase project and apply the migrations and functions.
+2. Add the OpenAI key and the website settings, deploy, and make the first administrator.
+3. Test real questions in three languages and adjust.
+4. Verify the syllabus, approve questions and add documents.
+5. Create staging and run the load test.
+6. Invite a small group of students.

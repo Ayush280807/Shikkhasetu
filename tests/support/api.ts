@@ -31,6 +31,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   const sessions = new Map<string, string>()
   const files = new Map<string, { bytes: ArrayBuffer; type: string }>()
   const background: Promise<unknown>[] = []
+  let googleEnabled = false
 
   const run = (user: string | null | 'service', sql: string, params: unknown[] = []) =>
     user === 'service' ? d.asService(sql, params) : d.as(user, sql, params)
@@ -211,6 +212,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       request.method === 'GET' || request.method === 'DELETE'
         ? {}
         : await request.json().catch(() => ({}))
+    if (path === 'settings') return reply(200, { external: { email: true, google: googleEnabled } })
     if (path === 'signup') {
       const [taken] = await d.setup('select 1 from auth.users where email = $1', [body.email])
       if (taken)
@@ -396,6 +398,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     signIn,
     connect,
     files,
+    enableGoogle: () => void (googleEnabled = true),
     settle: () => Promise.all(background.splice(0)),
   }
 }

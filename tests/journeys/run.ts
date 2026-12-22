@@ -154,6 +154,7 @@ type Person = Awaited<ReturnType<typeof person>>
 
 async function register(p: Person, email: string) {
   await p.go('/register')
+  await p.heading('Create your account')
   await p.fill('Name', p.name)
   await p.fill('Email', email)
   await p.fill('Password', password)
@@ -297,6 +298,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.fill('Institution', 'Test Engineering College')
       await p.fill('Subjects you teach', 'Data structures')
       await p.audit('onboarding-teacher')
+
       await p.tick(/I am 18 or over/)
       await p.click('Apply as a teacher')
       await p.link('your profile')
@@ -308,8 +310,16 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     'admin logs in, approves the teacher and verifies the syllabus',
     admin,
     async (p) => {
+      const google = p.page.getByRole('button', { name: 'Continue with Google' })
+      await p.go('/login')
+      await p.heading('Log in')
+      await p.page.waitForLoadState('networkidle')
+      check(!(await google.count()), 'Google sign-in is offered before it is set up')
+      api.enableGoogle()
       await p.go('/admin')
       await p.heading('Log in')
+      await google.waitFor()
+      await p.audit('login')
       await p.fill('Email', 'admin@example.test')
       await p.fill('Password', 'wrong-password')
       await p.click('Log in')
