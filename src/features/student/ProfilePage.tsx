@@ -1,0 +1,150 @@
+import { useQuery } from '@tanstack/react-query'
+import { Button } from '@/components/ui/Button'
+import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
+import { TextArea, TextField } from '@/components/ui/fields'
+import { Card, Page, Section } from '@/components/ui/Page'
+import { useMe } from '@/features/auth/auth'
+import { load, useAction } from '@/lib/data'
+import { db } from '@/lib/supabase'
+import { AcademicForm, Consent } from './AcademicForm'
+import { useEnrolment } from './academics'
+
+export function ProfilePage() {
+  const me = useMe()
+  const enrolment = useEnrolment()
+  const teaching = (
+    <Section title="Teaching">
+      <Card className="sm:p-7">
+        <TeacherForm />
+      </Card>
+    </Section>
+  )
+  return (
+    <Page title="Profile" intro={me.email}>
+      {!me.roles.includes('teacher') && enrolment.isSuccess && !enrolment.data && teaching}
+      <Section title="Your studies">
+        <Card className="sm:p-7">
+          <AcademicForm />
+        </Card>
+      </Section>
+      {!me.roles.includes('teacher') && enrolment.data && teaching}
+    </Page>
+  )
+}
+
+type Application = {
+  institution_name: string
+  expertise: string
+  message: string
+  status: 'pending' | 'approved' | 'rejected'
+  review_note: string
+}
+
+/** The application to become a teacher, and later the teacher's own profile. */
+export function TeacherForm() {
+  const me = useMe()
+  const application = useQuery({
+    queryKey: ['teacher-application'],
+    queryFn: () =>
+      load<Application | null>(
+        db()
+          .from('teacher_profiles')
+          .select('institution_name, expertise, message, status, review_note')
+          .eq('user_id', me.id)
+          .maybeSingle(),
+      ),
+  })
+  // Someone who only teaches gives their name and consent here instead of a study profile.
+  const isSetup = !me.onboarded && !me.roles.includes('admin')
+  const apply = useAction(async (form: Record<string, string>) => {
+    const details = {
+      p_institution: form.institution,
+      p_expertise: form.expertise,
+      p_message: form.message,
+    }
+    await load(
+      isSetup
+        ? db().rpc('start_as_teacher', {
+            ...details,
+            p_full_name: form.name,
+            p_confirmed: form.confirmed === 'on',
+          })
+        : db().rpc('apply_as_teacher', details),
+    )
+  })
+  return (
+    <Loaded query={application}>
+      {(current) => (
+        <form
+          className="grid gap-4"
+          onSubmit={(event) => {
+            event.preventDefault()
+            apply.mutate(
+              Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>,
+            )
+          }}
+        >
+          {!current && (
+            <p className="text-slate">
+              Apply for a teacher account. An administrator checks every application before the
+              teacher tools open.
+            </p>
+          )}
+          {current?.status === 'pending' && (
+            <Notice>
+              Your application is waiting for an administrator. You can still edit it.
+            </Notice>
+          )}
+          {current?.status === 'rejected' && (
+            <Notice tone="warning">
+              Your application was not approved.
+              {current.review_note && ` Reason: ${current.review_note}`} You can correct it and send
+              it again.
+            </Notice>
+          )}
+          {isSetup && (
+            <TextField
+              label="Name"
+              name="name"
+              autoComplete="name"
+              required
+              minLength={2}
+              maxLength={80}
+              defaultValue={me.name}
+            />
+          )}
+          <TextField
+            label="Institution"
+            name="institution"
+            required
+            minLength={2}
+            maxLength={160}
+            defaultValue={current?.institution_name}
+          />
+          <TextField
+            label="Subjects you teach"
+            name="expertise"
+            required
+            minLength={2}
+            maxLength={300}
+            defaultValue={current?.expertise}
+          />
+          <TextArea
+            label="How can we confirm that you teach there?"
+            name="message"
+            rows={3}
+            maxLength={1000}
+            defaultValue={current?.message}
+            hint="For example, a link to your page on the college website. Do not send identity documents."
+          />
+          {isSetup && <Consent />}
+          <ActionError error={apply.error} />
+          {apply.isSuccess && <Notice tone="success">Saved.</Notice>}
+          <Button type="submit" busy={apply.isPending} className="justify-self-start">
+            {current ? 'Save' : 'Apply as a teacher'}
+          </Button>
+        </form>
+      )}
+    </Loaded>
+  )
+}

@@ -114,7 +114,7 @@ begin
     'questions', (
       select coalesce(jsonb_agg(jsonb_build_object(
           'id', q.id, 'kind', q.kind, 'prompt', q.prompt, 'options', q.options, 'hint', q.hint,
-          'points', q.points, 'origin', q.origin, 'topic', t.name
+          'points', q.points, 'origin', q.origin, 'checked', q.in_bank, 'topic', t.name
         ) || case when a.submitted_at is null then '{}'::jsonb else jsonb_build_object(
           'correct_option', k.correct_option, 'model_answer', k.model_answer, 'explanation', k.explanation,
           'option', x.option, 'response', x.response, 'score', x.score, 'feedback', x.feedback, 'graded_by', x.graded_by)
@@ -206,7 +206,8 @@ begin
   if r.id is null then
     insert into public.questions (subject_id, topic_id, kind, difficulty, prompt, options, hint, points, origin, owner_id, in_bank)
     values (r.subject_id, r.topic_id, r.kind, r.difficulty, trim(r.prompt), coalesce(r.options, '[]'),
-      coalesce(r.hint, ''), r.points, 'author', me, is_admin and coalesce(r.in_bank, false))
+      coalesce(r.hint, ''), r.points, 'author',
+      case when not (is_admin and coalesce(r.in_bank, false)) then me end, is_admin and coalesce(r.in_bank, false))
     returning id into new_id;
   else
     if exists (select 1 from public.attempt_answers where question_id = r.id) then
@@ -214,8 +215,9 @@ begin
     end if;
     update public.questions set topic_id = r.topic_id, kind = r.kind, difficulty = r.difficulty,
         prompt = trim(r.prompt), options = coalesce(r.options, '[]'), hint = coalesce(r.hint, ''), points = r.points,
-        in_bank = case when is_admin then coalesce(r.in_bank, in_bank) else in_bank end
-      where id = r.id and (is_admin or (owner_id = me and not in_bank)) returning id into new_id;
+        in_bank = case when is_admin then coalesce(r.in_bank, in_bank) else in_bank end,
+        owner_id = case when is_admin and r.in_bank then null else owner_id end
+      where id = r.id and (owner_id = me or (is_admin and (in_bank or owner_id is null))) returning id into new_id;
     if new_id is null then
       raise exception 'You cannot edit this question.' using errcode = '42501';
     end if;
@@ -225,6 +227,39 @@ begin
   on conflict (question_id) do update set correct_option = excluded.correct_option,
     model_answer = excluded.model_answer, explanation = excluded.explanation;
   return new_id;
+end;
+$$;
+
+-- Adds questions from an external dataset as drafts. Nothing reaches students until an
+-- administrator approves it. Returns how many were new.
+create function public.import_questions(p_subject uuid, p_source text, p_questions jsonb)
+returns int language plpgsql security definer set search_path = '' as $$
+declare
+  r record;
+  new_id uuid;
+  added int := 0;
+begin
+  perform private.require_role('admin');
+  if char_length(trim(p_source)) < 5 then
+    raise exception 'Name the source and its licence.' using errcode = '22023';
+  end if;
+  if jsonb_array_length(p_questions) not between 1 and 500 then
+    raise exception 'Import between 1 and 500 questions at a time.' using errcode = '22023';
+  end if;
+  for r in select * from jsonb_to_recordset(p_questions) as x(topic_id uuid, kind public.question_kind, difficulty int,
+      prompt text, options jsonb, correct_option int, hint text, model_answer text, explanation text, points int) loop
+    continue when exists (select 1 from public.questions q
+      where q.subject_id = p_subject and q.owner_id is null and lower(q.prompt) = lower(trim(r.prompt)));
+    insert into public.questions (subject_id, topic_id, kind, difficulty, prompt, options, hint, points, origin, source)
+    values (p_subject, r.topic_id, r.kind, r.difficulty, trim(r.prompt), r.options, r.hint, r.points, 'dataset', trim(p_source))
+    returning id into new_id;
+    insert into public.question_answers (question_id, correct_option, model_answer, explanation)
+    values (new_id, r.correct_option, r.model_answer, r.explanation);
+    added := added + 1;
+  end loop;
+  perform private.log_activity('questions.import', 'subject', p_subject::text,
+    jsonb_build_object('added', added, 'source', trim(p_source)));
+  return added;
 end;
 $$;
 
@@ -431,7 +466,7 @@ $$;
 grant execute on function
   public.start_attempt(uuid, uuid), public.submit_attempt(uuid, jsonb), public.get_attempt(uuid),
   public.grade_answer(uuid, uuid, numeric, text), public.create_practice(uuid, uuid, int, int),
-  public.save_question(jsonb), public.save_quiz(uuid, uuid, text, text, int, uuid[]),
+  public.save_question(jsonb), public.import_questions(uuid, text, jsonb), public.save_quiz(uuid, uuid, text, text, int, uuid[]),
   public.join_class(text), public.submit_assignment(uuid, text), public.review_submission(uuid, numeric, text),
   public.class_report(uuid), public.assignment_submissions_list(uuid),
   public.report_content(text, bigint, uuid), public.resolve_report(uuid, text), public.student_dashboard()

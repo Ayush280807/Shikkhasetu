@@ -1,0 +1,69 @@
+import { Navigate, Outlet, useLocation } from 'react-router'
+import { PageLoading } from '@/app/PageLoading'
+import { Button } from '@/components/ui/Button'
+import { Notice } from '@/components/ui/feedback'
+import { db } from '@/lib/supabase'
+import { type Role, useAuth } from './auth'
+
+/**
+ * Sends people to the right place before showing a page. This is for convenience only:
+ * the database refuses the data itself if someone gets past it.
+ */
+export function RequireUser({ role, onboarding = false }: { role?: Role; onboarding?: boolean }) {
+  const auth = useAuth()
+  const { pathname, search } = useLocation()
+
+  if (auth.status === 'loading') return <PageLoading />
+  if (auth.status === 'signedOut') {
+    return (
+      <>
+        <Navigate to={`/login?next=${encodeURIComponent(pathname + search)}`} replace />
+        <PageLoading />
+      </>
+    )
+  }
+  if (auth.status === 'error') {
+    return (
+      <Message title="We could not load your account">
+        <p>Check your connection and try again.</p>
+        <Button className="mt-4" onClick={auth.retry}>
+          Try again
+        </Button>
+      </Message>
+    )
+  }
+  if (auth.me.status !== 'active') {
+    return (
+      <Message title="Your account is suspended">
+        <p>
+          An administrator has paused this account. Use the contact page if you think this is a
+          mistake.
+        </p>
+        <Button variant="secondary" className="mt-4" onClick={() => void db().auth.signOut()}>
+          Log out
+        </Button>
+      </Message>
+    )
+  }
+  // Administrators may only manage the platform, so they do not need a study profile.
+  const ready = auth.me.onboarded || auth.me.roles.includes('admin')
+  if (!ready && !onboarding) return <Navigate to="/onboarding" replace />
+  if (auth.me.onboarded && onboarding) return <Navigate to="/app" replace />
+  if (role && !auth.me.roles.includes(role)) {
+    return (
+      <Message title="You do not have access to this page">
+        <p>This area is only for {role === 'admin' ? 'administrators' : 'approved teachers'}.</p>
+      </Message>
+    )
+  }
+  return <Outlet />
+}
+
+function Message({ title, children }: { title: string; children: React.ReactNode }) {
+  return (
+    <div className="mx-auto max-w-xl px-4 py-16">
+      <h1 className="mb-5 text-3xl font-bold">{title}</h1>
+      <Notice tone="warning">{children}</Notice>
+    </div>
+  )
+}

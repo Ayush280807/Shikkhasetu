@@ -13,7 +13,7 @@ export default defineConfig([
     languageOptions: { globals: globals.browser },
   },
   {
-    files: ['scripts/**/*.mjs', '*.config.*'],
+    files: ['scripts/**/*.mjs', '*.config.*', 'tests/**'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },
   },
 ])

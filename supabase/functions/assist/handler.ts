@@ -11,7 +11,8 @@ import {
 } from '../_shared/http.ts'
 import { type Language, languageNames } from '../_shared/language.ts'
 import {
-  type DraftQuestion,
+  type GradesReply,
+  type QuestionsReply,
   gradeSchema,
   type Kind,
   kinds,
@@ -22,7 +23,7 @@ import {
   questionSchema,
 } from './schemas.ts'
 
-type Input = { user: string; body: any; context: Context }
+type Input = { user: string; body: Record<string, unknown>; context: Context }
 
 function readLanguage(value: unknown): Language {
   if (value !== 'en' && value !== 'bn' && value !== 'hi') throw invalid('Choose a language.')
@@ -69,7 +70,7 @@ async function generateQuestions({ user, body, context }: Input) {
   if (topicId && !topic) throw invalid('That topic is not part of this subject.')
   const scope = topic ? units.filter((u) => u.id === topic.unit_id) : units
 
-  const drafts = await generateJson<DraftQuestion[]>(
+  const drafts = await generateJson(
     context,
     { user, key, purpose: 'questions', slot: difficulty === 3 ? 'advanced' : 'default' },
     {
@@ -97,7 +98,7 @@ Write exactly ${count} question${count === 1 ? '' : 's'}.`,
       ],
       schema: questionSchema,
     },
-    (value) => parseQuestions(value, wanted, count),
+    (value: QuestionsReply) => parseQuestions(value, wanted, count),
   )
 
   const title =
@@ -179,7 +180,7 @@ async function gradeAttempt({ user, body, context }: Input) {
       ],
       schema: gradeSchema,
     },
-    (value) =>
+    (value: GradesReply) =>
       parseGrades(
         value,
         answers.map((a) => Number(a.max_score)),

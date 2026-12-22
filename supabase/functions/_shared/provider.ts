@@ -71,6 +71,8 @@ async function call(settings: Settings, path: string, body: unknown, signal?: Ab
 /** Reads the JSON payloads of a server-sent event stream. */
 export async function* readEvents(
   body: ReadableStream<Uint8Array>,
+  // Each company sends its own shapes, so callers check the few fields they use.
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
 ): AsyncGenerator<Record<string, any>> {
   const reader = body
     .pipeThrough(new TextDecoderStream() as TransformStream<Uint8Array, string>)

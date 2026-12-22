@@ -190,6 +190,27 @@ begin
 end;
 $$;
 
+-- The short setup for people who only teach: no semester or subjects, straight to an application.
+create function public.start_as_teacher(
+  p_full_name text, p_confirmed boolean, p_institution text, p_expertise text, p_message text)
+returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if not coalesce(p_confirmed, false) then
+    raise exception 'ShikkhaSetu is currently for people aged 18 or over.' using errcode = '22023';
+  end if;
+  if char_length(trim(p_full_name)) < 2 then
+    raise exception 'Enter your name.' using errcode = '22023';
+  end if;
+  perform public.apply_as_teacher(p_institution, p_expertise, p_message);
+  update public.profiles
+    set full_name = trim(p_full_name),
+        adult_confirmed_at = coalesce(adult_confirmed_at, now()),
+        terms_accepted_at = coalesce(terms_accepted_at, now()),
+        onboarded_at = coalesce(onboarded_at, now())
+    where id = (select auth.uid());
+end;
+$$;
+
 create function public.review_teacher(p_user uuid, p_approve boolean, p_note text default '')
 returns void language plpgsql security definer set search_path = '' as $$
 begin
@@ -263,6 +284,7 @@ end;
 $$;
 
 grant execute on function public.apply_as_teacher(text, text, text),
+  public.start_as_teacher(text, boolean, text, text, text),
   public.review_teacher(uuid, boolean, text),
   public.admin_set_role(uuid, public.app_role, boolean),
   public.admin_set_status(uuid, public.account_status),

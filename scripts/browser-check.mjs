@@ -134,13 +134,13 @@ async function checkLesson() {
 }
 
 let links = 0
+const widths = [375, 768, 1280]
+const paths = ['/', '/features', '/register', '/privacy', '/no-such-page']
 const tasks = [
   async () => (links = await checkLinks()),
   checkNavigation,
   checkLesson,
-  ...[375, 768, 1280].flatMap((width) =>
-    ['/', '/roadmap', '/no-such-page'].map((path) => () => auditPage(width, path)),
-  ),
+  ...widths.flatMap((width) => paths.map((path) => () => auditPage(width, path))),
 ]
 
 // Two pages at a time: faster than one by one, without overloading a small laptop.
@@ -161,5 +161,7 @@ if (failures.length) {
   console.error(`FAILED (${failures.length})\n- ${failures.join('\n- ')}`)
   process.exitCode = 1
 } else {
-  console.log(`PASSED: 9 page audits, ${links} links, mobile navigation, keyboard lesson`)
+  console.log(
+    `PASSED: ${widths.length * paths.length} page audits, ${links} links, mobile navigation, keyboard lesson`,
+  )
 }

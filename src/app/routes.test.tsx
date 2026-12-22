@@ -3,13 +3,17 @@ import userEvent from '@testing-library/user-event'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import { afterEach, expect, it, vi } from 'vitest'
 import { navigation } from '@/components/layout/navigation'
-import { phases } from '@/features/roadmap/roadmap'
+import { Providers } from './Providers'
 import { RouteError } from './RouteError'
 import { routes } from './routes'
 
 function open(path: string) {
   const router = createMemoryRouter(routes, { initialEntries: [path] })
-  render(<RouterProvider router={router} />)
+  render(
+    <Providers>
+      <RouterProvider router={router} />
+    </Providers>,
+  )
   return router
 }
 
@@ -23,12 +27,35 @@ it('shows the landing page', async () => {
   expect(document.title).toBe('A teacher who never gives up | ShikkhaSetu')
 })
 
-it('shows every phase on the roadmap', async () => {
-  open('/roadmap')
-  await screen.findByRole('heading', { level: 1, name: 'Roadmap' })
-  for (const phase of phases) {
-    expect(screen.getByRole('heading', { level: 2, name: phase.title })).toBeVisible()
-  }
+it.each([
+  ['/about', 'About'],
+  ['/features', 'Features'],
+  ['/contact', 'Contact'],
+  ['/privacy', 'Privacy policy'],
+  ['/terms', 'Terms'],
+  ['/login', 'Log in'],
+  ['/register', 'Create your account'],
+  ['/forgot-password', 'Reset your password'],
+])('opens %s', async (path, title) => {
+  open(path)
+  expect(await screen.findByRole('heading', { level: 1, name: title })).toBeVisible()
+})
+
+it.each(['/app', '/teach', '/admin/users', '/onboarding'])(
+  'sends visitors from %s to the log-in page and remembers where they were going',
+  async (path) => {
+    const router = open(path)
+    await screen.findByRole('heading', { level: 1, name: 'Log in' })
+    expect(router.state.location.pathname + router.state.location.search).toBe(
+      `/login?next=${encodeURIComponent(path)}`,
+    )
+  },
+)
+
+it('says plainly that accounts are not open when no database is connected', async () => {
+  open('/register')
+  expect(await screen.findByText(/Accounts are not open yet/)).toBeVisible()
+  expect(screen.queryByRole('button', { name: 'Create account' })).not.toBeInTheDocument()
 })
 
 it('shows a helpful page for unknown addresses', async () => {
@@ -58,9 +85,9 @@ it('opens the mobile menu, closes it with Escape, and closes it after navigating
 
   await userEvent.click(toggle)
   const menu = screen.getByRole('navigation', { name: 'Mobile' })
-  await userEvent.click(within(menu).getByRole('link', { name: 'Roadmap' }))
-  await screen.findByRole('heading', { level: 1, name: 'Roadmap' })
-  expect(router.state.location.pathname).toBe('/roadmap')
+  await userEvent.click(within(menu).getByRole('link', { name: 'Features' }))
+  await screen.findByRole('heading', { level: 1, name: 'Features' })
+  expect(router.state.location.pathname).toBe('/features')
   expect(toggle).toHaveAttribute('aria-expanded', 'false')
   expect(screen.getByRole('main')).toHaveFocus()
 })

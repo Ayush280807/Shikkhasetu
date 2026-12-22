@@ -14,6 +14,8 @@ export type DraftQuestion = {
   topic_number: number
 }
 
+export type QuestionsReply = { questions: Omit<DraftQuestion, 'points'>[] }
+
 const text = { type: 'string' }
 const object = (properties: Record<string, unknown>) => ({
   type: 'object',
@@ -56,9 +58,13 @@ export const imageSchema = {
 const points: Record<Kind, number> = { mcq: 1, short: 3, long: 5, code: 5 }
 
 /** Keeps only sound questions. Returns null when fewer than half are usable. */
-export function parseQuestions(value: any, wanted: Kind[], count: number): DraftQuestion[] | null {
+export function parseQuestions(
+  value: QuestionsReply,
+  wanted: Kind[],
+  count: number,
+): DraftQuestion[] | null {
   const seen = new Set<string>()
-  const good = (value.questions as DraftQuestion[])
+  const good = value.questions
     .filter((q) => {
       const prompt = q.prompt.trim()
       if (!wanted.includes(q.kind) || prompt.length < 5 || prompt.length > 4000 || seen.has(prompt))
@@ -89,10 +95,12 @@ export function parseQuestions(value: any, wanted: Kind[], count: number): Draft
   return good.length >= Math.ceil(count / 2) ? good : null
 }
 
+export type GradesReply = { grades: { number: number; score: number; feedback: string }[] }
+
 /** Every answer must be marked exactly once, within its maximum. */
-export function parseGrades(value: any, maxScores: number[]) {
+export function parseGrades(value: GradesReply, maxScores: number[]) {
   const grades = maxScores.map((max, i) => {
-    const grade = value.grades.find((g: { number: number }) => g.number === i + 1)
+    const grade = value.grades.find((g) => g.number === i + 1)
     if (!grade || !Number.isFinite(grade.score)) return null
     return {
       score: Math.round(Math.min(Math.max(grade.score, 0), max) * 2) / 2,
@@ -102,10 +110,10 @@ export function parseGrades(value: any, maxScores: number[]) {
   return grades.includes(null) ? null : (grades as { score: number; feedback: string }[])
 }
 
-export function parseImage(value: any) {
+export function parseImage(value: { text: string; unclear_parts: string[] }) {
   if (typeof value.text !== 'string') return null
   return {
-    text: value.text.trim().slice(0, 20000) as string,
-    unclear_parts: (value.unclear_parts as unknown[]).map(String).slice(0, 30),
+    text: value.text.trim().slice(0, 20000),
+    unclear_parts: value.unclear_parts.map(String).slice(0, 30),
   }
 }

@@ -1,8 +1,8 @@
 {
   "name": "shikkhasetu",
   "private": true,
-  "version": "0.1.0",
-  "description": "Multilingual learning platform for B.Tech students and teachers. In development.",
+  "version": "0.9.0",
+  "description": "Multilingual learning platform for B.Tech students and teachers.",
   "type": "module",
   "engines": {
     "node": ">=22.13.0"
@@ -17,6 +17,7 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:journeys": "node scripts/journeys.mjs",
     "test:browser": "node scripts/browser-check.mjs",
     "docs:pdf": "node scripts/docs-pdf.mjs"
   },

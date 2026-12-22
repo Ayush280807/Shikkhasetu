@@ -74,8 +74,11 @@ create table public.questions (
   options jsonb not null default '[]',
   hint text not null default '' check (char_length(hint) <= 1000),
   points int not null default 1 check (points between 1 and 20),
-  origin text not null check (origin in ('ai', 'author')),
-  -- Bank questions were approved by an administrator and can be used by everyone.
+  origin text not null check (origin in ('ai', 'author', 'dataset')),
+  -- For imported questions: where they came from and the licence that allows using them.
+  source text not null default '' check (char_length(source) <= 500),
+  -- Bank questions were approved by an administrator and can be used by everyone. They have
+  -- no owner, so they stay when the person who wrote them deletes their account.
   in_bank boolean not null default false,
   owner_id uuid references public.profiles (id) on delete cascade,
   created_at timestamptz not null default now(),
@@ -105,7 +108,8 @@ create index quizzes_owner_idx on public.quizzes (owner_id, created_at desc);
 
 create table public.quiz_questions (
   quiz_id uuid not null references public.quizzes (id) on delete cascade,
-  question_id uuid not null references public.questions (id) on delete cascade,
+  -- A question that is still used in a quiz cannot be deleted on its own.
+  question_id uuid not null references public.questions (id) deferrable initially deferred,
   position int not null,
   primary key (quiz_id, question_id)
 );
@@ -129,7 +133,7 @@ create index quiz_attempts_quiz_idx on public.quiz_attempts (quiz_id);
 
 create table public.attempt_answers (
   attempt_id uuid not null references public.quiz_attempts (id) on delete cascade,
-  question_id uuid not null references public.questions (id) on delete cascade,
+  question_id uuid not null references public.questions (id) deferrable initially deferred,
   option int,
   response text not null default '' check (char_length(response) <= 10000),
   score numeric(6, 2),
@@ -181,7 +185,7 @@ create index class_resources_class_idx on public.class_resources (class_id, crea
 create table public.assignments (
   id uuid primary key default gen_random_uuid(),
   class_id uuid not null references public.classes (id) on delete cascade,
-  quiz_id uuid references public.quizzes (id) on delete restrict,
+  quiz_id uuid references public.quizzes (id) deferrable initially deferred,
   title text not null check (char_length(title) between 2 and 160),
   instructions text not null default '' check (char_length(instructions) <= 5000),
   due_at timestamptz,
@@ -286,15 +290,18 @@ create policy "Own uploads" on public.uploads for all to authenticated
 
 grant select, delete on public.questions to authenticated;
 create policy "Read permitted questions" on public.questions for select to authenticated
-  using (owner_id = (select auth.uid()) or (select private.has_role('admin'))
+  using (owner_id = (select auth.uid())
+    -- Administrators see shared content, but not the private practice of students.
+    or ((in_bank or owner_id is null) and (select private.has_role('admin')))
     or (in_bank and (select private.has_role('teacher'))) or private.can_see_question(id));
 create policy "Delete own questions" on public.questions for delete to authenticated
-  using ((owner_id = (select auth.uid()) and not in_bank) or (select private.has_role('admin')));
+  using (owner_id = (select auth.uid()) or ((in_bank or owner_id is null) and (select private.has_role('admin'))));
 
 grant select on public.question_answers to authenticated;
 create policy "Teachers and admins read answers" on public.question_answers for select to authenticated
-  using ((select private.has_role('admin')) or ((select private.has_role('teacher')) and exists (
-    select 1 from public.questions q where q.id = question_id and (q.in_bank or q.owner_id = (select auth.uid())))));
+  using (((select private.has_role('admin')) or (select private.has_role('teacher'))) and exists (
+    select 1 from public.questions q where q.id = question_id and (q.in_bank or q.owner_id = (select auth.uid())
+      or (q.owner_id is null and (select private.has_role('admin'))))));
 
 grant select, delete on public.quizzes to authenticated;
 create policy "Read permitted quizzes" on public.quizzes for select to authenticated using (private.can_take_quiz(id));

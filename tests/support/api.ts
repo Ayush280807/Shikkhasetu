@@ -279,6 +279,22 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         rows.map((r) => ({ name: String(r.name).split('/').pop() })),
       )
     }
+    if (action === 'sign') {
+      const [bucket, ...parts] = rest
+      const key = `${bucket}/${parts.join('/')}`
+      if (request.method === 'GET') {
+        const file = files.get(key)!
+        return new Response(file.bytes, { headers: { 'Content-Type': file.type } })
+      }
+      const found = await run(
+        user,
+        'select 1 from storage.objects where bucket_id = $1 and name = $2',
+        [bucket, parts.join('/')],
+      )
+      return found.length
+        ? reply(200, { signedURL: `/object/sign/${key}?token=test` })
+        : reply(404, { statusCode: '404', error: 'not_found', message: 'Object not found' })
+    }
     if (request.method === 'DELETE') {
       const { prefixes } = await request.json()
       const rows = await run(

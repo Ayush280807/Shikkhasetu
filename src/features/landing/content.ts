@@ -1,4 +1,5 @@
 import type { BadgeTone } from '@/components/ui/Badge'
+import { isConfigured } from '@/lib/supabase'
 
 export const learningModes = [
   {
@@ -23,7 +24,7 @@ export const learningModes = [
   },
 ]
 
-/** Pilot subjects. Codes and units stay out until the MAKAUT syllabus is verified (Phase 5). */
+/** Pilot subjects. Codes and units are shown inside the app, with their verification status. */
 export const pilotSubjects = [
   { name: 'Data Structures & Algorithms', example: 'Arrays, linked lists, trees and sorting' },
   { name: 'Discrete Mathematics', example: 'Logic, sets, counting and graphs' },
@@ -36,7 +37,11 @@ export const contentLabels: { label: string; tone: BadgeTone; meaning: string }[
     tone: 'navy',
     meaning: 'Checked against the official syllabus document by a reviewer.',
   },
-  { label: 'Teacher-approved', tone: 'teal', meaning: 'Reviewed and accepted by a teacher.' },
+  {
+    label: 'Teacher-approved',
+    tone: 'teal',
+    meaning: 'Teaching material accepted by a teacher and an administrator.',
+  },
   {
     label: 'AI-generated',
     tone: 'sun',
@@ -50,30 +55,46 @@ export const contentLabels: { label: string; tone: BadgeTone; meaning: string }[
 ]
 
 export const teacherTools = [
-  'Set up classes and invite students',
+  'Create a class and invite students with a code',
   'Draft worksheets and question papers, then edit them before sharing',
   'Review submissions and see which topics a class finds difficult',
 ]
 
 export const faqs = [
+  isConfigured
+    ? {
+        question: 'Does it cost anything?',
+        answer:
+          'No. The pilot is free, with a daily limit on AI requests so that costs stay under control. The checked question bank does not use any of them.',
+      }
+    : {
+        question: 'Can I use ShikkhaSetu now?',
+        answer:
+          'You can try the sample lesson on this page. Accounts will open once the sign-in and AI services have been connected.',
+      },
   {
-    question: 'Can I use ShikkhaSetu now?',
-    answer:
-      'Not yet. Sign-in and the AI tutor are still to be built. The sample lesson on this page works today, and the roadmap shows what comes next.',
-  },
-  {
-    question: 'Who will it be for at launch?',
+    question: 'Who is it for?',
     answer:
       'B.Tech students aged 18 or over, starting with three MAKAUT subjects. Support for younger students needs parental consent and extra safeguards, so it will come later.',
   },
   {
-    question: 'Which languages will it support?',
+    question: 'Which languages does it support?',
     answer:
-      'Bengali, Hindi and English, including messages that mix them. Technical terms will be explained in simple words.',
+      'The tutor answers in Bengali, Hindi and English, and understands messages that mix them. Menus are in English for now.',
+  },
+  {
+    question: 'Can the AI be wrong?',
+    answer:
+      'Yes. Answers carry an AI label, and cite a page when they use a reviewed document. Check important facts, and report anything that looks wrong.',
+  },
+  {
+    question: 'Who can see what I ask?',
+    answer:
+      'Only you. Teachers see your work for the classes you join, not your conversations or your own practice. The text you send is processed by our AI provider.',
   },
   {
     question: 'Is this an official MAKAUT service?',
     answer:
-      'No. It is an independent student project. Syllabus content will name its source and show whether it has been verified.',
+      'No. It is an independent student project. Syllabus content names its source and shows whether it has been verified.',
   },
 ]

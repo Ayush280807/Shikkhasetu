@@ -1,0 +1,600 @@
+/**
+ * Walks through the whole product in a real browser, as a student, a teacher and an
+ * administrator. The website, database rules and backend functions are the real ones. Only
+ * Supabase's hosting and the AI company are replaced by the stand-ins in tests/support, so
+ * this proves how the product behaves, not how good real AI answers are.
+ *
+ * Usage: npm run test:journeys [-- folder-for-screenshots]
+ */
+import { randomUUID } from 'node:crypto'
+import { existsSync, mkdirSync } from 'node:fs'
+import { readFile } from 'node:fs/promises'
+import { createServer } from 'node:http'
+import { extname, join, resolve } from 'node:path'
+import { Readable } from 'node:stream'
+import axe from 'axe-core'
+import { type BrowserContext, chromium, type Page } from 'playwright-core'
+import { createApi } from '../support/api.ts'
+import { createDatabase } from '../support/database.ts'
+import { fakeProvider } from '../support/fakeProvider.ts'
+
+const PORT = 4599
+const base = `http://127.0.0.1:${PORT}`
+const site = resolve('node_modules/.cache/journey-site')
+const shots = process.argv[2]
+if (shots) mkdirSync(shots, { recursive: true })
+const password = randomUUID()
+const failures: string[] = []
+const check = (ok: unknown, message: string) => {
+  if (!ok) failures.push(message)
+}
+
+const d = await createDatabase()
+const ai = fakeProvider()
+const api = createApi(d, ai.provider, base)
+await d.createUser('Admin', ['admin'])
+await d.setup(`update auth.users set password = $1 where email = 'admin@example.test'`, [password])
+await d.setup('update public.ai_limits set per_minute = 60')
+
+// One address for the website and the backend, with production's security headers.
+const vercel = JSON.parse(await readFile('vercel.json', 'utf8'))
+const headers = Object.fromEntries(
+  vercel.headers[0].headers.map((h: { key: string; value: string }) => [h.key, h.value]),
+)
+const types: Record<string, string> = {
+  '.html': 'text/html',
+  '.js': 'text/javascript',
+  '.mjs': 'text/javascript',
+  '.css': 'text/css',
+  '.svg': 'image/svg+xml',
+  '.woff2': 'font/woff2',
+}
+const server = createServer((request, response) => {
+  void (async () => {
+    const { pathname } = new URL(request.url!, base)
+    if (/^\/(rest|auth|storage|functions)\/v1\//.test(pathname)) {
+      const chunks: Buffer[] = []
+      for await (const chunk of request) chunks.push(chunk as Buffer)
+      const answer = await api.fetch(base + request.url, {
+        method: request.method,
+        headers: request.headers as Record<string, string>,
+        body: chunks.length ? Buffer.concat(chunks) : undefined,
+      })
+      // 502 is the planned answer when the AI company has a problem.
+      if (answer.status === 500) failures.push(`${pathname} answered ${answer.status}`)
+      response.writeHead(answer.status, Object.fromEntries(answer.headers))
+      if (answer.body) Readable.fromWeb(answer.body as never).pipe(response)
+      else response.end()
+      return
+    }
+    const file = join(site, pathname)
+    const found = extname(pathname) && existsSync(file) ? file : join(site, 'index.html')
+    response.writeHead(200, { ...headers, 'Content-Type': types[extname(found)] ?? 'text/plain' })
+    response.end(await readFile(found))
+  })().catch((error: Error) => {
+    failures.push(`server: ${error.message}`)
+    response.destroy()
+  })
+})
+await new Promise<void>((done) => server.listen(PORT, '127.0.0.1', done))
+const launch = (channel: string) => chromium.launch({ channel })
+const browser = await launch('chrome').catch(() => launch('msedge'))
+
+/** One person with their own browser profile, and short names for common actions. */
+async function person(name: string) {
+  const context: BrowserContext = await browser.newContext({
+    viewport: { width: 1280, height: 850 },
+    reducedMotion: 'reduce',
+  })
+  const page: Page = await context.newPage()
+  page.setDefaultTimeout(9000)
+  page.on('pageerror', (error) => failures.push(`${name}: page error: ${error.message}`))
+  page.on('console', (message) => {
+    // Refused requests are part of some tests. Everything else should be silent.
+    if (message.type() === 'error' && !message.text().startsWith('Failed to load resource')) {
+      failures.push(`${name} at ${page.url()}: console: ${message.text()}`)
+    }
+  })
+  const exact = { exact: true }
+  return {
+    name,
+    page,
+    go: (path: string) => page.goto(base + path),
+    fill: (label: string, value: string) => page.getByLabel(label, exact).fill(value),
+    pick: (label: string, option: string | { label: string }) =>
+      page.getByLabel(label, exact).selectOption(option),
+    click: (label: string) =>
+      page
+        .getByRole('button', { name: label, ...exact })
+        .first()
+        .click(),
+    link: (label: string) =>
+      page
+        .getByRole('link', { name: label, ...exact })
+        .first()
+        .click(),
+    tick: (label: string | RegExp) => page.getByLabel(label).first().check(),
+    see: (text: string | RegExp) => page.getByText(text).first().waitFor(),
+    heading: (text: string | RegExp) => page.getByRole('heading', { name: text }).first().waitFor(),
+    async confirm(label: string, answer: string) {
+      await page
+        .getByRole('button', { name: label, ...exact })
+        .first()
+        .click()
+      await page
+        .getByRole('dialog')
+        .getByRole('button', { name: answer, ...exact })
+        .click()
+    },
+    /** Accessibility on a wide screen, and no sideways scrolling on a phone. */
+    async audit(label: string) {
+      await page.getByRole('main').getByRole('heading', { level: 1 }).waitFor()
+      await page.evaluate(axe.source)
+      const violations = await page.evaluate(async () => {
+        const { violations } = await (window as unknown as { axe: typeof axe }).axe.run()
+        return violations.map(
+          (v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`,
+        )
+      })
+      failures.push(...violations.map((v) => `${label}: ${v}`))
+      if (shots) await page.screenshot({ path: join(shots, `${label}.png`), fullPage: true })
+      await page.setViewportSize({ width: 360, height: 740 })
+      // Charts need a moment to fit the new width.
+      const fits = () =>
+        document.documentElement.scrollWidth <= document.documentElement.clientWidth
+      const ok = await page.waitForFunction(fits, null, { timeout: 1500 }).catch(() => null)
+      check(ok, `${label}: wider than a phone screen`)
+      if (shots) await page.screenshot({ path: join(shots, `${label}-phone.png`), fullPage: true })
+      await page.setViewportSize({ width: 1280, height: 850 })
+    },
+    close: () => context.close(),
+  }
+}
+type Person = Awaited<ReturnType<typeof person>>
+
+async function register(p: Person, email: string) {
+  await p.go('/register')
+  await p.fill('Name', p.name)
+  await p.fill('Email', email)
+  await p.fill('Password', password)
+  await p.tick(/I am 18 or over/)
+  await p.click('Create account')
+  await p.heading('Set up your profile')
+}
+async function logIn(p: Person, email: string) {
+  await p.fill('Email', email)
+  await p.fill('Password', password)
+  await p.click('Log in')
+}
+
+const student = await person('Rina Das')
+const teacher = await person('Arun Sen')
+const admin = await person('Admin')
+
+const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = [
+  [
+    'student registers and sets up a profile',
+    student,
+    async (p) => {
+      await register(p, 'rina@example.test')
+      await p.audit('onboarding')
+      await p.fill('College', 'Test Engineering College')
+      await p.pick('Admission year', '2025')
+      await p.pick('Current semester', '3')
+      for (const code of ['PCC-CS301', 'PCC-CS401', 'PCC-CS404']) await p.tick(new RegExp(code))
+      await p.tick(/I am 18 or over/)
+      await p.click('Start learning')
+      await p.heading('Welcome, Rina')
+      await p.see('No conversations yet')
+      await p.audit('dashboard-new')
+    },
+  ],
+  [
+    'student asks the tutor',
+    student,
+    async (p) => {
+      await p.go('/app/tutor')
+      await p.audit('tutor-start')
+      await p.fill('Your question', 'Explain how binary search works')
+      await p.page.keyboard.press('Enter')
+      await p.see('test answer')
+      await p.see('The answer is ready.')
+      await p.click('Report a problem')
+      await p.fill('What is wrong?', 'The example is incorrect')
+      await p.page
+        .getByRole('button', { name: /report/i })
+        .last()
+        .click()
+      await p.see('Reported. Thank you.')
+      await p.fill('Your question', 'ধন্যবাদ, binary search আবার বোঝাও')
+      await p.click('Send')
+      await p.page.getByText('test answer').nth(1).waitFor()
+      await p.audit('tutor')
+      await p.page.reload()
+      await p.page.getByText('test answer').nth(1).waitFor()
+    },
+  ],
+  [
+    'student sees a clear message when the AI is down, and can try again',
+    student,
+    async (p) => {
+      ai.settings.fail = true
+      await p.go('/app/tutor')
+      await p.fill('Your question', 'What is a heap?')
+      await p.click('Send')
+      await p.page.getByRole('alert').first().waitFor()
+      ai.settings.fail = false
+      await p.click('Send')
+      await p.see('test answer')
+    },
+  ],
+  [
+    'student uses Snap & Learn',
+    student,
+    async (p) => {
+      await p.go('/app/snap')
+      await p.page.locator('input[type=file]').setInputFiles({
+        name: 'question.png',
+        mimeType: 'image/png',
+        buffer: await p.page.screenshot(),
+      })
+      await p.click('Read the text')
+      await p.see('These parts were unclear:')
+      await p.audit('snap')
+      await p.fill('Question text', 'Find the time complexity of binary search with $n$ items.')
+      await p.click('Get a hint')
+      await p.see('test answer')
+    },
+  ],
+  [
+    'student practises and gets marks',
+    student,
+    async (p) => {
+      await p.go('/app/practice')
+      await p.click('Start')
+      await p.page.getByRole('alert').first().waitFor() // The bank is still empty.
+      await p.tick('Short answer')
+      await p.click('Write questions with AI')
+      await p.heading(/./)
+      await p.page.waitForURL(/\/app\/attempt\//)
+      await p.page.getByLabel('Fixed text').first().check()
+      await p.page.getByLabel('Your answer').first().fill('Fixed text')
+      await p.audit('quiz')
+      await p.click('Submit answers')
+      await p.see(/You have not answered/)
+      await p.click('Submit answers')
+      await p.see(/\d+(\.\d+)? out of \d+/)
+      await p.audit('result')
+      await p.go('/app/progress')
+      await p.see(/out of|%/)
+      await p.audit('progress')
+      await p.go('/app/quizzes')
+      await p.audit('quizzes')
+      await p.go('/app/history')
+      await p.see('Explain how binary search works')
+      await p.audit('history')
+      await p.go('/app')
+      await p.heading('Continue learning')
+      await p.audit('dashboard')
+    },
+  ],
+  [
+    'student cannot open other areas',
+    student,
+    async (p) => {
+      for (const path of ['/teach', '/admin/users']) {
+        await p.go(path)
+        await p.heading('You do not have access to this page')
+      }
+    },
+  ],
+  [
+    'teacher registers and applies',
+    teacher,
+    async (p) => {
+      await register(p, 'arun@example.test')
+      await p.tick('Teach')
+      await p.fill('Institution', 'Test Engineering College')
+      await p.fill('Subjects you teach', 'Data structures')
+      await p.audit('onboarding-teacher')
+      await p.tick(/I am 18 or over/)
+      await p.click('Apply as a teacher')
+      await p.link('your profile')
+      await p.see(/waiting for an administrator/)
+      await p.audit('profile')
+    },
+  ],
+  [
+    'admin logs in, approves the teacher and verifies the syllabus',
+    admin,
+    async (p) => {
+      await p.go('/admin')
+      await p.heading('Log in')
+      await p.fill('Email', 'admin@example.test')
+      await p.fill('Password', 'wrong-password')
+      await p.click('Log in')
+      await p.page.getByRole('alert').first().waitFor()
+      await logIn(p, 'admin@example.test')
+      await p.heading('Administration')
+      await p.see('Teacher applications to review')
+      await p.audit('admin')
+      await p.link('Teacher applications')
+      await p.see('Arun Sen')
+      await p.audit('admin-teachers')
+      await p.click('Approve')
+      await p.see('Nothing here')
+      await p.link('Academic structure')
+      await p.page.getByRole('button', { name: /Maulana/ }).click()
+      await p.heading('Colleges')
+      await p.page
+        .getByRole('button', { name: /Artificial Intelligence|AI/ })
+        .first()
+        .click()
+      await p.see('Not verified')
+      await p.audit('admin-academic')
+      await p.confirm('Mark as verified', 'Yes, mark as verified')
+      await p.page.getByText('Verified', { exact: true }).waitFor()
+    },
+  ],
+  [
+    'admin approves questions, imports a dataset and adds a document',
+    admin,
+    async (p) => {
+      await p.link('Question bank')
+      await p.click('Review and edit')
+      await p.tick(/bank/)
+      await p.audit('admin-questions')
+      await p.click('Save question')
+      await p.page.getByRole('button', { name: 'Save question' }).waitFor({ state: 'detached' })
+      await p.click('Import a dataset')
+      await p.page.getByLabel('CSV file').setInputFiles({
+        name: 'set.csv',
+        mimeType: 'text/csv',
+        buffer: Buffer.from(
+          'type,question,option_a,option_b,correct\nmcq,"Is a stack ""last in, first out""?",Yes,No,a\nmcq,Broken?,Yes,No,z\n',
+        ),
+      })
+      await p.fill('Source', 'Example set')
+      await p.fill('Licence', 'CC0')
+      await p.click('Import')
+      await p.see('1 new draft added.')
+      await p.see(/Line 3/)
+
+      await p.link('Documents')
+      await p.click('Add a document')
+      await p.page.getByLabel('File', { exact: true }).setInputFiles({
+        name: 'notes.md',
+        mimeType: 'text/markdown',
+        buffer: Buffer.from(
+          '# Binary search\n\n' + 'Binary search halves the sorted range each step. '.repeat(40),
+        ),
+      })
+      await p.fill('Title', 'Binary search notes')
+      await p.pick('Kind of source', 'open_resource')
+      await p.pick('Subject', { label: 'Data Structure & Algorithms' })
+      await p.fill('Source', 'Test author')
+      await p.fill('Licence or permission', 'CC BY 4.0')
+      await p.tick(/We have the right/)
+      await p.audit('admin-upload')
+      await p.click('Upload and process')
+      await p.heading('Binary search notes')
+      await p.see('Waiting for review')
+      await p.click('Approve')
+      await p.click('Withdraw approval')
+      await p.click('Approve')
+      await p.page.getByRole('button', { name: 'Withdraw approval' }).waitFor()
+      await p.audit('admin-document')
+    },
+  ],
+  [
+    'admin checks AI settings, usage, reports, users and logs',
+    admin,
+    async (p) => {
+      await p.link('AI settings and budget')
+      await p.fill('Requests per person per day', '45')
+      await p.click('Save limits')
+      await p.see(/Limits saved/)
+      await p.audit('admin-ai')
+      await p.link('AI usage')
+      await p.heading('By model and purpose')
+      await p.audit('admin-usage')
+      await p.link('Content reports')
+      await p.see('The example is incorrect')
+      await p.audit('admin-reports')
+      await p.fill('What was done', 'Corrected')
+      await p.click('Mark as resolved')
+      await p.see('No open reports')
+      await p.link('Users and roles')
+      await p.fill('Name or email', 'rina')
+      await p.click('Search')
+      await p.see('rina@example.test')
+      await p.audit('admin-users')
+      await p.confirm('Suspend', 'Suspend')
+      await p.see('suspended')
+      await student.go('/app')
+      await student.heading('Your account is suspended')
+      await p.click('Reactivate')
+      await p.page.getByRole('button', { name: 'Suspend' }).waitFor()
+      await p.link('Activity log')
+      await p.see(/import/)
+      await p.audit('admin-logs')
+      await p.link('Platform settings')
+      await p.fill('Notice for everyone', 'Maintenance on Sunday')
+      await p.click('Save')
+      await p.page.getByText('Maintenance on Sunday').first().waitFor()
+    },
+  ],
+  [
+    'teacher writes questions, builds a quiz and sets an assignment',
+    teacher,
+    async (p) => {
+      await p.go('/teach')
+      await p.see('Maintenance on Sunday')
+      await p.link('Create a class')
+      await p.fill('Class name', 'CSE AI 2025')
+      await p.click('Create class')
+      await p.heading('CSE AI 2025')
+      await p.link('Questions')
+      await p.click('Write one')
+      await p.fill('Question', 'Which structure is last in, first out?')
+      await p.fill('Option 1', 'Queue')
+      await p.fill('Option 2', 'Stack')
+      await p.page.getByLabel('Option 2 is correct', { exact: true }).check()
+      await p.click('Save question')
+      await p.see('Which structure is last in, first out?')
+      await p.click('Draft with AI')
+      await p.click('Write questions with AI')
+      await p.see(/Test question 1/)
+      await p.audit('teach-questions')
+      await p.link('Quizzes and worksheets')
+      await p.link('New quiz or worksheet')
+      await p.fill('Title', 'Stacks quiz')
+      await p.tick('Use this question')
+      await p.audit('teach-quiz')
+      await p.click('Save')
+      await p.link('Quizzes and worksheets')
+      await p.see('Stacks quiz')
+      await p.link('Print')
+      await p.page.getByRole('button', { name: 'Print' }).waitFor()
+      await p.audit('teach-print')
+      await p.link('Classes')
+      await p.page.getByRole('link', { name: /CSE AI 2025 Code/ }).click()
+      await p.click('New assignment')
+      await p.fill('Title', 'Week 1')
+      await p.pick('What students do', { label: 'Quiz: Stacks quiz' })
+      await p.click('Create assignment')
+      await p.page.getByRole('link', { name: /Week 1/ }).waitFor()
+      await p.link('Announcements')
+      await p.fill('New announcement', 'Welcome to the class')
+      await p.click('Post')
+      await p.see('Welcome to the class')
+      await p.link('Resources')
+      await p.fill('Title', 'Reading')
+      await p.fill('Notes', 'Read **chapter 1**.')
+      await p.click('Share with class')
+      await p.see('Reading')
+      await p.audit('teach-class')
+    },
+  ],
+  [
+    'student joins the class and hands in the quiz',
+    student,
+    async (p) => {
+      const [row] = await d.setup<{ join_code: string }>('select join_code from public.classes')
+      await p.go('/app/classes')
+      await p.fill('Class code', 'WRONG123')
+      await p.click('Join class')
+      await p.page.getByRole('alert').first().waitFor()
+      await p.fill('Class code', row!.join_code.toLowerCase())
+      await p.click('Join class')
+      await p.see('Welcome to the class')
+      await p.audit('class')
+      await p.page.getByRole('link', { name: /Week 1/ }).click()
+      await p.click('Open the quiz')
+      await p.page.waitForURL(/attempt/)
+      await p.page.getByRole('radio').first().check()
+      await p.click('Submit answers')
+      await p.see(/out of/)
+    },
+  ],
+  [
+    'teacher reviews the work and sees class performance',
+    teacher,
+    async (p) => {
+      await p.go('/teach')
+      await p.audit('teach')
+      await p.page.getByRole('link', { name: /Week 1/ }).click()
+      await p.see('Rina Das')
+      await p.fill('Feedback', 'Good start')
+      await p.click('Send review')
+      await p.page.getByRole('button', { name: 'Update review' }).waitFor()
+      await p.audit('teach-assignment')
+      await p.link('See answers')
+      await p.see(/out of/)
+      await p.link('Teach')
+      await p.link('Classes')
+      await p.page.getByRole('link', { name: /CSE AI 2025 Code/ }).click()
+      await p.link('Performance')
+      await p.see('Quiz average')
+      await p.audit('teach-performance')
+    },
+  ],
+  [
+    'student gets a cited answer and practises from the bank',
+    student,
+    async (p) => {
+      await p.go('/app/subjects')
+      await p.audit('subjects')
+      await p.page
+        .getByRole('link', { name: /Data Structure/ })
+        .first()
+        .click()
+      await p.see('Binary search notes')
+      await p.audit('subject')
+      await p.link('Ask the tutor')
+      await p.fill('Your question', 'How does binary search halve the sorted range?')
+      await p.click('Send')
+      await p.see('Binary search notes')
+      await p.audit('tutor-cited')
+      await p.go('/app/practice')
+      await p.audit('practice')
+    },
+  ],
+  [
+    'student controls their data, logs out and deletes the account',
+    student,
+    async (p) => {
+      await p.go('/app/settings')
+      await p.heading('Learning memory')
+      await p.audit('settings')
+      const download = p.page.waitForEvent('download')
+      await p.page.getByRole('button', { name: /Download/ }).click()
+      check((await download).suggestedFilename().endsWith('.json'), 'the data export is not JSON')
+      await p.click('Log out')
+      await p.page.waitForURL(/login|\/$/)
+      await p.go('/app/history')
+      await p.heading('Log in')
+      await logIn(p, 'rina@example.test')
+      await p.heading('History')
+      await p.go('/app/settings')
+      await p.fill('Type DELETE to confirm', 'DELETE')
+      await p.click('Delete my account')
+      await p.page.waitForURL((url) => !url.pathname.startsWith('/app/settings'))
+      const left = await d.setup(`select 1 from auth.users where email = 'rina@example.test'`)
+      check(!left.length, 'the account still exists after deletion')
+      check(![...api.files.keys()].some((key) => key.startsWith('uploads/')), 'uploads were left')
+    },
+  ],
+]
+
+let done = 0
+try {
+  for (const [name, who, run] of steps) {
+    const start = Date.now()
+    try {
+      await run(who)
+      done++
+      console.log(`ok   ${name} (${((Date.now() - start) / 1000).toFixed(1)} s)`)
+    } catch (error) {
+      const alerts = await who.page
+        .getByRole('alert')
+        .allInnerTexts()
+        .catch(() => [])
+      failures.push(
+        `${name}: ${(error as Error).message.split('\n').slice(0, 4).join(' ')} [${who.page.url()}] ${alerts.join(' | ')}`,
+      )
+      console.log(`FAIL ${name}`)
+      if (shots) await who.page.screenshot({ path: join(shots, `failed-${done}.png`) })
+      break // Later steps build on this one.
+    }
+  }
+} finally {
+  await browser.close()
+  server.closeAllConnections()
+  server.close()
+  await d.close()
+}
+if (failures.length) {
+  console.error(`\nFAILED (${failures.length})\n- ${failures.join('\n- ')}`)
+  process.exitCode = 1
+} else console.log(`\nPASSED: ${done} journeys`)

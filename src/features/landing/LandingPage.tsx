@@ -2,6 +2,7 @@ import { Check, ChevronDown } from 'lucide-react'
 import { Badge } from '@/components/ui/Badge'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Container } from '@/components/ui/Container'
+import { isConfigured } from '@/lib/supabase'
 import { usePageTitle } from '@/lib/usePageTitle'
 import { AcademicBackdrop } from './AcademicBackdrop'
 import { contentLabels, faqs, learningModes, pilotSubjects, teacherTools } from './content'
@@ -31,16 +32,24 @@ function Hero() {
             Every student deserves a teacher who never gives up.
           </h1>
           <p className="mt-6 max-w-xl text-lg text-slate sm:text-xl">
-            ShikkhaSetu is being built to teach B.Tech subjects step by step, in Bengali, Hindi or
-            English. It gives you a hint first and waits while you think.
+            ShikkhaSetu teaches B.Tech subjects step by step, in Bengali, Hindi or English. It gives
+            you a hint first and waits while you think.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink to="/roadmap">See what’s being built</ButtonLink>
+            {isConfigured ? (
+              <ButtonLink to="/register">Start learning</ButtonLink>
+            ) : (
+              <ButtonLink to="/features">See the features</ButtonLink>
+            )}
             <ButtonLink to="/#how" variant="secondary">
-              How it will work
+              How it works
             </ButtonLink>
           </div>
-          <p className="mt-5 text-slate">In development. Sign-in isn’t open yet.</p>
+          <p className="mt-5 text-slate">
+            {isConfigured
+              ? 'Free during the pilot, for students aged 18 or over.'
+              : 'Accounts aren’t open yet. The sample lesson on this page works now.'}
+          </p>
         </div>
         <SampleLesson />
       </Container>
@@ -56,8 +65,7 @@ function HowItWorks() {
           Four ways to work through a topic
         </h2>
         <p className="mt-4 max-w-2xl text-lg text-slate">
-          Ask the way you’d ask a friend. These are the planned modes, with a message you might send
-          in each.
+          Ask the way you’d ask a friend. Here is a message you might send in each mode.
         </p>
         <ul className="mt-10 border-t border-line">
           {learningModes.map((mode) => (
@@ -90,9 +98,9 @@ function Subjects() {
             Starting with three B.Tech subjects
           </h2>
           <p className="mt-4 text-lg text-slate">
-            We’re starting small to get these right for MAKAUT students. Syllabus details will
-            appear after they’ve been checked for the correct session. Other universities and
-            courses can follow.
+            We’re starting small to get these right for MAKAUT’s CSE (AI & ML) students admitted
+            from 2020 to 2025. Each syllabus shows its official source and whether it has been
+            verified.
           </p>
         </div>
         <ul className="grid content-start gap-3">
@@ -116,8 +124,7 @@ function Trust() {
           You’ll always know where an answer came from
         </h2>
         <p className="mt-4 max-w-2xl text-lg text-slate">
-          Study material will carry one of four labels, so a guess never looks like the official
-          syllabus.
+          Study material carries a label, so a guess never looks like the official syllabus.
         </p>
         <dl className="mt-10 grid gap-x-12 gap-y-7 md:grid-cols-2">
           {contentLabels.map((item) => (
@@ -147,8 +154,8 @@ function Teachers() {
             Teachers stay in charge
           </h2>
           <p className="mt-4 max-w-lg text-lg text-white/85">
-            The planned teacher tools take care of first drafts. Teachers review every AI-written
-            question before students see it in an assignment.
+            AI can write the first draft. Teachers review and edit every question before they put it
+            in a quiz for their class.
           </p>
         </div>
         <ul className="grid content-center gap-5 text-lg">

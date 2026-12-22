@@ -1,29 +1,148 @@
-import type { RouteObject } from 'react-router'
+import type { ComponentType } from 'react'
+import { Navigate, type RouteObject } from 'react-router'
+import { RequireUser } from '@/features/auth/RequireUser'
 import { LandingPage } from '@/features/landing/LandingPage'
 import { NotFoundPage } from './NotFoundPage'
 import { PageLoading } from './PageLoading'
 import { RootLayout } from './RootLayout'
 import { RouteError } from './RouteError'
 
-/**
- * Every page in the app. Pages other than the landing page use `lazy`, so their code is
- * downloaded only when someone visits them.
- */
+/** Downloads a page's code only when someone opens it. */
+function page<Name extends string>(
+  path: string,
+  load: () => Promise<Record<Name, ComponentType>>,
+  name: Name,
+): RouteObject {
+  return { path, lazy: async () => ({ Component: (await load())[name] }) }
+}
+const appLayout = async () => ({
+  Component: (await import('@/components/layout/AppLayout')).AppLayout,
+})
+
+const authPages = () => import('@/features/auth/AuthPages')
+const publicPages = () => import('@/features/public/PublicPages')
+const legalPages = () => import('@/features/public/LegalPages')
+const subjectPages = () => import('@/features/student/SubjectPages')
+const classPages = () => import('@/features/student/ClassPages')
+const teacherPages = () => import('@/features/teacher/ClassesPages')
+const quizPages = () => import('@/features/teacher/QuizPages')
+const people = () => import('@/features/admin/PeoplePages')
+const documents = () => import('@/features/admin/DocumentPages')
+const operations = () => import('@/features/admin/OperationsPages')
+
 export const routes: RouteObject[] = [
   {
-    element: <RootLayout />,
     errorElement: <RouteError />,
     hydrateFallbackElement: <PageLoading />,
     children: [
-      { path: '/', element: <LandingPage /> },
       {
-        path: '/roadmap',
-        lazy: async () => {
-          const { RoadmapPage } = await import('@/features/roadmap/RoadmapPage')
-          return { Component: RoadmapPage }
-        },
+        element: <RootLayout />,
+        children: [
+          { path: '/', element: <LandingPage /> },
+          page('/about', publicPages, 'AboutPage'),
+          page('/features', publicPages, 'FeaturesPage'),
+          page('/contact', publicPages, 'ContactPage'),
+          page('/privacy', legalPages, 'PrivacyPage'),
+          page('/terms', legalPages, 'TermsPage'),
+          page('/login', authPages, 'LoginPage'),
+          page('/register', authPages, 'RegisterPage'),
+          page('/forgot-password', authPages, 'ForgotPasswordPage'),
+          page('/reset-password', authPages, 'ResetPasswordPage'),
+          { path: '/roadmap', element: <Navigate to="/features" replace /> },
+          { path: '*', element: <NotFoundPage /> },
+        ],
       },
-      { path: '*', element: <NotFoundPage /> },
+      {
+        element: <RequireUser onboarding />,
+        children: [
+          page('/onboarding', () => import('@/features/student/OnboardingPage'), 'OnboardingPage'),
+        ],
+      },
+      {
+        element: <RequireUser />,
+        children: [
+          {
+            lazy: appLayout,
+            children: [
+              page('/app', () => import('@/features/student/DashboardPage'), 'DashboardPage'),
+              page('/app/tutor/:id?', () => import('@/features/student/TutorPage'), 'TutorPage'),
+              page('/app/snap', () => import('@/features/student/SnapPage'), 'SnapPage'),
+              page(
+                '/app/practice',
+                () => import('@/features/student/PracticePage'),
+                'PracticePage',
+              ),
+              page('/app/quizzes', () => import('@/features/student/QuizzesPage'), 'QuizzesPage'),
+              page(
+                '/app/attempt/:id',
+                () => import('@/features/student/AttemptPage'),
+                'AttemptPage',
+              ),
+              page('/app/history', () => import('@/features/student/HistoryPage'), 'HistoryPage'),
+              page(
+                '/app/progress',
+                () => import('@/features/student/ProgressPage'),
+                'ProgressPage',
+              ),
+              page('/app/subjects', subjectPages, 'SubjectsPage'),
+              page('/app/subjects/:id', subjectPages, 'SubjectPage'),
+              page('/app/classes', classPages, 'ClassesPage'),
+              page('/app/classes/:id', classPages, 'ClassPage'),
+              page('/app/assignments/:id', classPages, 'AssignmentPage'),
+              page('/app/profile', () => import('@/features/student/ProfilePage'), 'ProfilePage'),
+              page(
+                '/app/settings',
+                () => import('@/features/student/SettingsPage'),
+                'SettingsPage',
+              ),
+              {
+                element: <RequireUser role="teacher" />,
+                children: [
+                  page('/teach', teacherPages, 'TeacherHomePage'),
+                  page('/teach/classes', teacherPages, 'TeacherClassesPage'),
+                  page('/teach/classes/:id/:tab?', teacherPages, 'TeacherClassPage'),
+                  page('/teach/assignments/:id', teacherPages, 'TeacherAssignmentPage'),
+                  page('/teach/profile', teacherPages, 'TeacherProfilePage'),
+                  page(
+                    '/teach/questions',
+                    () => import('@/features/teacher/QuestionsPage'),
+                    'QuestionsPage',
+                  ),
+                  page('/teach/quizzes', quizPages, 'TeacherQuizzesPage'),
+                  page('/teach/quizzes/new', quizPages, 'QuizEditorPage'),
+                  page('/teach/quizzes/:id', quizPages, 'QuizEditorPage'),
+                  page('/teach/quizzes/:id/print', quizPages, 'QuizPrintPage'),
+                ],
+              },
+              {
+                element: <RequireUser role="admin" />,
+                children: [
+                  page('/admin', people, 'AdminHomePage'),
+                  page('/admin/users', people, 'UsersPage'),
+                  page('/admin/teachers', people, 'TeacherApplicationsPage'),
+                  page(
+                    '/admin/academic',
+                    () => import('@/features/admin/AcademicPage'),
+                    'AcademicPage',
+                  ),
+                  page('/admin/documents', documents, 'DocumentsPage'),
+                  page('/admin/documents/:id', documents, 'DocumentPage'),
+                  page(
+                    '/admin/questions',
+                    () => import('@/features/admin/QuestionBankPage'),
+                    'QuestionBankPage',
+                  ),
+                  page('/admin/ai', operations, 'AiSettingsPage'),
+                  page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
+                  page('/admin/reports', operations, 'ReportsPage'),
+                  page('/admin/logs', operations, 'LogsPage'),
+                  page('/admin/settings', operations, 'PlatformSettingsPage'),
+                ],
+              },
+            ],
+          },
+        ],
+      },
     ],
   },
 ]

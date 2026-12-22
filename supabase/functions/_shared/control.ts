@@ -69,7 +69,7 @@ export function must<R extends { data: unknown; error: DatabaseError | null }>(
  * and Hindi can need close to one token per character.
  */
 export function estimateTokens(text: string) {
-  const ascii = text.match(/[\x00-\x7f]/g)?.length ?? 0
+  const ascii = [...text].filter((letter) => letter <= '\x7f').length
   return Math.ceil(ascii / 3 + (text.length - ascii))
 }
 const IMAGE_TOKENS = 3000
@@ -185,11 +185,11 @@ export async function* generate(services: Services, job: Job, prompt: Prompt) {
 }
 
 /** Collects a structured answer and checks it. Anything malformed is an error, never shown. */
-export async function generateJson<T>(
+export async function generateJson<T, Raw>(
   services: Services,
   job: Job,
   prompt: Prompt & { schema: NonNullable<Prompt['schema']> },
-  check: (value: any) => T | null,
+  check: (value: Raw) => T | null,
 ): Promise<T> {
   let text = ''
   let incomplete = true

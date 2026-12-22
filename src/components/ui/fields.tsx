@@ -1,0 +1,119 @@
+import { type ComponentProps, type ReactNode, useId } from 'react'
+
+const box =
+  'w-full rounded-lg border border-slate/40 bg-white px-3.5 text-ink placeholder:text-slate/80 focus-visible:outline-offset-0 disabled:bg-mist disabled:text-slate'
+
+type Common = { label: string; hint?: ReactNode; className?: string }
+
+function Labelled({
+  id,
+  label,
+  hint,
+  className = '',
+  children,
+}: Common & { id: string; children: ReactNode }) {
+  return (
+    <div className={className}>
+      <label htmlFor={id} className="mb-1.5 block font-semibold text-navy">
+        {label}
+      </label>
+      {children}
+      {hint && (
+        <p id={`${id}-hint`} className="mt-1.5 text-sm text-slate">
+          {hint}
+        </p>
+      )}
+    </div>
+  )
+}
+
+export function TextField({ label, hint, className, ...input }: Common & ComponentProps<'input'>) {
+  const id = useId()
+  return (
+    <Labelled {...{ id, label, hint, className }}>
+      <input
+        id={id}
+        aria-describedby={hint ? `${id}-hint` : undefined}
+        className={`${box} h-12`}
+        {...input}
+      />
+    </Labelled>
+  )
+}
+
+export function TextArea({ label, hint, className, ...area }: Common & ComponentProps<'textarea'>) {
+  const id = useId()
+  return (
+    <Labelled {...{ id, label, hint, className }}>
+      <textarea
+        id={id}
+        aria-describedby={hint ? `${id}-hint` : undefined}
+        rows={4}
+        className={`${box} py-3`}
+        {...area}
+      />
+    </Labelled>
+  )
+}
+
+export function Select({
+  label,
+  hint,
+  className,
+  options,
+  ...select
+}: Common & ComponentProps<'select'> & { options: readonly (readonly [string, string])[] }) {
+  const id = useId()
+  return (
+    <Labelled {...{ id, label, hint, className }}>
+      <select
+        id={id}
+        aria-describedby={hint ? `${id}-hint` : undefined}
+        className={`${box} h-12`}
+        {...select}
+      >
+        {options.map(([value, text]) => (
+          <option key={value} value={value}>
+            {text}
+          </option>
+        ))}
+      </select>
+    </Labelled>
+  )
+}
+
+/** A checkbox or radio button with a large touch area. */
+export function Choice({
+  children,
+  type = 'checkbox',
+  className = '',
+  ...input
+}: ComponentProps<'input'> & { type?: 'checkbox' | 'radio' }) {
+  return (
+    <label
+      className={`flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border border-line bg-white px-4 py-3 has-checked:border-teal has-checked:bg-teal-soft has-disabled:cursor-default ${className}`}
+    >
+      <input type={type} className="mt-0.5 size-5 shrink-0 accent-teal-deep" {...input} />
+      <span className="min-w-0 flex-1">{children}</span>
+    </label>
+  )
+}
+
+/** Groups related choices under one question, for screen readers as well as visually. */
+export function ChoiceGroup({
+  legend,
+  children,
+  hint,
+}: {
+  legend: string
+  children: ReactNode
+  hint?: string
+}) {
+  return (
+    <fieldset>
+      <legend className="mb-1.5 font-semibold text-navy">{legend}</legend>
+      {hint && <p className="mb-2 text-sm text-slate">{hint}</p>}
+      {children}
+    </fieldset>
+  )
+}

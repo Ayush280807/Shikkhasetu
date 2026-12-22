@@ -1,0 +1,342 @@
+import { useMutation } from '@tanstack/react-query'
+import { type FormEvent, type ReactNode, useState } from 'react'
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
+import { PageLoading } from '@/app/PageLoading'
+import { Button } from '@/components/ui/Button'
+import { ButtonLink } from '@/components/ui/ButtonLink'
+import { ActionError, Notice } from '@/components/ui/feedback'
+import { Choice, TextField } from '@/components/ui/fields'
+import { UserError } from '@/lib/data'
+import { db, isConfigured } from '@/lib/supabase'
+import { usePageTitle } from '@/lib/usePageTitle'
+import { safeNext, useAuth } from './auth'
+
+const messages: Record<string, string> = {
+  invalid_credentials: 'That email and password do not match. Check them, or reset your password.',
+  email_not_confirmed: 'Confirm your email first. Open the link we sent when you registered.',
+  user_already_exists: 'There is already an account with this email. Log in instead.',
+  weak_password: 'Choose a stronger password with at least 8 characters.',
+  same_password: 'Choose a password that is different from your current one.',
+  over_email_send_rate_limit: 'Too many emails were requested. Wait a few minutes and try again.',
+  over_request_rate_limit: 'Too many attempts. Wait a few minutes and try again.',
+  signup_disabled: 'New registrations are paused right now.',
+  provider_disabled: 'Google sign-in is not switched on yet. Use your email instead.',
+  validation_failed: 'Check the email address and password.',
+}
+function check(error: { code?: string; message: string } | null) {
+  if (!error) return
+  const text = messages[error.code ?? '']
+  throw new UserError(text ?? 'That did not work. Check your connection and try again.', error.code)
+}
+const readForm = (event: FormEvent<HTMLFormElement>) => {
+  event.preventDefault()
+  return Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>
+}
+const quietLink = 'font-semibold text-teal-deep underline underline-offset-4'
+
+function AuthPage({
+  title,
+  intro,
+  children,
+}: {
+  title: string
+  intro?: ReactNode
+  children: ReactNode
+}) {
+  usePageTitle(title)
+  return (
+    <div className="mx-auto w-full max-w-md px-4 py-10 sm:py-16">
+      <h1 className="text-3xl font-bold">{title}</h1>
+      {intro && <div className="mt-2 text-slate">{intro}</div>}
+      <div className="mt-6 rounded-xl border border-line bg-white p-5 sm:p-7">
+        {isConfigured ? children : <NotOpenYet />}
+      </div>
+    </div>
+  )
+}
+
+function NotOpenYet() {
+  return (
+    <>
+      <Notice tone="warning">
+        Accounts are not open yet. The sign-in service still has to be connected to this website.
+      </Notice>
+      <ButtonLink to="/" variant="secondary" className="mt-5 w-full">
+        Back to the home page
+      </ButtonLink>
+    </>
+  )
+}
+
+function GoogleButton() {
+  const google = useMutation({
+    mutationFn: async () =>
+      check(
+        (
+          await db().auth.signInWithOAuth({
+            provider: 'google',
+            options: { redirectTo: `${window.location.origin}/login` },
+          })
+        ).error,
+      ),
+  })
+  return (
+    <div className="grid gap-4">
+      <ActionError error={google.error} />
+      <Button
+        variant="secondary"
+        className="w-full"
+        busy={google.isPending}
+        onClick={() => google.mutate()}
+      >
+        <svg viewBox="0 0 24 24" className="size-5" aria-hidden="true">
+          <path
+            fill="#4285F4"
+            d="M22.6 12.2c0-.8-.1-1.5-.2-2.2H12v4.3h6a5.1 5.1 0 0 1-2.2 3.3v2.8h3.6c2.1-1.9 3.2-4.8 3.2-8.2z"
+          />
+          <path
+            fill="#34A853"
+            d="M12 23c3 0 5.5-1 7.3-2.6l-3.6-2.8c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.6H2.2v2.9A11 11 0 0 0 12 23z"
+          />
+          <path fill="#FBBC05" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7H2.2a11 11 0 0 0 0 9.9l3.6-2.8z" />
+          <path
+            fill="#EA4335"
+            d="M12 5.4c1.6 0 3.1.6 4.2 1.6L19.4 3.9A11 11 0 0 0 2.2 7l3.6 2.9C6.7 7.3 9.1 5.4 12 5.4z"
+          />
+        </svg>
+        Continue with Google
+      </Button>
+      <p className="flex items-center gap-3 text-slate before:h-px before:flex-1 before:bg-line after:h-px after:flex-1 after:bg-line">
+        or use your email
+      </p>
+    </div>
+  )
+}
+
+/** People who are already signed in do not need these pages. */
+function useSignedInRedirect() {
+  const auth = useAuth()
+  const [params] = useSearchParams()
+  if (auth.status === 'loading') return <PageLoading />
+  if (auth.status === 'signedIn') return <Navigate to={safeNext(params.get('next'))} replace />
+  return null
+}
+
+export function LoginPage() {
+  const [params] = useSearchParams()
+  const login = useMutation({
+    mutationFn: async ({ email, password }: Record<string, string>) =>
+      check(
+        (await db().auth.signInWithPassword({ email: email!.trim(), password: password! })).error,
+      ),
+  })
+  const redirect = useSignedInRedirect()
+  if (redirect) return redirect
+  return (
+    <AuthPage
+      title="Log in"
+      intro={
+        <>
+          New here?{' '}
+          <Link to="/register" className={quietLink}>
+            Create an account
+          </Link>
+        </>
+      }
+    >
+      <GoogleButton />
+      <form className="mt-4 grid gap-4" onSubmit={(event) => login.mutate(readForm(event))}>
+        {params.has('error_description') && !login.error && (
+          <Notice tone="error">Sign-in was not completed. Please try again.</Notice>
+        )}
+        <TextField label="Email" name="email" type="email" autoComplete="email" required />
+        <TextField
+          label="Password"
+          name="password"
+          type="password"
+          autoComplete="current-password"
+          required
+        />
+        <ActionError error={login.error} />
+        <Button type="submit" busy={login.isPending}>
+          Log in
+        </Button>
+        <Link to="/forgot-password" className={`${quietLink} justify-self-center py-2`}>
+          Forgot your password?
+        </Link>
+      </form>
+    </AuthPage>
+  )
+}
+
+export function RegisterPage() {
+  const register = useMutation({
+    mutationFn: async ({ name, email, password }: Record<string, string>) => {
+      const { data, error } = await db().auth.signUp({
+        email: email!.trim(),
+        password: password!,
+        options: {
+          data: { full_name: name!.trim() },
+          emailRedirectTo: `${window.location.origin}/login`,
+        },
+      })
+      check(error)
+      return { needsEmail: !data.session, email: email! }
+    },
+  })
+  const redirect = useSignedInRedirect()
+  if (redirect) return redirect
+  if (register.data?.needsEmail) {
+    return (
+      <AuthPage title="Check your email">
+        <p>
+          We sent a link to <strong className="break-all">{register.data.email}</strong>. Open it to
+          confirm your address, then log in. If it does not arrive, look in your spam folder.
+        </p>
+        <ButtonLink to="/login" className="mt-5 w-full">
+          Go to log in
+        </ButtonLink>
+      </AuthPage>
+    )
+  }
+  return (
+    <AuthPage
+      title="Create your account"
+      intro={
+        <>
+          Already registered?{' '}
+          <Link to="/login" className={quietLink}>
+            Log in
+          </Link>
+        </>
+      }
+    >
+      <GoogleButton />
+      <form className="mt-4 grid gap-4" onSubmit={(event) => register.mutate(readForm(event))}>
+        <TextField
+          label="Name"
+          name="name"
+          autoComplete="name"
+          required
+          minLength={2}
+          maxLength={100}
+        />
+        <TextField label="Email" name="email" type="email" autoComplete="email" required />
+        <TextField
+          label="Password"
+          name="password"
+          type="password"
+          autoComplete="new-password"
+          required
+          minLength={8}
+          hint="At least 8 characters."
+        />
+        <Choice name="confirmed" required>
+          I am 18 or over, and I accept the{' '}
+          <Link to="/terms" className={quietLink}>
+            terms
+          </Link>{' '}
+          and{' '}
+          <Link to="/privacy" className={quietLink}>
+            privacy policy
+          </Link>
+          .
+        </Choice>
+        <ActionError error={register.error} />
+        <Button type="submit" busy={register.isPending}>
+          Create account
+        </Button>
+      </form>
+    </AuthPage>
+  )
+}
+
+export function ForgotPasswordPage() {
+  const send = useMutation({
+    mutationFn: async ({ email }: Record<string, string>) =>
+      check(
+        (
+          await db().auth.resetPasswordForEmail(email!.trim(), {
+            redirectTo: `${window.location.origin}/reset-password`,
+          })
+        ).error,
+      ),
+  })
+  return (
+    <AuthPage title="Reset your password" intro="We will email you a link to choose a new one.">
+      {send.isSuccess ? (
+        // The same message either way, so nobody can test which emails have accounts.
+        <Notice tone="success">
+          If that email has an account, a reset link is on its way. Open it on this device.
+        </Notice>
+      ) : (
+        <form className="grid gap-4" onSubmit={(event) => send.mutate(readForm(event))}>
+          <TextField label="Email" name="email" type="email" autoComplete="email" required />
+          <ActionError error={send.error} />
+          <Button type="submit" busy={send.isPending}>
+            Send reset link
+          </Button>
+        </form>
+      )}
+      <Link to="/login" className={`${quietLink} mt-4 inline-block py-2`}>
+        Back to log in
+      </Link>
+    </AuthPage>
+  )
+}
+
+/** Opened from the emailed link, which signs the person in for this one purpose. */
+export function ResetPasswordPage() {
+  const auth = useAuth()
+  const navigate = useNavigate()
+  const [mismatch, setMismatch] = useState(false)
+  const save = useMutation({
+    mutationFn: async (password: string) => check((await db().auth.updateUser({ password })).error),
+    onSuccess: () => navigate('/app', { replace: true }),
+  })
+  if (auth.status === 'loading') return <PageLoading />
+  return (
+    <AuthPage title="Choose a new password">
+      {auth.status === 'signedOut' ? (
+        <>
+          <Notice tone="warning">This link has expired or was already used.</Notice>
+          <ButtonLink to="/forgot-password" className="mt-5 w-full">
+            Send a new link
+          </ButtonLink>
+        </>
+      ) : (
+        <form
+          className="grid gap-4"
+          onSubmit={(event) => {
+            const { password, again } = readForm(event)
+            setMismatch(password !== again)
+            if (password === again) save.mutate(password!)
+          }}
+        >
+          <TextField
+            label="New password"
+            name="password"
+            type="password"
+            autoComplete="new-password"
+            required
+            minLength={8}
+            hint="At least 8 characters."
+          />
+          <TextField
+            label="New password again"
+            name="again"
+            type="password"
+            autoComplete="new-password"
+            required
+            minLength={8}
+          />
+          {mismatch && <Notice tone="error">The two passwords are different.</Notice>}
+          <ActionError error={save.error} />
+          <Button type="submit" busy={save.isPending}>
+            Save password
+          </Button>
+        </form>
+      )}
+    </AuthPage>
+  )
+}

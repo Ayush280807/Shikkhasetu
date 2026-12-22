@@ -1,7 +1,7 @@
 import { Link } from 'react-router'
 import { Container } from '@/components/ui/Container'
 import { Logo } from './Logo'
-import { navigation } from './navigation'
+import { footerLinks } from './navigation'
 
 export function Footer() {
   return (
@@ -10,13 +10,13 @@ export function Footer() {
         <div className="max-w-md">
           <Logo onDark />
           <p className="mt-4 text-white/85">
-            An independent student project in development. It is not affiliated with or endorsed by
-            MAKAUT or any other university.
+            An independent student project. It is not affiliated with or endorsed by MAKAUT or any
+            other university.
           </p>
         </div>
         <nav aria-label="Footer">
           <ul className="grid grid-cols-2 gap-x-10 gap-y-1">
-            {navigation.map((item) => (
+            {footerLinks.map((item) => (
               <li key={item.to}>
                 <Link
                   to={item.to}

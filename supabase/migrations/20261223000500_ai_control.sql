@@ -31,6 +31,7 @@ create table public.ai_limits (
 );
 insert into public.ai_limits default values;
 
+-- Days and months in limits, budgets and reports follow Indian time.
 create table public.ai_requests (
   id bigint generated always as identity primary key,
   user_id uuid references public.profiles (id) on delete set null,
@@ -100,7 +101,10 @@ declare
   chosen text := p_slot;
 begin
   perform pg_advisory_xact_lock(724001);
-  if not exists (select 1 from public.profiles where id = p_user and status = 'active' and onboarded_at is not null) then
+  -- Administrators need no study profile, for example to process documents.
+  if not exists (select 1 from public.profiles p where p.id = p_user and p.status = 'active'
+      and (p.onboarded_at is not null
+        or exists (select 1 from public.user_roles r where r.user_id = p.id and r.role = 'admin'))) then
     return jsonb_build_object('error', 'account');
   end if;
   select * into l from public.ai_limits;
@@ -110,17 +114,17 @@ begin
   end if;
 
   select count(*) filter (where created_at > now() - interval '1 minute') as minute,
-         count(*) filter (where created_at >= date_trunc('day', now())) as day,
-         count(*) filter (where created_at >= date_trunc('day', now()) and slot = 'advanced') as advanced,
+         count(*) filter (where created_at >= date_trunc('day', now(), 'Asia/Kolkata')) as day,
+         count(*) filter (where created_at >= date_trunc('day', now(), 'Asia/Kolkata') and slot = 'advanced') as advanced,
          count(*) as month
     into used from public.ai_requests
-    where user_id = p_user and is_counted and status <> 'failed' and created_at >= date_trunc('month', now()) - interval '1 minute';
+    where user_id = p_user and is_counted and status <> 'failed' and created_at >= date_trunc('month', now(), 'Asia/Kolkata') - interval '1 minute';
   if p_purpose not in ('search', 'summary', 'ingest') then
     if used.minute >= l.per_minute then return jsonb_build_object('error', 'minute'); end if;
     if used.day >= l.per_day then return jsonb_build_object('error', 'day'); end if;
     if used.month >= l.per_month then return jsonb_build_object('error', 'month'); end if;
   end if;
-  select coalesce(sum(cost_usd), 0) into spent from public.ai_requests where created_at >= date_trunc('month', now());
+  select coalesce(sum(cost_usd), 0) into spent from public.ai_requests where created_at >= date_trunc('month', now(), 'Asia/Kolkata');
   if spent + p_estimate > l.monthly_budget_usd then return jsonb_build_object('error', 'budget'); end if;
 
   if chosen = 'advanced' and used.advanced >= l.advanced_per_day then chosen := 'default'; end if;
@@ -150,7 +154,7 @@ create function public.my_ai_usage() returns jsonb
 language sql stable security definer set search_path = '' as $$
   select jsonb_build_object('per_day', l.per_day, 'used_today', (
     select count(*) from public.ai_requests where user_id = (select auth.uid()) and is_counted
-      and status <> 'failed' and created_at >= date_trunc('day', now())))
+      and status <> 'failed' and created_at >= date_trunc('day', now(), 'Asia/Kolkata')))
   from public.ai_limits l;
 $$;
 
@@ -168,19 +172,19 @@ begin
     'unverified_syllabi', (select count(*) from public.syllabus_versions where verification = 'unverified'),
     'open_reports', (select count(*) from public.content_reports where status = 'open'),
     'bank_questions', (select count(*) from public.questions where in_bank),
-    'spent_usd', (select coalesce(sum(cost_usd), 0) from public.ai_requests where created_at >= date_trunc('month', now())),
+    'spent_usd', (select coalesce(sum(cost_usd), 0) from public.ai_requests where created_at >= date_trunc('month', now(), 'Asia/Kolkata')),
     'budget_usd', (select monthly_budget_usd from public.ai_limits));
 end;
 $$;
 
 create function public.admin_ai_report(p_days int default 30) returns jsonb
 language plpgsql stable security definer set search_path = '' as $$
-declare since timestamptz := date_trunc('day', now()) - make_interval(days => least(greatest(p_days, 1), 90) - 1);
+declare since timestamptz := date_trunc('day', now(), 'Asia/Kolkata') - make_interval(days => least(greatest(p_days, 1), 90) - 1);
 begin
   perform private.require_role('admin');
   return jsonb_build_object(
     'by_day', (select coalesce(jsonb_agg(x order by x.day), '[]') from (
-      select d::date as day, count(r.id) as requests, coalesce(sum(r.cost_usd), 0) as cost,
+      select (d at time zone 'Asia/Kolkata')::date as day, count(r.id) as requests, coalesce(sum(r.cost_usd), 0) as cost,
         count(r.id) filter (where r.status = 'failed') as failed
       from generate_series(since, now(), interval '1 day') d
       left join public.ai_requests r on r.created_at >= d and r.created_at < d + interval '1 day' group by d) x),

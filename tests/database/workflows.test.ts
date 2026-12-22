@@ -33,6 +33,18 @@ describe('onboarding', () => {
       [year, semester, adult],
     )
 
+  it('gives teachers a short setup that needs consent and grants no access by itself', async () => {
+    const user = await d.createUser('Newteacher')
+    const start = (adult: boolean) =>
+      d.as(user, `select start_as_teacher('New Teacher', $1, 'College', 'Algorithms', '')`, [adult])
+    await expect(start(false)).rejects.toThrow(/18 or over/)
+    await start(true)
+    expect(await d.as(user, 'select status from teacher_profiles')).toEqual([{ status: 'pending' }])
+    expect(await d.as(user, 'select role from user_roles')).toEqual([{ role: 'student' }])
+    expect(await d.as(user, 'select onboarded_at is not null as ready from profiles')).toEqual([
+      { ready: true },
+    ])
+  })
   it('requires students to be 18 or over', async () => {
     const user = await d.createUser('Young')
     await expect(save(user, 2025, false)).rejects.toThrow(/18 or over/)
@@ -290,6 +302,14 @@ describe('AI limits', () => {
     expect((await begin('h', 'advanced')).model?.slot).toBe('default')
   })
 
+  it('counts days in Indian time', async () => {
+    const { r } = await one(
+      d.as<{ r: { by_day: { day: string }[] } }>(admin, 'select admin_ai_report(7) as r'),
+    )
+    const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+    expect(r.by_day).toHaveLength(7)
+    expect(r.by_day.at(-1)!.day).toBe(today)
+  })
   it('records the real cost once', async () => {
     const { id } = await begin('i', 'default', 1)
     await d.asService(`select finish_ai_request($1, 'ok', null, 100, 0, 50, 0.002, 900)`, [id])
@@ -363,5 +383,118 @@ describe('knowledge base', () => {
     expect(await d.as(student, 'select verification from syllabus_versions')).toEqual([
       { verification: 'verified' },
     ])
+  })
+
+  it.each([
+    `update topics set name = name || ' (edited)' where id = (select id from topics limit 1)`,
+    `update units set content = 'New text' where id = (select id from units limit 1)`,
+    `update subjects set code = 'NEW-1' where code = 'PCC-CS404'`,
+    `insert into topics (unit_id, name) select id, 'Added topic' from units limit 1`,
+    `update syllabus_versions set to_year = 2024`,
+  ])('removes the verified mark after a change: %s', async (change) => {
+    await d.as(admin, 'select verify_syllabus(id, true) from syllabus_versions')
+    await d.as(admin, change)
+    expect(await d.as(admin, 'select verification, verified_by from syllabus_versions')).toEqual([
+      { verification: 'unverified', verified_by: null },
+    ])
+  })
+})
+
+describe('the question bank', () => {
+  const item = (prompt: string, extra = {}) => ({
+    topic_id: null,
+    kind: 'mcq',
+    difficulty: 2,
+    prompt,
+    options: ['Yes', 'No'],
+    correct_option: 0,
+    hint: '',
+    model_answer: '',
+    explanation: 'Because',
+    points: 1,
+    ...extra,
+  })
+  const load = (user: string, items: object[], source = 'Open set, CC BY 4.0') =>
+    d.as<{ added: number }>(user, 'select import_questions($1, $2, $3) as added', [
+      subjects['PCC-CS401'],
+      source,
+      JSON.stringify(items),
+    ])
+
+  it('imports a dataset as drafts, without repeats, for admins only', async () => {
+    const items = [item('Is a set unordered?'), item('Is a tree a graph?')]
+    await expect(load(teacher, items)).rejects.toThrow(/permission/i)
+    await expect(load(admin, items, '')).rejects.toThrow(/licence/)
+    expect(await load(admin, items)).toEqual([{ added: 2 }])
+    expect(await load(admin, [...items, item('is a tree a graph?')])).toEqual([{ added: 0 }])
+    expect(
+      await d.as(admin, `select in_bank, source from questions where origin = 'dataset' limit 1`),
+    ).toEqual([{ in_bank: false, source: 'Open set, CC BY 4.0' }])
+    expect(await d.as(student, `select id from questions where origin = 'dataset'`)).toEqual([])
+  })
+
+  it('refuses a whole import when a question is broken', async () => {
+    await expect(
+      load(admin, [item('A correct question?'), item('A broken one?', { correct_option: 7 })]),
+    ).rejects.toThrow()
+    expect(
+      await d.as(admin, `select id from questions where prompt = 'A correct question?'`),
+    ).toEqual([])
+  })
+
+  it('hides a student’s own AI questions from administrators and teachers', async () => {
+    await d.setup(
+      `insert into questions (owner_id, subject_id, kind, difficulty, prompt, points, origin)
+       values ($1, $2, 'short', 1, 'A private question', 1, 'ai')`,
+      [student, subjects['PCC-CS301']],
+    )
+    for (const person of [admin, teacher]) {
+      expect(
+        await d.as(person, `select id from questions where prompt = 'A private question'`),
+      ).toEqual([])
+    }
+  })
+
+  it('keeps questions that a quiz still uses', async () => {
+    await expect(
+      d.as(teacher, `delete from questions where prompt = 'Pick the second'`),
+    ).rejects.toThrow(/foreign key/)
+  })
+})
+
+describe('deleting', () => {
+  it('removes a teacher with used quizzes, and leaves nothing behind', async () => {
+    await d.setup('delete from auth.users where id = $1', [teacher])
+    for (const table of ['classes', 'assignments', 'assignment_submissions', 'quizzes']) {
+      expect(
+        await d.setup(
+          `select 1 from ${table} where to_jsonb(${table}) ->> 'owner_id' = $1 or to_jsonb(${table}) ->> 'teacher_id' = $1`,
+          [teacher],
+        ),
+      ).toEqual([])
+    }
+    expect(await d.setup('select id from classes')).toEqual([])
+  })
+
+  it('removes a student and everything they made', async () => {
+    await d.setup('delete from auth.users where id = $1', [student])
+    for (const table of ['learning_sessions', 'quiz_attempts', 'topic_progress']) {
+      expect(await d.setup(`select 1 from ${table} where user_id = $1`, [student])).toEqual([])
+    }
+  })
+
+  it('lets an admin remove a programme only when nobody is enrolled in it', async () => {
+    await expect(d.as(admin, 'delete from programmes')).rejects.toThrow(/enrolments/)
+    await d.setup('delete from student_enrolments')
+    await d.as(admin, 'delete from programmes')
+    for (const table of [
+      'syllabus_versions',
+      'subjects',
+      'topics',
+      'questions',
+      'academic_resources',
+    ]) {
+      expect(await d.setup(`select 1 from ${table}`)).toEqual([])
+    }
   })
 })

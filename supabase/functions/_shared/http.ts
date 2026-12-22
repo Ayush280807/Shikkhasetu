@@ -10,7 +10,7 @@ export type Context = Services & {
 export type Handler = (request: Request, context: Context) => Promise<Response>
 type Action = (input: {
   user: string
-  body: any
+  body: Record<string, unknown>
   request: Request
   context: Context
 }) => Promise<unknown>
@@ -88,7 +88,12 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
       }
       if (typeof body !== 'object' || body === null) throw invalid('The request could not be read.')
 
-      const result = await action({ user: data.user.id, body, request, context })
+      const result = await action({
+        user: data.user.id,
+        body: body as Record<string, unknown>,
+        request,
+        context,
+      })
       if (result instanceof Response) {
         for (const [name, value] of Object.entries(headers)) result.headers.set(name, value)
         return result

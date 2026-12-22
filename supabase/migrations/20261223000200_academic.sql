@@ -243,6 +243,46 @@ end $$;
 create trigger audit after delete on public.academic_resources
   for each row execute function private.audit_change();
 
+-- "Verified" describes the text that was checked. Any later change removes the mark, so
+-- edited text is never shown as verified until someone checks it again.
+create function private.syllabus_changed() returns trigger
+language plpgsql security definer set search_path = '' as $$
+declare
+  row_data jsonb := to_jsonb(case when tg_op = 'DELETE' then old else new end);
+  version uuid;
+begin
+  version := case tg_table_name
+    when 'subjects' then (row_data ->> 'syllabus_version_id')::uuid
+    when 'units' then (select syllabus_version_id from public.subjects where id = (row_data ->> 'subject_id')::uuid)
+    else (select s.syllabus_version_id from public.units u join public.subjects s on s.id = u.subject_id
+          where u.id = (row_data ->> 'unit_id')::uuid)
+  end;
+  update public.syllabus_versions set verification = 'unverified', verified_by = null, verified_at = null
+    where id = version and verification = 'verified';
+  return null;
+end;
+$$;
+create trigger unverify after insert or update or delete on public.subjects
+  for each row execute function private.syllabus_changed();
+create trigger unverify after insert or update or delete on public.units
+  for each row execute function private.syllabus_changed();
+create trigger unverify after insert or update or delete on public.topics
+  for each row execute function private.syllabus_changed();
+
+create function private.version_changed() returns trigger
+language plpgsql set search_path = '' as $$
+begin
+  if (new.label, new.from_year, new.to_year, new.source_url) is distinct from (old.label, old.from_year, old.to_year, old.source_url) then
+    new.verification = 'unverified';
+    new.verified_by = null;
+    new.verified_at = null;
+  end if;
+  return new;
+end;
+$$;
+create trigger unverify before update on public.syllabus_versions
+  for each row execute function private.version_changed();
+
 -- Actions --------------------------------------------------------------------
 
 -- Used by onboarding and by profile settings. The syllabus version is chosen from the
