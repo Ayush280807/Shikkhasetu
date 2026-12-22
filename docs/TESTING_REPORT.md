@@ -11,6 +11,8 @@ Run on 22 December 2026, on the development PC (Windows 11, Node 22.19). These a
 | Real-browser test        | `npm run test:browser` | Passed                |
 | Known vulnerabilities    | `npm audit`            | 0 found               |
 
+The same real-browser test also passed against the live site, https://shikkhasetu-learn.vercel.app, on 23 December 2026. All checks also passed on GitHub Actions.
+
 ## What the tests cover
 
 - **Binary search:** finds every number in the list, handles missing numbers and handles an empty list.
@@ -31,6 +33,4 @@ Run on 22 December 2026, on the development PC (Windows 11, Node 22.19). These a
 - Firefox, Safari and physical phones.
 - Screen readers. Automated tools find only some accessibility problems.
 - Bengali and Hindi wording, which needs review by fluent readers.
-- Anything beyond the first run of the GitHub Actions workflow, which passed on 22 December 2026.
-- Anything on Vercel, because nothing is deployed.
 - Load testing, which is planned for Phase 11.

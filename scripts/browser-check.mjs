@@ -1,5 +1,6 @@
 // Tests the production build in a real browser (installed Chrome or Edge).
 // Usage: npm run build, then npm run test:browser [-- folder-for-screenshots]
+// Set SITE_URL to test a deployed site instead of the local build.
 import { readFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
 import { extname, join, resolve, sep } from 'node:path'
@@ -36,7 +37,7 @@ const server = createServer(async (request, response) => {
   }
 })
 await new Promise((done) => server.listen(0, '127.0.0.1', done))
-const base = `http://127.0.0.1:${server.address().port}`
+const base = process.env.SITE_URL?.replace(/\/$/, '') ?? `http://127.0.0.1:${server.address().port}`
 
 const launch = (channel) => chromium.launch({ channel })
 const browser = await launch('chrome').catch(() => launch('msedge'))

@@ -4,6 +4,8 @@
 
 A learning platform for B.Tech students and teachers, with step-by-step help in Bengali, Hindi and English.
 
+**Live site:** https://shikkhasetu-learn.vercel.app
+
 **Status: Phase 1 of 12.** The landing page, sample lesson and roadmap work. There is no sign-in, database or AI tutor yet. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
 
 ## Run it
@@ -27,6 +29,6 @@ Open the address it prints, usually http://localhost:5173.
 | [Frontend guide](docs/FRONTEND_GUIDE.md)         | Files, routing and design system       |
 | [Developer handbook](docs/DEVELOPER_HANDBOOK.md) | Every command, and how to make changes |
 | [Testing report](docs/TESTING_REPORT.md)         | What was tested, with real results     |
-| [Deployment guide](docs/DEPLOYMENT_GUIDE.md)     | How to go live safely                  |
+| [Deployment guide](docs/DEPLOYMENT_GUIDE.md)     | How the live site is updated           |
 
 This is an independent student project. It is not affiliated with MAKAUT.

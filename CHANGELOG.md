@@ -9,4 +9,4 @@ Phase 1: foundation.
 - Responsive landing page with a working binary search lesson in three languages (pre-written, no AI).
 - Roadmap page, "page not found" page and error recovery page.
 - Unit, component and real-browser tests, including accessibility checks.
-- Vercel configuration with security headers. Not deployed.
+- Vercel configuration with security headers. First deployed on 2026-12-23.

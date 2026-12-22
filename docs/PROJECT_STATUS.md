@@ -1,7 +1,7 @@
 # Project status
 
-**Updated:** 22 December 2026
-**Now:** Phase 1 is built and tested, and waiting for review. Phase 2 must not start without approval.
+**Updated:** 23 December 2026
+**Now:** Phase 1 is built, tested and live at https://shikkhasetu-learn.vercel.app, and waiting for review. Phase 2 must not start without approval.
 
 ## Works today
 
@@ -11,7 +11,7 @@
 
 ## Doesn't exist yet
 
-Sign-in, database, dashboards, AI tutor, document search, learning memory, uploads, quizzes, teacher tools and admin panel. Nothing is deployed.
+Sign-in, database, dashboards, AI tutor, document search, learning memory, uploads, quizzes, teacher tools and admin panel.
 
 ## Phases
 
@@ -42,7 +42,7 @@ Bold items were moved earlier, as approved on 22 December 2026.
    Needed before Phase 5: the student's college, exact branch name and the syllabus their college gave them.
 
 2. **Bengali and Hindi sample text** needs review by fluent readers.
-3. **Vercel project name.** The two obvious addresses are taken. See the deployment guide.
+3. **Automatic deployment is not connected.** Pushing to GitHub does not update the live site yet. See the deployment guide.
 4. **Node.js** 22.22.2 or newer would allow React Router 8 and the latest jsdom. Not urgent.
 
 ## Documents to be written with their phase
