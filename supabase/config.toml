@@ -1,0 +1,26 @@
+# Supabase project settings used by the command line tool.
+project_id = "shikkhasetu"
+
+[db]
+major_version = 17
+
+[db.seed]
+enabled = false
+
+# The functions check the signed-in user themselves (see functions/_shared/http.ts). The
+# gateway check is off because it does not understand Supabase's newer API keys.
+[functions.tutor]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.assist]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.ingest]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.account]
+verify_jwt = false
+import_map = "./functions/deno.json"

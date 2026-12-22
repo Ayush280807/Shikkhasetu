@@ -25,6 +25,7 @@ create table public.profiles (
   full_name text not null default '' check (char_length(full_name) <= 100),
   status public.account_status not null default 'active',
   adult_confirmed_at timestamptz,
+  terms_accepted_at timestamptz,
   onboarded_at timestamptz,
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
@@ -53,7 +54,8 @@ create index teacher_profiles_status_idx on public.teacher_profiles (status, cre
 
 create table public.learning_preferences (
   user_id uuid primary key references public.profiles (id) on delete cascade,
-  language public.app_language not null default 'en',
+  -- Null means "answer in the language I write in".
+  language public.app_language,
   level text not null default 'standard' check (level in ('simple', 'standard', 'advanced')),
   memory_consented_at timestamptz,
   updated_at timestamptz not null default now()

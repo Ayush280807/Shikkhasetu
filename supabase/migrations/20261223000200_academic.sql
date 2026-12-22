@@ -247,10 +247,11 @@ create trigger audit after delete on public.academic_resources
 
 -- Used by onboarding and by profile settings. The syllabus version is chosen from the
 -- admission year here, so a student never has to know which version applies.
+-- p_confirmed: the person ticked "I am 18 or over and accept the terms". Needed only once.
 create function public.save_academic_profile(
   p_full_name text, p_programme uuid, p_institution text, p_admission_year int,
   p_semester int, p_subjects uuid[], p_language public.app_language, p_level text,
-  p_is_adult boolean, p_memory boolean)
+  p_confirmed boolean, p_memory boolean)
 returns void language plpgsql security definer set search_path = '' as $$
 declare
   me uuid := (select auth.uid());
@@ -259,7 +260,7 @@ begin
   if not private.is_active() then
     raise exception 'Your account is not active.' using errcode = '42501';
   end if;
-  if not p_is_adult and not exists (select 1 from public.profiles where id = me and adult_confirmed_at is not null) then
+  if not p_confirmed and not exists (select 1 from public.profiles where id = me and adult_confirmed_at is not null) then
     raise exception 'ShikkhaSetu is currently for students aged 18 or over.' using errcode = '22023';
   end if;
   if char_length(trim(p_full_name)) < 2 then
@@ -281,6 +282,7 @@ begin
   update public.profiles
     set full_name = trim(p_full_name),
         adult_confirmed_at = coalesce(adult_confirmed_at, now()),
+        terms_accepted_at = coalesce(terms_accepted_at, now()),
         onboarded_at = coalesce(onboarded_at, now())
     where id = me;
   insert into public.student_enrolments (user_id, syllabus_version_id, institution_name, semester, admission_year)

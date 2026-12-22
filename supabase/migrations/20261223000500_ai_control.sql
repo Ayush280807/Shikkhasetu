@@ -36,6 +36,8 @@ create table public.ai_requests (
   user_id uuid references public.profiles (id) on delete set null,
   request_key text not null,
   purpose text not null,
+  -- Work the platform does for itself does not use up a student's daily requests.
+  is_counted boolean not null generated always as (purpose not in ('search', 'summary', 'ingest')) stored,
   slot text not null,
   provider text not null,
   model text not null,
@@ -112,8 +114,8 @@ begin
          count(*) filter (where created_at >= date_trunc('day', now()) and slot = 'advanced') as advanced,
          count(*) as month
     into used from public.ai_requests
-    where user_id = p_user and slot <> 'embedding' and status <> 'failed' and created_at >= date_trunc('month', now()) - interval '1 minute';
-  if p_slot <> 'embedding' then
+    where user_id = p_user and is_counted and status <> 'failed' and created_at >= date_trunc('month', now()) - interval '1 minute';
+  if p_purpose not in ('search', 'summary', 'ingest') then
     if used.minute >= l.per_minute then return jsonb_build_object('error', 'minute'); end if;
     if used.day >= l.per_day then return jsonb_build_object('error', 'day'); end if;
     if used.month >= l.per_month then return jsonb_build_object('error', 'month'); end if;
@@ -137,7 +139,9 @@ $$;
 create function public.finish_ai_request(p_id bigint, p_status text, p_error text, p_input int, p_cached int,
   p_output int, p_cost numeric, p_latency int)
 returns void language sql security definer set search_path = '' as $$
-  update public.ai_requests set status = p_status, error_code = p_error, input_tokens = p_input,
+  update public.ai_requests set status = p_status, error_code = p_error,
+    -- A failed request gives its key back, so the same action can be tried again.
+    request_key = case when p_status = 'failed' then request_key || ':failed:' || id else request_key end, input_tokens = p_input,
     cached_tokens = p_cached, output_tokens = p_output, cost_usd = p_cost, latency_ms = p_latency
   where id = p_id and status = 'started';
 $$;
@@ -145,7 +149,7 @@ $$;
 create function public.my_ai_usage() returns jsonb
 language sql stable security definer set search_path = '' as $$
   select jsonb_build_object('per_day', l.per_day, 'used_today', (
-    select count(*) from public.ai_requests where user_id = (select auth.uid()) and slot <> 'embedding'
+    select count(*) from public.ai_requests where user_id = (select auth.uid()) and is_counted
       and status <> 'failed' and created_at >= date_trunc('day', now())))
   from public.ai_limits l;
 $$;

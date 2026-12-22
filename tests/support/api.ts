@@ -1,0 +1,385 @@
+/**
+ * TEST ONLY. A small stand-in for Supabase's web API on top of the test database, so tests
+ * can run the real supabase-js client, the real SQL rules and the real backend functions
+ * without an account. It understands only the requests this project makes.
+ */
+import { randomUUID } from 'node:crypto'
+import type { SupabaseClient } from '@supabase/supabase-js'
+import { createClient } from '@supabase/supabase-js'
+import { handler as account } from '../../supabase/functions/account/handler.ts'
+import { handler as assist } from '../../supabase/functions/assist/handler.ts'
+import { handler as ingest } from '../../supabase/functions/ingest/handler.ts'
+import { handler as tutor } from '../../supabase/functions/tutor/handler.ts'
+import type { Context, Handler } from '../../supabase/functions/_shared/http.ts'
+import type { Provider } from '../../supabase/functions/_shared/provider.ts'
+import type { Database } from './database.ts'
+
+export const SECRET = 'test-backend-key'
+export const PUBLIC = 'test-public-key'
+const functions: Record<string, Handler> = { account, assist, ingest, tutor }
+const name = (value: string) => {
+  if (!/^[a-z_][a-z0-9_]*$/i.test(value)) throw new Error(`Unsupported name: ${value}`)
+  return `"${value}"`
+}
+const reply = (status: number, body?: unknown, headers: Record<string, string> = {}) =>
+  new Response(body === undefined || status === 204 ? null : JSON.stringify(body), {
+    status,
+    headers: { 'Content-Type': 'application/json', ...headers },
+  })
+
+export function createApi(d: Database, provider: Provider | null, url = 'http://test.local') {
+  const sessions = new Map<string, string>()
+  const files = new Map<string, { bytes: ArrayBuffer; type: string }>()
+  const background: Promise<unknown>[] = []
+
+  const run = (user: string | null | 'service', sql: string, params: unknown[] = []) =>
+    user === 'service' ? d.asService(sql, params) : d.as(user, sql, params)
+
+  /** Turns ?status=eq.open&order=created_at.desc into SQL. */
+  function conditions(query: URLSearchParams, params: unknown[]) {
+    const where: string[] = []
+    const compare: Record<string, string> = {
+      eq: '=',
+      neq: '<>',
+      gt: '>',
+      gte: '>=',
+      lt: '<',
+      lte: '<=',
+      ilike: 'ilike',
+    }
+    for (const [key, raw] of query) {
+      if (['select', 'order', 'limit', 'offset', 'columns', 'on_conflict'].includes(key)) continue
+      const negated = raw.startsWith('not.')
+      const [operator, ...rest] = (negated ? raw.slice(4) : raw).split('.')
+      const value = rest.join('.')
+      let sql: string
+      if (operator === 'is') sql = `${name(key)} is ${value === 'null' ? 'null' : value === 'true'}`
+      else if (operator === 'in') {
+        const values = value
+          .slice(1, -1)
+          .split(',')
+          .map((v) => v.replace(/^"|"$/g, ''))
+        params.push(values)
+        sql = `${name(key)}::text = any ($${params.length})`
+      } else if (operator && compare[operator]) {
+        params.push(operator === 'ilike' ? value.replaceAll('*', '%') : value)
+        sql = `${name(key)} ${compare[operator]} $${params.length}`
+      } else throw new Error(`Unsupported filter: ${key}=${raw}`)
+      where.push(negated ? `not (${sql})` : sql)
+    }
+    return where.length ? ` where ${where.join(' and ')}` : ''
+  }
+  const columns = (query: URLSearchParams) =>
+    (query.get('select') ?? '*')
+      .split(',')
+      .map((c) => (c.trim() === '*' ? '*' : name(c.trim())))
+      .join(', ')
+
+  async function rest(request: Request, path: string, query: URLSearchParams, user: string | null) {
+    const prefer = request.headers.get('prefer') ?? ''
+    const params: unknown[] = []
+
+    if (path.startsWith('rpc/')) {
+      const call = path.slice(4)
+      const args = (await request.json()) as Record<string, unknown>
+      const [info] = await d.setup<{ types: Record<string, string>; many: boolean }>(
+        `select proretset as many, (select coalesce(json_object_agg(n, format_type(t, null)), '{}')
+           from unnest(proargnames[1:pronargs], proargtypes::oid[]) as x(n, t)) as types
+         from pg_proc where proname = $1 and pronamespace = 'public'::regnamespace`,
+        [call],
+      )
+      if (!info) return reply(404, { code: 'PGRST202', message: `No function ${call}` })
+      const names = Object.keys(args)
+      const list = names.map((n) => `${name(n)} => x.${name(n)}`).join(', ')
+      const shape = names.map((n) => `${name(n)} ${info.types[n]}`).join(', ')
+      const from = names.length ? `json_to_record($1::json) as x(${shape})` : ''
+      if (names.length) params.push(JSON.stringify(args))
+      const sql = info.many
+        ? `select coalesce(json_agg(r), '[]') as result from ${from ? `${from}, lateral ` : ''}${name(call)}(${list}) r`
+        : `select to_json(${name(call)}(${list})) as result${from ? ` from ${from}` : ''}`
+      const [row] = await run(user, sql, params)
+      return reply(200, row!.result ?? null)
+    }
+
+    const table = name(path)
+    if (request.method === 'GET' || request.method === 'HEAD') {
+      const where = conditions(query, params)
+      const order = (query.get('order') ?? '')
+        .split(',')
+        .filter(Boolean)
+        .map((item) => {
+          const [column, ...options] = item.split('.')
+          return `${name(column!)} ${options.includes('desc') ? 'desc' : 'asc'}${options.includes('nullslast') ? ' nulls last' : ''}`
+        })
+      const page = `${order.length ? ` order by ${order.join(', ')}` : ''} limit ${Number(query.get('limit') ?? 1000)} offset ${Number(query.get('offset') ?? 0)}`
+      const [row] = await run(
+        user,
+        `select (select coalesce(json_agg(t), '[]') from (select ${columns(query)} from ${table}${where}${page}) t) as rows${
+          prefer.includes('count=exact')
+            ? `, (select count(*)::int from ${table}${where}) as total`
+            : ''
+        }`,
+        params,
+      )
+      const rows = row!.rows as unknown[]
+      if (request.headers.get('accept')?.includes('pgrst.object')) {
+        return rows.length === 1
+          ? reply(200, rows[0])
+          : reply(406, {
+              code: 'PGRST116',
+              message: 'Expected one row',
+              details: `The result contains ${rows.length} rows`,
+            })
+      }
+      return reply(200, request.method === 'HEAD' ? undefined : rows, {
+        'Content-Range': `0-${rows.length}/${row!.total ?? '*'}`,
+      })
+    }
+
+    let sql: string
+    if (request.method === 'DELETE') sql = `delete from ${table}${conditions(query, params)}`
+    else {
+      const body = await request.json()
+      const fields = Object.keys(Array.isArray(body) ? body[0] : body).map(name)
+      params.push(JSON.stringify(Array.isArray(body) ? body : [body]))
+      const source = `json_populate_recordset(null::${table}, $1::json)`
+      if (request.method === 'PATCH') {
+        sql = `update ${table} set ${fields.map((f) => `${f} = (select ${f} from ${source})`).join(', ')}${conditions(query, params)}`
+      } else {
+        sql = `insert into ${table} (${fields.join(', ')}) select ${fields.join(', ')} from ${source}`
+        if (prefer.includes('merge-duplicates')) {
+          const [key] = await d.setup<{ cols: string }>(
+            `select string_agg(quote_ident(a.attname), ', ') as cols from pg_index i
+             join pg_attribute a on a.attrelid = i.indrelid and a.attnum = any (i.indkey)
+             where i.indrelid = $1::regclass and i.indisprimary`,
+            [`public.${table}`],
+          )
+          sql += ` on conflict (${key!.cols}) do update set ${fields.map((f) => `${f} = excluded.${f}`).join(', ')}`
+        }
+      }
+    }
+    if (!prefer.includes('return=representation')) {
+      await run(user, sql, params)
+      return reply(request.method === 'POST' ? 201 : 204)
+    }
+    const [row] = await run(
+      user,
+      `with changed as (${sql} returning ${columns(query)}) select coalesce(json_agg(changed), '[]') as rows from changed`,
+      params,
+    )
+    const rows = row!.rows as unknown[]
+    if (!request.headers.get('accept')?.includes('pgrst.object')) return reply(200, rows)
+    return rows.length === 1
+      ? reply(200, rows[0])
+      : reply(406, { code: 'PGRST116', message: 'Expected one row' })
+  }
+
+  async function auth(request: Request, path: string, query: URLSearchParams, user: string | null) {
+    const describe = async (id: string) => {
+      const [row] = await d.setup<Record<string, unknown>>(
+        'select id, email, raw_user_meta_data, created_at from auth.users where id = $1',
+        [id],
+      )
+      return (
+        row && {
+          ...row,
+          aud: 'authenticated',
+          role: 'authenticated',
+          app_metadata: { provider: 'email' },
+          user_metadata: row.raw_user_meta_data,
+          identities: [{}],
+        }
+      )
+    }
+    const session = async (id: string) => {
+      const encode = (value: object) => Buffer.from(JSON.stringify(value)).toString('base64url')
+      const expires = Math.floor(Date.now() / 1000) + 3600
+      const token = `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ sub: id, exp: expires, jti: randomUUID() })}.test`
+      const refresh = randomUUID()
+      sessions.set(token, id)
+      sessions.set(refresh, id)
+      return {
+        access_token: token,
+        refresh_token: refresh,
+        token_type: 'bearer',
+        expires_in: 3600,
+        expires_at: expires,
+        user: await describe(id),
+      }
+    }
+    const body =
+      request.method === 'GET' || request.method === 'DELETE'
+        ? {}
+        : await request.json().catch(() => ({}))
+    if (path === 'signup') {
+      const [taken] = await d.setup('select 1 from auth.users where email = $1', [body.email])
+      if (taken)
+        return reply(422, {
+          code: 422,
+          error_code: 'user_already_exists',
+          msg: 'User already registered',
+        })
+      const [row] = await d.setup<{ id: string }>(
+        'insert into auth.users (email, password, raw_user_meta_data) values ($1, $2, $3) returning id',
+        [body.email, body.password, body.data ?? {}],
+      )
+      return reply(200, await session(row!.id))
+    }
+    if (path === 'token' && query.get('grant_type') === 'password') {
+      const [row] = await d.setup<{ id: string }>(
+        'select id from auth.users where email = $1 and password = $2',
+        [body.email, body.password],
+      )
+      return row
+        ? reply(200, await session(row.id))
+        : reply(400, {
+            code: 400,
+            error_code: 'invalid_credentials',
+            msg: 'Invalid login credentials',
+          })
+    }
+    if (path === 'token') {
+      const id = sessions.get(body.refresh_token)
+      return id
+        ? reply(200, await session(id))
+        : reply(400, {
+            code: 400,
+            error_code: 'refresh_token_not_found',
+            msg: 'Invalid Refresh Token',
+          })
+    }
+    if (path === 'recover') return reply(200, {})
+    if (path === 'logout') {
+      sessions.delete(request.headers.get('authorization')?.slice(7) ?? '')
+      return reply(204)
+    }
+    if (path === 'user' && user && user !== 'service') {
+      if (request.method === 'PUT' && body.password)
+        await d.setup('update auth.users set password = $1 where id = $2', [body.password, user])
+      return reply(200, await describe(user))
+    }
+    if (path.startsWith('admin/users/') && user === 'service') {
+      await d.setup('delete from auth.users where id = $1', [path.slice('admin/users/'.length)])
+      return reply(200, {})
+    }
+    return reply(401, { code: 401, error_code: 'no_authorization', msg: 'Not signed in' })
+  }
+
+  async function storage(request: Request, path: string, user: string | null) {
+    const [action, ...rest] = path.replace(/^object\//, '').split('/')
+    if (action === 'list') {
+      const { prefix } = await request.json()
+      const rows = await run(
+        user,
+        `select name from storage.objects where bucket_id = $1 and name like $2 || '/%'`,
+        [rest[0], prefix],
+      )
+      return reply(
+        200,
+        rows.map((r) => ({ name: String(r.name).split('/').pop() })),
+      )
+    }
+    if (request.method === 'DELETE') {
+      const { prefixes } = await request.json()
+      const rows = await run(
+        user,
+        'delete from storage.objects where bucket_id = $1 and name = any ($2) returning name',
+        [action, prefixes],
+      )
+      rows.forEach((r) => files.delete(`${action}/${r.name}`))
+      return reply(200, rows)
+    }
+    if (request.method === 'POST') {
+      const [bucket] = await d.setup<{ file_size_limit: number; allowed_mime_types: string[] }>(
+        'select * from storage.buckets where id = $1',
+        [action],
+      )
+      const form = await request.formData()
+      const file = [...form.values()].find((value) => value instanceof Blob) as Blob
+      if (!bucket!.allowed_mime_types.includes(file.type))
+        return reply(415, {
+          statusCode: '415',
+          error: 'invalid_mime_type',
+          message: 'mime type not supported',
+        })
+      if (file.size > bucket!.file_size_limit)
+        return reply(413, { statusCode: '413', error: 'Payload too large', message: 'too large' })
+      await run(user, 'insert into storage.objects (bucket_id, name) values ($1, $2)', [
+        action,
+        rest.join('/'),
+      ])
+      files.set(`${action}/${rest.join('/')}`, { bytes: await file.arrayBuffer(), type: file.type })
+      return reply(200, { Id: randomUUID(), Key: path })
+    }
+    const [bucket, ...parts] = action === 'authenticated' ? rest : [action, ...rest]
+    const found = await run(
+      user,
+      'select 1 from storage.objects where bucket_id = $1 and name = $2',
+      [bucket, parts.join('/')],
+    )
+    const file = files.get(`${bucket}/${parts.join('/')}`)
+    if (!found.length || !file)
+      return reply(404, { statusCode: '404', error: 'not_found', message: 'Object not found' })
+    return new Response(file.bytes, { headers: { 'Content-Type': file.type } })
+  }
+
+  const api = async (input: RequestInfo | URL, init?: RequestInit): Promise<Response> => {
+    const request = new Request(input, init)
+    const { pathname, searchParams } = new URL(request.url)
+    const [, service, , ...rest_] = pathname.split('/')
+    const path = decodeURIComponent(rest_.join('/'))
+    if (service === 'functions') return functions[path]!(request, context)
+    const token = request.headers.get('authorization')?.replace(/^Bearer /, '')
+    const user = token === SECRET ? 'service' : (sessions.get(token ?? '') ?? null)
+    try {
+      if (service === 'rest') return await rest(request, path, searchParams, user)
+      if (service === 'auth') return await auth(request, path, searchParams, user)
+      if (service === 'storage') return await storage(request, path, user)
+      return reply(404, { message: 'Not found' })
+    } catch (error) {
+      const { code, message } = error as { code?: string; message: string }
+      if (!code) console.error('test api:', message)
+      return reply(code === '42501' ? 403 : code ? 400 : 500, {
+        code: code ?? 'TEST',
+        message,
+        statusCode: '403',
+        error: message,
+      })
+    }
+  }
+
+  const connect = (key: string): SupabaseClient =>
+    createClient(url, key, {
+      auth: { persistSession: false, autoRefreshToken: false },
+      global: { fetch: api as typeof fetch },
+    })
+  const context: Context = {
+    db: connect(SECRET),
+    provider: () => provider,
+    allowedOrigins: [],
+    background: (work) => void background.push(work),
+  }
+
+  /** A signed-in client, exactly like the one in the browser. */
+  async function signIn(user: string) {
+    const [row] = await d.setup<{ email: string }>(
+      `update auth.users set password = 'test-password' where id = $1 returning email`,
+      [user],
+    )
+    const client = connect(PUBLIC)
+    const { error } = await client.auth.signInWithPassword({
+      email: row!.email,
+      password: 'test-password',
+    })
+    if (error) throw error
+    return client
+  }
+  return {
+    fetch: api,
+    context,
+    signIn,
+    connect,
+    files,
+    settle: () => Promise.all(background.splice(0)),
+  }
+}
