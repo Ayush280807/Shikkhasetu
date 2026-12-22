@@ -1,0 +1,111 @@
+import { PGlite } from '@electric-sql/pglite'
+import { pg_trgm } from '@electric-sql/pglite/contrib/pg_trgm'
+import { vector } from '@electric-sql/pglite-pgvector'
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+/**
+ * A real PostgreSQL database running inside the test process, with the project's own
+ * migrations applied. The few lines below stand in for what Supabase provides: its roles,
+ * the auth and storage tables, and auth.uid().
+ */
+const supabaseStandIn = `
+  create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;
+  create schema extensions; create schema auth; create schema storage;
+  grant usage on schema extensions, auth, storage to anon, authenticated, service_role;
+  -- Supabase opens new objects to every API role by default. Copying that keeps the tests honest.
+  alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
+  alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
+  alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
+  create table auth.users (id uuid primary key default gen_random_uuid(), email text unique,
+    password text, raw_user_meta_data jsonb default '{}', created_at timestamptz default now());
+  create function auth.uid() returns uuid language sql stable as
+    $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
+  create table storage.buckets (id text primary key, name text, public boolean, file_size_limit bigint, allowed_mime_types text[]);
+  create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text references storage.buckets,
+    name text, owner uuid default auth.uid(), unique (bucket_id, name));
+  alter table storage.objects enable row level security;
+  grant select, insert, update, delete on storage.objects to authenticated, service_role;
+  create function storage.foldername(name text) returns text[] language sql immutable as
+    $$ select (string_to_array(name, '/'))[1:array_length(string_to_array(name, '/'), 1) - 1] $$;
+`
+
+export type Row = Record<string, unknown>
+export type Database = Awaited<ReturnType<typeof createDatabase>>
+
+/** Applies the migrations once, then reuses a snapshot until a migration changes. */
+async function openDatabase() {
+  const extensions = { vector, pg_trgm }
+  const folder = join(process.cwd(), 'supabase/migrations')
+  const files = readdirSync(folder).sort()
+  const sql = files.map((file) => readFileSync(join(folder, file), 'utf8'))
+  const hash = createHash('sha256').update(supabaseStandIn).update(sql.join('')).digest('hex')
+  const cache = join(process.cwd(), 'node_modules/.cache/test-database')
+  const snapshot = join(cache, `${hash.slice(0, 16)}.tar`)
+  if (existsSync(snapshot)) {
+    return PGlite.create({ extensions, loadDataDir: new Blob([readFileSync(snapshot)]) })
+  }
+  const db = await PGlite.create({ extensions })
+  await db.exec(supabaseStandIn)
+  for (const [index, file] of files.entries()) {
+    try {
+      await db.exec(sql[index]!)
+    } catch (error) {
+      throw new Error(`${file}: ${(error as Error).message}`, { cause: error })
+    }
+  }
+  mkdirSync(cache, { recursive: true })
+  writeFileSync(snapshot, Buffer.from(await (await db.dumpDataDir('none')).arrayBuffer()))
+  return db
+}
+
+export async function createDatabase() {
+  const db = await openDatabase()
+
+  /** Runs SQL exactly as the public API would for this user: same role, same RLS. */
+  async function as<T = Row>(user: string | null, sql: string, params: unknown[] = []) {
+    return db.transaction(async (tx) => {
+      await tx.query(`select set_config('request.jwt.claim.sub', $1, true)`, [user ?? ''])
+      await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
+      return (await tx.query<T>(sql, params)).rows
+    })
+  }
+  async function asService<T = Row>(sql: string, params: unknown[] = []) {
+    return db.transaction(async (tx) => {
+      await tx.exec('set local role service_role')
+      return (await tx.query<T>(sql, params)).rows
+    })
+  }
+  /** Unrestricted access, for arranging test data. */
+  async function setup<T = Row>(sql: string, params: unknown[] = []) {
+    return (await db.query<T>(sql, params)).rows
+  }
+
+  async function createUser(name: string, roles: string[] = []) {
+    const [user] = await setup<{ id: string }>(
+      `insert into auth.users (email, raw_user_meta_data) values ($1, $2) returning id`,
+      [`${name.toLowerCase()}@example.test`, { full_name: name }],
+    )
+    for (const role of roles) {
+      await setup('insert into public.user_roles (user_id, role) values ($1, $2)', [user!.id, role])
+    }
+    return user!.id
+  }
+
+  /** Completes onboarding for the pilot programme and returns the subject ids by code. */
+  async function onboard(user: string, options: { memory?: boolean } = {}) {
+    const [programme] = await setup<{ id: string }>('select id from public.programmes')
+    const subjects = await setup<{ id: string; code: string }>(
+      'select id, code from public.subjects',
+    )
+    await as(
+      user,
+      `select public.save_academic_profile('Test Student', $1, 'Test College', 2025, 3, $2, 'en', 'standard', true, $3)`,
+      [programme!.id, subjects.map((s) => s.id), options.memory ?? false],
+    )
+    return Object.fromEntries(subjects.map((s) => [s.code, s.id])) as Record<string, string>
+  }
+
+  return { db, as, asService, setup, createUser, onboard, close: () => db.close() }
+}

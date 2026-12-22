@@ -5,5 +5,8 @@ import { afterEach, vi } from 'vitest'
 afterEach(cleanup)
 
 // jsdom has no layout engine, so scrolling is stubbed. Real scrolling is tested in a browser.
-window.scrollTo = vi.fn()
-Element.prototype.scrollIntoView = vi.fn()
+// Database tests run without a page, so there is nothing to stub there.
+if (typeof window !== 'undefined') {
+  window.scrollTo = vi.fn()
+  Element.prototype.scrollIntoView = vi.fn()
+}

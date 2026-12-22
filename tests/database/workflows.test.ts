@@ -1,0 +1,367 @@
+// @vitest-environment node
+import { afterAll, beforeAll, describe, expect, it } from 'vitest'
+import { createDatabase, type Database } from '../support/database'
+
+let d: Database
+let student: string, teacher: string, admin: string
+let subjects: Record<string, string>
+
+beforeAll(async () => {
+  d = await createDatabase()
+  student = await d.createUser('Student')
+  teacher = await d.createUser('Teacher', ['teacher'])
+  admin = await d.createUser('Admin', ['admin'])
+  subjects = await d.onboard(student)
+}, 60_000)
+afterAll(() => d.close())
+
+const one = async <T>(rows: Promise<T[]>) => (await rows)[0]!
+type Attempt = {
+  status: string
+  score: number
+  max_score: number
+  questions: Record<string, unknown>[]
+}
+const attempt = (user: string, id: string) =>
+  one(d.as<{ a: Attempt }>(user, 'select get_attempt($1) as a', [id])).then((r) => r.a)
+
+describe('onboarding', () => {
+  const save = (user: string, year: number, adult: boolean, semester = 3) =>
+    d.as(
+      user,
+      `select save_academic_profile('New Person', (select id from programmes), 'College', $1, $2, '{}', 'bn', 'simple', $3, true)`,
+      [year, semester, adult],
+    )
+
+  it('requires students to be 18 or over', async () => {
+    const user = await d.createUser('Young')
+    await expect(save(user, 2025, false)).rejects.toThrow(/18 or over/)
+  })
+  it('refuses 2026 admissions, because their syllabus has not been added', async () => {
+    const user = await d.createUser('Newer')
+    await expect(save(user, 2026, true)).rejects.toThrow(/do not have a syllabus/)
+  })
+  it('refuses a semester that does not exist', async () => {
+    const user = await d.createUser('Ninth')
+    await expect(save(user, 2025, true, 9)).rejects.toThrow(/semester/)
+  })
+  it('stores preferences and memory consent, and allows consent to be withdrawn', async () => {
+    const user = await d.createUser('Consent')
+    await save(user, 2025, true)
+    const saved = await one(
+      d.as<{ language: string; memory_consented_at: Date | null }>(
+        user,
+        'select * from learning_preferences',
+      ),
+    )
+    expect(saved.language).toBe('bn')
+    expect(saved.memory_consented_at).not.toBeNull()
+    await d.as(user, 'update learning_preferences set memory_consented_at = null')
+    expect(await d.as(user, 'select memory_consented_at from learning_preferences')).toEqual([
+      { memory_consented_at: null },
+    ])
+  })
+})
+
+describe('practice and quizzes', () => {
+  it('says so when the question bank is empty', async () => {
+    await expect(
+      d.as(student, 'select create_practice($1, null, null, 5)', [subjects['PCC-CS301']]),
+    ).rejects.toThrow(/nothing for this choice/)
+  })
+
+  it('hides answers until submission, then marks, explains and records progress', async () => {
+    await d.setup(`update questions set in_bank = true where origin = 'ai'`)
+    const { id: quiz } = await one(
+      d.as<{ id: string }>(student, 'select create_practice($1, null, null, 10) as id', [
+        subjects['PCC-CS301'],
+      ]),
+    )
+    const { id } = await one(
+      d.as<{ id: string }>(student, 'select start_attempt($1) as id', [quiz]),
+    )
+    const before = await attempt(student, id)
+    expect(before.questions).toHaveLength(6)
+    for (const question of before.questions) {
+      expect(question).not.toHaveProperty('correct_option')
+      expect(question).not.toHaveProperty('explanation')
+    }
+    expect(await d.as(student, 'select * from question_answers')).toEqual([])
+
+    const key = await d.setup<{ question_id: string; correct_option: number }>(
+      'select question_id, correct_option from question_answers',
+    )
+    const answers = before.questions.map((q, i) => {
+      const right = key.find((k) => k.question_id === q.id)!.correct_option
+      return { question_id: q.id, option: i < 4 ? right : (right + 1) % 4 }
+    })
+    const { status } = await one(
+      d.as<{ status: string }>(student, 'select submit_attempt($1, $2) as status', [
+        id,
+        JSON.stringify(answers),
+      ]),
+    )
+    expect(status).toBe('graded')
+    const after = await attempt(student, id)
+    expect([after.score, after.max_score]).toEqual([4, 6])
+    expect(after.questions[0]).toHaveProperty('explanation')
+    const { answered } = await one(
+      d.as<{ answered: number }>(
+        student,
+        'select sum(answered)::int as answered from topic_progress',
+      ),
+    )
+    expect(answered).toBe(6)
+
+    // Submitting again must not change the score or count progress twice.
+    await d.as(student, `select submit_attempt($1, '[]')`, [id])
+    expect((await attempt(student, id)).score).toBe(4)
+    expect(
+      await d.as(student, 'select sum(answered)::int as answered from topic_progress'),
+    ).toEqual([{ answered: 6 }])
+  })
+
+  it('finds weak topics only from real, repeated results', async () => {
+    const dashboard = () =>
+      one(
+        d.as<{ d: { weak_topics: { name: string; percent: number }[] } }>(
+          student,
+          'select student_dashboard() as d',
+        ),
+      ).then((r) => r.d.weak_topics)
+    await d.setup(`delete from topic_progress`)
+    expect(await dashboard()).toEqual([])
+    await d.setup(
+      `insert into topic_progress (user_id, topic_id, answered, points, max_points)
+      select $1, id, 4, 1, 4 from topics where name = 'Binary search'`,
+      [student],
+    )
+    expect(await dashboard()).toMatchObject([{ name: 'Binary search', percent: 25 }])
+  })
+})
+
+describe('a class assignment from start to finish', () => {
+  it('runs through marking by the AI service and correction by the teacher', async () => {
+    const question = (extra: object) =>
+      JSON.stringify({ subject_id: subjects['PCC-CS301'], difficulty: 2, points: 5, ...extra })
+    const { id: mcq } = await one(
+      d.as<{ id: string }>(teacher, 'select save_question($1) as id', [
+        question({
+          kind: 'mcq',
+          prompt: 'Pick the second',
+          options: ['a', 'b'],
+          correct_option: 1,
+        }),
+      ]),
+    )
+    const { id: long } = await one(
+      d.as<{ id: string }>(teacher, 'select save_question($1) as id', [
+        question({ kind: 'long', prompt: 'Explain stacks', model_answer: 'LIFO' }),
+      ]),
+    )
+    await expect(
+      d.as(teacher, 'select save_question($1)', [
+        question({ kind: 'mcq', prompt: 'No answer', options: ['a', 'b'] }),
+      ]),
+    ).rejects.toThrow(/which option/)
+    const { id: quiz } = await one(
+      d.as<{ id: string }>(
+        teacher,
+        `select save_quiz(null, $1, 'Stacks test', 'test', 30, $2) as id`,
+        [subjects['PCC-CS301'], [mcq, long]],
+      ),
+    )
+    const group = await one(
+      d.as<{ id: string; join_code: string }>(
+        teacher,
+        `insert into classes (name) values ('CSE A') returning id, join_code`,
+      ),
+    )
+    const { id: task } = await one(
+      d.as<{ id: string }>(
+        teacher,
+        `insert into assignments (class_id, quiz_id, title) values ($1, $2, 'Test 1') returning id`,
+        [group.id, quiz],
+      ),
+    )
+
+    await d.as(student, 'select join_class($1)', [group.join_code.toLowerCase()])
+    expect(await d.as(student, 'select * from assignments')).toEqual([])
+    await expect(d.as(student, 'select start_attempt($1, $2)', [quiz, task])).rejects.toThrow(
+      /cannot open/,
+    )
+    await d.as(teacher, 'update assignments set is_published = true')
+
+    const { id } = await one(
+      d.as<{ id: string }>(student, 'select start_attempt($1, $2) as id', [quiz, task]),
+    )
+    const again = await one(
+      d.as<{ id: string }>(student, 'select start_attempt($1, $2) as id', [quiz, task]),
+    )
+    expect(again.id).toBe(id)
+    const { status } = await one(
+      d.as<{ status: string }>(student, 'select submit_attempt($1, $2) as status', [
+        id,
+        JSON.stringify([
+          { question_id: mcq, option: 1 },
+          { question_id: long, response: 'Last in, first out' },
+        ]),
+      ]),
+    )
+    expect(status).toBe('grading')
+
+    // A score above the maximum is capped.
+    await d.asService('select record_ai_grades($1, $2)', [
+      id,
+      JSON.stringify([{ question_id: long, score: 99, feedback: 'Good' }]),
+    ])
+    expect(await attempt(student, id)).toMatchObject({ status: 'graded', score: 10, max_score: 10 })
+    await d.as(teacher, `select grade_answer($1, $2, 3, 'Mention push and pop')`, [id, long])
+    expect(await attempt(teacher, id)).toMatchObject({ score: 8 })
+    await expect(d.as(student, `select grade_answer($1, $2, 5, '')`, [id, long])).rejects.toThrow(
+      /cannot mark/,
+    )
+
+    const { r } = await one(
+      d.as<{ r: { students: object[] } }>(teacher, 'select class_report($1) as r', [group.id]),
+    )
+    expect(r.students).toMatchObject([
+      { full_name: 'Test Student', submitted: 1, quiz_percent: 80 },
+    ])
+    await expect(
+      d.as(teacher, 'select save_question($1)', [
+        question({ id: long, kind: 'long', prompt: 'Changed later' }),
+      ]),
+    ).rejects.toThrow(/already answered/)
+  })
+
+  it('accepts written work until the teacher has reviewed it', async () => {
+    const { id: group } = await one(d.as<{ id: string }>(teacher, 'select id from classes'))
+    const { id: task } = await one(
+      d.as<{ id: string }>(
+        teacher,
+        `insert into assignments (class_id, title, is_published) values ($1, 'Essay', true) returning id`,
+        [group],
+      ),
+    )
+    await d.as(student, `select submit_assignment($1, 'Draft')`, [task])
+    await d.as(student, `select submit_assignment($1, 'Final')`, [task])
+    const list = await d.as<{ id: string; content: string }>(
+      teacher,
+      'select * from assignment_submissions_list($1)',
+      [task],
+    )
+    expect(list).toMatchObject([{ content: 'Final', full_name: 'Test Student' }])
+    await d.as(teacher, `select review_submission($1, 85, 'Clear')`, [list[0]!.id])
+    await expect(d.as(student, `select submit_assignment($1, 'Too late')`, [task])).rejects.toThrow(
+      /already reviewed/,
+    )
+  })
+})
+
+describe('AI limits', () => {
+  const begin = (key: string, slot = 'default', estimate = 0.001) =>
+    one(
+      d.asService<{ r: { error?: string; id?: number; model?: { slot: string } } }>(
+        'select begin_ai_request($1, $2, $3, $4, $5) as r',
+        [student, key, 'tutor', slot, estimate],
+      ),
+    ).then((x) => x.r)
+  const limits = (sql: string) => d.setup(`update ai_limits set ${sql}`)
+
+  it('blocks duplicates, rate abuse, daily overuse and overspending', async () => {
+    expect((await begin('a')).id).toBeGreaterThan(0)
+    expect(await begin('a')).toEqual({ error: 'duplicate' })
+    await limits('per_minute = 2')
+    await begin('b')
+    expect(await begin('c')).toEqual({ error: 'minute' })
+    await limits('per_minute = 100, per_day = 2')
+    expect(await begin('d')).toEqual({ error: 'day' })
+    await limits('per_day = 100, monthly_budget_usd = 0.01')
+    expect(await begin('e', 'default', 0.5)).toEqual({ error: 'budget' })
+    await limits('is_enabled = false')
+    expect(await begin('f')).toEqual({ error: 'disabled' })
+    await limits('is_enabled = true, monthly_budget_usd = 10')
+  })
+
+  it('falls back to the default model when the advanced allowance is used', async () => {
+    await limits('advanced_per_day = 1')
+    expect((await begin('g', 'advanced')).model?.slot).toBe('advanced')
+    expect((await begin('h', 'advanced')).model?.slot).toBe('default')
+  })
+
+  it('records the real cost once', async () => {
+    const { id } = await begin('i', 'default', 1)
+    await d.asService(`select finish_ai_request($1, 'ok', null, 100, 0, 50, 0.002, 900)`, [id])
+    await d.asService(`select finish_ai_request($1, 'ok', null, 9999, 0, 9999, 9, 1)`, [id])
+    expect(
+      await d.setup('select cost_usd::float as cost, input_tokens from ai_requests where id = $1', [
+        id,
+      ]),
+    ).toEqual([{ cost: 0.002, input_tokens: 100 }])
+  })
+})
+
+describe('knowledge base', () => {
+  const vectorOf = (index: number) =>
+    `[${Array.from({ length: 1536 }, (_, i) => (i === index ? 1 : 0)).join(',')}]`
+  const create = (sha: string) =>
+    one(
+      d.as<{ id: string }>(admin, 'select create_resource($1, $2) as id', [
+        JSON.stringify({
+          subject_id: subjects['PCC-CS301'],
+          title: 'DSA syllabus',
+          trust: 'official',
+          source_name: 'MAKAUT',
+          licence: 'Published by the university',
+          permission_confirmed: true,
+          byte_size: 100,
+          sha256: sha.repeat(64),
+        }),
+        JSON.stringify([{ page: 1, content: 'Binary search and stacks' }]),
+      ]),
+    )
+  const search = () =>
+    d.asService<{ content: string }>(`select * from search_knowledge($1, 'binary search', $2)`, [
+      vectorOf(0),
+      subjects['PCC-CS301'],
+    ])
+
+  it('returns a document only after processing and approval', async () => {
+    const { id } = await create('a')
+    await expect(create('a')).rejects.toThrow(/duplicate/)
+    await d.asService(
+      `insert into document_chunks (resource_id, position, page, content) values ($1, 0, 1, 'Binary search halves the range')`,
+      [id],
+    )
+    await d.asService(`update academic_resources set status = 'review' where id = $1`, [id])
+    await expect(d.as(admin, 'select review_resource($1, true)', [id])).rejects.toThrow(
+      /still being processed/,
+    )
+    await d.asService('update document_chunks set embedding = $1', [vectorOf(0)])
+    expect(await search()).toEqual([])
+    await d.as(admin, 'select review_resource($1, true)', [id])
+    expect(await search()).toMatchObject([
+      { content: 'Binary search halves the range', page: 1, similarity: 1 },
+    ])
+
+    // Correcting the text removes it from search until it is processed and approved again.
+    await d.as(
+      admin,
+      `update document_chunks set content = 'Corrected text' where resource_id = $1`,
+      [id],
+    )
+    expect(await search()).toEqual([])
+    expect(await d.as(admin, 'select step from ingestion_jobs')).toEqual([{ step: 'embed' }])
+  })
+
+  it('starts with an unverified syllabus that only an admin can verify', async () => {
+    expect(await d.as(student, 'select verification from syllabus_versions')).toEqual([
+      { verification: 'unverified' },
+    ])
+    await d.as(admin, 'select verify_syllabus(id, true) from syllabus_versions')
+    expect(await d.as(student, 'select verification from syllabus_versions')).toEqual([
+      { verification: 'verified' },
+    ])
+  })
+})
