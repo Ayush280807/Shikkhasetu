@@ -29,6 +29,7 @@ On a PC with little memory, run these one at a time.
 | Who may see or change something   | `supabase/migrations/`, and its tests in `tests/database/` |
 | AI models, prices, limits, budget | The admin area. No code needed                             |
 | Subjects, units and topics        | The admin area. No code needed                             |
+| Important questions               | The admin area. No code needed                             |
 
 ## How the tests work without Supabase
 
@@ -44,11 +45,12 @@ Never put a password or API key in code, chat or a commit. This repository is pu
 
 ## Common problems
 
-| Problem                                           | Fix                                                                               |
-| ------------------------------------------------- | --------------------------------------------------------------------------------- |
-| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev`                              |
-| Port 5173 is in use                               | Vite picks another port. Use the address it prints                                |
-| A browser test can't find a browser               | Install Chrome or Edge                                                            |
-| "Accounts are not open yet"                       | The two `VITE_` values are missing, or the site was not rebuilt after adding them |
-| The tutor says it is not available                | Check the `OPENAI_API_KEY` secret, then Admin > AI usage > Latest failures        |
-| Supabase does not answer                          | A free project pauses after a week. Open its dashboard and press Restore          |
+| Problem                                           | Fix                                                                                |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev`                               |
+| Port 5173 is in use                               | Vite picks another port. Use the address it prints                                 |
+| A browser test can't find a browser               | Install Chrome or Edge                                                             |
+| "Accounts are not open yet"                       | The two `VITE_` values are missing, or the site was not rebuilt after adding them  |
+| "The AI is not connected yet"                     | Add the key (deployment guide, step 4), then test the model in Admin > AI settings |
+| "The AI has reached its limit for now"            | The free plan's daily limit is used up. Wait, or change the service                |
+| Supabase does not answer                          | A free project pauses after a week. Open its dashboard and press Restore           |

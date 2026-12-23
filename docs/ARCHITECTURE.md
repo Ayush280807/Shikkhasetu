@@ -7,10 +7,10 @@ Browser (React, served by Vercel)
   |-- Supabase Storage         private buckets: uploads, documents
   `-- Supabase Edge Functions  only what needs a secret or the AI
         tutor    streamed answers
-        assist   write questions, mark answers, read pictures
+        assist   write questions, mark answers, read pictures, answer important questions
         ingest   prepare documents for search
         account  delete an account
-          `-- AI control unit -> provider adapter -> OpenAI (or a compatible provider)
+          `-- AI control unit -> provider adapter -> Groq (or OpenAI)
 ```
 
 ## Main ideas
@@ -22,15 +22,17 @@ Browser (React, served by Vercel)
 
 ## Decisions
 
-| Decision                                               | Reason                                                                                                                      |
-| ------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
-| Client-rendered React with Vite                        | Most of the product sits behind log-in                                                                                      |
-| Everyday model `gpt-6-luna`, stronger `gpt-6.1-terra`  | Low cost, with a better model for proofs and hard questions                                                                 |
-| Embeddings `text-embedding-3-large` at 1536 dimensions | Handles Bengali and Hindi, and fits pgvector's index limit                                                                  |
-| Documents are prepared in small batches                | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue |
-| PDF text is extracted in the admin's browser           | It costs nothing and avoids the function limits. Only scanned pages use the AI                                              |
-| React Router 7, TypeScript 6                           | Newer versions need a newer Node.js or are not supported by the linting tools yet                                           |
-| Tests run Postgres inside the test process             | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                        |
+| Decision                                              | Reason                                                                                                                      |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Client-rendered React with Vite                       | Most of the product sits behind log-in                                                                                      |
+| Groq's free plan first, OpenAI as a one-button change | The pilot costs nothing. The free plan has a backup model, because its daily limits are small                               |
+| Free search model `gte-small` inside Supabase         | No extra key or cost. It understands English only; OpenAI's search model handles Bengali and Hindi                          |
+| Important questions are open to everyone              | Students can revise without an account, and the AI is not needed to read them                                               |
+| One question set can serve many papers                | 404 sets cover 2,490 papers. A correction reaches every stream at once                                                      |
+| Documents are prepared in small batches               | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue |
+| PDF text is extracted in the admin's browser          | It costs nothing and avoids the function limits. Only scanned pages use the AI                                              |
+| React Router 7, TypeScript 6                          | Newer versions need a newer Node.js or are not supported by the linting tools yet                                           |
+| Tests run Postgres inside the test process            | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                        |
 
 ## More detail
 

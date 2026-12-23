@@ -6,6 +6,18 @@
 
 Never put a secret in chat, in code or in Vercel. Run all commands in `C:\dev\shikkhasetu`.
 
+## What is done, and what only you can do
+
+| Step                               | State on 23 December 2026                                                                      |
+| ---------------------------------- | ---------------------------------------------------------------------------------------------- |
+| 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                        |
+| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code |
+| 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                 |
+| 5. Website settings in Vercel      | Done                                                                                           |
+| 6. First administrator             | **Yours to do**, after you register                                                            |
+
+The steps below are complete, so they also work for a second project, such as staging.
+
 ## 1. Create the Supabase project (free)
 
 1. Sign in at https://supabase.com/dashboard and choose **New project**.
@@ -35,17 +47,32 @@ npx supabase functions deploy --use-api
 
 ## 3. Sign-in settings (Supabase > Authentication)
 
-1. **URL Configuration.** Site URL: `https://shikkhasetu-learn.vercel.app`. Redirect URLs: `https://shikkhasetu-learn.vercel.app/**` and `http://localhost:5173/**`.
-2. **Email.** Keep "Confirm email" on. Supabase's built-in sender is only for testing and allows very few emails per hour. Before inviting students, connect your own sender under **SMTP Settings**.
+1. **All settings except the email sender** are in `supabase/config.toml`: addresses, email confirmation, password rules and two-step verification. Compare them with the project, then apply them:
+
+   ```powershell
+   npx supabase config push
+   ```
+
+   For staging, first change `site_url` and `additional_redirect_urls` to its own address.
+
+2. **Email sender (free with Gmail).** Supabase's own sender writes only to members of your Supabase organisation, twice an hour. To let students register:
+   1. Turn on 2-Step Verification for a Gmail account, then create an **app password** at https://myaccount.google.com/apppasswords.
+   2. Open **Authentication > Emails > SMTP Settings** and switch on custom SMTP. Sender: that Gmail address, with the name ShikkhaSetu. Host: `smtp.gmail.com`. Port: `465`. Username: the Gmail address. Password: the app password.
+   3. Under **Authentication > Rate Limits**, raise the number of emails per hour if many students register together. Gmail itself allows about 500 a day.
+
+   Keep "Confirm email" on. Without it, anyone could register with an address that is not theirs.
+
 3. **Google (optional, free).** In https://console.cloud.google.com, create an OAuth client of type "Web application". Add the callback address that Supabase shows under **Sign In / Providers > Google** as an authorised redirect URI. Paste the client ID and secret into that Supabase page.
 
 The website shows the Google button only after it is switched on here. Email and password work without it.
 
-## 4. The AI key (paid)
+## 4. The AI key (free with Groq)
 
-1. In https://platform.openai.com, add billing and set a low monthly **spending limit**.
-2. Create a key used only by this project.
-3. In **Supabase > Edge Functions > Secrets**, add `OPENAI_API_KEY`, and `ALLOWED_ORIGINS` with the value `https://shikkhasetu-learn.vercel.app`.
+1. Sign in at https://console.groq.com/keys and create a key used only by this project.
+2. In **Supabase > Edge Functions > Secrets**, add `AI_COMPATIBLE_API_KEY` with that key. A new project also needs `AI_COMPATIBLE_BASE_URL` = `https://api.groq.com/openai/v1` and `ALLOWED_ORIGINS` = `https://shikkhasetu-learn.vercel.app`. For this project both are already there.
+3. In **Admin > AI settings**, press the test button of each model. It shows the reason if something is wrong.
+
+The free plan is small. See [AI_ENGINE](AI_ENGINE.md). **To switch to OpenAI later (paid):** set a monthly spending limit at https://platform.openai.com, add its key as `OPENAI_API_KEY`, then press **Use OpenAI** in Admin > AI settings.
 
 ## 5. Connect the website (Vercel)
 
@@ -68,15 +95,23 @@ insert into public.user_roles (user_id, role)
 select id, 'admin' from auth.users where email = 'YOU@EXAMPLE.COM';
 ```
 
-Log out and in again. The Admin area appears. Later administrators can be added there.
+Then set up **two-step verification** on the website under **Settings and privacy**. The admin area opens only for accounts that use it. Later administrators can be added in the admin area.
+
+**If you lose your phone,** remove the old authenticator with this, log in with your password, and set it up again:
+
+```sql
+delete from auth.mfa_factors
+where user_id = (select id from auth.users where email = 'YOU@EXAMPLE.COM');
+```
 
 ## 7. Before you invite students
 
-- [ ] Compare the pilot syllabus with the official source, then mark it verified.
-- [ ] Review the 18 draft questions.
+- [ ] Compare the syllabus of your stream with the official source, then mark it verified.
+- [ ] Let teachers read the important questions, and mark the correct sets as checked.
+- [ ] Review the 18 draft practice questions.
 - [ ] Add at least one approved document per subject.
 - [ ] Ask the tutor real questions in all three languages, with a fluent reviewer.
-- [ ] Check spending in Admin > AI usage and in the OpenAI dashboard.
+- [ ] Check the use of the AI in Admin > AI usage and in the provider's dashboard.
 - [ ] Get the privacy policy and terms reviewed.
 - [ ] Run the test below.
 

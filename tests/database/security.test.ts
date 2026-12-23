@@ -325,3 +325,18 @@ it('cuts off a suspended account immediately', async () => {
   )
   expect(result!.r.error).toBe('account')
 })
+
+it('checks the caller in every function that runs with extra rights', async () => {
+  const unchecked = await d.setup<{ name: string }>(
+    `select p.proname as name from pg_proc p
+     where p.pronamespace = 'public'::regnamespace and p.prosecdef
+       and has_function_privilege('authenticated', p.oid, 'execute')
+       and (p.prosrc !~ 'private\\.(require_role|is_active|has_role|teaches)\\('
+         or p.proconfig is distinct from array['search_path=""'])
+     order by 1`,
+  )
+  expect(unchecked.map((f) => f.name)).toEqual([
+    'my_ai_usage', // Counts only the caller's own requests.
+    'start_as_teacher', // Hands over to apply_as_teacher, which checks.
+  ])
+})

@@ -1,4 +1,4 @@
-# Adding documents and question datasets
+# Adding documents and questions
 
 ## Before you add anything
 
@@ -9,10 +9,18 @@ Ask two questions: **may we use it**, and **is it right for this syllabus?** Bei
 1. Choose a PDF, text or Markdown file of at most 25 MB and 400 pages. Enter its source and licence.
 2. The text is extracted in your browser. For scanned pages, tick **Read scanned pages with AI** (at most 40 pages at once, about one AI request per page).
 3. The text is cleaned, repeated headers are removed, and it is split into parts of about 1,200 characters that never cross a page.
-4. Vectors are made in batches of 32. **Keep the page open.** If you leave, open it again to continue.
+4. Vectors are made in batches of 10. **Keep the page open.** If you leave, open it again to continue.
 5. Compare the text with the original, correct mistakes, then **approve or reject** it.
 
 The same file cannot be added twice to a subject. A file with the same title becomes a new version; approving it is a separate decision. After five failures in a row, processing stops and shows the reason, with a button to try again. Deleting a document also deletes its file and passages.
+
+## Important questions (Admin > Important questions)
+
+A **set** covers one topic area, such as Data structures, and is used by every paper that needs it. Open a set to correct, add or delete questions, and to choose its papers. After a teacher has read all of it, press **Mark as checked**. Any later change removes the mark.
+
+The first 404 sets came from the text files in `content/`. `node scripts/build-content.mjs` checks these files and reports papers without questions. They show how the first version was made: the database is now the only current copy, so make changes in the admin area.
+
+The paper lists come from the course structures on https://makautexam.net/aicte_details/. The questions were written for this project with AI help. They are not past papers.
 
 ## Question datasets (Admin > Question bank > Import)
 

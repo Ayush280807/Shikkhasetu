@@ -2,11 +2,11 @@
 
 > Every student deserves a teacher who never gives up.
 
-A learning platform for B.Tech students and teachers, with step-by-step help in Bengali, Hindi and English.
+A learning platform for B.Tech students and teachers: important questions for every MAKAUT stream, and step-by-step help in Bengali, Hindi and English.
 
 **Live site:** https://shikkhasetu-learn.vercel.app
 
-**Status:** the student, teacher and admin areas, database and AI engine are built and tested. Accounts are **not open yet**: the database, AI key and sign-in still have to be connected. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+**Status:** the important questions are open to everyone, and log-in works. The AI tutor needs its key, and new students need an email sender, before the site can be opened to them. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
 
 ## Run it
 

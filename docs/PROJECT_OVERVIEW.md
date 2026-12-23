@@ -1,18 +1,18 @@
 # Project overview
 
-ShikkhaSetu ("bridge of learning") gives B.Tech students a patient tutor that explains, gives hints, sets practice and, if they allow it, remembers what they find hard. Teachers get tools for classes, quizzes, worksheets and assignments. Administrators control content, people and AI spending.
+ShikkhaSetu ("bridge of learning") gives B.Tech students important questions for every paper and a patient tutor that explains, gives hints, sets practice and, if they allow it, remembers what they find hard. Teachers get tools for classes, quizzes, worksheets and assignments. Administrators control content, people and AI spending.
 
 > Every student deserves a teacher who never gives up.
 
 ## Scope of the pilot
 
-| Area       | Decision                                                                                                                         |
-| ---------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| University | MAKAUT first. Universities, programmes and syllabus versions are data, so others can be added in the admin area without new code |
-| Programme  | B.Tech CSE (AI & ML), students admitted from 2020 to 2025                                                                        |
-| Subjects   | Data Structure & Algorithms, Discrete Mathematics, Design & Analysis of Algorithms                                               |
-| Languages  | The tutor answers in English, Bengali and Hindi, and understands mixed messages. Menus are in English                            |
-| Age        | 18 or over. This is a starting policy, not a permanent limit                                                                     |
+| Area       | Decision                                                                                                                                                       |
+| ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| University | MAKAUT first. Universities, programmes and syllabus versions are data, so others can be added in the admin area without new code                               |
+| Programmes | All 36 B.Tech streams in MAKAUT's published course lists, by admission year                                                                                    |
+| Subjects   | Important questions for 2,490 papers. Unit-by-unit syllabus text for three: Data Structure & Algorithms, Discrete Mathematics, Design & Analysis of Algorithms |
+| Languages  | The tutor answers in English, Bengali and Hindi, and understands mixed messages. Menus are in English                                                          |
+| Age        | 18 or over. This is a starting policy, not a permanent limit                                                                                                   |
 
 ## Principles
 

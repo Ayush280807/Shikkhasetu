@@ -8,6 +8,8 @@ Four Supabase Edge Functions live in `supabase/functions/`. Each has an `index.t
 | `assist`  | `action: generate_questions`, `request_id`, `subject_id`, `topic_id`, `kinds`, `count`, `difficulty`, `language`, `make_quiz`, `minutes` | The new question ids, and the quiz id if asked for       |
 | `assist`  | `action: grade_attempt`, `attempt_id`                                                                                                    | Marks written answers                                    |
 | `assist`  | `action: read_image`, `request_id`, and `upload_id` or (admins) `image`                                                                  | `text`, `unclear_parts`                                  |
+| `assist`  | `action: exam_answer`, `request_id`, `question_id`, `language`                                                                           | `answer`, `incomplete`. Saved answers cost nothing       |
+| `assist`  | `action: test_model`, `request_id`, `slot` (admins)                                                                                      | `ok`, and `seconds` or the reason                        |
 | `ingest`  | `resource_id`                                                                                                                            | Processes one batch. `worked: false` means nothing to do |
 | `account` | `confirm: "DELETE"`                                                                                                                      | Deletes the caller's files and account                   |
 
@@ -17,6 +19,8 @@ Shared code is in `_shared/`: `http` (CORS, sign-in check, size limits, errors),
 
 - The functions use a key that skips Row Level Security, so **every query must be limited to the signed-in user**, or go through a database function that checks.
 - Every AI call goes through `generate`, `generateJson` or `embed` in `control.ts`. Never call a provider directly.
+- `generate` uses the backup model when a service is busy or down, but never after an answer has started.
+- An administrator without two-step verification is treated like everyone else.
 - Errors for people are `AppError` with a clear message. Anything else is logged and shown as a general message.
 - `request_id` makes repeated requests safe: the same id is never charged twice.
 
@@ -24,10 +28,11 @@ Shared code is in `_shared/`: `http` (CORS, sign-in check, size limits, errors),
 
 Set these in **Supabase > Edge Functions > Secrets**, never in code, chat or Vercel.
 
-| Name                                              | Needed | Purpose                                               |
-| ------------------------------------------------- | ------ | ----------------------------------------------------- |
-| `OPENAI_API_KEY`                                  | Yes    | The AI provider                                       |
-| `ALLOWED_ORIGINS`                                 | Yes    | Your website address. Other websites are then refused |
-| `AI_COMPATIBLE_BASE_URL`, `AI_COMPATIBLE_API_KEY` | No     | Another provider that offers an OpenAI-compatible API |
+| Name                     | Needed | Purpose                                               |
+| ------------------------ | ------ | ----------------------------------------------------- |
+| `ALLOWED_ORIGINS`        | Yes    | Your website address. Other websites are then refused |
+| `AI_COMPATIBLE_BASE_URL` | Yes    | `https://api.groq.com/openai/v1` for Groq             |
+| `AI_COMPATIBLE_API_KEY`  | Yes    | The Groq key                                          |
+| `OPENAI_API_KEY`         | No     | Only if you switch to OpenAI                          |
 
 Supabase provides its own address and keys to the functions automatically.

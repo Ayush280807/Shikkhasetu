@@ -14,6 +14,7 @@
 | `src/features/student/`  | Everything under `/app`                                             |
 | `src/features/teacher/`  | Everything under `/teach`                                           |
 | `src/features/admin/`    | Everything under `/admin`                                           |
+| `src/features/exam/`     | Important questions, for visitors and inside the app                |
 | `src/features/public/`   | About, Features, Contact, Privacy, Terms                            |
 | `src/styles/index.css`   | Design tokens and base styles                                       |
 
@@ -27,6 +28,8 @@
 4. Errors from the database become plain sentences in `explain()`. Never show a raw error.
 
 `RequireUser` sends people to the right place, but it is not security. The database refuses the data itself.
+
+`SubjectPicker` asks for a stream, a semester and a paper. Use it wherever someone must choose from all papers.
 
 Heavy parts load only when needed: each page, charts, maths and the PDF reader.
 

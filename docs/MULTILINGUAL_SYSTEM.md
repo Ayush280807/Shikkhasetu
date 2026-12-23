@@ -14,6 +14,7 @@ Formulas, code and standard notation are never translated. Common technical term
 
 ## Limits
 
-- Menus, buttons and error messages are in English.
+- Menus, buttons and error messages are in English. So are the important questions; their full answers can be written in any of the three languages.
+- The free search model for documents understands English only. See [RAG_AND_KNOWLEDGE_BASE](RAG_AND_KNOWLEDGE_BASE.md).
 - Detecting romanised Bengali and Hindi is a word list. Unusual spellings can be taken for English. The student can then name the language.
 - The quality of real answers has not been checked yet, and neither have the pre-written Bengali and Hindi texts. Both need fluent reviewers.

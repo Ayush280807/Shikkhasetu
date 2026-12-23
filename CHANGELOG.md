@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.10.0 - 2026-12-23
+
+Connected to its database, with important questions for every stream.
+
+- Important questions for 36 MAKAUT B.Tech streams: 2,490 papers and 3,879 questions with 1, 5 and 15 marks. Open to everyone, with search, printing and the points a good answer needs. Not checked by teachers yet.
+- Full answers to 5-mark and 15-mark questions, written by the AI in three languages and saved for everyone.
+- Admin pages to correct important questions, choose their papers and mark them as checked.
+- Supabase is connected: accounts and log-in work on the live site.
+- Two-step verification, required for administrators. Stronger password rules and a check for leaked passwords.
+- Groq's free plan as the AI service, with a backup model, and OpenAI as a one-button change. A test button for every model. The key still has to be added.
+- Students of every stream can register, and the dashboard and progress pages work for papers without a unit list.
+- The question bank lists the subjects that have drafts to check.
+- Fixed: the website named the wrong time for the daily limit. It starts again at midnight, Indian time.
+
 ## 0.9.0 - 2026-12-23
 
 The complete product, built and tested, but not yet connected to a live database or AI key.
