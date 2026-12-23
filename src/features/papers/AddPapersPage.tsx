@@ -7,6 +7,7 @@ import { ActionError, Loaded } from '@/components/ui/feedback'
 import { Segmented, Select, TextField } from '@/components/ui/fields'
 import { Finder } from '@/components/ui/Finder'
 import { Card, Page } from '@/components/ui/Page'
+import { isStaff, useMe } from '@/features/auth/auth'
 import {
   type Enrolment,
   paperNote,
@@ -16,7 +17,8 @@ import {
 } from '@/features/student/academics'
 import { courseName, useCourses, useUniversities } from '@/features/universities/universities'
 import { useAction, UserError } from '@/lib/data'
-import { plural } from '@/lib/format'
+import { formatCount, plural } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { useGroups } from './papers'
 import { accepted, addPaper, type Chosen, type Details, MOST_PAGES, openFile } from './upload'
 
@@ -44,6 +46,8 @@ export function AddPapersPage() {
 const OTHER = 'other'
 
 function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[] }) {
+  const me = useMe()
+  const limits = usePlatform()
   const [params] = useSearchParams()
   const navigate = useNavigate()
   const wanted = params.get('subject')
@@ -250,6 +254,10 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
         Add only papers that you are allowed to use. Pages that hold no text are sent to our AI
         service to be read, so avoid names and roll numbers in photos. A paper stays private unless
         you ask to share it.
+        {limits.data &&
+          !me.roles.includes('teacher') &&
+          !isStaff(me.roles) &&
+          ` You can add ${plural(limits.data.papers_per_day, 'paper')} a day and keep ${formatCount(limits.data.papers_kept)}.`}
       </p>
       <ActionError error={add.error} />
       <div className="flex flex-wrap items-center gap-4">

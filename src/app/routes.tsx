@@ -206,6 +206,7 @@ export const routes: RouteObject[] = [
                     'QuestionBankPage',
                   ),
                   page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
+                  page('/admin/work', () => import('@/features/admin/WorkPage'), 'WorkPage'),
                 ],
               },
               {
@@ -220,6 +221,11 @@ export const routes: RouteObject[] = [
                     '/admin/settings',
                     () => import('@/features/admin/PlatformSettingsPage'),
                     'PlatformSettingsPage',
+                  ),
+                  page(
+                    '/admin/security',
+                    () => import('@/features/admin/SecurityPage'),
+                    'SecurityPage',
                   ),
                 ],
               },

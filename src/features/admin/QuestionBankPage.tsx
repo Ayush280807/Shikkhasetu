@@ -6,11 +6,12 @@ import { Button } from '@/components/ui/Button'
 import { ActionError, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Select, TextField } from '@/components/ui/fields'
 import { Card, List, Page, Section } from '@/components/ui/Page'
+import { useMe } from '@/features/auth/auth'
 import { type Subject, useSubject, useUnits } from '@/features/student/academics'
 import { QuestionEditor } from '@/features/teacher/QuestionEditor'
 import { QuestionShelf } from '@/features/teacher/QuestionShelf'
-import type { Shelf } from '@/features/teacher/questions'
-import { csvColumns, readQuestionFile } from '@/lib/csv'
+import { type BankQuestion, findQuestions, type Shelf } from '@/features/teacher/questions'
+import { csvColumns, readQuestionFile, writeQuestionFile } from '@/lib/csv'
 import { load, useAction } from '@/lib/data'
 import { saveFile } from '@/lib/files'
 import { plural } from '@/lib/format'
@@ -128,18 +129,65 @@ function Bank({ chosen }: { chosen: Subject }) {
           {panel === 'import' && <Import subject={subject} onDone={() => setShelf('drafts')} />}
         </Card>
       )}
-      <Select
-        label="Show"
-        className="max-w-md"
-        value={shelf}
-        onChange={(event) => setShelf(event.target.value as Shelf)}
-        options={[
-          ['drafts', 'Shared drafts to check'],
-          ['mine', 'Your drafts'],
-          ['bank', 'In the question bank'],
-        ]}
-      />
+      <div className="flex flex-wrap items-end gap-4">
+        <Select
+          label="Show"
+          className="min-w-56 flex-1 sm:max-w-md"
+          value={shelf}
+          onChange={(event) => setShelf(event.target.value as Shelf)}
+          options={[
+            ['drafts', 'Shared drafts to check'],
+            ['mine', 'Your drafts'],
+            ['bank', 'In the question bank'],
+          ]}
+        />
+        <Export key={shelf} shelf={shelf} subject={chosen} />
+      </div>
       <QuestionShelf key={shelf} shelf={shelf} subject={subject} canApprove />
+    </>
+  )
+}
+
+/** The questions that are shown, as a file that the import reads. */
+function Export({ shelf, subject }: { shelf: Shelf; subject: Subject }) {
+  const me = useMe()
+  const units = useUnits(subject.id)
+  const save = useAction(async () => {
+    const rows: BankQuestion[] = []
+    for (;;) {
+      const found = await findQuestions(shelf, me.id, subject.id, rows.length, 100)
+      rows.push(...found.rows)
+      if (rows.length >= found.total || !found.rows.length) break
+    }
+    const topics = (units.data ?? []).flatMap((unit) => unit.topics)
+    if (rows.length)
+      saveFile(
+        `questions-${subject.code || 'subject'}.csv`,
+        writeQuestionFile(rows, topics),
+        'text/csv',
+      )
+    return rows.length
+  })
+  return (
+    <>
+      <Button
+        variant="secondary"
+        busy={save.isPending}
+        disabled={!units.data}
+        onClick={() => save.mutate()}
+      >
+        Download as CSV
+      </Button>
+      <div className="basis-full empty:hidden">
+        <ActionError error={save.error} />
+        {save.isSuccess && (
+          <Notice tone={save.data ? 'success' : 'info'}>
+            {save.data
+              ? `The file has ${plural(save.data, 'question')} with ${save.data === 1 ? 'its answer' : 'their answers'}. Do not pass it on to students.`
+              : 'There are no questions to download.'}
+          </Notice>
+        )}
+      </div>
     </>
   )
 }

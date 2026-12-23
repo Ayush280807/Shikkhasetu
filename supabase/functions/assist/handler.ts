@@ -36,8 +36,15 @@ import {
 
 type Input = Caller & { body: Record<string, unknown> }
 
-function readLanguage(value: unknown): Language {
+/** A language that the platform offers at the moment. English always is. */
+async function readLanguage({ context }: Input, value: unknown): Promise<Language> {
   if (value !== 'en' && value !== 'bn' && value !== 'hi') throw invalid('Choose a language.')
+  if (value === 'en') return value
+  const { languages } = must(
+    await context.db.from('platform_settings').select('languages').single(),
+  ) as { languages: Language[] }
+  if (!languages.includes(value))
+    throw invalid('This language is not offered at the moment. Please choose another one.')
   return value
 }
 
@@ -50,7 +57,7 @@ async function generateQuestions(input: Input) {
   const count = readNumber(body.count, 'Number of questions', 1, 10)
   const difficulty = readNumber(body.difficulty, 'Difficulty', 1, 3)
   const minutes = body.minutes == null ? null : readNumber(body.minutes, 'Time limit', 1, 300)
-  const language = readLanguage(body.language)
+  const language = await readLanguage(input, body.language)
   // What to practise, in the student's own words, when the topics of a subject are not listed.
   const focus = body.focus ? readText(body.focus, 'Topic', 200) : ''
   const asked = Array.isArray(body.kinds) ? body.kinds : []
@@ -247,10 +254,11 @@ async function gradeAttempt({ user, body, context }: Input) {
 }
 
 /** A full answer to an important question. It is saved, so the AI writes each one only once. */
-async function examAnswer({ user, body, context }: Input) {
+async function examAnswer(input: Input) {
+  const { user, body, context } = input
   const key = readId(body.request_id, 'request_id')
   const id = readId(body.question_id, 'Question')
-  const language = readLanguage(body.language)
+  const language = await readLanguage(input, body.language)
   const saved = must(
     await context.db
       .from('exam_answers')
@@ -424,21 +432,24 @@ async function readImage(input: Input) {
   return result
 }
 
-export const handler = endpoint(async (input) => {
-  switch (input.body.action) {
-    case 'generate_questions':
-      return generateQuestions(input)
-    case 'grade_attempt':
-      return gradeAttempt(input)
-    case 'read_image':
-      return readImage(input)
-    case 'exam_answer':
-      return examAnswer(input)
-    case 'test_model':
-      return testModel(input)
-    case 'status':
-      return readStatus(input)
-    default:
-      throw invalid('Unknown action.')
-  }
-}, 4_000_000)
+export const handler = endpoint(
+  async (input) => {
+    switch (input.body.action) {
+      case 'generate_questions':
+        return generateQuestions(input)
+      case 'grade_attempt':
+        return gradeAttempt(input)
+      case 'read_image':
+        return readImage(input)
+      case 'exam_answer':
+        return examAnswer(input)
+      case 'test_model':
+        return testModel(input)
+      case 'status':
+        return readStatus(input)
+      default:
+        throw invalid('Unknown action.')
+    }
+  },
+  { adminBytes: 4_000_000 },
+)

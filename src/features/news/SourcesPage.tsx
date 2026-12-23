@@ -7,9 +7,11 @@ import { Select, TextArea, TextField } from '@/components/ui/fields'
 import { Finder, findIn } from '@/components/ui/Finder'
 import { Card, Disclosure, List, Page, Section } from '@/components/ui/Page'
 import { Switch } from '@/components/ui/Switch'
+import { useMe } from '@/features/auth/auth'
 import { useColleges, useUniversities } from '@/features/universities/universities'
 import { backend, load, loadChange, useAction } from '@/lib/data'
 import { formatAgo, formatDate, formatDateTime, plural } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { categories, type Category, categoryOptions, everyText, type NewsSource } from './news'
 import { Outside } from './Outside'
@@ -48,6 +50,7 @@ const states = {
 export function SourcesPage() {
   const [typed, setTyped] = useState('')
   const [state, setState] = useState('all')
+  const mayEdit = useMayEdit()
   const sources = useQuery({
     queryKey: ['news-sources', 'all'],
     refetchInterval: 60_000,
@@ -102,7 +105,14 @@ export function SourcesPage() {
                   may not be running. You can still read each page with “Read it now”.
                 </Notice>
               )}
-              <AddSource />
+              {mayEdit ? (
+                <AddSource />
+              ) : (
+                <Notice>
+                  Only the owner can add or change official pages at the moment. You can still read
+                  a page now to collect what is new.
+                </Notice>
+              )}
               <Section title={plural(shown.length, 'page')}>
                 <div className="mb-4 flex flex-wrap items-end gap-4">
                   <TextField
@@ -142,6 +152,12 @@ export function SourcesPage() {
       </Loaded>
     </Page>
   )
+}
+
+/** The owner can keep the official pages to themselves. The database enforces it. */
+function useMayEdit() {
+  const { roles } = useMe()
+  return usePlatform().data?.news_publishers !== 'owner' || roles.includes('owner')
 }
 
 const isRead = (source: Pick<FullSource, 'is_enabled' | 'way'>) =>
@@ -203,6 +219,7 @@ function SourceDetails({ source, hasReaders }: { source: FullSource; hasReaders:
     }),
   )
   const remove = useAction(() => load(db().from('news_sources').delete().eq('id', source.id)))
+  const mayEdit = useMayEdit()
   return (
     <div className="grid gap-6">
       <div className="grid gap-1">
@@ -228,6 +245,7 @@ function SourceDetails({ source, hasReaders }: { source: FullSource; hasReaders:
             label="Read this page automatically"
             checked={source.is_enabled}
             busy={change.isPending}
+            disabled={!mayEdit}
             onChange={(is_enabled) => change.mutate({ is_enabled })}
           />
           <div className="flex flex-wrap items-center gap-3">
@@ -252,25 +270,29 @@ function SourceDetails({ source, hasReaders }: { source: FullSource; hasReaders:
       )}
       <ActionError error={change.error ?? check.error ?? remove.error} />
       <Checks id={source.id} />
-      <Disclosure title="Change this page">
-        <SourceForm
-          start={source}
-          button="Save changes"
-          busy={change.isPending}
-          onSave={(values) => change.mutate(values)}
-        />
-      </Disclosure>
-      <div>
-        <ConfirmButton
-          label="Remove this page"
-          title="Remove this page?"
-          confirm="Remove"
-          busy={remove.isPending}
-          onConfirm={() => remove.mutate()}
-        >
-          It is not read any more. Notices that were collected from it stay.
-        </ConfirmButton>
-      </div>
+      {mayEdit && (
+        <>
+          <Disclosure title="Change this page">
+            <SourceForm
+              start={source}
+              button="Save changes"
+              busy={change.isPending}
+              onSave={(values) => change.mutate(values)}
+            />
+          </Disclosure>
+          <div>
+            <ConfirmButton
+              label="Remove this page"
+              title="Remove this page?"
+              confirm="Remove"
+              busy={remove.isPending}
+              onConfirm={() => remove.mutate()}
+            >
+              It is not read any more. Notices that were collected from it stay.
+            </ConfirmButton>
+          </div>
+        </>
+      )}
     </div>
   )
 }

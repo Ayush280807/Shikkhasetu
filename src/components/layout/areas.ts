@@ -15,16 +15,19 @@ import {
   House,
   Library,
   ListChecks,
+  ListTodo,
   type LucideIcon,
   Newspaper,
   PencilLine,
   School,
   Settings,
+  ShieldCheck,
   SlidersHorizontal,
   UserCheck,
   Users,
 } from 'lucide-react'
 import { covers, isStaff, type Role } from '@/features/auth/auth'
+import { type Part, partOf } from '@/lib/platform'
 
 export type Item = {
   to: string
@@ -118,7 +121,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
       group: 'Content',
       items: [
         { to: '/admin/academic', label: 'Academic structure', icon: BookOpen },
-        { to: '/admin/imports', label: 'Imports', icon: FileInput },
+        { to: '/admin/imports', label: 'Import and export', icon: FileInput },
         { to: '/admin/documents', label: 'Documents', icon: FileText },
         { to: '/admin/questions', label: 'Question bank', icon: Library },
         {
@@ -141,7 +144,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
         },
         {
           to: '/admin/reports',
-          label: 'Content reports',
+          label: 'Reports',
           icon: Flag,
           short: 'Reports',
           needs: 'reviewer',
@@ -171,6 +174,8 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
           short: 'Settings',
           needs: 'owner',
         },
+        { to: '/admin/security', label: 'Security', icon: ShieldCheck, needs: 'owner' },
+        { to: '/admin/work', label: 'Background work', icon: ListTodo },
         { to: '/admin/logs', label: 'Activity log', icon: Activity, needs: 'reviewer' },
       ],
     },
@@ -181,15 +186,23 @@ export const areaNames = { app: 'Learn', teach: 'Teach', admin: 'Admin' } as con
 export const areaOf = (pathname: string): Area =>
   pathname.startsWith('/teach') ? 'teach' : pathname.startsWith('/admin') ? 'admin' : 'app'
 
-export const areasFor = (roles: Role[]) =>
-  (['app', 'teach', 'admin'] as const).filter(
-    (area) => area === 'app' || (area === 'teach' ? roles.includes('teacher') : isStaff(roles)),
-  )
-/** The pages of an area that someone with these roles can use. */
-export const groupsFor = (area: Area, roles: Role[]) =>
+/** The pages of an area that someone with these roles can use, without the parts that are closed. */
+export const groupsFor = (area: Area, roles: Role[], closed: Part[] = []) =>
   areas[area]
     .map(({ group, items }) => ({
       group,
-      items: items.filter((item) => area !== 'admin' || covers(roles, item.needs ?? 'admin')),
+      items: items.filter((item) => {
+        const part = partOf(item.to)
+        if (part && closed.includes(part)) return false
+        return area !== 'admin' || covers(roles, item.needs ?? 'admin')
+      }),
     }))
     .filter(({ items }) => items.length)
+export const areasFor = (roles: Role[], closed: Part[] = []) =>
+  (['app', 'teach', 'admin'] as const).filter(
+    (area) =>
+      area === 'app' ||
+      (area === 'teach'
+        ? roles.includes('teacher') && groupsFor(area, roles, closed).length
+        : isStaff(roles)),
+  )

@@ -82,6 +82,8 @@ export const importKinds = {
 } satisfies Record<string, Kind>
 export type ImportKind = keyof typeof importKinds
 export const MOST_LINES = 2000
+/** Columns that an export adds for the reader. What an import brings in is always checked anew. */
+export const onlyToRead = ['verification', 'source_url']
 
 /** Reads a CSV or JSON file into records, and says what is wrong with a file that does not fit. */
 export function readRecords(kind: ImportKind, text: string): Record<string, string>[] {
@@ -122,6 +124,7 @@ export function readRecords(kind: ImportKind, text: string): Record<string, stri
     if (missing.length)
       throw new UserError(`The first line must name the columns. Missing: ${missing.join(', ')}.`)
   }
+  for (const record of records) for (const name of onlyToRead) delete record[name]
   const known = new Set([...needed, ...more])
   const unknown = [...new Set(records.flatMap((r) => Object.keys(r)))].filter((n) => !known.has(n))
   if (unknown.length)

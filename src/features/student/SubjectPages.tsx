@@ -10,7 +10,9 @@ import { paperPath } from '@/features/exam/exam'
 import { load, useAction } from '@/lib/data'
 import { db } from '@/lib/supabase'
 import { MyCurriculum } from './MyCurriculum'
+import { OfficialPattern } from './OfficialPattern'
 import {
+  type ExamPattern,
   isChecked,
   paperNote,
   practiceLink,
@@ -165,7 +167,7 @@ export function SubjectPage() {
     queryKey: ['version', versionId],
     enabled: Boolean(versionId),
     queryFn: () =>
-      load<SyllabusVersion>(
+      load<SyllabusVersion & { exam_pattern: ExamPattern | null }>(
         db().from('syllabus_versions').select('*').eq('id', versionId!).single(),
       ),
   })
@@ -261,6 +263,14 @@ export function SubjectPage() {
             </Loaded>
             {data.notes && <p className="mt-3 text-sm text-muted">{data.notes}</p>}
           </Section>
+          {version.data?.exam_pattern && (
+            <Section title="The written examination">
+              <OfficialPattern
+                pattern={version.data.exam_pattern}
+                checked={isChecked(version.data)}
+              />
+            </Section>
+          )}
           <Section title="Documents the tutor can cite">
             <Loaded query={documents}>
               {(list) =>

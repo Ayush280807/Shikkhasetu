@@ -133,7 +133,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
   if (!tutor) throw new AppError(404, 'not_found', 'This conversation no longer exists.')
   // The question itself is sent separately, and the reply will disappear.
   if (open) tutor.messages.splice(-2)
-  const language: Language = chooseLanguage(question, tutor.language)
+  const language: Language = chooseLanguage(question, tutor.language, tutor.languages)
 
   const save = async (
     answer: string,

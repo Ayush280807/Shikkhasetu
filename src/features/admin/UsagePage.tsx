@@ -5,6 +5,7 @@ import { TimeChart } from '@/components/ui/Charts'
 import { Empty, Loaded } from '@/components/ui/feedback'
 import { Select } from '@/components/ui/fields'
 import { Card, Page, Section, Stat, Stats } from '@/components/ui/Page'
+import { Table } from '@/components/ui/Table'
 import { load } from '@/lib/data'
 import { formatCount, formatDate, formatDateTime, formatUsd } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -32,43 +33,6 @@ const purposes: Record<string, string> = {
   test: 'Test by an administrator',
 }
 const purposeName = (purpose: string) => purposes[purpose] ?? purpose
-
-function Table({
-  label,
-  headings,
-  rows,
-}: {
-  label: string
-  headings: string[]
-  rows: (string | number)[][]
-}) {
-  return (
-    <div className="relative overflow-x-auto panel" role="region" aria-label={label} tabIndex={0}>
-      <table className="w-full min-w-150 text-left">
-        <thead className="border-b border-line text-sm text-muted">
-          <tr>
-            {headings.map((heading) => (
-              <th key={heading} scope="col" className="px-4 py-3 font-semibold">
-                {heading}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        <tbody className="divide-y divide-line tabular-nums">
-          {rows.map((row, i) => (
-            <tr key={i}>
-              {row.map((cell, n) => (
-                <td key={n} className="px-4 py-3">
-                  {cell}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  )
-}
 
 export function UsagePage() {
   const [days, setDays] = useState('30')

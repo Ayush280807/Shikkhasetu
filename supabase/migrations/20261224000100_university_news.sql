@@ -179,12 +179,18 @@ create table public.notification_preferences (
   work boolean not null default true
 );
 
+-- The owner decides what people are told about. Nobody is told about a part that is closed.
+create function private.tells_about(p_what text) returns boolean
+language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.platform_settings where p_what = any (notify_about) and not p_what = any (closed));
+$$;
+
 create function private.notify(p_user uuid, p_kind text, p_ref text, p_title text, p_body text, p_link text) returns void
 language sql security definer set search_path = '' as $$
   insert into public.notifications (user_id, kind, ref, title, body, link)
   select p.id, p_kind, p_ref, left(p_title, 300), left(p_body, 500), p_link
   from public.profiles p left join public.notification_preferences w on w.user_id = p.id
-  where p.id = p_user and p.status = 'active' and (p_kind <> 'paper' or coalesce(w.work, true))
+  where p.id = p_user and p.status = 'active' and (p_kind <> 'paper' or (coalesce(w.work, true) and private.tells_about('papers')))
   on conflict (user_id, kind, ref) do update set title = excluded.title, body = excluded.body, link = excluded.link,
     is_read = false, created_at = now();
 $$;
@@ -193,7 +199,7 @@ $$;
 create function private.announce_news(i public.news_items) returns void
 language plpgsql security definer set search_path = '' as $$
 begin
-  if coalesce(i.published_on, i.retrieved_at::date) < current_date - 30 then return; end if;
+  if coalesce(i.published_on, i.retrieved_at::date) < current_date - 30 or not private.tells_about('news') then return; end if;
   with readers as (
     select p.id, coalesce(w.news, 'each') as wish
     from public.profiles p
@@ -230,6 +236,7 @@ begin
     select e.user_id, 'syllabus', new.id::text, 'An official rule about your syllabus', left(new.rule, 500), '/app/subjects'
     from public.student_enrolments e join public.profiles p on p.id = e.user_id and p.status = 'active'
     where e.syllabus_version_id = new.from_version and e.admission_year between new.from_year and new.to_year
+      and private.tells_about('syllabus')
     on conflict (user_id, kind, ref) do nothing;
   end if;
   return null;
@@ -276,6 +283,18 @@ begin
   end loop;
 end $$;
 
+call private.guard_part('news', array['news_items', 'news_marks', 'university_follows'], array['news_marks', 'university_follows']);
+drop procedure private.guard_part(text, text[], text[]);
+create policy "Only while this part is open to visitors" on public.news_items as restrictive for select to anon
+  using (not exists (select 1 from public.platform_settings where 'news' = any (closed)));
+
+-- The pages that the news comes from belong to the administrators, or only to the owner.
+create function private.may_edit_sources() returns boolean
+language sql stable security definer set search_path = '' as $$
+  select case when (select news_publishers from public.platform_settings) = 'owner' then private.is_owner() else private.has_role('admin') end;
+$$;
+grant execute on function private.may_edit_sources() to authenticated;
+
 -- Everyone may know which pages are read, and when that last worked.
 grant select (id, university_id, institution_id, name, url, way, every_hours, is_enabled, checked_at, succeeded_at)
   on public.news_sources to anon, authenticated;
@@ -284,9 +303,9 @@ grant select (host, category, shows_unchecked, allows_ai, note, next_at, failure
   update (university_id, institution_id, name, url, way, category, every_hours, is_enabled, shows_unchecked, allows_ai, note),
   delete on public.news_sources to authenticated;
 create policy "Everyone reads" on public.news_sources for select to anon, authenticated using (true);
-create policy "Admins add" on public.news_sources for insert to authenticated with check ((select private.has_role('admin')));
-create policy "Admins edit" on public.news_sources for update to authenticated using ((select private.has_role('admin')));
-create policy "Admins delete" on public.news_sources for delete to authenticated using ((select private.has_role('admin')));
+create policy "Admins add" on public.news_sources for insert to authenticated with check ((select private.may_edit_sources()));
+create policy "Admins edit" on public.news_sources for update to authenticated using ((select private.may_edit_sources()));
+create policy "Admins delete" on public.news_sources for delete to authenticated using ((select private.may_edit_sources()));
 create trigger audit after insert or delete or update of university_id, institution_id, name, url, way, category, every_hours,
   is_enabled, shows_unchecked, allows_ai, note on public.news_sources for each row execute function private.audit_change();
 
@@ -384,7 +403,7 @@ $$;
 create function public.mark_news(p_item uuid, p_saved boolean default null, p_read boolean default null) returns void
 language plpgsql security definer set search_path = '' as $$
 begin
-  if not private.is_active() then
+  if not private.may_use('news') then
     raise exception 'You do not have permission to do this.' using errcode = '42501';
   end if;
   insert into public.news_marks (user_id, item_id, is_saved, is_read)
@@ -430,6 +449,10 @@ begin
     before_title := i.title;
   end if;
   if p_status = 'approved' and before <> 'approved' then perform private.require_role('admin'); end if;
+  if p_status in ('verified', 'approved') and not (case (select news_publishers from public.platform_settings)
+      when 'owner' then private.is_owner() when 'admin' then private.has_role('admin') else true end) then
+    raise exception 'The owner of the platform has decided that you cannot publish notices.' using errcode = '42501';
+  end if;
   if not exists (select 1 from public.universities where id = i.university_id) then
     raise exception 'Choose the university.' using errcode = '22023';
   end if;
@@ -610,7 +633,8 @@ language sql security definer set search_path = '' as $$
   insert into public.background_jobs (kind, key)
   select 'check_source', d.id::text from (
     select distinct on (s.host) s.id from public.news_sources s
-    where s.is_enabled and s.way <> 'link' and s.next_at <= now() and private.has_readers(s.university_id) and not exists (
+    where s.is_enabled and s.way <> 'link' and s.next_at <= now() and not private.job_waits('check_source')
+      and private.has_readers(s.university_id) and not exists (
       select 1 from public.background_jobs j join public.news_sources o on o.id::text = j.key
       where j.kind = 'check_source' and j.status in ('waiting', 'running') and o.host = s.host)
     order by s.host, s.next_at limit 10) d
@@ -626,7 +650,8 @@ begin
   if address is null then return false; end if;
   perform private.plan_checks();
   if not exists (select 1 from public.background_jobs
-        where (status = 'waiting' and run_after <= now()) or (status = 'running' and started_at < now() - interval '4 minutes'))
+        where ((status = 'waiting' and run_after <= now()) or (status = 'running' and started_at < now() - interval '4 minutes'))
+          and not private.job_waits(kind))
       or exists (select 1 from public.job_runs where finished_at is null and started_at > now() - interval '2 minutes') then
     return false;
   end if;

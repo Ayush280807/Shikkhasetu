@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/Button'
 import { ActionError, Empty, Loaded } from '@/components/ui/feedback'
 import { Segmented, TextArea } from '@/components/ui/fields'
 import { Card, Page, Pager } from '@/components/ui/Page'
+import { useMe } from '@/features/auth/auth'
 import { useAddress } from '@/lib/address'
 import { load, loadPage, useAction } from '@/lib/data'
 import { formatDateTime } from '@/lib/format'
@@ -19,32 +20,41 @@ type Report = {
   created_at: string
   question_id: string | null
   exam_question_id: string | null
+  person_id: string | null
 }
 const SIZE = 20
 
 export function ReportsPage() {
   const { get, set, page, setPage } = useAddress()
+  const isAdmin = useMe().roles.includes('admin')
   const status = get('status') === 'resolved' ? 'resolved' : 'open'
+  const person = get('person')
   const reports = useQuery({
-    queryKey: ['reports', status, page],
-    queryFn: () =>
-      loadPage<Report>(
-        db()
-          .from('content_reports')
-          .select('*', { count: 'exact' })
-          .eq('status', status)
-          .order('created_at', { ascending: false })
-          .range(page * SIZE, page * SIZE + SIZE - 1),
-      ),
+    queryKey: ['reports', status, person, page],
+    queryFn: () => {
+      let query = db().from('content_reports').select('*', { count: 'exact' }).eq('status', status)
+      if (person) query = query.eq('person_id', person)
+      return loadPage<Report>(
+        query.order('created_at', { ascending: false }).range(page * SIZE, page * SIZE + SIZE - 1),
+      )
+    },
   })
   const resolve = useAction((input: { id: string; resolution: string }) =>
     load(db().rpc('resolve_report', { p_report: input.id, p_resolution: input.resolution })),
   )
   return (
     <Page
-      title="Content reports"
-      intro="Problems that people reported in AI answers and questions. You see only the reported text."
+      title="Reports"
+      intro={`Problems that people reported in AI answers and questions${isAdmin ? ', and with people in a class' : ''}. You see only the reported text.`}
     >
+      {person && (
+        <p>
+          Only reports about one person are shown.{' '}
+          <Link to="/admin/reports" className="text-link">
+            Show all
+          </Link>
+        </p>
+      )}
       <Segmented
         legend="Show"
         className="max-w-xs"
@@ -66,11 +76,13 @@ export function ReportsPage() {
                     <Card>
                       <p className="flex flex-wrap items-center gap-2 text-sm text-muted">
                         <Badge tone="outline">
-                          {report.exam_question_id
-                            ? 'Important question'
-                            : report.question_id
-                              ? 'Question'
-                              : 'Tutor answer'}
+                          {report.person_id
+                            ? 'Person'
+                            : report.exam_question_id
+                              ? 'Important question'
+                              : report.question_id
+                                ? 'Question'
+                                : 'Tutor answer'}
                         </Badge>
                         {formatDateTime(report.created_at)}
                         {report.exam_question_id && (
@@ -79,6 +91,11 @@ export function ReportsPage() {
                             className="text-link"
                           >
                             Open the question
+                          </Link>
+                        )}
+                        {report.person_id && (
+                          <Link to={`/admin/users/${report.person_id}`} className="text-link">
+                            Open the account
                           </Link>
                         )}
                       </p>

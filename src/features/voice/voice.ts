@@ -2,27 +2,33 @@ import { useEffect, useRef, useState } from 'react'
 import { useMe } from '@/features/auth/auth'
 import { browserStore } from '@/lib/browserStore'
 import { callBackend, loadChange, useAction, UserError } from '@/lib/data'
+import { useLanguages } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { stopReading } from './player'
 import { record, type Recording } from './recorder'
 
 /** The languages people can speak, in their own words. */
-export const spoken = { auto: 'Any', en: 'English', bn: 'বাংলা', hi: 'हिन्दी' } as const
+const spoken = { auto: 'Any', en: 'English', bn: 'বাংলা', hi: 'हिन्दी' } as const
 export type SpokenLanguage = keyof typeof spoken
 
 const LANGUAGE = 'voice-language'
-/** The language chosen last on this device, or the one in which this person wants answers. */
+/**
+ * The language chosen last on this device, or the one in which this person wants answers. Comes
+ * with a function to change it and with the languages that ShikkhaSetu offers.
+ */
 export function useSpokenLanguage() {
   const me = useMe()
-  const [language, setLanguage] = useState<SpokenLanguage>(() => {
-    const saved = browserStore.get(LANGUAGE) ?? me.language ?? 'auto'
-    return Object.hasOwn(spoken, saved) ? (saved as SpokenLanguage) : 'auto'
-  })
+  const offered = useLanguages().map(([key]) => key as string)
+  const options = (Object.entries(spoken) as [SpokenLanguage, string][]).filter(
+    ([key]) => key === 'auto' || offered.includes(key),
+  )
+  const [chosen, setChosen] = useState(() => browserStore.get(LANGUAGE) ?? me.language ?? 'auto')
   const change = (next: SpokenLanguage) => {
     browserStore.set(LANGUAGE, next)
-    setLanguage(next)
+    setChosen(next)
   }
-  return [language, change] as const
+  const language = options.find(([key]) => key === chosen)?.[0] ?? 'auto'
+  return [language, change, options] as const
 }
 
 /** Sends a recording to the backend and returns what was said. */
@@ -81,7 +87,7 @@ export function useVoice(onText: (text: string) => void) {
   const [step, setStep] = useState<Step>('closed')
   const [recording, setRecording] = useState<Recording | null>(null)
   const [problem, setProblem] = useState('')
-  const [language, setLanguage] = useSpokenLanguage()
+  const [language, setLanguage, options] = useSpokenLanguage()
   // The page can draw itself again during a recording, which then needs the newest of both.
   const newest = useRef({ onText, language })
   useEffect(() => {
@@ -129,6 +135,7 @@ export function useVoice(onText: (text: string) => void) {
     problem,
     language,
     setLanguage,
+    languages: options,
     agree,
     start: () => void start(),
     open() {

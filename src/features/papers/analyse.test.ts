@@ -296,7 +296,9 @@ describe('patterns and mock papers', () => {
   it('follows an official pattern, and says what is missing', () => {
     const analysis = run([paper('a', 2023)], whole('a'))
     const mock = mockPaper(analysis, {
+      marks: 65,
       minutes: 120,
+      source_url: 'https://example.org/regulation.pdf',
       groups: [
         { name: 'Part I', marks: 5, ask: 6, answer: 4 },
         { name: 'Part II', marks: 15, ask: 5, answer: 3 },

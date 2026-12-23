@@ -9,17 +9,21 @@ import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { findIn } from '@/components/ui/Finder'
 import { Card, List, Page, Pager, Section } from '@/components/ui/Page'
 import { StateBadge } from '@/components/StateBadge'
-import { isChecked, type Verification } from '@/features/student/academics'
+import { type ExamPattern, isChecked, type Verification } from '@/features/student/academics'
 import { collegeKinds, managements, universityKinds } from '@/features/universities/universities'
 import { load, loadChange, useAction } from '@/lib/data'
 import { formatCount } from '@/lib/format'
 import { db } from '@/lib/supabase'
+import { PatternField } from './PatternField'
 
 type Row = Record<string, string | number | boolean | null> & { id: string }
+/** The one value that is not a text or a number. */
+const patternIn = (row?: Row) =>
+  (row as unknown as { exam_pattern?: ExamPattern | null } | undefined)?.exam_pattern ?? null
 type Field = {
   name: string
   label: string
-  type?: 'text' | 'number' | 'long' | 'url' | 'check' | 'date' | 'choice'
+  type?: 'text' | 'number' | 'long' | 'url' | 'check' | 'date' | 'choice' | 'pattern'
   options?: (readonly [value: string, text: string])[]
   optional?: boolean
   hint?: string
@@ -156,7 +160,8 @@ const levels: Level[] = [
     order: 'from_year',
     opens: true,
     name: (r) => String(r.label),
-    note: (r) => `Admission years ${r.from_year} to ${r.to_year ?? 'now'}`,
+    note: (r) =>
+      `Admission years ${r.from_year} to ${r.to_year ?? 'now'}${patternIn(r) ? ', with an examination pattern' : ''}`,
     reviewed: true,
     fields: [
       { name: 'label', label: 'Label' },
@@ -180,6 +185,7 @@ const levels: Level[] = [
       { name: 'source_checked_on', label: 'Source last checked on', type: 'date', optional: true },
       { name: 'published_on', label: 'Published on', type: 'date', optional: true },
       { name: 'source_status', label: 'Status on the source', optional: true },
+      { name: 'exam_pattern', label: 'Examination pattern', type: 'pattern', optional: true },
       { name: 'notes', label: 'Notes for students and reviewers', type: 'long', optional: true },
     ],
   },
@@ -337,7 +343,7 @@ export function AcademicPage() {
       intro="Open an item to see what is inside it. Copy syllabus text only from the official document."
       actions={
         <ButtonLink to="/admin/imports" variant="secondary">
-          Import a file
+          Import or export
         </ButtonLink>
       }
     >
@@ -567,7 +573,7 @@ function Review({ table, row }: { table: string; row: Row }) {
           </a>{' '}
           and compare every detail of this record with it
           {table === 'syllabus_versions' &&
-            ': the admission years, subject codes, units and topics. Read the notes about differences first'}
+            `: the admission years, subject codes, units and topics${patternIn(row) ? ', and the examination pattern' : ''}. Read the notes about differences first`}
           .
         </p>
         {row.notes && <p className="mt-2">{row.notes}</p>}
@@ -651,6 +657,7 @@ function RecordForm({
         const value = String(form.get(name) ?? '').trim()
         if (type === 'check') return [name, form.get(name) === 'on']
         if (type === 'number') return [name, value === '' ? null : Number(value)]
+        if (type === 'pattern') return [name, value ? (JSON.parse(value) as ExamPattern) : null]
         // These are dates, links or unique values, where an empty text is not allowed.
         return [name, !value && (type === 'date' || EMPTY_IS_NOTHING.has(name)) ? null : value]
       }),
@@ -675,6 +682,8 @@ function RecordForm({
       {level.fields.map(
         ({ name, label, type = 'text', optional, hint, pattern, step, options }) => {
           const value = row?.[name]
+          if (type === 'pattern')
+            return <PatternField key={name} name={name} start={patternIn(row)} />
           if (type === 'check') {
             return (
               <Choice key={name} name={name} defaultChecked={row ? value === true : true}>

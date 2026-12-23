@@ -5,7 +5,8 @@ import { PageLoading } from '@/app/PageLoading'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Notice } from '@/components/ui/feedback'
-import { covers, isStaff, type Role, useAuth } from './auth'
+import { usePlatform } from '@/lib/platform'
+import { covers, isInTeam, isStaff, type Role, useAuth } from './auth'
 import { signOut } from './session'
 import { useStaff } from './staff'
 
@@ -22,6 +23,7 @@ const only: Partial<Record<Role, string>> = {
  */
 export function RequireUser({ role, onboarding = false }: { role?: Role; onboarding?: boolean }) {
   const auth = useAuth()
+  const platform = usePlatform()
   const { pathname, search } = useLocation()
 
   if (auth.status === 'loading') return <PageLoading />
@@ -38,7 +40,7 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
   }
   if (auth.status === 'error') {
     return (
-      <Message title="We could not load your account">
+      <Message isWholePage title="We could not load your account">
         <p>Check your connection and try again.</p>
         <Button className="mt-4" onClick={auth.retry}>
           Try again
@@ -48,7 +50,7 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
   }
   if (auth.me.status !== 'active') {
     return (
-      <Message title="Your account is suspended">
+      <Message isWholePage title="Your account is suspended">
         <p>
           An administrator has paused this account. Use the contact page if you think this is a
           mistake.
@@ -59,8 +61,13 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
       </Message>
     )
   }
+  if (platform.isLoading) return <PageLoading />
+  const isAdministration = /^\/admin(\/|$)/.test(pathname)
+  // Behind /admin the server may still recognise the owner, who needs the code for it as well.
+  if (platform.data?.maintenance && !isInTeam(auth.me) && !(isAdministration && auth.me.twoStep))
+    return <Maintenance note={platform.data.maintenance_note} />
   // The team may only manage the platform, so they do not need a study profile.
-  const ready = auth.me.onboarded || isStaff(auth.me.roles) || /^\/admin(\/|$)/.test(pathname)
+  const ready = auth.me.onboarded || isStaff(auth.me.roles) || isAdministration
   if (!ready && !onboarding) return <Navigate to="/onboarding" replace />
   if (auth.me.onboarded && onboarding) return <Navigate to="/app" replace />
   if (role && !covers(auth.me.roles, role))
@@ -81,6 +88,24 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
   return <Outlet />
 }
 
+/** Shown to everyone except the team. When it is over, the page that was asked for opens by itself. */
+function Maintenance({ note }: { note: string }) {
+  const queries = useQueryClient()
+  // Everything loaded in the meantime is empty, even the roles of this person.
+  useEffect(() => () => void queries.invalidateQueries(), [queries])
+  return (
+    <Message isWholePage title="ShikkhaSetu is closed for a while">
+      <p>{note || 'We are working on the website.'}</p>
+      <p className="mt-2">
+        Everything you saved is still there. This page opens by itself when we are ready.
+      </p>
+      <Button variant="secondary" className="mt-4" onClick={() => void signOut()}>
+        Log out
+      </Button>
+    </Message>
+  )
+}
+
 const NoAccess = ({ role }: { role: Role }) => (
   <Message title="You do not have access to this page">
     <p>This page is only for {only[role]}.</p>
@@ -98,11 +123,21 @@ function Door({ role }: { role: Role }) {
   return staff.isPending || isNew ? <PageLoading /> : <NoAccess role={role} />
 }
 
-function Message({ title, children }: { title: string; children: React.ReactNode }) {
+function Message({
+  title,
+  isWholePage = false,
+  children,
+}: {
+  title: string
+  /** Without the menu around it, this is the main part of the page. */
+  isWholePage?: boolean
+  children: React.ReactNode
+}) {
+  const Tag = isWholePage ? 'main' : 'div'
   return (
-    <div className="mx-auto max-w-xl px-4 py-16">
+    <Tag className="mx-auto max-w-xl px-4 py-16">
       <h1 className="mb-5 text-3xl font-bold">{title}</h1>
       <Notice tone="warning">{children}</Notice>
-    </div>
+    </Tag>
   )
 }

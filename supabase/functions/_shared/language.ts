@@ -57,9 +57,17 @@ export function detectLanguage(text: string): Language {
   return bn > hi ? 'bn' : 'hi'
 }
 
-/** Explicit request first, then the saved preference, then the language of the message. */
-export function chooseLanguage(text: string, preference: Language | null): Language {
-  return requestedLanguage(text) ?? preference ?? detectLanguage(text)
+/**
+ * Explicit request first, then the saved preference, then the language of the message. The owner
+ * decides which languages are offered. English always is.
+ */
+export function chooseLanguage(
+  text: string,
+  preference: Language | null,
+  offered: Language[] = ['en', 'bn', 'hi'],
+): Language {
+  const wishes = [requestedLanguage(text), preference, detectLanguage(text)]
+  return wishes.find((wish) => wish && offered.includes(wish)) ?? 'en'
 }
 
 const greeting =

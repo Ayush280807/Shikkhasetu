@@ -314,11 +314,17 @@ describe('papers of one subject', () => {
     ])
     // No pattern is claimed until an administrator has entered it from an official document.
     expect(found.syllabus).toMatchObject({ pattern: null, checked: false })
+    const pattern = {
+      marks: 70,
+      minutes: 180,
+      groups: [{ name: 'A', marks: 1, ask: 10, answer: 10 }],
+      source_url: 'https://example.org/regulation.pdf',
+    }
     await d.setup(
-      `update syllabus_versions set exam_pattern = '{"marks": 70}' where id = (select syllabus_version_id from subjects where id = $1)`,
-      [subjects['PCC-CS301']],
+      'update syllabus_versions set exam_pattern = $2 where id = (select syllabus_version_id from subjects where id = $1)',
+      [subjects['PCC-CS301'], JSON.stringify(pattern)],
     )
-    expect((await group(asha, 'PCCCS301'))!.syllabus.pattern).toEqual({ marks: 70 })
+    expect((await group(asha, 'PCCCS301'))!.syllabus.pattern).toEqual(pattern)
     expect(found.units.some((unit) => unit.topics.length)).toBe(true)
     // The course is not known there, so nothing is claimed about its syllabus.
     expect((await group(asha, 'PCCCS301', burdwan))!.papers).toMatchObject([

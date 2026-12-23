@@ -8,11 +8,12 @@ import { List, Page, Pager } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
 import { useAddress } from '@/lib/address'
 import { toCsv } from '@/lib/csv'
-import { load, loadPage, useAction } from '@/lib/data'
+import { load, type Paged, useAction } from '@/lib/data'
 import { saveFile } from '@/lib/files'
 import { formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
-import { describeAction, describeDetails, logKinds } from './activity'
+import { useDebounced } from '@/lib/useDebounced'
+import { describeAction, describeDetails, findActions, logKinds } from './activity'
 
 type Entry = {
   id: number
@@ -23,6 +24,9 @@ type Entry = {
   details: Record<string, unknown>
   outcome: 'done' | 'refused' | 'failed'
   created_at: string
+  /** The names of who did it and of the account it was done to. */
+  actor: string | null
+  person: string | null
 }
 const SIZE = 50
 /** The most entries in one file. More than this has to be downloaded by month. */
@@ -43,26 +47,14 @@ function startOf(day: string, add = 0) {
   return date.toISOString()
 }
 
-/** The names of these people. Long lists are asked for in parts, because addresses have a limit. */
-async function findNames(ids: (string | null)[]) {
-  const wanted = [...new Set(ids.filter((id) => id !== null))]
-  const names = new Map<string, string>()
-  for (let i = 0; i < wanted.length; i += 100) {
-    const rows = await load<{ id: string; full_name: string }[]>(
-      db()
-        .from('profiles')
-        .select('id, full_name')
-        .in('id', wanted.slice(i, i + 100)),
-    )
-    for (const row of rows) names.set(row.id, row.full_name || 'No name')
-  }
-  return names
-}
 const outcomes = { done: 'Done', refused: 'Refused', failed: 'Failed' }
 /** Entries without a person come from the server, or from an account that no longer exists. */
-const who = (entry: Entry, names: Map<string, string>) =>
-  names.get(entry.actor_id ?? '') ??
-  (entry.details.by === 'server settings' ? 'Server settings' : 'Deleted account')
+const who = (entry: Entry) =>
+  entry.actor_id && entry.actor !== null
+    ? entry.actor || 'No name'
+    : entry.details.by === 'server settings'
+      ? 'Server settings'
+      : 'Deleted account'
 
 export function LogsPage() {
   const isOwner = useMe().roles.includes('owner')
@@ -72,46 +64,42 @@ export function LogsPage() {
   const from = startOf(get('from'))
   const to = startOf(get('to'), 1)
   const outcome = Object.hasOwn(outcomes, get('outcome')) ? get('outcome') : ''
-  const filtered = Boolean(kind || by || from || to || outcome)
+  const words = useDebounced(get('find')).trim()
+  const filtered = Boolean(kind || by || from || to || outcome || words)
 
-  function entries(first: number, last: number) {
-    let query = db()
-      .from('activity_logs')
-      .select('id, actor_id, action, entity, entity_id, details, outcome, created_at', {
-        count: 'exact',
-      })
-    if (kind) query = query.in('entity', logKinds[kind]!)
-    if (by) query = query.eq('actor_id', by)
-    if (outcome) query = query.eq('outcome', outcome)
-    if (from) query = query.gte('created_at', from)
-    if (to) query = query.lt('created_at', to)
-    return loadPage<Entry>(query.order('id', { ascending: false }).range(first, last))
-  }
+  const entries = (first: number, rows: number) =>
+    load<Paged<Entry>>(
+      db().rpc('read_log', {
+        p_text: words,
+        p_actions: words ? findActions(words) : [],
+        p_entities: kind ? logKinds[kind] : null,
+        p_outcome: outcome || null,
+        p_by: by || null,
+        p_from: from,
+        p_to: to,
+        p_first: first,
+        p_rows: rows,
+      }),
+    )
   const logs = useQuery({
-    queryKey: ['logs', kind, by, from, to, outcome, page],
+    queryKey: ['logs', words, kind, by, from, to, outcome, page],
     placeholderData: (previous) => previous,
-    queryFn: async () => {
-      const found = await entries(page * SIZE, page * SIZE + SIZE - 1)
-      const people = found.rows.map((row) => (row.entity === 'user' ? row.entity_id : null))
-      const names = await findNames([by || null, ...found.rows.map((r) => r.actor_id), ...people])
-      return { ...found, names }
-    },
+    queryFn: () => entries(page * SIZE, SIZE),
   })
   const download = useAction(async () => {
     const rows: Entry[] = []
     for (let first = 0; first < MOST; first += PART) {
-      const found = await entries(first, first + PART - 1)
+      const found = await entries(first, PART)
       rows.push(...found.rows)
       if (rows.length >= found.total || !found.rows.length) break
     }
-    const names = await findNames(rows.map((row) => row.actor_id))
     saveFile(
       `activity-log-${new Date().toISOString().slice(0, 10)}.csv`,
       toCsv([
         ['Time (UTC)', 'Person', 'What', 'Outcome', 'Record', 'Record ID', 'Details'],
         ...rows.map((row) => [
           row.created_at,
-          who(row, names),
+          who(row),
           describeAction(row.action),
           row.outcome,
           row.entity,
@@ -134,6 +122,15 @@ export function LogsPage() {
       }
     >
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <TextField
+          label="Find"
+          type="search"
+          className="col-span-2 lg:col-span-4"
+          maxLength={100}
+          placeholder="What happened, or the name of a person"
+          value={get('find')}
+          onChange={(event) => set({ find: event.target.value })}
+        />
         <Select
           label="Show"
           value={kind}
@@ -161,11 +158,11 @@ export function LogsPage() {
       </div>
       <ActionError error={download.error} />
       <Loaded query={logs}>
-        {({ rows, total, names }) => (
+        {({ rows, total }) => (
           <div>
             <p className="mb-3 flex flex-wrap gap-x-4 text-muted">
               {(total > 0 || filtered) && plural(total, 'change')}
-              {by && ` by ${names.get(by) ?? 'this account'}`}
+              {by && ` by ${(rows[0] && rows[0].actor) || 'this account'}`}
               {download.isSuccess && download.data < total && (
                 <span role="status">
                   The file has the newest {plural(download.data, 'change')}. Choose dates to get
@@ -182,7 +179,7 @@ export function LogsPage() {
               <List>
                 {rows.map((row) => {
                   const person = row.entity === 'user' && row.entity_id
-                  const name = person ? names.get(person) : undefined
+                  const name = row.person
                   return (
                     <li
                       key={row.id}
@@ -210,7 +207,7 @@ export function LogsPage() {
                         </p>
                       </div>
                       <p className="text-sm text-muted sm:text-right">
-                        {who(row, names)}
+                        {who(row)}
                         <span className="sm:hidden">, </span>
                         <time dateTime={row.created_at} className="sm:block">
                           {formatDateTime(row.created_at)}

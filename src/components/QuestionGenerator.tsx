@@ -5,7 +5,8 @@ import { ActionError } from '@/components/ui/feedback'
 import { Choice, ChoiceGroup, Select, TextField } from '@/components/ui/fields'
 import { type Subject, useUnits } from '@/features/student/academics'
 import { backend, useAction } from '@/lib/data'
-import { difficulties, languages, questionKinds } from '@/lib/format'
+import { difficulties, questionKinds } from '@/lib/format'
+import { useLanguages } from '@/lib/platform'
 
 type Generated = { question_ids: string[]; quiz_id: string | null }
 
@@ -27,6 +28,7 @@ export function QuestionGenerator({
 }) {
   const [subject, setSubject] = useState(startSubject || (subjects[0]?.id ?? ''))
   const units = useUnits(subject)
+  const offered = useLanguages()
   const generate = useAction((form: FormData) => {
     const minutes = Number(form.get('minutes') ?? 0)
     return backend<Generated>('assist', {
@@ -93,12 +95,7 @@ export function QuestionGenerator({
           defaultValue="5"
           options={['3', '5', '8', '10'].map((n) => [n, n])}
         />
-        <Select
-          label="Language"
-          name="language"
-          defaultValue={language}
-          options={Object.entries(languages)}
-        />
+        <Select label="Language" name="language" defaultValue={language} options={offered} />
         {makeQuiz && (
           <Select
             label="Time limit"

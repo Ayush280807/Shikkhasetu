@@ -15,7 +15,10 @@ export const toCsv = (rows: (string | number)[][]) =>
     )
     .join('\r\n')
 
-/** Reads CSV text, including quoted cells that contain commas, quotes or new lines. */
+/**
+ * Reads CSV text, including quoted cells that contain commas, quotes or new lines. The mark that
+ * toCsv puts before a sign is taken away again.
+ */
 export function parseCsv(text: string): string[][] {
   const rows: string[][] = [[]]
   let cell = ''
@@ -40,7 +43,9 @@ export function parseCsv(text: string): string[][] {
     } else if (char !== '\r') cell += char
   }
   rows.at(-1)!.push(cell)
-  return rows.filter((row) => row.some((value) => value.trim()))
+  return rows
+    .filter((row) => row.some((value) => value.trim()))
+    .map((row) => row.map((value) => value.replace(/^'(?=[=+\-@\t\r])/, '')))
 }
 
 export type ImportedQuestion = {
@@ -55,8 +60,38 @@ export type ImportedQuestion = {
   explanation: string
   points: number
 }
-export const csvColumns =
-  'type,topic,difficulty,question,option_a,option_b,option_c,option_d,correct,answer,explanation,hint,points'
+const LETTERS = 'abcdef'
+const columns = (letters: string) => [
+  ...['type', 'topic', 'difficulty', 'question'],
+  ...[...letters].map((letter) => `option_${letter}`),
+  ...['correct', 'answer', 'explanation', 'hint', 'points'],
+]
+/** The first line of a file with questions. Two more options, e and f, are possible. */
+export const csvColumns = columns('abcd').join(',')
+
+/** Writes questions so that readQuestionFile can read them. */
+export function writeQuestionFile(
+  questions: ImportedQuestion[],
+  topics: { id: string; name: string }[],
+) {
+  const names = new Map(topics.map((topic) => [topic.id, topic.name]))
+  const letters = questions.some((q) => q.options.length > 4) ? LETTERS : 'abcd'
+  return toCsv([
+    columns(letters),
+    ...questions.map((q) => [
+      q.kind,
+      names.get(q.topic_id ?? '') ?? '',
+      q.difficulty,
+      q.prompt,
+      ...[...letters].map((_, i) => q.options[i] ?? ''),
+      LETTERS[q.correct_option ?? -1] ?? '',
+      q.model_answer,
+      q.explanation,
+      q.hint,
+      q.points,
+    ]),
+  ])
+}
 
 /** Checks every row of a question file. Rows with a problem are listed, never guessed at. */
 export function readQuestionFile(text: string, topics: { id: string; name: string }[]) {
@@ -73,8 +108,9 @@ export function readQuestionFile(text: string, topics: { id: string; name: strin
     const problem = (reason: string) => void problems.push(`Line ${i + 2}: ${reason}`)
     const kind = get('type').toLowerCase() as QuestionKind
     const prompt = get('question')
-    const options = ['option_a', 'option_b', 'option_c', 'option_d'].map(get).filter(Boolean)
-    const correct = 'abcd'.indexOf(get('correct').toLowerCase() || '?')
+    const cells = [...LETTERS].map((letter) => get(`option_${letter}`))
+    const options = cells.filter(Boolean)
+    const correct = LETTERS.indexOf(get('correct').toLowerCase() || '?')
     const topic = get('topic')
       ? topics.find((t) => t.name.toLowerCase() === get('topic').toLowerCase())
       : undefined
@@ -92,6 +128,9 @@ export function readQuestionFile(text: string, topics: { id: string; name: strin
       return problem('points must be from 1 to 20.')
     if (kind === 'mcq' && (options.length < 2 || new Set(options).size !== options.length))
       return problem('it needs at least two different options.')
+    // With a gap, the letter of the correct option would point to another one.
+    if (kind === 'mcq' && cells.slice(0, options.length).includes(''))
+      return problem('fill the options in order, without an empty one in between.')
     if (kind === 'mcq' && (correct < 0 || correct >= options.length))
       return problem('correct must be the letter of one of the options.')
     if (kind !== 'mcq' && !get('answer')) return problem('written questions need a model answer.')

@@ -2,6 +2,7 @@ import { Badge } from '@/components/ui/Badge'
 import { Card, Section } from '@/components/ui/Page'
 import type { University } from '@/features/universities/universities'
 import { formatDate } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { categories, lastCheck, newsStates, useLatestNews, useNewsSources } from './news'
 import { Outside } from './Outside'
 
@@ -9,7 +10,8 @@ import { Outside } from './Outside'
 export function UniversityNews({ university }: { university: University }) {
   const news = useLatestNews(university.id)
   const sources = useNewsSources([university.id])
-  if (!news.data || !sources.data) return null
+  const platform = usePlatform()
+  if (!news.data || !sources.data || platform.data?.closed.includes('news')) return null
   return (
     <Section title="Official notices">
       <Card className="grid gap-5">

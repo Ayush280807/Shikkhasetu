@@ -2,9 +2,10 @@ import { LogOut, Menu, Search, Settings, User, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router'
 import { Notice } from '@/components/ui/feedback'
-import { useMe } from '@/features/auth/auth'
+import { Page } from '@/components/ui/Page'
+import { useClosed, useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
-import { usePlatform } from '@/lib/platform'
+import { type Part, partOf, parts, usePlatform } from '@/lib/platform'
 import { type Area, areaNames, areaOf, areasFor, groupsFor } from './areas'
 import { BellLink } from './BellLink'
 import { CommandMenu } from './CommandMenu'
@@ -31,8 +32,10 @@ export function AppLayout() {
   const menu = useRef<HTMLElement>(null)
   const previousPath = useRef(pathname)
   const area = areaOf(pathname)
-  const available = areasFor(me.roles)
+  const closed = useClosed()
+  const available = areasFor(me.roles, closed)
   const platform = usePlatform()
+  const part = partOf(pathname)
   const hasBar = !quiet.test(pathname)
 
   useEffect(() => {
@@ -126,7 +129,7 @@ export function AppLayout() {
             aria-label={areaNames[area]}
             className="grid content-start gap-4 lg:-mx-3 lg:-mt-1.5 lg:min-h-24 lg:flex-1 lg:gap-3 lg:scroll-py-3 lg:overflow-y-auto lg:overscroll-contain lg:px-3 lg:pt-1.5 lg:pb-3 lg:[scrollbar-width:thin]"
           >
-            {groupsFor(area, me.roles).map(({ group, items }) => (
+            {groupsFor(area, me.roles, closed).map(({ group, items }) => (
               <div key={group}>
                 {group && <p className="px-3 pb-1 text-sm font-semibold text-muted">{group}</p>}
                 <ul className="grid gap-0.5">
@@ -201,7 +204,26 @@ export function AppLayout() {
             {platform.data.notice}
           </Notice>
         )}
-        <Outlet />
+        {/* Only the team gets as far as this. Everyone else sees that the website is closed. */}
+        {platform.data?.maintenance ? (
+          <Notice tone="warning" className="rounded-none print:hidden">
+            Maintenance is on, so only the team can use the website.{' '}
+            {me.roles.includes('owner') && (
+              <Link to="/admin/settings" className="text-link">
+                Change it
+              </Link>
+            )}
+          </Notice>
+        ) : (
+          part &&
+          platform.data?.closed.includes(part) &&
+          !closed.length && (
+            <Notice tone="warning" className="rounded-none print:hidden">
+              This part is closed for everyone except the team.
+            </Notice>
+          )
+        )}
+        {part && closed.includes(part) ? <Closed part={part} /> : <Outlet />}
       </main>
       {hasBar && <BottomBar area={area} onOpen={close} />}
       <CommandMenu dialog={search} />
@@ -210,10 +232,21 @@ export function AppLayout() {
   )
 }
 
+const Closed = ({ part }: { part: Part }) => (
+  <Page title={parts[part]}>
+    <Notice tone="warning">
+      <p>This part of ShikkhaSetu is closed for now. Everything you saved in it is still there.</p>
+      <Link to="/app" className="mt-2 inline-block text-link">
+        Back to the dashboard
+      </Link>
+    </Notice>
+  </Page>
+)
+
 /** The most used pages, within reach of a thumb. */
 function BottomBar({ area, onOpen }: { area: Area; onOpen: () => void }) {
   const { roles } = useMe()
-  const items = groupsFor(area, roles)
+  const items = groupsFor(area, roles, useClosed())
     .flatMap((group) => group.items)
     .filter((item) => item.short)
   return (

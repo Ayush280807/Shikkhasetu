@@ -11,6 +11,7 @@ import { ActionError, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select } from '@/components/ui/fields'
 import { Card, Meter, Page, Section, Stat, Stats, TabLinks } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
+import { OfficialPattern } from '@/features/student/OfficialPattern'
 import { useOpenQuiz } from '@/features/student/PracticePage'
 import { load, useAction } from '@/lib/data'
 import { difficulties, plural } from '@/lib/format'
@@ -154,7 +155,7 @@ function Report({ group }: { group: PaperGroup }) {
               ) : tab === 'topics' ? (
                 <Topics group={group} analysis={found} marks={marks.data} />
               ) : tab === 'pattern' ? (
-                <Pattern analysis={found} />
+                <Pattern analysis={found} syllabus={group.syllabus} />
               ) : (
                 <Questions group={group} analysis={found} marks={marks.data} />
               )}
@@ -791,10 +792,15 @@ function NameList({
 
 // Pattern ------------------------------------------------------------------------------
 
-function Pattern({ analysis }: { analysis: Analysis }) {
+function Pattern({ analysis, syllabus }: { analysis: Analysis; syllabus: PaperGroup['syllabus'] }) {
   const { patterns, marks, kinds: found } = analysis
   return (
     <div className="grid min-w-0 gap-9">
+      {syllabus?.pattern && (
+        <Section title="The official pattern">
+          <OfficialPattern pattern={syllabus.pattern} checked={syllabus.checked} />
+        </Section>
+      )}
       <div className="grid items-start gap-6 lg:grid-cols-2">
         {marks.length > 0 && (
           <Section title="Questions by marks">

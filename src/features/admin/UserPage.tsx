@@ -40,6 +40,7 @@ type Account = {
   pictures: number
   classes_joined: number
   classes_taught: number
+  reports: number
   ai_today: number
   ai_month: number
   ai_per_day: number
@@ -179,10 +180,20 @@ function Facts({ user }: { user: Account }) {
           to={`/admin/classes?${new URLSearchParams({ find: user.full_name })}`}
           className="text-link"
         >
-          {formatCount(user.classes_taught)}
+          {plural(user.classes_taught, 'class', 'classes')}
         </Link>
       ) : (
-        '0'
+        'None'
+      ),
+    ],
+    [
+      'Reports from classes',
+      user.reports ? (
+        <Link key="reports" to={`/admin/reports?person=${user.id}`} className="text-link">
+          {plural(user.reports, 'report')}
+        </Link>
+      ) : (
+        'None'
       ),
     ],
     ...(user.teacher

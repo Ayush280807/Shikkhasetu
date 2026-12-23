@@ -13,6 +13,7 @@ import { load, useAction, UserError } from '@/lib/data'
 import { formatDateTime } from '@/lib/format'
 import { db } from '@/lib/supabase'
 import { useOpenQuiz } from './PracticePage'
+import { ReportButton } from './ReportButton'
 
 export function ClassesPage() {
   const me = useMe()
@@ -243,6 +244,12 @@ export function ClassPage() {
                 <Empty title="No resources yet" />
               )}
             </Section>
+            <div>
+              <p className="text-muted">
+                Does something in this class make you feel unsafe or treated badly?
+              </p>
+              <ReportButton person={{ classId: info.id }} label="Report the teacher" />
+            </div>
           </Page>
         ) : (
           <div className="mx-auto max-w-xl px-4 py-12">

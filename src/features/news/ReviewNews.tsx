@@ -17,6 +17,7 @@ import {
 } from '@/features/universities/universities'
 import { backend, load, loadPage, useAction } from '@/lib/data'
 import { formatDate, plural } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import {
   categories,
@@ -339,6 +340,8 @@ function Editor({
   const me = useMe()
   const navigate = useNavigate()
   const isAdmin = covers(me.roles, 'admin')
+  const publishers = usePlatform().data?.news_publishers ?? 'reviewer'
+  const mayPublish = covers(me.roles, publishers)
   const [values, setValues] = useState(start)
   const change = (part: Partial<Values>) => setValues({ ...values, ...part })
   const universities = useUniversities()
@@ -365,6 +368,7 @@ function Editor({
     },
   )
   const university = universities.data?.find((u) => u.id === values.university_id)
+  const isPublished = status === 'verified' || status === 'approved'
   const year = (text: string) => (text ? Number(text) : null)
   const press = (next: NewsStatus) => (event: MouseEvent<HTMLButtonElement>) => {
     if (event.currentTarget.form!.reportValidity()) decide.mutate(next)
@@ -500,10 +504,17 @@ function Editor({
         {decide.isSuccess && decide.data === null && (
           <Notice tone="success">Your changes are saved.</Notice>
         )}
+        {!mayPublish && (
+          <Notice>
+            At the moment only{' '}
+            {publishers === 'owner' ? 'the owner publishes' : 'administrators publish'} notices. You
+            can still sort out what is outdated or does not belong here.
+          </Notice>
+        )}
         <div className="flex flex-wrap gap-3">
           {id ? (
             <>
-              {status !== 'verified' && (
+              {mayPublish && status !== 'verified' && (
                 <Button
                   busy={decide.isPending && decide.variables === 'verified'}
                   disabled={decide.isPending || !values.url}
@@ -512,12 +523,12 @@ function Editor({
                   It matches the original
                 </Button>
               )}
-              {isAdmin && status !== 'approved' && (
+              {isAdmin && mayPublish && status !== 'approved' && (
                 <Button variant="secondary" disabled={decide.isPending} onClick={press('approved')}>
                   Approve without an official page
                 </Button>
               )}
-              {status !== 'collected' && (
+              {status !== 'collected' && (mayPublish || !isPublished) && (
                 <Button
                   type="submit"
                   variant="secondary"

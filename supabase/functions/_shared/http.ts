@@ -121,11 +121,15 @@ async function readBody(request: Request, limit: number) {
 
 const MAX_BYTES = 100_000
 
-/**
- * Wraps an action with everything a request needs before it is allowed to run. Only
- * administrators may send more than MAX_BYTES, and only to actions that set a higher limit.
- */
-export const endpoint = (action: Action, adminBytes = MAX_BYTES) =>
+type Options = {
+  /** Lets administrators send more than MAX_BYTES. */
+  adminBytes?: number
+  /** Keeps working during maintenance, so every action has to check for itself who may use it. */
+  inMaintenance?: boolean
+}
+
+/** Wraps an action with everything a request needs before it is allowed to run. */
+export const endpoint = (action: Action, { adminBytes = MAX_BYTES, inMaintenance }: Options = {}) =>
   guard(async (caller, request) => {
     let limit = MAX_BYTES
     if (Number(request.headers.get('content-length')) > limit && adminBytes > limit) {
@@ -141,7 +145,7 @@ export const endpoint = (action: Action, adminBytes = MAX_BYTES) =>
     }
     if (typeof body !== 'object' || body === null) throw invalid('The request could not be read.')
     return action({ ...caller, body: body as Record<string, unknown>, request })
-  })
+  }, inMaintenance)
 
 /** The same for a request that brings one file. Its details stand in the address. */
 export const fileEndpoint = (
@@ -154,7 +158,10 @@ export const fileEndpoint = (
   })
 
 /** The checks before every action: the website, the signed-in person and their account. */
-function guard(work: (caller: Caller, request: Request) => Promise<unknown>): Handler {
+function guard(
+  work: (caller: Caller, request: Request) => Promise<unknown>,
+  inMaintenance = false,
+): Handler {
   return async (request, context) => {
     const origin = request.headers.get('origin') ?? ''
     const allowed = context.allowedOrigins.includes(origin)
@@ -185,16 +192,22 @@ function guard(work: (caller: Caller, request: Request) => Promise<unknown>): Ha
       if (!twoStep && data.user.factors?.some((factor) => factor.status === 'verified')) {
         throw new AppError(401, 'code_needed', 'Enter the code from your authenticator app first.')
       }
-      const profile = await context.db
-        .from('profiles')
-        .select('status')
-        .eq('id', data.user.id)
-        .maybeSingle()
-      if (profile.data?.status !== 'active') {
+      const { id, email = '' } = data.user
+      const { data: state } = await context.db.rpc('caller_state', {
+        p_user: id,
+        p_two_step: twoStep,
+      })
+      if (state === 'maintenance' && !inMaintenance) {
+        throw new AppError(
+          503,
+          'maintenance',
+          'ShikkhaSetu is closed for maintenance. Please try again later.',
+        )
+      }
+      if (state !== 'active' && state !== 'maintenance') {
         throw new AppError(403, 'account', 'Your account is not active.')
       }
 
-      const { id, email = '' } = data.user
       const result = await work({ user: id, email, twoStep, signedInAt, context }, request)
       if (result instanceof Response) {
         for (const [name, value] of Object.entries(headers)) result.headers.set(name, value)

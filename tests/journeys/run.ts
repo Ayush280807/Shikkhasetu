@@ -17,7 +17,7 @@ import { Readable } from 'node:stream'
 import { isDeepStrictEqual } from 'node:util'
 import axe from 'axe-core'
 import { type BrowserContext, chromium, type Page } from 'playwright-core'
-import { createApi } from '../support/api.ts'
+import { createApi, hash } from '../support/api.ts'
 import { createDatabase } from '../support/database.ts'
 import { fakeProvider } from '../support/fakeProvider.ts'
 import { createSite } from '../support/site.ts'
@@ -40,7 +40,10 @@ const api = createApi(d, ai.provider, base)
 // An ordinary account. The address in the server's settings makes it the owner.
 await d.createUser('Admin')
 api.nameOwner('admin@example.test')
-await d.setup(`update auth.users set password = $1 where email = 'admin@example.test'`, [password])
+await d.setup(
+  `update auth.users set encrypted_password = ${hash('$1')} where email = 'admin@example.test'`,
+  [password],
+)
 await d.setup('update public.ai_limits set per_minute = 60, per_day = 200')
 
 // One address for the website and the backend.
@@ -220,6 +223,22 @@ async function logIn(p: Person, email: string) {
   await p.fill('Email', email)
   await p.fill('Password', password)
   await p.click('Log in')
+}
+/** Opens a page as if the session had to be renewed, which happens every hour. */
+async function later(p: Person, path: string) {
+  await p.page.evaluate(() => {
+    for (const key of Object.keys(localStorage)) {
+      if (!key.endsWith('-auth-token')) continue
+      localStorage[key] = JSON.stringify({ ...JSON.parse(localStorage[key]), expires_at: 1 })
+    }
+  })
+  await p.go(path)
+}
+/** Presses a button that saves a file, and reads the file. */
+async function saved(p: Person, label: string) {
+  const download = p.page.waitForEvent('download')
+  await p.click(label)
+  return readFile((await (await download).path())!, 'utf8')
 }
 
 /** A browser without a screen has no voices. This one notes what it should say. */
@@ -893,6 +912,28 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.page.goForward()
       await p.see('Not verified')
       await p.audit('admin-academic')
+      // How the written examinations are built comes from an official document.
+      const version = p.page.getByRole('listitem').filter({ hasText: 'AICTE model curriculum' })
+      await version.first().getByRole('button', { name: 'Edit', exact: true }).click()
+      await p.tick(/^An official document describes the written examinations/)
+      await p.fill('Full marks', '70')
+      await p.fill('Time in minutes', '180')
+      await p.fill('Address of the document', 'https://makautwb.ac.in/test-regulations.pdf')
+      const groups = [
+        ['Group A', '1', '10', '10'],
+        ['Group B', '5', '5', '3'],
+        ['Group C', '15', '5', '3'],
+      ] as const
+      for (const [i, group] of groups.entries()) {
+        if (i) await p.click('Add a group')
+        for (const [n, label] of ['Group', 'Marks each', 'Asked', 'To answer'].entries())
+          await p.page.getByLabel(label, { exact: true }).nth(i).fill(group[n]!)
+        if (!i) await p.see('The groups add up to 10 marks, not 70.')
+      }
+      check(!(await p.page.getByText(/^The groups add up/).count()), 'the groups do not add up')
+      await p.audit('admin-pattern')
+      await p.click('Save')
+      await p.see(/, with an examination pattern$/)
       await p.confirm('Mark as verified', 'Yes, mark as verified')
       await p.page.getByText('Verified', { exact: true }).waitFor()
     },
@@ -902,8 +943,25 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     admin,
     async (p) => {
       await p.go('/admin/academic')
-      await p.link('Import a file')
-      await p.heading('Imports')
+      await p.link('Import or export')
+      await p.heading('Import and export')
+      // What was exported can be corrected and brought in again. Here nothing was corrected.
+      await p.pick('What to export', 'universities')
+      const exported = await saved(p, 'Download as CSV')
+      await p.see('The file has 62 records.')
+      check(/^name,short_name,.*verification,source_url\r\n/.test(exported), 'wrong columns')
+      await p.pick('What the file contains', 'universities')
+      await p.page.getByLabel('CSV or JSON file').setInputFiles({
+        name: 'universities.csv',
+        mimeType: 'text/csv',
+        buffer: Buffer.from(exported),
+      })
+      await p.fill('Name of the source', 'Our own export')
+      await p.fill('Official address of the source', 'https://www.ugc.gov.in/')
+      await p.click('Check the file')
+      await p.see('There is nothing to add or change.')
+      await p.link('Import and export')
+      await p.heading('Import and export')
       await p.pick('What the file contains', 'syllabi')
       const file = (label: string) =>
         p.page.getByLabel('CSV or JSON file').setInputFiles({
@@ -961,6 +1019,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Import')
       await p.see('1 new draft added.')
       await p.see(/Line 3/)
+      await p.pick('Show', 'bank')
+      const bank = await saved(p, 'Download as CSV')
+      await p.see(/^The file has 1 question with its answer/)
+      check(/^type,topic,.*\r\n(mcq|short|long|code),/.test(bank), 'the question file is empty')
 
       await p.link('Documents')
       await p.click('Add a document')
@@ -1052,13 +1114,13 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.link('AI usage')
       await p.heading('By model and purpose')
       await p.audit('admin-usage')
-      await p.link('Content reports')
+      await p.link('Reports')
       await p.see('The example is incorrect')
       await p.audit('admin-reports')
       await p.link('Open the question')
       await p.page.waitForURL(/\/admin\/important-questions\/[0-9a-f-]+#/)
       await p.page.goBack()
-      await p.link('Content reports')
+      await p.link('Reports')
       for (let left = 1; left >= 0; left--) {
         await p.page.getByLabel('What was done').first().fill('Corrected')
         await p.click('Mark as resolved')
@@ -1139,9 +1201,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     reviewer,
     async (p) => {
       await d.createUser('Mita', ['reviewer'])
-      await d.setup(`update auth.users set password = $1 where email = 'mita@example.test'`, [
-        password,
-      ])
+      await d.setup(
+        `update auth.users set encrypted_password = ${hash('$1')} where email = 'mita@example.test'`,
+        [password],
+      )
       await p.go('/admin')
       await logIn(p, 'mita@example.test')
       await p.heading('Protect your account first')
@@ -1328,7 +1391,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.heading('Administration')
       await p.see('The functions answer')
       await p.heading('Quick controls')
-      await p.page.getByText('7 days', { exact: true }).click()
+      await p.page.getByLabel('7 days', { exact: true }).check()
       const chart = p.page.getByRole('slider', { name: 'New accounts per day' })
       await chart.focus()
       await p.page.keyboard.press('Home')
@@ -1362,17 +1425,86 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.pick('Show', 'settings')
       await p.see('Changed the platform settings')
       await p.audit('admin-logs')
-      const download = p.page.waitForEvent('download')
-      await p.click('Download as CSV')
-      const file = await readFile((await (await download).path())!, 'utf8')
+      const file = await saved(p, 'Download as CSV')
       check(file.startsWith('Time (UTC),Person,What'), 'the downloaded log has no headings')
       check(/Changed the AI settings/.test(file), 'the downloaded log misses a change')
       check(!/Imported questions/.test(file), 'the downloaded log ignores the filter')
+      // The search understands the words on this page, not only the codes in the database.
+      await p.fill('Find', 'suspended an acc')
+      await p.see('Nothing matches')
+      await p.pick('Show', '')
+      await p.see('Suspended an account')
+      check(!(await p.page.getByText('Imported questions').count()), 'the search finds too much')
       await p.link('Platform settings')
-      await p.fill('Notice for everyone', 'Maintenance on Sunday')
+      await p.fill('Notice', 'Maintenance on Sunday')
       await p.audit('admin-settings')
-      await p.click('Save')
+      await p.click('Save notice')
       await p.see('Saved.')
+    },
+  ],
+  [
+    'owner closes a part of the website, then all of it, and opens it again',
+    admin,
+    async (p) => {
+      await p.go('/admin/settings')
+      await p.turn('PYQ analysis', 'off')
+      await student.go('/app/papers')
+      await student.see('This part of ShikkhaSetu is closed for now.')
+      await student.audit('part-closed')
+      const inMenu = student.page.getByRole('link', { name: 'PYQ analysis', exact: true })
+      check(!(await inMenu.count()), 'the menu still leads to a closed part')
+      await p.go('/app/papers')
+      await p.see('This part is closed for everyone except the team.')
+      await p.go('/admin/settings')
+      await p.turn('PYQ analysis', 'on')
+
+      await p.turn('Hindi', 'off')
+      await student.go('/app/profile')
+      const languages = student.page.getByLabel('Answers in', { exact: true })
+      check(!/Hindi/.test(await languages.innerText()), 'Hindi is still offered')
+      await p.turn('Hindi', 'on')
+      await p.fill('Pictures kept in Snap & Learn', '80')
+      await p.click('Save limits')
+      await p.see('Saved.')
+
+      await p.click('Close the website')
+      await p.fill('What they read (optional)', 'We are back at 6 pm.')
+      if (shots) await p.page.screenshot({ path: join(shots, 'admin-maintenance.png') })
+      await p.click('Close it now')
+      await p.see('The website is closed for maintenance')
+      await student.go('/app/history')
+      await student.heading('ShikkhaSetu is closed for a while')
+      await student.see('We are back at 6 pm.')
+      await student.audit('maintenance')
+      await visitor.go('/register')
+      await visitor.see(/so nobody can register right now\. We are back at 6 pm\./)
+      // The team goes on working and sees why it is quiet.
+      await p.go('/app')
+      await p.heading('Welcome, Admin')
+      await p.go('/admin')
+      await p.click('Open the website')
+      await p.page.getByRole('button', { name: 'Close the website' }).waitFor()
+      await student.page.reload()
+      await student.heading('History')
+    },
+  ],
+  [
+    'owner looks at the background work and the protections',
+    admin,
+    async (p) => {
+      await d.setup(`insert into background_jobs (kind, key, status, error, finished_at)
+        select 'check_source', id::text, 'failed', 'empty', now() from news_sources
+          where name = 'Notices for the journey'`)
+      await p.link('Background work')
+      await p.heading('Background work')
+      await p.see('No notices were found on the page')
+      await p.audit('admin-work')
+      await p.click('Try again: Read an official page')
+      await p.see('1 piece of work is tried again.')
+      await p.link('Security')
+      await p.see('All protections that can be checked here are in place.')
+      await p.see(/passwords are stored as a bcrypt hash of 60 characters/)
+      await p.audit('admin-security')
     },
   ],
   [
@@ -1582,6 +1714,11 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Join class')
       await p.see('Welcome to the class')
       await p.audit('class')
+      await p.click('Report the teacher')
+      await p.fill('What happened?', 'The teacher writes rude messages')
+      await p.audit('class-report')
+      await p.click('Send report')
+      await p.see('Reported. Thank you.')
       await p.page.getByRole('link', { name: /Week 1/ }).click()
       await p.click('Open the quiz')
       await p.page.waitForURL(/attempt/)
@@ -1613,6 +1750,13 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.link('Performance')
       await p.see('Quiz average')
       await p.audit('teach-performance')
+      await p.link('Students')
+      await p.click('Report')
+      await p.fill('What happened?', 'Copied the work of others')
+      await p.audit('teach-report')
+      await p.click('Send report')
+      await p.see('Reported. Thank you.')
+      check(!(await p.page.getByText(/rude messages/).count()), 'the teacher sees the report')
     },
   ],
   [
@@ -1626,6 +1770,9 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
         .first()
         .click()
       await p.see('Binary search notes')
+      await p.heading('The written examination')
+      await p.see('70 marks in 3 hours')
+      await p.see(/^Group B: 3 of 5 questions, 5 marks each$/)
       await p.audit('subject')
       await p.link('Ask the tutor')
       await p.fill('Your question', 'How does binary search halve the sorted range?')
@@ -1637,19 +1784,41 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
+    'owner answers reports about people and logs everyone out',
+    admin,
+    async (p) => {
+      await p.go('/admin/reports')
+      await p.see('The teacher writes rude messages')
+      await p.see('Class: CSE AI 2025')
+      await p.audit('admin-reports-people')
+      await p.page
+        .getByRole('listitem')
+        .filter({ hasText: 'rude messages' })
+        .getByRole('link', { name: 'Open the account' })
+        .click()
+      await p.heading('Arun Sen')
+      await p.link('1 report')
+      await p.see(/^Only reports about one person are shown/)
+      check(!(await p.page.getByText('Copied the work').count()), 'reports about others are shown')
+      await p.fill('What was done', 'Spoke with the teacher')
+      await p.click('Mark as resolved')
+      await p.see('No open reports')
+
+      await p.go('/admin/settings')
+      await p.confirm('Log everyone out', 'Log everyone out')
+      await p.see(/^\d+ logins? ended\.$/)
+      await later(student, '/app/history')
+      await student.heading('Log in')
+      await logIn(student, 'rina@example.test')
+      await student.heading('History')
+      await p.page.reload()
+      await p.heading('Platform settings')
+    },
+  ],
+  [
     'a new password logs out every other device',
     student,
     async (p) => {
-      /** Opens a page as if the session had to be renewed, which happens every hour. */
-      const later = async (device: Person, path: string) => {
-        await device.page.evaluate(() => {
-          for (const key of Object.keys(localStorage)) {
-            if (!key.endsWith('-auth-token')) continue
-            localStorage[key] = JSON.stringify({ ...JSON.parse(localStorage[key]), expires_at: 1 })
-          }
-        })
-        await device.go(path)
-      }
       const other = await person('Rina Das')
       await other.go('/reset-password')
       await other.see('This link has expired or was already used.')

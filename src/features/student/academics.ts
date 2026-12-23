@@ -57,6 +57,13 @@ export type Stream = {
   area: string
   versions: SyllabusVersion[]
 }
+/** How written examinations are built. The database accepts no other shape. */
+export type ExamPattern = {
+  marks: number
+  minutes: number
+  groups: { name: string; marks: number; ask: number; answer: number }[]
+  source_url: string
+}
 export type Enrolment = {
   university_id: string
   /** Null when the college or the course is not in the list. Then only its name is known. */

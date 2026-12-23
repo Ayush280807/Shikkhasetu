@@ -36,7 +36,7 @@ const actions: Record<string, string> = {
   'document.reject': 'Rejected a document',
   'document.edit_text': 'Corrected the text of a document',
   'questions.import': 'Imported questions',
-  'report.resolve': 'Answered a content report',
+  'report.resolve': 'Answered a report',
   'paper.approve': 'Shared a question paper',
   'paper.reject': 'Did not share a question paper',
   'paper.delete': 'Deleted a shared question paper',
@@ -51,6 +51,9 @@ const actions: Record<string, string> = {
   'ai_models.update': 'Changed an AI model',
   'ai_limits.update': 'Changed the AI settings',
   'platform_settings.update': 'Changed the platform settings',
+  'platform_settings.sign_out_all': 'Logged everyone out',
+  'jobs.retry': 'Tried failed background work again',
+  'records.export': 'Exported academic records',
 }
 const things: Record<string, string> = {
   universities: 'a university',
@@ -84,7 +87,16 @@ export const logKinds: Record<string, string[]> = {
     'past_papers',
     'news_items',
   ],
-  settings: ['ai_models', 'ai_limits', 'platform_settings'],
+  settings: ['ai_models', 'ai_limits', 'platform_settings', 'background_jobs'],
+}
+
+/** The codes of all entries whose description contains these words. */
+export function findActions(words: string) {
+  const known = [
+    ...Object.keys(actions),
+    ...Object.keys(things).flatMap((thing) => Object.keys(verbs).map((verb) => `${thing}.${verb}`)),
+  ]
+  return known.filter((code) => describeAction(code).toLowerCase().includes(words.toLowerCase()))
 }
 
 export function describeAction(action: string) {

@@ -15,6 +15,8 @@ import {
   useUniversities,
 } from '@/features/universities/universities'
 import { load, useAction } from '@/lib/data'
+import { languages } from '@/lib/format'
+import { useLanguages } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import {
   admissionYears,
@@ -52,6 +54,8 @@ export function AcademicForm() {
 const CAMPUS = 'campus'
 const OTHER = 'other'
 const MOST_TERMS = 10
+/** So that everyone finds their language, also without reading English. */
+const ownNames: Record<string, string> = { bn: 'Bengali (বাংলা)', hi: 'Hindi (हिन्दी)' }
 
 function Form({
   universities,
@@ -63,6 +67,7 @@ function Form({
   current: ReturnType<typeof useEnrolment>['data']
 }) {
   const me = useMe()
+  const answerLanguages = useLanguages()
   const thisYear = new Date().getFullYear()
   const [university, setUniversity] = useState(current?.university_id ?? '')
   const [college, setCollege] = useState(() => {
@@ -339,9 +344,11 @@ function Form({
           defaultValue={me.language ?? ''}
           options={[
             ['', 'The language I write in'],
-            ['en', 'English'],
-            ['bn', 'Bengali (বাংলা)'],
-            ['hi', 'Hindi (हिन्दी)'],
+            ...answerLanguages.map(([key, name]) => [key, ownNames[key] ?? name] as const),
+            // A choice that is not offered at the moment stays, so that saving does not lose it.
+            ...(me.language && !answerLanguages.some(([key]) => key === me.language)
+              ? [[me.language, `${languages[me.language]} (not offered now)`] as const]
+              : []),
           ]}
           hint="You can ask for another language in any message."
         />

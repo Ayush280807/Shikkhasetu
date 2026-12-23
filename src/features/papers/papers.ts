@@ -1,9 +1,8 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useEffect } from 'react'
-import type { Verification } from '@/features/student/academics'
+import type { ExamPattern, Verification } from '@/features/student/academics'
 import { backend, load, pause } from '@/lib/data'
 import { db } from '@/lib/supabase'
-import type { ExamPattern } from './analyse'
 
 export const kinds = {
   objective: 'Choice or one word',

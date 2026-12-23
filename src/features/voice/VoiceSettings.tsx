@@ -10,7 +10,7 @@ import { type Language, languages } from '@/lib/format'
 import { changeVoiceSettings, speeds, startReading, useVoices, useVoiceSettings } from './player'
 import { canRecord } from './recorder'
 import { pickVoice, voicesFor } from './speech'
-import { spoken, type SpokenLanguage, useSpokenLanguage, useVoiceAgreement } from './voice'
+import { useSpokenLanguage, useVoiceAgreement } from './voice'
 
 const samples: Record<Language, string> = {
   en: 'Binary search halves the list in every step.',
@@ -36,7 +36,7 @@ function Speaking() {
   const me = useMe()
   const usage = useAiUsage()
   const agreement = useVoiceAgreement()
-  const [language, setLanguage] = useSpokenLanguage()
+  const [language, setLanguage, options] = useSpokenLanguage()
   return (
     <Card>
       <h3 className="text-lg font-bold">Speaking instead of typing</h3>
@@ -59,7 +59,7 @@ function Speaking() {
                     legend="Language you speak"
                     value={language}
                     onChange={setLanguage}
-                    options={Object.entries(spoken) as [SpokenLanguage, string][]}
+                    options={options}
                   />
                   <Button
                     variant="secondary"

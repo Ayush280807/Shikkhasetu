@@ -70,6 +70,19 @@ create index on public.institution_programmes (programme_id);
 
 -- Syllabus versions ----------------------------------------------------------------
 
+-- How an examination is built. Pages and the AI rely on this shape, so nothing else is accepted.
+create function private.is_exam_pattern(p jsonb) returns boolean
+language sql immutable set search_path = '' as $$
+  select p is null or coalesce(jsonb_typeof(p) = 'object' and p - array['marks', 'minutes', 'groups', 'source_url'] = '{}'
+    and p @@ '$.marks >= 1 && $.marks <= 1000 && $.minutes >= 10 && $.minutes <= 600'
+    and p ->> 'source_url' ~ '^https://\S+$' and char_length(p ->> 'source_url') <= 500
+    and case when jsonb_typeof(p -> 'groups') = 'array' then jsonb_array_length(p -> 'groups') between 1 and 10
+      and jsonb_array_length(p -> 'groups') = (select count(*) from jsonb_path_query(p, '$.groups[*] ? (
+        @.name like_regex "^[^<>]{1,40}$" && @.marks > 0 && @.marks <= 200 && @.ask >= 1 && @.ask <= 100
+        && @.answer >= 1 && @.answer <= @.ask)')) end, false);
+$$;
+grant execute on function private.is_exam_pattern(jsonb) to authenticated, service_role;
+
 alter table public.syllabus_versions
   -- Only for an autonomous college with a syllabus of its own.
   add column institution_id uuid references public.institutions (id) on delete cascade,
@@ -80,7 +93,7 @@ alter table public.syllabus_versions
   add column replaces uuid references public.syllabus_versions (id) on delete set null,
   -- How the examination is built, from an official document: {"marks": 70, "minutes": 180,
   -- "groups": [{"name": "A", "marks": 1, "ask": 10, "answer": 10}], "source_url": "https://…"}.
-  add column exam_pattern jsonb check (jsonb_typeof(exam_pattern) = 'object');
+  add column exam_pattern jsonb check (private.is_exam_pattern(exam_pattern));
 create index on public.syllabus_versions (institution_id);
 create index on public.syllabus_versions (replaces);
 
@@ -617,6 +630,7 @@ begin
       'pictures', (select count(*) from public.uploads x where x.user_id = p.id),
       'classes_joined', (select count(*) from public.class_members m where m.student_id = p.id),
       'classes_taught', (select count(*) from public.classes c where c.teacher_id = p.id),
+      'reports', (select count(*) from public.content_reports r where r.person_id = p.id),
       'ai_today', (select count(*) from public.ai_requests r where r.user_id = p.id and r.is_counted and r.status <> 'failed'
         and r.created_at >= date_trunc('day', now(), 'Asia/Kolkata')),
       'ai_month', (select count(*) from public.ai_requests r where r.user_id = p.id and r.is_counted and r.status <> 'failed'
@@ -628,40 +642,6 @@ begin
         from public.activity_logs g left join public.profiles a on a.id = g.actor_id
         where g.entity = 'user' and g.entity_id = p.id::text order by g.id desc limit 10) x))
     from public.profiles p join auth.users u on u.id = p.id where p.id = p_user);
-end;
-$$;
-
-create or replace function public.admin_dashboard(p_days int default 30) returns jsonb
-language plpgsql stable security definer set search_path = '' as $$
-declare
-  days int := least(greatest(p_days, 7), 90);
-  since timestamptz := date_trunc('day', now(), 'Asia/Kolkata') - make_interval(days => days - 1);
-begin
-  perform private.require_role('admin');
-  return (
-    with seen as (
-      select user_id, created_at as at from public.messages where role = 'user' and created_at >= since
-      union all select user_id, started_at from public.quiz_attempts where started_at >= since
-      union all select user_id, created_at from public.ai_requests where is_counted and user_id is not null and created_at >= since
-    ),
-    active as (select (at at time zone 'Asia/Kolkata')::date as day, count(distinct user_id) as n from seen group by 1),
-    joined as (select (created_at at time zone 'Asia/Kolkata')::date as day, count(*) as n from public.profiles
-      where created_at >= since group by 1),
-    asked as (select (created_at at time zone 'Asia/Kolkata')::date as day, count(*) as n from public.ai_requests
-      where is_counted and status <> 'failed' and created_at >= since group by 1)
-    select jsonb_build_object(
-      'active_people', (select count(distinct user_id) from seen),
-      'by_day', (select jsonb_agg(jsonb_build_object('day', d.day, 'joined', coalesce(j.n, 0), 'active', coalesce(a.n, 0),
-          'asked', coalesce(q.n, 0)) order by d.day)
-        from (select (g at time zone 'Asia/Kolkata')::date as day from generate_series(since, now(), interval '1 day') g) d
-        left join joined j using (day) left join active a using (day) left join asked q using (day)),
-      'streams', (select coalesce(jsonb_agg(x), '[]') from (
-        select private.course_name(e.programme_id, e.programme_name, true) as name, count(*) as students
-        from public.student_enrolments e group by 1 order by 2 desc, 1 limit 8) x),
-      'features', (select coalesce(jsonb_agg(x), '[]') from (
-        select purpose as name, count(*) as requests from public.ai_requests
-        where is_counted and status <> 'failed' and purpose <> 'test' and created_at >= since
-        group by 1 order by 2 desc) x)));
 end;
 $$;
 
@@ -750,6 +730,7 @@ begin
   select * into pref from public.learning_preferences where user_id = p_user;
   return jsonb_build_object(
     'mode', s.mode, 'subject_id', s.subject_id, 'language', pref.language, 'level', pref.level,
+    'languages', (select languages from public.platform_settings),
     'study', private.study_of(p_user),
     'subject', (select jsonb_build_object('name', x.name, 'code', x.code, 'semester', x.semester,
         'university', un.short_name, 'version', v.label, 'verified', coalesce(private.is_checked(v.verification), false),

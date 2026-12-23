@@ -212,8 +212,37 @@ $$;
 
 -- What reviewers may do ----------------------------------------------------------
 
+-- A report can also be about a person: a student reports the teacher of a class, or the teacher a
+-- student in it. Only administrators see those, and the person never learns who wrote it.
+alter table public.content_reports
+  add column person_id uuid references public.profiles (id) on delete cascade,
+  add column class_id uuid references public.classes (id) on delete set null;
+create index on public.content_reports (person_id);
+create index on public.content_reports (class_id);
+
 create policy "Reviewers read" on public.content_reports for select to authenticated
-  using ((select private.is_reviewer()));
+  using (person_id is null and (select private.is_reviewer()));
+
+-- Without a student, the report is about the teacher of the class.
+create function public.report_person(p_class uuid, p_reason text, p_student uuid default null) returns void
+language plpgsql security definer set search_path = '' as $$
+declare
+  me uuid := (select auth.uid());
+  c public.classes;
+begin
+  select * into c from public.classes where id = p_class;
+  if not private.is_active() or c.id is null or not (case
+      when p_student is null then private.belongs_to(c.id)
+      else private.teaches(c.id) and exists (
+        select 1 from public.class_members m where m.class_id = c.id and m.student_id = p_student) end) then
+    raise exception 'You cannot report this.' using errcode = '42501';
+  end if;
+  perform private.require_limit('report', 20, interval '1 day');
+  insert into public.content_reports (reporter_id, person_id, class_id, excerpt, reason)
+    values (me, coalesce(p_student, c.teacher_id), c.id, 'Class: ' || c.name, trim(p_reason));
+end;
+$$;
+grant execute on function public.report_person(uuid, text, uuid) to authenticated;
 
 -- They correct mistakes. Adding and deleting stays with administrators.
 create policy "Reviewers correct" on public.important_questions for update to authenticated
@@ -223,6 +252,9 @@ create or replace function public.resolve_report(p_report uuid, p_resolution tex
 returns void language plpgsql security definer set search_path = '' as $$
 begin
   perform private.require_reviewer();
+  if exists (select 1 from public.content_reports where id = p_report and person_id is not null) then
+    perform private.require_role('admin');
+  end if;
   update public.content_reports set status = 'resolved', resolution = trim(p_resolution),
     resolved_by = (select auth.uid()) where id = p_report;
   if not found then

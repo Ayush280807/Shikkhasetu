@@ -11,7 +11,7 @@ import { load, loadPage, useAction } from '@/lib/data'
 import { saveFile } from '@/lib/files'
 import { formatCount, formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
-import { type ImportKind, importKinds, MOST_LINES, readRecords } from './importFile'
+import { type ImportKind, importKinds, MOST_LINES, onlyToRead, readRecords } from './importFile'
 
 type Import = {
   id: string
@@ -70,13 +70,18 @@ export function ImportsPage() {
   })
   return (
     <Page
-      title="Imports"
+      title="Import and export"
       back={{ to: '/admin/academic', label: 'Academic structure' }}
       intro="Bring in universities, colleges, courses and syllabi from a file. You see every change before it is made, and you can undo it."
     >
       <Section title="New import">
         <Card className="sm:p-7">
           <NewImport />
+        </Card>
+      </Section>
+      <Section title="Export">
+        <Card className="sm:p-7">
+          <Export />
         </Card>
       </Section>
       <Section title="Earlier imports">
@@ -114,6 +119,61 @@ export function ImportsPage() {
   )
 }
 
+const kindOptions = Object.entries(importKinds).map(([key, { title }]) => [key, title] as const)
+
+function Export() {
+  const [kind, setKind] = useState<ImportKind>('courses')
+  const save = useAction(async () => {
+    const rows: Record<string, string | number>[] = []
+    for (let first = 0; first === rows.length; first += MOST_LINES)
+      rows.push(
+        ...(await load<typeof rows>(db().rpc('export_records', { p_kind: kind, p_first: first }))),
+      )
+    const { needed, more } = importKinds[kind]
+    const columns = [
+      ...needed,
+      ...more,
+      ...onlyToRead.filter((name) => rows.some((row) => name in row)),
+    ]
+    saveFile(
+      `${kind}-${new Date().toISOString().slice(0, 10)}.csv`,
+      toCsv([columns, ...rows.map((row) => columns.map((name) => row[name] ?? ''))]),
+      'text/csv',
+    )
+    return rows.length
+  })
+  return (
+    <div className="grid gap-4">
+      <div className="flex flex-wrap items-end gap-4">
+        <Select
+          label="What to export"
+          className="min-w-56 flex-1 sm:max-w-md"
+          value={kind}
+          onChange={(event) => {
+            setKind(event.target.value as ImportKind)
+            save.reset()
+          }}
+          options={kindOptions}
+        />
+        <Button variant="secondary" busy={save.isPending} onClick={() => save.mutate()}>
+          Download as CSV
+        </Button>
+      </div>
+      <p className="text-muted">
+        The file has the columns of an import, so you can correct it and bring it in again, with up
+        to {formatCount(MOST_LINES)} records at a time. The columns {onlyToRead.join(' and ')} are
+        only for reading.
+      </p>
+      <ActionError error={save.error} />
+      {save.isSuccess && (
+        <Notice tone="success">
+          {save.data ? `The file has ${plural(save.data, 'record')}.` : 'There are no records yet.'}
+        </Notice>
+      )}
+    </div>
+  )
+}
+
 function NewImport() {
   const navigate = useNavigate()
   const [kind, setKind] = useState<ImportKind>('courses')
@@ -146,7 +206,7 @@ function NewImport() {
         className="sm:max-w-md"
         value={kind}
         onChange={(event) => setKind(event.target.value as ImportKind)}
-        options={Object.entries(importKinds).map(([key, { title }]) => [key, title])}
+        options={kindOptions}
       />
       <div className="text-muted">
         <p>
@@ -253,7 +313,7 @@ export function ImportPage() {
         return (
           <Page
             title={importKinds[data.kind].title}
-            back={{ to: '/admin/imports', label: 'Imports' }}
+            back={{ to: '/admin/imports', label: 'Import and export' }}
             intro={
               <>
                 {[data.file_name, formatDateTime(data.created_at)].filter(Boolean).join(', ')}.

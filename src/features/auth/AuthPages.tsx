@@ -241,12 +241,13 @@ export function RegisterPage() {
   const platform = usePlatform()
   const redirect = useSignedInRedirect(registerPage)
   if (redirect) return redirect
-  if (platform.data?.signups_open === false) {
+  if (platform.data && (platform.data.maintenance || !platform.data.signups_open)) {
     return (
       <AuthPage {...registerPage}>
         <Notice tone="warning">
-          New registrations are paused right now. If you already have an account, you can still log
-          in.
+          {platform.data.maintenance
+            ? `ShikkhaSetu is closed for a while, so nobody can register right now. ${platform.data.maintenance_note}`
+            : 'New registrations are paused right now. If you already have an account, you can still log in.'}
         </Notice>
         <ButtonLink to="/login" className="mt-5 w-full">
           Go to log in

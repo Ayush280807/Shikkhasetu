@@ -9,7 +9,7 @@ import {
 } from 'lucide-react'
 import { type RefObject, useEffect, useId, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router'
-import { useMe } from '@/features/auth/auth'
+import { isInTeam, useClosed, useMe } from '@/features/auth/auth'
 import { areaNames, areaOf, areasFor, groupsFor } from './areas'
 
 type Command = { key: string; label: string; note: string; icon: LucideIcon; run: () => void }
@@ -17,6 +17,7 @@ type Command = { key: string; label: string; note: string; icon: LucideIcon; run
 /** A search box that jumps to any page, asks the tutor or finds a paper. Opens with Ctrl+K. */
 export function CommandMenu({ dialog }: { dialog: RefObject<HTMLDialogElement | null> }) {
   const me = useMe()
+  const closed = useClosed()
   const navigate = useNavigate()
   const { pathname } = useLocation()
   const listId = useId()
@@ -38,10 +39,10 @@ export function CommandMenu({ dialog }: { dialog: RefObject<HTMLDialogElement | 
 
   // The area that is open now comes first.
   const here = areaOf(pathname)
-  const mine = areasFor(me.roles).sort((a, b) => Number(b === here) - Number(a === here))
+  const mine = areasFor(me.roles, closed).sort((a, b) => Number(b === here) - Number(a === here))
   const pages: Command[] = [
     ...mine.flatMap((area) =>
-      groupsFor(area, me.roles).flatMap(({ items }) =>
+      groupsFor(area, me.roles, closed).flatMap(({ items }) =>
         items.map(({ to, label, icon }) => ({
           key: to,
           label,
@@ -84,7 +85,7 @@ export function CommandMenu({ dialog }: { dialog: RefObject<HTMLDialogElement | 
           icon: ListChecks,
           run: () => navigate(`/app/important-questions?${find}`),
         },
-        ...(me.roles.includes('admin') && me.twoStep
+        ...(me.roles.includes('admin') && isInTeam(me)
           ? [
               {
                 key: 'users',

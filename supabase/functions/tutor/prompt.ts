@@ -26,6 +26,8 @@ export type TutorContext = {
   mode: 'explain' | 'practice' | 'test' | 'revise'
   subject_id: string | null
   language: Language | null
+  /** The languages that the platform offers at the moment. */
+  languages: Language[]
   level: 'simple' | 'standard' | 'advanced'
   /** What the student entered about their studies. */
   study: {

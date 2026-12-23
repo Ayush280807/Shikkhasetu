@@ -42,25 +42,34 @@ export async function withAnswers(questions: BankQuestion[]) {
 export type Shelf = 'bank' | 'drafts' | 'mine'
 export const PAGE_SIZE = 10
 
+/** Some questions of a shelf with their answers, and how many there are. */
+export async function findQuestions(
+  shelf: Shelf,
+  me: string,
+  subject: string,
+  first: number,
+  size: number,
+) {
+  let query = db()
+    .from('questions')
+    .select('*', { count: 'exact' })
+    .eq('subject_id', subject)
+    .eq('in_bank', shelf === 'bank')
+  if (shelf === 'drafts') query = query.is('owner_id', null)
+  if (shelf === 'mine') query = query.eq('owner_id', me)
+  const found = await loadPage<BankQuestion>(
+    query
+      .order('created_at', { ascending: false })
+      .order('id')
+      .range(first, first + size - 1),
+  )
+  return { total: found.total, rows: await withAnswers(found.rows) }
+}
+
 export const useQuestions = (shelf: Shelf, me: string, subject: string, page: number) =>
   useQuery({
     queryKey: ['questions', shelf, subject, page],
     enabled: Boolean(subject),
     placeholderData: (previous) => previous,
-    queryFn: async () => {
-      let query = db()
-        .from('questions')
-        .select('*', { count: 'exact' })
-        .eq('subject_id', subject)
-        .eq('in_bank', shelf === 'bank')
-      if (shelf === 'drafts') query = query.is('owner_id', null)
-      if (shelf === 'mine') query = query.eq('owner_id', me)
-      const found = await loadPage<BankQuestion>(
-        query
-          .order('created_at', { ascending: false })
-          .order('id')
-          .range(page * PAGE_SIZE, page * PAGE_SIZE + PAGE_SIZE - 1),
-      )
-      return { total: found.total, rows: await withAnswers(found.rows) }
-    },
+    queryFn: () => findQuestions(shelf, me, subject, page * PAGE_SIZE, PAGE_SIZE),
   })

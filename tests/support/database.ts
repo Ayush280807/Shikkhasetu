@@ -1,5 +1,6 @@
 import { PGlite } from '@electric-sql/pglite'
 import { pg_trgm } from '@electric-sql/pglite/contrib/pg_trgm'
+import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto'
 import { vector } from '@electric-sql/pglite-pgvector'
 import { createHash } from 'node:crypto'
 import {
@@ -22,13 +23,14 @@ import { join } from 'node:path'
 const supabaseStandIn = `
   create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;
   create schema extensions; create schema auth; create schema storage;
+  create extension pgcrypto with schema extensions;
   grant usage on schema extensions, auth, storage to anon, authenticated, service_role;
   -- Supabase opens new objects to every API role by default. Copying that keeps the tests honest.
   alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
   alter default privileges in schema public grant all on functions to anon, authenticated, service_role;
   alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
   create table auth.users (id uuid primary key default gen_random_uuid(), email text unique,
-    password text, raw_user_meta_data jsonb default '{}', created_at timestamptz default now(),
+    encrypted_password text, raw_user_meta_data jsonb default '{}', created_at timestamptz default now(),
     email_confirmed_at timestamptz default now(), last_sign_in_at timestamptz default now());
   create table auth.sessions (id uuid primary key default gen_random_uuid(),
     user_id uuid references auth.users on delete cascade, created_at timestamptz default now());
@@ -52,7 +54,7 @@ const supabaseStandIn = `
 export type Row = Record<string, unknown>
 export type Database = Awaited<ReturnType<typeof createDatabase>>
 
-const extensions = { vector, pg_trgm }
+const extensions = { vector, pg_trgm, pgcrypto }
 
 /** Applies the migrations and keeps a snapshot, until a migration changes. Returns its place. */
 export async function prepareSnapshot() {

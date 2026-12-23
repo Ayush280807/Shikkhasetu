@@ -8,6 +8,7 @@ import { groupsFor } from '@/components/layout/areas'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Segmented } from '@/components/ui/fields'
 import { Card, List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
+import { Table } from '@/components/ui/Table'
 import { useMe } from '@/features/auth/auth'
 import { useStaff } from '@/features/auth/staff'
 import { load } from '@/lib/data'
@@ -22,19 +23,19 @@ import {
 } from '@/lib/format'
 import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
-import { AccountSwitches, AiSwitch, useAiKeys, useAiSettings } from './controls'
+import { AccountSwitches, AiSwitch, MaintenanceControl, useAiKeys, useAiSettings } from './controls'
+import { timerState, useFigures, useWork } from './figures'
 
 type Counts = Record<
-  | 'users'
-  | 'new_users_7d'
-  | 'teachers'
   | 'pending_teachers'
-  | 'documents_approved'
   | 'documents_waiting'
   | 'unverified_syllabi'
   | 'unchecked_sets'
   | 'open_reports'
-  | 'bank_questions'
+  | 'papers_waiting'
+  | 'news_waiting'
+  | 'sources_failing'
+  | 'jobs_failed'
   | 'spent_usd'
   | 'budget_usd',
   number
@@ -54,7 +55,7 @@ type System = Record<
   | 'documents_failed',
   number
 > & { last_answer_at: string | null; last_failure: string | null }
-type Figures = {
+type Activity = {
   active_people: number
   by_day: { day: string; joined: number; active: number; asked: number }[]
   streams: { name: string; students: number }[]
@@ -142,20 +143,7 @@ function Overview() {
           </Section>
         )}
       </div>
-      <Loaded query={overview}>
-        {(o) => (
-          <Stats>
-            <Stat
-              label="Accounts"
-              value={formatCount(o.users)}
-              note={`${formatCount(o.new_users_7d)} new in 7 days`}
-            />
-            <Stat label="Teachers" value={formatCount(o.teachers)} />
-            <Stat label="Bank questions" value={formatCount(o.bank_questions)} />
-            <Stat label="Approved documents" value={formatCount(o.documents_approved)} />
-          </Stats>
-        )}
-      </Loaded>
+      <Platform />
       <Activity />
       <Section title="System">
         <div className="grid grid-cols-1 gap-5">
@@ -179,6 +167,80 @@ function Overview() {
   )
 }
 
+/** What is on the platform and how much it is used. */
+function Platform() {
+  const figures = useFigures()
+  return (
+    <Loaded query={figures}>
+      {(f) => (
+        <>
+          <Section title="On the platform">
+            <Stats>
+              <Stat
+                label="Students"
+                value={formatCount(f.students)}
+                note={`${formatCount(f.study_profiles)} with a study profile`}
+              />
+              <Stat label="Teachers" value={formatCount(f.teachers)} />
+              <Stat
+                label="Administrators"
+                value={formatCount(f.administrators)}
+                note={plural(f.reviewers, 'reviewer')}
+              />
+              <Stat
+                label="Universities"
+                value={formatCount(f.universities)}
+                note={plural(f.colleges, 'college')}
+              />
+              <Stat
+                label="Courses"
+                value={formatCount(f.courses)}
+                note={`${formatCount(f.courses_with_syllabus)} with a syllabus`}
+              />
+              <Stat
+                label="Question papers"
+                value={formatCount(f.papers)}
+                note={`${formatCount(f.papers_shared)} shared, ${formatCount(f.papers_sorted)} analysed by the AI`}
+              />
+              <Stat
+                label="Questions"
+                value={formatCount(f.bank_questions)}
+                note={`in the bank, ${formatCount(f.paper_questions)} from papers`}
+              />
+              <Stat
+                label="Mock tests"
+                value={formatCount(f.mock_tests)}
+                note={plural(f.practice_sets, 'practice set')}
+              />
+            </Stats>
+          </Section>
+          <Section title="How much it is used">
+            <Table
+              isNarrow
+              label="How much the platform is used"
+              headings={['', ...f.use.map((u) => (u.days === 1 ? '24 hours' : `${u.days} days`))]}
+              rows={(
+                [
+                  ['New accounts', 'joined'],
+                  ['Active people', 'active'],
+                  ['Practice and tests begun', 'tests'],
+                  ['Question papers added', 'papers'],
+                  ['AI answers', 'answers'],
+                  ['Failed AI requests', 'failures'],
+                  ['Estimated AI cost', 'usd'],
+                ] as const
+              ).map(([label, key]) => [
+                label,
+                ...f.use.map((u) => (key === 'usd' ? formatUsd(u.usd) : formatCount(u[key]))),
+              ])}
+            />
+          </Section>
+        </>
+      )}
+    </Loaded>
+  )
+}
+
 type TasksProps = { overview: Counts; system?: System; isOwner: boolean }
 
 function Tasks({ overview: o, system, isOwner }: TasksProps) {
@@ -191,7 +253,15 @@ function Tasks({ overview: o, system, isOwner }: TasksProps) {
     })),
     ...[
       { count: o.pending_teachers, label: 'Teacher applications to review', to: '/admin/teachers' },
-      { count: o.open_reports, label: 'Content reports to answer', to: '/admin/reports' },
+      { count: o.open_reports, label: 'Reports to answer', to: '/admin/reports' },
+      { count: o.papers_waiting, label: 'Question papers to review', to: '/admin/papers' },
+      { count: o.news_waiting, label: 'Official notices to review', to: '/admin/news' },
+      {
+        count: o.sources_failing,
+        label: 'Official pages that cannot be read',
+        to: '/admin/news/sources',
+      },
+      { count: o.jobs_failed, label: 'Background work that failed', to: '/admin/work' },
       {
         count: system?.documents_failed ?? 0,
         label: 'Documents that could not be processed',
@@ -245,6 +315,7 @@ function Controls() {
     <Card className="grid gap-4">
       <Loaded query={settings}>{({ limits }) => <AiSwitch limits={limits} />}</Loaded>
       <AccountSwitches />
+      <MaintenanceControl />
       <p className="border-t border-line pt-4 text-muted">
         {platform.data?.notice
           ? `Everyone sees this notice: “${platform.data.notice}” `
@@ -268,7 +339,7 @@ function Activity() {
   const figures = useQuery({
     queryKey: ['admin-dashboard', days],
     placeholderData: (previous) => previous,
-    queryFn: () => load<Figures>(db().rpc('admin_dashboard', { p_days: Number(days) })),
+    queryFn: () => load<Activity>(db().rpc('admin_dashboard', { p_days: Number(days) })),
   })
   return (
     <Section
@@ -351,6 +422,9 @@ function SystemStatus({ system: s }: { system: System }) {
   const settings = useAiSettings()
   const keys = useAiKeys()
   const missing = useMissingKeys()
+  const work = useWork()
+  const timer = work.data && timerState(work.data)
+  const waiting = work.data?.kinds.reduce((sum, kind) => sum + kind.waiting, 0) ?? 0
   const people = (count: number, words: string, state: string) =>
     count > 0 && (
       <Link key={state} to={`/admin/users?state=${state}`} className="text-link">
@@ -362,7 +436,7 @@ function SystemStatus({ system: s }: { system: System }) {
     people(s.suspended, 'suspended', 'suspended'),
   ].filter(Boolean)
   return (
-    <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+    <dl className="grid grid-cols-1 overflow-hidden panel sm:grid-cols-2 lg:grid-cols-3">
       <Status title="Backend" ok={!keys.error}>
         {keys.isPending
           ? 'Checking'
@@ -402,6 +476,14 @@ function SystemStatus({ system: s }: { system: System }) {
           ? `${formatCount(s.documents_processing)} processing, ${formatCount(s.documents_failed)} failed`
           : 'Nothing is waiting to be processed'}
       </Status>
+      <Status title="Background work" ok={timer?.[0] ?? true}>
+        {timer ? timer[1] : 'Checking'}
+        <span className="block">
+          <Link to="/admin/work" className="text-link">
+            {plural(waiting, 'piece')} of work waiting
+          </Link>
+        </span>
+      </Status>
       <Status title="Storage" ok>
         {formatBytes(s.database_bytes)} in the database, {formatBytes(s.file_bytes)} in{' '}
         {plural(s.files, 'file')}
@@ -414,7 +496,7 @@ function SystemStatus({ system: s }: { system: System }) {
 function Status({ title, ok, children }: { title: string; ok: boolean; children: ReactNode }) {
   const Icon = ok ? CircleCheck : CircleAlert
   return (
-    <div className="relative min-w-0 bg-surface p-5 pl-13">
+    <div className="relative -mr-px -mb-px min-w-0 border-r border-b border-line p-5 pl-13">
       <dt className="font-semibold text-heading">
         <Icon
           aria-hidden="true"

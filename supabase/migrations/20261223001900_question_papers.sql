@@ -184,6 +184,8 @@ begin
       using ((select private.is_active()))', t);
   end loop;
 end $$;
+call private.guard_part('papers', array['past_papers', 'past_paper_pages', 'past_questions', 'question_marks'],
+  array['past_papers', 'question_marks']);
 
 grant select on public.background_jobs, public.job_runs to authenticated;
 create policy "Admins read" on public.background_jobs for select to authenticated using ((select private.has_role('admin')));
@@ -270,11 +272,11 @@ language sql stable security definer set search_path = '' as $$
 $$;
 grant execute on function private.page_access(text) to authenticated;
 create policy "Read pages of papers" on storage.objects for select to authenticated
-  using (bucket_id = 'papers' and (select private.is_active()) and private.page_access(name) is not null);
+  using (bucket_id = 'papers' and (select private.may_use('papers')) and private.page_access(name) is not null);
 create policy "Add pages to a new paper" on storage.objects for insert to authenticated
-  with check (bucket_id = 'papers' and (select private.is_active()) and private.page_access(name) = 'new');
+  with check (bucket_id = 'papers' and (select private.may_use('papers')) and private.page_access(name) = 'new');
 create policy "Delete pages of own papers" on storage.objects for delete to authenticated
-  using (bucket_id = 'papers' and (select private.is_active()) and (private.page_access(name) in ('new', 'own')
+  using (bucket_id = 'papers' and (select private.may_use('papers')) and (private.page_access(name) in ('new', 'own')
     or (private.page_access(name) = 'review' and (select private.has_role('admin')))));
 
 -- Adding a paper ---------------------------------------------------------------------
@@ -335,9 +337,11 @@ language plpgsql security definer set search_path = '' as $$
 declare
   me uuid := (select auth.uid());
   is_staff boolean := private.has_role('teacher') or private.is_reviewer();
+  s public.platform_settings;
   r public.past_papers;
   new_id uuid;
 begin
+  select * into s from public.platform_settings;
   if not private.is_active() or not exists (select 1 from public.profiles where id = me and onboarded_at is not null) then
     raise exception 'Set up your profile first.' using errcode = '42501';
   end if;
@@ -345,12 +349,12 @@ begin
     raise exception 'A paper can have 1 to 16 pages.' using errcode = '22023';
   end if;
   r := private.clean_paper(p_details);
-  if (select count(*) from public.past_papers where user_id = me) >= (case when is_staff then 1000 else 60 end) then
+  if (select count(*) from public.past_papers where user_id = me) >= (case when is_staff then 1000 else s.papers_kept end) then
     raise exception 'You have reached the number of papers that you can keep. Delete one that you no longer need.' using errcode = '22023';
   end if;
-  perform private.require_limit('papers', case when is_staff then 100 else 12 end, interval '1 day');
+  perform private.require_limit('papers', case when is_staff then 100 else s.papers_per_day end, interval '1 day');
   -- Every page that has to be read costs one request to the AI, which everyone shares.
-  perform private.require_limit('paper_pages', case when is_staff then 400 else 48 end, interval '1 day')
+  perform private.require_limit('paper_pages', case when is_staff then 400 else s.paper_pages_per_day end, interval '1 day')
     from jsonb_array_elements(p_pages) g where trim(coalesce(g ->> 'content', '')) = '';
 
   insert into public.past_papers (user_id, university_id, institution_id, programme_id, course, term, subject_id,
@@ -394,7 +398,7 @@ language plpgsql security definer set search_path = '' as $$
 declare me uuid := (select auth.uid());
 begin
   perform 1 from public.past_papers where id = p_paper and user_id = me and status = 'uploading' for update;
-  if not found or not private.is_active() then
+  if not found or not private.may_use('papers') then
     raise exception 'This paper was not found.' using errcode = 'P0002';
   end if;
   if exists (select 1 from public.past_paper_pages g where g.paper_id = p_paper and g.has_picture and not exists (
@@ -412,7 +416,7 @@ create function public.save_paper_details(p_paper uuid, p_details jsonb) returns
 language plpgsql security definer set search_path = '' as $$
 declare r public.past_papers;
 begin
-  if not private.is_active() or not private.can_edit_paper(p_paper) then
+  if not private.may_use('papers') or not private.can_edit_paper(p_paper) then
     raise exception 'You cannot change this paper.' using errcode = '42501';
   end if;
   r := private.clean_paper(p_details);
@@ -430,7 +434,7 @@ $$;
 create function public.save_page_text(p_paper uuid, p_page int, p_content text) returns void
 language plpgsql security definer set search_path = '' as $$
 begin
-  if not private.is_active() or not private.can_edit_paper(p_paper) then
+  if not private.may_use('papers') or not private.can_edit_paper(p_paper) then
     raise exception 'You cannot change this paper.' using errcode = '42501';
   end if;
   update public.past_paper_pages set content = trim(p_content), origin = 'person', status = 'read', unclear = '{}'
@@ -450,7 +454,7 @@ language plpgsql security definer set search_path = '' as $$
 declare p public.past_papers;
 begin
   select * into p from public.past_papers where id = p_paper for update;
-  if p.id is null or p.status = 'uploading' or not private.is_active() or not private.can_edit_paper(p_paper) then
+  if p.id is null or p.status = 'uploading' or not private.may_use('papers') or not private.can_edit_paper(p_paper) then
     raise exception 'You cannot change this paper.' using errcode = '42501';
   end if;
   perform private.require_limit('read_again', 40, interval '1 day');
@@ -576,6 +580,13 @@ begin
 end;
 $$;
 
+-- Work for a closed part of the website, and during maintenance, stays in the list until later.
+create function private.job_waits(p_kind text) returns boolean
+language sql stable security definer set search_path = '' as $$
+  select exists (select 1 from public.platform_settings where maintenance
+    or case when p_kind in ('read_page', 'sort_paper') then 'papers' when p_kind = 'check_source' then 'news' end = any (closed));
+$$;
+
 -- Takes the next piece of work, for one person or for anyone. A program that was stopped in the
 -- middle leaves its job behind, and after a few minutes someone else takes it over.
 create function public.claim_job(p_user uuid default null) returns jsonb
@@ -585,7 +596,7 @@ begin
   loop
     select * into j from public.background_jobs
       where ((status = 'waiting' and run_after <= now()) or (status = 'running' and started_at < now() - interval '4 minutes'))
-        and (p_user is null or user_id = p_user)
+        and (p_user is null or user_id = p_user) and not private.job_waits(kind)
       order by run_after, id for update skip locked limit 1;
     if j.id is null then return null; end if;
     exit when j.attempts < 5;
@@ -650,7 +661,7 @@ language plpgsql security definer set search_path = '' as $$
 declare p public.past_papers;
 begin
   select * into p from public.past_papers where id = p_paper and user_id = (select auth.uid()) for update;
-  if p.id is null or not private.is_active() then
+  if p.id is null or not private.may_use('papers') then
     raise exception 'This paper was not found.' using errcode = 'P0002';
   end if;
   if p_share then
@@ -725,7 +736,7 @@ $$;
 -- Every subject of the student, and every other subject for which the student has added a paper.
 create function public.paper_groups() returns jsonb
 language sql stable security definer set search_path = '' as $$
-  with me as (select (select auth.uid()) as id where private.is_active()),
+  with me as (select (select auth.uid()) as id where private.may_use('papers')),
   mine as (
     select distinct on (e.university_id, private.subject_key(s.code, s.name)) e.university_id, private.subject_key(s.code, s.name) as key,
       s.id as subject_id, s.name, s.code, s.semester
@@ -757,7 +768,7 @@ $$;
 -- true, false, or null when one of the two is not known.
 create function public.paper_group(p_university uuid, p_key text) returns jsonb
 language sql stable security definer set search_path = '' as $$
-  with me as (select (select auth.uid()) as id where private.is_active()),
+  with me as (select (select auth.uid()) as id where private.may_use('papers')),
   papers as (
     select p.*, p.user_id is not null as is_own, private.version_for(p.programme_id, p.institution_id, private.exam_batch(p)) as version
     from me join public.past_papers p on p.university_id = p_university and p.subject_key = p_key
@@ -811,8 +822,8 @@ declare
   quiz uuid;
   new_id uuid;
 begin
-  if not private.is_active() then
-    raise exception 'Your account is not active.' using errcode = '42501';
+  if not private.may_use('papers') then
+    raise exception 'You cannot use question papers at the moment.' using errcode = '42501';
   end if;
   if cardinality(p_questions) is null or cardinality(p_questions) not between 1 and 60 then
     raise exception 'Choose 1 to 60 questions.' using errcode = '22023';
@@ -862,7 +873,7 @@ language sql stable security definer set search_path = '' as $$
     select p.id, p.exam_year, p.exam_session from public.subjects s
     join public.student_enrolments e on e.user_id = p_user
     join public.past_papers p on p.university_id = e.university_id and p.subject_key = private.subject_key(s.code, s.name)
-      and p.status = 'ready' and (p.user_id = p_user or p.sharing = 'approved')
+      and p.status = 'ready' and (p.user_id = p_user or p.sharing = 'approved') and private.is_part_open('papers')
     where s.id = p_subject and (s.owner_id is null or s.owner_id = p_user)
   ),
   wanted as (

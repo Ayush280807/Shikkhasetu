@@ -4,11 +4,12 @@ import { AiNotice } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
-import { useMe } from '@/features/auth/auth'
+import { useClosed, useMe } from '@/features/auth/auth'
 import { useNews } from '@/features/news/news'
 import { NewsForYou } from '@/features/news/NewsList'
 import { VoiceInput } from '@/features/voice/VoiceInput'
 import { formatCount, formatDate, formatDateTime, modes, plural } from '@/lib/format'
+import { partOf } from '@/lib/platform'
 import { practiceLink, reviseLink, useCurriculum, useDashboard } from './academics'
 
 const actions = [
@@ -32,7 +33,9 @@ export function DashboardPage() {
   const me = useMe()
   const dashboard = useDashboard()
   const studies = useCurriculum()
+  const closed = useClosed()
   const news = useNews({ view: 'mine', category: '', query: '', page: 0 }, 3)
+  const open = actions.filter(({ to }) => !closed.includes(partOf(to)!))
   return (
     <Page
       title={me.name ? `Welcome, ${me.name.split(' ')[0]}` : 'Welcome'}
@@ -71,8 +74,10 @@ export function DashboardPage() {
       )}
       <div className="grid gap-4">
         <AskBox />
-        <ul className="grid gap-3 sm:grid-cols-3 sm:gap-4">
-          {actions.map(({ to, label, note, icon: Icon }) => (
+        <ul
+          className={`grid gap-3 sm:gap-4 ${open.length === 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}
+        >
+          {open.map(({ to, label, note, icon: Icon }) => (
             <li key={to}>
               <Link to={to} className="flex h-full items-center gap-4 panel p-4 lift sm:p-5">
                 <Icon aria-hidden="true" className="size-6 shrink-0 text-accent" />

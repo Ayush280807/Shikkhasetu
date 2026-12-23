@@ -1,5 +1,6 @@
 import { createContext, use } from 'react'
 import type { Language } from '@/lib/format'
+import { type Part, usePlatform } from '@/lib/platform'
 
 export type Role = 'student' | 'teacher' | 'reviewer' | 'admin' | 'owner'
 /** Whether someone may open pages for this role. The database checks every action itself. */
@@ -38,6 +39,16 @@ export function useMe(): Me {
   const { me } = useAuth()
   if (!me) throw new Error('useMe was used on a page that does not require sign-in.')
   return me
+}
+
+/** Someone from the team who has entered the code from the authenticator app. */
+export const isInTeam = (me: Me) => isStaff(me.roles) && me.twoStep
+
+/** The parts of the website that are closed for this person. The team can still open them. */
+export function useClosed(): Part[] {
+  const me = useMe()
+  const { data } = usePlatform()
+  return isInTeam(me) ? [] : (data?.closed ?? [])
 }
 
 /** Where to go after signing in. Only paths inside this site are allowed. */

@@ -25,7 +25,8 @@ import { ReportButton } from '@/features/student/ReportButton'
 import { ReadAloud } from '@/features/voice/ReadAloud'
 import { browserStore } from '@/lib/browserStore'
 import { backend, load } from '@/lib/data'
-import { type Language, languages, plural } from '@/lib/format'
+import { type Language, plural } from '@/lib/format'
+import { useLanguages } from '@/lib/platform'
 import { openDb } from '@/lib/openDb'
 import {
   asList,
@@ -572,6 +573,7 @@ function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
   const { status, me } = useAuth()
   const { pathname } = useLocation()
   const [language, setLanguage] = useState<Language | null>(null)
+  const offered = useLanguages()
   const signedIn = status === 'signedIn'
   const ask = `Help me understand this ${question.marks}-mark question: ${question.prompt}`
   const inside = pathname.startsWith('/app/') ? pathname : `/app${pathname}`
@@ -589,7 +591,9 @@ function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
             !language && (
               <button
                 type="button"
-                onClick={() => setLanguage(me?.language ?? 'en')}
+                onClick={() =>
+                  setLanguage(offered.find(([key]) => key === me?.language)?.[0] ?? 'en')
+                }
                 className={`${link} min-h-11 cursor-pointer`}
               >
                 Full answer
@@ -605,7 +609,12 @@ function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
           ))}
       </div>
       {language && (
-        <FullAnswer question={question.id} language={language} onLanguage={setLanguage} />
+        <FullAnswer
+          question={question.id}
+          language={language}
+          offered={offered}
+          onLanguage={setLanguage}
+        />
       )}
       {signedIn && <ReportButton examQuestionId={question.id} />}
     </div>
@@ -616,10 +625,12 @@ function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
 function FullAnswer({
   question,
   language,
+  offered,
   onLanguage,
 }: {
   question: string
   language: Language
+  offered: [Language, string][]
   onLanguage: (language: Language) => void
 }) {
   const answer = useQuery({
@@ -648,7 +659,7 @@ function FullAnswer({
           className="min-w-36"
           value={language}
           onChange={(event) => onLanguage(event.target.value as Language)}
-          options={Object.entries(languages)}
+          options={offered}
         />
       </div>
       {answer.isFetching && !answer.data ? (

@@ -264,6 +264,53 @@ describe('an administrator', () => {
   })
 })
 
+describe('the settings of the owner', () => {
+  it('during maintenance let in only the team, a new owner, and whoever leaves', async () => {
+    const leaving = await api.signIn(await d.createUser('Leaving'))
+    const boss = await api.signIn(await d.createUser('Newboss'))
+    await d.setup('update platform_settings set maintenance = true')
+    for (const name of ['tutor', 'assist', 'jobs', 'news', 'ingest', 'voice']) {
+      const answer = await call(name, { action: 'status' })
+      expect([answer.status, answer.body.code], name).toEqual([503, 'maintenance'])
+    }
+    expect((await call('assist', { action: 'status' }, asAdmin)).status).toBe(200)
+    const halfway = await api.signIn(admin, 'aal1')
+    expect((await call('assist', { action: 'status' }, halfway)).status).toBe(503)
+
+    // What the account function does for the team is still only for the team.
+    const target = await d.setup<{ id: string }>('select id from profiles where id = $1', [student])
+    expect(
+      (await call('account', { action: 'confirm_email', user_id: target[0]!.id })).status,
+    ).toBe(403)
+    api.nameOwner('newboss@example.test')
+    expect((await call('account', { action: 'enter' }, boss)).body).toMatchObject({
+      is_owner: true,
+    })
+    api.nameOwner('')
+    expect((await call('account', { confirm: 'DELETE' }, leaving)).body).toEqual({ deleted: true })
+    await d.setup('update platform_settings set maintenance = false')
+  })
+
+  it('decide in which languages the AI writes', async () => {
+    const ask = (language: string) =>
+      call('assist', {
+        action: 'exam_answer',
+        request_id: randomUUID(),
+        question_id: randomUUID(),
+        language,
+      })
+    await d.setup(`update platform_settings set languages = '{en,hi}'`)
+    const refused = await ask('bn')
+    expect([refused.status, refused.body.message]).toEqual([
+      400,
+      expect.stringMatching(/not offered/),
+    ])
+    // English and Hindi get as far as looking for the question, which does not exist.
+    for (const language of ['en', 'hi']) expect((await ask(language)).status).toBe(404)
+    await d.setup(`update platform_settings set languages = '{en,bn,hi}'`)
+  })
+})
+
 describe('opening the administration', () => {
   const enter = (client: SupabaseClient) => call('account', { action: 'enter' }, client)
 

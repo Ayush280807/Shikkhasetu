@@ -13,6 +13,7 @@ import { useEnrolment } from '@/features/student/academics'
 import { useUniversities } from '@/features/universities/universities'
 import { load, loadChange, loadPage, useAction } from '@/lib/data'
 import { formatAgo, plural } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { categoryOptions, type Notification, useFollows, useUnread } from './news'
 
@@ -182,6 +183,7 @@ function Preferences() {
 function Choices({ start }: { start: Wishes | null }) {
   const me = useMe()
   const queries = useQueryClient()
+  const told = usePlatform().data?.notify_about
   // Nothing is stored for a person until the first change.
   const stored = useRef(start)
   const [wishes, setWishes] = useState(start ?? usual)
@@ -205,6 +207,19 @@ function Choices({ start }: { start: Wishes | null }) {
   const { news, muted, work } = wishes
   return (
     <>
+      {told && told.length < 3 && (
+        <Notice tone="warning">
+          Some notifications are switched off for everybody at the moment:{' '}
+          {[
+            !told.includes('news') && 'university news',
+            !told.includes('papers') && 'question papers',
+            !told.includes('syllabus') && 'changes of a syllabus',
+          ]
+            .filter(Boolean)
+            .join(', ')}
+          . Your choices here are kept.
+        </Notice>
+      )}
       <Section title="University news">
         <Card className="grid gap-6">
           <Segmented
@@ -256,10 +271,12 @@ function Choices({ start }: { start: Wishes | null }) {
           />
         </Card>
       </Section>
-      <Notice>
-        An official rule that moves your batch to another syllabus is always told to you, because it
-        changes what you have to learn.
-      </Notice>
+      {(!told || told.includes('syllabus')) && (
+        <Notice>
+          An official rule that moves your batch to another syllabus is always told to you, because
+          it changes what you have to learn.
+        </Notice>
+      )}
     </>
   )
 }

@@ -49,6 +49,9 @@ describe('language', () => {
     expect(chooseLanguage('Explain stacks in Bengali', 'hi')).toBe('bn')
     expect(chooseLanguage('Explain stacks', 'hi')).toBe('hi')
     expect(chooseLanguage('স্ট্যাক কী?', null)).toBe('bn')
+    // The owner has switched Bengali off.
+    expect(chooseLanguage('স্ট্যাক কী?', null, ['en', 'hi'])).toBe('en')
+    expect(chooseLanguage('Explain stacks in Bengali', 'hi', ['en', 'hi'])).toBe('hi')
   })
   it('answers plain greetings, but not greetings that contain a question', () => {
     for (const text of ['Hi', 'hello!', 'Good morning', 'নমস্কার', 'नमस्ते'])

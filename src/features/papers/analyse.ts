@@ -3,6 +3,7 @@
  * the papers, by fixed rules that a student can check. No AI writes any number, year or repetition,
  * and nothing here says what the next examination will ask.
  */
+import type { ExamPattern } from '@/features/student/academics'
 import { plural } from '@/lib/format'
 import type { Kind, PaperGroup, PastPaper, PastQuestion } from './papers'
 
@@ -537,13 +538,6 @@ function warn(
 
 // Practice ---------------------------------------------------------------------------
 
-/** The pattern of an examination, as an administrator entered it from an official document. */
-export type ExamPattern = {
-  marks?: number
-  minutes?: number
-  groups?: { name: string; marks: number; ask: number; answer: number }[]
-  source_url?: string
-}
 export type MockPaper = {
   questions: PastQuestion[]
   minutes: number
@@ -602,9 +596,8 @@ export function mockPaper(
   const itemOf = new Map(items.flatMap((item) => item.places.map((p) => [p.question.id, item])))
   const questions = items.flatMap((item) => item.places.map((p) => p.question))
   const wholes = papers.flatMap((paper) => wholesOf(paper, questions))
-  const isOfficial = Boolean(official?.groups?.length)
-  const groups = isOfficial
-    ? official!.groups!.map(({ name, marks, answer }) => ({ name, marks, wanted: answer }))
+  const groups = official
+    ? official.groups.map(({ name, marks, answer }) => ({ name, marks, wanted: answer }))
     : patternOf(wholes.filter((whole) => whole.paper === newest)).flatMap((section) => {
         const own = wholes.filter((w) => w.paper === newest && w.section === section.name)
         const sizes = unique(own.flatMap((w) => w.marks ?? []))
@@ -630,9 +623,9 @@ export function mockPaper(
   if (!parts.length) return null
   return {
     questions: parts,
-    minutes: (isOfficial && official!.minutes) || newest.minutes || 180,
+    minutes: official?.minutes ?? (newest.minutes || 180),
     marks: parts.reduce((sum, q) => sum + (q.marks ?? 0), 0),
-    basis: isOfficial
+    basis: official
       ? 'the examination pattern of your syllabus'
       : `the structure of the paper of ${examName(newest)}`,
     missing,

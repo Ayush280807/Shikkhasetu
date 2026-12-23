@@ -28,6 +28,7 @@ import {
   ResourceList,
 } from '@/features/student/ClassPages'
 import { TeacherForm } from '@/features/student/ProfilePage'
+import { ReportButton } from '@/features/student/ReportButton'
 import { load, useAction } from '@/lib/data'
 import { formatDateTime, percent, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -463,6 +464,11 @@ function Students({ classId }: { classId: string }) {
                   >
                     They lose access to the class. Work they already submitted is kept.
                   </ConfirmButton>
+                  <ReportButton
+                    person={{ classId, studentId: student.id }}
+                    label="Report"
+                    className=""
+                  />
                 </li>
               ))}
             </List>

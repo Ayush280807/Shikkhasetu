@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/Button'
 import { ActionError } from '@/components/ui/feedback'
 import { Segmented } from '@/components/ui/fields'
 import { canRecord, LONGEST, type Recording } from './recorder'
-import { spoken, type SpokenLanguage, typeInto, useVoice } from './voice'
+import { type SpokenLanguage, typeInto, useVoice } from './voice'
 
 /** Who turns speech into text, and what happens to a recording there. */
 const services = {
@@ -134,7 +134,11 @@ function Microphone({
             onCancel={voice.close}
           >
             <Live recording={voice.recording} />
-            <Language value={voice.language} onChange={voice.setLanguage} />
+            <Language
+              value={voice.language}
+              options={voice.languages}
+              onChange={voice.setLanguage}
+            />
           </Content>
         )}
         {step === 'writing' && (
@@ -230,19 +234,16 @@ function Live({ recording }: { recording: Recording }) {
 
 function Language({
   value,
+  options,
   onChange,
 }: {
   value: SpokenLanguage
+  options: [SpokenLanguage, string][]
   onChange: (value: SpokenLanguage) => void
 }) {
   return (
     <div className="mt-5">
-      <Segmented
-        legend="Language you speak"
-        value={value}
-        onChange={onChange}
-        options={Object.entries(spoken) as [SpokenLanguage, string][]}
-      />
+      <Segmented legend="Language you speak" value={value} onChange={onChange} options={options} />
       <p className="mt-2 text-sm text-muted">
         Choosing the language gives better results. English words in between are fine.
       </p>

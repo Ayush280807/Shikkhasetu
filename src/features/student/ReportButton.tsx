@@ -5,28 +5,41 @@ import { TextArea } from '@/components/ui/fields'
 import { load, useAction } from '@/lib/data'
 import { db } from '@/lib/supabase'
 
-/** Lets anyone report a wrong or harmful answer or question to the administrators. */
+/**
+ * Lets anyone report a wrong or harmful answer or question to the administrators. In a class it
+ * reports a person: the teacher, or the student whose id is given.
+ */
 export function ReportButton({
   messageId,
   questionId,
   examQuestionId,
+  person,
+  label = 'Report a problem',
   className = '-ml-3.5',
 }: {
   messageId?: number
   questionId?: string
   examQuestionId?: string
+  person?: { classId: string; studentId?: string }
+  label?: string
   className?: string
 }) {
   const [open, setOpen] = useState(false)
   const report = useAction(
     (reason: string) =>
       load(
-        db().rpc('report_content', {
-          p_reason: reason,
-          p_message: messageId ?? null,
-          p_question: questionId ?? null,
-          p_exam_question: examQuestionId ?? null,
-        }),
+        person
+          ? db().rpc('report_person', {
+              p_class: person.classId,
+              p_reason: reason,
+              p_student: person.studentId ?? null,
+            })
+          : db().rpc('report_content', {
+              p_reason: reason,
+              p_message: messageId ?? null,
+              p_question: questionId ?? null,
+              p_exam_question: examQuestionId ?? null,
+            }),
       ),
     () => setOpen(false),
   )
@@ -45,7 +58,7 @@ export function ReportButton({
         className={`mt-1 text-sm ${className}`}
         onClick={() => setOpen(true)}
       >
-        Report a problem
+        {label}
       </Button>
     )
   }
@@ -58,16 +71,18 @@ export function ReportButton({
       }}
     >
       <TextArea
-        label="What is wrong?"
+        label={person ? 'What happened?' : 'What is wrong?'}
         name="reason"
         rows={2}
         required
         minLength={3}
         maxLength={1000}
         hint={
-          messageId
-            ? 'An administrator will see this text and your report, but not the rest of your conversation.'
-            : 'An administrator will see the question and your report.'
+          person
+            ? 'Only administrators see your report. The person is not told who wrote it.'
+            : messageId
+              ? 'An administrator will see this text and your report, but not the rest of your conversation.'
+              : 'An administrator will see the question and your report.'
         }
       />
       <ActionError error={report.error} />

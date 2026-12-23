@@ -32,6 +32,10 @@ const reply = (status: number, body?: unknown, headers: Record<string, string> =
     headers: { 'Content-Type': 'application/json', ...headers },
   })
 
+/** Passwords are kept only as a bcrypt hash, like in the real service. This one is quick to make. */
+export const hash = (password: string) =>
+  `extensions.crypt(${password}, extensions.gen_salt('bf', 4))`
+
 export function createApi(d: Database, provider: Provider | null, url = 'http://test.local') {
   type Level = 'aal1' | 'aal2'
   /** Who signed in, on which device (a row of auth.sessions), how completely and when. */
@@ -271,7 +275,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         })
       try {
         const [row] = await d.setup<{ id: string }>(
-          'insert into auth.users (email, password, raw_user_meta_data) values ($1, $2, $3) returning id',
+          `insert into auth.users (email, encrypted_password, raw_user_meta_data) values ($1, ${hash('$2')}, $3) returning id`,
           [body.email, body.password, body.data ?? {}],
         )
         return reply(200, await session(row!.id))
@@ -285,7 +289,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     }
     if (path === 'token' && query.get('grant_type') === 'password') {
       const [row] = await d.setup<{ id: string }>(
-        'select id from auth.users where email = $1 and password = $2',
+        'select id from auth.users where email = $1 and encrypted_password = extensions.crypt($2, encrypted_password)',
         [body.email, body.password],
       )
       return row
@@ -330,7 +334,10 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
           msg: 'Session from session_id claim in JWT does not exist',
         })
       if (request.method === 'PUT' && body.password)
-        await d.setup('update auth.users set password = $1 where id = $2', [body.password, user.id])
+        await d.setup(`update auth.users set encrypted_password = ${hash('$1')} where id = $2`, [
+          body.password,
+          user.id,
+        ])
       return reply(200, await describe(user.id))
     }
     if (path.startsWith('factors') && user && user !== 'service') {
@@ -522,7 +529,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   /** A signed-in client, exactly like the one in the browser. */
   async function signIn(user: string, level: Level = 'aal2', minutesAgo = 0) {
     const [row] = await d.setup<{ email: string }>(
-      `update auth.users set password = 'test-password' where id = $1 returning email`,
+      `update auth.users set encrypted_password = ${hash("'test-password'")} where id = $1 returning email`,
       [user],
     )
     const client = connect(PUBLIC)

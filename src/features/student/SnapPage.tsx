@@ -12,6 +12,8 @@ import { useMe } from '@/features/auth/auth'
 import { VoiceInput } from '@/features/voice/VoiceInput'
 import { backend, load, useAction, UserError } from '@/lib/data'
 import { openPdf, pageImage, pageText, shrinkImage } from '@/lib/files'
+import { plural } from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { useMySubjects } from './academics'
 
@@ -21,6 +23,7 @@ const MAX_BYTES = 20 * 1024 * 1024
 
 export function SnapPage() {
   const me = useMe()
+  const platform = usePlatform()
   const navigate = useNavigate()
   const subjects = useMySubjects()
   const [picture, setPicture] = useState<{ blob: Blob; url: string } | null>(null)
@@ -78,7 +81,7 @@ export function SnapPage() {
         const refused = (stored.error as { statusCode?: string }).statusCode === '403'
         throw new UserError(
           refused
-            ? 'You can keep 60 pictures at a time. Delete some in Settings and privacy, then try again.'
+            ? `You can keep ${plural(platform.data?.pictures_kept ?? 60, 'picture')} at a time. Delete some in Settings and privacy, then try again.`
             : 'The picture could not be uploaded. Check your connection and try again.',
         )
       }

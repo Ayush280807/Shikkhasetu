@@ -13,7 +13,7 @@ import {
 type Input = Caller & { body: Record<string, unknown> }
 
 const PAGE = 100
-/** A person can have 60 pictures, so this only stops a loop that would never end. */
+/** A person can have a few hundred pictures, so this only stops a loop that would never end. */
 const MOST = 100 * PAGE
 
 /** Every file in a person's folder. Older files may be one folder deeper. */
@@ -184,10 +184,14 @@ async function enter(input: Input) {
   }
 }
 
-export const handler = endpoint((input) =>
-  input.body.action === undefined
-    ? deleteOwn(input)
-    : input.body.action === 'enter'
-      ? enter(input)
-      : administer(input),
+// Open during maintenance: a new owner has to be able to get in, and everyone may delete their own
+// account. The actions for administrators check the role themselves.
+export const handler = endpoint(
+  (input) =>
+    input.body.action === undefined
+      ? deleteOwn(input)
+      : input.body.action === 'enter'
+        ? enter(input)
+        : administer(input),
+  { inMaintenance: true },
 )
