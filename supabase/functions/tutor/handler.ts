@@ -124,6 +124,16 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
 
   const greeting = greetingReply(question, language)
   if (greeting) {
+    // Greetings use no AI request, so they need a limit of their own.
+    const allowed = must(
+      await context.db.rpc('allow_action', {
+        p_user: user,
+        p_action: 'greeting',
+        p_max: 30,
+        p_minutes: 60,
+      }),
+    )
+    if (!allowed) throw new AppError(429, 'too_many', 'Hello again! Ask a question to go on.')
     return {
       answer: greeting,
       message_id: await save(greeting, [], false),

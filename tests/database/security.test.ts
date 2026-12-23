@@ -225,10 +225,11 @@ describe('students', () => {
 
 describe('private files', () => {
   it('keeps every student inside their own folder', async () => {
+    const name = '0b3e2f6a-7c1d-4e5f-8a9b-1c2d3e4f5a6b.png'
     const put = (user: string, folder: string, bucket = 'uploads') =>
       d.as(user, 'insert into storage.objects (bucket_id, name) values ($1, $2)', [
         bucket,
-        `${folder}/q.png`,
+        `${folder}/${name}`,
       ])
     await put(asha, asha)
     await expect(put(bimal, asha)).rejects.toThrow(denied)
@@ -241,7 +242,7 @@ describe('private files', () => {
       d.as(
         bimal,
         `insert into uploads (storage_path, mime_type, byte_size) values ($1, 'image/png', 10)`,
-        [`${asha}/q.png`],
+        [`${asha}/${name}`],
       ),
     ).rejects.toThrow(denied)
   })

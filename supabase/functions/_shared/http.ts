@@ -2,7 +2,7 @@
 import { AppError, type Services } from './control.ts'
 
 export type Context = Services & {
-  /** Websites allowed to call the backend from a browser. Empty means any. */
+  /** Websites allowed to call the backend from a browser. Empty means none. */
   allowedOrigins: string[]
   /** Keeps work running after the response has been sent, where the platform supports it. */
   background: (work: Promise<unknown>) => void
@@ -12,6 +12,8 @@ export type Caller = {
   user: string
   /** True when the code from an authenticator app was entered as well as the password. */
   twoStep: boolean
+  /** When the password was last entered, in milliseconds. */
+  signedInAt: number
   context: Context
 }
 type Action = (
@@ -54,28 +56,81 @@ export async function requireRole({ context, user, twoStep }: Caller, ...roles: 
   return held
 }
 
-/** How completely the person signed in, from a token the sign-in service has already checked. */
-function signInLevel(token: string) {
-  const part = token.split('.')[1]?.replace(/-/g, '+').replace(/_/g, '/')
-  return part ? (JSON.parse(atob(part)) as { aal?: string }).aal : undefined
+/** For actions that cannot be undone, so that an unlocked computer is not enough to do them. */
+export function requireRecentSignIn({ signedInAt }: Caller, hours: number) {
+  if (!(Date.now() - signedInAt < hours * 3_600_000)) {
+    throw new AppError(
+      403,
+      'sign_in_again',
+      'For your safety, log out and log in again. Then you can do this.',
+    )
+  }
 }
 
-/** Wraps an action with everything a request needs before it is allowed to run. */
-export function endpoint(action: Action, maxBytes = 100_000): Handler {
+/** How and when the person signed in, from a token the sign-in service has already checked. */
+function readSignIn(token: string, lastSignIn = '') {
+  const part = token.split('.')[1]?.replace(/-/g, '+').replace(/_/g, '/')
+  const claims = (part ? JSON.parse(atob(part)) : {}) as {
+    aal?: string
+    amr?: { timestamp?: number }[]
+  }
+  // This session may be older than the last sign-in, which can be from another device.
+  const times = (Array.isArray(claims.amr) ? claims.amr : [])
+    .map((step) => Number(step.timestamp) * 1000)
+    .filter(Number.isFinite)
+  return {
+    twoStep: claims.aal === 'aal2',
+    signedInAt: times.length ? Math.max(...times) : Date.parse(lastSignIn),
+  }
+}
+
+const tooLarge = () => new AppError(413, 'too_large', 'That is too large to send.')
+
+/** Reads the text of a request, and stops as soon as it is longer than allowed. */
+async function readBody(request: Request, limit: number) {
+  if (Number(request.headers.get('content-length')) > limit) throw tooLarge()
+  if (!request.body) return ''
+  const decoder = new TextDecoder()
+  let text = ''
+  let size = 0
+  for (const reader = request.body.getReader(); ;) {
+    const { value, done } = await reader.read()
+    if (done) return text + decoder.decode()
+    size += value.byteLength
+    if (size > limit) {
+      await reader.cancel().catch(() => {})
+      throw tooLarge()
+    }
+    text += decoder.decode(value, { stream: true })
+  }
+}
+
+const MAX_BYTES = 100_000
+
+/**
+ * Wraps an action with everything a request needs before it is allowed to run. Only
+ * administrators may send more than MAX_BYTES, and only to actions that set a higher limit.
+ */
+export function endpoint(action: Action, adminBytes = MAX_BYTES): Handler {
   return async (request, context) => {
     const origin = request.headers.get('origin') ?? ''
-    const allowed = context.allowedOrigins.length === 0 || context.allowedOrigins.includes(origin)
+    const allowed = context.allowedOrigins.includes(origin)
     const headers: Record<string, string> = {
-      'Access-Control-Allow-Origin':
-        context.allowedOrigins.length === 0 ? '*' : allowed ? origin : 'null',
-      'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-client-info',
-      'Access-Control-Allow-Methods': 'POST',
+      // Without this header a browser refuses to show the answer to the website that asked.
+      ...(allowed && {
+        'Access-Control-Allow-Origin': origin,
+        'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-client-info',
+        'Access-Control-Allow-Methods': 'POST',
+        'Access-Control-Max-Age': '7200',
+      }),
       Vary: 'Origin',
       'Cache-Control': 'no-store',
+      'X-Content-Type-Options': 'nosniff',
     }
     const reply = (status: number, body: unknown) => Response.json(body, { status, headers })
 
-    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers })
+    if (request.method === 'OPTIONS')
+      return new Response(null, { status: allowed ? 204 : 403, headers })
     try {
       if (request.method !== 'POST') throw new AppError(405, 'method', 'Use POST.')
       // Stops other websites before anything is processed or paid for.
@@ -83,7 +138,7 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
       const token = request.headers.get('authorization')?.replace(/^Bearer /i, '')
       const { data } = token ? await context.db.auth.getUser(token) : { data: { user: null } }
       if (!data.user) throw new AppError(401, 'signed_out', 'Please sign in again.')
-      const twoStep = signInLevel(token!) === 'aal2'
+      const { twoStep, signedInAt } = readSignIn(token!, data.user.last_sign_in_at)
       if (!twoStep && data.user.factors?.some((factor) => factor.status === 'verified')) {
         throw new AppError(401, 'code_needed', 'Enter the code from your authenticator app first.')
       }
@@ -96,9 +151,14 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
         throw new AppError(403, 'account', 'Your account is not active.')
       }
 
-      const text = await request.text()
-      if (text.length > maxBytes) throw new AppError(413, 'too_large', 'That is too large to send.')
+      const caller = { user: data.user.id, twoStep, signedInAt, context }
+      let limit = MAX_BYTES
+      if (Number(request.headers.get('content-length')) > limit && adminBytes > limit) {
+        await requireRole(caller, 'admin')
+        limit = adminBytes
+      }
       let body: unknown
+      const text = await readBody(request, limit)
       try {
         body = JSON.parse(text)
       } catch {
@@ -106,13 +166,7 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
       }
       if (typeof body !== 'object' || body === null) throw invalid('The request could not be read.')
 
-      const result = await action({
-        user: data.user.id,
-        twoStep,
-        body: body as Record<string, unknown>,
-        request,
-        context,
-      })
+      const result = await action({ ...caller, body: body as Record<string, unknown>, request })
       if (result instanceof Response) {
         for (const [name, value] of Object.entries(headers)) result.headers.set(name, value)
         return result

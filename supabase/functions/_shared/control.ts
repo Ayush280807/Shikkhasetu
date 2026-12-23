@@ -50,9 +50,12 @@ export class AppError extends Error {
 const refusals: Record<string, [number, string]> = {
   account: [403, 'Finish setting up your profile before using the AI features.'],
   disabled: [503, 'The AI features are switched off right now. Please try again later.'],
+  paused: [503, 'This AI feature is paused right now. Please try again later.'],
+  blocked: [403, 'The AI features are switched off for your account. Ask an administrator why.'],
   duplicate: [409, 'This request was already sent.'],
   minute: [429, 'You are sending requests very quickly. Wait a minute and try again.'],
   day: [429, 'You have used all of today’s AI requests. They reset at midnight, Indian time.'],
+  failures: [429, 'Too many of your AI requests failed today. Please try again tomorrow.'],
   month: [429, 'You have used all of this month’s AI requests.'],
   budget: [503, 'The platform has reached its AI budget for this month.'],
 }
@@ -111,6 +114,7 @@ export function must<R extends { data: unknown; error: DatabaseError | null }>(
   if (!result.error) return result.data as Extract<R, { error: null }>['data']
   console.error('database', result.error.code, result.error.message)
   // These codes are raised on purpose by our own functions, with messages meant for people.
+  if (result.error.code === 'PT429') throw new AppError(429, 'too_many', result.error.message)
   if (['22023', '42501', 'P0002'].includes(result.error.code ?? '')) {
     throw new AppError(400, 'invalid', result.error.message)
   }

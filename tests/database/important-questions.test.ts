@@ -15,6 +15,7 @@ afterAll(() => d.close())
 
 type Paper = {
   id: string
+  home: string
   name: string
   stream: string
   sets: { id: string; title: string; checked: boolean }[]
@@ -43,6 +44,24 @@ describe('the curriculum', () => {
       select (select count(*)::int from subjects) as all, (select count(*)::int from groups where n = 3) as complete`)
     expect(papers!.all).toBeGreaterThan(2400)
     expect(papers!.complete).toBe(papers!.all)
+  })
+
+  it('gives every paper one home address, even when several streams share it', async () => {
+    const [shared] = await d.setup<{ code: string; places: { slug: string; year: number }[] }>(`
+      select s.code, jsonb_agg(jsonb_build_object('slug', p.slug, 'year', v.from_year)) as places
+      from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
+      join programmes p on p.id = v.programme_id
+      group by s.code, s.name, array(select set_id from subject_question_sets where subject_id = s.id order by 1)
+      order by count(*) desc limit 1`)
+    expect(shared!.places.length).toBeGreaterThan(5)
+    const all = await Promise.all(
+      shared!.places.map(({ slug, year }) => paper(null, slug, year, shared!.code)),
+    )
+    const homes = new Set(all.map((one) => one!.home))
+    expect(homes.size).toBe(1)
+    const [stream, year] = [...homes][0]!.split('/')
+    expect(shared!.places).toContainEqual({ slug: stream, year: Number(year) })
+    expect((await paper(null, stream!, Number(year), shared!.code))!.home).toBe([...homes][0])
   })
 
   it('covers every admission year of a stream with exactly one syllabus', async () => {

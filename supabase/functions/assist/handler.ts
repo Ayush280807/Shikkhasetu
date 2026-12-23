@@ -26,7 +26,6 @@ import {
   type GradesReply,
   type QuestionsReply,
   gradeSchema,
-  type Kind,
   kinds,
   parseGrades,
   parseImage,
@@ -52,9 +51,8 @@ async function generateQuestions(input: Input) {
   const difficulty = readNumber(body.difficulty, 'Difficulty', 1, 3)
   const minutes = body.minutes == null ? null : readNumber(body.minutes, 'Time limit', 1, 300)
   const language = readLanguage(body.language)
-  const wanted = (Array.isArray(body.kinds) ? body.kinds : []).filter((k: Kind) =>
-    kinds.includes(k),
-  ) as Kind[]
+  const asked = Array.isArray(body.kinds) ? body.kinds : []
+  const wanted = kinds.filter((kind) => asked.includes(kind))
   if (!wanted.length) throw invalid('Choose at least one question type.')
   if (!body.make_quiz) await requireRole(input, 'teacher', 'admin')
 
@@ -331,6 +329,13 @@ async function testModel(input: Input) {
   }
 }
 
+/** Which AI services have a key. The keys themselves never leave the server. */
+async function readStatus(input: Input) {
+  await requireRole(input, 'admin')
+  const has = (name: string) => input.context.provider(name) !== null
+  return { openai: has('openai'), compatible: has('compatible') }
+}
+
 const imageTypes = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+=*$/
 
 /** Copies the text out of a picture. The student checks and corrects it before using it. */
@@ -348,7 +353,9 @@ async function readImage(input: Input) {
         .eq('user_id', user)
         .maybeSingle(),
     )
-    if (!found) throw new AppError(404, 'not_found', 'This upload was not found.')
+    // The backend may read every file, so it checks again that the path stays in this folder.
+    if (!found || !new RegExp(`^${user}/[0-9a-f-]{36}\\.(jpg|png|webp)$`).test(found.storage_path))
+      throw new AppError(404, 'not_found', 'This upload was not found.')
     const file = await context.db.storage.from('uploads').download(found.storage_path)
     if (file.error || !file.data)
       throw new AppError(404, 'not_found', 'This picture was not found.')
@@ -428,6 +435,8 @@ export const handler = endpoint(async (input) => {
       return examAnswer(input)
     case 'test_model':
       return testModel(input)
+    case 'status':
+      return readStatus(input)
     default:
       throw invalid('Unknown action.')
   }

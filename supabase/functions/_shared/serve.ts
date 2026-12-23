@@ -19,6 +19,8 @@ export function serve(handler: Handler) {
   const secret = keys.default ?? env('SUPABASE_SERVICE_ROLE_KEY')
   const url = env('SUPABASE_URL')
   if (!url || !secret) throw new Error('Supabase did not provide its URL and backend key.')
+  if (!env('ALLOWED_ORIGINS'))
+    console.error('ALLOWED_ORIGINS is not set, so no website can use the backend.')
 
   const context: Context = {
     db: createClient(url, secret, { auth: { persistSession: false, autoRefreshToken: false } }),

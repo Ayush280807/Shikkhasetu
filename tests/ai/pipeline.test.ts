@@ -582,9 +582,13 @@ describe('testing a model', () => {
 describe('deleting an account', () => {
   it('removes the person’s files and records, but never the last administrator', async () => {
     expect((await call('account', { confirm: 'yes' }, asOther)).status).toBe(400)
-    await asOther.storage
+    const stored = await asOther.storage
       .from('uploads')
-      .upload(`${other}/a.png`, new Blob([new Uint8Array([1])], { type: 'image/png' }))
+      .upload(
+        `${other}/${randomUUID()}.png`,
+        new Blob([new Uint8Array([1])], { type: 'image/png' }),
+      )
+    expect(stored.error).toBeNull()
     await newSession(asOther)
     expect((await call('account', { confirm: 'DELETE' }, asOther)).last).toEqual({ deleted: true })
     expect(

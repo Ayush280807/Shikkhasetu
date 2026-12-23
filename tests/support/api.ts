@@ -30,14 +30,18 @@ const reply = (status: number, body?: unknown, headers: Record<string, string> =
 
 export function createApi(d: Database, provider: Provider | null, url = 'http://test.local') {
   type Level = 'aal1' | 'aal2'
-  /** Access and refresh tokens, with the person and how completely they signed in. */
-  const sessions = new Map<string, { id: string; level: Level }>()
+  /** Who signed in, on which device (a row of auth.sessions), how completely and when. */
+  type Session = { id: string; device: string; level: Level; since: number }
+  /** By access token and by refresh token. */
+  const sessions = new Map<string, Session>()
   const files = new Map<string, { bytes: ArrayBuffer; type: string }>()
   const background: Promise<unknown>[] = []
   let googleEnabled = false
   let passwordLevel: Level = 'aal1'
+  /** How long ago the password was entered, for tests about old sessions. */
+  let passwordAge = 0
 
-  type Caller = { id: string; level: Level } | null | 'service'
+  type Caller = Session | null | 'service'
   const run = (user: Caller, sql: string, params: unknown[] = []) =>
     user === 'service' ? d.asService(sql, params) : d.as(user?.id ?? null, sql, params, user?.level)
 
@@ -183,7 +187,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   async function auth(request: Request, path: string, query: URLSearchParams, user: Caller) {
     const describe = async (id: string) => {
       const [row] = await d.setup<Record<string, unknown>>(
-        'select id, email, raw_user_meta_data, created_at from auth.users where id = $1',
+        'select id, email, raw_user_meta_data, created_at, last_sign_in_at, email_confirmed_at from auth.users where id = $1',
         [id],
       )
       const factors = await d.setup(
@@ -203,13 +207,25 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         }
       )
     }
-    const session = async (id: string, level: Level = 'aal1') => {
+    const isOpen = async (known?: Session) =>
+      (await d.setup('select 1 from auth.sessions where id = $1', [known?.device ?? null])).length >
+      0
+    const session = async (
+      id: string,
+      level: Level = 'aal1',
+      since = Date.now(),
+      device?: string,
+    ) => {
       const encode = (value: object) => Buffer.from(JSON.stringify(value)).toString('base64url')
       const expires = Math.floor(Date.now() / 1000) + 3600
-      const token = `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ sub: id, exp: expires, aal: level, jti: randomUUID() })}.test`
+      const token = `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ sub: id, exp: expires, aal: level, amr: [{ method: 'password', timestamp: Math.floor(since / 1000) }], jti: randomUUID() })}.test`
       const refresh = randomUUID()
-      sessions.set(token, { id, level })
-      sessions.set(refresh, { id, level })
+      if (!device) {
+        const sql = 'insert into auth.sessions (user_id) values ($1) returning id'
+        device = (await d.setup<{ id: string }>(sql, [id]))[0]!.id
+      }
+      sessions.set(token, { id, device, level, since })
+      sessions.set(refresh, { id, device, level, since })
       return {
         access_token: token,
         refresh_token: refresh,
@@ -232,11 +248,19 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
           error_code: 'user_already_exists',
           msg: 'User already registered',
         })
-      const [row] = await d.setup<{ id: string }>(
-        'insert into auth.users (email, password, raw_user_meta_data) values ($1, $2, $3) returning id',
-        [body.email, body.password, body.data ?? {}],
-      )
-      return reply(200, await session(row!.id))
+      try {
+        const [row] = await d.setup<{ id: string }>(
+          'insert into auth.users (email, password, raw_user_meta_data) values ($1, $2, $3) returning id',
+          [body.email, body.password, body.data ?? {}],
+        )
+        return reply(200, await session(row!.id))
+      } catch {
+        return reply(500, {
+          code: 500,
+          error_code: 'unexpected_failure',
+          msg: 'Database error saving new user',
+        })
+      }
     }
     if (path === 'token' && query.get('grant_type') === 'password') {
       const [row] = await d.setup<{ id: string }>(
@@ -244,7 +268,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         [body.email, body.password],
       )
       return row
-        ? reply(200, await session(row.id, passwordLevel))
+        ? reply(200, await session(row.id, passwordLevel, Date.now() - passwordAge))
         : reply(400, {
             code: 400,
             error_code: 'invalid_credentials',
@@ -257,8 +281,11 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         `select 1 from auth.mfa_factors where user_id = $1 and status = 'verified'`,
         [known?.id ?? null],
       )
-      return known
-        ? reply(200, await session(known.id, factor ? known.level : 'aal1'))
+      return known && (await isOpen(known))
+        ? reply(
+            200,
+            await session(known.id, factor ? known.level : 'aal1', known.since, known.device),
+          )
         : reply(400, {
             code: 400,
             error_code: 'refresh_token_not_found',
@@ -266,11 +293,21 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
           })
     }
     if (path === 'recover') return reply(200, {})
-    if (path === 'logout') {
-      sessions.delete(request.headers.get('authorization')?.slice(7) ?? '')
+    if (path === 'logout' && user && user !== 'service') {
+      await d.setup(
+        `delete from auth.sessions where user_id = $1 and
+           case $3::text when 'local' then id = $2::uuid when 'others' then id <> $2::uuid else true end`,
+        [user.id, user.device, query.get('scope') ?? 'global'],
+      )
       return reply(204)
     }
     if (path === 'user' && user && user !== 'service') {
+      if (!(await isOpen(user)))
+        return reply(403, {
+          code: 403,
+          error_code: 'session_not_found',
+          msg: 'Session from session_id claim in JWT does not exist',
+        })
       if (request.method === 'PUT' && body.password)
         await d.setup('update auth.users set password = $1 where id = $2', [body.password, user.id])
       return reply(200, await describe(user.id))
@@ -309,7 +346,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
             msg: 'Invalid TOTP code entered',
           })
         await d.setup(`update auth.mfa_factors set status = 'verified' where id = $1`, [id])
-        return reply(200, await session(user.id, 'aal2'))
+        return reply(200, await session(user.id, 'aal2', Date.now(), user.device))
       }
       if (request.method === 'DELETE') {
         await d.setup('delete from auth.mfa_factors where id = $1 and user_id = $2', [id, user.id])
@@ -317,7 +354,22 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       }
     }
     if (path.startsWith('admin/users/') && user === 'service') {
-      await d.setup('delete from auth.users where id = $1', [path.slice('admin/users/'.length)])
+      const [, , id, factors, factor] = path.split('/')
+      if (factors) {
+        if (request.method === 'GET') return reply(200, (await describe(id!))?.factors ?? [])
+        await d.setup('delete from auth.mfa_factors where id = $1 and user_id = $2', [factor, id])
+        return reply(200, { id: factor })
+      }
+      if (request.method === 'GET') {
+        const found = await describe(id!)
+        return found ? reply(200, found) : reply(404, { code: 404, msg: 'User not found' })
+      }
+      if (request.method === 'PUT') {
+        if (body.email_confirm)
+          await d.setup('update auth.users set email_confirmed_at = now() where id = $1', [id])
+        return reply(200, await describe(id!))
+      }
+      await d.setup('delete from auth.users where id = $1', [id])
       return reply(200, {})
     }
     return reply(401, { code: 401, error_code: 'no_authorization', msg: 'Not signed in' })
@@ -326,15 +378,23 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   async function storage(request: Request, path: string, user: Caller) {
     const [action, ...rest] = path.replace(/^object\//, '').split('/')
     if (action === 'list') {
-      const { prefix } = await request.json()
+      const { prefix, limit = 100, offset = 0 } = await request.json()
       const rows = await run(
         user,
         `select name from storage.objects where bucket_id = $1 and name like $2 || '/%'`,
         [rest[0], prefix],
       )
+      // Like the real service: files have an id, and folders appear once, without an id.
+      const items = new Map<string, string | null>()
+      for (const row of rows) {
+        const [item, deeper] = String(row.name)
+          .slice(prefix.length + 1)
+          .split('/')
+        items.set(item!, deeper === undefined ? randomUUID() : null)
+      }
       return reply(
         200,
-        rows.map((r) => ({ name: String(r.name).split('/').pop() })),
+        [...items].slice(offset, offset + limit).map(([name, id]) => ({ name, id })),
       )
     }
     if (action === 'sign') {
@@ -378,10 +438,11 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         })
       if (file.size > bucket!.file_size_limit)
         return reply(413, { statusCode: '413', error: 'Payload too large', message: 'too large' })
-      await run(user, 'insert into storage.objects (bucket_id, name) values ($1, $2)', [
-        action,
-        rest.join('/'),
-      ])
+      await run(
+        user,
+        'insert into storage.objects (bucket_id, name, metadata) values ($1, $2, $3)',
+        [action, rest.join('/'), { size: file.size }],
+      )
       files.set(`${action}/${rest.join('/')}`, { bytes: await file.arrayBuffer(), type: file.type })
       return reply(200, { Id: randomUUID(), Key: path })
     }
@@ -413,7 +474,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     } catch (error) {
       const { code, message } = error as { code?: string; message: string }
       if (!code) console.error('test api:', message)
-      return reply(code === '42501' ? 403 : code ? 400 : 500, {
+      return reply(code === '42501' ? 403 : code === 'PT429' ? 429 : code ? 400 : 500, {
         code: code ?? 'TEST',
         message,
         statusCode: '403',
@@ -430,12 +491,12 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   const context: Context = {
     db: connect(SECRET),
     provider: () => provider,
-    allowedOrigins: [],
+    allowedOrigins: [url],
     background: (work) => void background.push(work),
   }
 
   /** A signed-in client, exactly like the one in the browser. */
-  async function signIn(user: string, level: Level = 'aal2') {
+  async function signIn(user: string, level: Level = 'aal2', minutesAgo = 0) {
     const [row] = await d.setup<{ email: string }>(
       `update auth.users set password = 'test-password' where id = $1 returning email`,
       [user],
@@ -443,11 +504,13 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     const client = connect(PUBLIC)
     // Tests start fully signed in, unless they are about the step in between.
     passwordLevel = level
+    passwordAge = minutesAgo * 60_000
     const { error } = await client.auth.signInWithPassword({
       email: row!.email,
       password: 'test-password',
     })
     passwordLevel = 'aal1'
+    passwordAge = 0
     if (error) throw error
     return client
   }
