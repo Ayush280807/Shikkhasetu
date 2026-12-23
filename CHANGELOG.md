@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.11.0 - 2026-12-23
+
+Safer, faster, and with a new design. Details are in the [release report](docs/RELEASE_REPORT.md).
+
+- **Security:** 13 weaknesses found and closed, see the [security audit](docs/SECURITY_AUDIT.md). The most important one: answers of a class test could be seen by practising it first.
+- **Admin area:** a page for every person with roles, own AI limit, suspension, logging out everywhere and deletion. Switches that pause the AI, new accounts or teacher applications. Figures over time, state of the system, all classes, activity log with filters and export.
+- **Design:** "a study desk at night" with a light theme, a menu for phones, and search with Ctrl+K.
+- **Speed:** public pages are finished during the build and appear before any script has run.
+- **Search engines:** own title, description, main address and preview picture for every paper, a sitemap and a real "not found" page.
+- **Limits** for ordinary actions, such as wrong class codes, new conversations and pictures.
+- Fixed: more than 25 bugs, for example a timer that followed the device's clock, lost questions in the tutor, forgotten filters, and links that sent visitors to the log-in page.
+- Charts no longer need an extra library.
+
 ## 0.10.0 - 2026-12-23
 
 Connected to its database, with important questions for every stream.

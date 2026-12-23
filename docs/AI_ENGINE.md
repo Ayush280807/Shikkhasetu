@@ -37,14 +37,15 @@ Changing the search model makes existing documents unsearchable until they are a
 
 ## Protection against cost and overuse
 
-| Protection                    | Starting value                                                 |
-| ----------------------------- | -------------------------------------------------------------- |
-| Requests per person           | 4 per minute, 20 per day, 300 per month                        |
-| Stronger-model requests       | 10 per person per day, then the everyday model answers instead |
-| Budget for the whole platform | $10 per month. Free models do not use it                       |
-| Off switch                    | One tick box in Admin > AI settings                            |
+| Protection                    | Starting value                                                                  |
+| ----------------------------- | ------------------------------------------------------------------------------- |
+| Requests per person           | 4 per minute, 20 per day, 300 per month                                         |
+| Stronger-model requests       | 10 per person per day, then the everyday model answers instead                  |
+| Budget for the whole platform | $10 per month. Free models do not use it                                        |
+| Off switch                    | For everything on the first admin page, for each feature in Admin > AI settings |
+| Limit for one person          | On the person's page in Admin > Users and roles. 0 switches the AI off for them |
 
-Failed requests do not count against a student. A student who stops an answer has still used a request. **With a paid service, also set a spending limit in its dashboard.** It protects you if a key leaks, which our own budget cannot.
+A failed request does not use up the daily limit. But it counts in the limit per minute, and after too many failures in one day the person has to wait until the next, because failures can cost money too. A student who stops an answer has still used a request. **With a paid service, also set a spending limit in its dashboard.** It protects you if a key leaks, which our own budget cannot.
 
 ## Written answers and generated questions
 

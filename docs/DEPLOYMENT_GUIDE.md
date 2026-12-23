@@ -8,15 +8,15 @@ Never put a secret in chat, in code or in Vercel. Run all commands in `C:\dev\sh
 
 ## What is done, and what only you can do
 
-| Step                               | State on 23 December 2026                                                                                       |
-| ---------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                                         |
-| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code                  |
-| 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                                  |
-| 5. Website settings in Vercel      | Done. GitHub is not connected to Vercel yet (point 2 of the step), so a push does not update the site by itself |
-| 6. First administrator             | **Yours to do**, after you register                                                                             |
+| Step                               | State on 23 December 2026                                                                                                         |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                                                           |
+| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code                                    |
+| 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                                                    |
+| 5. Website settings in Vercel      | Done. GitHub is not connected to Vercel yet (point 2 of the step), so a push does not update the site by itself                   |
+| 6. First administrator             | Done: the owner's account has the role. **Yours to do:** turn on two-step verification, because the admin area opens only with it |
 
-The steps below are complete, so they also work for a second project, such as staging.
+The steps below are complete, so they also work for a second project, such as staging. For a new version of the website, go to [Publish a new version](#publish-a-new-version).
 
 ## 1. Create the Supabase project (free)
 
@@ -76,7 +76,7 @@ The free plan is small. See [AI_ENGINE](AI_ENGINE.md). **To switch to OpenAI lat
 
 ## 5. Connect the website (Vercel)
 
-1. In **shikkhasetu-learn > Settings > Environment Variables**, add these for Production. Both are public values, found in Supabase under **Project Settings > API Keys** and **Data API**.
+1. In **shikkhasetu-learn > Settings > Environment Variables**, add these for Production and Preview. The build also needs them, because it reads the papers from the database and saves them as finished pages. Both are public values, found in Supabase under **Project Settings > API Keys** and **Data API**.
 
    | Name                            | Value                                      |
    | ------------------------------- | ------------------------------------------ |
@@ -85,19 +85,20 @@ The free plan is small. See [AI_ENGINE](AI_ENGINE.md). **To switch to OpenAI lat
 
 2. In **Settings > Git**, connect `Ayush280807/sikshasetu`, giving Vercel access only to that repository. Every push to `main` then updates the site.
 3. Redeploy. Environment variables are used only by new deployments.
+4. **Only for another Supabase project or another address:** the website may contact nothing but the addresses in `connect-src` in `vercel.json`, so put the new project there. The public address is in `src/lib/site.ts`, and in `ALLOWED_ORIGINS` (step 4).
 
 ## 6. Make yourself administrator
 
-Register on the website first. Then run this in **Supabase > SQL Editor**, with your own address:
+For this project, the role is already set. For another one, register on the website first. Then run this in **Supabase > SQL Editor**, with your own address:
 
 ```sql
 insert into public.user_roles (user_id, role)
 select id, 'admin' from auth.users where email = 'YOU@EXAMPLE.COM';
 ```
 
-Then set up **two-step verification** on the website under **Settings and privacy**. The admin area opens only for accounts that use it. Later administrators can be added in the admin area.
+Then set up **two-step verification** on the website under **Settings and privacy**. The admin area opens only for accounts that use it. Later administrators can be added under **Admin > Users and roles**.
 
-**If you lose your phone,** remove the old authenticator with this, log in with your password, and set it up again:
+**If you lose your phone,** another administrator can remove the two-step verification on your page under Users and roles. If you are the only one, remove the old authenticator with this, log in with your password, and set it up again:
 
 ```sql
 delete from auth.mfa_factors
@@ -118,6 +119,45 @@ where user_id = (select id from auth.users where email = 'YOU@EXAMPLE.COM');
 ```powershell
 $env:SITE_URL = 'https://shikkhasetu-learn.vercel.app'; npm run test:browser; Remove-Item Env:SITE_URL
 ```
+
+## Publish a new version
+
+The order matters: the new website expects the new database.
+
+1. Run the checks in the [developer handbook](DEVELOPER_HANDBOOK.md#before-each-commit).
+2. **Database.** The first command only shows what would change.
+
+   ```powershell
+   npx supabase db push --dry-run
+   ```
+
+   ```powershell
+   npx supabase db push
+   ```
+
+3. **Backend functions.**
+
+   ```powershell
+   npx supabase functions deploy --use-api
+   ```
+
+4. **Website.** First publish it as a preview. If GitHub is connected to Vercel, a pull request does this. If not, use this command:
+
+   ```powershell
+   npx vercel deploy
+   ```
+
+   Open a paper, a wrong address and the log-in page in the preview. The browser test can check it too: put its address into the command of step 7. A preview may ask you to log in to Vercel first. The backend refuses previews on purpose, so the AI does not answer there.
+
+5. If the preview is right, merge the pull request, or publish it with this command. Then run the test of step 7 on the live site.
+
+   ```powershell
+   npx vercel deploy --prod
+   ```
+
+6. Open **Supabase > Advisors** and look for new security warnings.
+
+**After correcting many important questions,** redeploy the website. Readers see corrections at once, but search engines read the finished pages, which are as old as the last deployment.
 
 ## Environments
 

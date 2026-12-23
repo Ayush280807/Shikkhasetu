@@ -1,7 +1,8 @@
 # Architecture
 
 ```
-Browser (React, served by Vercel)
+Browser (React)
+  |-- Vercel                   the website: finished pages, scripts, pictures
   |-- Supabase Auth            sign-up, log-in, sessions
   |-- Supabase Postgres        almost everything, through Row Level Security
   |-- Supabase Storage         private buckets: uploads, documents
@@ -9,7 +10,7 @@ Browser (React, served by Vercel)
         tutor    streamed answers
         assist   write questions, mark answers, read pictures, answer important questions
         ingest   prepare documents for search
-        account  delete an account
+        account  delete an account, and help people who cannot get in
           `-- AI control unit -> provider adapter -> Groq (or OpenAI)
 ```
 
@@ -19,20 +20,23 @@ Browser (React, served by Vercel)
 - **The browser talks to the database directly** for ordinary reading and writing. This keeps the backend small.
 - **Steps that must happen together are database functions**, for example submitting a quiz: check the time, mark it, update progress.
 - **AI providers are replaceable.** Model names, prices and the provider are rows in `ai_models`, edited in the admin area. Keys are function secrets.
+- **Public pages are finished before anyone asks for them.** `npm run build` writes them as complete HTML, with the streams and papers from the database. They appear before any script has run, and search engines can read them. React then takes over the same page.
 
 ## Decisions
 
-| Decision                                              | Reason                                                                                                                      |
-| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Client-rendered React with Vite                       | Most of the product sits behind log-in                                                                                      |
-| Groq's free plan first, OpenAI as a one-button change | The pilot costs nothing. The free plan has a backup model, because its daily limits are small                               |
-| Free search model `gte-small` inside Supabase         | No extra key or cost. It understands English only; OpenAI's search model handles Bengali and Hindi                          |
-| Important questions are open to everyone              | Students can revise without an account, and the AI is not needed to read them                                               |
-| One question set can serve many papers                | 404 sets cover 2,490 papers. A correction reaches every stream at once                                                      |
-| Documents are prepared in small batches               | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue |
-| PDF text is extracted in the admin's browser          | It costs nothing and avoids the function limits. Only scanned pages use the AI                                              |
-| React Router 7, TypeScript 6                          | Newer versions need a newer Node.js or are not supported by the linting tools yet                                           |
-| Tests run Postgres inside the test process            | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                        |
+| Decision                                              | Reason                                                                                                                          |
+| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Finished HTML from our own build script               | A framework that draws pages on a server would cost more and add parts to secure. Everything behind log-in stays in the browser |
+| A paper has one main address                          | The same paper belongs to many streams. Search engines are told which address counts, so 2,490 addresses become 1,414 pages     |
+| Groq's free plan first, OpenAI as a one-button change | The pilot costs nothing. The free plan has a backup model, because its daily limits are small                                   |
+| Free search model `gte-small` inside Supabase         | No extra key or cost. It understands English only; OpenAI's search model handles Bengali and Hindi                              |
+| Important questions are open to everyone              | Students can revise without an account, and the AI is not needed to read them                                                   |
+| One question set can serve many papers                | 404 sets cover 2,490 papers. A correction reaches every stream at once                                                          |
+| Documents are prepared in small batches               | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue     |
+| PDF text is extracted in the admin's browser          | It costs nothing and avoids the function limits. Only scanned pages use the AI                                                  |
+| Limits are counted in the database                    | They hold on every server and cannot be skipped by calling the database directly                                                |
+| React Router 7, TypeScript 6                          | Newer versions need a newer Node.js or are not supported by the linting tools yet                                               |
+| Tests run Postgres inside the test process            | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                            |
 
 ## More detail
 

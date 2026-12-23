@@ -8,11 +8,24 @@
 | Quiz results                     | Own              | Only work for their own classes | No                                  |
 | Correct answers                  | After submitting | Own questions and the bank      | Bank and shared drafts              |
 | A student's own AI questions     | Own              | No                              | No                                  |
-| Names                            | Own              | Students in their classes       | All users                           |
-| Roles, account status            | No               | No                              | Yes, but not their own              |
+| Names                            | Own              | Students in their classes       | All users, with email addresses     |
+| Roles, account status            | No               | No                              | Yes, but not their own. Logged      |
 | Syllabus, documents, AI settings | Read approved    | Read approved                   | Yes. Changes are logged             |
 
-These rules are enforced by Row Level Security and checked database functions, and tested in `tests/database/security.test.ts`. Hiding a button is never the protection.
+These rules are enforced by Row Level Security and checked database functions, and tested in `tests/database/`. Hiding a button is never the protection.
+
+What was checked and fixed for version 0.11 is in the [security audit](SECURITY_AUDIT.md).
+
+## What administrators can do
+
+| Power                                                                              | Limits                                                                                                                     |
+| ---------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| Pause the AI, new accounts or teacher applications                                 | Checked by the database, so it works at once and for everyone                                                              |
+| Give and remove roles, suspend, log out everywhere, set an AI limit for one person | Never on their own account. One active administrator always remains                                                        |
+| Confirm an email address, remove a lost authenticator, delete an account           | Needs a log-in from the last half day. Deleting needs the typed email address, and the person must not be an administrator |
+| See accounts, figures and the activity log                                         | Never passwords, conversations, pictures or answers. Only text that someone reported                                       |
+
+Every one of these steps is written to **Admin > Activity log** with the person who did it.
 
 ## Passwords
 
@@ -20,7 +33,7 @@ These rules are enforced by Row Level Security and checked database functions, a
 - Each hash contains its own random salt, so two people with the same password have two completely different entries. This was checked on the live project on 23 December 2026 with two temporary accounts, which were deleted afterwards.
 - Hashing is stronger than encryption here: there is no key that could unlock the passwords, so nobody can read them, not even the owner.
 - A password needs at least 10 characters with a capital letter, a small letter and a number. The website also refuses passwords from known data leaks. For this it sends only the first five characters of a one-way fingerprint to Have I Been Pwned, never the password.
-- Changing a password needs a recent log-in. Changing an email address must be confirmed at both addresses.
+- Changing a password needs a recent log-in, and resetting it ends all other sessions. Changing an email address must be confirmed at both addresses.
 - **Two-step verification** with an authenticator app is open to everyone and required for administrators. The database checks it, so it cannot be skipped by calling the API directly.
 
 ## Protections
@@ -29,16 +42,20 @@ These rules are enforced by Row Level Security and checked database functions, a
 - Functions are closed by default. A test proves that visitors can call only the two that read important questions, and that users cannot call the backend's own.
 - Visitors can read the lists of streams and papers, the important questions and the public notice. Everything else is closed to them.
 - A suspended account loses access at once, even with a valid session.
+- The questions of a class test open only when the student starts, and its answers only after it was handed in. Nobody can try it out first.
+- The database limits how often each person can do something, for example 20 class codes an hour and 100 conversations a day. Programs cannot skip this.
+- Deleting your own account needs a log-in from the last half hour.
 - Files are in private buckets with size and type limits. Each student can reach only their own folder.
 - Pictures are redrawn before upload, which removes hidden details such as location.
-- Every website address except our own is refused by the backend.
+- Every website address except our own is refused by the backend. Without that setting it refuses all of them.
 - AI keys exist only as function secrets. The website contains only the public Supabase key.
 - AI output is shown as Markdown without raw HTML. Links and formulas cannot run code.
-- Security headers in `vercel.json`: Content Security Policy, no framing, no content sniffing, strict referrers, limited permissions.
+- Security headers in `vercel.json`: a Content Security Policy that starts with "nothing" and names each allowed address, no framing, no content sniffing, strict referrers, no access to camera, microphone or location.
+- Logging out removes unfinished answers and drafts from the browser.
 - After log-in, people are sent only to addresses inside this website.
 - Text in documents, pictures and answers is treated as material, not as instructions to the AI. This lowers the risk of prompt injection, but cannot remove it.
 
-**Supabase's own security check** (Advisors in the dashboard) shows no errors. It warns about 31 database functions that signed-in people can call and that run with extra rights. This is intended: each one checks who is calling, and a test proves it for all of them.
+**Supabase's own security check** (Advisors in the dashboard) shows no errors. It warns about database functions that signed-in people can call and that run with extra rights: 31 in version 0.10, and 38 with version 0.11. This is intended: each one checks who is calling, and a test proves it for all of them.
 
 ## If a key leaks
 
