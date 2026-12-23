@@ -17,7 +17,7 @@ import { SampleLesson } from './SampleLesson'
 const heading = 'text-3xl font-extrabold sm:text-[2.75rem]'
 
 const description =
-  'Learn B.Tech subjects step by step in Bengali, Hindi or English, with an AI tutor that gives a hint first, and free important questions for every MAKAUT stream.'
+  'Learn your college subjects step by step in Bengali, Hindi or English, with an AI tutor that gives a hint first. For every university in West Bengal, with free important questions for MAKAUT B.Tech papers.'
 const facts = [
   {
     '@context': 'https://schema.org',
@@ -42,7 +42,7 @@ export function LandingPage() {
   return (
     <>
       <Head
-        title="AI tutor and important questions for MAKAUT"
+        title="AI tutor for college students in West Bengal"
         description={description}
         facts={facts}
       />
@@ -84,8 +84,8 @@ function Hero() {
           </span>
         </h1>
         <p className="mt-10 max-w-xl text-lg text-muted sm:text-xl">
-          ShikkhaSetu teaches B.Tech subjects step by step, in Bengali, Hindi or English. It gives
-          you a hint first and waits while you think.
+          ShikkhaSetu teaches your college subjects step by step, in Bengali, Hindi or English. It
+          gives you a hint first and waits while you think.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           {isConfigured ? (
@@ -101,7 +101,7 @@ function Hero() {
         </div>
         <p className="mt-5 text-muted">
           {isConfigured
-            ? 'Free, for students aged 18 or over.'
+            ? 'Free, for students aged 18 or over at any university in West Bengal.'
             : 'Accounts aren’t open yet. The sample lesson on this page works now.'}
         </p>
       </div>
@@ -124,8 +124,8 @@ function Streams() {
             Important questions for every B.Tech stream
           </h2>
           <p className="mt-4 text-lg text-muted">
-            Open your paper and revise the 1-mark, 5-mark and 15-mark questions, with the points a
-            good answer needs. You do not need an account.
+            Open your MAKAUT paper and revise the 1-mark, 5-mark and 15-mark questions, with the
+            points a good answer needs. You do not need an account.
           </p>
           <form
             role="search"

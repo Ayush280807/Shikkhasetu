@@ -67,7 +67,7 @@ export async function loadAllPapers(queries: QueryClient) {
   const setOf = new Map(sets.map((set) => [set.id, set]))
   const questionsOf = group(questions, (question) => question.set_id)
   const linksOf = group(links, (link) => link.subject_id)
-  const subjectsOf = group(subjects, (subject) => subject.syllabus_version_id)
+  const subjectsOf = group(subjects, (subject) => subject.syllabus_version_id!)
 
   function describe(stream: Stream, version: Stream['versions'][number], subject: Subject): Paper {
     const own = (linksOf.get(subject.id) ?? []).map((link) => setOf.get(link.set_id)!)

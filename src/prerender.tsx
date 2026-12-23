@@ -19,6 +19,11 @@ import { prepareRichText } from '@/components/ui/RichText'
 import { loadAllPapers } from '@/features/exam/allPapers'
 import { paperHead } from '@/features/exam/exam'
 import { streamsQuery, usualVersion, versionSubjectsQuery } from '@/features/student/academics'
+import {
+  coverageQuery,
+  universitiesQuery,
+  universityHead,
+} from '@/features/universities/universities'
 import { pageMark } from '@/lib/pageMark'
 import { SITE } from '@/lib/site'
 import { isConfigured } from '@/lib/supabase'
@@ -27,6 +32,7 @@ import { isConfigured } from '@/lib/supabase'
 const listed = [
   '/',
   '/important-questions',
+  '/universities',
   '/features',
   '/about',
   '/contact',
@@ -62,7 +68,12 @@ async function loadContent(queries: QueryClient): ReturnType<typeof loadAllPaper
   const nothing = { streams: [], papers: new Map() }
   if (!isConfigured) return nothing
   try {
-    return await loadAllPapers(queries)
+    const [content] = await Promise.all([
+      loadAllPapers(queries),
+      queries.fetchQuery(universitiesQuery),
+      queries.fetchQuery(coverageQuery),
+    ])
+    return content
   } catch (error) {
     console.warn(`The question papers are not part of this build: ${(error as Error).message}`)
     return nothing
@@ -116,13 +127,29 @@ export async function renderSite(template: string, mathsStyles: string, most = I
     return some
   }
 
+  const shownOn: Record<string, QueryKey[]> = {
+    '/important-questions': [streamsQuery.queryKey],
+    '/universities': [universitiesQuery.queryKey, coverageQuery.queryKey],
+  }
   for (const path of [...listed, ...unlisted])
     await write(
       path === '/' ? 'index.html' : `${path.slice(1)}/index.html`,
       path,
-      path === '/important-questions' ? only(streamsQuery.queryKey) : undefined,
+      shownOn[path] && only(...shownOn[path]),
     )
   const addresses = [...listed]
+  // The browser draws the page of a university. Search engines and link previews get its title.
+  for (const university of queries.getQueryData(universitiesQuery.queryKey) ?? []) {
+    if (!university.slug) continue
+    const path = `/universities/${university.slug}`
+    const head = renderToString(
+      <StaticRouter location={path}>
+        <Head {...universityHead(university)} />
+      </StaticRouter>,
+    )
+    files.set(`${path.slice(1)}/index.html`, unfinished(head))
+    addresses.push(path)
+  }
   for (const stream of streams) {
     const path = `/important-questions/${stream.slug}`
     const { queryKey } = versionSubjectsQuery(usualVersion(stream)!.id)

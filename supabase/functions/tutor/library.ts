@@ -88,7 +88,7 @@ export function libraryAnswer(
     ...entries.map(({ topic, marks, prompt, answer }) => {
       const lines = answer.split('\n').filter((line) => line.trim())
       const points = marks === 1 ? lines.join('\n') : lines.map((line) => `- ${line}`).join('\n')
-      return `### ${topic} (${say.marks(marks)})\n\n**${prompt}**\n\n${points}`
+      return `# ${topic} (${say.marks(marks)})\n\n**${prompt}**\n\n${points}`
     }),
     [entries.some((entry) => !entry.checked) && say.unchecked, next].filter(Boolean).join(' '),
     about.page &&

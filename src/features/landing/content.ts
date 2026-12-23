@@ -105,7 +105,7 @@ export const faqs = [
   {
     question: 'Who is it for?',
     answer:
-      'MAKAUT B.Tech students of every stream. The important questions are open to everyone. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
+      'Students of every university in West Bengal, in any subject. The important questions are for MAKAUT B.Tech papers and open to everyone. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
   },
   {
     question: 'Are the important questions from past papers?',
@@ -128,7 +128,7 @@ export const faqs = [
       'Only you. Teachers see your work for the classes you join, not your conversations or your own practice. The text you send is processed by our AI provider.',
   },
   {
-    question: 'Is this an official MAKAUT service?',
+    question: 'Is this an official service of a university?',
     answer:
       'No. It is an independent student project. Syllabus content names its source and shows whether it has been verified.',
   },

@@ -24,13 +24,14 @@ it('shows the landing page', async () => {
   expect(
     await screen.findByRole('heading', { level: 1, name: /teacher who never gives up/ }),
   ).toBeVisible()
-  expect(document.title).toBe('AI tutor and important questions for MAKAUT | ShikkhaSetu')
+  expect(document.title).toBe('AI tutor for college students in West Bengal | ShikkhaSetu')
 })
 
 it.each([
   ['/about', 'About'],
   ['/features', 'Features'],
   ['/contact', 'Contact'],
+  ['/universities', 'Universities of West Bengal'],
   ['/privacy', 'Privacy policy'],
   ['/terms', 'Terms'],
   ['/login', 'Log in'],
@@ -85,9 +86,9 @@ it('opens the mobile menu, closes it with Escape, and closes it after navigating
 
   await userEvent.click(toggle)
   const menu = screen.getByRole('navigation', { name: 'Mobile' })
-  await userEvent.click(within(menu).getByRole('link', { name: 'Features' }))
-  await screen.findByRole('heading', { level: 1, name: 'Features' })
-  expect(router.state.location.pathname).toBe('/features')
+  await userEvent.click(within(menu).getByRole('link', { name: 'Log in' }))
+  await screen.findByRole('heading', { level: 1, name: 'Log in' })
+  expect(router.state.location.pathname).toBe('/login')
   expect(toggle).toHaveAttribute('aria-expanded', 'false')
   // The focus moves just after the new page was drawn.
   await waitFor(() => expect(screen.getByRole('main')).toHaveFocus())

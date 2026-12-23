@@ -1,13 +1,14 @@
 /** Links in the public header. */
 export const navigation = [
   { label: 'Important questions', to: '/important-questions' },
+  { label: 'Universities', to: '/universities' },
   { label: 'How it works', to: '/#how' },
   { label: 'For teachers', to: '/#teachers' },
-  { label: 'Features', to: '/features' },
 ] as const
 
 export const footerLinks = [
   { label: 'Important questions', to: '/important-questions' },
+  { label: 'Universities', to: '/universities' },
   { label: 'Features', to: '/features' },
   { label: 'About', to: '/about' },
   { label: 'Contact', to: '/contact' },

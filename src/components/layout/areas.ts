@@ -6,6 +6,7 @@ import {
   ChartNoAxesColumn,
   ClipboardList,
   Coins,
+  FileInput,
   FileText,
   Flag,
   GraduationCap,
@@ -113,6 +114,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
       group: 'Content',
       items: [
         { to: '/admin/academic', label: 'Academic structure', icon: BookOpen },
+        { to: '/admin/imports', label: 'Imports', icon: FileInput },
         { to: '/admin/documents', label: 'Documents', icon: FileText },
         { to: '/admin/questions', label: 'Question bank', icon: Library },
         {

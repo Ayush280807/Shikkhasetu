@@ -1,13 +1,18 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link, useParams } from 'react-router'
+import { Link, useNavigate, useParams } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
+import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
-import { Empty, Loaded, Notice } from '@/components/ui/feedback'
-import { Disclosure, List, Page, RowLink, Section } from '@/components/ui/Page'
+import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
+import { TextField } from '@/components/ui/fields'
+import { Card, Disclosure, List, Page, RowLink, Section } from '@/components/ui/Page'
 import { paperPath } from '@/features/exam/exam'
-import { load } from '@/lib/data'
+import { load, useAction } from '@/lib/data'
 import { db } from '@/lib/supabase'
+import { MyCurriculum } from './MyCurriculum'
 import {
+  isChecked,
+  paperNote,
   practiceLink,
   type Subject,
   type SyllabusVersion,
@@ -18,13 +23,13 @@ import {
 } from './academics'
 
 function SyllabusStatus({ version }: { version: SyllabusVersion }) {
-  const verified = version.verification === 'verified'
+  const verified = isChecked(version)
   return (
     <Notice tone={verified ? 'info' : 'warning'}>
       <p>
         <strong>{version.label}.</strong>{' '}
         {verified
-          ? 'An administrator compared this syllabus with the official source.'
+          ? 'This syllabus was compared with the official source.'
           : 'This syllabus was copied from the university’s website but has not been checked by an administrator yet. Compare it with the official document before relying on it.'}{' '}
         <a
           href={version.source_url}
@@ -40,9 +45,36 @@ function SyllabusStatus({ version }: { version: SyllabusVersion }) {
   )
 }
 
+/** For subjects that are not in the list, or whose course has no syllabus here yet. */
+function AddSubject() {
+  const add = useAction((form: FormData) =>
+    load(db().rpc('add_own_subject', { p_name: form.get('name'), p_code: form.get('code') })),
+  )
+  return (
+    <form
+      className="grid items-end gap-4 sm:grid-cols-[2fr_1fr_auto]"
+      onSubmit={(event) => {
+        event.preventDefault()
+        const form = event.currentTarget
+        add.mutate(new FormData(form), { onSuccess: () => form.reset() })
+      }}
+    >
+      <TextField label="Name of the subject" name="name" required minLength={2} maxLength={200} />
+      <TextField label="Code (optional)" name="code" maxLength={40} />
+      <Button type="submit" busy={add.isPending}>
+        Add
+      </Button>
+      <div className="empty:hidden sm:col-span-3">
+        <ActionError error={add.error} />
+      </div>
+    </form>
+  )
+}
+
 export function SubjectsPage() {
   const subjects = useMySubjects()
   const enrolment = useEnrolment()
+  const hasSyllabus = Boolean(enrolment.data?.version)
   return (
     <Page
       title="Subjects"
@@ -52,7 +84,6 @@ export function SubjectsPage() {
         </ButtonLink>
       }
     >
-      {enrolment.data && <SyllabusStatus version={enrolment.data.version} />}
       <Loaded query={subjects}>
         {(list) =>
           list.length ? (
@@ -64,18 +95,59 @@ export function SubjectsPage() {
                       {subject.name}
                     </span>
                     <span className="text-muted">
-                      {subject.code}, semester {subject.semester}
+                      {paperNote(subject)}
+                      {!subject.syllabus_version_id && ', added by you'}
                     </span>
                   </RowLink>
                 </li>
               ))}
             </List>
           ) : (
-            <Empty title="No subjects chosen">Choose them in your profile.</Empty>
+            <Empty title="No subjects yet">
+              {hasSyllabus
+                ? 'Choose the papers of your syllabus in your profile.'
+                : 'Add the subjects of this semester below. The tutor, practice and progress then work for each of them.'}
+            </Empty>
           )
         }
       </Loaded>
+      {enrolment.data && (
+        <Section title="Add a subject">
+          <Card>
+            <p className="mb-4 text-muted">
+              {hasSyllabus
+                ? 'For a paper that is not in the list of your syllabus, such as an open elective. Only you see it.'
+                : 'Write it as it stands in your timetable. Only you see it.'}
+            </p>
+            <AddSubject />
+          </Card>
+        </Section>
+      )}
+      <MyCurriculum />
     </Page>
+  )
+}
+
+/** Takes a subject that the student added off the list. */
+function RemoveSubject({ id }: { id: string }) {
+  const navigate = useNavigate()
+  const remove = useAction(
+    () => load(db().rpc('remove_own_subject', { p_subject: id })),
+    () => void navigate('/app/subjects', { replace: true }),
+  )
+  return (
+    <>
+      <ConfirmButton
+        label="Remove subject"
+        title="Remove this subject?"
+        confirm="Remove"
+        busy={remove.isPending}
+        onConfirm={() => remove.mutate()}
+      >
+        It disappears from your list. Conversations and results stay in your history.
+      </ConfirmButton>
+      <ActionError error={remove.error} />
+    </>
   )
 }
 
@@ -125,7 +197,7 @@ export function SubjectPage() {
         <Page
           title={data.name}
           back={{ to: '/app/subjects', label: 'Subjects' }}
-          intro={`${data.code}, semester ${data.semester}`}
+          intro={paperNote(data)}
           actions={
             <>
               <ButtonLink to={`/app/tutor?subject=${data.id}`}>Ask the tutor</ButtonLink>
@@ -137,9 +209,16 @@ export function SubjectPage() {
                   Important questions
                 </ButtonLink>
               )}
+              {!versionId && <RemoveSubject id={data.id} />}
             </>
           }
         >
+          {!versionId && (
+            <Notice>
+              You added this subject yourself, because its syllabus is not in ShikkhaSetu. The tutor
+              teaches it from general knowledge and says so.
+            </Notice>
+          )}
           {version.data && <SyllabusStatus version={version.data} />}
           <Section title="Syllabus">
             <Loaded query={units}>
@@ -172,8 +251,10 @@ export function SubjectPage() {
                   </List>
                 ) : (
                   <Empty title="The units of this paper have not been added">
-                    Read them in the official source above. The tutor and the practice questions
-                    work without them.
+                    {versionId
+                      ? 'Read them in the official source above. '
+                      : 'Read them in the syllabus of your university. '}
+                    The tutor and the practice questions work without them.
                   </Empty>
                 )
               }

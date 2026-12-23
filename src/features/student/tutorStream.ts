@@ -8,6 +8,8 @@ export type Citation = {
   url: string | null
   page: number
   trust: 'official' | 'teacher' | 'open_resource'
+  /** The paper and syllabus that the document belongs to. Older answers do not have it. */
+  paper?: string
   excerpt: string
 }
 export type Answer = {

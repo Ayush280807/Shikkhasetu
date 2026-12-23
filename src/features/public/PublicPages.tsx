@@ -91,7 +91,7 @@ export function AboutPage() {
   return (
     <TextPage
       title="About"
-      description="ShikkhaSetu means “bridge of learning”. An independent student project from West Bengal that explains B.Tech subjects in Bengali, Hindi and English."
+      description="ShikkhaSetu means “bridge of learning”. An independent student project from West Bengal that explains college subjects in Bengali, Hindi and English."
       intro="ShikkhaSetu means “bridge of learning”. It is an independent student project from West Bengal."
     >
       <p>
@@ -124,6 +124,8 @@ const features = [
     title: 'For students',
     icon: BookOpen,
     items: [
+      'The universities, colleges and courses of West Bengal, each with its official source',
+      'The syllabus of your own batch where it has been added, and your own subjects where not',
       'Important questions for the papers of 36 MAKAUT B.Tech streams, open to everyone',
       'A mark for the questions you have revised, kept in your own browser',
       'An AI tutor with four modes: explain, practise, test and revise',
@@ -152,7 +154,8 @@ const features = [
       'A control centre with accounts, activity, AI use and the state of the system',
       'Teacher approval, reviewers, suspension and an AI limit for a single person',
       'One owner, who alone chooses administrators and controls the AI, its budget and the switches',
-      'Syllabus versions with their official source and a verification step',
+      'Syllabus versions for each batch, with their official source and a verification step',
+      'Imports from CSV or JSON files that are tried out first and can be undone',
       'Important questions to correct, and to mark as checked once a teacher has read them',
       'Document import with text review and approval before the tutor can cite anything',
       'AI models, request limits, a monthly budget and usage records',
@@ -166,7 +169,7 @@ export function FeaturesPage() {
     <Container className="py-12 sm:py-20">
       <Top
         title="Features"
-        description="What ShikkhaSetu does for B.Tech students, teachers and administrators: important questions, an AI tutor, practice, tests and classes. And what it cannot do yet."
+        description="What ShikkhaSetu does for students, teachers and administrators: important questions, an AI tutor, practice, tests and classes. And what it cannot do yet."
       >
         What ShikkhaSetu does for each person who uses it, and what it cannot do yet.
       </Top>
@@ -199,12 +202,12 @@ export function FeaturesPage() {
           checked its questions.
         </li>
         <li>
-          Unit-by-unit syllabus text has been added for three CSE (AI & ML) subjects. For every
-          other paper, the tutor teaches from general knowledge.
+          Syllabi have been added only for the B.Tech courses of MAKAUT, from its published course
+          structures. An autonomous college can have its own.
         </li>
         <li>
-          Papers follow MAKAUT’s published course structures. An autonomous college can have its
-          own.
+          Unit-by-unit text has been added for three CSE (AI & ML) subjects. Everything else is
+          taught from general knowledge, and the tutor says so.
         </li>
         <li>Students must be 18 or over.</li>
         <li>Menus and buttons are in English. The tutor’s answers are multilingual.</li>

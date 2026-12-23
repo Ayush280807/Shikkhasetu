@@ -24,6 +24,13 @@ const actions: Record<string, string> = {
   'class.reopen': 'Reopened a class',
   'syllabus.verify': 'Verified a syllabus',
   'syllabus.unverify': 'Withdrew the check of a syllabus',
+  'record.verified': 'Marked a record as verified',
+  'record.approved': 'Approved a record',
+  'record.unverified': 'Withdrew the check of a record',
+  'record.imported': 'Sent a record back to the review',
+  'record.archived': 'Archived a record',
+  'import.apply': 'Carried out an import',
+  'import.undo': 'Undid an import',
   'document.upload': 'Added a document',
   'document.approve': 'Approved a document',
   'document.reject': 'Rejected a document',
@@ -39,8 +46,10 @@ const actions: Record<string, string> = {
 const things: Record<string, string> = {
   universities: 'a university',
   institutions: 'a college',
-  programmes: 'a stream',
+  programmes: 'a course',
+  institution_programmes: 'a course of a college',
   syllabus_versions: 'a syllabus version',
+  curriculum_transitions: 'a rule for a change of syllabus',
   subjects: 'a subject',
   units: 'a unit',
   topics: 'a topic',
@@ -56,7 +65,7 @@ const verbs: Record<string, string> = { insert: 'Added', update: 'Changed', dele
 export const logKinds: Record<string, string[]> = {
   people: ['user', 'access'],
   classes: ['class'],
-  content: [...Object.keys(things), 'resource', 'subject', 'report'],
+  content: [...Object.keys(things), 'imports', 'resource', 'subject', 'report'],
   settings: ['ai_models', 'ai_limits', 'platform_settings'],
 }
 

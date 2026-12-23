@@ -44,6 +44,7 @@ async function findSources(
       p_query: question.slice(0, 500),
       p_subject: subject,
       p_limit: 5,
+      p_user: user,
     }),
   ) as Source[]
   return found.filter((source) => source.similarity >= minSimilarity)

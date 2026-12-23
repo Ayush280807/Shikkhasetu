@@ -9,6 +9,7 @@ import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { AcademicForm, Consent } from './AcademicForm'
 import { useEnrolment } from './academics'
+import { MyCurriculum } from './MyCurriculum'
 
 export function ProfilePage() {
   const me = useMe()
@@ -28,6 +29,7 @@ export function ProfilePage() {
           <AcademicForm />
         </Card>
       </Section>
+      {enrolment.data && <MyCurriculum onProfile />}
       {!me.roles.includes('teacher') && enrolment.data && teaching}
     </Page>
   )

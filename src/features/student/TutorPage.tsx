@@ -342,6 +342,8 @@ function Conversation({ session }: { session: Session | null }) {
             Show earlier messages
           </Button>
         )}
+        {/* Answers have headings of their own, which belong below this one. */}
+        {list.length > 0 && <h2 className="sr-only">Conversation</h2>}
         <ol className="grid gap-8" aria-label="Conversation">
           {list.map((message, i) => (
             <li key={message.id}>
@@ -382,7 +384,7 @@ function Conversation({ session }: { session: Session | null }) {
                         onAsk={() => void ask(session, { replaces: message.id })}
                       />
                     ))}
-                  <Sources citations={message.citations} />
+                  <Sources citations={message.citations} general={message.origin === 'ai'} />
                   <div className="mt-1 flex flex-wrap items-start gap-x-2">
                     <CopyButton text={message.content} className="mt-1 -ml-3.5" />
                     <ReportButton messageId={message.id} className="" />

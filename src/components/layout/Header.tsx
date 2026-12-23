@@ -89,7 +89,7 @@ export function Header() {
                   to={item.to}
                   onClick={() => follow(item.to)}
                   aria-current={isCurrent(item.to) ? 'true' : undefined}
-                  className="relative inline-flex min-h-11 items-center rounded-md px-3.5 font-medium text-muted transition-colors after:absolute after:inset-x-3.5 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-sun after:transition-transform after:duration-300 hover:text-heading hover:after:scale-x-100 aria-current:text-heading aria-current:after:scale-x-100"
+                  className="relative inline-flex min-h-11 items-center rounded-md px-3.5 font-medium whitespace-nowrap text-muted transition-colors after:absolute after:inset-x-3.5 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-sun after:transition-transform after:duration-300 hover:text-heading hover:after:scale-x-100 aria-current:text-heading aria-current:after:scale-x-100"
                 >
                   {item.label}
                 </Link>

@@ -1,0 +1,69 @@
+# All universities of West Bengal, compared on 23 December 2026 in two official registers:
+#   UGC    https://www.ugc.gov.in/universitydetails/university (54 current entries for the state)
+#   AISHE  https://dashboard.aishe.gov.in/hedirectory/ (62 entries, Ministry of Education)
+# Each website was opened once on the same day. "both" means that the two registers agree. The
+# institutes of national importance are not part of the UGC's list.
+#
+# AISHE code | web address | name | short name | kind | district | website | registers | note
+U-0857|adamas-university|Adamas University|Adamas University|state_private|Kolkata|https://adamasuniversity.ac.in/|both|
+U-0567|aliah-university|Aliah University|Aliah University|state|Kolkata|https://www.aliah.ac.in/|both|
+U-1221|alipurduar-university|Alipurduar University|Alipurduar University|state|Alipurduar|https://www.alipurduaruniversity.ac.in/|both|
+U-1052|aiims-kalyani|All India Institute of Medical Sciences, Kalyani|AIIMS Kalyani|national|Nadia|https://www.aiimskalyani.edu.in/|AISHE|
+U-0779|amity-university-kolkata|Amity University, Kolkata|Amity Kolkata|state_private|North 24 Parganas|https://kolkata.amity.edu/|both|
+U-0766|bsaeu|Baba Saheb Ambedkar Education University|BSAEU|state|Kolkata|https://www.bsaeu.in/|both|The UGC still lists its former name, West Bengal University of Teachers' Training, Education Planning and Administration.
+U-0772|bankura-university|Bankura University|Bankura University|state|Bankura|https://www.bankurauniv.ac.in/|both|
+U-0568|bckv|Bidhan Chandra Krishi Viswavidyalaya|BCKV|state|Nadia|https://www.bckv.edu.in/|both|A specialised university for agriculture.
+U-1250|biswa-bangla-biswabidyalay|Biswa Bangla Biswabidyalay|BBB|state|Birbhum|https://www.bbb.ac.in/|both|
+U-0846|brainware-university|Brainware University|Brainware University|state_private|Kolkata|https://www.brainwareuniversity.ac.in/|both|
+U-0787|cooch-behar-panchanan-barma-university|Cooch Behar Panchanan Barma University|CBPBU|state|Cooch Behar|https://www.cbpbu.ac.in/|both|
+U-1171|dakshin-dinajpur-university|Dakshin Dinajpur University|Dakshin Dinajpur University|state|Dakshin Dinajpur|https://www.dduniv.ac.in/|both|
+U-1227|darjeeling-hills-university|Darjeeling Hills University|Darjeeling Hills University|state|Darjeeling|https://dhu.edu.in/|both|
+U-0768|diamond-harbour-womens-university|Diamond Harbour Women's University|DHWU|state|South 24 Parganas|https://www.dhwu.ac.in/|both|
+U-1172|harichand-guruchand-university|Harichand Guruchand University|Harichand Guruchand University|state|North 24 Parganas|https://www.harichandguruchanduniversity.ac.in/|both|
+U-1168|hindi-university|Hindi University|Hindi University|state|Howrah|https://www.hindiuniv.ac.in/|both|
+U-1049|iacs|Indian Association for the Cultivation of Science|IACS|deemed|Kolkata|https://www.iacs.res.in/|both|
+U-0584|iiest-shibpur|Indian Institute of Engineering Science and Technology, Shibpur|IIEST Shibpur|national|Howrah|https://www.iiests.ac.in/|AISHE|The UGC still lists its former name, The Bengal Engineering and Science University.
+U-0796|iiit-kalyani|Indian Institute of Information Technology Kalyani|IIIT Kalyani|national|Nadia|https://iiitkalyani.ac.in/|AISHE|
+U-1019|iim-calcutta|Indian Institute of Management Calcutta|IIM Calcutta|national|South 24 Parganas|https://www.iimcal.ac.in/|AISHE|
+U-0572|iiser-kolkata|Indian Institute of Science Education and Research Kolkata|IISER Kolkata|national|Nadia|https://www.iiserkol.ac.in/|AISHE|
+U-0573|iit-kharagpur|Indian Institute of Technology Kharagpur|IIT Kharagpur|national|Paschim Medinipur|https://www.iitkgp.ac.in/|AISHE|
+U-0574|isi-kolkata|Indian Statistical Institute, Kolkata|ISI Kolkata|national|North 24 Parganas|https://www.isical.ac.in/|AISHE|
+U-0575|jadavpur-university|Jadavpur University|JU|state|South 24 Parganas|https://jadavpuruniversity.in/|both|
+U-0861|jis-university|JIS University|JIS University|state_private|North 24 Parganas|https://www.jisuniversity.ac.in/|both|
+U-1166|kanyashree-university|Kanyashree University|Kanyashree University|state|Nadia|https://www.kanyashreeuniversity.ac.in/|both|
+U-0718|kazi-nazrul-university|Kazi Nazrul University|KNU|state|Paschim Bardhaman|https://www.knu.ac.in/|both|
+U-1150|mahatma-gandhi-university|Mahatma Gandhi University, West Bengal|MGU West Bengal|state|Purba Medinipur|https://www.mguwb.ac.in/|both|
+U-0592|makaut|Maulana Abul Kalam Azad University of Technology, West Bengal|MAKAUT|state|Nadia|https://makautwb.ac.in/|both|Formerly West Bengal University of Technology (WBUT).
+U-1165|murshidabad-university|Murshidabad Maharaja Krishnanath University|Murshidabad University|state|Murshidabad|https://www.msduniv.ac.in/|both|The UGC lists its former name, Murshidabad University.
+U-1330|nitttr-kolkata|National Institute of Technical Teachers' Training and Research, Kolkata|NITTTR Kolkata|deemed|North 24 Parganas|https://www.nitttrkol.ac.in/|both|
+U-0577|nit-durgapur|National Institute of Technology Durgapur|NIT Durgapur|national|Paschim Bardhaman|https://nitdgp.ac.in/|AISHE|
+U-0578|netaji-subhas-open-university|Netaji Subhas Open University|NSOU|state_open|Kolkata|https://www.wbnsou.ac.in/|both|
+U-0580|presidency-university|Presidency University, Kolkata|Presidency|state|Kolkata|https://www.presiuniv.ac.in/web/|both|
+U-0581|rabindra-bharati-university|Rabindra Bharati University|RBU|state|Kolkata|https://www.rbu.ac.in/|both|
+U-0901|raiganj-university|Raiganj University|Raiganj University|state|Uttar Dinajpur|https://raiganjuniversity.ac.in/|both|
+U-0582|rkmveri|Ramakrishna Mission Vivekananda Educational and Research Institute|RKMVERI|deemed|Howrah|https://rkmvu.ac.in/|both|
+U-1095|rani-rashmoni-green-university|Rani Rashmoni Green University|RRGU|state|Hooghly|https://www.rrgu.in/|both|Formerly West Bengal Green University.
+U-1144|sadhu-ram-chand-murmu-university|Sadhu Ram Chand Murmu University of Jhargram|SRCMU Jhargram|state|Jhargram|https://www.srcmujhargram.ac.in/|both|Formerly Jhargram University.
+U-1460|srfti|Satyajit Ray Film and Television Institute|SRFTI|deemed|Kolkata|https://srfti.ac.in/|both|
+U-0778|seacom-skills-university|Seacom Skills University|Seacom Skills University|state_private|Birbhum|http://www.seacomskillsuniversity.org/|both|
+U-0583|sidho-kanho-birsha-university|Sidho-Kanho-Birsha University|SKBU|state|Purulia|https://www.skbu.ac.in/|both|
+U-0939|sister-nivedita-university|Sister Nivedita University|SNU|state_private|North 24 Parganas|https://www.snuniv.ac.in/|both|
+U-0911|st-xaviers-university-kolkata|St. Xavier's University, Kolkata|SXUK|state_private|North 24 Parganas|https://www.sxuk.edu.in/|both|
+U-1086|swami-vivekananda-university|Swami Vivekananda University|SVU|state_private|North 24 Parganas|https://www.swamivivekanandauniversity.ac.in/|both|
+U-1448|tcg-crest|TCG CREST|TCG CREST|deemed|Kolkata|https://www.tcgcrest.org/|both|
+U-0865|techno-india-university|Techno India University, West Bengal|TIU|state_private|Kolkata|https://www.technoindiauniversity.ac.in/|both|
+U-0866|the-neotia-university|The Neotia University|TNU|state_private|South 24 Parganas|https://www.tnu.in/|both|
+U-0859|sanskrit-college-and-university|The Sanskrit College and University|Sanskrit College and University|state|Kolkata|https://www.sanskritcollegeanduniversity.ac.in/|both|
+U-0569|university-of-burdwan|The University of Burdwan|Burdwan University|state|Purba Bardhaman|https://www.buruniv.ac.in/|both|
+U-0585|wbnujs|The West Bengal National University of Juridical Sciences|WBNUJS|state|Kolkata|https://www.nujs.edu/|both|A specialised university for law.
+U-0586|wbuhs|The West Bengal University of Health Sciences|WBUHS|state|North 24 Parganas|https://wbuhs.ac.in/|both|A specialised university for medicine, nursing and other health professions.
+U-0570|university-of-calcutta|University of Calcutta|CU|state|Kolkata|https://www.caluniv.ac.in/|both|
+U-0823|uem-kolkata|University of Engineering and Management, Kolkata|UEM Kolkata|state_private|North 24 Parganas|https://uem.edu.in/uem-kolkata/|both|
+U-0571|university-of-gour-banga|University of Gour Banga|UGB|state|Malda|https://www.ugb.ac.in/|both|
+U-0576|university-of-kalyani|University of Kalyani|Kalyani University|state|Nadia|https://klyuniv.ac.in/|both|
+U-0579|university-of-north-bengal|University of North Bengal|NBU|state|Darjeeling|https://www.nbu.ac.in/|both|
+U-0587|ubkv|Uttar Banga Krishi Viswavidyalaya|UBKV|state|Cooch Behar|https://www.ubkv.ac.in/|both|A specialised university for agriculture.
+U-0588|vidyasagar-university|Vidyasagar University|VU|state|Paschim Medinipur|https://www.vidyasagar.ac.in/|both|
+U-0589|visva-bharati|Visva-Bharati|Visva-Bharati|central|Birbhum|https://www.visvabharati.ac.in/|both|
+U-0590|west-bengal-state-university|West Bengal State University|WBSU|state|North 24 Parganas|https://www.wbsu.ac.in/|both|
+U-0591|wbuafs|West Bengal University of Animal and Fishery Sciences|WBUAFS|state|Kolkata|https://wbuafs.ac.in/|both|A specialised university for veterinary, dairy and fishery sciences.

@@ -51,14 +51,21 @@ async function generateQuestions(input: Input) {
   const difficulty = readNumber(body.difficulty, 'Difficulty', 1, 3)
   const minutes = body.minutes == null ? null : readNumber(body.minutes, 'Time limit', 1, 300)
   const language = readLanguage(body.language)
+  // What to practise, in the student's own words, when the topics of a subject are not listed.
+  const focus = body.focus ? readText(body.focus, 'Topic', 200) : ''
   const asked = Array.isArray(body.kinds) ? body.kinds : []
   const wanted = kinds.filter((kind) => asked.includes(kind))
   if (!wanted.length) throw invalid('Choose at least one question type.')
   if (!body.make_quiz) await requireRole(input, 'teacher', 'admin')
 
   const subject = must(
-    await context.db.from('subjects').select('name, code').eq('id', subjectId).maybeSingle(),
-  )
+    await context.db.rpc('paper_details', { p_subject: subjectId, p_user: user }),
+  ) as {
+    name: string
+    code: string
+    course: string
+    university: string
+  } | null
   if (!subject) throw invalid('That subject does not exist.')
   const units = must(
     await context.db
@@ -80,18 +87,21 @@ async function generateQuestions(input: Input) {
   const topic = topics.find((t) => t.id === topicId)
   if (topicId && !topic) throw invalid('That topic is not part of this subject.')
   const scope = topic ? units.filter((u) => u.id === topic.unit_id) : units
+  const usual = units.length
+    ? []
+    : (must(await context.db.rpc('question_topics', { p_subject: subjectId })) as string[])
   const syllabus = units.length
     ? `Syllabus: ${scope.map((u) => `${u.title}. ${u.content}`).join('\n')}
 Topics:\n${topics.map((t, i) => `${i + 1}. ${t.name}`).join('\n')}`
-    : `The official outline has not been added. Stay within these usual topics: ${(
-        must(await context.db.rpc('question_topics', { p_subject: subjectId })) as string[]
-      ).join('; ')}`
+    : usual.length
+      ? `The official outline has not been added. Stay within these usual topics: ${usual.join('; ')}`
+      : 'The official outline has not been added. Stay within what such a course usually teaches in this subject.'
 
   const drafts = await generateJson(
     context,
     { user, key, purpose: 'questions', slot: difficulty === 3 ? 'advanced' : 'default' },
     {
-      system: `You write exam-quality practice questions for B.Tech students.
+      system: `You write exam-quality practice questions for students of ${subject.course} at ${subject.university}.
 - Test understanding, not trivia. Each question must be complete, unambiguous and answerable without outside material.
 - Solve every question yourself before writing the answer, and make sure the marked answer is correct.
 - For "mcq": exactly 4 different options, one clearly correct, and a zero-based correct_option. For other kinds: empty options and correct_option null.
@@ -104,9 +114,9 @@ Topics:\n${topics.map((t, i) => `${i + 1}. ${t.name}`).join('\n')}`
       turns: [
         {
           role: 'user',
-          content: `Subject: ${subject.name} (${subject.code})
+          content: `Subject: ${subject.name}${subject.code && ` (${subject.code})`}
 ${syllabus}
-${topic ? `Only write questions on: ${topic.name}` : 'Spread the questions across different topics.'}
+${topic || focus ? `Only write questions on: ${topic?.name ?? focus}` : 'Spread the questions across different topics.'}
 Kinds to use: ${wanted.join(', ')}
 Difficulty: ${['easy', 'medium', 'hard'][difficulty - 1]}
 Write exactly ${count} question${count === 1 ? '' : 's'}.`,
@@ -120,7 +130,7 @@ Write exactly ${count} question${count === 1 ? '' : 's'}.`,
   const title =
     typeof body.title === 'string' && body.title.trim()
       ? readText(body.title, 'Title', 160)
-      : `${minutes ? 'Test' : 'Practice'}: ${topic?.name ?? subject.name}`
+      : `${minutes ? 'Test' : 'Practice'}: ${topic?.name ?? (focus.slice(0, 140) || subject.name)}`
   return must(
     await context.db.rpc('save_generated_questions', {
       p_user: user,

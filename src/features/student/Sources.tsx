@@ -8,8 +8,11 @@ const trust = {
 } as const
 
 /** The documents an answer refers to, with the exact page and a short extract. */
-export function Sources({ citations }: { citations: Citation[] }) {
-  if (!citations.length) return null
+export function Sources({ citations, general }: { citations: Citation[]; general: boolean }) {
+  if (!citations.length)
+    return general ? (
+      <p className="mt-3 text-sm text-muted">From general knowledge, without an official source.</p>
+    ) : null
   return (
     <div className="mt-4 panel p-4 sm:p-5">
       <p className="font-semibold text-heading">Sources</p>
@@ -25,7 +28,7 @@ export function Sources({ citations }: { citations: Citation[] }) {
                 {source.excerpt}…
               </blockquote>
               <p className="mt-1 text-sm text-muted">
-                {source.source}
+                {[source.source, source.paper].filter(Boolean).join('. ')}
                 {source.url && (
                   <>
                     {'. '}

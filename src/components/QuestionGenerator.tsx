@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { AiNotice } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { ActionError } from '@/components/ui/feedback'
-import { Choice, ChoiceGroup, Select } from '@/components/ui/fields'
+import { Choice, ChoiceGroup, Select, TextField } from '@/components/ui/fields'
 import { type Subject, useUnits } from '@/features/student/academics'
 import { backend, useAction } from '@/lib/data'
 import { difficulties, languages, questionKinds } from '@/lib/format'
@@ -34,6 +34,7 @@ export function QuestionGenerator({
       request_id: crypto.randomUUID(),
       subject_id: subject,
       topic_id: form.get('topic') || null,
+      focus: form.get('focus') || null,
       count: Number(form.get('count')),
       difficulty: Number(form.get('difficulty')),
       kinds: form.getAll('kinds'),
@@ -60,17 +61,26 @@ export function QuestionGenerator({
             options={subjects.map((s) => [s.id, s.name])}
           />
         )}
-        <Select
-          // Topics load after the subject, so the field is rebuilt to pick up its starting value.
-          key={`${subject}${units.isSuccess}`}
-          label="Topic"
-          name="topic"
-          defaultValue={startTopic}
-          options={[
-            ['', 'All topics'],
-            ...(units.data ?? []).flatMap((u) => u.topics.map((t) => [t.id, t.name] as const)),
-          ]}
-        />
+        {units.data?.length === 0 ? (
+          <TextField
+            label="Topic (optional)"
+            name="focus"
+            maxLength={200}
+            placeholder="Leave empty for the whole subject"
+          />
+        ) : (
+          <Select
+            // Topics load after the subject, so the field is rebuilt to pick up its starting value.
+            key={`${subject}${units.isSuccess}`}
+            label="Topic"
+            name="topic"
+            defaultValue={startTopic}
+            options={[
+              ['', 'All topics'],
+              ...(units.data ?? []).flatMap((u) => u.topics.map((t) => [t.id, t.name] as const)),
+            ]}
+          />
+        )}
         <Select
           label="Difficulty"
           name="difficulty"

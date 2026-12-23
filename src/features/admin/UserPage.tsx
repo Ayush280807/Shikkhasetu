@@ -26,7 +26,10 @@ type Account = {
   has_two_step: boolean
   devices: number
   study: {
-    stream: string
+    course: string
+    university: string
+    term_kind: 'semester' | 'year'
+    syllabus: string | null
     semester: number
     admission_year: number
     institution: string | null
@@ -156,10 +159,12 @@ function Facts({ user }: { user: Account }) {
       'Studies',
       user.study
         ? [
-            user.study.stream,
-            `semester ${user.study.semester}`,
-            `admitted ${user.study.admission_year}`,
+            user.study.course,
             user.study.institution,
+            user.study.university,
+            `${user.study.term_kind} ${user.study.semester}`,
+            `admitted ${user.study.admission_year}`,
+            user.study.syllabus ? `syllabus “${user.study.syllabus}”` : 'no syllabus yet',
           ]
             .filter(Boolean)
             .join(', ')

@@ -11,7 +11,8 @@ export type Subject = {
   semester: number
   /** Papers of one syllabus with the same group are alternatives. Empty for compulsory papers. */
   elective_group: string
-  syllabus_version_id: string
+  /** Null for a subject that the student added, because its syllabus is not here yet. */
+  syllabus_version_id: string | null
 }
 export type Topic = { id: string; name: string; unit_id: string }
 export type Unit = {
@@ -22,9 +23,13 @@ export type Unit = {
   hours: number | null
   topics: Topic[]
 }
+/** How far a record has been checked. The database explains each value in the same words. */
+export type Verification = 'verified' | 'approved' | 'imported' | 'unverified' | 'archived'
 export type SyllabusVersion = {
   id: string
   programme_id: string
+  /** Only for the own syllabus of an autonomous college. */
+  institution_id: string | null
   label: string
   official_code: string
   from_year: number
@@ -32,8 +37,13 @@ export type SyllabusVersion = {
   source_url: string
   source_status: string
   notes: string
-  verification: 'verified' | 'unverified'
+  verification: Verification
 }
+export const paperNote = (subject: Pick<Subject, 'code' | 'semester'>) =>
+  subject.code ? `${subject.code}, semester ${subject.semester}` : `Semester ${subject.semester}`
+export const isChecked = (record: { verification: Verification }) =>
+  record.verification === 'verified' || record.verification === 'approved'
+
 /** A programme and branch, such as B.Tech in Civil Engineering, with all its syllabus versions. */
 export type Stream = {
   id: string
@@ -48,19 +58,26 @@ export type Stream = {
   versions: SyllabusVersion[]
 }
 export type Enrolment = {
-  syllabus_version_id: string
+  university_id: string
+  /** Null when the college or the course is not in the list. Then only its name is known. */
+  institution_id: string | null
   institution_name: string
+  programme_id: string | null
+  programme_name: string
+  /** Null while ShikkhaSetu has no syllabus for the course. */
+  syllabus_version_id: string | null
   semester: number
   admission_year: number
+  lateral_entry: boolean
 }
 
 // Everything here is public, so visitors use the same requests. Only these columns are open to them.
 const subjectColumns = 'id, name, code, semester, elective_group, syllabus_version_id'
 const versionColumns =
-  'id, programme_id, label, official_code, from_year, to_year, source_url, source_status, notes, verification'
-const RARELY_CHANGES = 10 * 60_000
+  'id, programme_id, institution_id, label, official_code, from_year, to_year, source_url, source_status, notes, verification'
+export const RARELY_CHANGES = 10 * 60_000
 
-/** Every stream with its syllabus versions, oldest version first. */
+/** Every stream that has a syllabus, with its versions, oldest version first. */
 export const streamsQuery = queryOptions({
   queryKey: ['streams'],
   staleTime: RARELY_CHANGES,
@@ -71,11 +88,17 @@ export const streamsQuery = queryOptions({
           .from('programmes')
           .select('id, university_id, degree, branch, semesters, slug, short_name, area')
           .eq('is_active', true)
+          .eq('has_syllabus', true)
           .order('area')
           .order('branch'),
       ),
       load<SyllabusVersion[]>(
-        openDb().from('syllabus_versions').select(versionColumns).order('from_year'),
+        openDb()
+          .from('syllabus_versions')
+          .select(versionColumns)
+          .is('institution_id', null)
+          .neq('verification', 'archived')
+          .order('from_year'),
       ),
     ])
     return streams.map((stream): Stream => ({
@@ -89,13 +112,31 @@ export const useStreams = () => useQuery(streamsQuery)
 export const streamName = (stream: Pick<Stream, 'short_name' | 'degree' | 'branch'>) =>
   stream.short_name
     ? `${stream.short_name}: ${stream.branch}`
-    : [stream.degree, stream.branch].filter(Boolean).join(', ')
+    : [stream.degree, stream.branch].filter(Boolean).join(' in ')
 
-/** The syllabus that applies to students admitted in a given year. */
+/**
+ * The syllabus of a batch: the last one that had started when the batch did. The database decides
+ * in the same way when a profile is saved (private.version_for).
+ */
+export const versionOf = (versions: SyllabusVersion[], batch: number, college?: string | null) =>
+  versions
+    .filter(
+      (v) =>
+        v.verification !== 'archived' &&
+        (!v.institution_id || v.institution_id === college) &&
+        batch >= v.from_year &&
+        (v.to_year === null || batch <= v.to_year),
+    )
+    .sort(
+      (a, b) =>
+        Number(!a.institution_id) - Number(!b.institution_id) ||
+        Number(a.verification === 'imported') - Number(b.verification === 'imported') ||
+        b.from_year - a.from_year ||
+        a.label.localeCompare(b.label),
+    )
+    .at(0)
 export const versionFor = (stream: Stream | undefined, year: number) =>
-  stream?.versions
-    .filter((v) => year >= v.from_year && (v.to_year === null || year <= v.to_year))
-    .at(-1)
+  stream && versionOf(stream.versions, year)
 
 /** The year in which the current first-year students were admitted. Classes start in July. */
 export const academicYear = (date = new Date()) =>
@@ -105,7 +146,10 @@ export const academicYear = (date = new Date()) =>
 export const usualVersion = (stream: Stream) =>
   versionFor(stream, academicYear() - 1) ?? stream.versions.at(-1)
 
-export const admissionYears = ({ from_year, to_year }: SyllabusVersion) =>
+export const admissionYears = ({
+  from_year,
+  to_year,
+}: Pick<SyllabusVersion, 'from_year' | 'to_year'>) =>
   to_year === null ? `from ${from_year}` : `${from_year} to ${to_year}`
 
 /** The subjects of one syllabus version. There are too many subjects to load all of them. */
@@ -123,6 +167,17 @@ export const versionSubjectsQuery = (version: string | undefined) =>
           .eq('is_active', true)
           .order('semester')
           .order('code'),
+      ),
+  })
+/** All versions for one course, also the own ones of autonomous colleges. */
+export const useCourseVersions = (course: string | undefined) =>
+  useQuery({
+    queryKey: ['course-versions', course],
+    enabled: Boolean(course),
+    staleTime: RARELY_CHANGES,
+    queryFn: () =>
+      load<SyllabusVersion[]>(
+        openDb().from('syllabus_versions').select(versionColumns).eq('programme_id', course!),
       ),
   })
 export const useVersionSubjects = (version: string | undefined) =>
@@ -171,17 +226,63 @@ export function useEnrolment() {
       const [row] = await load<Enrolment[]>(
         db()
           .from('student_enrolments')
-          .select('syllabus_version_id, institution_name, semester, admission_year')
+          .select(
+            'university_id, institution_id, institution_name, programme_id, programme_name, syllabus_version_id, semester, admission_year, lateral_entry',
+          )
           .eq('user_id', id),
       )
       if (!row) return null
-      const version = await load<SyllabusVersion>(
-        db().from('syllabus_versions').select('*').eq('id', row.syllabus_version_id).single(),
-      )
+      const version = row.syllabus_version_id
+        ? await load<SyllabusVersion>(
+            db()
+              .from('syllabus_versions')
+              .select(versionColumns)
+              .eq('id', row.syllabus_version_id)
+              .single(),
+          )
+        : null
       return { ...row, version }
     },
   })
 }
+
+type Rule = {
+  id: string
+  kind: 'move' | 'backlog' | 'bridge'
+  rule: string
+  source_name: string
+  source_url: string
+  published_on: string | null
+  to_label: string | null
+  /** The student's batch has reached the semester from which this rule applies. */
+  applies_now: boolean
+}
+/** Which syllabus applies to the student, and what decided it. */
+export type Curriculum = {
+  university: { name: string; short_name: string; slug: string | null; website: string }
+  college: string
+  exam_authority: string
+  course: string
+  term_kind: 'semester' | 'year'
+  semester: number
+  admission_year: number
+  lateral_entry: boolean
+  batch_year: number
+  version:
+    | (Omit<SyllabusVersion, 'programme_id' | 'institution_id'> & {
+        source_name: string
+        source_checked_on: string | null
+      })
+    | null
+  own_college: boolean
+  later: Pick<SyllabusVersion, 'label' | 'from_year' | 'source_url' | 'verification'> | null
+  rules: Rule[]
+}
+export const useCurriculum = () =>
+  useQuery({
+    queryKey: ['curriculum'],
+    queryFn: () => load<Curriculum | null>(db().rpc('my_curriculum')),
+  })
 
 export const useUnits = (subjectId: string | null | undefined) =>
   useQuery({

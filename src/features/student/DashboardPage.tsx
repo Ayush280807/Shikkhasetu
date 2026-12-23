@@ -6,7 +6,7 @@ import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
 import { formatCount, formatDate, formatDateTime, modes, plural } from '@/lib/format'
-import { practiceLink, reviseLink, useDashboard, useEnrolment } from './academics'
+import { practiceLink, reviseLink, useCurriculum, useDashboard } from './academics'
 
 const actions = [
   {
@@ -28,15 +28,15 @@ const link = 'text-link'
 export function DashboardPage() {
   const me = useMe()
   const dashboard = useDashboard()
-  const enrolment = useEnrolment()
+  const studies = useCurriculum()
   return (
     <Page
       title={me.name ? `Welcome, ${me.name.split(' ')[0]}` : 'Welcome'}
       intro={
-        enrolment.data && (
+        studies.data && (
           <>
-            {enrolment.data.institution_name}, semester {enrolment.data.semester}, admitted{' '}
-            {enrolment.data.admission_year}.{' '}
+            {studies.data.course} at {studies.data.college}, {studies.data.term_kind}{' '}
+            {studies.data.semester}, admitted {studies.data.admission_year}.{' '}
             <Link to="/app/profile" className={link}>
               Edit profile
             </Link>
@@ -44,7 +44,7 @@ export function DashboardPage() {
         )
       }
     >
-      {enrolment.data === null && (
+      {studies.data === null && (
         <Notice>
           {me.roles.includes('teacher') ? (
             <>

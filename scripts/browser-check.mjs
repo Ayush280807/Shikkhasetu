@@ -118,6 +118,8 @@ async function openPage(width, path) {
   })
   const page = await context.newPage()
   page.setDefaultTimeout(10_000)
+  // The first page of a new browser can take a while on a busy computer.
+  page.setDefaultNavigationTimeout(30_000)
   const label = `${path} at ${width}px`
   page.on('pageerror', (error) => failures.push(`${label}: page error: ${error.message}`))
   page.on('console', (message) => {

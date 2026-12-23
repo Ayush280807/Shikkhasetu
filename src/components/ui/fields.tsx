@@ -1,12 +1,12 @@
 import { ChevronDown, Eye, EyeOff } from 'lucide-react'
 import { type ComponentProps, type ReactNode, useId, useState } from 'react'
 
-const box =
+export const box =
   'w-full rounded-lg border border-edge bg-well px-3.5 text-heading transition-colors placeholder:text-muted hover:border-muted focus-visible:border-accent focus-visible:outline-offset-0 disabled:bg-raised disabled:text-muted'
 
-type Common = { label: string; hint?: ReactNode; className?: string }
+export type Common = { label: string; hint?: ReactNode; className?: string }
 
-function Labelled({
+export function Labelled({
   id,
   label,
   hint,

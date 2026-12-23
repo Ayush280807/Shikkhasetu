@@ -159,6 +159,35 @@ describe('tutor', () => {
     expect(ai.requests[0]!.system).toContain('Sources: none found')
   })
 
+  it('tells the model what the student studies, and says when no syllabus is known', async () => {
+    await ask(await newSession(), 'What is a stack?')
+    const { system } = ai.requests[0]!
+    expect(system).toMatch(
+      /The student studies B\.Tech in .+ at Maulana Abul Kalam Azad University of Technology, West Bengal, semester 3, admitted in 2025\. Their batch follows the syllabus ".+", which an administrator has not checked yet\./,
+    )
+    expect(system).not.toContain('Test College')
+
+    const guest = await d.createUser('Guest')
+    const [calcutta] = await d.setup<{ id: string }>(
+      `insert into universities (name, short_name) values ('University Without Syllabus', 'UWS') returning id`,
+    )
+    await d.as(
+      guest,
+      `select save_study_profile('Guest', $1, null, 'B.Sc. (Honours), Physics', null, 'A college', 2026, false, 1, '{}', 'en', 'standard', true, false)`,
+      [calcutta!.id],
+    )
+    const asGuest = await api.signIn(guest)
+    const { last } = await ask(
+      await newSession(asGuest, { subject_id: null }),
+      'What is entropy?',
+      asGuest,
+    )
+    expect(last).toMatchObject({ type: 'done', origin: 'ai' })
+    expect(ai.requests[1]!.system).toContain(
+      'studies B.Sc. (Honours), Physics at University Without Syllabus, semester 1, admitted in 2026. ShikkhaSetu does not have the syllabus of this course yet.',
+    )
+  })
+
   it('cannot be used on another student’s conversation', async () => {
     const session = await newSession()
     expect((await ask(session, 'What is a stack?', asOther)).status).toBe(404)
@@ -586,6 +615,27 @@ describe('questions, marking and pictures', () => {
     expect(ai.requests[0]!.turns[0]!.content).toContain('Stay within these usual topics')
     const { data } = await asStudent.rpc('start_attempt', { p_quiz: last.quiz_id })
     expect(data).toBeTruthy()
+  })
+
+  it('writes questions for a subject that the student added, and only for this student', async () => {
+    const { data: subject_id } = await asStudent.rpc('add_own_subject', { p_name: 'Film studies' })
+    const body = { ...wanted(), subject_id, topic_id: null, focus: 'Satyajit Ray', make_quiz: true }
+    const { status, last } = await call('assist', body)
+    expect(status, JSON.stringify(last)).toBe(200)
+    const text = ai.requests[0]!.turns[0]!.content
+    expect(text).toContain('Subject: Film studies\n')
+    expect(text).toContain('Only write questions on: Satyajit Ray')
+    const { data } = await asStudent.from('quizzes').select('title').eq('id', last.quiz_id)
+    expect(data).toEqual([{ title: 'Practice: Satyajit Ray' }])
+    await ask(await newSession(asStudent, { subject_id }), 'What is a montage?')
+    expect(ai.requests.at(-1)!.system).toContain('Subject: Film studies, semester 3.')
+
+    const refused = await call(
+      'assist',
+      { ...body, request_id: randomUUID(), make_quiz: false },
+      asTeacher,
+    )
+    expect(refused.last.message).toBe('That subject does not exist.')
   })
 
   it('marks a long test in groups, and continues where it stopped', async () => {

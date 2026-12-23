@@ -30,12 +30,16 @@ describe('visitors who are not signed in', () => {
     question_sets: 'id, title, verification',
     important_questions: 'id, prompt, answer',
     subject_question_sets: 'subject_id, set_id',
+    institutions: 'id, name, kind, verification',
+    institution_programmes: 'institution_id, programme_id',
+    curriculum_transitions: 'id, rule, source_url',
   }
 
   it('can read the notice, the papers and the important questions, and nothing else', async () => {
     for (const [table, columns] of Object.entries(open)) {
       const rows = await d.as(null, `select ${columns} from ${table} limit 1`)
-      expect(rows, table).toHaveLength(1)
+      // No official rule for a change of syllabus has been added yet.
+      expect(rows, table).toHaveLength(table === 'curriculum_transitions' ? 0 : 1)
     }
     const tables = await d.setup<{ tablename: string }>(
       `select tablename from pg_tables where schemaname = 'public' and tablename <> all ($1)`,
@@ -48,7 +52,14 @@ describe('visitors who are not signed in', () => {
   })
 
   it('cannot see who checked something, or change anything they can read', async () => {
-    for (const table of ['syllabus_versions', 'question_sets'])
+    for (const table of [
+      'syllabus_versions',
+      'question_sets',
+      'universities',
+      'institutions',
+      'programmes',
+      'curriculum_transitions',
+    ])
       await expect(d.as(null, `select verified_by from ${table}`), table).rejects.toThrow(denied)
     for (const table of Object.keys(open)) {
       await expect(d.as(null, `delete from ${table}`), table).rejects.toThrow(denied)
@@ -58,12 +69,16 @@ describe('visitors who are not signed in', () => {
     await expect(d.as(null, `update programmes set branch = 'x'`)).rejects.toThrow(denied)
   })
 
-  it('can call only the two functions that read papers', async () => {
+  it('can call only three functions that read public records', async () => {
     const functions = await d.setup<{ name: string }>(
       `select p.proname as name from pg_proc p where pronamespace = 'public'::regnamespace
          and has_function_privilege('anon', p.oid, 'execute') order by 1`,
     )
-    expect(functions.map((f) => f.name)).toEqual(['exam_paper', 'search_papers'])
+    expect(functions.map((f) => f.name)).toEqual([
+      'academic_coverage',
+      'exam_paper',
+      'search_papers',
+    ])
   })
 })
 
@@ -333,7 +348,7 @@ it('checks the caller in every function that runs with extra rights', async () =
      where p.pronamespace = 'public'::regnamespace and p.prosecdef
        and has_function_privilege('authenticated', p.oid, 'execute')
        and (p.prosrc !~ 'private\\.(require_(role|owner|reviewer)|is_active|has_role|teaches)\\('
-         or p.proconfig is distinct from array['search_path=""'])
+         or not coalesce('search_path=""' = any (p.proconfig), false))
      order by 1`,
   )
   expect(unchecked.map((f) => f.name)).toEqual([

@@ -1,6 +1,6 @@
 import { useQueryClient } from '@tanstack/react-query'
 import { useState } from 'react'
-import { useNavigate, useSearchParams } from 'react-router'
+import { Link, useNavigate, useSearchParams } from 'react-router'
 import { QuestionGenerator } from '@/components/QuestionGenerator'
 import { Button } from '@/components/ui/Button'
 import { ActionError, Empty, Loaded } from '@/components/ui/feedback'
@@ -38,7 +38,11 @@ export function PracticePage() {
           list.length ? (
             <Choices subjects={list} />
           ) : (
-            <Empty title="Choose your subjects first">Add them in your profile.</Empty>
+            <Empty title="Add your subjects first">
+              <Link to="/app/subjects" className="text-link">
+                Open your subjects
+              </Link>
+            </Empty>
           )
         }
       </Loaded>

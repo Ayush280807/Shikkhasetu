@@ -1,0 +1,1917 @@
+# Courses of West Bengal, read on 23 and 24 December 2026 from the national directory of higher education
+# (AISHE, Ministry of Education), https://dashboard.aishe.gov.in/hedirectory/. The institutions report these
+# entries themselves to the national survey, so every record waits for a review in ShikkhaSetu.
+# Groups of the survey such as "Other Science" are left out, because they are not names of courses.
+#
+# number | AISHE code of the university | degree | subject | level | divided into | council | note
+1|U-0567|B.A.||undergraduate|semester||
+2|U-0567|B.A. (Honours)|Bengali|undergraduate|semester||
+3|U-0567|B.A. (Honours)|English|undergraduate|semester||
+4|U-0567|B.A. (Honours)|Geography|undergraduate|semester||
+5|U-0567|B.A. (Honours)|Religious Studies|undergraduate|semester||
+6|U-0567|B.A. (Honours)|Theology|undergraduate|semester||
+7|U-0567|B.A. (Honours)|Urdu|undergraduate|semester||
+8|U-0567|B.C.A.||undergraduate|semester|AICTE|
+9|U-0567|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+10|U-0567|B.Sc.||undergraduate|semester||
+11|U-0567|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+12|U-0567|B.Sc. (Honours)|Economics|undergraduate|semester||
+13|U-0567|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+14|U-0567|B.Sc. (Honours)|Physics|undergraduate|semester||
+15|U-0567|B.Sc. (Honours)|Statistics|undergraduate|semester||
+16|U-0567|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+17|U-0567|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+18|U-0567|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+19|U-0567|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+20|U-0567|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+21|U-0567|Integrated M.B.A.||integrated|semester|AICTE|
+22|U-0567|LL.M.||postgraduate|semester|Bar Council of India|
+23|U-0567|M.A.|Bengali|postgraduate|semester||
+24|U-0567|M.A.|Economics|postgraduate|semester||
+25|U-0567|M.A.|Education|postgraduate|semester||
+26|U-0567|M.A.|English|postgraduate|semester||
+27|U-0567|M.A.|Geography|postgraduate|semester||
+28|U-0567|M.A.|History|postgraduate|semester||
+29|U-0567|M.A.|Islamic Studies|postgraduate|semester||
+30|U-0567|M.A.|Journalism and Mass Communication|postgraduate|semester||
+31|U-0567|M.A.|Theology|postgraduate|semester||
+32|U-0567|M.A.|Urdu|postgraduate|semester||
+33|U-0567|M.C.A.||postgraduate|semester|AICTE|
+34|U-0567|M.Sc.|Bioscience|postgraduate|semester||
+35|U-0567|M.Sc.|Botany|postgraduate|semester||
+36|U-0567|M.Sc.|Chemistry|postgraduate|semester||
+37|U-0567|M.Sc.|Mathematics|postgraduate|semester||
+38|U-0567|M.Sc.|Physics|postgraduate|semester||
+39|U-0567|M.Sc.|Statistics|postgraduate|semester||
+40|U-0567|M.Sc.|Zoology|postgraduate|semester||
+41|U-0567|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+42|U-0567|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+43|U-0567|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+44|U-0567|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+45|U-0567|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+46|U-0568|B.Sc.|Agriculture|undergraduate|semester||
+47|U-0568|B.Sc.|Horticulture|undergraduate|semester||
+48|U-0568|B.Tech|Agricultural Engineering|undergraduate|semester|AICTE|
+49|U-0568|M.Sc.|Agriculture|postgraduate|semester||
+50|U-0568|M.Sc.|Horticulture|postgraduate|semester||
+51|U-0568|M.Tech|Agricultural Engineering|postgraduate|semester|AICTE|
+52|U-0569|B.A.||undergraduate|semester||
+53|U-0569|B.A.|Bengali|undergraduate|semester||
+54|U-0569|B.A.|History|undergraduate|semester||
+55|U-0569|B.A.|Philosophy|undergraduate|semester||
+56|U-0569|B.A.|Political Science|undergraduate|semester||
+57|U-0569|B.A.|Sanskrit|undergraduate|semester||
+58|U-0569|B.A.|Security Studies|undergraduate|semester||
+59|U-0569|B.A. (Honours)|Area Studies|undergraduate|semester||
+60|U-0569|B.A. (Honours)|Bengali|undergraduate|semester||
+61|U-0569|B.A. (Honours)|Economics|undergraduate|semester||
+62|U-0569|B.A. (Honours)|Education|undergraduate|semester||
+63|U-0569|B.A. (Honours)|English|undergraduate|semester||
+64|U-0569|B.A. (Honours)|Geography|undergraduate|semester||
+65|U-0569|B.A. (Honours)|Hindi|undergraduate|semester||
+66|U-0569|B.A. (Honours)|History|undergraduate|semester||
+67|U-0569|B.A. (Honours)|Home Science|undergraduate|semester||
+68|U-0569|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+69|U-0569|B.A. (Honours)|Music|undergraduate|semester||
+70|U-0569|B.A. (Honours)|Philosophy|undergraduate|semester||
+71|U-0569|B.A. (Honours)|Political Science|undergraduate|semester||
+72|U-0569|B.A. (Honours)|Psychology|undergraduate|semester||
+73|U-0569|B.A. (Honours)|Sanskrit|undergraduate|semester||
+74|U-0569|B.A. (Honours)|Sociology|undergraduate|semester||
+75|U-0569|B.B.A.||undergraduate|semester|AICTE|
+76|U-0569|B.B.A. (Honours)||undergraduate|semester|AICTE|
+77|U-0569|B.C.A.||undergraduate|semester|AICTE|
+78|U-0569|B.C.A. (Honours)||undergraduate|semester|AICTE|
+79|U-0569|B.Com.||undergraduate|semester||
+80|U-0569|B.Com. (Honours)||undergraduate|semester||
+81|U-0569|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+82|U-0569|B.L.||undergraduate|semester|Bar Council of India|
+83|U-0569|B.P.E.||undergraduate|semester||
+84|U-0569|B.P.E.|Physical Education and Sports|undergraduate|semester||
+85|U-0569|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+86|U-0569|B.Sc.||undergraduate|semester||
+87|U-0569|B.Sc.|Computer Science|undergraduate|semester||
+88|U-0569|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+89|U-0569|B.Sc.|Economic Science|undergraduate|semester||
+90|U-0569|B.Sc.|Nutrition|undergraduate|semester||
+91|U-0569|B.Sc. (Honours)|Anthropology|undergraduate|semester||
+92|U-0569|B.Sc. (Honours)|Biochemistry|undergraduate|semester||
+93|U-0569|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+94|U-0569|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+95|U-0569|B.Sc. (Honours)|Botany|undergraduate|semester||
+96|U-0569|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+97|U-0569|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+98|U-0569|B.Sc. (Honours)|Economics|undergraduate|semester||
+99|U-0569|B.Sc. (Honours)|Electronics|undergraduate|semester||
+100|U-0569|B.Sc. (Honours)|Environmental Science|undergraduate|semester||
+101|U-0569|B.Sc. (Honours)|Geography|undergraduate|semester||
+102|U-0569|B.Sc. (Honours)|Geology|undergraduate|semester||
+103|U-0569|B.Sc. (Honours)|Life Science|undergraduate|semester||
+104|U-0569|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+105|U-0569|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+106|U-0569|B.Sc. (Honours)|Physics|undergraduate|semester||
+107|U-0569|B.Sc. (Honours)|Psychology|undergraduate|semester||
+108|U-0569|B.Sc. (Honours)|Zoology|undergraduate|semester||
+109|U-0569|B.Stat.||undergraduate|semester||
+110|U-0569|LL.B.||undergraduate|semester|Bar Council of India|
+111|U-0569|LL.B. (Honours)||undergraduate|semester|Bar Council of India|
+112|U-0569|LL.M.||postgraduate|semester|Bar Council of India|
+113|U-0569|M.A.|Area Studies|postgraduate|semester||
+114|U-0569|M.A.|Bengali|postgraduate|semester||
+115|U-0569|M.A.|Cultural Studies|postgraduate|semester||
+116|U-0569|M.A.|Economics|postgraduate|semester||
+117|U-0569|M.A.|Education|postgraduate|semester||
+118|U-0569|M.A.|English|postgraduate|semester||
+119|U-0569|M.A.|French|postgraduate|semester||
+120|U-0569|M.A.|Hindi|postgraduate|semester||
+121|U-0569|M.A.|History|postgraduate|semester||Distance learning.
+122|U-0569|M.A.|Philosophy|postgraduate|semester||
+123|U-0569|M.A.|Political Science|postgraduate|semester||
+124|U-0569|M.A.|Sanskrit|postgraduate|semester||
+125|U-0569|M.A.|Sociology|postgraduate|semester||
+126|U-0569|M.A.|Women Studies|postgraduate|semester||
+127|U-0569|M.B.A.||postgraduate|semester|AICTE|
+128|U-0569|M.Com.||postgraduate|semester||
+129|U-0569|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+130|U-0569|M.J.M.C.||postgraduate|semester||
+131|U-0569|M.Lib.I.Sc.||postgraduate|semester||
+132|U-0569|M.Mus.||postgraduate|semester||
+133|U-0569|M.P.Ed.||postgraduate|semester|National Council for Teacher Education|
+134|U-0569|M.Sc.|Area Studies|postgraduate|semester||
+135|U-0569|M.Sc.|Biotechnology|postgraduate|semester||
+136|U-0569|M.Sc.|Botany|postgraduate|semester||
+137|U-0569|M.Sc.|Chemistry|postgraduate|semester||
+138|U-0569|M.Sc.|Computer Applications|postgraduate|semester||
+139|U-0569|M.Sc.|Computer Science|postgraduate|semester||Distance learning.
+140|U-0569|M.Sc.|Environmental Science|postgraduate|semester||
+141|U-0569|M.Sc.|Geophysics|postgraduate|semester||
+142|U-0569|M.Sc.|Mathematics|postgraduate|semester||
+143|U-0569|M.Sc.|Microbiology|postgraduate|semester||
+144|U-0569|M.Sc.|Physics|postgraduate|semester||
+145|U-0569|M.Sc.|Statistics|postgraduate|semester||
+146|U-0569|M.Sc.|Zoology|postgraduate|semester||
+147|U-0570|B.A.||undergraduate|semester||
+148|U-0570|B.A.|Bengali|undergraduate|semester||
+149|U-0570|B.A.|Psychology|undergraduate|semester||
+150|U-0570|B.A.|Sanskrit|undergraduate|semester||
+151|U-0570|B.A. (Honours)|Area Studies|undergraduate|semester||
+152|U-0570|B.A. (Honours)|Bengali|undergraduate|semester||
+153|U-0570|B.A. (Honours)|Cultural Studies|undergraduate|semester||
+154|U-0570|B.A. (Honours)|Economics|undergraduate|semester||
+155|U-0570|B.A. (Honours)|Education|undergraduate|semester||
+156|U-0570|B.A. (Honours)|English|undergraduate|semester||
+157|U-0570|B.A. (Honours)|French|undergraduate|semester||
+158|U-0570|B.A. (Honours)|Geography|undergraduate|semester||
+159|U-0570|B.A. (Honours)|Hindi|undergraduate|semester||
+160|U-0570|B.A. (Honours)|History|undergraduate|semester||
+161|U-0570|B.A. (Honours)|Home Science|undergraduate|semester||
+162|U-0570|B.A. (Honours)|Islamic Studies|undergraduate|semester||
+163|U-0570|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+164|U-0570|B.A. (Honours)|Oriental Learning|undergraduate|semester||
+165|U-0570|B.A. (Honours)|Philosophy|undergraduate|semester||
+166|U-0570|B.A. (Honours)|Political Science|undergraduate|semester||
+167|U-0570|B.A. (Honours)|Psychology|undergraduate|semester||
+168|U-0570|B.A. (Honours)|Sanskrit|undergraduate|semester||
+169|U-0570|B.A. (Honours)|Sociology|undergraduate|semester||
+170|U-0570|B.A. (Honours)|Urdu|undergraduate|semester||
+171|U-0570|B.A. LL.B.||integrated|semester|Bar Council of India|
+172|U-0570|B.B.A.||undergraduate|semester|AICTE|
+173|U-0570|B.B.A. (Honours)||undergraduate|semester|AICTE|
+174|U-0570|B.C.A.||undergraduate|semester|AICTE|
+175|U-0570|B.Com.||undergraduate|semester||
+176|U-0570|B.Com.|Accountancy|undergraduate|semester||
+177|U-0570|B.Com. (Honours)||undergraduate|semester||
+178|U-0570|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+179|U-0570|B.F.A.|Visual Arts|undergraduate|semester||
+180|U-0570|B.H.T.M.||undergraduate|semester||
+181|U-0570|B.J.M.C.||undergraduate|semester||
+182|U-0570|B.L.||undergraduate|semester|Bar Council of India|
+183|U-0570|B.M.S.||undergraduate|semester|AICTE|
+184|U-0570|B.Mus.||undergraduate|semester||
+185|U-0570|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+186|U-0570|B.Sc.||undergraduate|semester||
+187|U-0570|B.Sc.|Computer Applications|undergraduate|semester||
+188|U-0570|B.Sc.|Computer Science|undergraduate|semester||
+189|U-0570|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+190|U-0570|B.Sc.|Economic Science|undergraduate|semester||
+191|U-0570|B.Sc.|Food Technology|undergraduate|semester||
+192|U-0570|B.Sc.|Retail and Fashion Merchandise|undergraduate|semester||
+193|U-0570|B.Sc.|Sericulture|undergraduate|semester||
+194|U-0570|B.Sc. (Honours)|Anthropology|undergraduate|semester||
+195|U-0570|B.Sc. (Honours)|Biochemistry|undergraduate|semester||
+196|U-0570|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+197|U-0570|B.Sc. (Honours)|Botany|undergraduate|semester||
+198|U-0570|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+199|U-0570|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+200|U-0570|B.Sc. (Honours)|Economics|undergraduate|semester||
+201|U-0570|B.Sc. (Honours)|Electronics|undergraduate|semester||
+202|U-0570|B.Sc. (Honours)|Environmental Science|undergraduate|semester||
+203|U-0570|B.Sc. (Honours)|Geography|undergraduate|semester||
+204|U-0570|B.Sc. (Honours)|Geology|undergraduate|semester||
+205|U-0570|B.Sc. (Honours)|Life Science|undergraduate|semester||
+206|U-0570|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+207|U-0570|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+208|U-0570|B.Sc. (Honours)|Physics|undergraduate|semester||
+209|U-0570|B.Sc. (Honours)|Psychology|undergraduate|semester||
+210|U-0570|B.Sc. (Honours)|Statistics|undergraduate|semester||
+211|U-0570|B.Sc. (Honours)|Zoology|undergraduate|semester||
+212|U-0570|B.T.T.M.||undergraduate|semester||
+213|U-0570|B.Tech|Chemical Engineering|undergraduate|semester|AICTE|
+214|U-0570|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+215|U-0570|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+216|U-0570|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+217|U-0570|B.Tech|Information Technology|undergraduate|semester|AICTE|
+218|U-0570|B.Tech|Oil Technology|undergraduate|semester|AICTE|
+219|U-0570|B.Tech|Petrochemical Technology|undergraduate|semester|AICTE|
+220|U-0570|B.Voc.||undergraduate|semester||
+221|U-0570|B.Voc.|Management|undergraduate|semester||
+222|U-0570|Integrated M.Sc.|Animation|integrated|semester||
+223|U-0570|Integrated M.Sc.|Biotechnology|integrated|semester||
+224|U-0570|LL.B.||undergraduate|semester|Bar Council of India|
+225|U-0570|LL.B. (Honours)||undergraduate|semester|Bar Council of India|
+226|U-0570|LL.M.||postgraduate|semester|Bar Council of India|
+227|U-0570|M.A.|Area Studies|postgraduate|semester||
+228|U-0570|M.A.|Bengali|postgraduate|semester||
+229|U-0570|M.A.|Economics|postgraduate|semester||
+230|U-0570|M.A.|Education|postgraduate|semester||
+231|U-0570|M.A.|English|postgraduate|semester||
+232|U-0570|M.A.|French|postgraduate|semester||
+233|U-0570|M.A.|Hindi|postgraduate|semester||
+234|U-0570|M.A.|History|postgraduate|semester||
+235|U-0570|M.A.|Journalism and Mass Communication|postgraduate|semester||
+236|U-0570|M.A.|Philosophy|postgraduate|semester||
+237|U-0570|M.A.|Political Science|postgraduate|semester||
+238|U-0570|M.A.|Religious Studies|postgraduate|semester||
+239|U-0570|M.A.|Sanskrit|postgraduate|semester||
+240|U-0570|M.A.|Sociology|postgraduate|semester||
+241|U-0570|M.A.|Urdu|postgraduate|semester||
+242|U-0570|M.B.A.||postgraduate|semester|AICTE|
+243|U-0570|M.Com.||postgraduate|semester||
+244|U-0570|M.H.R.D.||postgraduate|semester||
+245|U-0570|M.Lib.I.Sc.||postgraduate|semester||
+246|U-0570|M.Mus.||postgraduate|semester||
+247|U-0570|M.Sc.|Agriculture|postgraduate|semester||
+248|U-0570|M.Sc.|Biochemistry|postgraduate|semester||
+249|U-0570|M.Sc.|Bioscience|postgraduate|semester||
+250|U-0570|M.Sc.|Botany|postgraduate|semester||
+251|U-0570|M.Sc.|Chemistry|postgraduate|semester||
+252|U-0570|M.Sc.|Electronics|postgraduate|semester||
+253|U-0570|M.Sc.|Environmental Science|postgraduate|semester||
+254|U-0570|M.Sc.|Genetics|postgraduate|semester||
+255|U-0570|M.Sc.|Geology|postgraduate|semester||
+256|U-0570|M.Sc.|Home Science|postgraduate|semester||
+257|U-0570|M.Sc.|Mathematics|postgraduate|semester||
+258|U-0570|M.Sc.|Microbiology|postgraduate|semester||
+259|U-0570|M.Sc.|Physics|postgraduate|semester||
+260|U-0570|M.Sc.|Statistics|postgraduate|semester||
+261|U-0570|M.Sc.|Zoology|postgraduate|semester||
+262|U-0570|M.Tech|Chemical Engineering|postgraduate|semester|AICTE|
+263|U-0570|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+264|U-0570|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+265|U-0570|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+266|U-0570|M.Tech|Information Technology|postgraduate|semester|AICTE|
+267|U-0571|B.A.||undergraduate|semester||
+268|U-0571|B.A.|Bengali|undergraduate|semester||
+269|U-0571|B.A.|Sanskrit|undergraduate|semester||
+270|U-0571|B.A.|Santali|undergraduate|semester||
+271|U-0571|B.A.|Security Studies|undergraduate|semester||
+272|U-0571|B.A. (Honours)|Bengali|undergraduate|semester||
+273|U-0571|B.A. (Honours)|Economics|undergraduate|semester||
+274|U-0571|B.A. (Honours)|Education|undergraduate|semester||
+275|U-0571|B.A. (Honours)|English|undergraduate|semester||
+276|U-0571|B.A. (Honours)|Geography|undergraduate|semester||
+277|U-0571|B.A. (Honours)|Hindi|undergraduate|semester||
+278|U-0571|B.A. (Honours)|History|undergraduate|semester||
+279|U-0571|B.A. (Honours)|Philosophy|undergraduate|semester||
+280|U-0571|B.A. (Honours)|Political Science|undergraduate|semester||
+281|U-0571|B.A. (Honours)|Sanskrit|undergraduate|semester||
+282|U-0571|B.A. (Honours)|Sociology|undergraduate|semester||
+283|U-0571|B.A. LL.B.||integrated|semester|Bar Council of India|
+284|U-0571|B.C.A.||undergraduate|semester|AICTE|
+285|U-0571|B.Com.||undergraduate|semester||
+286|U-0571|B.Com. (Honours)||undergraduate|semester||
+287|U-0571|B.Sc.||undergraduate|semester||
+288|U-0571|B.Sc.|Nutrition|undergraduate|semester||
+289|U-0571|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+290|U-0571|B.Sc. (Honours)|Botany|undergraduate|semester||
+291|U-0571|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+292|U-0571|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+293|U-0571|B.Sc. (Honours)|Geography|undergraduate|semester||
+294|U-0571|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+295|U-0571|B.Sc. (Honours)|Physics|undergraduate|semester||
+296|U-0571|B.Sc. (Honours)|Zoology|undergraduate|semester||
+297|U-0571|LL.M.||postgraduate|semester|Bar Council of India|
+298|U-0571|M.A.|Bengali|postgraduate|semester||
+299|U-0571|M.A.|Economics|postgraduate|semester||
+300|U-0571|M.A.|Education|postgraduate|semester||
+301|U-0571|M.A.|English|postgraduate|semester||
+302|U-0571|M.A.|History|postgraduate|semester||
+303|U-0571|M.A.|Journalism and Mass Communication|postgraduate|semester||
+304|U-0571|M.A.|Mathematics|postgraduate|semester||
+305|U-0571|M.A.|Philosophy|postgraduate|semester||
+306|U-0571|M.A.|Political Science|postgraduate|semester||
+307|U-0571|M.A.|Sanskrit|postgraduate|semester||
+308|U-0571|M.A.|Sociology|postgraduate|semester||
+309|U-0571|M.Com.||postgraduate|semester||
+310|U-0571|M.Lib.I.Sc.||postgraduate|semester||
+311|U-0571|M.Sc.|Botany|postgraduate|semester||
+312|U-0571|M.Sc.|Chemistry|postgraduate|semester||
+313|U-0571|M.Sc.|Computer Science|postgraduate|semester||
+314|U-0571|M.Sc.|Life Science|postgraduate|semester||
+315|U-0571|M.Sc.|Physics|postgraduate|semester||
+316|U-0571|M.Sc.|Zoology|postgraduate|semester||
+317|U-0572|B.S. and M.S. (dual degree)||integrated|semester||
+318|U-0572|Integrated Ph.D.|Chemistry|integrated|semester||
+319|U-0572|Integrated Ph.D.|Geology|integrated|semester||
+320|U-0572|Integrated Ph.D.|Life Science|integrated|semester||
+321|U-0572|Integrated Ph.D.|Mathematics|integrated|semester||
+322|U-0572|Integrated Ph.D.|Physics|integrated|semester||
+323|U-0572|M.Sc.|Chemistry|postgraduate|semester||
+324|U-0572|M.Sc.|Mathematics|postgraduate|semester||
+325|U-0573|B.Arch.||undergraduate|semester|Council of Architecture|
+326|U-0573|B.Sc.||undergraduate|semester||
+327|U-0573|B.Tech|Aeronautical Engineering|undergraduate|semester|AICTE|
+328|U-0573|B.Tech|Agricultural Engineering|undergraduate|semester|AICTE|
+329|U-0573|B.Tech|Chemical Engineering|undergraduate|semester|AICTE|
+330|U-0573|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+331|U-0573|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+332|U-0573|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+333|U-0573|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+334|U-0573|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+335|U-0573|B.Tech|Metallurgical Engineering|undergraduate|semester|AICTE|
+336|U-0573|B.Tech|Mining Engineering|undergraduate|semester|AICTE|
+337|U-0573|B.Tech and M.Tech (dual degree)|Aeronautical Engineering|integrated|semester|AICTE|
+338|U-0573|B.Tech and M.Tech (dual degree)|Agricultural Engineering|integrated|semester|AICTE|
+339|U-0573|B.Tech and M.Tech (dual degree)|Chemical Engineering|integrated|semester|AICTE|
+340|U-0573|B.Tech and M.Tech (dual degree)|Civil Engineering|integrated|semester|AICTE|
+341|U-0573|B.Tech and M.Tech (dual degree)|Computer Engineering|integrated|semester|AICTE|
+342|U-0573|B.Tech and M.Tech (dual degree)|Electrical Engineering|integrated|semester|AICTE|
+343|U-0573|B.Tech and M.Tech (dual degree)|Electronics Engineering|integrated|semester|AICTE|
+344|U-0573|B.Tech and M.Tech (dual degree)|Mechanical Engineering|integrated|semester|AICTE|
+345|U-0573|B.Tech and M.Tech (dual degree)|Metallurgical Engineering|integrated|semester|AICTE|
+346|U-0573|B.Tech and M.Tech (dual degree)|Mining Engineering|integrated|semester|AICTE|
+347|U-0573|Integrated M.Sc.|Chemistry|integrated|semester||
+348|U-0573|Integrated M.Sc.|Mathematics|integrated|semester||
+349|U-0573|Integrated M.Sc.|Physics|integrated|semester||
+350|U-0573|LL.B.||undergraduate|semester|Bar Council of India|
+351|U-0573|LL.M.||postgraduate|semester|Bar Council of India|
+352|U-0573|M.B.A.||postgraduate|semester|AICTE|
+353|U-0573|M.H.R.D.||postgraduate|semester||
+354|U-0573|M.M.S.||postgraduate|semester|AICTE|
+355|U-0573|M.M.S.T.||postgraduate|semester||
+356|U-0573|M.Plan.||postgraduate|semester||
+357|U-0573|M.S.|Agricultural Engineering|postgraduate|semester||
+358|U-0573|M.S.|Civil Engineering|postgraduate|semester||
+359|U-0573|M.S.|Computer Engineering|postgraduate|semester||
+360|U-0573|M.S.|Electrical Engineering|postgraduate|semester||
+361|U-0573|M.S.|Electronics Engineering|postgraduate|semester||
+362|U-0573|M.S.|Mechanical Engineering|postgraduate|semester||
+363|U-0573|M.Sc.|Chemistry|postgraduate|semester||
+364|U-0573|M.Sc.|Geology|postgraduate|semester||
+365|U-0573|M.Sc.|Mathematics|postgraduate|semester||
+366|U-0573|M.Sc.|Physics|postgraduate|semester||
+367|U-0573|M.Tech|Aeronautical Engineering|postgraduate|semester|AICTE|
+368|U-0573|M.Tech|Agricultural Engineering|postgraduate|semester|AICTE|
+369|U-0573|M.Tech|Chemical Engineering|postgraduate|semester|AICTE|
+370|U-0573|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+371|U-0573|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+372|U-0573|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+373|U-0573|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+374|U-0573|M.Tech|Materials Science and Engineering|postgraduate|semester|AICTE|
+375|U-0573|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+376|U-0573|M.Tech|Metallurgical Engineering|postgraduate|semester|AICTE|
+377|U-0573|M.Tech|Mining Engineering|postgraduate|semester|AICTE|
+378|U-0573|P.G.D.B.A.||postgraduate|semester||
+379|U-0574|B.Sc.||undergraduate|semester||
+380|U-0574|B.Stat.||undergraduate|semester||
+381|U-0574|M.Lib.I.Sc.||postgraduate|semester||
+382|U-0574|M.Sc.|Mathematics|postgraduate|semester||
+383|U-0574|M.Stat.||postgraduate|semester||
+384|U-0574|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+385|U-0575|B.A.||undergraduate|semester||
+386|U-0575|B.A. (Honours)|Bengali|undergraduate|semester||
+387|U-0575|B.A. (Honours)|Economics|undergraduate|semester||
+388|U-0575|B.A. (Honours)|English|undergraduate|semester||
+389|U-0575|B.A. (Honours)|History|undergraduate|semester||
+390|U-0575|B.A. (Honours)|Political Science|undergraduate|semester||
+391|U-0575|B.A. (Honours)|Sanskrit|undergraduate|semester||
+392|U-0575|B.A. (Honours)|Sociology|undergraduate|semester||
+393|U-0575|B.Arch.||undergraduate|semester|Council of Architecture|
+394|U-0575|B.B.A.||undergraduate|semester|AICTE|
+395|U-0575|B.C.E.||undergraduate|semester|AICTE|
+396|U-0575|B.Chem.Tech.||undergraduate|semester|AICTE|
+397|U-0575|B.Com.||undergraduate|semester||
+398|U-0575|B.E.|Civil Engineering|undergraduate|semester|AICTE|
+399|U-0575|B.E.|Computer Engineering|undergraduate|semester|AICTE|
+400|U-0575|B.E.|Electrical Engineering|undergraduate|semester|AICTE|
+401|U-0575|B.E.|Electronics Engineering|undergraduate|semester|AICTE|
+402|U-0575|B.E.|Food Technology|undergraduate|semester|AICTE|
+403|U-0575|B.E.|Information Technology|undergraduate|semester|AICTE|
+404|U-0575|B.E.|Mechanical Engineering|undergraduate|semester|AICTE|
+405|U-0575|B.E.|Metallurgical Engineering|undergraduate|semester|AICTE|
+406|U-0575|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+407|U-0575|B.Lib.I.Sc.||undergraduate|semester||
+408|U-0575|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+409|U-0575|B.Sc.|Home Science|undergraduate|semester||
+410|U-0575|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+411|U-0575|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+412|U-0575|B.Sc. (Honours)|Physics|undergraduate|semester||
+413|U-0575|M.A.|Bengali|postgraduate|semester||
+414|U-0575|M.A.|Economics|postgraduate|semester||
+415|U-0575|M.A.|Education|postgraduate|semester||
+416|U-0575|M.A.|English|postgraduate|semester||
+417|U-0575|M.A.|History|postgraduate|semester||
+418|U-0575|M.A.|Journalism and Mass Communication|postgraduate|semester||
+419|U-0575|M.A.|Philosophy|postgraduate|semester||
+420|U-0575|M.A.|Political Science|postgraduate|semester||
+421|U-0575|M.A.|Sanskrit|postgraduate|semester||
+422|U-0575|M.A.|Sociology|postgraduate|semester||
+423|U-0575|M.A.|Statistics|postgraduate|semester||
+424|U-0575|M.Arch.||postgraduate|semester|Council of Architecture|
+425|U-0575|M.C.A.||postgraduate|semester|AICTE|
+426|U-0575|M.E.|Chemical Engineering|postgraduate|semester|AICTE|
+427|U-0575|M.E.|Civil Engineering|postgraduate|semester|AICTE|
+428|U-0575|M.E.|Computer Engineering|postgraduate|semester|AICTE|
+429|U-0575|M.E.|Electrical Engineering|postgraduate|semester|AICTE|
+430|U-0575|M.E.|Electronics Engineering|postgraduate|semester|AICTE|
+431|U-0575|M.E.|Food Technology|postgraduate|semester|AICTE|
+432|U-0575|M.E.|Information Technology|postgraduate|semester|AICTE|
+433|U-0575|M.E.|Mechanical Engineering|postgraduate|semester|AICTE|
+434|U-0575|M.E.|Metallurgical Engineering|postgraduate|semester|AICTE|
+435|U-0575|M.Lib.I.Sc.||postgraduate|semester||
+436|U-0575|M.Sc.|Biotechnology|postgraduate|semester||
+437|U-0575|M.Sc.|Chemistry|postgraduate|semester||
+438|U-0575|M.Sc.|Electronics|postgraduate|semester||
+439|U-0575|M.Sc.|Geology|postgraduate|semester||
+440|U-0575|M.Sc.|Mathematics|postgraduate|semester||
+441|U-0575|M.Sc.|Physics|postgraduate|semester||
+442|U-0575|M.Tech|Metallurgical Engineering|postgraduate|semester|AICTE|
+443|U-0576|B.A.||undergraduate|semester||
+444|U-0576|B.A.|Bengali|undergraduate|semester||
+445|U-0576|B.A.|Sanskrit|undergraduate|semester||
+446|U-0576|B.A.|Security Studies|undergraduate|semester||
+447|U-0576|B.A. (Honours)|Bengali|undergraduate|semester||
+448|U-0576|B.A. (Honours)|Economics|undergraduate|semester||
+449|U-0576|B.A. (Honours)|Education|undergraduate|semester||
+450|U-0576|B.A. (Honours)|English|undergraduate|semester||
+451|U-0576|B.A. (Honours)|Geography|undergraduate|semester||
+452|U-0576|B.A. (Honours)|Hindi|undergraduate|semester||
+453|U-0576|B.A. (Honours)|History|undergraduate|semester||
+454|U-0576|B.A. (Honours)|Islamic Studies|undergraduate|semester||
+455|U-0576|B.A. (Honours)|Philosophy|undergraduate|semester||
+456|U-0576|B.A. (Honours)|Political Science|undergraduate|semester||
+457|U-0576|B.A. (Honours)|Sanskrit|undergraduate|semester||
+458|U-0576|B.A. (Honours)|Sociology|undergraduate|semester||
+459|U-0576|B.A. LL.B.||integrated|semester|Bar Council of India|
+460|U-0576|B.Com.||undergraduate|semester||
+461|U-0576|B.Com. (Honours)||undergraduate|semester||
+462|U-0576|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+463|U-0576|B.F.A.||undergraduate|semester||
+464|U-0576|B.F.A.|Visual Arts|undergraduate|semester||
+465|U-0576|B.J.M.C.||undergraduate|semester||
+466|U-0576|B.L.||undergraduate|semester|Bar Council of India|
+467|U-0576|B.Mus.||undergraduate|semester||
+468|U-0576|B.P.E.||undergraduate|semester||
+469|U-0576|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+470|U-0576|B.Sc.||undergraduate|semester||
+471|U-0576|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+472|U-0576|B.Sc.|Economic Science|undergraduate|semester||
+473|U-0576|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+474|U-0576|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+475|U-0576|B.Sc. (Honours)|Botany|undergraduate|semester||
+476|U-0576|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+477|U-0576|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+478|U-0576|B.Sc. (Honours)|Economics|undergraduate|semester||
+479|U-0576|B.Sc. (Honours)|Environmental Science|undergraduate|semester||
+480|U-0576|B.Sc. (Honours)|Geography|undergraduate|semester||
+481|U-0576|B.Sc. (Honours)|Life Science|undergraduate|semester||
+482|U-0576|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+483|U-0576|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+484|U-0576|B.Sc. (Honours)|Physics|undergraduate|semester||
+485|U-0576|B.Sc. (Honours)|Statistics|undergraduate|semester||
+486|U-0576|B.Sc. (Honours)|Zoology|undergraduate|semester||
+487|U-0576|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+488|U-0576|B.Tech|Electronics and Communication Engineering|undergraduate|semester|AICTE|
+489|U-0576|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+490|U-0576|B.Tech|Information Technology|undergraduate|semester|AICTE|
+491|U-0576|LL.B.||undergraduate|semester|Bar Council of India|
+492|U-0576|LL.M.||postgraduate|semester|Bar Council of India|
+493|U-0576|M.A.|Bengali|postgraduate|semester||
+494|U-0576|M.A.|Cultural Studies|postgraduate|semester||
+495|U-0576|M.A.|Economics|postgraduate|semester||
+496|U-0576|M.A.|Education|postgraduate|semester||
+497|U-0576|M.A.|English|postgraduate|semester||
+498|U-0576|M.A.|Hindi|postgraduate|semester||
+499|U-0576|M.A.|History|postgraduate|semester||
+500|U-0576|M.A.|Philosophy|postgraduate|semester||
+501|U-0576|M.A.|Political Science|postgraduate|semester||
+502|U-0576|M.A.|Sanskrit|postgraduate|semester||
+503|U-0576|M.A.|Sociology|postgraduate|semester||
+504|U-0576|M.B.A.||postgraduate|semester|AICTE|
+505|U-0576|M.C.A.||postgraduate|semester|AICTE|
+506|U-0576|M.Com.||postgraduate|semester||
+507|U-0576|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+508|U-0576|M.F.A.||postgraduate|semester||
+509|U-0576|M.Lib.I.Sc.||postgraduate|semester||
+510|U-0576|M.P.Ed.||postgraduate|semester|National Council for Teacher Education|
+511|U-0576|M.Sc.|Bioscience|postgraduate|semester||
+512|U-0576|M.Sc.|Botany|postgraduate|semester||
+513|U-0576|M.Sc.|Chemistry|postgraduate|semester||
+514|U-0576|M.Sc.|Computer Science|postgraduate|semester||
+515|U-0576|M.Sc.|Environmental Science|postgraduate|semester||
+516|U-0576|M.Sc.|Geology|postgraduate|semester||
+517|U-0576|M.Sc.|Life Science|postgraduate|semester||
+518|U-0576|M.Sc.|Mathematics|postgraduate|semester||
+519|U-0576|M.Sc.|Physics|postgraduate|semester||
+520|U-0576|M.Sc.|Zoology|postgraduate|semester||
+521|U-0576|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+522|U-0576|M.Tech|Information Technology|postgraduate|semester|AICTE|
+523|U-0577|B.Tech|Chemical Engineering|undergraduate|semester|AICTE|
+524|U-0577|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+525|U-0577|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+526|U-0577|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+527|U-0577|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+528|U-0577|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+529|U-0577|B.Tech|Metallurgical Engineering|undergraduate|semester|AICTE|
+530|U-0577|B.Tech and M.Tech (dual degree)|Chemical Engineering|integrated|semester|AICTE|
+531|U-0577|Integrated M.Sc.|Chemistry|integrated|semester||
+532|U-0577|M.B.A.||postgraduate|semester|AICTE|
+533|U-0577|M.S.W.||postgraduate|semester||
+534|U-0577|M.Sc.|Chemistry|postgraduate|semester||
+535|U-0577|M.Sc.|Environmental Science|postgraduate|semester||
+536|U-0577|M.Sc.|Life Science|postgraduate|semester||
+537|U-0577|M.Sc.|Mathematics|postgraduate|semester||
+538|U-0577|M.Sc.|Physics|postgraduate|semester||
+539|U-0577|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+540|U-0577|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+541|U-0577|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+542|U-0577|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+543|U-0577|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+544|U-0578|B.A.||undergraduate|semester||Distance learning.
+545|U-0578|B.Com.||undergraduate|semester||Distance learning.
+546|U-0578|B.Ed.||undergraduate|semester|National Council for Teacher Education|Distance learning.
+547|U-0578|B.Lib.I.Sc.||undergraduate|semester||Distance learning.
+548|U-0578|B.Sc.||undergraduate|semester||Distance learning.
+549|U-0578|Executive M.B.A.||postgraduate|semester|AICTE|Distance learning.
+550|U-0578|M.A.|Area Studies|postgraduate|semester||Distance learning.
+551|U-0578|M.A.|Bengali|postgraduate|semester||Distance learning.
+552|U-0578|M.A.|Education|postgraduate|semester||Distance learning.
+553|U-0578|M.A.|English|postgraduate|semester||Distance learning.
+554|U-0578|M.A.|History|postgraduate|semester||Distance learning.
+555|U-0578|M.A.|Journalism and Mass Communication|postgraduate|semester||Distance learning.
+556|U-0578|M.A.|Political Science|postgraduate|semester||Distance learning.
+557|U-0578|M.A.|Public Administration|postgraduate|semester||Distance learning.
+558|U-0578|M.A.|Sociology|postgraduate|semester||Distance learning.
+559|U-0578|M.Com.||postgraduate|semester||Distance learning.
+560|U-0578|M.Ed.||postgraduate|semester|National Council for Teacher Education|Distance learning.
+561|U-0578|M.Lib.I.Sc.||postgraduate|semester||Distance learning.
+562|U-0578|M.S.W.||postgraduate|semester||Distance learning.
+563|U-0578|M.Sc.|Environmental Science|postgraduate|semester||Distance learning.
+564|U-0578|M.Sc.|Mathematics|postgraduate|semester||Distance learning.
+565|U-0578|M.Sc.|Zoology|postgraduate|semester||Distance learning.
+566|U-0579|B.A.||undergraduate|semester||
+567|U-0579|B.A.|Bengali|undergraduate|semester||
+568|U-0579|B.A.|Hindi|undergraduate|semester||
+569|U-0579|B.A.|Sanskrit|undergraduate|semester||
+570|U-0579|B.A. (Honours)|Area Studies|undergraduate|semester||
+571|U-0579|B.A. (Honours)|Bengali|undergraduate|semester||
+572|U-0579|B.A. (Honours)|Economics|undergraduate|semester||
+573|U-0579|B.A. (Honours)|Education|undergraduate|semester||
+574|U-0579|B.A. (Honours)|English|undergraduate|semester||
+575|U-0579|B.A. (Honours)|Geography|undergraduate|semester||
+576|U-0579|B.A. (Honours)|Hindi|undergraduate|semester||
+577|U-0579|B.A. (Honours)|History|undergraduate|semester||
+578|U-0579|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+579|U-0579|B.A. (Honours)|Philosophy|undergraduate|semester||
+580|U-0579|B.A. (Honours)|Political Science|undergraduate|semester||
+581|U-0579|B.A. (Honours)|Public Administration|undergraduate|semester||
+582|U-0579|B.A. (Honours)|Sanskrit|undergraduate|semester||
+583|U-0579|B.A. (Honours)|Sociology|undergraduate|semester||
+584|U-0579|B.A. (Honours)|Urdu|undergraduate|semester||
+585|U-0579|B.A. LL.B.||integrated|semester|Bar Council of India|
+586|U-0579|B.B.A.||undergraduate|semester|AICTE|
+587|U-0579|B.B.A. (Honours)||undergraduate|semester|AICTE|
+588|U-0579|B.B.A. LL.B. (Honours)||integrated|semester|Bar Council of India|
+589|U-0579|B.C.A.||undergraduate|semester|AICTE|
+590|U-0579|B.C.A. (Honours)||undergraduate|semester|AICTE|
+591|U-0579|B.Com.||undergraduate|semester||
+592|U-0579|B.Com.|Accountancy|undergraduate|semester||
+593|U-0579|B.Com.|Business Management|undergraduate|semester||
+594|U-0579|B.Com. (Honours)||undergraduate|semester||
+595|U-0579|B.Com. LL.B.||integrated|semester|Bar Council of India|
+596|U-0579|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+597|U-0579|B.L.||undergraduate|semester|Bar Council of India|
+598|U-0579|B.Lib.I.Sc.||undergraduate|semester||
+599|U-0579|B.P.E.||undergraduate|semester||
+600|U-0579|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+601|U-0579|B.Sc.||undergraduate|semester||
+602|U-0579|B.Sc.|Computer Applications|undergraduate|semester||
+603|U-0579|B.Sc.|Computer Science|undergraduate|semester||
+604|U-0579|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+605|U-0579|B.Sc. (Honours)|Botany|undergraduate|semester||
+606|U-0579|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+607|U-0579|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+608|U-0579|B.Sc. (Honours)|Geography|undergraduate|semester||
+609|U-0579|B.Sc. (Honours)|Geology|undergraduate|semester||
+610|U-0579|B.Sc. (Honours)|Life Science|undergraduate|semester||
+611|U-0579|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+612|U-0579|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+613|U-0579|B.Sc. (Honours)|Physics|undergraduate|semester||
+614|U-0579|B.Sc. (Honours)|Statistics|undergraduate|semester||
+615|U-0579|B.Sc. (Honours)|Zoology|undergraduate|semester||
+616|U-0579|B.T.T.M.|Hospitality and Tourism Management|undergraduate|semester||
+617|U-0579|LL.M.||postgraduate|semester|Bar Council of India|
+618|U-0579|M.A.|Area Studies|postgraduate|semester||
+619|U-0579|M.A.|Bengali|postgraduate|semester||
+620|U-0579|M.A.|Economics|postgraduate|semester||
+621|U-0579|M.A.|Education|postgraduate|semester||
+622|U-0579|M.A.|English|postgraduate|semester||
+623|U-0579|M.A.|Geography|postgraduate|semester||
+624|U-0579|M.A.|Hindi|postgraduate|semester||
+625|U-0579|M.A.|History|postgraduate|semester||
+626|U-0579|M.A.|Journalism and Mass Communication|postgraduate|semester||
+627|U-0579|M.A.|Philosophy|postgraduate|semester||
+628|U-0579|M.A.|Political Science|postgraduate|semester||
+629|U-0579|M.A.|Sanskrit|postgraduate|semester||
+630|U-0579|M.A.|Sociology|postgraduate|semester||
+631|U-0579|M.B.A.||postgraduate|semester|AICTE|
+632|U-0579|M.C.A.||postgraduate|semester|AICTE|
+633|U-0579|M.Com.||postgraduate|semester||
+634|U-0579|M.Lib.I.Sc.||postgraduate|semester||
+635|U-0579|M.Sc.|Botany|postgraduate|semester||
+636|U-0579|M.Sc.|Chemistry|postgraduate|semester||
+637|U-0579|M.Sc.|Geology|postgraduate|semester||
+638|U-0579|M.Sc.|Mathematics|postgraduate|semester||
+639|U-0579|M.Sc.|Physics|postgraduate|semester||
+640|U-0579|M.Sc.|Zoology|postgraduate|semester||
+641|U-0580|B.A.||undergraduate|semester||
+642|U-0580|B.A. (Honours)|Bengali|undergraduate|semester||
+643|U-0580|B.A. (Honours)|English|undergraduate|semester||
+644|U-0580|B.A. (Honours)|Hindi|undergraduate|semester||
+645|U-0580|B.A. (Honours)|History|undergraduate|semester||
+646|U-0580|B.A. (Honours)|Music|undergraduate|semester||
+647|U-0580|B.A. (Honours)|Philosophy|undergraduate|semester||
+648|U-0580|B.Sc.||undergraduate|semester||
+649|U-0580|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+650|U-0580|B.Sc. (Honours)|Geology|undergraduate|semester||
+651|U-0580|B.Sc. (Honours)|Life Science|undergraduate|semester||
+652|U-0580|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+653|U-0580|M.A.|Bengali|postgraduate|semester||
+654|U-0580|M.A.|English|postgraduate|semester||
+655|U-0580|M.A.|Hindi|postgraduate|semester||
+656|U-0580|M.A.|History|postgraduate|semester||
+657|U-0580|M.A.|Philosophy|postgraduate|semester||
+658|U-0580|M.A.|Political Science|postgraduate|semester||
+659|U-0580|M.A.|Sociology|postgraduate|semester||
+660|U-0580|M.P.A.||postgraduate|semester||
+661|U-0580|M.Sc.|Chemistry|postgraduate|semester||
+662|U-0580|M.Sc.|Geology|postgraduate|semester||
+663|U-0580|M.Sc.|Life Science|postgraduate|semester||
+664|U-0580|M.Sc.|Mathematics|postgraduate|semester||
+665|U-0580|M.Sc.|Physics|postgraduate|semester||
+666|U-0580|M.Sc.|Statistics|postgraduate|semester||
+667|U-0581|B.A.||undergraduate|semester||
+668|U-0581|B.A.|Bengali|undergraduate|semester||
+669|U-0581|B.A.|Psychology|undergraduate|semester||
+670|U-0581|B.A.|Sanskrit|undergraduate|semester||
+671|U-0581|B.A. (Honours)|English|undergraduate|semester||
+672|U-0581|B.A. (Honours)|Music|undergraduate|semester||
+673|U-0581|B.A. (Honours)|Performing Arts|undergraduate|semester||
+674|U-0581|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+675|U-0581|B.F.A.||undergraduate|semester||
+676|U-0581|B.F.A.|Visual Arts|undergraduate|semester||
+677|U-0581|M.A.||postgraduate|semester||
+678|U-0581|M.A.|Bengali|postgraduate|semester||
+679|U-0581|M.A.|Cultural Studies|postgraduate|semester||Distance learning.
+680|U-0581|M.A.|Economics|postgraduate|semester||
+681|U-0581|M.A.|Education|postgraduate|semester||
+682|U-0581|M.A.|English|postgraduate|semester||
+683|U-0581|M.A.|Geography|postgraduate|semester||
+684|U-0581|M.A.|Hindi|postgraduate|semester||
+685|U-0581|M.A.|History|postgraduate|semester||
+686|U-0581|M.A.|Journalism and Mass Communication|postgraduate|semester||
+687|U-0581|M.A.|Performing Arts|postgraduate|semester||
+688|U-0581|M.A.|Philosophy|postgraduate|semester||
+689|U-0581|M.A.|Political Science|postgraduate|semester||
+690|U-0581|M.A.|Sanskrit|postgraduate|semester||
+691|U-0581|M.A.|Sociology|postgraduate|semester||
+692|U-0581|M.F.A.||postgraduate|semester||Distance learning.
+693|U-0581|M.F.A.|Visual Arts|postgraduate|semester||
+694|U-0581|M.Lib.I.Sc.||postgraduate|semester||
+695|U-0582|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+696|U-0582|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+697|U-0582|B.Sc.||undergraduate|semester||
+698|U-0582|B.Sc.|Agriculture|undergraduate|semester||
+699|U-0582|B.Voc.||undergraduate|semester||
+700|U-0582|Integrated M.A.|Philosophy|integrated|semester||
+701|U-0582|M.A.|Sanskrit|postgraduate|semester||Online.
+702|U-0582|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+703|U-0582|M.P.Ed.||postgraduate|semester|National Council for Teacher Education|
+704|U-0582|M.Sc.|Agriculture|postgraduate|semester||
+705|U-0582|M.Sc.|Area Studies|postgraduate|semester||
+706|U-0582|M.Sc.|Biotechnology|postgraduate|semester||
+707|U-0582|M.Sc.|Computer Applications|postgraduate|semester||
+708|U-0582|M.Sc.|Computer Science|postgraduate|semester||
+709|U-0582|M.Sc.|Horticulture|postgraduate|semester||
+710|U-0582|M.Sc.|Mathematics|postgraduate|semester||
+711|U-0582|M.Sc.|Physics|postgraduate|semester||
+712|U-0583|B.A.||undergraduate|semester||
+713|U-0583|B.A.|Bengali|undergraduate|semester||
+714|U-0583|B.A.|Hindi|undergraduate|semester||
+715|U-0583|B.A.|Sanskrit|undergraduate|semester||
+716|U-0583|B.A. (Honours)|Anthropology|undergraduate|semester||
+717|U-0583|B.A. (Honours)|Area Studies|undergraduate|semester||
+718|U-0583|B.A. (Honours)|Bengali|undergraduate|semester||
+719|U-0583|B.A. (Honours)|Economics|undergraduate|semester||
+720|U-0583|B.A. (Honours)|Education|undergraduate|semester||
+721|U-0583|B.A. (Honours)|English|undergraduate|semester||
+722|U-0583|B.A. (Honours)|Geography|undergraduate|semester||
+723|U-0583|B.A. (Honours)|Hindi|undergraduate|semester||
+724|U-0583|B.A. (Honours)|History|undergraduate|semester||
+725|U-0583|B.A. (Honours)|Music|undergraduate|semester||
+726|U-0583|B.A. (Honours)|Performing Arts|undergraduate|semester||
+727|U-0583|B.A. (Honours)|Philosophy|undergraduate|semester||
+728|U-0583|B.A. (Honours)|Political Science|undergraduate|semester||
+729|U-0583|B.A. (Honours)|Sanskrit|undergraduate|semester||
+730|U-0583|B.A. (Honours)|Sociology|undergraduate|semester||
+731|U-0583|B.B.A.||undergraduate|semester|AICTE|
+732|U-0583|B.C.A.||undergraduate|semester|AICTE|
+733|U-0583|B.Com.||undergraduate|semester||
+734|U-0583|B.Com. (Honours)||undergraduate|semester||
+735|U-0583|B.Mus.||undergraduate|semester||
+736|U-0583|B.P.E.||undergraduate|semester||
+737|U-0583|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+738|U-0583|B.Sc.||undergraduate|semester||
+739|U-0583|B.Sc.|Area Studies|undergraduate|semester||
+740|U-0583|B.Sc.|Computer Science|undergraduate|semester||
+741|U-0583|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+742|U-0583|B.Sc.|Nutrition|undergraduate|semester||
+743|U-0583|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+744|U-0583|B.Sc. (Honours)|Botany|undergraduate|semester||
+745|U-0583|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+746|U-0583|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+747|U-0583|B.Sc. (Honours)|Geography|undergraduate|semester||
+748|U-0583|B.Sc. (Honours)|Geology|undergraduate|semester||
+749|U-0583|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+750|U-0583|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+751|U-0583|B.Sc. (Honours)|Physics|undergraduate|semester||
+752|U-0583|B.Sc. (Honours)|Zoology|undergraduate|semester||
+753|U-0583|LL.M.||postgraduate|semester|Bar Council of India|
+754|U-0583|M.A.|Anthropology|postgraduate|semester||
+755|U-0583|M.A.|Bengali|postgraduate|semester||
+756|U-0583|M.A.|Cultural Studies|postgraduate|semester||
+757|U-0583|M.A.|Economics|postgraduate|semester||
+758|U-0583|M.A.|Education|postgraduate|semester||
+759|U-0583|M.A.|English|postgraduate|semester||
+760|U-0583|M.A.|Geography|postgraduate|semester||
+761|U-0583|M.A.|History|postgraduate|semester||
+762|U-0583|M.A.|Philosophy|postgraduate|semester||
+763|U-0583|M.A.|Political Science|postgraduate|semester||
+764|U-0583|M.A.|Sanskrit|postgraduate|semester||
+765|U-0583|M.A.|Sociology|postgraduate|semester||
+766|U-0583|M.B.A.||postgraduate|semester|AICTE|
+767|U-0583|M.Com.||postgraduate|semester||
+768|U-0583|M.J.M.C.||postgraduate|semester||
+769|U-0583|M.Lib.I.Sc.||postgraduate|semester||
+770|U-0583|M.Sc.|Biotechnology|postgraduate|semester||
+771|U-0583|M.Sc.|Botany|postgraduate|semester||
+772|U-0583|M.Sc.|Chemistry|postgraduate|semester||
+773|U-0583|M.Sc.|Computer Science|postgraduate|semester||
+774|U-0583|M.Sc.|Environmental Science|postgraduate|semester||
+775|U-0583|M.Sc.|Mathematics|postgraduate|semester||
+776|U-0583|M.Sc.|Physics|postgraduate|semester||
+777|U-0583|M.Sc.|Zoology|postgraduate|semester||
+778|U-0584|B.Arch.||undergraduate|semester|Council of Architecture|
+779|U-0584|B.Tech|Aeronautical Engineering|undergraduate|semester|AICTE|
+780|U-0584|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+781|U-0584|B.Tech|Computer Science and Design|undergraduate|semester|AICTE|
+782|U-0584|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+783|U-0584|B.Tech|Electronics and Communication Engineering|undergraduate|semester|AICTE|
+784|U-0584|B.Tech|Information Technology|undergraduate|semester|AICTE|
+785|U-0584|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+786|U-0584|B.Tech|Metallurgical Engineering|undergraduate|semester|AICTE|
+787|U-0584|B.Tech|Mining Engineering|undergraduate|semester|AICTE|
+788|U-0584|M.B.A.||postgraduate|semester|AICTE|
+789|U-0584|M.Plan.||postgraduate|semester||
+790|U-0584|M.Sc.|Chemistry|postgraduate|semester||
+791|U-0584|M.Sc.|Geology|postgraduate|semester||
+792|U-0584|M.Sc.|Mathematics|postgraduate|semester||
+793|U-0584|M.Sc.|Physics|postgraduate|semester||
+794|U-0584|M.Tech|Aeronautical Engineering|postgraduate|semester|AICTE|
+795|U-0584|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+796|U-0584|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+797|U-0584|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+798|U-0584|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+799|U-0584|M.Tech|Information Technology|postgraduate|semester|AICTE|
+800|U-0584|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+801|U-0584|M.Tech|Metallurgical Engineering|postgraduate|semester|AICTE|
+802|U-0584|M.Tech|Mining Engineering|postgraduate|semester|AICTE|
+803|U-0585|LL.B.||undergraduate|semester|Bar Council of India|
+804|U-0585|LL.M.||postgraduate|semester|Bar Council of India|
+805|U-0585|M.Sc.|Forensic Science|postgraduate|semester||
+806|U-0586|B.A.M.S.||undergraduate|year|National Commission for Indian System of Medicine|
+807|U-0586|B.D.S.||undergraduate|year||
+808|U-0586|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+809|U-0586|B.H.A. (Hospital Administration)||undergraduate|semester||
+810|U-0586|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+811|U-0586|B.H.M.S.||undergraduate|year|National Commission for Homoeopathy|
+812|U-0586|B.M.L.T.||undergraduate|semester||
+813|U-0586|B.N.Y.S.||undergraduate|year||
+814|U-0586|B.O.T.||undergraduate|semester||
+815|U-0586|B.Optom.||undergraduate|semester||
+816|U-0586|B.P.T.||undergraduate|semester||
+817|U-0586|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+818|U-0586|B.Sc.||undergraduate|semester||
+819|U-0586|B.Sc.|Cardiac Technology|undergraduate|semester||
+820|U-0586|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+821|U-0586|B.Sc.|Medical Science|undergraduate|semester||
+822|U-0586|B.Sc.|Medical Technology|undergraduate|semester||
+823|U-0586|B.Sc.|Nursing|undergraduate|semester||
+824|U-0586|B.Sc.|Operation Theater Technician|undergraduate|semester||
+825|U-0586|B.Sc.|Operation Theatre Technology|undergraduate|semester||
+826|U-0586|B.Sc. (Physician Assistant or Emergency and Trauma Care)||undergraduate|semester||
+827|U-0586|B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+828|U-0586|B.U.M.S.||undergraduate|year|National Commission for Indian System of Medicine|
+829|U-0586|M.B.B.S.||undergraduate|year|National Medical Commission|
+830|U-0586|M.D.|Anatomy|postgraduate|semester|National Medical Commission|
+831|U-0586|M.D.|Anesthesiology|postgraduate|semester|National Medical Commission|
+832|U-0586|M.D.|Microbiology|postgraduate|semester|National Medical Commission|
+833|U-0586|M.D.|Pharmacy|postgraduate|semester|National Medical Commission|
+834|U-0586|M.D.|Physiology|postgraduate|semester|National Medical Commission|
+835|U-0586|M.D.|Psychiatry|postgraduate|semester|National Medical Commission|
+836|U-0586|M.D.|Public Health|postgraduate|semester|National Medical Commission|
+837|U-0586|M.H.A.||postgraduate|semester||
+838|U-0586|M.S. (Surgery)|ENT|postgraduate|semester|National Medical Commission|
+839|U-0586|M.S. (Surgery)|General Surgery|postgraduate|semester|National Medical Commission|
+840|U-0586|M.S. (Surgery)|Gynaecology|postgraduate|semester|National Medical Commission|
+841|U-0586|Post Basic B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+842|U-0587|B.Sc. (Honours) Agriculture||undergraduate|semester||
+843|U-0587|B.Sc. (Honours) Agriculture|Horticulture|undergraduate|semester||
+844|U-0587|B.Tech|Agricultural Engineering|undergraduate|semester|AICTE|
+845|U-0587|M.Sc.|Agriculture|postgraduate|semester||
+846|U-0587|M.Sc.|Horticulture|postgraduate|semester||
+847|U-0588|B.A.||undergraduate|semester||
+848|U-0588|B.A. (Honours)|Area Studies|undergraduate|semester||
+849|U-0588|B.A. (Honours)|Bengali|undergraduate|semester||
+850|U-0588|B.A. (Honours)|Cultural Studies|undergraduate|semester||
+851|U-0588|B.A. (Honours)|Economics|undergraduate|semester||
+852|U-0588|B.A. (Honours)|Education|undergraduate|semester||
+853|U-0588|B.A. (Honours)|English|undergraduate|semester||
+854|U-0588|B.A. (Honours)|Geography|undergraduate|semester||
+855|U-0588|B.A. (Honours)|Hindi|undergraduate|semester||
+856|U-0588|B.A. (Honours)|History|undergraduate|semester||
+857|U-0588|B.A. (Honours)|Human Rights|undergraduate|semester||
+858|U-0588|B.A. (Honours)|Library and Information Science|undergraduate|semester||
+859|U-0588|B.A. (Honours)|Music|undergraduate|semester||
+860|U-0588|B.A. (Honours)|Philosophy|undergraduate|semester||
+861|U-0588|B.A. (Honours)|Political Science|undergraduate|semester||
+862|U-0588|B.A. (Honours)|Sanskrit|undergraduate|semester||
+863|U-0588|B.A. (Honours)|Sociology|undergraduate|semester||
+864|U-0588|B.A. LL.B.||integrated|semester|Bar Council of India|
+865|U-0588|B.B.A.||undergraduate|semester|AICTE|
+866|U-0588|B.B.A. (Honours)||undergraduate|semester|AICTE|
+867|U-0588|B.C.A.||undergraduate|semester|AICTE|
+868|U-0588|B.Com.||undergraduate|semester||
+869|U-0588|B.Com.|Accountancy|undergraduate|semester||
+870|U-0588|B.Com. (Honours)||undergraduate|semester||
+871|U-0588|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+872|U-0588|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+873|U-0588|B.Lib.I.Sc.||undergraduate|semester||
+874|U-0588|B.M.L.T.||undergraduate|semester||
+875|U-0588|B.P.E.|Yoga|undergraduate|semester||
+876|U-0588|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+877|U-0588|B.S.W.||undergraduate|semester||
+878|U-0588|B.Sc.||undergraduate|semester||
+879|U-0588|B.Sc.|Agriculture|undergraduate|semester||
+880|U-0588|B.Sc.|Computer Science|undergraduate|semester||
+881|U-0588|B.Sc.|Fisheries Science|undergraduate|semester||
+882|U-0588|B.Sc.|Home Science|undergraduate|semester||
+883|U-0588|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+884|U-0588|B.Sc.|Medical Radiology Technology|undergraduate|semester||
+885|U-0588|B.Sc.|Medical Technology|undergraduate|semester||
+886|U-0588|B.Sc.|Nutrition|undergraduate|semester||
+887|U-0588|B.Sc. (Honours)|Anthropology|undergraduate|semester||
+888|U-0588|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+889|U-0588|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+890|U-0588|B.Sc. (Honours)|Botany|undergraduate|semester||
+891|U-0588|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+892|U-0588|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+893|U-0588|B.Sc. (Honours)|Economics|undergraduate|semester||
+894|U-0588|B.Sc. (Honours)|Electronics|undergraduate|semester||
+895|U-0588|B.Sc. (Honours)|Geography|undergraduate|semester||
+896|U-0588|B.Sc. (Honours)|Geology|undergraduate|semester||
+897|U-0588|B.Sc. (Honours)|Life Science|undergraduate|semester||
+898|U-0588|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+899|U-0588|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+900|U-0588|B.Sc. (Honours)|Philosophy|undergraduate|semester||
+901|U-0588|B.Sc. (Honours)|Physics|undergraduate|semester||
+902|U-0588|B.Sc. (Honours)|Statistics|undergraduate|semester||
+903|U-0588|B.Sc. (Honours)|Zoology|undergraduate|semester||
+904|U-0588|B.T.T.M.||undergraduate|semester||
+905|U-0588|B.Voc.||undergraduate|semester||
+906|U-0588|B.Voc.|Management|undergraduate|semester||
+907|U-0588|B.Voc.|Retail Management|undergraduate|semester||
+908|U-0588|B.Voc.|Tourism Management|undergraduate|semester||
+909|U-0588|LL.B.||undergraduate|semester|Bar Council of India|
+910|U-0588|M.A.|Bengali|postgraduate|semester||
+911|U-0588|M.A.|Economics|postgraduate|semester||
+912|U-0588|M.A.|English|postgraduate|semester||
+913|U-0588|M.A.|Hindi|postgraduate|semester||
+914|U-0588|M.A.|History|postgraduate|semester||
+915|U-0588|M.A.|Philosophy|postgraduate|semester||
+916|U-0588|M.A.|Political Science|postgraduate|semester||
+917|U-0588|M.A.|Sanskrit|postgraduate|semester||
+918|U-0588|M.A.|Sociology|postgraduate|semester||
+919|U-0588|M.B.A.||postgraduate|semester|AICTE|
+920|U-0588|M.C.A.||postgraduate|semester|AICTE|
+921|U-0588|M.Com.||postgraduate|semester||
+922|U-0588|M.Lib.I.Sc.||postgraduate|semester||
+923|U-0588|M.Sc.|Bioscience|postgraduate|semester||
+924|U-0588|M.Sc.|Botany|postgraduate|semester||
+925|U-0588|M.Sc.|Chemistry|postgraduate|semester||
+926|U-0588|M.Sc.|Computer Science|postgraduate|semester||
+927|U-0588|M.Sc.|Electronics|postgraduate|semester||
+928|U-0588|M.Sc.|Fisheries Science|postgraduate|semester||
+929|U-0588|M.Sc.|Geography|postgraduate|semester||
+930|U-0588|M.Sc.|Geology|postgraduate|semester||
+931|U-0588|M.Sc.|Lab Medicine|postgraduate|semester||
+932|U-0588|M.Sc.|Life Science|postgraduate|semester||
+933|U-0588|M.Sc.|Mathematics|postgraduate|semester||
+934|U-0588|M.Sc.|Nutrition|postgraduate|semester||
+935|U-0588|M.Sc.|Physics|postgraduate|semester||
+936|U-0588|M.Sc.|Zoology|postgraduate|semester||
+937|U-0589|B.A.||undergraduate|semester||
+938|U-0589|B.A.|Odia|undergraduate|semester||
+939|U-0589|B.A. (Honours)|Bengali|undergraduate|semester||
+940|U-0589|B.A. (Honours)|Economics|undergraduate|semester||
+941|U-0589|B.A. (Honours)|English|undergraduate|semester||
+942|U-0589|B.A. (Honours)|French|undergraduate|semester||
+943|U-0589|B.A. (Honours)|Geography|undergraduate|semester||
+944|U-0589|B.A. (Honours)|German|undergraduate|semester||
+945|U-0589|B.A. (Honours)|Hindi|undergraduate|semester||
+946|U-0589|B.A. (Honours)|History|undergraduate|semester||
+947|U-0589|B.A. (Honours)|Philosophy|undergraduate|semester||
+948|U-0589|B.A. (Honours)|Sanskrit|undergraduate|semester||
+949|U-0589|B.Des.||undergraduate|semester||
+950|U-0589|B.Des.|Interior Design|undergraduate|semester||
+951|U-0589|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+952|U-0589|B.F.A.||undergraduate|semester||
+953|U-0589|B.P.A.||undergraduate|semester||
+954|U-0589|B.P.E.||undergraduate|semester||
+955|U-0589|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+956|U-0589|B.S.W.||undergraduate|semester||
+957|U-0589|B.Sc. (Honours)|Botany|undergraduate|semester||
+958|U-0589|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+959|U-0589|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+960|U-0589|B.Sc. (Honours)|Physics|undergraduate|semester||
+961|U-0589|B.Sc. (Honours)|Zoology|undergraduate|semester||
+962|U-0589|B.Sc. (Honours) Agriculture||undergraduate|semester||
+963|U-0589|M.A.|Anthropology|postgraduate|semester||
+964|U-0589|M.A.|Area Studies|postgraduate|semester||
+965|U-0589|M.A.|Bengali|postgraduate|semester||
+966|U-0589|M.A.|Economics|postgraduate|semester||
+967|U-0589|M.A.|Education|postgraduate|semester||
+968|U-0589|M.A.|English|postgraduate|semester||
+969|U-0589|M.A.|French|postgraduate|semester||
+970|U-0589|M.A.|Geography|postgraduate|semester||
+971|U-0589|M.A.|German|postgraduate|semester||
+972|U-0589|M.A.|Hindi|postgraduate|semester||
+973|U-0589|M.A.|History|postgraduate|semester||
+974|U-0589|M.A.|Odia|postgraduate|semester||
+975|U-0589|M.A.|Philosophy|postgraduate|semester||
+976|U-0589|M.A.|Sanskrit|postgraduate|semester||
+977|U-0589|M.A.|Tamil|postgraduate|semester||
+978|U-0589|M.Dance||postgraduate|semester||
+979|U-0589|M.Des.||postgraduate|semester||
+980|U-0589|M.Des.|Interior Design|postgraduate|semester||
+981|U-0589|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+982|U-0589|M.F.A.||postgraduate|semester||
+983|U-0589|M.J.M.C.||postgraduate|semester||
+984|U-0589|M.Mus.||postgraduate|semester||
+985|U-0589|M.P.A.||postgraduate|semester||
+986|U-0589|M.P.Ed.||postgraduate|semester|National Council for Teacher Education|
+987|U-0589|M.S.W.||postgraduate|semester||
+988|U-0589|M.Sc.|Agriculture|postgraduate|semester||
+989|U-0589|M.Sc.|Bioscience|postgraduate|semester||
+990|U-0589|M.Sc.|Botany|postgraduate|semester||
+991|U-0589|M.Sc.|Chemistry|postgraduate|semester||
+992|U-0589|M.Sc.|Environmental Science|postgraduate|semester||
+993|U-0589|M.Sc.|Horticulture|postgraduate|semester||
+994|U-0589|M.Sc.|Mathematics|postgraduate|semester||
+995|U-0589|M.Sc.|Physics|postgraduate|semester||
+996|U-0589|M.Sc.|Veterinary and Animal Sciences|postgraduate|semester||
+997|U-0589|M.Sc.|Zoology|postgraduate|semester||
+998|U-0590|B.A.||undergraduate|semester||
+999|U-0590|B.A.|Bengali|undergraduate|semester||
+1000|U-0590|B.A.|Psychology|undergraduate|semester||
+1001|U-0590|B.A.|Sanskrit|undergraduate|semester||
+1002|U-0590|B.A. (Honours)|Anthropology|undergraduate|semester||
+1003|U-0590|B.A. (Honours)|Bengali|undergraduate|semester||
+1004|U-0590|B.A. (Honours)|Economics|undergraduate|semester||
+1005|U-0590|B.A. (Honours)|Education|undergraduate|semester||
+1006|U-0590|B.A. (Honours)|English|undergraduate|semester||
+1007|U-0590|B.A. (Honours)|Geography|undergraduate|semester||
+1008|U-0590|B.A. (Honours)|Hindi|undergraduate|semester||
+1009|U-0590|B.A. (Honours)|History|undergraduate|semester||
+1010|U-0590|B.A. (Honours)|Home Science|undergraduate|semester||
+1011|U-0590|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+1012|U-0590|B.A. (Honours)|Music|undergraduate|semester||
+1013|U-0590|B.A. (Honours)|Philosophy|undergraduate|semester||
+1014|U-0590|B.A. (Honours)|Political Science|undergraduate|semester||
+1015|U-0590|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1016|U-0590|B.A. (Honours)|Sociology|undergraduate|semester||
+1017|U-0590|B.A. (Honours)|Urdu|undergraduate|semester||
+1018|U-0590|B.A. LL.B.||integrated|semester|Bar Council of India|
+1019|U-0590|B.B.A.||undergraduate|semester|AICTE|
+1020|U-0590|B.B.A. LL.B.||integrated|semester|Bar Council of India|
+1021|U-0590|B.C.A.||undergraduate|semester|AICTE|
+1022|U-0590|B.Com.||undergraduate|semester||
+1023|U-0590|B.Com. (Honours)||undergraduate|semester||
+1024|U-0590|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1025|U-0590|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+1026|U-0590|B.S.S.|Social Science|undergraduate|semester||
+1027|U-0590|B.Sc.||undergraduate|semester||
+1028|U-0590|B.Sc.|Computer Applications|undergraduate|semester||
+1029|U-0590|B.Sc.|Computer Science|undergraduate|semester||
+1030|U-0590|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+1031|U-0590|B.Sc.|Economic Science|undergraduate|semester||
+1032|U-0590|B.Sc.|Fisheries Science|undergraduate|semester||
+1033|U-0590|B.Sc.|Home Science|undergraduate|semester||
+1034|U-0590|B.Sc.|Nutrition|undergraduate|semester||
+1035|U-0590|B.Sc. (Honours)|Anthropology|undergraduate|semester||
+1036|U-0590|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1037|U-0590|B.Sc. (Honours)|Botany|undergraduate|semester||
+1038|U-0590|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1039|U-0590|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+1040|U-0590|B.Sc. (Honours)|Economics|undergraduate|semester||
+1041|U-0590|B.Sc. (Honours)|Electronics|undergraduate|semester||
+1042|U-0590|B.Sc. (Honours)|Geography|undergraduate|semester||
+1043|U-0590|B.Sc. (Honours)|Geology|undergraduate|semester||
+1044|U-0590|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1045|U-0590|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+1046|U-0590|B.Sc. (Honours)|Physics|undergraduate|semester||
+1047|U-0590|B.Sc. (Honours)|Psychology|undergraduate|semester||
+1048|U-0590|B.Sc. (Honours)|Statistics|undergraduate|semester||
+1049|U-0590|B.Sc. (Honours)|Zoology|undergraduate|semester||
+1050|U-0590|B.Voc.||undergraduate|semester||
+1051|U-0590|Integrated M.B.A.||integrated|semester|AICTE|
+1052|U-0590|LL.B.||undergraduate|semester|Bar Council of India|
+1053|U-0590|M.A.|Bengali|postgraduate|semester||
+1054|U-0590|M.A.|English|postgraduate|semester||
+1055|U-0590|M.A.|Hindi|postgraduate|semester||
+1056|U-0590|M.A.|History|postgraduate|semester||
+1057|U-0590|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1058|U-0590|M.A.|Philosophy|postgraduate|semester||
+1059|U-0590|M.A.|Political Science|postgraduate|semester||
+1060|U-0590|M.A.|Sanskrit|postgraduate|semester||
+1061|U-0590|M.A.|Sociology|postgraduate|semester||
+1062|U-0590|M.A.|Urdu|postgraduate|semester||
+1063|U-0590|M.B.A.||postgraduate|semester|AICTE|
+1064|U-0590|M.Com.||postgraduate|semester||
+1065|U-0590|M.Sc.|Biochemistry|postgraduate|semester||
+1066|U-0590|M.Sc.|Botany|postgraduate|semester||
+1067|U-0590|M.Sc.|Chemistry|postgraduate|semester||
+1068|U-0590|M.Sc.|Computer Science|postgraduate|semester||
+1069|U-0590|M.Sc.|Electronics|postgraduate|semester||
+1070|U-0590|M.Sc.|Mathematics|postgraduate|semester||
+1071|U-0590|M.Sc.|Microbiology|postgraduate|semester||
+1072|U-0590|M.Sc.|Physics|postgraduate|semester||
+1073|U-0590|M.Sc.|Physiology|postgraduate|semester||
+1074|U-0590|M.Sc.|Statistics|postgraduate|semester||
+1075|U-0590|M.Sc.|Zoology|postgraduate|semester||
+1076|U-0591|B.F.Sc.||undergraduate|semester||
+1077|U-0591|B.Tech|Dairy Technology|undergraduate|semester|AICTE|
+1078|U-0591|B.V.Sc. and A.H.||undergraduate|year|Veterinary Council of India|
+1079|U-0591|M.F.Sc.||postgraduate|semester||
+1080|U-0591|M.Sc.|Dairy Science|postgraduate|semester||
+1081|U-0591|M.Tech|Dairy Technology|postgraduate|semester|AICTE|
+1082|U-0591|M.V.Sc.||postgraduate|semester|Veterinary Council of India|
+1083|U-0592|B.Arch.||undergraduate|semester|Council of Architecture|
+1084|U-0592|B.B.A.||undergraduate|semester|AICTE|
+1085|U-0592|B.B.A.|Financial Management|undergraduate|semester|AICTE|
+1086|U-0592|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1087|U-0592|B.B.A. (Honours)|Medical Management|undergraduate|semester|AICTE|
+1088|U-0592|B.B.M.||undergraduate|semester|AICTE|
+1089|U-0592|B.B.M.|Hotel Management|undergraduate|semester|AICTE|
+1090|U-0592|B.C.A.||undergraduate|semester|AICTE|
+1091|U-0592|B.C.A. (Honours)||undergraduate|semester|AICTE|
+1092|U-0592|B.Des.|Interior Design|undergraduate|semester||
+1093|U-0592|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1094|U-0592|B.H.A. (Hospital Administration)||undergraduate|semester||
+1095|U-0592|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+1096|U-0592|B.H.M. (Hotel Management)||undergraduate|semester||
+1097|U-0592|B.H.M.C.T.||undergraduate|semester|AICTE|
+1098|U-0592|B.H.T.M.||undergraduate|semester||
+1099|U-0592|B.J.M.C.||undergraduate|semester||
+1100|U-0592|B.M.L.T.||undergraduate|semester||
+1101|U-0592|B.M.M.|Visual Arts|undergraduate|semester||
+1102|U-0592|B.Optom.||undergraduate|semester||
+1103|U-0592|B.P.S.|Commerce|undergraduate|semester||
+1104|U-0592|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1105|U-0592|B.Sc.||undergraduate|semester||
+1106|U-0592|B.Sc.|3D Animation and Visual Effects|undergraduate|semester||
+1107|U-0592|B.Sc.|Animation|undergraduate|semester||
+1108|U-0592|B.Sc.|Computer Applications|undergraduate|semester||
+1109|U-0592|B.Sc.|Computer Science|undergraduate|semester||
+1110|U-0592|B.Sc.|Criminology and Forensic Science|undergraduate|semester||
+1111|U-0592|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+1112|U-0592|B.Sc.|Economic Science|undergraduate|semester||
+1113|U-0592|B.Sc.|Fashion and Apparel Design|undergraduate|semester||
+1114|U-0592|B.Sc.|Fashion and Interior Design|undergraduate|semester||
+1115|U-0592|B.Sc.|Fashion Technology|undergraduate|semester||
+1116|U-0592|B.Sc.|Food Technology|undergraduate|semester||
+1117|U-0592|B.Sc.|Graphics|undergraduate|semester||
+1118|U-0592|B.Sc.|Hospitality and Hotel Administration|undergraduate|semester||
+1119|U-0592|B.Sc.|Hotel Management and Catering Technology|undergraduate|semester||
+1120|U-0592|B.Sc.|Information Technology|undergraduate|semester||
+1121|U-0592|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+1122|U-0592|B.Sc.|Medical Science|undergraduate|semester||
+1123|U-0592|B.Sc.|Medical Technology|undergraduate|semester||
+1124|U-0592|B.Sc.|Multi Media|undergraduate|semester||
+1125|U-0592|B.Sc.|Nutrition|undergraduate|semester||
+1126|U-0592|B.Sc.|Operation Theatre Technology|undergraduate|semester||
+1127|U-0592|B.Sc.|Radiology and Imaging Techniques|undergraduate|semester||
+1128|U-0592|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1129|U-0592|B.Stat.||undergraduate|semester||
+1130|U-0592|B.Voc.||undergraduate|semester||
+1131|U-0592|B.Voc.|Information Technology|undergraduate|semester||
+1132|U-0592|B.Voc.|Management|undergraduate|semester||
+1133|U-0592|LL.M.||postgraduate|semester|Bar Council of India|
+1134|U-0592|M.B.A.||postgraduate|semester|AICTE|
+1135|U-0592|M.C.A.||postgraduate|semester|AICTE|
+1136|U-0592|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1137|U-0592|M.Sc.|Bioscience|postgraduate|semester||
+1138|U-0592|M.Sc.|Chemistry|postgraduate|semester||
+1139|U-0592|M.Sc.|Criminology and Forensic Science|postgraduate|semester||
+1140|U-0592|M.Sc.|Cyber Security and Forensics|postgraduate|semester||
+1141|U-0592|M.Sc.|Economic Science|postgraduate|semester||
+1142|U-0592|M.Sc.|Genetics|postgraduate|semester||
+1143|U-0592|M.Sc.|Information Technology|postgraduate|semester||
+1144|U-0592|M.Sc.|Mathematics|postgraduate|semester||
+1145|U-0592|M.Sc.|Statistics|postgraduate|semester||
+1146|U-0592|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1147|U-0718|B.A.||undergraduate|semester||
+1148|U-0718|B.A.|Santali|undergraduate|semester||
+1149|U-0718|B.A. (Honours)|Bengali|undergraduate|semester||
+1150|U-0718|B.A. (Honours)|Cultural Studies|undergraduate|semester||
+1151|U-0718|B.A. (Honours)|Economics|undergraduate|semester||
+1152|U-0718|B.A. (Honours)|Education|undergraduate|semester||
+1153|U-0718|B.A. (Honours)|English|undergraduate|semester||
+1154|U-0718|B.A. (Honours)|Geography|undergraduate|semester||
+1155|U-0718|B.A. (Honours)|Hindi|undergraduate|semester||
+1156|U-0718|B.A. (Honours)|History|undergraduate|semester||
+1157|U-0718|B.A. (Honours)|Oriental Learning|undergraduate|semester||
+1158|U-0718|B.A. (Honours)|Philosophy|undergraduate|semester||
+1159|U-0718|B.A. (Honours)|Political Science|undergraduate|semester||
+1160|U-0718|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1161|U-0718|B.A. (Honours)|Sociology|undergraduate|semester||
+1162|U-0718|B.A. (Honours)|Urdu|undergraduate|semester||
+1163|U-0718|B.A. LL.B.||integrated|semester|Bar Council of India|
+1164|U-0718|B.B.A.||undergraduate|semester|AICTE|
+1165|U-0718|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1166|U-0718|B.C.A.||undergraduate|semester|AICTE|
+1167|U-0718|B.C.A. (Honours)||undergraduate|semester|AICTE|
+1168|U-0718|B.Com.||undergraduate|semester||
+1169|U-0718|B.Com. (Honours)||undergraduate|semester||
+1170|U-0718|B.Com. LL.B.||integrated|semester|Bar Council of India|
+1171|U-0718|B.H.M. (Hotel Management)||undergraduate|semester||
+1172|U-0718|B.L.||undergraduate|semester|Bar Council of India|
+1173|U-0718|B.Optom.||undergraduate|semester||
+1174|U-0718|B.P.T.||undergraduate|semester||
+1175|U-0718|B.S. and M.S. (dual degree)||integrated|semester||
+1176|U-0718|B.Sc.||undergraduate|semester||
+1177|U-0718|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+1178|U-0718|B.Sc.|Economic Science|undergraduate|semester||
+1179|U-0718|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+1180|U-0718|B.Sc.|Radiology and Imaging Techniques|undergraduate|semester||
+1181|U-0718|B.Sc. (Honours)|Biochemistry|undergraduate|semester||
+1182|U-0718|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1183|U-0718|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+1184|U-0718|B.Sc. (Honours)|Botany|undergraduate|semester||
+1185|U-0718|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1186|U-0718|B.Sc. (Honours)|Economics|undergraduate|semester||
+1187|U-0718|B.Sc. (Honours)|Electronics|undergraduate|semester||
+1188|U-0718|B.Sc. (Honours)|Geography|undergraduate|semester||
+1189|U-0718|B.Sc. (Honours)|Geology|undergraduate|semester||
+1190|U-0718|B.Sc. (Honours)|Life Science|undergraduate|semester||
+1191|U-0718|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1192|U-0718|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+1193|U-0718|B.Sc. (Honours)|Physics|undergraduate|semester||
+1194|U-0718|B.Sc. (Honours)|Psychology|undergraduate|semester||
+1195|U-0718|B.Sc. (Honours)|Statistics|undergraduate|semester||
+1196|U-0718|B.Sc. (Honours)|Zoology|undergraduate|semester||
+1197|U-0718|B.Tech|Computer Science and Design|undergraduate|semester|AICTE|
+1198|U-0718|B.Tech|Metallurgical Engineering|undergraduate|semester|AICTE|
+1199|U-0718|B.Tech|Mining Engineering|undergraduate|semester|AICTE|
+1200|U-0718|LL.B.||undergraduate|semester|Bar Council of India|
+1201|U-0718|LL.M.||postgraduate|semester|Bar Council of India|
+1202|U-0718|M.A.||postgraduate|semester||
+1203|U-0718|M.A.|Bengali|postgraduate|semester||
+1204|U-0718|M.A.|Education|postgraduate|semester||
+1205|U-0718|M.A.|English|postgraduate|semester||
+1206|U-0718|M.A.|Hindi|postgraduate|semester||
+1207|U-0718|M.A.|History|postgraduate|semester||
+1208|U-0718|M.A.|Philosophy|postgraduate|semester||
+1209|U-0718|M.A.|Political Science|postgraduate|semester||
+1210|U-0718|M.A.|Urdu|postgraduate|semester||
+1211|U-0718|M.B.A.||postgraduate|semester|AICTE|
+1212|U-0718|M.Com.||postgraduate|semester||
+1213|U-0718|M.Sc.|Chemistry|postgraduate|semester||
+1214|U-0718|M.Sc.|Computer Science|postgraduate|semester||
+1215|U-0718|M.Sc.|Mathematics|postgraduate|semester||
+1216|U-0718|M.Sc.|Physics|postgraduate|semester||
+1217|U-0718|M.Sc.|Veterinary and Animal Sciences|postgraduate|semester||
+1218|U-0766|B.A. (Honours)|Education|undergraduate|semester||
+1219|U-0766|B.A. B.Ed.||integrated|semester|National Council for Teacher Education|
+1220|U-0766|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1221|U-0766|B.M.L.T.||undergraduate|semester||
+1222|U-0766|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+1223|U-0766|B.P.T.||undergraduate|semester||
+1224|U-0766|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1225|U-0766|B.Sc.|Education|integrated|semester||
+1226|U-0766|B.Sc. (Physician Assistant or Emergency and Trauma Care)||undergraduate|semester||
+1227|U-0766|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+1228|U-0768|B.A.||undergraduate|semester||
+1229|U-0768|B.A.|Sanskrit|undergraduate|semester||
+1230|U-0768|B.Sc.||undergraduate|semester||
+1231|U-0768|M.A.|Bengali|postgraduate|semester||
+1232|U-0768|M.A.|Education|postgraduate|semester||
+1233|U-0768|M.A.|English|postgraduate|semester||
+1234|U-0768|M.A.|History|postgraduate|semester||
+1235|U-0768|M.A.|Philosophy|postgraduate|semester||
+1236|U-0768|M.A.|Political Science|postgraduate|semester||
+1237|U-0768|M.A.|Sanskrit|postgraduate|semester||
+1238|U-0768|M.A.|Women Studies|postgraduate|semester||
+1239|U-0768|M.S.|Chemistry|postgraduate|semester||
+1240|U-0768|M.Sc.|Botany|postgraduate|semester||
+1241|U-0768|M.Sc.|Mathematics|postgraduate|semester||
+1242|U-0768|M.Sc.|Physics|postgraduate|semester||
+1243|U-0768|M.Sc.|Zoology|postgraduate|semester||
+1244|U-0772|B.A.||undergraduate|semester||
+1245|U-0772|B.A.|Bengali|undergraduate|semester||
+1246|U-0772|B.A.|Sanskrit|undergraduate|semester||
+1247|U-0772|B.A.|Santali|undergraduate|semester||
+1248|U-0772|B.A. (Honours)|Bengali|undergraduate|semester||
+1249|U-0772|B.A. (Honours)|Economics|undergraduate|semester||
+1250|U-0772|B.A. (Honours)|Education|undergraduate|semester||
+1251|U-0772|B.A. (Honours)|English|undergraduate|semester||
+1252|U-0772|B.A. (Honours)|Geography|undergraduate|semester||
+1253|U-0772|B.A. (Honours)|History|undergraduate|semester||
+1254|U-0772|B.A. (Honours)|Philosophy|undergraduate|semester||
+1255|U-0772|B.A. (Honours)|Political Science|undergraduate|semester||
+1256|U-0772|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1257|U-0772|B.A. (Honours)|Sociology|undergraduate|semester||
+1258|U-0772|B.B.M.||undergraduate|semester|AICTE|
+1259|U-0772|B.B.M.|Hotel Management|undergraduate|semester|AICTE|
+1260|U-0772|B.C.A.||undergraduate|semester|AICTE|
+1261|U-0772|B.Com.||undergraduate|semester||
+1262|U-0772|B.Com.|Accountancy|undergraduate|semester||
+1263|U-0772|B.Com. (Honours)||undergraduate|semester||
+1264|U-0772|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1265|U-0772|B.P.E.||undergraduate|semester||
+1266|U-0772|B.P.E.|Physical Education and Sports|undergraduate|semester||
+1267|U-0772|B.Sc.||undergraduate|semester||
+1268|U-0772|B.Sc.|Area Studies|undergraduate|semester||
+1269|U-0772|B.Sc.|Economic Science|undergraduate|semester||
+1270|U-0772|B.Sc. (Honours)|Botany|undergraduate|semester||
+1271|U-0772|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1272|U-0772|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+1273|U-0772|B.Sc. (Honours)|Economics|undergraduate|semester||
+1274|U-0772|B.Sc. (Honours)|Electronics|undergraduate|semester||
+1275|U-0772|B.Sc. (Honours)|Environmental Science|undergraduate|semester||
+1276|U-0772|B.Sc. (Honours)|Geography|undergraduate|semester||
+1277|U-0772|B.Sc. (Honours)|Geology|undergraduate|semester||
+1278|U-0772|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1279|U-0772|B.Sc. (Honours)|Physics|undergraduate|semester||
+1280|U-0772|B.Sc. (Honours)|Zoology|undergraduate|semester||
+1281|U-0772|LL.M.||postgraduate|semester|Bar Council of India|
+1282|U-0772|M.A.||postgraduate|semester||
+1283|U-0772|M.A.|Bengali|postgraduate|semester||
+1284|U-0772|M.A.|Education|postgraduate|semester||
+1285|U-0772|M.A.|English|postgraduate|semester||
+1286|U-0772|M.A.|History|postgraduate|semester||
+1287|U-0772|M.A.|Philosophy|postgraduate|semester||
+1288|U-0772|M.A.|Political Science|postgraduate|semester||
+1289|U-0772|M.A.|Sanskrit|postgraduate|semester||
+1290|U-0772|M.J.M.C.||postgraduate|semester||
+1291|U-0772|M.Lib.I.Sc.||postgraduate|semester||
+1292|U-0772|M.S.W.||postgraduate|semester||
+1293|U-0772|M.Sc.|Chemistry|postgraduate|semester||
+1294|U-0772|M.Sc.|Mathematics|postgraduate|semester||
+1295|U-0772|M.Sc.|Physics|postgraduate|semester||
+1296|U-0778|B.A.||undergraduate|semester||
+1297|U-0778|B.A. LL.B.||integrated|semester|Bar Council of India|
+1298|U-0778|B.B.A.||undergraduate|semester|AICTE|
+1299|U-0778|B.C.A.||undergraduate|semester|AICTE|
+1300|U-0778|B.Com.||undergraduate|semester||
+1301|U-0778|B.F.A.|Visual Arts|undergraduate|semester||
+1302|U-0778|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+1303|U-0778|B.H.M. (Hotel Management)||undergraduate|semester||
+1304|U-0778|B.Lib.I.Sc.||undergraduate|semester||
+1305|U-0778|B.M.L.T.||undergraduate|semester||
+1306|U-0778|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1307|U-0778|B.R.S.||undergraduate|semester||
+1308|U-0778|B.S.W.||undergraduate|semester||
+1309|U-0778|B.Sc.||undergraduate|semester||
+1310|U-0778|B.Sc.|Agriculture|undergraduate|semester||
+1311|U-0778|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1312|U-0778|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1313|U-0778|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1314|U-0778|B.Tech|Electronics and Communication Engineering|undergraduate|semester|AICTE|
+1315|U-0778|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1316|U-0778|B.Tech and M.Tech (dual degree)|Civil Engineering|integrated|semester|AICTE|
+1317|U-0778|B.Tech and M.Tech (dual degree)|Electrical Engineering|integrated|semester|AICTE|
+1318|U-0778|B.Tech and M.Tech (dual degree)|Mechanical Engineering|integrated|semester|AICTE|
+1319|U-0778|LL.B.||undergraduate|semester|Bar Council of India|
+1320|U-0778|LL.M.||postgraduate|semester|Bar Council of India|
+1321|U-0778|LL.M.|Cyber Crime|postgraduate|semester|Bar Council of India|
+1322|U-0778|M.A.|Cultural Studies|postgraduate|semester||
+1323|U-0778|M.A.|Education|postgraduate|semester||
+1324|U-0778|M.B.A.||postgraduate|semester|AICTE|
+1325|U-0778|M.B.A.|Logistics and Supply Chain Management|postgraduate|semester|AICTE|
+1326|U-0778|M.C.A.||postgraduate|semester|AICTE|
+1327|U-0778|M.Com.||postgraduate|semester||
+1328|U-0778|M.F.A.|Visual Arts|postgraduate|semester||
+1329|U-0778|M.F.Sc.||postgraduate|semester||
+1330|U-0778|M.H.A.||postgraduate|semester||
+1331|U-0778|M.Lib.I.Sc.||postgraduate|semester||
+1332|U-0778|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1333|U-0778|M.S.|Bioscience|postgraduate|semester||
+1334|U-0778|M.S.|Microbiology|postgraduate|semester||
+1335|U-0778|M.S.W.||postgraduate|semester||
+1336|U-0778|M.Sc.|Agriculture|postgraduate|semester||
+1337|U-0778|M.Sc.|Bioscience|postgraduate|semester||
+1338|U-0778|M.Sc.|Chemistry|postgraduate|semester||
+1339|U-0778|M.Sc.|Environmental Science|postgraduate|semester||
+1340|U-0778|M.Sc.|Mathematics|postgraduate|semester||
+1341|U-0778|M.Sc.|Physics|postgraduate|semester||
+1342|U-0778|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+1343|U-0778|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1344|U-0778|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+1345|U-0778|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1346|U-0778|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+1347|U-0779|B.A.||undergraduate|semester||
+1348|U-0779|B.A.|Psychology|undergraduate|semester||
+1349|U-0779|B.A. LL.B.||integrated|semester|Bar Council of India|
+1350|U-0779|B.Arch.||undergraduate|semester|Council of Architecture|
+1351|U-0779|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1352|U-0779|B.B.A. LL.B.||integrated|semester|Bar Council of India|
+1353|U-0779|B.C.A.||undergraduate|semester|AICTE|
+1354|U-0779|B.Com.||undergraduate|semester||
+1355|U-0779|B.Com. LL.B.||integrated|semester|Bar Council of India|
+1356|U-0779|B.Des.||undergraduate|semester||
+1357|U-0779|B.Des.|Communication Design|undergraduate|semester||
+1358|U-0779|B.Des.|Interior Design|undergraduate|semester||
+1359|U-0779|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1360|U-0779|B.F.A.||undergraduate|semester||
+1361|U-0779|B.F.Tech.||undergraduate|semester||
+1362|U-0779|B.H.M. (Hotel Management)||undergraduate|semester||
+1363|U-0779|B.J.M.C.||undergraduate|semester||
+1364|U-0779|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1365|U-0779|B.Sc.||undergraduate|semester||
+1366|U-0779|B.Sc.|Area Studies|undergraduate|semester||
+1367|U-0779|B.Sc.|Economic Science|undergraduate|semester||
+1368|U-0779|B.Stat.||undergraduate|semester||
+1369|U-0779|B.T.T.M.||undergraduate|semester||
+1370|U-0779|B.Tech|Artificial Intelligence|undergraduate|semester|AICTE|
+1371|U-0779|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1372|U-0779|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1373|U-0779|B.Tech|Electronics and Communication Engineering|undergraduate|semester|AICTE|
+1374|U-0779|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1375|U-0779|Integrated M.C.A.||integrated|semester|AICTE|
+1376|U-0779|LL.B.||undergraduate|semester|Bar Council of India|
+1377|U-0779|LL.M.||postgraduate|semester|Bar Council of India|
+1378|U-0779|M.A.||postgraduate|semester||
+1379|U-0779|M.A.|Geography|postgraduate|semester||
+1380|U-0779|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1381|U-0779|M.A.|Political Science|postgraduate|semester||
+1382|U-0779|M.A.|Psychology|postgraduate|semester||
+1383|U-0779|M.B.A.|Human Resource Management|postgraduate|semester|AICTE|
+1384|U-0779|M.B.A.|Logistics and Supply Chain Management|postgraduate|semester|AICTE|
+1385|U-0779|M.C.A.||postgraduate|semester|AICTE|
+1386|U-0779|M.Com.||postgraduate|semester||
+1387|U-0779|M.F.A.||postgraduate|semester||
+1388|U-0779|M.J.M.C.||postgraduate|semester||
+1389|U-0779|M.Sc.|Biosciences and Bioinformatics|postgraduate|semester||
+1390|U-0779|M.Sc.|Chemistry|postgraduate|semester||
+1391|U-0779|M.Sc.|Economic Science|postgraduate|semester||
+1392|U-0779|M.Sc.|Mathematics|postgraduate|semester||
+1393|U-0779|M.Sc.|Physics|postgraduate|semester||
+1394|U-0779|M.Stat.||postgraduate|semester||
+1395|U-0779|M.T.T.M.||postgraduate|semester||
+1396|U-0787|B.A.||undergraduate|semester||
+1397|U-0787|B.A.|Bengali|undergraduate|semester||
+1398|U-0787|B.A. (Honours)|Bengali|undergraduate|semester||
+1399|U-0787|B.A. (Honours)|Economics|undergraduate|semester||
+1400|U-0787|B.A. (Honours)|Education|undergraduate|semester||
+1401|U-0787|B.A. (Honours)|English|undergraduate|semester||
+1402|U-0787|B.A. (Honours)|Geography|undergraduate|semester||
+1403|U-0787|B.A. (Honours)|History|undergraduate|semester||
+1404|U-0787|B.A. (Honours)|Philosophy|undergraduate|semester||
+1405|U-0787|B.A. (Honours)|Political Science|undergraduate|semester||
+1406|U-0787|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1407|U-0787|B.A. (Honours)|Sociology|undergraduate|semester||
+1408|U-0787|B.A. LL.B.||integrated|semester|Bar Council of India|
+1409|U-0787|B.A. LL.B. (Honours)||integrated|semester|Bar Council of India|
+1410|U-0787|B.Com.||undergraduate|semester||
+1411|U-0787|B.Com. (Honours)||undergraduate|semester||
+1412|U-0787|B.Lib.I.Sc.||undergraduate|semester||
+1413|U-0787|B.P.E.||undergraduate|semester||
+1414|U-0787|B.P.Ed.||undergraduate|semester|National Council for Teacher Education|
+1415|U-0787|B.Sc.||undergraduate|semester||
+1416|U-0787|B.Sc. (Honours)|Botany|undergraduate|semester||
+1417|U-0787|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1418|U-0787|B.Sc. (Honours)|Life Science|undergraduate|semester||
+1419|U-0787|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1420|U-0787|B.Sc. (Honours)|Physics|undergraduate|semester||
+1421|U-0787|B.Sc. (Honours)|Zoology|undergraduate|semester||
+1422|U-0787|LL.B.||undergraduate|semester|Bar Council of India|
+1423|U-0787|LL.M.||postgraduate|semester|Bar Council of India|
+1424|U-0787|M.A.|Bengali|postgraduate|semester||
+1425|U-0787|M.A.|Economics|postgraduate|semester||
+1426|U-0787|M.A.|Education|postgraduate|semester||
+1427|U-0787|M.A.|English|postgraduate|semester||
+1428|U-0787|M.A.|Hindi|postgraduate|semester||
+1429|U-0787|M.A.|History|postgraduate|semester||
+1430|U-0787|M.A.|Philosophy|postgraduate|semester||
+1431|U-0787|M.A.|Political Science|postgraduate|semester||
+1432|U-0787|M.A.|Sanskrit|postgraduate|semester||
+1433|U-0787|M.Com.||postgraduate|semester||
+1434|U-0787|M.Lib.I.Sc.||postgraduate|semester||
+1435|U-0787|M.Sc.|Botany|postgraduate|semester||
+1436|U-0787|M.Sc.|Chemistry|postgraduate|semester||
+1437|U-0787|M.Sc.|Mathematics|postgraduate|semester||
+1438|U-0787|M.Sc.|Physics|postgraduate|semester||
+1439|U-0787|M.Sc.|Zoology|postgraduate|semester||
+1440|U-0796|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1441|U-0796|B.Tech|Electronics and Communication Engineering|undergraduate|semester|AICTE|
+1442|U-0796|M.Tech|Computer Engineering|postgraduate|semester|AICTE|Online.
+1443|U-0823|B.B.A.||undergraduate|semester|AICTE|
+1444|U-0823|B.C.A.||undergraduate|semester|AICTE|
+1445|U-0823|B.H.M. (Hotel Management)||undergraduate|semester||
+1446|U-0823|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1447|U-0823|B.Tech|Electrical and Electronics Engineering|undergraduate|semester|AICTE|
+1448|U-0823|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1449|U-0823|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1450|U-0823|B.Tech|Information Technology|undergraduate|semester|AICTE|
+1451|U-0823|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1452|U-0823|LL.B.||undergraduate|semester|Bar Council of India|
+1453|U-0823|M.B.A.||postgraduate|semester|AICTE|
+1454|U-0823|M.C.A.||postgraduate|semester|AICTE|
+1455|U-0823|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1456|U-0823|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1457|U-0846|B.A. (Honours)|English|undergraduate|semester||
+1458|U-0846|B.B.A.||undergraduate|semester|AICTE|
+1459|U-0846|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1460|U-0846|B.C.A.||undergraduate|semester|AICTE|
+1461|U-0846|B.C.A. (Honours)||undergraduate|semester|AICTE|
+1462|U-0846|B.Com.||undergraduate|semester||
+1463|U-0846|B.H.A. (Hospital Administration)||undergraduate|semester||
+1464|U-0846|B.J.M.C.||undergraduate|semester||
+1465|U-0846|B.L.||undergraduate|semester|Bar Council of India|
+1466|U-0846|B.M.L.T.||undergraduate|semester||
+1467|U-0846|B.Optom.||undergraduate|semester||
+1468|U-0846|B.P.T.||undergraduate|semester||
+1469|U-0846|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1470|U-0846|B.Sc.|Computer Science|undergraduate|semester||
+1471|U-0846|B.Sc.|Information Technology|undergraduate|semester||
+1472|U-0846|B.Sc.|Medical Science|undergraduate|semester||
+1473|U-0846|B.Sc.|Multi Media|undergraduate|semester||
+1474|U-0846|B.Sc.|Operation Theatre Technology|undergraduate|semester||
+1475|U-0846|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+1476|U-0846|B.Sc. (Honours)|Psychology|undergraduate|semester||
+1477|U-0846|B.Sc. (Honours) Agriculture||undergraduate|semester||
+1478|U-0846|B.Sc. (Physician Assistant or Emergency and Trauma Care)||undergraduate|semester||
+1479|U-0846|B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+1480|U-0846|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1481|U-0846|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1482|U-0846|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1483|U-0846|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1484|U-0846|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1485|U-0846|LL.B.||undergraduate|semester|Bar Council of India|
+1486|U-0846|LL.M.||postgraduate|semester|Bar Council of India|
+1487|U-0846|M.A.|English|postgraduate|semester||
+1488|U-0846|M.B.A.||postgraduate|semester|AICTE|
+1489|U-0846|M.C.A.||postgraduate|semester|AICTE|
+1490|U-0846|M.Com.||postgraduate|semester||
+1491|U-0846|M.H.A.||postgraduate|semester||
+1492|U-0846|M.J.M.C.||postgraduate|semester||
+1493|U-0846|M.Optom.||postgraduate|semester||
+1494|U-0846|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1495|U-0846|M.Sc.|Biotechnology|postgraduate|semester||
+1496|U-0846|M.Sc.|Computer Science|postgraduate|semester||
+1497|U-0846|M.Sc.|Mathematics|postgraduate|semester||
+1498|U-0846|M.Sc.|Medical Laboratory Technology|postgraduate|semester||
+1499|U-0846|M.Sc.|Microbiology|postgraduate|semester||
+1500|U-0846|M.Sc.|Multi Media|postgraduate|semester||
+1501|U-0846|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1502|U-0846|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1503|U-0857|B.A.||undergraduate|semester||
+1504|U-0857|B.A. (Honours)|Bengali|undergraduate|semester||
+1505|U-0857|B.A. (Honours)|Education|undergraduate|semester||
+1506|U-0857|B.A. (Honours)|English|undergraduate|semester||
+1507|U-0857|B.A. (Honours)|History|undergraduate|semester||
+1508|U-0857|B.A. (Honours)|Political Science|undergraduate|semester||
+1509|U-0857|B.A. (Honours)|Sociology|undergraduate|semester||
+1510|U-0857|B.A. LL.B.||integrated|semester|Bar Council of India|
+1511|U-0857|B.B.A.||undergraduate|semester|AICTE|
+1512|U-0857|B.B.A. LL.B.||integrated|semester|Bar Council of India|
+1513|U-0857|B.C.A.||undergraduate|semester|AICTE|
+1514|U-0857|B.Com. (Honours)||undergraduate|semester||
+1515|U-0857|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1516|U-0857|B.Optom.||undergraduate|semester||
+1517|U-0857|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1518|U-0857|B.Sc.||undergraduate|semester||
+1519|U-0857|B.Sc.|Agriculture|undergraduate|semester||
+1520|U-0857|B.Sc.|Food Technology|undergraduate|semester||
+1521|U-0857|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+1522|U-0857|B.Sc. (Honours)|Biochemistry|undergraduate|semester||
+1523|U-0857|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1524|U-0857|B.Sc. (Honours)|Environmental Science|undergraduate|semester||
+1525|U-0857|B.Sc. (Honours)|Geography|undergraduate|semester||
+1526|U-0857|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1527|U-0857|B.Sc. (Honours)|Microbiology|undergraduate|semester||
+1528|U-0857|B.Sc. (Honours)|Physics|undergraduate|semester||
+1529|U-0857|B.Sc. (Honours)|Psychology|undergraduate|semester||
+1530|U-0857|B.Sc. LL.B.||integrated|semester|Bar Council of India|
+1531|U-0857|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1532|U-0857|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1533|U-0857|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1534|U-0857|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1535|U-0857|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1536|U-0857|LL.M.||postgraduate|semester|Bar Council of India|
+1537|U-0857|M.A.|Bengali|postgraduate|semester||
+1538|U-0857|M.A.|Education|postgraduate|semester||
+1539|U-0857|M.A.|English|postgraduate|semester||
+1540|U-0857|M.A.|History|postgraduate|semester||
+1541|U-0857|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1542|U-0857|M.A.|Political Science|postgraduate|semester||
+1543|U-0857|M.A.|Psychology|postgraduate|semester||
+1544|U-0857|M.A.|Sociology|postgraduate|semester||
+1545|U-0857|M.B.A.||postgraduate|semester|AICTE|
+1546|U-0857|M.C.A.||postgraduate|semester|AICTE|
+1547|U-0857|M.Com.||postgraduate|semester||
+1548|U-0857|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1549|U-0857|M.Sc.|Biochemistry|postgraduate|semester||
+1550|U-0857|M.Sc.|Biotechnology|postgraduate|semester||
+1551|U-0857|M.Sc.|Chemistry|postgraduate|semester||
+1552|U-0857|M.Sc.|Environmental Science|postgraduate|semester||
+1553|U-0857|M.Sc.|Mathematics|postgraduate|semester||
+1554|U-0857|M.Sc.|Microbiology|postgraduate|semester||
+1555|U-0857|M.Sc.|Physics|postgraduate|semester||
+1556|U-0857|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+1557|U-0857|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1558|U-0859|Acharya||postgraduate|semester||
+1559|U-0859|B.A. (Honours)|Bengali|undergraduate|semester||
+1560|U-0859|B.A. (Honours)|Cultural Studies|undergraduate|semester||
+1561|U-0859|B.A. (Honours)|English|undergraduate|semester||
+1562|U-0859|B.A. (Honours)|History|undergraduate|semester||
+1563|U-0859|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1564|U-0859|M.A.|Bengali|postgraduate|semester||
+1565|U-0859|M.A.|Cultural Studies|postgraduate|semester||
+1566|U-0859|M.A.|English|postgraduate|semester||
+1567|U-0859|M.A.|History|postgraduate|semester||
+1568|U-0859|M.A.|Philosophy|postgraduate|semester||
+1569|U-0859|M.A.|Sanskrit|postgraduate|semester||
+1570|U-0859|Shastri||undergraduate|semester||
+1571|U-0861|B.A. (Honours)|Home Science|undergraduate|semester||
+1572|U-0861|B.B.A.||undergraduate|semester|AICTE|
+1573|U-0861|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1574|U-0861|B.B.A. LL.B.||integrated|semester|Bar Council of India|
+1575|U-0861|B.C.A.||undergraduate|semester|AICTE|
+1576|U-0861|B.Ed.||undergraduate|semester|National Council for Teacher Education|
+1577|U-0861|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+1578|U-0861|B.H.T.M.||undergraduate|semester||
+1579|U-0861|B.M.L.T.||undergraduate|semester||
+1580|U-0861|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1581|U-0861|B.Sc.||undergraduate|semester||
+1582|U-0861|B.Sc.|Home Science|undergraduate|semester||
+1583|U-0861|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1584|U-0861|B.Sc. (Honours) Agriculture||undergraduate|semester||
+1585|U-0861|B.Tech|Artificial Intelligence and Machine Learning|undergraduate|semester|AICTE|
+1586|U-0861|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1587|U-0861|B.Tech|Data Science|undergraduate|semester|AICTE|
+1588|U-0861|LL.B.||undergraduate|semester|Bar Council of India|
+1589|U-0861|LL.M.||postgraduate|semester|Bar Council of India|
+1590|U-0861|M.B.A.||postgraduate|semester|AICTE|
+1591|U-0861|M.B.B.S.||undergraduate|year|National Medical Commission|
+1592|U-0861|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1593|U-0861|M.Sc.|Bioscience|postgraduate|semester||
+1594|U-0861|M.Sc.|Chemistry|postgraduate|semester||
+1595|U-0861|M.Sc.|Physics|postgraduate|semester||
+1596|U-0861|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1597|U-0865|B.A.||undergraduate|semester||
+1598|U-0865|B.A. (Honours)|English|undergraduate|semester||
+1599|U-0865|B.Arch.||undergraduate|semester|Council of Architecture|
+1600|U-0865|B.B.A.||undergraduate|semester|AICTE|
+1601|U-0865|B.C.A.||undergraduate|semester|AICTE|
+1602|U-0865|B.Com.||undergraduate|semester||
+1603|U-0865|B.L.||undergraduate|semester|Bar Council of India|
+1604|U-0865|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1605|U-0865|B.Sc.||undergraduate|semester||
+1606|U-0865|B.Sc.|Information Technology|undergraduate|semester||
+1607|U-0865|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1608|U-0865|B.Sc. (Honours)|Biotechnology|undergraduate|semester||
+1609|U-0865|B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+1610|U-0865|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1611|U-0865|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1612|U-0865|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1613|U-0865|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1614|U-0865|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1615|U-0865|LL.B.||undergraduate|semester|Bar Council of India|
+1616|U-0865|LL.M.||postgraduate|semester|Bar Council of India|
+1617|U-0865|M.A.||postgraduate|semester||
+1618|U-0865|M.Arch.||postgraduate|semester|Council of Architecture|
+1619|U-0865|M.B.A.||postgraduate|semester|AICTE|
+1620|U-0865|M.C.A.||postgraduate|semester|AICTE|
+1621|U-0865|M.Sc.|Bioscience|postgraduate|semester||
+1622|U-0865|M.Sc.|Biotechnology|postgraduate|semester||
+1623|U-0865|M.Sc.|Chemistry|postgraduate|semester||
+1624|U-0865|M.Sc.|Geology|postgraduate|semester||
+1625|U-0865|M.Sc.|Mathematics|postgraduate|semester||
+1626|U-0865|M.Sc.|Physics|postgraduate|semester||
+1627|U-0865|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+1628|U-0865|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1629|U-0865|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+1630|U-0865|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1631|U-0865|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+1632|U-0866|B.B.A.||undergraduate|semester|AICTE|
+1633|U-0866|B.C.A.||undergraduate|semester|AICTE|
+1634|U-0866|B.Com.||undergraduate|semester||
+1635|U-0866|B.F.Sc.||undergraduate|semester||
+1636|U-0866|B.H.M. (Hospital Management)|Medical Science|undergraduate|semester||
+1637|U-0866|B.M.L.T.||undergraduate|semester||
+1638|U-0866|B.Optom.||undergraduate|semester||
+1639|U-0866|B.P.T.||undergraduate|semester||
+1640|U-0866|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1641|U-0866|B.Sc.|Agriculture|undergraduate|semester||
+1642|U-0866|B.Sc.|Hospitality and Hotel Administration|undergraduate|semester||
+1643|U-0866|B.Sc.|Marine Science or Oceanography|undergraduate|semester||
+1644|U-0866|B.Sc.|Medical Science|undergraduate|semester||
+1645|U-0866|B.Sc.|Operation Theatre Technology|undergraduate|semester||
+1646|U-0866|B.Sc.|Physician Assistance|undergraduate|semester||
+1647|U-0866|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1648|U-0866|B.Sc. (Honours)|Psychology|undergraduate|semester||
+1649|U-0866|B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+1650|U-0866|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1651|U-0866|B.Tech|Marine Engineering|undergraduate|semester|AICTE|
+1652|U-0866|B.Voc.||undergraduate|semester||
+1653|U-0866|B.Voc.|Hotel Management|undergraduate|semester||
+1654|U-0866|B.Voc.|Logistics Management|undergraduate|semester||
+1655|U-0866|LL.B.||undergraduate|semester|Bar Council of India|
+1656|U-0866|M.B.A.||postgraduate|semester|AICTE|
+1657|U-0866|M.H.A.||postgraduate|semester||
+1658|U-0866|M.P.T.||postgraduate|semester||
+1659|U-0866|M.Pharm.||postgraduate|semester|Pharmacy Council of India|
+1660|U-0866|M.Sc.|Agriculture|postgraduate|semester||
+1661|U-0866|M.Sc.|Bioscience|postgraduate|semester||
+1662|U-0866|M.Sc.|Horticulture|postgraduate|semester||
+1663|U-0901|B.A.||undergraduate|semester||
+1664|U-0901|B.A. (Honours)|Bengali|undergraduate|semester||
+1665|U-0901|B.A. (Honours)|Economics|undergraduate|semester||
+1666|U-0901|B.A. (Honours)|Education|undergraduate|semester||
+1667|U-0901|B.A. (Honours)|English|undergraduate|semester||
+1668|U-0901|B.A. (Honours)|Geography|undergraduate|semester||
+1669|U-0901|B.A. (Honours)|History|undergraduate|semester||
+1670|U-0901|B.A. (Honours)|Philosophy|undergraduate|semester||
+1671|U-0901|B.A. (Honours)|Political Science|undergraduate|semester||
+1672|U-0901|B.A. (Honours)|Sanskrit|undergraduate|semester||
+1673|U-0901|B.A. (Honours)|Sociology|undergraduate|semester||
+1674|U-0901|B.B.A.||undergraduate|semester|AICTE|
+1675|U-0901|B.B.A. (Honours)||undergraduate|semester|AICTE|
+1676|U-0901|B.C.A.||undergraduate|semester|AICTE|
+1677|U-0901|B.C.A. (Honours)||undergraduate|semester|AICTE|
+1678|U-0901|B.Com.||undergraduate|semester||
+1679|U-0901|B.Sc.||undergraduate|semester||
+1680|U-0901|B.Sc.|Earth and Environmental Science|undergraduate|semester||
+1681|U-0901|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1682|U-0901|B.Sc. (Honours)|Botany|undergraduate|semester||
+1683|U-0901|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1684|U-0901|B.Sc. (Honours)|Computer Science|undergraduate|semester||
+1685|U-0901|B.Sc. (Honours)|Life Science|undergraduate|semester||
+1686|U-0901|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1687|U-0901|B.Sc. (Honours)|Physics|undergraduate|semester||
+1688|U-0901|B.Sc. (Honours)|Statistics|undergraduate|semester||
+1689|U-0901|B.Sc. (Honours)|Zoology|undergraduate|semester||
+1690|U-0901|LL.M.||postgraduate|semester|Bar Council of India|
+1691|U-0901|M.A.|Bengali|postgraduate|semester||
+1692|U-0901|M.A.|Economics|postgraduate|semester||
+1693|U-0901|M.A.|Education|postgraduate|semester||
+1694|U-0901|M.A.|English|postgraduate|semester||
+1695|U-0901|M.A.|Geography|postgraduate|semester||
+1696|U-0901|M.A.|History|postgraduate|semester||
+1697|U-0901|M.A.|Philosophy|postgraduate|semester||
+1698|U-0901|M.A.|Political Science|postgraduate|semester||
+1699|U-0901|M.A.|Sanskrit|postgraduate|semester||
+1700|U-0901|M.A.|Sociology|postgraduate|semester||
+1701|U-0901|M.B.A.||postgraduate|semester|AICTE|
+1702|U-0901|M.Com.||postgraduate|semester||
+1703|U-0901|M.Sc.|Bioscience|postgraduate|semester||
+1704|U-0901|M.Sc.|Botany|postgraduate|semester||
+1705|U-0901|M.Sc.|Chemistry|postgraduate|semester||
+1706|U-0901|M.Sc.|Computer Science|postgraduate|semester||
+1707|U-0901|M.Sc.|Information Technology|postgraduate|semester||
+1708|U-0901|M.Sc.|Mathematics|postgraduate|semester||
+1709|U-0901|M.Sc.|Physics|postgraduate|semester||
+1710|U-0901|M.Sc.|Sericulture|postgraduate|semester||
+1711|U-0901|M.Sc.|Statistics|postgraduate|semester||
+1712|U-0901|M.Sc.|Zoology|postgraduate|semester||
+1713|U-0911|B.A.|Psychology|undergraduate|semester||
+1714|U-0911|B.A. (Honours)|Economics|undergraduate|semester||
+1715|U-0911|B.A. (Honours)|English|undergraduate|semester||
+1716|U-0911|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+1717|U-0911|B.Com.||undergraduate|semester||
+1718|U-0911|B.M.S.||undergraduate|semester|AICTE|
+1719|U-0911|Executive M.B.A.||postgraduate|semester|AICTE|
+1720|U-0911|LL.B.||undergraduate|semester|Bar Council of India|
+1721|U-0911|M.A.|Economics|postgraduate|semester||
+1722|U-0911|M.A.|English|postgraduate|semester||
+1723|U-0911|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1724|U-0911|M.A.|Psychology|postgraduate|semester||
+1725|U-0911|M.B.A.||postgraduate|semester|AICTE|
+1726|U-0911|M.Com.||postgraduate|semester||
+1727|U-0911|M.S.W.||postgraduate|semester||
+1728|U-0911|M.Sc.|Statistics|postgraduate|semester||
+1729|U-0939|B.A.||undergraduate|semester||
+1730|U-0939|B.A. (Honours)|English|undergraduate|semester||
+1731|U-0939|B.A. (Honours)|Journalism and Mass Communication|undergraduate|semester||
+1732|U-0939|B.A. (Honours)|Oriental Learning|undergraduate|semester||
+1733|U-0939|B.A. (Honours)|Political Science|undergraduate|semester||
+1734|U-0939|B.A. (Honours)|Sociology|undergraduate|semester||
+1735|U-0939|B.Arch.||undergraduate|semester|Council of Architecture|
+1736|U-0939|B.B.A.||undergraduate|semester|AICTE|
+1737|U-0939|B.C.A.||undergraduate|semester|AICTE|
+1738|U-0939|B.Com.||undergraduate|semester||
+1739|U-0939|B.Des.||undergraduate|semester||
+1740|U-0939|B.F.A.||undergraduate|semester||
+1741|U-0939|B.L.||undergraduate|semester|Bar Council of India|
+1742|U-0939|B.Pharm.||undergraduate|semester|Pharmacy Council of India|
+1743|U-0939|B.Sc.||undergraduate|semester||
+1744|U-0939|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+1745|U-0939|B.Sc.|Medical Science|undergraduate|semester||
+1746|U-0939|B.Sc.|Operation Theatre Technology|undergraduate|semester||
+1747|U-0939|B.Sc. (Honours)|Bioscience|undergraduate|semester||
+1748|U-0939|B.Sc. (Honours)|Chemistry|undergraduate|semester||
+1749|U-0939|B.Sc. (Honours)|Mathematics|undergraduate|semester||
+1750|U-0939|B.Sc. (Honours)|Physics|undergraduate|semester||
+1751|U-0939|B.Sc. (Honours)|Statistics|undergraduate|semester||
+1752|U-0939|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1753|U-0939|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1754|U-0939|LL.B.||undergraduate|semester|Bar Council of India|
+1755|U-0939|LL.M.||postgraduate|semester|Bar Council of India|
+1756|U-0939|M.A.|English|postgraduate|semester||
+1757|U-0939|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1758|U-0939|M.A.|Sociology|postgraduate|semester||
+1759|U-0939|M.B.A.||postgraduate|semester|AICTE|
+1760|U-0939|M.C.A.||postgraduate|semester|AICTE|
+1761|U-0939|M.Com.||postgraduate|semester||
+1762|U-0939|M.F.A.||postgraduate|semester||
+1763|U-0939|M.Sc.|Agriculture|postgraduate|semester||
+1764|U-0939|M.Sc.|Biotechnology|postgraduate|semester||
+1765|U-0939|M.Sc.|Chemistry|postgraduate|semester||
+1766|U-0939|M.Sc.|Mathematics|postgraduate|semester||
+1767|U-0939|M.Sc.|Microbiology|postgraduate|semester||
+1768|U-0939|M.Sc.|Nutrition|postgraduate|semester||
+1769|U-0939|M.Sc.|Physics|postgraduate|semester||
+1770|U-0939|M.Sc.|Statistics|postgraduate|semester||
+1771|U-0939|M.Sc. Nursing||postgraduate|semester|Indian Nursing Council|
+1772|U-0939|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1773|U-0939|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1774|U-0939|Post Basic B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+1775|U-1049|B.Sc.||undergraduate|semester||
+1776|U-1049|Integrated Ph.D.|Bioscience|integrated|semester||
+1777|U-1049|Integrated Ph.D.|Chemistry|integrated|semester||
+1778|U-1049|Integrated Ph.D.|Physics|integrated|semester||
+1779|U-1049|M.S.|Chemistry|postgraduate|semester||
+1780|U-1049|M.S.|Mathematics|postgraduate|semester||
+1781|U-1049|M.S.|Physics|postgraduate|semester||
+1782|U-1049|M.Sc.|Chemistry|postgraduate|semester||
+1783|U-1049|M.Sc.|Physics|postgraduate|semester||
+1784|U-1052|B.Sc. Nursing||undergraduate|semester|Indian Nursing Council|
+1785|U-1052|M.B.B.S.||undergraduate|year|National Medical Commission|
+1786|U-1086|B.A.||undergraduate|semester||
+1787|U-1086|B.B.A.||undergraduate|semester|AICTE|
+1788|U-1086|B.C.A.||undergraduate|semester|AICTE|
+1789|U-1086|B.P.T.||undergraduate|semester||
+1790|U-1086|B.Sc.||undergraduate|semester||
+1791|U-1086|B.Sc.|Agriculture|undergraduate|semester||
+1792|U-1086|B.Sc.|Information Technology|undergraduate|semester||
+1793|U-1086|B.Sc.|Medical Laboratory Technology|undergraduate|semester||
+1794|U-1086|B.Sc.|Nutrition|undergraduate|semester||
+1795|U-1086|B.Sc.|Ophthalmic Technology and Optometry|undergraduate|semester||
+1796|U-1086|B.Sc.|Radiology and Imaging Techniques|undergraduate|semester||
+1797|U-1086|B.Sc. (Honours)|Computer Science and Game Development|undergraduate|semester||
+1798|U-1086|B.Tech|Civil Engineering|undergraduate|semester|AICTE|
+1799|U-1086|B.Tech|Computer Engineering|undergraduate|semester|AICTE|
+1800|U-1086|B.Tech|Electrical Engineering|undergraduate|semester|AICTE|
+1801|U-1086|B.Tech|Electronics Engineering|undergraduate|semester|AICTE|
+1802|U-1086|B.Tech|Mechanical Engineering|undergraduate|semester|AICTE|
+1803|U-1086|M.A.|Education|postgraduate|semester||
+1804|U-1086|M.A.|English|postgraduate|semester||
+1805|U-1086|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1806|U-1086|M.B.A.||postgraduate|semester|AICTE|
+1807|U-1086|M.C.A.||postgraduate|semester|AICTE|
+1808|U-1086|M.H.A.||postgraduate|semester||
+1809|U-1086|M.Optom.||postgraduate|semester||
+1810|U-1086|M.P.T.||postgraduate|semester||
+1811|U-1086|M.Sc.|Agriculture|postgraduate|semester||
+1812|U-1086|M.Sc.|Bioscience|postgraduate|semester||
+1813|U-1086|M.Sc.|Computer Science|postgraduate|semester||
+1814|U-1086|M.Sc.|Nutrition|postgraduate|semester||
+1815|U-1086|M.Sc.|Psychiatry|postgraduate|semester||
+1816|U-1086|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+1817|U-1086|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1818|U-1086|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+1819|U-1086|M.Tech|Electronics Engineering|postgraduate|semester|AICTE|
+1820|U-1086|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|
+1821|U-1095|M.A.|Bengali|postgraduate|semester||
+1822|U-1095|M.A.|English|postgraduate|semester||
+1823|U-1095|M.Sc.|Chemistry|postgraduate|semester||
+1824|U-1095|M.Sc.|Computer Science|postgraduate|semester||
+1825|U-1095|M.Sc.|Environmental Science|postgraduate|semester||
+1826|U-1095|M.Sc.|Nutrition|postgraduate|semester||
+1827|U-1144|M.A.||postgraduate|semester||
+1828|U-1144|M.A.|Bengali|postgraduate|semester||
+1829|U-1144|M.A.|Cultural Studies|postgraduate|semester||
+1830|U-1144|M.A.|English|postgraduate|semester||
+1831|U-1144|M.A.|History|postgraduate|semester||
+1832|U-1144|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1833|U-1144|M.Lib.I.Sc.||postgraduate|semester||
+1834|U-1144|M.Sc.|Geology|postgraduate|semester||
+1835|U-1144|M.Sc.|Mathematics|postgraduate|semester||
+1836|U-1144|M.Sc.|Nutrition|postgraduate|semester||
+1837|U-1150|M.A.|Bengali|postgraduate|semester||
+1838|U-1150|M.A.|English|postgraduate|semester||
+1839|U-1150|M.A.|History|postgraduate|semester||
+1840|U-1150|M.Sc.|Mathematics|postgraduate|semester||
+1841|U-1165|B.A.||undergraduate|semester||
+1842|U-1165|LL.M.||postgraduate|semester|Bar Council of India|
+1843|U-1165|M.A.||postgraduate|semester||
+1844|U-1165|M.A.|Bengali|postgraduate|semester||
+1845|U-1165|M.A.|Economics|postgraduate|semester||
+1846|U-1165|M.A.|Education|postgraduate|semester||
+1847|U-1165|M.A.|English|postgraduate|semester||
+1848|U-1165|M.A.|Geography|postgraduate|semester||
+1849|U-1165|M.A.|History|postgraduate|semester||
+1850|U-1165|M.A.|Philosophy|postgraduate|semester||
+1851|U-1165|M.A.|Political Science|postgraduate|semester||
+1852|U-1165|M.A.|Sanskrit|postgraduate|semester||
+1853|U-1165|M.Sc.|Botany|postgraduate|semester||
+1854|U-1165|M.Sc.|Chemistry|postgraduate|semester||
+1855|U-1165|M.Sc.|Mathematics|postgraduate|semester||
+1856|U-1165|M.Sc.|Physics|postgraduate|semester||
+1857|U-1165|M.Sc.|Physiology|postgraduate|semester||
+1858|U-1165|M.Sc.|Sericulture|postgraduate|semester||
+1859|U-1165|M.Sc.|Zoology|postgraduate|semester||
+1860|U-1166|LL.M.||postgraduate|semester|Bar Council of India|
+1861|U-1166|M.A.|Education|postgraduate|semester||
+1862|U-1166|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1863|U-1166|M.A.|Sanskrit|postgraduate|semester||
+1864|U-1166|M.S.W.||postgraduate|semester||
+1865|U-1166|M.Sc.|Geography|postgraduate|semester||
+1866|U-1166|M.Sc.|Mathematics|postgraduate|semester||
+1867|U-1168|M.A.|Hindi|postgraduate|semester||
+1868|U-1168|M.A.|History|postgraduate|semester||
+1869|U-1168|M.A.|Political Science|postgraduate|semester||
+1870|U-1171|M.A.||postgraduate|semester||
+1871|U-1171|M.Sc.|Mathematics|postgraduate|semester||
+1872|U-1172|M.A.||postgraduate|semester||
+1873|U-1172|M.A.|Bengali|postgraduate|semester||
+1874|U-1172|M.A.|Education|postgraduate|semester||
+1875|U-1172|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1876|U-1221|M.A.|Bengali|postgraduate|semester||
+1877|U-1221|M.A.|English|postgraduate|semester||
+1878|U-1221|M.A.|History|postgraduate|semester||
+1879|U-1221|M.A.|Political Science|postgraduate|semester||
+1880|U-1221|M.A.|Psychology|postgraduate|semester||
+1881|U-1221|M.A.|Sanskrit|postgraduate|semester||
+1882|U-1221|M.Com.||postgraduate|semester||
+1883|U-1221|M.Sc.|Botany|postgraduate|semester||
+1884|U-1221|M.Sc.|Chemistry|postgraduate|semester||
+1885|U-1221|M.Sc.|Mathematics|postgraduate|semester||
+1886|U-1221|M.Sc.|Physics|postgraduate|semester||
+1887|U-1221|M.Sc.|Zoology|postgraduate|semester||
+1888|U-1227|M.A.|English|postgraduate|semester||
+1889|U-1227|M.A.|History|postgraduate|semester||
+1890|U-1227|M.A.|Journalism and Mass Communication|postgraduate|semester||
+1891|U-1227|M.A.|Political Science|postgraduate|semester||
+1892|U-1227|M.Sc.|Mathematics|postgraduate|semester||
+1893|U-1250|M.A.||postgraduate|semester||
+1894|U-1250|M.A.|History|postgraduate|semester||
+1895|U-1250|M.A.|Political Science|postgraduate|semester||
+1896|U-1250|M.B.A.||postgraduate|semester|AICTE|
+1897|U-1250|M.Com.||postgraduate|semester||
+1898|U-1250|M.Dance||postgraduate|semester||
+1899|U-1250|M.Ed.||postgraduate|semester|National Council for Teacher Education|
+1900|U-1250|M.F.A.|Visual Arts|postgraduate|semester||
+1901|U-1250|M.Mus.||postgraduate|semester||
+1902|U-1250|M.P.E.S.||postgraduate|semester||
+1903|U-1250|M.S.|Chemistry|postgraduate|semester||
+1904|U-1250|M.S.|Life Science|postgraduate|semester||
+1905|U-1250|M.S.|Mathematics|postgraduate|semester||
+1906|U-1250|M.S.|Physics|postgraduate|semester||
+1907|U-1250|M.Sc.|Geography|postgraduate|semester||
+1908|U-1330|M.Tech|Civil Engineering|postgraduate|semester|AICTE|
+1909|U-1330|M.Tech|Computer Engineering|postgraduate|semester|AICTE|
+1910|U-1330|M.Tech|Electrical Engineering|postgraduate|semester|AICTE|
+1911|U-1330|M.Tech|Mechanical Engineering|postgraduate|semester|AICTE|

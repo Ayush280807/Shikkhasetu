@@ -47,12 +47,12 @@ const quietLink = 'text-link'
 const loginPage = {
   title: 'Log in',
   description:
-    'Log in to ShikkhaSetu to ask the AI tutor, practise for your B.Tech papers and see your progress.',
+    'Log in to ShikkhaSetu to ask the AI tutor, practise for your exams and see your progress.',
 }
 const registerPage = {
   title: 'Create your account',
   description:
-    'Create a free ShikkhaSetu account: ask an AI tutor in Bengali, Hindi or English, practise your B.Tech subjects and see your progress. For people aged 18 or over.',
+    'Create a free ShikkhaSetu account: ask an AI tutor in Bengali, Hindi or English, practise your college subjects and see your progress. For people aged 18 or over.',
 }
 
 function AuthPage({

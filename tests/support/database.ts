@@ -2,7 +2,16 @@ import { PGlite } from '@electric-sql/pglite'
 import { pg_trgm } from '@electric-sql/pglite/contrib/pg_trgm'
 import { vector } from '@electric-sql/pglite-pgvector'
 import { createHash } from 'node:crypto'
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  renameSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs'
 import { join } from 'node:path'
 
 /**
@@ -43,18 +52,17 @@ const supabaseStandIn = `
 export type Row = Record<string, unknown>
 export type Database = Awaited<ReturnType<typeof createDatabase>>
 
-/** Applies the migrations once, then reuses a snapshot until a migration changes. */
-async function openDatabase() {
-  const extensions = { vector, pg_trgm }
+const extensions = { vector, pg_trgm }
+
+/** Applies the migrations and keeps a snapshot, until a migration changes. Returns its place. */
+export async function prepareSnapshot() {
   const folder = join(process.cwd(), 'supabase/migrations')
   const files = readdirSync(folder).sort()
   const sql = files.map((file) => readFileSync(join(folder, file), 'utf8'))
   const hash = createHash('sha256').update(supabaseStandIn).update(sql.join('')).digest('hex')
   const cache = join(process.cwd(), 'node_modules/.cache/test-database')
   const snapshot = join(cache, `${hash.slice(0, 16)}.tar`)
-  if (existsSync(snapshot)) {
-    return PGlite.create({ extensions, loadDataDir: new Blob([readFileSync(snapshot)]) })
-  }
+  if (existsSync(snapshot)) return snapshot
   const db = await PGlite.create({ extensions })
   await db.exec(supabaseStandIn)
   for (const [index, file] of files.entries()) {
@@ -65,12 +73,21 @@ async function openDatabase() {
     }
   }
   mkdirSync(cache, { recursive: true })
-  writeFileSync(snapshot, Buffer.from(await (await db.dumpDataDir('none')).arrayBuffer()))
-  return db
+  // Renamed at the end, so that nobody ever reads half a file.
+  const draft = `${snapshot}.${process.pid}`
+  writeFileSync(draft, Buffer.from(await (await db.dumpDataDir('none')).arrayBuffer()))
+  renameSync(draft, snapshot)
+  await db.close()
+  // The last few are kept for switching between branches.
+  const age = (file: string) => statSync(join(cache, file)).mtimeMs
+  const old = readdirSync(cache).sort((a, b) => age(b) - age(a))
+  for (const file of old.slice(4)) rmSync(join(cache, file), { force: true })
+  return snapshot
 }
 
 export async function createDatabase() {
-  const db = await openDatabase()
+  const snapshot = readFileSync(await prepareSnapshot())
+  const db = await PGlite.create({ extensions, loadDataDir: new Blob([snapshot]) })
 
   /**
    * Runs SQL exactly as the public API would for this user: same role, same RLS. The level

@@ -10,7 +10,8 @@
     { "source": "/teach/:path*", "destination": "/shell.html" },
     { "source": "/admin/:path*", "destination": "/shell.html" },
     { "source": "/onboarding", "destination": "/shell.html" },
-    { "source": "/important-questions/:path*", "destination": "/shell.html" }
+    { "source": "/important-questions/:path*", "destination": "/shell.html" },
+    { "source": "/universities/:path*", "destination": "/shell.html" }
   ],
   "headers": [
     {

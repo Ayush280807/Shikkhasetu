@@ -299,6 +299,7 @@ const exported: [table: string, owner: string | null, order: string][] = [
   ['profiles', 'id', 'id'],
   ['student_enrolments', 'user_id', 'user_id'],
   ['student_subjects', 'user_id', 'subject_id'],
+  ['subjects', 'owner_id', 'id'],
   ['learning_preferences', 'user_id', 'user_id'],
   ['learning_sessions', 'user_id', 'id'],
   ['messages', 'user_id', 'id'],

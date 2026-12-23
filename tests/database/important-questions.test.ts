@@ -127,7 +127,9 @@ describe('the curriculum', () => {
       { code: 'PCC-CS404', units: 5, questions: true },
     ])
     expect(
-      await d.setup(`select 1 from programmes group by university_id, code having count(*) > 1`),
+      await d.setup(
+        `select 1 from programmes where code <> '' group by university_id, code having count(*) > 1`,
+      ),
     ).toEqual([])
   })
 

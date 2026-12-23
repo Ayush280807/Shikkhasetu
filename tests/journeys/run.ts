@@ -97,7 +97,9 @@ async function person(name: string) {
   // The list of leaked passwords is an outside service. Here it answers "not found".
   await context.route('https://api.pwnedpasswords.com/**', (route) => route.fulfill({ body: '' }))
   const page: Page = await context.newPage()
-  page.setDefaultTimeout(9000)
+  page.setDefaultTimeout(12_000)
+  // The first page of a new browser can take long on a busy computer.
+  page.setDefaultNavigationTimeout(30_000)
   page.on('pageerror', (error) => failures.push(`${name}: page error: ${error.message}`))
   page.on('console', (message) => {
     // Refused requests are part of some tests. Everything else should be silent.
@@ -129,6 +131,14 @@ async function person(name: string) {
       const option = page.getByLabel(label, exact).locator('option', { hasText: text }).first()
       await option.waitFor({ state: 'attached' })
       await page.getByLabel(label, exact).selectOption(await option.getAttribute('value'))
+    },
+    /** Types into a searchable field and chooses the entry that begins with this text. */
+    async find(label: string, typed: string, name: string) {
+      const field = page.getByRole('combobox', { name: label, ...exact })
+      await field.fill(typed)
+      const entry = page.getByRole('option').filter({ hasText: name }).first()
+      await entry.click()
+      check((await field.inputValue()).startsWith(name), `${label} does not show “${name}”`)
     },
     see: (text: string | RegExp) => page.getByText(text).first().waitFor(),
     heading: (text: string | RegExp) => page.getByRole('heading', { name: text }).first().waitFor(),
@@ -214,6 +224,7 @@ const student = await person('Rina Das')
 const teacher = await person('Arun Sen')
 const admin = await person('Admin')
 const reviewer = await person('Mita')
+const guest = await person('Sumana')
 
 const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = [
   [
@@ -372,13 +383,33 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
+    'visitor looks up a university',
+    visitor,
+    async (p) => {
+      await p.go('/')
+      await p.link('Universities')
+      await p.heading('Universities of West Bengal')
+      await p.see('62 universities')
+      await p.audit('universities')
+      await p.fill('Find a university', 'burdwan')
+      await p.page.getByRole('link', { name: /^The University of Burdwan/ }).click()
+      await p.heading('The University of Burdwan')
+      await p.see('Checked against the official source.')
+      await p.page.getByLabel(/^Find one of \d+ colleges$/).fill('bankura')
+      await p.audit('university')
+      const answer = await fetch(`${base}/universities/university-of-burdwan`)
+      check((await answer.text()).includes('The University of Burdwan'), 'the page has no title')
+    },
+  ],
+  [
     'student registers and sets up a profile',
     student,
     async (p) => {
       await register(p, 'rina@example.test')
       await p.audit('onboarding')
-      await p.fill('College', 'Test Engineering College')
-      await p.choose('Programme and branch', 'CSE (AI & ML)')
+      await p.find('University', 'makaut', 'Maulana Abul Kalam Azad University')
+      await p.find('College', 'asansol engineering', 'Asansol Engineering College')
+      await p.find('Course', 'machine learning', 'B.Tech in Computer Science')
       await p.pick('Admission year', '2025')
       await p.pick('Current semester', '3')
       // The compulsory papers of the semester are ticked already.
@@ -394,6 +425,60 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.heading('Welcome, Rina')
       await p.see('No conversations yet')
       await p.audit('dashboard-new')
+    },
+  ],
+  [
+    'student of another university registers, and the tutor helps without a syllabus',
+    guest,
+    async (p) => {
+      await register(p, 'sumana@example.test')
+      await p.find('University', 'calcutta', 'University of Calcutta')
+      await p.find('College', 'asutosh', 'Asutosh College')
+      // The courses that the national directory lists for this college come first.
+      await p.page.getByRole('combobox', { name: 'Course', exact: true }).click()
+      await p.see('Listed for your college')
+      await p.find('Course', 'bengali honours', 'B.A. (Honours) in Bengali')
+      await p.see('The official syllabus of this course is not in ShikkhaSetu yet.')
+      await p.audit('onboarding-no-syllabus')
+      await p.tick(/I am 18 or over/)
+      await p.click('Start learning')
+      await p.heading('Welcome, Sumana')
+      await p.audit('dashboard-no-syllabus')
+      await p.go('/app/subjects')
+      await p.see(
+        /no official syllabus for B\.A\. \(Honours\) in Bengali at University of Calcutta/,
+      )
+      await p.see('No subjects yet')
+      await p.fill('Name of the subject', 'Modern Bengali poetry')
+      await p.click('Add')
+      await p.page.getByRole('link', { name: /^Modern Bengali poetry/ }).waitFor()
+      await p.audit('subjects-no-syllabus')
+      await p.page.getByRole('link', { name: /^Modern Bengali poetry/ }).click()
+      await p.see('You added this subject yourself')
+      await p.audit('subject-own')
+      await p.link('Practise')
+      await p.fill('Topic (optional)', 'Jibanananda Das')
+      await p.click('Write questions with AI')
+      await p.heading('Practice: Jibanananda Das')
+      await p.go('/app/tutor')
+      await p.fill('Your question', 'What is a sonnet?')
+      await p.click('Send')
+      await p.see('test answer')
+      await p.see('From general knowledge, without an official source.')
+      const { system } = ai.requests.at(-1)!
+      check(system.includes('at University of Calcutta'), 'the tutor does not know the university')
+      check(system.includes('does not have the syllabus'), 'the tutor is not told what is missing')
+
+      // The year of admission decides the syllabus, and the student is told why.
+      await p.go('/app/profile')
+      await p.find('University', 'makaut', 'Maulana Abul Kalam Azad University')
+      await p.find('College', 'not in the list', 'My college is not in the list')
+      await p.fill('Name of your college', 'A new college')
+      await p.find('Course', 'civil engineering', 'B.Tech in Civil Engineering')
+      await p.pick('Admission year', '2025')
+      await p.click('Save changes')
+      await p.see('You were admitted in 2025, and this syllabus is for students admitted')
+      await p.audit('profile')
     },
   ],
   [
@@ -439,10 +524,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       const bar = p.page.getByRole('navigation', { name: 'Quick access' })
       await bar.getByRole('link', { name: 'Practice' }).click()
       await at('/app/practice')
-      check(
-        (await bar.getByRole('link', { name: 'Practice' }).getAttribute('aria-current')) === 'page',
-        'the bar does not show which page is open',
-      )
+      // The bar shows which page is open.
+      await bar.locator('a[aria-current=page]', { hasText: 'Practice' }).waitFor()
       await p.click('Open menu')
       await p.link('History')
       await at('/app/history')
@@ -452,17 +535,21 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
-    'student sees a clear message when the AI is down, and can try again',
+    'the question bank helps while the AI is down, and the AI answers after all',
     student,
     async (p) => {
       ai.settings.fail = true
       await p.go('/app/tutor')
-      await p.fill('Your question', 'What is a heap?')
+      await p.fill('Your question', 'How does a binary search tree insert a key?')
       await p.click('Send')
-      await p.page.getByRole('alert').first().waitFor()
+      await p.see(/This is what our question bank has on your question/)
+      await p.see(/The full answer follows here by itself/)
       ai.settings.fail = false
-      await p.click('Send')
-      await p.see('test answer')
+      check(!(await p.page.getByRole('alert').count()), 'an error shows although the bank helped')
+      await p.audit('tutor-library')
+      // The page asks again by itself, and the full answer takes the place of the first one.
+      await p.page.getByText('test answer').waitFor({ timeout: 40_000 })
+      check(!(await p.page.getByText('From the question bank').count()), 'the first reply stayed')
     },
   ],
   [
@@ -635,6 +722,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.link('Academic structure')
       await p.page.getByRole('link', { name: /Maulana/ }).click()
       await p.heading('Colleges')
+      await p.page
+        .getByLabel(/^Find one of \d+$/)
+        .first()
+        .fill('artificial machine b.tech')
       await p.page.getByRole('link', { name: /\(Artificial Intelligence and Machine/ }).click()
       await p.see('Not verified')
       await p.page.reload()
@@ -646,6 +737,43 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('admin-academic')
       await p.confirm('Mark as verified', 'Yes, mark as verified')
       await p.page.getByText('Verified', { exact: true }).waitFor()
+    },
+  ],
+  [
+    'admin imports a syllabus from a file and undoes it',
+    admin,
+    async (p) => {
+      await p.go('/admin/academic')
+      await p.link('Import a file')
+      await p.heading('Imports')
+      await p.pick('What the file contains', 'syllabi')
+      const file = (label: string) =>
+        p.page.getByLabel('CSV or JSON file').setInputFiles({
+          name: 'syllabi.csv',
+          mimeType: 'text/csv',
+          buffer: Buffer.from(
+            `university,degree,branch,label,from_year\nCU,B.A. (Honours),Bengali,${label},2023\nNo such one,B.A.,,Wrong,2023\n`,
+          ),
+        })
+      await file('Curriculum of 2023')
+      await p.fill('Name of the source', 'Test regulations, 2023')
+      await p.fill('Official address of the source', 'https://www.caluniv.ac.in/test.pdf')
+      await p.audit('admin-imports')
+      await p.click('Check the file')
+      await p.see('Nothing has been changed yet.')
+      await p.page.getByText('Will be added', { exact: true }).waitFor()
+      await p.see('Problem, left out')
+      await p.audit('admin-import')
+      const versions = () =>
+        d.setup(`select 1 from syllabus_versions where label = 'Curriculum of 2023'`)
+      check(!(await versions()).length, 'the import changed something before it was carried out')
+      await p.confirm('Carry out this import', 'Yes, carry it out')
+      await p.see(/^Carried out on/)
+      check((await versions()).length === 1, 'the imported syllabus is missing')
+      await p.confirm('Undo this import', 'Undo it')
+      await p.see(/^This import was undone on/)
+      check(!(await versions()).length, 'the undone syllabus is still there')
+      await p.go('/admin')
     },
   ],
   [
@@ -1140,8 +1268,9 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
 ]
 
 let done = 0
-try {
-  for (const [name, who, run] of steps) {
+/** Takes the journeys one after another. Says whether the ones after them can still work. */
+async function walk(list: typeof steps) {
+  for (const [name, who, run] of list) {
     const start = Date.now()
     try {
       await run(who)
@@ -1157,9 +1286,21 @@ try {
       )
       console.log(`FAIL ${name}`)
       if (shots) await who.page.screenshot({ path: join(shots, `failed-${done}.png`) })
-      if (who !== visitor) break // Later steps build on this one.
+      if (who !== visitor) return false // Later steps build on this one.
     }
   }
+  return true
+}
+// Visitors change nothing, so their journeys run beside the first ones of the students. The
+// administrator changes what everybody sees, and waits until both have finished.
+const others = steps.filter(([, who]) => who !== visitor)
+const firstAdmin = others.findIndex(([, who]) => who === admin)
+try {
+  const [, going] = await Promise.all([
+    walk(steps.filter(([, who]) => who === visitor)),
+    walk(others.slice(0, firstAdmin)),
+  ])
+  if (going) await walk(others.slice(firstAdmin))
 } finally {
   await browser.close()
   server.closeAllConnections()

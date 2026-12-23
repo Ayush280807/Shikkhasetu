@@ -32,12 +32,14 @@ const authPages = () => import('@/features/auth/AuthPages')
 const publicPages = () => import('@/features/public/PublicPages')
 const legalPages = () => import('@/features/public/LegalPages')
 const examPages = () => import('@/features/exam/ExamPages')
+const universityPages = () => import('@/features/universities/UniversityPages')
 const subjectPages = () => import('@/features/student/SubjectPages')
 const classPages = () => import('@/features/student/ClassPages')
 const teacherPages = () => import('@/features/teacher/ClassesPages')
 const quizPages = () => import('@/features/teacher/QuizPages')
 const people = () => import('@/features/admin/PeoplePages')
 const documents = () => import('@/features/admin/DocumentPages')
+const imports = () => import('@/features/admin/ImportPages')
 const examSets = () => import('@/features/admin/QuestionSetPages')
 
 export const routes: RouteObject[] = [
@@ -57,6 +59,8 @@ export const routes: RouteObject[] = [
           openPage('/important-questions', examPages, 'StreamsPage'),
           openPage('/important-questions/:stream', examPages, 'StreamPage'),
           openPage('/important-questions/:stream/:year/:code', examPages, 'PaperPage'),
+          openPage('/universities', universityPages, 'UniversitiesPage'),
+          openPage('/universities/:slug', universityPages, 'UniversityPage'),
           page('/login', authPages, 'LoginPage'),
           page('/register', authPages, 'RegisterPage'),
           page('/forgot-password', authPages, 'ForgotPasswordPage'),
@@ -156,6 +160,8 @@ export const routes: RouteObject[] = [
                     () => import('@/features/admin/AcademicPage'),
                     'AcademicPage',
                   ),
+                  page('/admin/imports', imports, 'ImportsPage'),
+                  page('/admin/imports/:id', imports, 'ImportPage'),
                   page('/admin/documents', documents, 'DocumentsPage'),
                   page('/admin/documents/:id', documents, 'DocumentPage'),
                   page(

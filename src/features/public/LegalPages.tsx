@@ -54,10 +54,11 @@ const privacy = [
         <ul>
           <li>Supabase stores the database and files. Vercel serves the website.</li>
           <li>
-            Groq, our current AI provider, receives your question, recent messages, the relevant
-            syllabus text and, if you switched memory on, your weak topics and short learning notes.
-            We do not send your name or email. Do not type personal information into a question. The
-            provider may keep requests for a limited time under its own policy.
+            Groq, our current AI provider, receives your question, recent messages, your university,
+            course, semester and admission year, the relevant syllabus text and, if you switched
+            memory on, your weak topics and short learning notes. We do not send your name or email.
+            Do not type personal information into a question. The provider may keep requests for a
+            limited time under its own policy.
           </li>
           <li>
             Have I Been Pwned helps us refuse leaked passwords. When you choose a password, your
@@ -68,7 +69,7 @@ const privacy = [
             not see your conversations or own practice.
           </li>
           <li>
-            Administrators see your name, email and roles, your stream, semester and college, when
+            Administrators see your name, email and roles, your course, semester and college, when
             you joined and last logged in, how much you use each part, the classes you teach, and
             any text that is reported to them. Reviewers see only the reported text. The website
             gives them no way to open your conversations, pictures or quiz answers. Whoever manages
