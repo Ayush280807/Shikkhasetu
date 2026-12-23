@@ -29,6 +29,8 @@ export function serve(handler: Handler) {
       .map((o) => o.trim())
       .filter(Boolean),
     background: (work) => EdgeRuntime.waitUntil(work),
+    // To the person asking, this is only a slow start. Longer waits are explained instead.
+    patience: 20,
     provider(name) {
       const openaiKey = env('OPENAI_API_KEY')
       const otherKey = env('AI_COMPATIBLE_API_KEY')

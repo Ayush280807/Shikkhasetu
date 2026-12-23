@@ -6,6 +6,7 @@ import { Choice, Select, TextField } from '@/components/ui/fields'
 import { Card, Page, Section } from '@/components/ui/Page'
 import { Switch } from '@/components/ui/Switch'
 import { backend, load, loadChange, useAction } from '@/lib/data'
+import { formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 import {
   AiSwitch,
@@ -13,14 +14,20 @@ import {
   type Model,
   saveLimits,
   type Slot,
+  type ModelState,
   useAiKeys,
   useAiSettings,
+  useModelStates,
 } from './controls'
 
 const slots = {
   default: ['Everyday model', 'Answers ordinary questions, writes and marks questions.'],
   advanced: ['Stronger model', 'Used for proofs, hard problems and 15-mark answers.'],
-  backup: ['Backup model', 'Answers when the model above is busy or has reached its limit.'],
+  backup: ['Backup model', 'Answers when the everyday model is busy or has reached its limit.'],
+  spare: [
+    'Third model',
+    'Answers when the two others are busy. Each model has a limit of its own.',
+  ],
   vision: ['Picture model', 'Reads photos of questions and scanned pages.'],
   embedding: [
     'Search model',
@@ -54,6 +61,7 @@ const problems: Record<string, string> = {
 
 export function AiSettingsPage() {
   const settings = useAiSettings()
+  const states = useModelStates()
   return (
     <Page
       title="AI settings and budget"
@@ -79,7 +87,11 @@ export function AiSettingsPage() {
               </Notice>
               <div className="grid gap-4">
                 {(Object.keys(slots) as Slot[]).map((slot) => (
-                  <ModelForm key={slot} model={models.find((m) => m.slot === slot)!} />
+                  <ModelForm
+                    key={slot}
+                    model={models.find((m) => m.slot === slot)!}
+                    state={states.data?.find((s) => s.slot === slot)}
+                  />
                 ))}
               </div>
             </Section>
@@ -278,7 +290,7 @@ function LimitsForm({ limits }: { limits: Limits }) {
   )
 }
 
-function ModelForm({ model }: { model: Model }) {
+function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
   const [title, note] = slots[model.slot]
   const save = useAction((form: FormData) =>
     loadChange(
@@ -311,7 +323,18 @@ function ModelForm({ model }: { model: Model }) {
       <p className="mt-2 flex flex-wrap items-center gap-2">
         <code className="rounded bg-well px-1.5 py-0.5 text-sm">{model.model}</code>
         {!model.is_enabled && <Badge tone="outline">Switched off</Badge>}
+        {state && (
+          <span className="text-sm text-muted">
+            {plural(state.answers_24h, 'answer')} in the last 24 hours
+          </span>
+        )}
       </p>
+      {state?.until && (
+        <Notice tone="warning" className="mt-3">
+          The other models answer instead until {formatDateTime(state.until)}.{' '}
+          {problems[state.reason!] ?? 'The provider did not answer properly.'}
+        </Notice>
+      )}
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <TestButton slot={model.slot} />
       </div>

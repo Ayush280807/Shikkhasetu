@@ -5,7 +5,7 @@ import { backend, load, loadChange, useAction } from '@/lib/data'
 import { type Platform, usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 
-export type Slot = 'default' | 'advanced' | 'backup' | 'vision' | 'embedding'
+export type Slot = 'default' | 'advanced' | 'backup' | 'spare' | 'vision' | 'embedding'
 export type Model = {
   slot: Slot
   provider: 'openai' | 'compatible' | 'builtin'
@@ -27,6 +27,20 @@ export type Limits = {
   advanced_per_day: number
   monthly_budget_usd: number
 }
+
+/** Which models answer at the moment, and which ones are left alone for a while. */
+export type ModelState = {
+  slot: Slot
+  until: string | null
+  reason: string | null
+  answers_24h: number
+}
+export const useModelStates = () =>
+  useQuery({
+    queryKey: ['ai-model-states'],
+    refetchInterval: 60_000,
+    queryFn: () => load<ModelState[]>(db().rpc('admin_ai_models')),
+  })
 
 export const useAiSettings = () =>
   useQuery({

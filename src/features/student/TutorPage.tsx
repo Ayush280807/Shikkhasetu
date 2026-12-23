@@ -1,8 +1,9 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { Camera, Plus, Send, Square } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { Camera, LibraryBig, Plus, RotateCw, Send, Square } from 'lucide-react'
+import { useEffect, useEffectEvent, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { AiNotice } from '@/components/AiNotice'
+import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { CopyButton } from '@/components/ui/CopyButton'
@@ -11,7 +12,7 @@ import { Head } from '@/components/Head'
 import { Segmented, Select } from '@/components/ui/fields'
 import { RichText } from '@/components/ui/RichText'
 import { load } from '@/lib/data'
-import { type Language, type Mode, modes } from '@/lib/format'
+import { formatDateTime, type Language, type Mode, modes } from '@/lib/format'
 import { db } from '@/lib/supabase'
 import { useMySubjects } from './academics'
 import { ReportButton } from './ReportButton'
@@ -25,15 +26,27 @@ type Message = {
   language: Language
   citations: Citation[]
   is_incomplete: boolean
+  origin: 'ai' | 'template' | 'library' | 'none' | null
 }
+/** When the page asks the AI again, after how many attempts. */
+type Later = { id: number; seconds: number; at: number; tries: number }
 type Session = { id: string; title: string; mode: Mode; subject_id: string | null }
 const PAGE = 30
+/** How often the page asks the AI again by itself, and the longest time it waits in between. */
+const RETRIES = 6
+const LONGEST_WAIT = 300
 
 const what: Record<Mode, string> = {
   explain: 'Breaks a concept into small steps.',
   practice: 'Sets a problem and offers a hint before any solution.',
   test: 'Asks you questions and shows which idea went wrong.',
   revise: 'Brings back the points you need before an exam.',
+}
+
+const goOn: Record<Language, string> = {
+  en: 'Please continue your answer',
+  bn: 'উত্তরের বাকি অংশটা লেখো',
+  hi: 'उत्तर का बाकी हिस्सा लिखिए',
 }
 
 const starters: Record<Mode, string[]> = {
@@ -101,6 +114,11 @@ function Conversation({ session }: { session: Session | null }) {
   const [partial, setPartial] = useState('')
   const [error, setError] = useState<Error | null>(null)
   const [searchFailed, setSearchFailed] = useState(false)
+  const [waiting, setWaiting] = useState(0)
+  // No model was free. The page asks again by itself, and the answer replaces the reply.
+  const [later, setLater] = useState<Later | null>(null)
+  const [replacing, setReplacing] = useState(false)
+  const busy = Boolean(asked) || replacing
   const [limit, setLimit] = useState(PAGE)
   const stop = useRef<AbortController | null>(null)
   // Sending the same question again after a problem must use the same id.
@@ -116,7 +134,7 @@ function Conversation({ session }: { session: Session | null }) {
       const rows = await load<Message[]>(
         db()
           .from('messages')
-          .select('id, role, content, language, citations, is_incomplete')
+          .select('id, role, content, language, citations, is_incomplete, origin')
           .eq('session_id', session!.id)
           .order('id', { ascending: false })
           .limit(limit),
@@ -137,9 +155,72 @@ function Conversation({ session }: { session: Session | null }) {
   }, [partial])
   useEffect(() => () => stop.current?.abort(), [])
 
+  /** Sends a question, or asks the AI to answer after all what the question bank replied to. */
+  async function ask(
+    session: Session,
+    what: { message: string } | { replaces: number },
+    tries = 0,
+  ) {
+    requestId.current ??= crypto.randomUUID()
+    stop.current = new AbortController()
+    setError(null)
+    setLater(null)
+    setPartial('')
+    if ('message' in what) {
+      setAsked(what.message)
+      setDraft('')
+    } else setReplacing(true)
+    try {
+      const answer = await askTutor(
+        { session_id: session.id, request_id: requestId.current, ...what },
+        (piece) => setPartial((current) => current + piece),
+        stop.current.signal,
+        setWaiting,
+      )
+      setSearchFailed(Boolean(answer.search_failed))
+      requestId.current = null
+      if (answer.wait && tries < RETRIES) {
+        const seconds = Math.max(answer.wait, 5)
+        const at = Date.now() + seconds * 1000
+        setLater({ id: answer.message_id, seconds, at, tries: tries + 1 })
+      }
+    } catch (problem) {
+      if (stop.current.signal.aborted) {
+        requestId.current = null
+        // Gives the server a moment to save the part that was already written.
+        await new Promise((resolve) => setTimeout(resolve, 900))
+      } else {
+        setError(problem as Error)
+        if ('message' in what) setDraft(what.message)
+        if ((problem as { code?: string }).code === 'duplicate') requestId.current = null
+      }
+    }
+    await Promise.all(
+      [
+        ['messages', session.id],
+        ['session', session.id],
+        ['dashboard'],
+        ['history'],
+        ['ai-usage'],
+      ].map((queryKey) => queries.invalidateQueries({ queryKey })),
+    )
+    setAsked(null)
+    setReplacing(false)
+    setPartial('')
+    setWaiting(0)
+  }
+  const askAgain = useEffectEvent((id: number, tries: number) => {
+    if (session && !busy) void ask(session, { replaces: id }, tries)
+  })
+  useEffect(() => {
+    if (!later || later.seconds > LONGEST_WAIT) return
+    const timer = setTimeout(() => askAgain(later.id, later.tries), later.seconds * 1000)
+    return () => clearTimeout(timer)
+  }, [later])
+
   async function send(text: string) {
     const question = text.trim()
-    if (!question || asked) return
+    if (!question || busy) return
     setError(null)
     if (!session) {
       setAsked(question)
@@ -159,41 +240,7 @@ function Conversation({ session }: { session: Session | null }) {
       }
       return
     }
-    requestId.current ??= crypto.randomUUID()
-    stop.current = new AbortController()
-    setAsked(question)
-    setPartial('')
-    setDraft('')
-    try {
-      const answer = await askTutor(
-        { session_id: session.id, message: question, request_id: requestId.current },
-        (piece) => setPartial((current) => current + piece),
-        stop.current.signal,
-      )
-      setSearchFailed(Boolean(answer.search_failed))
-      requestId.current = null
-    } catch (problem) {
-      if (stop.current.signal.aborted) {
-        requestId.current = null
-        // Gives the server a moment to save the part that was already written.
-        await new Promise((resolve) => setTimeout(resolve, 900))
-      } else {
-        setError(problem as Error)
-        setDraft(question)
-        if ((problem as { code?: string }).code === 'duplicate') requestId.current = null
-      }
-    }
-    await Promise.all(
-      [
-        ['messages', session.id],
-        ['session', session.id],
-        ['dashboard'],
-        ['history'],
-        ['ai-usage'],
-      ].map((queryKey) => queries.invalidateQueries({ queryKey })),
-    )
-    setAsked(null)
-    setPartial('')
+    await ask(session, { message: question })
   }
 
   // Sends a question that was already confirmed on the previous screen. A new conversation
@@ -241,7 +288,7 @@ function Conversation({ session }: { session: Session | null }) {
           legend="Mode"
           className="w-full sm:w-auto"
           value={mode}
-          disabled={Boolean(asked)}
+          disabled={busy}
           onChange={(next) => {
             setMode(next)
             void changeSetting({ mode: next })
@@ -252,7 +299,7 @@ function Conversation({ session }: { session: Session | null }) {
           label="Subject"
           className="min-w-44 flex-1"
           value={subject}
-          disabled={Boolean(asked)}
+          disabled={busy}
           onChange={(event) => {
             setSubject(event.target.value)
             void changeSetting({ subject_id: event.target.value || null })
@@ -296,18 +343,45 @@ function Conversation({ session }: { session: Session | null }) {
           </Button>
         )}
         <ol className="grid gap-8" aria-label="Conversation">
-          {list.map((message) => (
+          {list.map((message, i) => (
             <li key={message.id}>
               {message.role === 'user' ? (
                 <Question>{message.content}</Question>
               ) : (
                 <>
-                  <RichText lang={message.language}>{message.content}</RichText>
-                  {message.is_incomplete && (
-                    <Notice tone="warning" className="mt-3">
-                      This answer is incomplete. Ask “continue” to get the rest.
-                    </Notice>
+                  {message.origin === 'library' && (
+                    <p className="mb-3">
+                      <Badge tone="outline">
+                        <LibraryBig aria-hidden="true" className="mr-1.5 size-4" />
+                        From the question bank
+                      </Badge>
+                    </p>
                   )}
+                  <RichText lang={message.language}>{message.content}</RichText>
+                  {!busy && i === list.length - 1 && message.is_incomplete && (
+                    <Button
+                      variant="secondary"
+                      size="small"
+                      className="mt-4"
+                      onClick={() => void send(goOn[message.language])}
+                    >
+                      Continue the answer
+                    </Button>
+                  )}
+                  {session &&
+                    !asked &&
+                    i === list.length - 1 &&
+                    (message.origin === 'library' || message.origin === 'none') &&
+                    (replacing ? (
+                      <div className="mt-5">
+                        <Writing text={partial} waiting={waiting} />
+                      </div>
+                    ) : (
+                      <FullAnswer
+                        later={later}
+                        onAsk={() => void ask(session, { replaces: message.id })}
+                      />
+                    ))}
                   <Sources citations={message.citations} />
                   <div className="mt-1 flex flex-wrap items-start gap-x-2">
                     <CopyButton text={message.content} className="mt-1 -ml-3.5" />
@@ -323,24 +397,14 @@ function Conversation({ session }: { session: Session | null }) {
                 <Question>{asked}</Question>
               </li>
               <li>
-                {partial ? (
-                  <RichText>{partial}</RichText>
-                ) : (
-                  <p className="flex items-center gap-3 text-muted">
-                    <span
-                      aria-hidden="true"
-                      className="size-3 animate-pulse rounded-full bg-sun shadow-[0_0_18px_4px_rgb(242_184_75/0.45)]"
-                    />
-                    Thinking…
-                  </p>
-                )}
+                <Writing text={partial} waiting={waiting} />
               </li>
             </>
           )}
         </ol>
         {/* Screen readers hear that an answer is ready, not every small piece of it. */}
         <p role="status" className="sr-only">
-          {asked
+          {busy
             ? 'The tutor is answering.'
             : list.at(-1)?.role === 'assistant'
               ? 'The answer is ready.'
@@ -382,26 +446,67 @@ function Conversation({ session }: { session: Session | null }) {
             }}
             className="field-sizing-content max-h-48 min-h-12 min-w-0 flex-1 resize-none bg-transparent px-2.5 py-1.5 text-heading outline-none placeholder:text-muted"
           />
-          {asked && session ? (
+          {busy && session ? (
             <Button variant="secondary" size="small" onClick={() => stop.current?.abort()}>
               <Square aria-hidden="true" className="size-4" />
               Stop
             </Button>
           ) : (
-            <Button type="submit" size="small" disabled={!draft.trim() || Boolean(asked)}>
+            <Button type="submit" size="small" disabled={!draft.trim() || busy}>
               <Send aria-hidden="true" className="size-4" />
               Send
             </Button>
           )}
         </div>
         <p className="flex flex-wrap items-center justify-between gap-x-4 text-sm text-muted">
-          Answers are AI-generated and can be wrong.
+          An AI writes the answers, and it can be wrong.
           <Link to="/app/snap" className="inline-flex min-h-8 items-center gap-2 text-link">
             <Camera aria-hidden="true" className="size-4.5" />
             Send a photo instead
           </Link>
         </p>
       </form>
+    </div>
+  )
+}
+
+/** The answer while it is being written. */
+function Writing({ text, waiting }: { text: string; waiting: number }) {
+  if (text) return <RichText>{text}</RichText>
+  return (
+    <p className="flex items-center gap-3 text-muted">
+      <Pulse />
+      {waiting ? `You ask quickly. Your answer starts in about ${waiting} seconds.` : 'Thinking…'}
+    </p>
+  )
+}
+const Pulse = () => (
+  <span
+    aria-hidden="true"
+    className="size-3 shrink-0 animate-pulse rounded-full bg-sun shadow-[0_0_18px_4px_rgb(242_184_75/0.45)]"
+  />
+)
+
+/** Says when the AI answers what only the question bank could reply to. */
+function FullAnswer({ later, onAsk }: { later: Later | null; onAsk: () => void }) {
+  if (later && later.seconds <= LONGEST_WAIT)
+    return (
+      <p role="status" className="mt-5 flex items-center gap-3 text-muted">
+        <Pulse />
+        The full answer follows here by itself, in about {later.seconds} seconds.
+      </p>
+    )
+  return (
+    <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+      <Button variant="secondary" size="small" onClick={onAsk}>
+        <RotateCw aria-hidden="true" className="size-4" />
+        Ask the AI again
+      </Button>
+      {later && (
+        <span className="text-sm text-muted">
+          Possible from about {formatDateTime(new Date(later.at).toISOString())}
+        </span>
+      )}
     </div>
   )
 }

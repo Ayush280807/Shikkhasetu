@@ -240,7 +240,11 @@ describe('provider protocols', () => {
       })
     const schema = { name: 'x', schema: {} }
     const events = await collect(
-      at('https://api.groq.com/openai/v1').generate({ ...request, schema }),
+      at('https://api.groq.com/openai/v1').generate({
+        ...request,
+        schema,
+        model: 'openai/gpt-oss-120b',
+      }),
     )
     // An answer with a schema comes in one piece.
     expect(events).toEqual([
@@ -256,6 +260,19 @@ describe('provider protocols', () => {
     })
     await collect(at('https://other.test/v1').generate({ ...request, schema }))
     expect(sent[1]).not.toHaveProperty('include_reasoning')
+    // Another family of models has other names for the same thing.
+    for (const effort of ['low', 'medium'] as const)
+      await collect(
+        at('https://api.groq.com/openai/v1').generate({
+          ...request,
+          schema,
+          effort,
+          model: 'qwen/qwen3.8-27b',
+        }),
+      )
+    expect(sent[2]).toMatchObject({ reasoning_effort: 'none' })
+    expect(sent[3]).toMatchObject({ reasoning_effort: 'default', reasoning_format: 'hidden' })
+    expect(sent[2]).not.toHaveProperty('include_reasoning')
   })
   it('waits only briefly for a busy provider, and passes on how long it asked for', async () => {
     let calls = 0

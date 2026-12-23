@@ -174,7 +174,11 @@ export function endpoint(action: Action, adminBytes = MAX_BYTES): Handler {
       return reply(200, result ?? {})
     } catch (error) {
       if (error instanceof AppError)
-        return reply(error.status, { code: error.code, message: error.message })
+        return reply(error.status, {
+          code: error.code,
+          message: error.message,
+          ...(error.wait && { wait: error.wait }),
+        })
       console.error('unexpected', (error as Error).name, (error as Error).message)
       return reply(500, {
         code: 'server',

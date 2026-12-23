@@ -36,11 +36,17 @@ export function Notice({
   )
 }
 
+/** Nobody did anything wrong: there is only a limit, or the AI has to rest for a while. */
+const isPatience = (error: Error) =>
+  /^(busy|minute|day|month|failures|disabled|paused|budget|not_connected|ai_failed)$/.test(
+    (error as { code?: string }).code ?? '',
+  )
+
 /** Shows why an action failed. Renders nothing while there is no error. */
 export function ActionError({ error }: { error: Error | null }) {
   if (!error) return null
   return (
-    <Notice tone="error">
+    <Notice tone={isPatience(error) ? 'warning' : 'error'}>
       {error.message}
       {/* Actions that cannot be undone ask for a recent login. */}
       {(error as { code?: string }).code === 'sign_in_again' && (
@@ -83,7 +89,7 @@ export function Loaded<T>({
   if (query.data !== undefined) return children(query.data)
   if (query.error) {
     return (
-      <Notice tone="error">
+      <Notice tone={isPatience(query.error) ? 'warning' : 'error'}>
         <p>{query.error.message}</p>
         <Button variant="secondary" size="small" className="mt-3" onClick={() => query.refetch()}>
           Try again

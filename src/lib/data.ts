@@ -4,11 +4,29 @@ import { db } from './supabase'
 /** An error whose message was written for the person using the site. */
 export class UserError extends Error {
   code: string
-  constructor(message: string, code = '') {
+  /** After how many seconds it is worth trying again. */
+  wait?: number
+  constructor(message: string, code = '', wait?: number) {
     super(message)
     this.code = code
+    this.wait = wait
   }
 }
+
+/** Waits, unless the person stops it. */
+export const pause = (seconds: number, signal?: AbortSignal) =>
+  new Promise<void>((resolve, reject) => {
+    const timer = setTimeout(resolve, seconds * 1000)
+    signal?.addEventListener('abort', () => {
+      clearTimeout(timer)
+      reject(signal.reason as Error)
+    })
+  })
+/** For how long the AI is busy, when that is short enough to simply wait for it. */
+export const shortWait = (error: unknown) =>
+  error instanceof UserError && ['busy', 'minute'].includes(error.code) && error.wait! <= 65
+    ? error.wait!
+    : null
 
 const GENERIC = 'Something went wrong. Please try again.'
 const OFFLINE = 'You seem to be offline. Check your connection and try again.'
@@ -104,13 +122,26 @@ export async function callBackend(name: string, body: object, signal?: AbortSign
     throw new UserError(OFFLINE, 'offline')
   }
   if (!response.ok) {
-    const problem = (await response.json().catch(() => ({}))) as { message?: string; code?: string }
-    throw new UserError(problem.message ?? GENERIC, problem.code)
+    const problem = (await response.json().catch(() => ({}))) as {
+      message?: string
+      code?: string
+      wait?: number
+    }
+    throw new UserError(problem.message ?? GENERIC, problem.code, problem.wait)
   }
   return response
 }
-export const backend = async <T>(name: string, body: object) =>
-  (await (await callBackend(name, body)).json()) as T
+export async function backend<T>(name: string, body: object) {
+  const ask = async () => (await (await callBackend(name, body)).json()) as T
+  try {
+    return await ask()
+  } catch (error) {
+    const seconds = shortWait(error)
+    if (seconds === null) throw error
+    await pause(seconds)
+    return ask()
+  }
+}
 
 /** A save, delete or similar. Afterwards it refreshes everything on screen that may have changed. */
 export function useAction<Input = void, Output = unknown>(

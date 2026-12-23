@@ -31,6 +31,45 @@ const paper = async (user: string | null, stream: string, year: number, code: st
   )[0]!.p
 const denied = /permission|not allowed|row-level security|cannot|do not|only/i
 
+describe('the search behind the tutor', () => {
+  type Hit = { topic: string; prompt: string; title: string; checked: boolean }
+  const search = async (query: string, mixed = false, subject: string | null = null) =>
+    (
+      await d.asService<{ r: Hit[] }>('select library_search($1, $2, $3) as r', [
+        subject,
+        query,
+        mixed,
+      ])
+    )[0]!.r
+
+  it('finds what fits and nothing else', async () => {
+    const topics = async (query: string, mixed?: boolean) =>
+      (await search(query, mixed)).map((hit) => `${hit.title}: ${hit.topic}`)
+    expect(await topics('Explain deadlock conditions')).toContain('Operating systems: Deadlock')
+    expect(await topics('what is photosynthesis?')).toContain('Biology for engineers: Energy')
+    // Words of another script or language must not hide the term that matters.
+    expect((await topics('ডেডলক deadlock কী?', true))[0]).toBe('Operating systems: Deadlock')
+    expect(await topics('Recursion ko simple bhasha mein samjhao', true)).toContain(
+      'Programming in C: Recursion',
+    )
+    for (const other of ['What is the capital of France?', 'Who is the prime minister?', '???', ''])
+      expect(await search(other), other).toEqual([])
+  })
+
+  it('puts the student’s own paper first', async () => {
+    const [paper] = await d.setup<{ id: string }>(
+      `select s.id from subjects s join subject_question_sets l on l.subject_id = s.id
+       join question_sets q on q.id = l.set_id where q.title = 'Operations research' limit 1`,
+    )
+    expect((await search('explain queues', false, paper!.id))[0]!.title).toBe('Operations research')
+  })
+
+  it('is only for the backend', async () => {
+    for (const user of [null, student])
+      await expect(d.as(user, "select library_search(null, 'stack')")).rejects.toThrow(denied)
+  })
+})
+
 describe('the curriculum', () => {
   it('has all 36 streams, and every paper has 1-mark, 5-mark and 15-mark questions', async () => {
     const [streams] = await d.setup(

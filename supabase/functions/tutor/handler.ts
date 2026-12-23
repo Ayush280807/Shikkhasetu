@@ -7,8 +7,14 @@ import {
   inputRoom,
   must,
 } from '../_shared/control.ts'
-import { type Context, endpoint, readId, readText } from '../_shared/http.ts'
-import { chooseLanguage, greetingReply, type Language } from '../_shared/language.ts'
+import { type Context, endpoint, readId, readNumber, readText } from '../_shared/http.ts'
+import {
+  chooseLanguage,
+  detectLanguage,
+  greetingReply,
+  type Language,
+} from '../_shared/language.ts'
+import { type Entry, libraryAnswer, reasonFor } from './library.ts'
 import {
   buildSystemPrompt,
   needsAdvancedModel,
@@ -55,7 +61,7 @@ async function summarise(
   const older = must(
     await context.db
       .from('messages')
-      .select('id, role, content')
+      .select('id, role, content, origin')
       .eq('session_id', session)
       .gt('id', covered)
       .order('id')
@@ -76,6 +82,7 @@ async function summarise(
         {
           role: 'user',
           content: `Earlier notes:\n${clip(tutor.summary?.text ?? 'None', each)}\n\nConversation:\n${older
+            .filter((m) => m.origin !== 'library' && m.origin !== 'none')
             .map((m) => `${m.role}: ${clip(m.content, each)}`)
             .join('\n')}`,
         },
@@ -99,7 +106,22 @@ async function summarise(
 export const handler = endpoint(async ({ user, body, request, context }) => {
   const key = readId(body.request_id, 'request_id')
   const session = readId(body.session_id, 'session_id')
-  const question = readText(body.message, 'Your message', 6000)
+  // The number of a reply from the question bank that the AI should now replace.
+  const open =
+    body.replaces === undefined
+      ? null
+      : readNumber(body.replaces, 'replaces', 1, Number.MAX_SAFE_INTEGER)
+  const asked = open
+    ? (must(
+        await context.db.rpc('open_question', {
+          p_user: user,
+          p_session: session,
+          p_message: open,
+        }),
+      ) as string | null)
+    : readText(body.message, 'Your message', 6000)
+  if (!asked) throw new AppError(409, 'answered', 'This question has been answered already.')
+  const question: string = asked
 
   const [found, room] = await Promise.all([
     context.db.rpc('tutor_context', { p_user: user, p_session: session }),
@@ -107,23 +129,77 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
   ])
   const tutor = must(found) as TutorContext | null
   if (!tutor) throw new AppError(404, 'not_found', 'This conversation no longer exists.')
+  // The question itself is sent separately, and the reply will disappear.
+  if (open) tutor.messages.splice(-2)
   const language: Language = chooseLanguage(question, tutor.language)
 
-  const save = async (answer: string, citations: unknown[], incomplete: boolean) =>
-    must(
-      await context.db.rpc('save_exchange', {
-        p_user: user,
-        p_session: session,
-        p_question: question,
-        p_answer: answer.slice(0, 40000),
-        p_language: language,
-        p_citations: citations,
-        p_incomplete: incomplete,
-      }),
+  const save = async (
+    answer: string,
+    citations: unknown[],
+    incomplete: boolean,
+    origin: 'ai' | 'template' | 'library' | 'none' = 'ai',
+  ) => {
+    const answered = {
+      p_user: user,
+      p_answer: answer.slice(0, 40000),
+      p_language: language,
+      p_citations: citations,
+      p_incomplete: incomplete,
+    }
+    return must(
+      await (open
+        ? context.db.rpc('replace_answer', { ...answered, p_message: open })
+        : context.db.rpc('save_exchange', {
+            ...answered,
+            p_session: session,
+            p_question: question,
+            p_origin: origin,
+          })),
     ) as number
+  }
+
+  /** When no model can answer, our own question bank does. Other problems stay errors. */
+  async function askLibrary(error: unknown) {
+    const reason = error instanceof AppError && reasonFor(error)
+    if (!reason) throw error
+    // The page asks again by itself after this time, and then the full answer replaces this one.
+    const wait = reason === 'busy' || reason === 'down' ? ((error as AppError).wait ?? 60) : null
+    const allowed = must(
+      await context.db.rpc('allow_action', {
+        p_user: user,
+        p_action: 'library',
+        p_max: 100,
+        p_minutes: 60,
+      }),
+    )
+    if (!allowed) throw error
+    if (open) return { message_id: open, origin: 'library', wait }
+    const entries = must(
+      await context.db.rpc('library_search', {
+        p_subject: tutor!.subject_id,
+        p_query: question,
+        p_mixed: detectLanguage(question) !== 'en',
+      }),
+    ) as Entry[]
+    const answer = libraryAnswer(language, entries, {
+      reason,
+      subject: tutor!.subject?.name,
+      page: tutor!.subject?.page,
+    })
+    const origin = entries.length ? 'library' : 'none'
+    return {
+      answer,
+      message_id: await save(answer, [], false, origin),
+      citations: [],
+      incomplete: false,
+      language,
+      origin,
+      wait,
+    }
+  }
 
   const greeting = greetingReply(question, language)
-  if (greeting) {
+  if (greeting && !open) {
     // Greetings use no AI request, so they need a limit of their own.
     const allowed = must(
       await context.db.rpc('allow_action', {
@@ -136,7 +212,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
     if (!allowed) throw new AppError(429, 'too_many', 'Hello again! Ask a question to go on.')
     return {
       answer: greeting,
-      message_id: await save(greeting, [], false),
+      message_id: await save(greeting, [], false, 'template'),
       citations: [],
       incomplete: false,
       language,
@@ -157,10 +233,13 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
     sources = sources.filter((source) => (left -= estimateTokens(source.content) + 40) >= 0)
   }
 
+  const demanding = needsAdvancedModel(question)
   const stream = generate(
     context,
-    { user, key, purpose: 'tutor', slot: needsAdvancedModel(question) ? 'advanced' : 'default' },
+    { user, key, purpose: 'tutor', slot: demanding ? 'advanced' : 'default' },
     {
+      // Bengali and Hindi need more tokens for the same text.
+      maxOutput: demanding ? undefined : language === 'en' ? 1800 : 3000,
       system: buildSystemPrompt(tutor, language, sources),
       turns: [
         ...tutor.messages.map((m) => ({ role: m.role, content: m.content.slice(0, 6000) })),
@@ -169,8 +248,13 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
       signal: request.signal,
     },
   )
-  // Waiting for the first piece means a refused request gets a normal error, not a stream.
-  const first = await stream.next()
+  // Waiting for the first piece means that a refused request gets an ordinary reply, not a stream.
+  let first: Awaited<ReturnType<typeof stream.next>>
+  try {
+    first = await stream.next()
+  } catch (error) {
+    return askLibrary(error)
+  }
 
   const encoder = new TextEncoder()
   let closed = false
@@ -207,6 +291,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
           citations,
           incomplete,
           language,
+          origin: 'ai',
           search_failed: searchFailed,
         })
         if (tutor.waiting + 2 >= SUMMARISE_AFTER) {

@@ -1,4 +1,4 @@
-import { callBackend, UserError } from '@/lib/data'
+import { callBackend, pause, shortWait, UserError } from '@/lib/data'
 import type { Language } from '@/lib/format'
 
 export type Citation = {
@@ -15,17 +15,32 @@ export type Answer = {
   message_id: number
   citations: Citation[]
   incomplete: boolean
+  /** Who wrote it: the AI, or our own question bank while no AI model is free. */
+  origin?: 'ai' | 'library' | 'none'
+  /** In how many seconds the AI can probably answer. Then its answer replaces this one. */
+  wait?: number | null
   language: Language
   search_failed?: boolean
 }
 
 /** Sends a question and calls onText as each piece of the answer arrives. */
 export async function askTutor(
-  question: { session_id: string; message: string; request_id: string },
+  question: { session_id: string; request_id: string } & (
+    { message: string } | { replaces: number }
+  ),
   onText: (piece: string) => void,
   signal: AbortSignal,
+  onWait: (seconds: number) => void = () => {},
 ): Promise<Answer> {
-  const response = await callBackend('tutor', question, signal)
+  const response = await callBackend('tutor', question, signal).catch(async (error: unknown) => {
+    // Someone who asks very quickly waits for their turn instead of reading an error.
+    const seconds = shortWait(error)
+    if (seconds === null) throw error
+    onWait(seconds)
+    await pause(seconds, signal)
+    onWait(0)
+    return callBackend('tutor', question, signal)
+  })
   // Greetings come back as one ordinary reply.
   if (!response.headers.get('content-type')?.includes('event-stream')) return response.json()
 

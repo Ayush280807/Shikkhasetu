@@ -35,7 +35,10 @@ export function AiNotice({ feature }: { feature: AiFeature }) {
   if (!data.is_enabled || data.paused.includes(feature))
     return (
       <Notice tone="warning">
-        {features[feature]} paused by an administrator right now. Please try again later.
+        {features[feature]} paused by an administrator right now.{' '}
+        {feature === 'tutor'
+          ? 'Until then, your questions are looked up in the question bank.'
+          : 'Please try again later.'}
       </Notice>
     )
   const left = Math.max(data.per_day - data.used_today, 0)
@@ -44,6 +47,7 @@ export function AiNotice({ feature }: { feature: AiFeature }) {
       <Notice tone="warning">
         You have used your {plural(data.per_day, 'AI request')} for today. The count starts again at
         midnight, Indian time.
+        {feature === 'tutor' && ' Until then, your questions are looked up in the question bank.'}
       </Notice>
     )
   if (left > 5) return null

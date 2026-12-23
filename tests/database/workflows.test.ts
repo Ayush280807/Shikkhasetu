@@ -304,7 +304,7 @@ describe('AI limits', () => {
     expect(await begin('a')).toEqual({ error: 'duplicate' })
     await limits('per_minute = 2')
     await begin('b')
-    expect(await begin('c')).toEqual({ error: 'minute' })
+    expect(await begin('c')).toEqual({ error: 'minute', wait: expect.any(Number) as number })
     await limits('per_minute = 100, per_day = 2')
     expect(await begin('d')).toEqual({ error: 'day' })
     await limits('per_day = 100, monthly_budget_usd = 0.01')
@@ -334,6 +334,7 @@ describe('AI limits', () => {
       { slot: 'backup', provider: 'compatible' },
       { slot: 'default', provider: 'compatible' },
       { slot: 'embedding', provider: 'builtin' },
+      { slot: 'spare', provider: 'compatible' },
       { slot: 'vision', provider: 'compatible' },
     ])
     // The search model cannot write answers.

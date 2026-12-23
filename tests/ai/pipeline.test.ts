@@ -35,10 +35,13 @@ beforeAll(async () => {
   await use('openai')
 }, 60_000)
 afterAll(() => d.close())
-beforeEach(() => {
+beforeEach(async () => {
   ai.requests.length = 0
-  Object.assign(ai.settings, { fail: false, cutOff: false, answer: '', busy: [] })
+  Object.assign(ai.settings, { fail: false, cutOff: false, answer: '', busy: [], wait: 30 })
+  await wake()
 })
+/** Every model may be asked again. */
+const wake = () => d.setup('delete from private.ai_rests')
 
 /** Changes the AI service the way the admin page does. */
 const use = (preset: 'groq' | 'openai') => d.as(admin, 'select use_ai_preset($1)', [preset])
@@ -161,19 +164,18 @@ describe('tutor', () => {
     expect(ai.requests).toHaveLength(0)
   })
 
-  it('refuses a repeated request, and allows a retry after a failure', async () => {
+  it('refuses a repeated request', async () => {
     const session = await newSession()
     const id = randomUUID()
-    ai.settings.fail = true
-    const failed = await ask(session, 'What is a queue?', asStudent, id)
-    expect(failed.status).toBe(502)
-    expect(JSON.stringify(failed)).not.toContain('http_500')
-    expect((await asStudent.from('messages').select('id').eq('session_id', session)).data).toEqual(
-      [],
-    )
-    ai.settings.fail = false
     expect((await ask(session, 'What is a queue?', asStudent, id)).last.type).toBe('done')
     expect((await ask(session, 'What is a queue?', asStudent, id)).status).toBe(409)
+  })
+
+  it('answers questions about anything', async () => {
+    expect((await ask(await newSession(), 'What is the capital of France?')).last.type).toBe('done')
+    const { system } = ai.requests[0]!
+    expect(system).toContain('Never turn a question away because it is not in the syllabus')
+    expect(system).toContain('You cannot look anything up on the internet')
   })
 
   it('marks an answer that was cut off', async () => {
@@ -200,59 +202,196 @@ describe('tutor', () => {
   it('stops at the student’s limit and at the platform budget', async () => {
     const session = await newSession()
     await d.setup('update ai_limits set per_minute = 1')
-    expect(await ask(session, 'What is a graph?')).toMatchObject({
-      status: 429,
-      last: { code: 'minute' },
-    })
+    const { status, last } = await ask(session, 'What is a graph?')
+    expect({ status, last }).toMatchObject({ status: 429, last: { code: 'minute' } })
+    // The website waits this long and then sends the question again.
+    expect(last.wait).toBeGreaterThan(0)
+    expect(last.wait).toBeLessThan(62)
     await d.setup('update ai_limits set per_minute = 100, monthly_budget_usd = 0')
-    expect(await ask(session, 'What is a graph?')).toMatchObject({
-      status: 503,
-      last: { code: 'budget' },
-    })
+    expect((await ask(session, 'What is a graph?')).last).toMatchObject({ origin: 'library' })
     await d.setup('update ai_limits set monthly_budget_usd = 100')
     expect(ai.requests).toHaveLength(0)
   })
 
-  it('explains clearly when no AI key has been configured', async () => {
-    const without = createApi(d, null)
-    const client = await without.signIn(student)
-    const token = (await client.auth.getSession()).data.session!.access_token
-    const response = await without.fetch('http://test.local/functions/v1/tutor', {
-      method: 'POST',
-      headers: { Authorization: `Bearer ${token}` },
-      body: JSON.stringify({
-        session_id: await newSession(),
-        message: 'What is a list?',
-        request_id: randomUUID(),
-      }),
-    })
-    expect(response.status).toBe(503)
-    expect(await response.json()).toMatchObject({ code: 'not_connected' })
-  })
-
-  it('lets the backup model answer when the main one has reached its limit', async () => {
+  it('asks the next model when one has reached its limit, and leaves that one alone', async () => {
     await use('groq')
-    ai.settings.busy = ['openai/gpt-oss-120b']
+    const [large, small, third] = [
+      'openai/gpt-oss-120b',
+      'openai/gpt-oss-20b',
+      'qwen/qwen3.8-27b',
+    ] as const
+    const asked = () => ai.requests.splice(0).map((r) => r.model)
     const session = await newSession()
+    ai.settings.busy = [large]
     expect((await ask(session, 'What is a deque?')).last.type).toBe('done')
-    expect(ai.requests.map((r) => r.model)).toEqual(['openai/gpt-oss-120b', 'openai/gpt-oss-20b'])
-    const rows = await d.setup(
-      'select slot, status, error_code from ai_requests order by id desc limit 2',
-    )
-    expect(rows).toEqual([
+    expect(asked()).toEqual([large, small])
+    expect(
+      await d.setup('select slot, status, error_code from ai_requests order by id desc limit 2'),
+    ).toEqual([
       { slot: 'backup', status: 'ok', error_code: null },
       { slot: 'default', status: 'failed', error_code: 'http_429' },
     ])
+    ai.settings.busy.push(small)
+    expect((await ask(session, 'What is a trie?')).last.type).toBe('done')
+    expect(asked()).toEqual([small, third])
 
-    ai.settings.busy.push('openai/gpt-oss-20b')
-    expect(await ask(session, 'What is a trie?')).toMatchObject({
-      status: 503,
-      last: { code: 'busy' },
-    })
+    // An administrator sees which models rest and why.
+    const { data } = await asAdmin.rpc('admin_ai_models')
+    const reasons = Object.fromEntries(
+      (data as { slot: string; reason: string | null }[]).map((m) => [m.slot, m.reason]),
+    )
+    expect(reasons).toMatchObject({ default: 'http_429', backup: 'http_429', spare: null })
+    expect((await asStudent.rpc('admin_ai_models')).error?.code).toBe('42501')
     await use('openai')
-    // Without a backup model, the reason given is the first one.
-    ai.settings.busy = ['gpt-6-luna']
-    expect((await ask(session, 'What is a trie?')).last.code).toBe('busy')
+  })
+
+  it('waits a moment for a model that is free again soon', async () => {
+    await use('groq')
+    api.context.patience = 5
+    Object.assign(ai.settings, {
+      busy: ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b'],
+      wait: 1,
+    })
+    setTimeout(() => (ai.settings.busy = []), 500)
+    expect((await ask(await newSession(), 'What is a hash table?')).last.type).toBe('done')
+    expect(ai.requests).toHaveLength(4)
+    api.context.patience = 0
+    await use('openai')
+  })
+
+  describe('when no model can answer', () => {
+    it('gives matching entries from the question bank and says where they come from', async () => {
+      await use('groq')
+      ai.settings.busy = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b']
+      const session = await newSession()
+      const { status, last } = await ask(session, 'Explain the time complexity of binary search')
+      expect(status).toBe(200)
+      expect(last).toMatchObject({ origin: 'library', incomplete: false, citations: [], wait: 30 })
+      expect(last.answer).toContain('many students are asking')
+      expect(last.answer).toContain('worst-case time of binary search')
+      expect(last.answer).toContain('A teacher has not checked these entries yet.')
+      expect(last.answer).toMatch(/\]\(\/app\/important-questions\/[a-z-]+\/20\d\d\/PCC-CS301\)/)
+      const { data } = await asStudent
+        .from('messages')
+        .select('role, content, origin')
+        .eq('session_id', session)
+        .order('id')
+      expect(data).toMatchObject([
+        { role: 'user', origin: null },
+        { role: 'assistant', content: last.answer, origin: 'library' },
+      ])
+
+      // Later the AI knows about the question, but it does not take the entries for its own words.
+      ai.settings.busy = []
+      await wake()
+      ai.requests.length = 0
+      await ask(session, 'And what about linear search?')
+      const sent = JSON.stringify(ai.requests[0]!.turns)
+      expect(sent).toContain('Explain the time complexity of binary search')
+      expect(sent).toContain('The student saw matching entries from the question bank')
+      expect(sent).not.toContain('worst-case time')
+      await use('openai')
+    })
+
+    it('lets the AI answer after all, in the same place', async () => {
+      const session = await newSession()
+      const again = (replaces: unknown, client = asStudent) =>
+        call('tutor', { session_id: session, replaces, request_id: randomUUID() }, client)
+      const saved = async () =>
+        (
+          await asStudent
+            .from('messages')
+            .select('id, role, content, origin')
+            .eq('session_id', session)
+            .order('id')
+        ).data!
+      ai.settings.fail = true
+      const { last } = await ask(session, 'What is the capital of France?')
+      expect(last).toMatchObject({ origin: 'none', wait: expect.any(Number) as number })
+      // Still no model: nothing changes, and the page learns when to ask again.
+      expect((await again(last.message_id)).last).toEqual({
+        message_id: last.message_id,
+        origin: 'library',
+        wait: expect.any(Number) as number,
+      })
+      ai.settings.fail = false
+      await wake()
+      expect((await again(last.message_id, asOther)).status).toBe(409)
+      expect((await again('1 or 1=1')).status).toBe(400)
+      ai.requests.length = 0
+      expect((await again(last.message_id)).last).toMatchObject({
+        type: 'done',
+        origin: 'ai',
+        message_id: last.message_id,
+      })
+      expect(ai.requests[0]!.turns).toEqual([
+        { role: 'user', content: 'What is the capital of France?' },
+      ])
+      expect(await saved()).toMatchObject([
+        { role: 'user', content: 'What is the capital of France?' },
+        { role: 'assistant', id: last.message_id, origin: 'ai' },
+      ])
+      // An answer of the AI is never replaced, and neither is an earlier one.
+      expect((await again(last.message_id)).status).toBe(409)
+    })
+
+    it('never talks about keys, connections or codes', async () => {
+      const without = createApi(d, null)
+      const client = await without.signIn(student)
+      const token = (await client.auth.getSession()).data.session!.access_token
+      const question = async (message: string) => {
+        const response = await without.fetch('http://test.local/functions/v1/tutor', {
+          method: 'POST',
+          headers: { Authorization: `Bearer ${token}` },
+          body: JSON.stringify({
+            session_id: await newSession(),
+            message,
+            request_id: randomUUID(),
+          }),
+        })
+        return { status: response.status, ...((await response.json()) as { answer: string }) }
+      }
+      const first = await question('What is a list?')
+      // The second time the database already knows that the models rest.
+      const second = await question('What is the capital of France?')
+      for (const { status, answer } of [first, second]) {
+        expect(status).toBe(200)
+        expect(answer).toContain('I cannot write a new explanation at this moment.')
+        expect(answer).not.toMatch(/connect|key|http|error|administrator|many students/i)
+      }
+      expect(second.answer).toContain('nothing that fits your question well')
+      // What really happened is there for the administrator.
+      const [row] = await d.setup('select reason from private.ai_rests limit 1')
+      expect(row).toEqual({ reason: 'no_key' })
+    })
+
+    it('does not count failures of the service against the student', async () => {
+      await d.setup('update ai_limits set per_minute = 3, per_day = 200')
+      await d.setup('delete from ai_requests where user_id = $1', [other])
+      ai.settings.fail = true
+      const session = await newSession(asOther, { subject_id: null })
+      for (let i = 0; i < 5; i++) {
+        await wake()
+        const { last } = await ask(session, `What is a tree, part ${i}?`, asOther)
+        expect(last.origin).toBe('library')
+        expect(JSON.stringify(last)).not.toContain('http_500')
+      }
+      ai.settings.fail = false
+      await wake()
+      expect((await ask(session, 'What is a tree?', asOther)).last.origin).toBe('ai')
+      await d.setup('update ai_limits set per_minute = 100, per_day = 1000')
+    })
+
+    it('answers in the student’s language after the last request of the day', async () => {
+      await d.setup('insert into ai_allowances (user_id, per_day) values ($1, 1)', [other])
+      await d.setup('update learning_preferences set language = null where user_id = $1', [other])
+      const session = await newSession(asOther, { subject_id: null })
+      const { last } = await ask(session, 'ডেডলক কী? deadlock conditions', asOther)
+      expect(last).toMatchObject({ origin: 'library', language: 'bn' })
+      expect(last.answer).toContain('আজকের জন্য তোমার AI উত্তর শেষ')
+      expect(last.answer).toContain('four conditions needed for a deadlock')
+      await d.setup('delete from ai_allowances where user_id = $1', [other])
+    })
   })
 
   it('keeps requests small enough for a free plan', async () => {
@@ -416,6 +555,7 @@ describe('questions, marking and pictures', () => {
     ai.settings.fail = true
     expect((await call('assist', { action: 'grade_attempt', attempt_id: id })).status).toBe(502)
     ai.settings.fail = false
+    await wake()
     expect(
       (await call('assist', { action: 'grade_attempt', attempt_id: id }, asOther)).status,
     ).toBe(404)
@@ -572,9 +712,10 @@ describe('testing a model', () => {
       expect((await test(slot)).last, slot).toMatchObject({ ok: true })
     await use('groq')
     ai.settings.busy = ['openai/gpt-oss-120b']
-    // The backup model must not hide the problem here.
+    // The other models must not hide the problem here, and a test does not make a model rest.
     expect((await test('default')).last).toMatchObject({ ok: false, code: 'http_429' })
-    expect((await test('backup')).last.ok).toBe(true)
+    for (const slot of ['backup', 'spare']) expect((await test(slot)).last.ok, slot).toBe(true)
+    expect(await d.setup('select * from private.ai_rests')).toEqual([])
     await use('openai')
   })
 })

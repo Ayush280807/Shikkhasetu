@@ -64,8 +64,8 @@ function structured(request: GenerateRequest) {
 
 export function fakeProvider() {
   const requests: GenerateRequest[] = []
-  /** busy: model ids that refuse because their limit has been reached. */
-  const settings = { fail: false, cutOff: false, answer: '', busy: [] as string[] }
+  /** busy: model ids that refuse because their limit has been reached, for `wait` seconds. */
+  const settings = { fail: false, cutOff: false, answer: '', busy: [] as string[], wait: 30 }
   const provider: Provider = {
     async embed(_model, texts) {
       if (settings.fail) throw new ProviderError('http_500')
@@ -73,7 +73,7 @@ export function fakeProvider() {
     },
     async *generate(request) {
       requests.push(request)
-      if (settings.busy.includes(request.model)) throw new ProviderError('http_429', 30)
+      if (settings.busy.includes(request.model)) throw new ProviderError('http_429', settings.wait)
       if (settings.fail) throw new ProviderError('http_500')
       const text = request.schema
         ? JSON.stringify(structured(request))

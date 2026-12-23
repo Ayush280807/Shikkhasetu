@@ -11,9 +11,19 @@ import {
   type Usage,
 } from './provider.ts'
 
-export const slots = ['default', 'advanced', 'backup', 'vision', 'embedding'] as const
+export const slots = [
+  'default',
+  'advanced',
+  'backup',
+  'spare',
+  'vision',
+  'speech',
+  'embedding',
+] as const
 export type Slot = (typeof slots)[number]
 export type Services = {
+  /** How many seconds a request may wait for a free model. */
+  patience?: number
   /** Database client with the backend's key. It bypasses RLS, so every query must check the user. */
   db: SupabaseClient
   /** Returns null when no key has been configured for that provider. */
@@ -39,11 +49,16 @@ export class AppError extends Error {
   code: string
   /** The technical reason. Only administrators see it. */
   detail?: string
-  constructor(status: number, code: string, message: string, detail?: string) {
+  /** After how many seconds it is worth trying again. */
+  wait?: number
+  /** The model that refused before it wrote a word. Another one can take over. */
+  refusedBy?: string
+  constructor(status: number, code: string, message: string, detail?: string, wait?: number) {
     super(message)
     this.status = status
     this.code = code
     this.detail = detail
+    this.wait = wait
   }
 }
 
@@ -58,6 +73,7 @@ const refusals: Record<string, [number, string]> = {
   failures: [429, 'Too many of your AI requests failed today. Please try again tomorrow.'],
   month: [429, 'You have used all of this month’s AI requests.'],
   budget: [503, 'The platform has reached its AI budget for this month.'],
+  busy: [503, 'Many people are using the AI right now. Please try again in a few minutes.'],
 }
 const aiUnavailable = (detail?: string) =>
   new AppError(
@@ -85,7 +101,7 @@ function explain(error: unknown) {
       return new AppError(
         503,
         'not_connected',
-        'The AI is not connected yet. An administrator has to add a working key first.',
+        'The AI cannot answer right now. Please try again later.',
         error.code,
       )
     case 'http_413':
@@ -100,10 +116,26 @@ function explain(error: unknown) {
           ? 'The AI has reached its limit for now, because everyone shares it. Please try again later today or tomorrow.'
           : 'Many people are using the AI right now. Wait a minute and try again.',
         error.code,
+        error.wait || undefined,
       )
     default:
       return aiUnavailable(error.code)
   }
+}
+
+/** Problems of the service itself. Another model may still be able to answer. */
+const isServiceFailure = (code: string) =>
+  /^(no_key|network|timeout|stream_ended|provider_failed|http_(400|401|403|404|408|429|5\d\d))$/.test(
+    code,
+  )
+
+/** How many seconds a model is left alone after it refused, so that others are asked at once. */
+function restFor({ code, wait }: ProviderError) {
+  if (code === 'http_429') return Math.ceil(wait) || 20
+  if (/^(no_key|http_40[13])$/.test(code)) return 60
+  if (code === 'http_404') return 900
+  // The request itself may be the reason, so everyone else can still use this model.
+  return code === 'http_400' ? 0 : 15
 }
 
 /** Checks the result of a database call. Details go to the log, never to the user. */
@@ -150,7 +182,7 @@ export async function inputRoom(services: Services) {
     await services.db
       .from('ai_models')
       .select('max_input_tokens')
-      .in('slot', ['default', 'advanced', 'backup'])
+      .in('slot', ['default', 'advanced', 'backup', 'spare'])
       .eq('is_enabled', true)
       .gt('max_input_tokens', 0),
   ) as { max_input_tokens: number }[]
@@ -163,7 +195,7 @@ export const costOf = (model: Model, usage: Usage) =>
     usage.output * model.output_usd) /
   1_000_000
 
-async function begin(services: Services, job: Job, inputTokens: number) {
+async function begin(services: Services, job: Job, inputTokens: number, skip: string[] = []) {
   const result = must(
     await services.db.rpc('begin_ai_request', {
       p_user: job.user,
@@ -171,11 +203,18 @@ async function begin(services: Services, job: Job, inputTokens: number) {
       p_purpose: job.purpose,
       p_slot: job.slot,
       p_input: inputTokens,
+      p_skip: skip,
     }),
-  ) as { error?: string; id: number; model: Model }
+  ) as { error?: string; reason?: string; wait?: number; id: number; model: Model }
   if (result.error) {
     const [status, message] = refusals[result.error]!
-    throw new AppError(status, result.error, message)
+    throw new AppError(
+      status,
+      result.error,
+      message,
+      result.reason ?? undefined,
+      result.wait ?? undefined,
+    )
   }
   const started = Date.now()
   let finished = false
@@ -204,7 +243,11 @@ async function begin(services: Services, job: Job, inputTokens: number) {
   }
 }
 
-type Prompt = Pick<GenerateRequest, 'system' | 'turns' | 'schema'> & { signal?: AbortSignal }
+type Prompt = Pick<GenerateRequest, 'system' | 'turns' | 'schema'> & {
+  signal?: AbortSignal
+  /** The longest answer that makes sense. Free plans count it before the first word is written. */
+  maxOutput?: number
+}
 const TIME_LIMIT_MS = 120_000
 const nothing: Usage = { input: 0, cached: 0, output: 0 }
 
@@ -226,8 +269,13 @@ function fit(prompt: Prompt, room: number) {
 }
 
 /** Streams an answer from one model. The last event says whether the answer was cut off. */
-export async function* generateWith(services: Services, job: Job, prompt: Prompt) {
-  const request = await begin(services, job, fit(prompt, Infinity).size)
+export async function* generateWith(
+  services: Services,
+  job: Job,
+  prompt: Prompt,
+  skip: string[] = [],
+) {
+  const request = await begin(services, job, fit(prompt, Infinity).size, skip)
   const room = request.model.max_input_tokens || Infinity
   const { turns, size } = fit(prompt, room)
   if (size > room) {
@@ -245,7 +293,7 @@ export async function* generateWith(services: Services, job: Job, prompt: Prompt
       system: prompt.system,
       turns,
       schema: prompt.schema,
-      maxOutputTokens: request.model.max_output_tokens,
+      maxOutputTokens: Math.min(request.model.max_output_tokens, prompt.maxOutput ?? Infinity),
       effort: job.slot === 'advanced' ? 'medium' : 'low',
       signal: prompt.signal ? AbortSignal.any([prompt.signal, limit]) : limit,
     })
@@ -263,26 +311,57 @@ export async function* generateWith(services: Services, job: Job, prompt: Prompt
     const code = error instanceof ProviderError ? error.code : (error as Error).name
     console.error('ai', job.purpose, request.model.model, code)
     await request.finish('failed', written ? guess() : nothing, code)
-    throw explain(error)
+    const problem = explain(error)
+    if (!written && error instanceof ProviderError && isServiceFailure(code)) {
+      problem.refusedBy = request.model.slot
+      const seconds = restFor(error)
+      if (seconds && job.purpose !== 'test') {
+        const { provider, model } = request.model
+        must(
+          await services.db.rpc('rest_ai_model', {
+            p_provider: provider,
+            p_model: model,
+            p_seconds: seconds,
+            p_reason: code,
+          }),
+        )
+      }
+    }
+    throw problem
   } finally {
     // Reached without finishing only when the reader stopped early.
     await request.finish('incomplete', guess(), 'stopped')
   }
 }
 
-/** Streams an answer. When the chosen model is busy or down, the backup model answers. */
+/** Streams an answer from the first model that is free. */
 export async function* generate(services: Services, job: Job, prompt: Prompt) {
-  try {
-    yield* generateWith(services, job, prompt)
-  } catch (error) {
-    // These codes come before the first word. The backup model cannot read pictures.
-    const refused = error instanceof AppError && /^http_(429|5\d\d)$/.test(error.detail ?? '')
-    if (!refused || job.slot === 'vision') throw error
+  const refused: string[] = []
+  let patience = services.patience ?? 0
+  let reason: AppError | undefined
+  while (true) {
     try {
-      yield* generateWith(services, { ...job, slot: 'backup' }, prompt)
-    } catch (second) {
-      // Without a backup model, the first problem is the one to show.
-      throw second instanceof AppError && second.code === 'disabled' ? error : second
+      yield* generateWith(services, job, prompt, refused)
+      return
+    } catch (error) {
+      if (!(error instanceof AppError) || prompt.signal?.aborted) throw error
+      if (error.refusedBy) {
+        refused.push(error.refusedBy)
+        reason ??= error
+        continue
+      }
+      const short = error.wait !== undefined && error.wait <= patience
+      if (short && (error.code === 'busy' || error.code === 'minute')) {
+        patience -= error.wait!
+        await new Promise((resolve) => setTimeout(resolve, error.wait! * 1000))
+        refused.length = 0
+        continue
+      }
+      // When every model has refused, the first reason is the one that explains it.
+      if (error.code !== 'busy' || !reason) throw error
+      reason.wait = error.wait ?? reason.wait
+      reason.refusedBy = undefined
+      throw reason
     }
   }
 }

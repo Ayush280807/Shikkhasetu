@@ -181,6 +181,15 @@ export function openai(settings: Settings): Provider {
   }
 }
 
+/** Tells Groq's models to think only as much as needed and to keep their thoughts to themselves. */
+function groqThinking(model: string, effort: GenerateRequest['effort']) {
+  if (model.startsWith('openai/')) return { reasoning_effort: effort, include_reasoning: false }
+  if (!model.startsWith('qwen/')) return {}
+  return effort === 'low'
+    ? { reasoning_effort: 'none' }
+    : { reasoning_effort: 'default', reasoning_format: 'hidden' }
+}
+
 /** Any provider that offers the widely copied "chat completions" format, such as Groq. */
 export function compatible(settings: Settings): Provider {
   const groq = settings.baseUrl.includes('api.groq.com')
@@ -210,7 +219,7 @@ export function compatible(settings: Settings): Provider {
           ],
           max_completion_tokens: request.maxOutputTokens,
           // Other services may refuse fields that they do not know.
-          ...(groq && { reasoning_effort: request.effort, include_reasoning: false }),
+          ...(groq && groqThinking(request.model, request.effort)),
           ...(request.schema && {
             response_format: {
               type: 'json_schema',
