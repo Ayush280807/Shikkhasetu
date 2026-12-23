@@ -113,6 +113,14 @@ export async function createDatabase() {
     return user!.id
   }
 
+  /** Makes this account the owner, as the backend does for the address in its settings. */
+  async function makeOwner(user: string) {
+    const [row] = await setup<{ email: string }>('select email from auth.users where id = $1', [
+      user,
+    ])
+    await asService('select sync_owner($1)', [row!.email])
+  }
+
   /** Completes onboarding for CSE (AI & ML) with the subjects that have units, and returns their ids by code. */
   async function onboard(user: string, options: { memory?: boolean } = {}) {
     const [programme] = await setup<{ id: string }>(
@@ -129,5 +137,5 @@ export async function createDatabase() {
     return Object.fromEntries(subjects.map((s) => [s.code, s.id])) as Record<string, string>
   }
 
-  return { db, as, asService, setup, createUser, onboard, close: () => db.close() }
+  return { db, as, asService, setup, createUser, makeOwner, onboard, close: () => db.close() }
 }

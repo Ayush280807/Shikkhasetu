@@ -1,7 +1,12 @@
 import { createContext, use } from 'react'
 import type { Language } from '@/lib/format'
 
-export type Role = 'student' | 'teacher' | 'admin'
+export type Role = 'student' | 'teacher' | 'reviewer' | 'admin' | 'owner'
+/** Whether someone may open pages for this role. The database checks every action itself. */
+export const covers = (roles: Role[], needed: Role) =>
+  roles.includes(needed) || (needed === 'reviewer' && roles.includes('admin'))
+/** Everyone who works on the platform needs two-step verification. */
+export const isStaff = (roles: Role[]) => covers(roles, 'reviewer')
 export type Me = {
   id: string
   email: string

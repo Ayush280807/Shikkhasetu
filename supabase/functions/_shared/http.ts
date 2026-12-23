@@ -4,12 +4,15 @@ import { AppError, type Services } from './control.ts'
 export type Context = Services & {
   /** Websites allowed to call the backend from a browser. Empty means none. */
   allowedOrigins: string[]
+  /** The address of the owner's account, from the secret OWNER_ADMIN_EMAIL. Empty means none. */
+  ownerEmail: string
   /** Keeps work running after the response has been sent, where the platform supports it. */
   background: (work: Promise<unknown>) => void
 }
 export type Handler = (request: Request, context: Context) => Promise<Response>
 export type Caller = {
   user: string
+  email: string
   /** True when the code from an authenticator app was entered as well as the password. */
   twoStep: boolean
   /** When the password was last entered, in milliseconds. */
@@ -46,14 +49,21 @@ export function readNumber(value: unknown, name: string, min: number, max: numbe
 
 export async function requireRole({ context, user, twoStep }: Caller, ...roles: string[]) {
   const { data } = await context.db.from('user_roles').select('role').eq('user_id', user)
-  // The admin role works only with two-step verification, the same rule as in the database.
+  // Roles that can do more than teach work only with two-step verification, as in the database.
   const held = (data ?? [])
     .map((row) => row.role as string)
-    .filter((role) => role !== 'admin' || twoStep)
+    .filter((role) => role === 'student' || role === 'teacher' || twoStep)
   if (!held.some((role) => roles.includes(role))) {
+    await refuse(context, user, `needs.${roles.join('_or_')}`)
     throw new AppError(403, 'forbidden', 'You do not have permission to do this.')
   }
   return held
+}
+
+/** Notes in the activity log that someone tried what their role does not allow. */
+export async function refuse({ db }: Context, user: string, action: string) {
+  const { error } = await db.rpc('log_refused', { p_actor: user, p_action: action })
+  if (error) console.error('log', error.message)
 }
 
 /** For actions that cannot be undone, so that an unlocked computer is not enough to do them. */
@@ -151,7 +161,8 @@ export function endpoint(action: Action, adminBytes = MAX_BYTES): Handler {
         throw new AppError(403, 'account', 'Your account is not active.')
       }
 
-      const caller = { user: data.user.id, twoStep, signedInAt, context }
+      const { id, email = '' } = data.user
+      const caller = { user: id, email, twoStep, signedInAt, context }
       let limit = MAX_BYTES
       if (Number(request.headers.get('content-length')) > limit && adminBytes > limit) {
         await requireRole(caller, 'admin')

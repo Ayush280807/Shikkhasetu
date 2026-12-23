@@ -178,26 +178,26 @@ describe('pictures', () => {
 })
 
 describe('failed AI requests', () => {
-  const begin = async (slot = 'default') =>
+  const begin = async () =>
     (
       await d.asService<{ r: { id?: number; error?: string } }>(
-        `select begin_ai_request($1, $2, 'tutor', $3, 100) as r`,
-        [asha, randomUUID(), slot],
+        `select begin_ai_request($1, $2, 'tutor', 'default', 100) as r`,
+        [asha, randomUUID()],
       )
     )[0]!.r
-  const fail = async (slot?: string) => {
-    const { id, error } = await begin(slot)
+  const fail = async (reason = 'cut_off') => {
+    const { id, error } = await begin()
     if (id)
-      await d.asService(`select finish_ai_request($1, 'failed', 'cut_off', 9, 0, 9, 0, 9)`, [id])
+      await d.asService(`select finish_ai_request($1, 'failed', $2, 9, 0, 9, 0, 9)`, [id, reason])
     return error
   }
   const later = () =>
     d.setup(`update ai_requests set created_at = created_at - interval '2 minutes'`)
 
-  it('count in the limit per minute, but the backup model may still answer', async () => {
+  it('count in the limit per minute, but not when the AI service was the reason', async () => {
+    for (let i = 0; i < 6; i++) expect(await fail('http_500')).toBeUndefined()
     for (let i = 0; i < 4; i++) expect(await fail()).toBeUndefined()
     expect(await fail()).toBe('minute')
-    expect(await fail('backup')).toBeUndefined()
     await later()
     expect(await fail()).toBeUndefined()
   })
@@ -218,7 +218,11 @@ it('keeps one administrator who can act', async () => {
   expect(await may()).toBe(false)
   const second = await d.createUser('Second', ['admin'])
   expect(await may()).toBe(true)
+  await d.makeOwner(admin)
+  // The owner stays, even when there are other administrators.
+  expect(await may()).toBe(false)
   await d.as(admin, `select admin_set_status($1, 'suspended')`, [second])
+  await d.asService(`select sync_owner('')`)
   expect(await may()).toBe(false)
 })
 

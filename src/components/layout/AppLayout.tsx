@@ -5,7 +5,7 @@ import { Notice } from '@/components/ui/feedback'
 import { useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
 import { usePlatform } from '@/lib/platform'
-import { type Area, areaNames, areaOf, areas, areasFor } from './areas'
+import { type Area, areaNames, areaOf, areasFor, groupsFor } from './areas'
 import { CommandMenu } from './CommandMenu'
 import { Logo } from './Logo'
 import { ThemeToggle } from './ThemeToggle'
@@ -124,7 +124,7 @@ export function AppLayout() {
             aria-label={areaNames[area]}
             className="grid content-start gap-4 lg:-mx-3 lg:-mt-1.5 lg:min-h-24 lg:flex-1 lg:gap-3 lg:scroll-py-3 lg:overflow-y-auto lg:overscroll-contain lg:px-3 lg:pt-1.5 lg:pb-3 lg:[scrollbar-width:thin]"
           >
-            {areas[area].map(({ group, items }) => (
+            {groupsFor(area, me.roles).map(({ group, items }) => (
               <div key={group}>
                 {group && <p className="px-3 pb-1 text-sm font-semibold text-muted">{group}</p>}
                 <ul className="grid gap-0.5">
@@ -210,7 +210,10 @@ export function AppLayout() {
 
 /** The most used pages, within reach of a thumb. */
 function BottomBar({ area, onOpen }: { area: Area; onOpen: () => void }) {
-  const items = areas[area].flatMap((group) => group.items).filter((item) => item.short)
+  const { roles } = useMe()
+  const items = groupsFor(area, roles)
+    .flatMap((group) => group.items)
+    .filter((item) => item.short)
   return (
     <nav
       aria-label="Quick access"

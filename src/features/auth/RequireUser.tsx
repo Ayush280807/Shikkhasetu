@@ -1,10 +1,20 @@
+import { useQueryClient } from '@tanstack/react-query'
+import { useEffect } from 'react'
 import { Navigate, Outlet, useLocation } from 'react-router'
 import { PageLoading } from '@/app/PageLoading'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Notice } from '@/components/ui/feedback'
-import { type Role, useAuth } from './auth'
+import { covers, isStaff, type Role, useAuth } from './auth'
 import { signOut } from './session'
+import { useStaff } from './staff'
+
+const only: Partial<Record<Role, string>> = {
+  teacher: 'approved teachers',
+  reviewer: 'the ShikkhaSetu team',
+  admin: 'administrators',
+  owner: 'the owner of the platform',
+}
 
 /**
  * Sends people to the right place before showing a page. This is for convenience only:
@@ -49,23 +59,18 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
       </Message>
     )
   }
-  // Administrators may only manage the platform, so they do not need a study profile.
-  const ready = auth.me.onboarded || auth.me.roles.includes('admin')
+  // The team may only manage the platform, so they do not need a study profile.
+  const ready = auth.me.onboarded || isStaff(auth.me.roles) || /^\/admin(\/|$)/.test(pathname)
   if (!ready && !onboarding) return <Navigate to="/onboarding" replace />
   if (auth.me.onboarded && onboarding) return <Navigate to="/app" replace />
-  if (role && !auth.me.roles.includes(role)) {
+  if (role && !covers(auth.me.roles, role))
+    return role === 'teacher' ? <NoAccess role={role} /> : <Door role={role} />
+  if (role && role !== 'teacher' && !auth.me.twoStep) {
     return (
-      <Message title="You do not have access to this page">
-        <p>This area is only for {role === 'admin' ? 'administrators' : 'approved teachers'}.</p>
-      </Message>
-    )
-  }
-  if (role === 'admin' && !auth.me.twoStep) {
-    return (
-      <Message title="Protect your administrator account first">
+      <Message title="Protect your account first">
         <p>
-          Administrators can change other people’s access, so they must sign in with their password
-          and a code from an authenticator app. It takes about two minutes to set up.
+          The administration can change other people’s access, so you need your password and a code
+          from an authenticator app to open it. It takes about two minutes to set up.
         </p>
         <ButtonLink to="/app/settings#two-step" className="mt-4">
           Set up two-step verification
@@ -74,6 +79,23 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
     )
   }
   return <Outlet />
+}
+
+const NoAccess = ({ role }: { role: Role }) => (
+  <Message title="You do not have access to this page">
+    <p>This page is only for {only[role]}.</p>
+  </Message>
+)
+
+/** The person may be the owner who has not opened the administration before, so the server decides. */
+function Door({ role }: { role: Role }) {
+  const queries = useQueryClient()
+  const staff = useStaff()
+  const isNew = staff.data?.is_owner ?? false
+  useEffect(() => {
+    if (isNew) void queries.invalidateQueries({ queryKey: ['me'] })
+  }, [isNew, queries])
+  return staff.isPending || isNew ? <PageLoading /> : <NoAccess role={role} />
 }
 
 function Message({ title, children }: { title: string; children: React.ReactNode }) {

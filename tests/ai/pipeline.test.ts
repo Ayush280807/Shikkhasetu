@@ -23,6 +23,7 @@ beforeAll(async () => {
   student = await d.createUser('Student')
   other = await d.createUser('Other')
   admin = await d.createUser('Admin', ['admin'])
+  await d.makeOwner(admin)
   teacher = await d.createUser('Teacher', ['teacher'])
   subjects = await d.onboard(student, { memory: true })
   for (const user of [other, admin, teacher]) await d.onboard(user)

@@ -36,7 +36,9 @@ const check = (ok: unknown, message: string) => {
 const d = await createDatabase()
 const ai = fakeProvider()
 const api = createApi(d, ai.provider, base)
-await d.createUser('Admin', ['admin'])
+// An ordinary account. The address in the server's settings makes it the owner.
+await d.createUser('Admin')
+api.nameOwner('admin@example.test')
 await d.setup(`update auth.users set password = $1 where email = 'admin@example.test'`, [password])
 await d.setup('update public.ai_limits set per_minute = 60, per_day = 200')
 
@@ -211,6 +213,7 @@ const visitor = await person('Visitor')
 const student = await person('Rina Das')
 const teacher = await person('Arun Sen')
 const admin = await person('Admin')
+const reviewer = await person('Mita')
 
 const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = [
   [
@@ -579,7 +582,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
-    'admin logs in, approves the teacher and verifies the syllabus',
+    'owner gets the role from the server, approves the teacher and verifies the syllabus',
     admin,
     async (p) => {
       const google = p.page.getByRole('button', { name: 'Continue with Google' })
@@ -598,7 +601,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.page.getByRole('alert').first().waitFor()
       await logIn(p, 'admin@example.test')
       // The password alone does not open the admin area.
-      await p.heading('Protect your administrator account first')
+      await p.heading('Protect your account first')
       await p.link('Set up two-step verification')
       await p.click('Set up two-step verification')
       const secret = await p.page.locator('code').innerText()
@@ -843,6 +846,40 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.see('The account spam@example.test was deleted.')
       const left = await d.setup(`select 1 from auth.users where email = 'spam@example.test'`)
       check(!left.length, 'the deleted account still exists')
+    },
+  ],
+  [
+    'reviewer corrects a question and sees nothing else',
+    reviewer,
+    async (p) => {
+      await d.createUser('Mita', ['reviewer'])
+      await d.setup(`update auth.users set password = $1 where email = 'mita@example.test'`, [
+        password,
+      ])
+      await p.go('/admin')
+      await logIn(p, 'mita@example.test')
+      await p.heading('Protect your account first')
+      await p.link('Set up two-step verification')
+      await p.click('Set up two-step verification')
+      await p.fill('Six-digit code', totpCode(await p.page.locator('code').innerText()))
+      await p.click('Turn on')
+      await p.see(/Logging in needs your password and a code/)
+      await p.go('/admin')
+      await p.heading('Review')
+      check(!(await p.page.getByRole('link', { name: 'Users and roles' }).count()), 'users shown')
+      await p.audit('review')
+      for (const path of ['/admin/users', '/admin/settings', '/admin/ai']) {
+        await p.go(path)
+        await p.heading('You do not have access to this page')
+      }
+      await p.go('/admin/important-questions')
+      await p.page.getByRole('main').getByRole('listitem').getByRole('link').first().click()
+      await p.click('Edit')
+      await p.fill('Topic', 'Corrected topic')
+      await p.click('Save')
+      await p.see('Corrected topic')
+      check(!(await p.page.getByRole('button', { name: 'Delete' }).count()), 'delete is offered')
+      await p.close()
     },
   ],
   [

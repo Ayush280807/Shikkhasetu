@@ -7,7 +7,7 @@ import { Card } from '@/components/ui/Page'
 import { UserError } from '@/lib/data'
 import { db } from '@/lib/supabase'
 import { signOut } from './session'
-import { useMe } from './auth'
+import { isStaff, useMe } from './auth'
 
 const messages: Record<string, string> = {
   mfa_verification_failed:
@@ -126,7 +126,7 @@ export function TwoStepSettings() {
                   onConfirm={() => remove.mutate(active.id)}
                 >
                   Your password alone will be enough to log in.
-                  {me.roles.includes('admin') &&
+                  {isStaff(me.roles) &&
                     ' You will not be able to open the admin area until you turn it on again.'}
                 </ConfirmButton>
               </div>
@@ -173,7 +173,7 @@ export function TwoStepSettings() {
               <p>
                 Off. Turn this on to ask for a code from your phone as well as your password, so a
                 stolen password is not enough to get in.
-                {me.roles.includes('admin') && ' Administrators need it to open the admin area.'}
+                {isStaff(me.roles) && ' You need it to open the admin area.'}
               </p>
               <Button className="mt-4" busy={start.isPending} onClick={() => start.mutate()}>
                 Set up two-step verification

@@ -5,6 +5,7 @@ import {
   endpoint,
   invalid,
   readId,
+  refuse,
   requireRecentSignIn,
   requireRole,
 } from '../_shared/http.ts'
@@ -53,7 +54,7 @@ async function deleteOwn(input: Input) {
     throw new AppError(
       409,
       'last_admin',
-      'You are the only administrator. Give another person the role first.',
+      'You are the owner or the only administrator. Another person has to take over first.',
     )
   }
   await deleteAccount(context, user)
@@ -68,6 +69,17 @@ async function administer(input: Input) {
   const { db } = context
   const target = readId(body.user_id, 'Account')
   if (target === user) throw invalid('Use Settings and privacy to change your own account.')
+  const roles = must(await db.from('user_roles').select('role').eq('user_id', target))
+  if (roles.some((row) => row.role === 'admin' || row.role === 'owner')) {
+    if (!must(await db.rpc('is_owner_account', { p_user: user }))) {
+      await refuse(context, user, `${String(body.action)}.administrator`)
+      throw new AppError(
+        403,
+        'owner_only',
+        'Only the owner can change the account of an administrator.',
+      )
+    }
+  }
   const found = await db.auth.admin.getUserById(target)
   if (found.error || !found.data.user)
     throw new AppError(404, 'not_found', 'This account no longer exists.')
@@ -92,7 +104,6 @@ async function administer(input: Input) {
       const typed = typeof body.confirm === 'string' ? body.confirm.trim().toLowerCase() : ''
       if (typed !== found.data.user.email?.toLowerCase())
         throw invalid('Type the email address of this account to confirm.')
-      const roles = must(await db.from('user_roles').select('role').eq('user_id', target))
       if (roles.some((row) => row.role === 'admin'))
         throw new AppError(
           409,
@@ -120,6 +131,36 @@ async function administer(input: Input) {
   }
 }
 
+/**
+ * Called when someone opens the administration. The owner is whoever has the confirmed address
+ * from the secret OWNER_ADMIN_EMAIL, so this is also where a new owner gets the role.
+ */
+async function enter(input: Input) {
+  const { user, email, twoStep, signedInAt, context } = input
+  const { db, ownerEmail } = context
+  const isNamed = Boolean(ownerEmail) && email.toLowerCase() === ownerEmail.trim().toLowerCase()
+  const held = must(await db.from('user_roles').select('role').eq('user_id', user))
+  const isStaff = held.some((row) => row.role !== 'student' && row.role !== 'teacher')
+  if (!isNamed && !isStaff) await requireRole(input, 'reviewer', 'admin')
+  must(await db.rpc('sync_owner', { p_email: ownerEmail }))
+  if (twoStep)
+    must(
+      await db.rpc('log_staff_visit', {
+        p_actor: user,
+        p_signed_in: new Date(signedInAt).toISOString(),
+      }),
+    )
+  return {
+    is_owner: must(await db.rpc('is_owner_account', { p_user: user })) as boolean,
+    has_owner: must(await db.rpc('has_owner')) as boolean,
+    owner_is_named: Boolean(ownerEmail),
+  }
+}
+
 export const handler = endpoint((input) =>
-  input.body.action === undefined ? deleteOwn(input) : administer(input),
+  input.body.action === undefined
+    ? deleteOwn(input)
+    : input.body.action === 'enter'
+      ? enter(input)
+      : administer(input),
 )

@@ -11,6 +11,7 @@ beforeAll(async () => {
   student = await d.createUser('Student')
   teacher = await d.createUser('Teacher', ['teacher'])
   admin = await d.createUser('Admin', ['admin'])
+  await d.makeOwner(admin)
   subjects = await d.onboard(student)
 }, 60_000)
 afterAll(() => d.close())
@@ -325,7 +326,7 @@ describe('AI limits', () => {
       d.setup<{ slot: string; provider: string }>(
         'select slot, provider from ai_models order by slot',
       )
-    await expect(d.as(student, `select use_ai_preset('groq')`)).rejects.toThrow(/permission/)
+    await expect(d.as(student, `select use_ai_preset('groq')`)).rejects.toThrow(/owner/)
     await expect(d.as(admin, `select use_ai_preset('other')`)).rejects.toThrow(/listed/)
     expect((await models()).every((m) => m.provider === 'openai')).toBe(true)
     await d.as(admin, `select use_ai_preset('groq')`)

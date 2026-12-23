@@ -10,7 +10,7 @@ import {
 import { type RefObject, useEffect, useId, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router'
 import { useMe } from '@/features/auth/auth'
-import { areaNames, areaOf, areas, areasFor } from './areas'
+import { areaNames, areaOf, areasFor, groupsFor } from './areas'
 
 type Command = { key: string; label: string; note: string; icon: LucideIcon; run: () => void }
 
@@ -41,7 +41,7 @@ export function CommandMenu({ dialog }: { dialog: RefObject<HTMLDialogElement | 
   const mine = areasFor(me.roles).sort((a, b) => Number(b === here) - Number(a === here))
   const pages: Command[] = [
     ...mine.flatMap((area) =>
-      areas[area].flatMap(({ items }) =>
+      groupsFor(area, me.roles).flatMap(({ items }) =>
         items.map(({ to, label, icon }) => ({
           key: to,
           label,

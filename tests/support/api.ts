@@ -492,6 +492,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     db: connect(SECRET),
     provider: () => provider,
     allowedOrigins: [url],
+    ownerEmail: '',
     background: (work) => void background.push(work),
   }
 
@@ -521,6 +522,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     connect,
     files,
     enableGoogle: () => void (googleEnabled = true),
+    nameOwner: (email: string) => void (context.ownerEmail = email),
     settle: () => Promise.all(background.splice(0)),
   }
 }

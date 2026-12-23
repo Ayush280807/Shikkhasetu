@@ -131,9 +131,22 @@ export const routes: RouteObject[] = [
                 ],
               },
               {
-                element: <RequireUser role="admin" />,
+                element: <RequireUser role="reviewer" />,
                 children: [
                   page('/admin', () => import('@/features/admin/HomePage'), 'AdminHomePage'),
+                  page('/admin/important-questions', examSets, 'QuestionSetsPage'),
+                  page('/admin/important-questions/:id', examSets, 'QuestionSetPage'),
+                  page(
+                    '/admin/reports',
+                    () => import('@/features/admin/ReportsPage'),
+                    'ReportsPage',
+                  ),
+                  page('/admin/logs', () => import('@/features/admin/LogsPage'), 'LogsPage'),
+                ],
+              },
+              {
+                element: <RequireUser role="admin" />,
+                children: [
                   page('/admin/users', people, 'UsersPage'),
                   page('/admin/users/:id', () => import('@/features/admin/UserPage'), 'UserPage'),
                   page('/admin/teachers', people, 'TeacherApplicationsPage'),
@@ -150,20 +163,17 @@ export const routes: RouteObject[] = [
                     () => import('@/features/admin/QuestionBankPage'),
                     'QuestionBankPage',
                   ),
-                  page('/admin/important-questions', examSets, 'QuestionSetsPage'),
-                  page('/admin/important-questions/:id', examSets, 'QuestionSetPage'),
+                  page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
+                ],
+              },
+              {
+                element: <RequireUser role="owner" />,
+                children: [
                   page(
                     '/admin/ai',
                     () => import('@/features/admin/AiSettingsPage'),
                     'AiSettingsPage',
                   ),
-                  page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
-                  page(
-                    '/admin/reports',
-                    () => import('@/features/admin/ReportsPage'),
-                    'ReportsPage',
-                  ),
-                  page('/admin/logs', () => import('@/features/admin/LogsPage'), 'LogsPage'),
                   page(
                     '/admin/settings',
                     () => import('@/features/admin/PlatformSettingsPage'),

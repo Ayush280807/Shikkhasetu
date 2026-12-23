@@ -102,6 +102,8 @@ export function UserPage() {
                 </Link>
                 .
               </Notice>
+            ) : user.roles.includes('admin') && !me.roles.includes('owner') ? (
+              <Notice>Only the owner can change the account of an administrator.</Notice>
             ) : (
               <Controls user={user} />
             )}
@@ -126,9 +128,11 @@ export function UserPage() {
               ) : (
                 <p className="text-muted">No administrator has changed this account.</p>
               )}
-              <Link to={`/admin/logs?by=${user.id}`} className="mt-4 inline-block text-link">
-                What this person changed
-              </Link>
+              {me.roles.includes('owner') && (
+                <Link to={`/admin/logs?by=${user.id}`} className="mt-4 inline-block text-link">
+                  What this person changed
+                </Link>
+              )}
             </Section>
           </Page>
         ) : (
@@ -239,35 +243,58 @@ function Row({ title, note, button, variant = 'secondary', ask, warning, confirm
   )
 }
 
+const jobs = {
+  teacher: {
+    title: 'Teacher',
+    label: 'teacher',
+    note: 'Can create classes and see the results of students who join them.',
+    given: 'a teacher',
+    warning: 'will be able to create classes and use the AI to write questions.',
+  },
+  reviewer: {
+    title: 'Reviewer',
+    label: 'reviewer',
+    note: 'Can check questions, answer content reports and review what others sent in. Cannot see or change accounts. Needs two-step verification.',
+    given: 'a reviewer',
+    warning: 'will be able to mark content as checked and to answer reports.',
+  },
+  admin: {
+    title: 'Administrator',
+    label: 'administrator',
+    note: 'Can change accounts and all content, but not the AI settings, the platform settings or other administrators. Needs two-step verification.',
+    given: 'an administrator',
+    warning:
+      'will be able to change accounts and all content. Give this role only to someone you trust completely.',
+  },
+}
+
 function Controls({ user }: { user: Account }) {
+  const me = useMe()
   const name = user.full_name || user.email
-  const setRole = (role: Role, grant: boolean) => async () => {
+  const setRole = (role: keyof typeof jobs, grant: boolean) => async () => {
     await load(db().rpc('admin_set_role', { p_user: user.id, p_role: role, p_grant: grant }))
-    return grant
-      ? `${name} is now ${role === 'admin' ? 'an administrator' : 'a teacher'}.`
-      : 'The role was removed.'
+    return grant ? `${name} is now ${jobs[role].given}.` : 'The role was removed.'
   }
   const account = (action: string, done: string) => async () => {
     await backend('account', { action, user_id: user.id })
     return done
   }
-  const roles: Control[] = (['teacher', 'admin'] as const).map((role) => {
+  // Only the owner decides who is an administrator.
+  const mine = (['teacher', 'reviewer', 'admin'] as const).filter(
+    (role) => role !== 'admin' || me.roles.includes('owner'),
+  )
+  const roles: Control[] = mine.map((role) => {
     const has = user.roles.includes(role)
-    const label = role === 'admin' ? 'administrator' : 'teacher'
+    const { title, label, note, warning } = jobs[role]
     return {
-      title: role === 'admin' ? 'Administrator' : 'Teacher',
-      note:
-        role === 'admin'
-          ? 'Can change accounts, content, AI settings and the budget. Needs two-step verification.'
-          : 'Can create classes and see the results of students who join them.',
+      title,
+      note,
       button: `${has ? 'Remove' : 'Make'} ${label}`,
       variant: has ? 'danger' : 'secondary',
       ask: `${has ? 'Remove' : 'Give'} the ${label} role?`,
       warning: has
         ? `${name} can no longer use the ${label} pages. Nothing is deleted.`
-        : role === 'admin'
-          ? `${name} will be able to change everything on this website, as you can. Give this role only to someone you trust completely.`
-          : `${name} will be able to create classes and use the AI to write questions.`,
+        : `${name} ${warning}`,
       confirm: has ? 'Remove role' : 'Give role',
       run: setRole(role, !has),
     }

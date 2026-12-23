@@ -332,7 +332,7 @@ it('checks the caller in every function that runs with extra rights', async () =
     `select p.proname as name from pg_proc p
      where p.pronamespace = 'public'::regnamespace and p.prosecdef
        and has_function_privilege('authenticated', p.oid, 'execute')
-       and (p.prosrc !~ 'private\\.(require_role|is_active|has_role|teaches)\\('
+       and (p.prosrc !~ 'private\\.(require_(role|owner|reviewer)|is_active|has_role|teaches)\\('
          or p.proconfig is distinct from array['search_path=""'])
      order by 1`,
   )

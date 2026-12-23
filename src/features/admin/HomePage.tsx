@@ -1,12 +1,15 @@
 import { useQuery } from '@tanstack/react-query'
-import { CircleAlert, CircleCheck } from 'lucide-react'
+import { CircleAlert, CircleCheck, KeyRound } from 'lucide-react'
 import { type ReactNode, useState } from 'react'
 import { Link } from 'react-router'
 import { aiFeatures } from '@/components/AiNotice'
 import { type Point, RankedBars, TimeChart } from '@/components/ui/Charts'
-import { Empty, Loaded } from '@/components/ui/feedback'
+import { groupsFor } from '@/components/layout/areas'
+import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Segmented } from '@/components/ui/fields'
 import { Card, List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
+import { useMe } from '@/features/auth/auth'
+import { useStaff } from '@/features/auth/staff'
 import { load } from '@/lib/data'
 import {
   formatAgo,
@@ -21,7 +24,7 @@ import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { AccountSwitches, AiSwitch, useAiKeys, useAiSettings } from './controls'
 
-type Overview = Record<
+type Counts = Record<
   | 'users'
   | 'new_users_7d'
   | 'teachers'
@@ -69,9 +72,54 @@ function useMissingKeys() {
 }
 
 export function AdminHomePage() {
+  const { roles } = useMe()
+  return roles.includes('admin') ? <Overview /> : <ReviewerHome />
+}
+
+/** Reviewers see only what they can work on. */
+function ReviewerHome() {
+  const { roles } = useMe()
+  const pages = groupsFor('admin', roles).flatMap(({ items }) => items.filter((item) => !item.end))
+  return (
+    <Page title="Review" intro="Thank you for checking what students learn from.">
+      <List>
+        {pages.map(({ to, label }) => (
+          <li key={to}>
+            <RowLink to={to}>
+              <span className="font-semibold text-heading">{label}</span>
+            </RowLink>
+          </li>
+        ))}
+      </List>
+    </Page>
+  )
+}
+
+/** Without an owner nobody can change the most sensitive settings. */
+function OwnerNotice() {
+  const staff = useStaff().data
+  if (!staff || staff.has_owner) return null
+  return (
+    <Notice tone="warning">
+      <p className="flex items-center gap-2 font-semibold">
+        <KeyRound aria-hidden="true" className="size-5" />
+        This platform has no owner yet
+      </p>
+      <p className="mt-1">
+        {staff.owner_is_named
+          ? 'The address in OWNER_ADMIN_EMAIL has no active account with a confirmed email address. Register with it, or correct the address.'
+          : 'Save the address of the owner’s account as OWNER_ADMIN_EMAIL in Supabase, under Edge Functions and Secrets. Then open this page with that account.'}{' '}
+        Until then nobody can change the AI settings, the platform settings or administrators.
+      </p>
+    </Notice>
+  )
+}
+
+function Overview() {
+  const isOwner = useMe().roles.includes('owner')
   const overview = useQuery({
     queryKey: ['admin-overview'],
-    queryFn: () => load<Overview>(db().rpc('admin_overview')),
+    queryFn: () => load<Counts>(db().rpc('admin_overview')),
   })
   const system = useQuery({
     queryKey: ['admin-system'],
@@ -79,15 +127,20 @@ export function AdminHomePage() {
   })
   return (
     <Page title="Administration" wide>
-      <div className="grid grid-cols-1 items-start gap-9 xl:grid-cols-[minmax(0,1fr)_24rem] xl:gap-8">
+      <OwnerNotice />
+      <div
+        className={`grid grid-cols-1 items-start gap-9 xl:gap-8 ${isOwner ? 'xl:grid-cols-[minmax(0,1fr)_24rem]' : ''}`}
+      >
         <Section title="Needs your attention">
           <Loaded query={overview}>
-            {(data) => <Tasks overview={data} system={system.data} />}
+            {(data) => <Tasks overview={data} system={system.data} isOwner={isOwner} />}
           </Loaded>
         </Section>
-        <Section title="Quick controls">
-          <Controls />
-        </Section>
+        {isOwner && (
+          <Section title="Quick controls">
+            <Controls />
+          </Section>
+        )}
       </div>
       <Loaded query={overview}>
         {(o) => (
@@ -126,10 +179,12 @@ export function AdminHomePage() {
   )
 }
 
-function Tasks({ overview: o, system }: { overview: Overview; system?: System }) {
+type TasksProps = { overview: Counts; system?: System; isOwner: boolean }
+
+function Tasks({ overview: o, system, isOwner }: TasksProps) {
   const missing = useMissingKeys()
   const tasks: { label: string; to: string; count?: number; note?: string }[] = [
-    ...missing.map((service) => ({
+    ...(isOwner ? missing : []).map((service) => ({
       label: `Save a key for ${services[service]}`,
       to: '/admin/ai',
       note: 'The AI tutor cannot answer before that.',

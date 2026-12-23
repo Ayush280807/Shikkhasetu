@@ -218,8 +218,26 @@ describe('an administrator', () => {
     expect((await act('delete_user', target, ' Leaver@Example.test ')).body).toEqual({ done: true })
     expect(await d.setup('select 1 from profiles where id = $1', [target])).toEqual([])
     expect(await log()).toEqual({ action: 'user.delete', actor_id: admin, entity_id: target })
+  })
+
+  it('cannot act on another administrator. Only the owner can', async () => {
     const colleague = await d.createUser('Colleague', ['admin'])
-    expect((await act('delete_user', colleague, 'colleague@example.test')).status).toBe(409)
+    const confirm = 'colleague@example.test'
+    for (const action of ['delete_user', 'confirm_email', 'remove_two_step'])
+      expect((await act(action, colleague, confirm)).status, action).toBe(403)
+    const refused = await d.setup<{ action: string; actor_id: string }>(
+      `select action, actor_id from activity_logs where outcome = 'refused' order by id desc limit 1`,
+    )
+    expect(refused).toEqual([{ action: 'remove_two_step.administrator', actor_id: admin }])
+    const owner = await d.createUser('Owner')
+    await d.makeOwner(owner)
+    const asOwner = await api.signIn(owner)
+    expect((await act('confirm_email', colleague, undefined, asOwner)).status).toBe(200)
+    // The role has to be removed first, so nobody deletes an administrator by accident.
+    expect((await act('delete_user', colleague, confirm, asOwner)).status).toBe(409)
+    // Nobody can remove the owner's account, not even the owner.
+    expect((await act('delete_user', owner, 'owner@example.test')).status).toBe(403)
+    expect((await call('account', { confirm: 'DELETE' }, asOwner)).status).toBe(409)
   })
 
   it('confirms an address, and helps someone who lost their phone', async () => {
@@ -243,5 +261,54 @@ describe('an administrator', () => {
     const target = await d.createUser('Later')
     const old = await api.signIn(admin, 'aal2', 13 * 60)
     expect((await act('confirm_email', target, undefined, old)).status).toBe(403)
+  })
+})
+
+describe('opening the administration', () => {
+  const enter = (client: SupabaseClient) => call('account', { action: 'enter' }, client)
+
+  it('makes the account with the address from the server settings the owner', async () => {
+    const boss = await d.createUser('Boss')
+    const asBoss = await api.signIn(boss)
+    // Without the setting the account is an ordinary one, and the attempt is noted.
+    api.nameOwner('')
+    expect((await enter(asBoss)).status).toBe(403)
+    expect((await enter(asAdmin)).body).toEqual({
+      is_owner: false,
+      has_owner: false,
+      owner_is_named: false,
+    })
+    api.nameOwner(' Boss@Example.test')
+    expect((await enter(asStudent)).status).toBe(403)
+    // An ordinary administrator may be first. The role still goes to the right account.
+    expect((await enter(asAdmin)).body).toMatchObject({ is_owner: false, has_owner: true })
+    expect((await enter(asBoss)).body).toEqual({
+      is_owner: true,
+      has_owner: true,
+      owner_is_named: true,
+    })
+    const log = `select actor_id from activity_logs where action = 'staff.enter' and actor_id = $1`
+    await enter(asBoss)
+    // One entry for each time someone logs in, and none without the second step.
+    expect(await d.setup(log, [boss])).toHaveLength(1)
+    await d.setup(`update activity_logs set actor_id = null where actor_id = $1`, [boss])
+    expect((await enter(await api.signIn(boss, 'aal1'))).body).toMatchObject({ is_owner: true })
+    expect(await d.setup(log, [boss])).toHaveLength(0)
+    // The next setting takes the role away again.
+    api.nameOwner('admin@example.test')
+    expect((await enter(asBoss)).body).toMatchObject({ is_owner: false, has_owner: true })
+    expect(await d.setup(`select user_id from user_roles where role = 'owner'`)).toEqual([
+      { user_id: admin },
+    ])
+    api.nameOwner('')
+  })
+
+  it('does not trust an address that is not confirmed', async () => {
+    const fake = await d.createUser('Fake')
+    const asFake = await api.signIn(fake)
+    await d.setup('update auth.users set email_confirmed_at = null where id = $1', [fake])
+    api.nameOwner('fake@example.test')
+    expect((await enter(asFake)).body).toMatchObject({ is_owner: false, has_owner: false })
+    api.nameOwner('')
   })
 })

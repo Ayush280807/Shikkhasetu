@@ -21,7 +21,7 @@ import {
   UserCheck,
   Users,
 } from 'lucide-react'
-import type { Role } from '@/features/auth/auth'
+import { covers, isStaff, type Role } from '@/features/auth/auth'
 
 export type Item = {
   to: string
@@ -29,6 +29,8 @@ export type Item = {
   icon: LucideIcon
   /** Only this exact address counts as open, not the pages below it. */
   end?: boolean
+  /** The role that this page of the administration needs. Without one, every administrator. */
+  needs?: Role
   /** A shorter name for the bar at the bottom of a phone. Items without one are in the menu. */
   short?: string
 }
@@ -88,7 +90,16 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
   admin: [
     {
       group: '',
-      items: [{ to: '/admin', label: 'Overview', icon: House, end: true, short: 'Home' }],
+      items: [
+        {
+          to: '/admin',
+          label: 'Overview',
+          icon: House,
+          end: true,
+          short: 'Home',
+          needs: 'reviewer',
+        },
+      ],
     },
     {
       group: 'People',
@@ -104,22 +115,45 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
         { to: '/admin/academic', label: 'Academic structure', icon: BookOpen },
         { to: '/admin/documents', label: 'Documents', icon: FileText },
         { to: '/admin/questions', label: 'Question bank', icon: Library },
-        { to: '/admin/important-questions', label: 'Important questions', icon: ListChecks },
-        { to: '/admin/reports', label: 'Content reports', icon: Flag, short: 'Reports' },
+        {
+          to: '/admin/important-questions',
+          label: 'Important questions',
+          icon: ListChecks,
+          needs: 'reviewer',
+        },
+        {
+          to: '/admin/reports',
+          label: 'Content reports',
+          icon: Flag,
+          short: 'Reports',
+          needs: 'reviewer',
+        },
       ],
     },
     {
       group: 'AI',
       items: [
-        { to: '/admin/ai', label: 'AI settings and budget', icon: SlidersHorizontal, short: 'AI' },
+        {
+          to: '/admin/ai',
+          label: 'AI settings and budget',
+          icon: SlidersHorizontal,
+          short: 'AI',
+          needs: 'owner',
+        },
         { to: '/admin/usage', label: 'AI usage', icon: Coins },
       ],
     },
     {
       group: 'Website',
       items: [
-        { to: '/admin/settings', label: 'Platform settings', icon: Settings, short: 'Settings' },
-        { to: '/admin/logs', label: 'Activity log', icon: Activity },
+        {
+          to: '/admin/settings',
+          label: 'Platform settings',
+          icon: Settings,
+          short: 'Settings',
+          needs: 'owner',
+        },
+        { to: '/admin/logs', label: 'Activity log', icon: Activity, needs: 'reviewer' },
       ],
     },
   ],
@@ -131,5 +165,13 @@ export const areaOf = (pathname: string): Area =>
 
 export const areasFor = (roles: Role[]) =>
   (['app', 'teach', 'admin'] as const).filter(
-    (area) => area === 'app' || roles.includes(area === 'teach' ? 'teacher' : 'admin'),
+    (area) => area === 'app' || (area === 'teach' ? roles.includes('teacher') : isStaff(roles)),
   )
+/** The pages of an area that someone with these roles can use. */
+export const groupsFor = (area: Area, roles: Role[]) =>
+  areas[area]
+    .map(({ group, items }) => ({
+      group,
+      items: items.filter((item) => area !== 'admin' || covers(roles, item.needs ?? 'admin')),
+    }))
+    .filter(({ items }) => items.length)

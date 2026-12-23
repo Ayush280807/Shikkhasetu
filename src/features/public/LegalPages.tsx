@@ -70,9 +70,9 @@ const privacy = [
           <li>
             Administrators see your name, email and roles, your stream, semester and college, when
             you joined and last logged in, how much you use each part, the classes you teach, and
-            any text that is reported to them. The website gives them no way to open your
-            conversations, pictures or quiz answers. Whoever manages the database itself has
-            technical access to what is stored in it.
+            any text that is reported to them. Reviewers see only the reported text. The website
+            gives them no way to open your conversations, pictures or quiz answers. Whoever manages
+            the database itself has technical access to what is stored in it.
           </li>
         </ul>
         <p>These companies may process data outside India. We do not sell your data.</p>

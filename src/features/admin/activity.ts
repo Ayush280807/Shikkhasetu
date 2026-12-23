@@ -9,6 +9,14 @@ const actions: Record<string, string> = {
   'user.delete': 'Deleted an account',
   'user.confirm_email': 'Confirmed an email address',
   'user.remove_two_step': 'Removed two-step verification',
+  'staff.enter': 'Logged in and opened the administration',
+  'needs.owner': 'Tried something that only the owner may do',
+  'needs.admin': 'Tried something that only administrators may do',
+  'needs.reviewer_or_admin': 'Tried to open the administration',
+  'needs.teacher_or_admin': 'Tried something that only teachers may do',
+  'delete_user.administrator': 'Tried to delete the account of an administrator',
+  'confirm_email.administrator': 'Tried to confirm the address of an administrator',
+  'remove_two_step.administrator': 'Tried to remove the two-step verification of an administrator',
   'teacher.apply': 'Applied for teacher tools',
   'teacher.approve': 'Approved a teacher',
   'teacher.reject': 'Did not approve a teacher',
@@ -46,7 +54,7 @@ const verbs: Record<string, string> = { insert: 'Added', update: 'Changed', dele
 
 /** Which records belong to each filter of the log. */
 export const logKinds: Record<string, string[]> = {
-  people: ['user'],
+  people: ['user', 'access'],
   classes: ['class'],
   content: [...Object.keys(things), 'resource', 'subject', 'report'],
   settings: ['ai_models', 'ai_limits', 'platform_settings'],

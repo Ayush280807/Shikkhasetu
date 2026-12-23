@@ -150,13 +150,13 @@ const features = [
     icon: SlidersHorizontal,
     items: [
       'A control centre with accounts, activity, AI use and the state of the system',
-      'Teacher approval, roles, suspension and an AI limit for a single person',
-      'Switches for new accounts, teacher applications and every AI feature',
+      'Teacher approval, reviewers, suspension and an AI limit for a single person',
+      'One owner, who alone chooses administrators and controls the AI, its budget and the switches',
       'Syllabus versions with their official source and a verification step',
       'Important questions to correct, and to mark as checked once a teacher has read them',
       'Document import with text review and approval before the tutor can cite anything',
       'AI models, request limits, a monthly budget and usage records',
-      'Content reports, and an activity log to search and download',
+      'Content reports, and an activity log that nobody can change',
     ],
   },
 ]

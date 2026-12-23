@@ -1,9 +1,11 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
+import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ActionError, Empty, Loaded } from '@/components/ui/feedback'
 import { Select, TextField } from '@/components/ui/fields'
 import { List, Page, Pager } from '@/components/ui/Page'
+import { useMe } from '@/features/auth/auth'
 import { useAddress } from '@/lib/address'
 import { toCsv } from '@/lib/csv'
 import { load, loadPage, useAction } from '@/lib/data'
@@ -19,6 +21,7 @@ type Entry = {
   entity: string
   entity_id: string | null
   details: Record<string, unknown>
+  outcome: 'done' | 'refused' | 'failed'
   created_at: string
 }
 const SIZE = 50
@@ -55,29 +58,37 @@ async function findNames(ids: (string | null)[]) {
   }
   return names
 }
+const outcomes = { done: 'Done', refused: 'Refused', failed: 'Failed' }
+/** Entries without a person come from the server, or from an account that no longer exists. */
 const who = (entry: Entry, names: Map<string, string>) =>
-  names.get(entry.actor_id ?? '') ?? 'Deleted account'
+  names.get(entry.actor_id ?? '') ??
+  (entry.details.by === 'server settings' ? 'Server settings' : 'Deleted account')
 
 export function LogsPage() {
+  const isOwner = useMe().roles.includes('owner')
   const { get, set, page, setPage } = useAddress()
   const kind = Object.hasOwn(logKinds, get('kind')) ? get('kind') : ''
   const by = get('by')
   const from = startOf(get('from'))
   const to = startOf(get('to'), 1)
-  const filtered = Boolean(kind || by || from || to)
+  const outcome = Object.hasOwn(outcomes, get('outcome')) ? get('outcome') : ''
+  const filtered = Boolean(kind || by || from || to || outcome)
 
   function entries(first: number, last: number) {
     let query = db()
       .from('activity_logs')
-      .select('id, actor_id, action, entity, entity_id, details, created_at', { count: 'exact' })
+      .select('id, actor_id, action, entity, entity_id, details, outcome, created_at', {
+        count: 'exact',
+      })
     if (kind) query = query.in('entity', logKinds[kind]!)
     if (by) query = query.eq('actor_id', by)
+    if (outcome) query = query.eq('outcome', outcome)
     if (from) query = query.gte('created_at', from)
     if (to) query = query.lt('created_at', to)
     return loadPage<Entry>(query.order('id', { ascending: false }).range(first, last))
   }
   const logs = useQuery({
-    queryKey: ['logs', kind, by, from, to, page],
+    queryKey: ['logs', kind, by, from, to, outcome, page],
     placeholderData: (previous) => previous,
     queryFn: async () => {
       const found = await entries(page * SIZE, page * SIZE + SIZE - 1)
@@ -97,11 +108,12 @@ export function LogsPage() {
     saveFile(
       `activity-log-${new Date().toISOString().slice(0, 10)}.csv`,
       toCsv([
-        ['Time (UTC)', 'Person', 'What', 'Record', 'Record ID', 'Details'],
+        ['Time (UTC)', 'Person', 'What', 'Outcome', 'Record', 'Record ID', 'Details'],
         ...rows.map((row) => [
           row.created_at,
           who(row, names),
           describeAction(row.action),
+          row.outcome,
           row.entity,
           row.entity_id ?? '',
           describeDetails(row.details),
@@ -114,20 +126,25 @@ export function LogsPage() {
   return (
     <Page
       title="Activity log"
-      intro="What administrators and teachers changed, newest first. Nobody can edit or delete an entry here."
+      intro={`${isOwner ? 'What the team and teachers changed, and what was refused' : 'What you changed'}, newest first. Nobody can edit or delete an entry.`}
       actions={
         <Button variant="secondary" busy={download.isPending} onClick={() => download.mutate()}>
           Download as CSV
         </Button>
       }
     >
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <Select
           label="Show"
-          className="max-sm:col-span-2"
           value={kind}
           onChange={(event) => set({ kind: event.target.value })}
           options={[['', 'Everything'], ...Object.entries(kindNames)]}
+        />
+        <Select
+          label="Outcome"
+          value={outcome}
+          onChange={(event) => set({ outcome: event.target.value })}
+          options={[['', 'Any'], ...Object.entries(outcomes)]}
         />
         <TextField
           label="From"
@@ -181,6 +198,11 @@ export function LogsPage() {
                                 {name}
                               </Link>
                             </>
+                          )}
+                          {row.outcome !== 'done' && (
+                            <span className="ml-2 inline-block">
+                              <Badge tone="sun">{outcomes[row.outcome]}</Badge>
+                            </span>
                           )}
                         </p>
                         <p className="text-sm break-words text-muted">

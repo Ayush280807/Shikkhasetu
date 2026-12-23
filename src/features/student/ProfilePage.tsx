@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button'
 import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { TextArea, TextField } from '@/components/ui/fields'
 import { Card, Page, Section } from '@/components/ui/Page'
-import { useMe } from '@/features/auth/auth'
+import { isStaff, useMe } from '@/features/auth/auth'
 import { load, useAction } from '@/lib/data'
 import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
@@ -57,7 +57,7 @@ export function TeacherForm() {
   })
   const platform = usePlatform()
   // Someone who only teaches gives their name and consent here instead of a study profile.
-  const isSetup = !me.onboarded && !me.roles.includes('admin')
+  const isSetup = !me.onboarded && !isStaff(me.roles)
   const apply = useAction(async (form: Record<string, string>) => {
     const details = {
       p_institution: form.institution,

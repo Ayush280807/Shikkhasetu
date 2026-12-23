@@ -25,9 +25,26 @@ type UserRow = {
   total: number
 }
 const SIZE = 25
-const roleNames = { student: 'Student', teacher: 'Teacher', admin: 'Administrator' }
-const roleTones = { student: 'outline', teacher: 'teal', admin: 'navy' } as const
-const roleFilter = { teacher: 'Teachers', admin: 'Administrators', student: 'Students' }
+const roleNames = {
+  student: 'Student',
+  teacher: 'Teacher',
+  reviewer: 'Reviewer',
+  admin: 'Administrator',
+  owner: 'Owner',
+}
+const roleTones = {
+  student: 'outline',
+  teacher: 'teal',
+  reviewer: 'teal',
+  admin: 'navy',
+  owner: 'sun',
+} as const
+const roleFilter = {
+  teacher: 'Teachers',
+  reviewer: 'Reviewers',
+  admin: 'Administrators',
+  student: 'Students',
+}
 const stateFilter = {
   new: 'Joined in the last 7 days',
   unconfirmed: 'Email not confirmed',

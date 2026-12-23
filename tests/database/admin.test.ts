@@ -4,7 +4,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 import { createDatabase, type Database } from '../support/database'
 
 let d: Database
-let asha: string, bimal: string, teacher: string, admin: string
+let asha: string, bimal: string, teacher: string, admin: string, owner: string
 
 beforeAll(async () => {
   d = await createDatabase()
@@ -12,6 +12,8 @@ beforeAll(async () => {
   bimal = await d.createUser('Bimal')
   teacher = await d.createUser('Teacher', ['teacher'])
   admin = await d.createUser('Admin', ['admin'])
+  owner = await d.createUser('Owner')
+  await d.makeOwner(owner)
   await d.onboard(asha)
   await d.onboard(bimal)
 }, 60_000)
@@ -21,7 +23,7 @@ const denied = /permission|only/i
 const lastLog = async () =>
   (
     await d.as<{ action: string; details: Record<string, unknown> }>(
-      admin,
+      owner,
       'select action, details from activity_logs order by id desc limit 1',
     )
   )[0]!
@@ -55,7 +57,8 @@ it('refuses every administrator function to everyone else', async () => {
   }
   for (const table of ['platform_settings', 'ai_limits']) {
     const column = table === 'ai_limits' ? 'is_enabled' : 'signups_open'
-    expect(await d.as(teacher, `update ${table} set ${column} = false returning 1`)).toEqual([])
+    for (const who of [teacher, admin])
+      expect(await d.as(who, `update ${table} set ${column} = false returning 1`)).toEqual([])
   }
   expect(await d.as(teacher, 'select * from ai_allowances')).toEqual([])
   await expect(
@@ -64,7 +67,7 @@ it('refuses every administrator function to everyone else', async () => {
 })
 
 describe('switches', () => {
-  const set = (values: string) => d.as(admin, `update platform_settings set ${values}`)
+  const set = (values: string) => d.as(owner, `update platform_settings set ${values}`)
 
   it('close registration where accounts are made', async () => {
     await set('signups_open = false')
@@ -93,31 +96,31 @@ describe('switches', () => {
   })
 
   it('pause one AI feature and leave the others on', async () => {
-    await d.as(admin, `update ai_limits set paused = '{tutor}'`)
+    await d.as(owner, `update ai_limits set paused = '{tutor}'`)
     expect((await begin(asha)).error).toBe('paused')
     expect((await begin(asha, 'grading')).id).toBeTruthy()
     expect(
       (await d.as<{ r: { paused: string[] } }>(asha, 'select my_ai_usage() as r'))[0]!.r.paused,
     ).toEqual(['tutor'])
-    await expect(d.as(admin, `update ai_limits set paused = '{everything}'`)).rejects.toThrow()
-    await d.as(admin, `update ai_limits set paused = '{}'`)
+    await expect(d.as(owner, `update ai_limits set paused = '{everything}'`)).rejects.toThrow()
+    await d.as(owner, `update ai_limits set paused = '{}'`)
   })
 
   it('are written to the log with the old and the new value', async () => {
-    await d.as(admin, 'update ai_limits set per_day = 33')
+    await d.as(owner, 'update ai_limits set per_day = 33')
     expect(await lastLog()).toEqual({
       action: 'ai_limits.update',
       details: { per_day: '20 → 33' },
     })
-    await d.as(admin, `update ai_models set is_enabled = false where slot = 'backup'`)
+    await d.as(owner, `update ai_models set is_enabled = false where slot = 'backup'`)
     expect((await lastLog()).details).toEqual({ slot: 'backup', is_enabled: 'true → false' })
     const [{ n: before }] = (await d.setup<{ n: number }>(
       'select count(*)::int as n from activity_logs',
     )) as [{ n: number }]
     // Saving without a change is not worth an entry.
-    await d.as(admin, 'update ai_limits set per_day = 33')
+    await d.as(owner, 'update ai_limits set per_day = 33')
     expect(await d.setup('select count(*)::int as n from activity_logs')).toEqual([{ n: before }])
-    await d.as(admin, 'update ai_limits set per_day = 20')
+    await d.as(owner, 'update ai_limits set per_day = 20')
   })
 })
 
@@ -194,7 +197,9 @@ it('finds accounts by role and state', async () => {
         [search, role, state],
       )
     ).map((user) => user.full_name)
-  expect(await list('admin', null)).toEqual(['Admin'])
+  // The owner is an administrator as well.
+  expect(await list('admin', null)).toEqual(['Owner', 'Admin'])
+  expect(await list('owner', null)).toEqual(['Owner'])
   expect(await list(null, 'suspended')).toEqual([])
   await d.setup(`update auth.users set email_confirmed_at = null where id = $1`, [bimal])
   expect(await list(null, 'unconfirmed')).toHaveLength(1)
@@ -242,7 +247,7 @@ it('counts real activity in the figures', async () => {
   const [system] = await d.as<{ r: Record<string, number> }>(admin, 'select admin_system() as r')
   expect(system!.r).toMatchObject({
     accounts: people!.n,
-    administrators: 1,
+    administrators: 2,
     administrators_ready: 0,
     suspended: 0,
     failures_24h: 0,

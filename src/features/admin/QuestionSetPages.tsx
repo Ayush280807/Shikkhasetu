@@ -9,6 +9,7 @@ import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { Card, Disclosure, List, Page, Pager, RowLink, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
+import { useMe } from '@/features/auth/auth'
 import { asList, type ExamQuestion, inParts } from '@/features/exam/exam'
 import { useStreams } from '@/features/student/academics'
 import { useAddress } from '@/lib/address'
@@ -156,6 +157,8 @@ export function QuestionSetPage() {
 }
 
 function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
+  // Reviewers correct questions. Adding, deleting and moving them is for administrators.
+  const isAdmin = useMe().roles.includes('admin')
   const [editing, setEditing] = useState<string | null>(null)
   // The address of a reported question ends with its id.
   const reported = useLocation().hash.slice(1)
@@ -202,13 +205,15 @@ function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
       }
     >
       <ActionError error={review.error ?? remove.error} />
-      <Papers set={set.id} />
+      {isAdmin && <Papers set={set.id} />}
       <Section
         title="Questions"
         action={
-          <Button size="small" onClick={() => setEditing(editing === 'new' ? null : 'new')}>
-            Add a question
-          </Button>
+          isAdmin && (
+            <Button size="small" onClick={() => setEditing(editing === 'new' ? null : 'new')}>
+              Add a question
+            </Button>
+          )
         }
       >
         <div className="grid gap-4">
@@ -254,15 +259,17 @@ function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
                     >
                       Edit
                     </Button>
-                    <ConfirmButton
-                      label="Delete"
-                      title="Delete this question?"
-                      confirm="Delete question"
-                      busy={remove.isPending && remove.variables === question.id}
-                      onConfirm={() => remove.mutate(question.id)}
-                    >
-                      It disappears from every paper that uses this set.
-                    </ConfirmButton>
+                    {isAdmin && (
+                      <ConfirmButton
+                        label="Delete"
+                        title="Delete this question?"
+                        confirm="Delete question"
+                        busy={remove.isPending && remove.variables === question.id}
+                        onConfirm={() => remove.mutate(question.id)}
+                      >
+                        It disappears from every paper that uses this set.
+                      </ConfirmButton>
+                    )}
                   </div>
                 </div>
               )}
@@ -270,7 +277,7 @@ function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
           ))}
         </div>
       </Section>
-      <SavedAnswers questions={questions} />
+      {isAdmin && <SavedAnswers questions={questions} />}
     </Page>
   )
 }
