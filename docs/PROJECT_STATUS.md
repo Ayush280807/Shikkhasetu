@@ -2,7 +2,7 @@
 
 **Updated:** 23 December 2026, version 0.9.0
 
-The complete product is built and tested on the development PC. **It is not usable by students yet**, because no database, sign-in service or AI key is connected. The live website still shows the older Phase 1 landing page until version 0.9 is deployed.
+The complete product is built and tested on the development PC. **It is not usable by students yet**, because no database, sign-in service or AI key is connected. Version 0.9 is live at https://shikkhasetu-learn.vercel.app, where the public pages and sample lesson work and registration says that accounts are not open yet.
 
 ## Completed and tested
 
@@ -47,7 +47,7 @@ The complete product is built and tested on the development PC. **It is not usab
 ## Next actions
 
 1. Create the Supabase project and apply the migrations and functions.
-2. Add the OpenAI key and the website settings, deploy, and make the first administrator.
+2. Add the OpenAI key and the website settings, redeploy, and make the first administrator.
 3. Test real questions in three languages and adjust.
 4. Verify the syllabus, approve questions and add documents.
 5. Create staging and run the load test.
