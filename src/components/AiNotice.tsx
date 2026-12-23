@@ -10,6 +10,9 @@ const features = {
   questions: 'Writing questions with AI is',
   grading: 'Marking written answers with AI is',
   exam_answer: 'Writing full answers with AI is',
+  paper: 'Reading question papers with AI is',
+  news: 'Writing summaries with AI is',
+  voice: 'Voice input is',
 }
 export type AiFeature = keyof typeof features
 export const aiFeatures = {
@@ -18,9 +21,19 @@ export const aiFeatures = {
   questions: 'Writing questions',
   grading: 'Marking written answers',
   exam_answer: 'Full answers to important questions',
+  paper: 'Reading question papers',
+  news: 'Summaries of notices',
+  voice: 'Voice input',
 } as const satisfies Record<AiFeature, string>
 
-type Usage = { per_day: number; used_today: number; is_enabled: boolean; paused: string[] }
+type Usage = {
+  per_day: number
+  used_today: number
+  is_enabled: boolean
+  paused: string[]
+  /** The service that turns speech into text. Null while voice input is off. */
+  voice: 'compatible' | 'openai' | null
+}
 
 export const useAiUsage = () =>
   useQuery({
@@ -41,6 +54,8 @@ export function AiNotice({ feature }: { feature: AiFeature }) {
           : 'Please try again later.'}
       </Notice>
     )
+  // Papers have a limit of their own, because one paper needs many requests.
+  if (feature === 'paper') return null
   const left = Math.max(data.per_day - data.used_today, 0)
   if (!left)
     return (

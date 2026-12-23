@@ -60,7 +60,7 @@ export default function Markdown({ children }: { children: string }) {
             </a>
           ),
           table: ({ children }) => (
-            <div tabIndex={0} role="region" aria-label="Table" className="overflow-x-auto">
+            <div tabIndex={0} role="region" aria-label="Table" className="relative overflow-x-auto">
               <table>{children}</table>
             </div>
           ),

@@ -40,7 +40,10 @@ const quizPages = () => import('@/features/teacher/QuizPages')
 const people = () => import('@/features/admin/PeoplePages')
 const documents = () => import('@/features/admin/DocumentPages')
 const imports = () => import('@/features/admin/ImportPages')
+const paperPage = () => import('@/features/papers/PaperPage')
 const examSets = () => import('@/features/admin/QuestionSetPages')
+const newsPages = () => import('@/features/news/NewsPages')
+const newsReview = () => import('@/features/news/ReviewNews')
 
 export const routes: RouteObject[] = [
   {
@@ -88,6 +91,25 @@ export const routes: RouteObject[] = [
                 '/app/practice',
                 () => import('@/features/student/PracticePage'),
                 'PracticePage',
+              ),
+              page('/app/papers', () => import('@/features/papers/PapersPage'), 'PapersPage'),
+              page(
+                '/app/papers/add',
+                () => import('@/features/papers/AddPapersPage'),
+                'AddPapersPage',
+              ),
+              page(
+                '/app/papers/report',
+                () => import('@/features/papers/ReportPage'),
+                'ReportPage',
+              ),
+              page('/app/papers/:id', paperPage, 'PaperPage'),
+              page('/app/news', newsPages, 'NewsPage'),
+              page('/app/news/:id', newsPages, 'NewsItemPage'),
+              page(
+                '/app/notifications',
+                () => import('@/features/news/NotificationsPage'),
+                'NotificationsPage',
               ),
               page('/app/quizzes', () => import('@/features/student/QuizzesPage'), 'QuizzesPage'),
               page(
@@ -138,6 +160,14 @@ export const routes: RouteObject[] = [
                 element: <RequireUser role="reviewer" />,
                 children: [
                   page('/admin', () => import('@/features/admin/HomePage'), 'AdminHomePage'),
+                  page(
+                    '/admin/papers',
+                    () => import('@/features/papers/PapersToReview'),
+                    'PapersToReview',
+                  ),
+                  page('/admin/papers/:id', paperPage, 'PaperPage'),
+                  page('/admin/news', newsReview, 'ReviewNewsPage'),
+                  page('/admin/news/:id', newsReview, 'ReviewNewsItemPage'),
                   page('/admin/important-questions', examSets, 'QuestionSetsPage'),
                   page('/admin/important-questions/:id', examSets, 'QuestionSetPage'),
                   page(
@@ -154,6 +184,12 @@ export const routes: RouteObject[] = [
                   page('/admin/users', people, 'UsersPage'),
                   page('/admin/users/:id', () => import('@/features/admin/UserPage'), 'UserPage'),
                   page('/admin/teachers', people, 'TeacherApplicationsPage'),
+                  page('/admin/news/new', newsReview, 'NewNewsItemPage'),
+                  page(
+                    '/admin/news/sources',
+                    () => import('@/features/news/SourcesPage'),
+                    'SourcesPage',
+                  ),
                   page('/admin/classes', people, 'AllClassesPage'),
                   page(
                     '/admin/academic',

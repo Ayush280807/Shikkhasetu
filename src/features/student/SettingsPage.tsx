@@ -294,8 +294,8 @@ function Uploads() {
   )
 }
 
-/** Table, the column that holds the person's id, and a unique column to page through. */
-const exported: [table: string, owner: string | null, order: string][] = [
+/** Table, the column that holds the person's id, a unique column to page through, and what belongs to each row. */
+const exported: [table: string, owner: string | null, order: string, parts?: string][] = [
   ['profiles', 'id', 'id'],
   ['student_enrolments', 'user_id', 'user_id'],
   ['student_subjects', 'user_id', 'subject_id'],
@@ -310,17 +310,25 @@ const exported: [table: string, owner: string | null, order: string][] = [
   // Row Level Security already limits this one to the person's own answers.
   ['attempt_answers', null, 'attempt_id, question_id'],
   ['assignment_submissions', 'student_id', 'id'],
+  ['past_papers', 'user_id', 'id', 'past_paper_pages (*), past_questions (*)'],
+  ['question_marks', 'user_id', 'question_id'],
+  ['news_marks', 'user_id', 'item_id'],
+  ['university_follows', 'user_id', 'university_id'],
+  ['notifications', 'user_id', 'id'],
+  ['notification_preferences', 'user_id', 'user_id'],
 ]
 
 function YourData() {
   const me = useMe()
   const download = useAction(async () => {
     const data: Record<string, unknown> = { exported_at: new Date().toISOString(), email: me.email }
-    for (const [table, owner, order] of exported) {
+    for (const [table, owner, order, parts] of exported) {
       const rows: unknown[] = []
       // The server returns at most 1,000 rows at a time.
       while (true) {
-        let query = db().from(table).select('*')
+        let query = db()
+          .from(table)
+          .select(parts ? `*, ${parts}` : '*')
         if (owner) query = query.eq(owner, me.id)
         for (const column of order.split(', ')) query = query.order(column)
         const part = await load<unknown[]>(query.range(rows.length, rows.length + 999))
@@ -334,7 +342,9 @@ function YourData() {
   return (
     <Section title="Your data">
       <Card>
-        <p>Download your profile, conversations, notes and results as a JSON file.</p>
+        <p>
+          Download your profile, conversations, notes, question papers and results as a JSON file.
+        </p>
         <Button
           variant="secondary"
           size="small"

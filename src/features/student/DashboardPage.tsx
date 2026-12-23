@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/Button'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
+import { useNews } from '@/features/news/news'
+import { NewsForYou } from '@/features/news/NewsList'
 import { formatCount, formatDate, formatDateTime, modes, plural } from '@/lib/format'
 import { practiceLink, reviseLink, useCurriculum, useDashboard } from './academics'
 
@@ -29,6 +31,7 @@ export function DashboardPage() {
   const me = useMe()
   const dashboard = useDashboard()
   const studies = useCurriculum()
+  const news = useNews({ view: 'mine', category: '', query: '', page: 0 }, 3)
   return (
     <Page
       title={me.name ? `Welcome, ${me.name.split(' ')[0]}` : 'Welcome'}
@@ -104,6 +107,8 @@ export function DashboardPage() {
                 </List>
               </Section>
             )}
+
+            <NewsForYou news={news.data} />
 
             <div className="grid gap-8 lg:grid-cols-2">
               <Section title="Continue learning">

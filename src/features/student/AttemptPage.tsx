@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router'
+import { Link, useParams } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
@@ -21,7 +21,9 @@ type Question = {
   options: string[]
   hint: string
   points: number
-  origin: 'ai' | 'author' | 'dataset'
+  origin: 'ai' | 'author' | 'dataset' | 'paper'
+  /** For a question of an earlier examination: when it was asked. */
+  source: string | null
   /** An administrator checked this question. */
   checked: boolean
   topic: string | null
@@ -161,6 +163,7 @@ function Taking({ attempt, ahead }: { attempt: Attempt; ahead: number }) {
               <legend className="mb-2 flex flex-wrap items-center gap-2 font-semibold text-muted">
                 Question {i + 1} of {attempt.questions.length}, {plural(q.points, 'point')}
                 {q.origin === 'ai' && !q.checked && <Badge tone="sun">AI-generated</Badge>}
+                {q.origin === 'paper' && <Badge tone="teal">{q.source}</Badge>}
               </legend>
               <RichText>{q.prompt}</RichText>
               <div className="mt-4 grid gap-2.5">
@@ -290,6 +293,7 @@ function Results({ attempt }: { attempt: Attempt }) {
                 {q.score !== null && ` of ${q.points}`}
                 {q.graded_by === 'ai' && <Badge tone="sun">Marked by AI</Badge>}
                 {q.graded_by === 'teacher' && <Badge tone="teal">Marked by teacher</Badge>}
+                {q.origin === 'paper' && <Badge tone="outline">{q.source}</Badge>}
               </div>
               <RichText>{q.prompt}</RichText>
               {q.kind === 'mcq' ? (
@@ -334,6 +338,21 @@ function Results({ attempt }: { attempt: Attempt }) {
                     <Part title="Feedback">
                       <RichText>{q.feedback}</RichText>
                     </Part>
+                  )}
+                  {q.origin === 'paper' && !attempt.is_teacher && (
+                    <p className="text-muted">
+                      The paper has no model answer, so the AI solved the question itself before it
+                      marked yours.{' '}
+                      <Link
+                        to="/app/tutor?mode=explain"
+                        state={{
+                          send: `Show me how to answer this examination question:\n\n${q.prompt}`,
+                        }}
+                        className="text-link"
+                      >
+                        Ask the tutor for a full answer
+                      </Link>
+                    </p>
                   )}
                   {q.model_answer && (
                     <Part title="Model answer">

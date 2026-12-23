@@ -336,6 +336,8 @@ describe('AI limits', () => {
       { slot: 'default', provider: 'compatible' },
       { slot: 'embedding', provider: 'builtin' },
       { slot: 'spare', provider: 'compatible' },
+      { slot: 'speech', provider: 'compatible' },
+      { slot: 'speech_backup', provider: 'compatible' },
       { slot: 'vision', provider: 'compatible' },
     ])
     // The search model cannot write answers.

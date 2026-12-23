@@ -50,11 +50,6 @@ export const gradeSchema = {
     ),
   }),
 }
-export const imageSchema = {
-  name: 'picture_text',
-  schema: object({ text, unclear_parts: list(text) }),
-}
-
 const points: Record<Kind, number> = { mcq: 1, short: 3, long: 5, code: 5 }
 
 /** Keeps only sound questions. Returns null when fewer than half are usable. */
@@ -108,12 +103,4 @@ export function parseGrades(value: GradesReply, maxScores: number[]) {
     }
   })
   return grades.includes(null) ? null : (grades as { score: number; feedback: string }[])
-}
-
-export function parseImage(value: { text: string; unclear_parts: string[] }) {
-  if (typeof value.text !== 'string') return null
-  return {
-    text: value.text.trim().slice(0, 20000),
-    unclear_parts: value.unclear_parts.map(String).slice(0, 30),
-  }
 }

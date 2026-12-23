@@ -7,6 +7,7 @@ import {
   type GenerateRequest,
   type Provider,
   ProviderError,
+  type Recording,
   type Turn,
   type Usage,
 } from './provider.ts'
@@ -18,6 +19,7 @@ export const slots = [
   'spare',
   'vision',
   'speech',
+  'speech_backup',
   'embedding',
 ] as const
 export type Slot = (typeof slots)[number]
@@ -72,6 +74,10 @@ const refusals: Record<string, [number, string]> = {
   day: [429, 'You have used all of today’s AI requests. They reset at midnight, Indian time.'],
   failures: [429, 'Too many of your AI requests failed today. Please try again tomorrow.'],
   month: [429, 'You have used all of this month’s AI requests.'],
+  spoken: [
+    429,
+    'You have used all of today’s voice input. Please type. It starts again at midnight, Indian time.',
+  ],
   budget: [503, 'The platform has reached its AI budget for this month.'],
   busy: [503, 'Many people are using the AI right now. Please try again in a few minutes.'],
 }
@@ -225,6 +231,7 @@ async function begin(services: Services, job: Job, inputTokens: number, skip: st
       status: 'ok' | 'incomplete' | 'failed',
       usage: Usage,
       error: string | null = null,
+      seconds = 0,
     ) {
       if (finished) return
       finished = true
@@ -235,12 +242,44 @@ async function begin(services: Services, job: Job, inputTokens: number, skip: st
         p_input: usage.input,
         p_cached: usage.cached,
         p_output: usage.output,
-        p_cost: costOf(result.model, usage),
+        // Speech is paid by the hour.
+        p_cost: seconds ? (seconds * result.model.input_usd) / 3600 : costOf(result.model, usage),
         p_latency: Date.now() - started,
+        p_seconds: Math.round(seconds * 10) / 10,
       })
       if (saved.error) console.error('usage log', saved.error.message)
     },
   }
+}
+
+/** Notes a failure, and gives a model of a service that has a problem a rest. */
+async function fail(
+  services: Services,
+  job: Job,
+  request: Awaited<ReturnType<typeof begin>>,
+  error: unknown,
+  used: Usage,
+) {
+  const code = error instanceof ProviderError ? error.code : (error as Error).name
+  console.error('ai', job.purpose, request.model.model, code)
+  await request.finish('failed', used, code)
+  const problem = explain(error)
+  if (used === nothing && error instanceof ProviderError && isServiceFailure(code)) {
+    problem.refusedBy = request.model.slot
+    const seconds = restFor(error)
+    if (seconds && job.purpose !== 'test') {
+      const { provider, model } = request.model
+      must(
+        await services.db.rpc('rest_ai_model', {
+          p_provider: provider,
+          p_model: model,
+          p_seconds: seconds,
+          p_reason: code,
+        }),
+      )
+    }
+  }
+  return problem
 }
 
 type Prompt = Pick<GenerateRequest, 'system' | 'turns' | 'schema'> & {
@@ -308,26 +347,7 @@ export async function* generateWith(
       await request.finish('incomplete', guess(), 'stopped')
       return
     }
-    const code = error instanceof ProviderError ? error.code : (error as Error).name
-    console.error('ai', job.purpose, request.model.model, code)
-    await request.finish('failed', written ? guess() : nothing, code)
-    const problem = explain(error)
-    if (!written && error instanceof ProviderError && isServiceFailure(code)) {
-      problem.refusedBy = request.model.slot
-      const seconds = restFor(error)
-      if (seconds && job.purpose !== 'test') {
-        const { provider, model } = request.model
-        must(
-          await services.db.rpc('rest_ai_model', {
-            p_provider: provider,
-            p_model: model,
-            p_seconds: seconds,
-            p_reason: code,
-          }),
-        )
-      }
-    }
-    throw problem
+    throw await fail(services, job, request, error, written ? guess() : nothing)
   } finally {
     // Reached without finishing only when the reader stopped early.
     await request.finish('incomplete', guess(), 'stopped')
@@ -388,6 +408,32 @@ export async function generateJson<T, Raw>(
   }
   if (value === null) throw aiUnavailable()
   return value
+}
+
+/** The website records at 4,000 bytes a second. Used when the provider does not tell the length. */
+const BYTES_PER_SECOND = 4000
+
+/** Turns speech into text with the first voice model that is free. Only the text comes back. */
+export async function transcribe(services: Services, job: Job, recording: Recording) {
+  const expected = Math.ceil(recording.sound.size / BYTES_PER_SECOND)
+  const refused: string[] = []
+  while (true) {
+    const request = await begin(services, job, expected, refused)
+    try {
+      if (!request.provider) throw new ProviderError('no_key')
+      const { text, seconds = expected } = await request.provider.transcribe(
+        request.model.model,
+        recording,
+        AbortSignal.timeout(45_000),
+      )
+      await request.finish('ok', nothing, null, seconds)
+      return text
+    } catch (error) {
+      const problem = await fail(services, job, request, error, nothing)
+      if (!problem.refusedBy || job.purpose === 'test') throw problem
+      refused.push(problem.refusedBy)
+    }
+  }
 }
 
 export async function embed(services: Services, job: Omit<Job, 'slot'>, texts: string[]) {

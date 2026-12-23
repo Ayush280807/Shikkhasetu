@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest'
-import { looksLikeImage } from '../../supabase/functions/assist/handler'
+import { looksLikeImage } from '../../supabase/functions/_shared/picture'
 import { parseGrades, parseQuestions } from '../../supabase/functions/assist/schemas'
 import { chunkPages, cleanText } from '../../supabase/functions/_shared/chunk'
 import { clip, estimateTokens } from '../../supabase/functions/_shared/control'

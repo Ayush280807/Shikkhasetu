@@ -19,8 +19,19 @@ export type GenerateRequest = {
 export type GenerateEvent =
   { type: 'text'; text: string } | { type: 'end'; usage: Usage; incomplete: boolean }
 
+/** A short recording, in one of the kinds that browsers make. */
+export type Recording = {
+  sound: Blob
+  type: 'webm' | 'ogg' | 'mp4' | 'wav'
+  /** Set when the person chose the language. Otherwise the model finds out. */
+  language?: 'en' | 'bn' | 'hi'
+}
+/** What was said. The length is only known when the provider reports it. */
+export type Spoken = { text: string; seconds?: number }
+
 export interface Provider {
   generate(request: GenerateRequest): AsyncGenerator<GenerateEvent>
+  transcribe(model: string, recording: Recording, signal?: AbortSignal): Promise<Spoken>
   embed(
     model: string,
     texts: string[],
@@ -45,11 +56,16 @@ export const EMBEDDING_SIZE = 1536
 type Settings = { baseUrl: string; apiKey: string; fetch?: typeof fetch }
 
 async function call(settings: Settings, path: string, body: unknown, signal?: AbortSignal) {
+  const isForm = body instanceof FormData
   const send = () =>
     (settings.fetch ?? fetch)(`${settings.baseUrl}${path}`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${settings.apiKey}` },
-      body: JSON.stringify(body),
+      headers: {
+        Authorization: `Bearer ${settings.apiKey}`,
+        // The browser or server adds the right header to a form by itself.
+        ...(!isForm && { 'Content-Type': 'application/json' }),
+      },
+      body: isForm ? body : JSON.stringify(body),
       signal,
     })
   let response: Response
@@ -122,10 +138,49 @@ async function embed(settings: Settings, model: string, texts: string[], signal?
   return { vectors, tokens: Number(result.usage?.total_tokens ?? 0) }
 }
 
+type Segment = { text: string; no_speech_prob?: number; avg_logprob?: number }
+/**
+ * Speech models invent words for silence. The numbers they report, with the limits of Whisper's
+ * own program, show which parts were only silence or noise.
+ */
+const isSilence = ({ no_speech_prob = 0, avg_logprob = 0 }: Segment) =>
+  no_speech_prob > 0.6 && avg_logprob < -1
+
+async function transcribe(
+  settings: Settings,
+  model: string,
+  { sound, type, language }: Recording,
+  options: Record<string, string>,
+  signal?: AbortSignal,
+): Promise<Spoken> {
+  const form = new FormData()
+  form.set('file', sound, `speech.${type}`)
+  form.set('model', model)
+  if (language) form.set('language', language)
+  for (const [name, value] of Object.entries(options)) form.set(name, value)
+  const response = await call(settings, '/audio/transcriptions', form, signal)
+  const result = (await response.json()) as {
+    text?: unknown
+    duration?: unknown
+    segments?: Segment[]
+  }
+  if (typeof result.text !== 'string') throw new ProviderError('bad_transcript')
+  const parts = Array.isArray(result.segments) ? result.segments : []
+  const text = parts.some(isSilence)
+    ? parts
+        .filter((part) => !isSilence(part))
+        .map((part) => part.text.trim())
+        .join(' ')
+    : result.text
+  const seconds = Number(result.duration)
+  return { text: text.trim(), ...(seconds > 0 && { seconds }) }
+}
+
 /** OpenAI's Responses API. */
 export function openai(settings: Settings): Provider {
   return {
     embed: (model, texts, signal) => embed(settings, model, texts, signal),
+    transcribe: (model, recording, signal) => transcribe(settings, model, recording, {}, signal),
     async *generate(request) {
       const response = await call(
         settings,
@@ -195,6 +250,9 @@ export function compatible(settings: Settings): Provider {
   const groq = settings.baseUrl.includes('api.groq.com')
   return {
     embed: (model, texts, signal) => embed(settings, model, texts, signal),
+    // The long answer also tells how long the recording was and which parts were silent.
+    transcribe: (model, recording, signal) =>
+      transcribe(settings, model, recording, { response_format: 'verbose_json' }, signal),
     async *generate(request) {
       // Groq cannot stream an answer that has to follow a schema.
       const stream = !request.schema
@@ -267,6 +325,9 @@ export function builtin(run: (text: string) => Promise<number[]>): Provider {
       return { vectors, tokens: 0 }
     },
     generate() {
+      throw new ProviderError('not_supported')
+    },
+    transcribe() {
       throw new ProviderError('not_supported')
     },
   }

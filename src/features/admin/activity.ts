@@ -37,6 +37,15 @@ const actions: Record<string, string> = {
   'document.edit_text': 'Corrected the text of a document',
   'questions.import': 'Imported questions',
   'report.resolve': 'Answered a content report',
+  'paper.approve': 'Shared a question paper',
+  'paper.reject': 'Did not share a question paper',
+  'paper.delete': 'Deleted a shared question paper',
+  'news.verified': 'Verified a notice',
+  'news.approved': 'Approved a notice',
+  'news.rejected': 'Rejected a notice',
+  'news.archived': 'Marked a notice as outdated',
+  'news.collected': 'Sent a notice back to the review',
+  'news.edit': 'Corrected a notice',
   'question_sets.check': 'Marked important questions as checked',
   'question_sets.uncheck': 'Withdrew the check of important questions',
   'ai_models.update': 'Changed an AI model',
@@ -58,6 +67,7 @@ const things: Record<string, string> = {
   important_questions: 'an important question',
   subject_question_sets: 'the papers of a question set',
   exam_answers: 'a saved AI answer',
+  news_sources: 'an official page for news',
 }
 const verbs: Record<string, string> = { insert: 'Added', update: 'Changed', delete: 'Deleted' }
 
@@ -65,7 +75,15 @@ const verbs: Record<string, string> = { insert: 'Added', update: 'Changed', dele
 export const logKinds: Record<string, string[]> = {
   people: ['user', 'access'],
   classes: ['class'],
-  content: [...Object.keys(things), 'imports', 'resource', 'subject', 'report'],
+  content: [
+    ...Object.keys(things),
+    'imports',
+    'resource',
+    'subject',
+    'report',
+    'past_papers',
+    'news_items',
+  ],
   settings: ['ai_models', 'ai_limits', 'platform_settings'],
 }
 

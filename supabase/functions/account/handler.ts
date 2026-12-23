@@ -33,12 +33,37 @@ async function listFiles(db: Context['db'], folder: string, depth = 0): Promise<
   return found
 }
 
+/** The pages of question papers that have not been shared. Shared ones belong to nobody. */
+async function listPages(db: Context['db'], user: string) {
+  const papers = must(
+    await db.from('past_papers').select('id').eq('user_id', user).limit(1000),
+  ) as { id: string }[]
+  const pages = papers.length
+    ? must(
+        await db
+          .from('past_paper_pages')
+          .select('paper_id, page')
+          .eq('has_picture', true)
+          .in(
+            'paper_id',
+            papers.map((paper) => paper.id),
+          ),
+      )
+    : []
+  return (pages as { paper_id: string; page: number }[]).map(
+    ({ paper_id, page }) => `${paper_id}/${page}.jpg`,
+  )
+}
+
 /** Removes the account, its files and, through the database's own rules, all its records. */
 async function deleteAccount({ db }: Context, user: string) {
   // Files first. If this fails the account still exists, so the action can simply be repeated.
-  const paths = await listFiles(db, user)
-  for (let i = 0; i < paths.length; i += PAGE)
-    must(await db.storage.from('uploads').remove(paths.slice(i, i + PAGE)))
+  for (const [bucket, paths] of [
+    ['uploads', await listFiles(db, user)],
+    ['papers', await listPages(db, user)],
+  ] as const)
+    for (let i = 0; i < paths.length; i += PAGE)
+      must(await db.storage.from(bucket).remove(paths.slice(i, i + PAGE)))
   const { error } = await db.auth.admin.deleteUser(user)
   if (error) {
     console.error('delete user', error.message)
@@ -143,6 +168,8 @@ async function enter(input: Input) {
   const isStaff = held.some((row) => row.role !== 'student' && row.role !== 'teacher')
   if (!isNamed && !isStaff) await requireRole(input, 'reviewer', 'admin')
   must(await db.rpc('sync_owner', { p_email: ownerEmail }))
+  // The timer in the database has to know where the work in the background is done.
+  must(await db.rpc('register_backend', { p_url: context.url }))
   if (twoStep)
     must(
       await db.rpc('log_staff_visit', {

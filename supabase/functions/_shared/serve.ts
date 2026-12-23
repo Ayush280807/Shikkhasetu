@@ -6,10 +6,32 @@ import { builtin, compatible, openai } from './provider.ts'
 declare const Deno: {
   env: { get(name: string): string | undefined }
   serve(handler: (request: Request) => Promise<Response>): void
+  resolveDns?(host: string, type: 'A' | 'AAAA'): Promise<string[]>
 }
 declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
 declare const Supabase: {
   ai: { Session: new (model: string) => { run(text: string, options: object): Promise<number[]> } }
+}
+
+/**
+ * The addresses of a host name. Where the runtime cannot look them up itself, a public name server
+ * is asked over https. It only learns the name of a university's website.
+ */
+async function resolve(host: string) {
+  const ask = async (type: 'A' | 'AAAA', number: number) => {
+    try {
+      return await Deno.resolveDns!(host, type)
+    } catch (error) {
+      if ((error as Error).name === 'NotFound') return []
+    }
+    const response = await fetch(`https://cloudflare-dns.com/dns-query?name=${host}&type=${type}`, {
+      headers: { Accept: 'application/dns-json' },
+      signal: AbortSignal.timeout(5000),
+    })
+    const { Answer = [] } = (await response.json()) as { Answer?: { type: number; data: string }[] }
+    return Answer.filter((row) => row.type === number).map((row) => row.data)
+  }
+  return (await Promise.all([ask('A', 1), ask('AAAA', 28)])).flat()
 }
 
 export function serve(handler: Handler) {
@@ -23,12 +45,14 @@ export function serve(handler: Handler) {
     console.error('ALLOWED_ORIGINS is not set, so no website can use the backend.')
 
   const context: Context = {
+    url,
     db: createClient(url, secret, { auth: { persistSession: false, autoRefreshToken: false } }),
     allowedOrigins: (env('ALLOWED_ORIGINS') ?? '')
       .split(',')
       .map((o) => o.trim())
       .filter(Boolean),
     background: (work) => EdgeRuntime.waitUntil(work),
+    web: { fetch, resolve },
     // To the person asking, this is only a slow start. Longer waits are explained instead.
     patience: 20,
     ownerEmail: env('OWNER_ADMIN_EMAIL') ?? '',

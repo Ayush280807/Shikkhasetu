@@ -1,4 +1,5 @@
 /** Builds the instructions for the tutor from the student's own context. */
+import { clip } from '../_shared/control.ts'
 import { type Language, languageNames } from '../_shared/language.ts'
 
 export type Source = {
@@ -12,6 +13,14 @@ export type Source = {
   similarity: number
   /** The paper it belongs to, with its code and syllabus. */
   paper: string
+}
+/** What the previous question papers that the student can see have asked in this subject. */
+export type PastPapers = {
+  papers: number
+  years: number[]
+  topics: { name: string; papers: number }[]
+  /** The questions that fit the student's message best. */
+  questions: { exam: string; number: string; marks: number | null; prompt: string }[]
 }
 export type TutorContext = {
   mode: 'explain' | 'practice' | 'test' | 'revise'
@@ -47,6 +56,7 @@ export type TutorContext = {
   waiting: number
   has_sources: boolean
   memory: { weak_topics: string[]; earlier: string[] } | null
+  past?: PastPapers | null
 }
 
 const modes = {
@@ -91,6 +101,22 @@ Safety
 - Do not help with cheating in a live examination, or with anything dangerous or illegal.
 - If a student seems to be in serious distress or danger, respond with care and encourage them to contact someone they trust or local emergency services.`
 
+function describePapers({ papers, years, topics, questions }: PastPapers) {
+  const lines = questions.map(({ exam, number, marks, prompt }) => {
+    const place = [exam, number && `question ${number}`, marks && `${marks} marks`]
+    return `- ${place.filter(Boolean).join(', ')}: ${clip(prompt.replace(/\s+/g, ' '), 45)}`
+  })
+  return [
+    `Previous question papers of this subject that the student can see on ShikkhaSetu: ${papers}, from ${years.join(', ')}.`,
+    topics.length &&
+      `Topics by the number of these papers that asked them: ${topics.map((t) => `${t.name} (${t.papers})`).join(', ')}.`,
+    lines.length && `Questions in them that fit this message:\n${lines.join('\n')}`,
+    'Mention them when it helps with the examination. Name only years, questions and counts that stand here. Never invent one, and never claim to know the next paper.',
+  ]
+    .filter(Boolean)
+    .join('\n')
+}
+
 export function buildSystemPrompt(context: TutorContext, language: Language, sources: Source[]) {
   const { subject, study, memory } = context
   const parts = [rules]
@@ -123,6 +149,7 @@ ${subject.units.map((unit) => `Unit ${unit.number}: ${unit.title}. ${unit.conten
     parts.push(`Subject: ${about.filter(Boolean).join(', ')}.\n${outline}`)
   }
   parts.push(`Mode: ${modes[context.mode]}`, `Level: ${levels[context.level]}`)
+  if (context.past) parts.push(describePapers(context.past))
   if (memory?.weak_topics.length) {
     parts.push(
       `Practice results show difficulty with: ${memory.weak_topics.join(', ')}. When one of these comes up, explain it more simply and offer practice. Do not bring them up otherwise.`,

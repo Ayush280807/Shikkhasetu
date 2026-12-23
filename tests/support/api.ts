@@ -9,15 +9,19 @@ import { createClient } from '@supabase/supabase-js'
 import { handler as account } from '../../supabase/functions/account/handler.ts'
 import { handler as assist } from '../../supabase/functions/assist/handler.ts'
 import { handler as ingest } from '../../supabase/functions/ingest/handler.ts'
+import { handler as jobs } from '../../supabase/functions/jobs/handler.ts'
+import { handler as news } from '../../supabase/functions/news/handler.ts'
 import { handler as tutor } from '../../supabase/functions/tutor/handler.ts'
+import { handler as voice } from '../../supabase/functions/voice/handler.ts'
 import type { Context, Handler } from '../../supabase/functions/_shared/http.ts'
 import type { Provider } from '../../supabase/functions/_shared/provider.ts'
 import type { Database } from './database.ts'
 import { totpCode, totpSecret } from './totp.ts'
+import { fakeWebsites } from './website.ts'
 
 export const SECRET = 'test-backend-key'
 export const PUBLIC = 'test-public-key'
-const functions: Record<string, Handler> = { account, assist, ingest, tutor }
+const functions: Record<string, Handler> = { account, assist, ingest, jobs, news, tutor, voice }
 const name = (value: string) => {
   if (!/^[a-z_][a-z0-9_]*$/i.test(value)) throw new Error(`Unsupported name: ${value}`)
   return `"${value}"`
@@ -36,6 +40,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   const sessions = new Map<string, Session>()
   const files = new Map<string, { bytes: ArrayBuffer; type: string }>()
   const background: Promise<unknown>[] = []
+  const websites = fakeWebsites()
   let googleEnabled = false
   let passwordLevel: Level = 'aal1'
   /** How long ago the password was entered, for tests about old sessions. */
@@ -79,11 +84,27 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     }
     return where.length ? ` where ${where.join(' and ')}` : ''
   }
-  const columns = (query: URLSearchParams) =>
-    (query.get('select') ?? '*')
-      .split(',')
-      .map((c) => (c.trim() === '*' ? '*' : name(c.trim())))
-      .join(', ')
+  /** Also reads the rows of a connected table, such as "id, universities (short_name)". */
+  async function columns(query: URLSearchParams, table: string) {
+    const parts = (query.get('select') ?? '*').match(/[^,(]+(\([^)]*\))?/g) ?? []
+    const list = parts.map(async (part) => {
+      const [, other, inner] = /^\s*(\w+)\s*\((.*)\)$/.exec(part) ?? []
+      if (!other) return part.trim() === '*' ? `${table}.*` : `${table}.${name(part.trim())}`
+      const cells = inner!.split(',').map((c) => (c.trim() === '*' ? 'o.*' : `o.${name(c.trim())}`))
+      const [key] = await d.setup<{ is_one: boolean; column: string }>(
+        `select conrelid = $1::regclass as is_one, (select attname from pg_attribute
+             where attrelid = conrelid and attnum = conkey[1]) as column
+           from pg_constraint where contype = 'f' and cardinality(conkey) = 1
+             and (conrelid, confrelid) in (($1::regclass, $2::regclass), ($2::regclass, $1::regclass))`,
+        [table, name(other)],
+      )
+      const link = key!.is_one ? `o.id = ${table}.${key!.column}` : `o.${key!.column} = ${table}.id`
+      const rows = `(select ${cells.join(', ')} from ${name(other)} o where ${link}) r`
+      const value = key!.is_one ? 'row_to_json(r)' : "coalesce(json_agg(r), '[]')"
+      return `(select ${value} from ${rows}) as ${name(other)}`
+    })
+    return (await Promise.all(list)).join(', ')
+  }
 
   async function rest(request: Request, path: string, query: URLSearchParams, user: Caller) {
     const prefer = request.headers.get('prefer') ?? ''
@@ -124,7 +145,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       const page = `${order.length ? ` order by ${order.join(', ')}` : ''} limit ${Number(query.get('limit') ?? 1000)} offset ${Number(query.get('offset') ?? 0)}`
       const [row] = await run(
         user,
-        `select (select coalesce(json_agg(t), '[]') from (select ${columns(query)} from ${table}${where}${page}) t) as rows${
+        `select (select coalesce(json_agg(t), '[]') from (select ${await columns(query, table)} from ${table}${where}${page}) t) as rows${
           prefer.includes('count=exact')
             ? `, (select count(*)::int from ${table}${where}) as total`
             : ''
@@ -174,7 +195,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     }
     const [row] = await run(
       user,
-      `with changed as (${sql} returning ${columns(query)}) select coalesce(json_agg(changed), '[]') as rows from changed`,
+      `with changed as (${sql} returning ${await columns(query, table)}) select coalesce(json_agg(changed), '[]') as rows from changed`,
       params,
     )
     const rows = row!.rows as unknown[]
@@ -489,11 +510,13 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       global: { fetch: api as typeof fetch },
     })
   const context: Context = {
+    url,
     db: connect(SECRET),
     provider: () => provider,
     allowedOrigins: [url],
     ownerEmail: '',
     background: (work) => void background.push(work),
+    web: websites.web,
   }
 
   /** A signed-in client, exactly like the one in the browser. */
@@ -518,6 +541,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   return {
     fetch: api,
     context,
+    websites,
     signIn,
     connect,
     files,

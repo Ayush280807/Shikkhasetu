@@ -10,7 +10,7 @@ begin
   foreach t in array array['public.ai_models', 'private.ai_presets'] loop
     execute format('alter table %s drop constraint ai_models_slot_check', t);
     execute format('alter table %s add constraint ai_models_slot_check check (slot in '
-      '(''default'', ''advanced'', ''backup'', ''spare'', ''vision'', ''speech'', ''embedding''))', t);
+      '(''default'', ''advanced'', ''backup'', ''spare'', ''vision'', ''speech'', ''speech_backup'', ''embedding''))', t);
   end loop;
 end $$;
 
@@ -61,6 +61,7 @@ declare
   l public.ai_limits;
   m public.ai_models;
   used record;
+  spoken record;
   spent numeric;
   estimate numeric;
   new_id bigint;
@@ -70,10 +71,10 @@ declare
   own_limit int;
 begin
   perform pg_advisory_xact_lock(724001);
-  -- Administrators need no study profile, for example to process documents.
+  -- Staff need no study profile, for example to process documents.
   if not exists (select 1 from public.profiles p where p.id = p_user and p.status = 'active'
       and (p.onboarded_at is not null
-        or exists (select 1 from public.user_roles r where r.user_id = p.id and r.role = 'admin'))) then
+        or exists (select 1 from public.user_roles r where r.user_id = p.id and r.role::text in ('reviewer', 'admin')))) then
     return jsonb_build_object('error', 'account');
   end if;
   select * into l from public.ai_limits;
@@ -99,7 +100,24 @@ begin
          count(*) filter (where status <> 'failed') as month
     into used from public.ai_requests
     where user_id = p_user and is_counted and created_at >= date_trunc('month', now(), 'Asia/Kolkata') - interval '1 minute';
-  if p_purpose not in ('search', 'summary', 'ingest') then
+  -- Summaries of notices are the work of a reviewer, not their studies.
+  if p_purpose = 'news' and (select count(*) from public.ai_requests
+      where user_id = p_user and purpose = 'news' and created_at >= today) >= 100 then
+    return jsonb_build_object('error', 'day');
+  end if;
+  -- A spoken question becomes a written one, which is counted then. So recordings have limits of
+  -- their own: 6 in a minute, 60 a day and 20 minutes of speech a day.
+  if p_purpose = 'voice' then
+    select count(*) filter (where created_at > now() - interval '1 minute') as minute,
+           count(*) filter (where created_at >= today) as day,
+           coalesce(sum(audio_seconds) filter (where created_at >= today), 0) as seconds
+      into spoken from public.ai_requests
+      where user_id = p_user and purpose = 'voice' and created_at >= today - interval '1 minute'
+        and not private.is_service_failure(error_code);
+    if spoken.minute >= 6 then return jsonb_build_object('error', 'minute', 'wait', 60); end if;
+    if spoken.day >= 60 or spoken.seconds >= 1200 then return jsonb_build_object('error', 'spoken'); end if;
+  end if;
+  if p_purpose not in ('search', 'summary', 'ingest', 'paper', 'news', 'voice') then
     if used.minute >= l.per_minute then
       return jsonb_build_object('error', 'minute', 'wait', ceil(61 - extract(epoch from now() - used.oldest)));
     end if;
@@ -114,6 +132,7 @@ begin
     when p_purpose = 'test' then array[p_slot]
     when p_slot = 'advanced' and used.advanced < l.advanced_per_day then array['advanced', 'default', 'backup', 'spare']
     when p_slot in ('default', 'advanced') then array['default', 'backup', 'spare']
+    when p_slot = 'speech' then array['speech', 'speech_backup']
     when p_slot = 'vision' and not exists (select 1 from public.ai_models where slot = 'vision' and is_enabled) then array['default']
     else array[p_slot] end;
   select x.* into m from unnest(chain) with ordinality c (slot, place)
@@ -134,6 +153,8 @@ begin
   -- Longer input than the model takes is shortened before it is sent.
   estimate := (least(p_input, coalesce(nullif(m.max_input_tokens, 0), p_input)) * m.input_usd
     + m.max_output_tokens * m.output_usd) / 1000000;
+  -- For speech the input is its length in seconds, and the price is for an hour of it.
+  if m.slot like 'speech%' then estimate := p_input * m.input_usd / 3600; end if;
   select coalesce(sum(cost_usd), 0) into spent from public.ai_requests where created_at >= date_trunc('month', now(), 'Asia/Kolkata');
   -- A free model may answer even when the money for this month has been used.
   if estimate > 0 and spent + estimate > l.monthly_budget_usd then return jsonb_build_object('error', 'budget'); end if;
@@ -144,15 +165,17 @@ begin
 end;
 $$;
 
-create or replace function public.finish_ai_request(p_id bigint, p_status text, p_error text, p_input int, p_cached int,
-  p_output int, p_cost numeric, p_latency int)
+drop function public.finish_ai_request(bigint, text, text, int, int, int, numeric, int);
+create function public.finish_ai_request(p_id bigint, p_status text, p_error text, p_input int, p_cached int,
+  p_output int, p_cost numeric, p_latency int, p_seconds numeric default 0)
 returns void language plpgsql security definer set search_path = '' as $$
 declare done public.ai_requests;
 begin
   update public.ai_requests set status = p_status, error_code = p_error,
     -- A failed request gives its key back, so the same action can be tried again.
     request_key = case when p_status = 'failed' then request_key || ':failed:' || id else request_key end, input_tokens = p_input,
-    cached_tokens = p_cached, output_tokens = p_output, cost_usd = p_cost, latency_ms = p_latency
+    cached_tokens = p_cached, output_tokens = p_output, cost_usd = p_cost, latency_ms = p_latency,
+    audio_seconds = greatest(p_seconds, 0)
   where id = p_id and status = 'started' returning * into done;
   -- A model that answers, for example in a test after its key was added, is available again.
   if p_status = 'ok' then
@@ -160,7 +183,8 @@ begin
   end if;
 end;
 $$;
-grant execute on function public.begin_ai_request(uuid, text, text, text, int, text[]) to service_role;
+grant execute on function public.begin_ai_request(uuid, text, text, text, int, text[]),
+  public.finish_ai_request(bigint, text, text, int, int, int, numeric, int, numeric) to service_role;
 
 -- Which models answer right now, for the administrator.
 create function public.admin_ai_models() returns jsonb

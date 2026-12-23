@@ -11,7 +11,7 @@ grant update (notice_tone, signups_open, teacher_applications_open) on public.pl
 
 -- One AI feature can be paused while the others keep working.
 alter table public.ai_limits add column paused text[] not null default '{}'
-  check (paused <@ array['tutor', 'image', 'questions', 'grading', 'exam_answer']);
+  check (paused <@ array['tutor', 'image', 'questions', 'grading', 'exam_answer', 'paper', 'news', 'voice']);
 grant update (paused) on public.ai_limits to authenticated;
 
 -- A different number of AI requests a day for one person. 0 switches the AI off for them.

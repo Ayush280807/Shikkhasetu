@@ -18,6 +18,7 @@ import { type Entry, libraryAnswer, reasonFor } from './library.ts'
 import {
   buildSystemPrompt,
   needsAdvancedModel,
+  type PastPapers,
   removeInvalidCitations,
   type Source,
   toCitations,
@@ -218,6 +219,17 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
       incomplete: false,
       language,
     }
+  }
+
+  if (tutor.subject_id) {
+    // Without this extra the answer is still complete, so a problem here is only written down.
+    const { data, error } = await context.db.rpc('past_papers_for', {
+      p_user: user,
+      p_subject: tutor.subject_id,
+      p_query: question.slice(0, 500),
+    })
+    if (error) console.error('past papers', error.code)
+    tutor.past = data as PastPapers | null
   }
 
   // If search fails, the tutor still answers. It simply has no sources to cite, and says so.

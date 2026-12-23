@@ -33,6 +33,14 @@ const privacy = [
             Pictures you send in Snap & Learn. They are resized first, which also removes hidden
             details such as location.
           </li>
+          <li>
+            Question papers you add: pictures of the pages, their text, the questions found in them,
+            and which questions you saved or finished.
+          </li>
+          <li>
+            News: the notices you saved or read, the universities you follow, your notifications,
+            and what you want to be told about.
+          </li>
           <li>AI usage: the time, size and calculated cost of each request, without its text.</li>
           <li>
             Protection against misuse: how often you did certain things lately, such as trying class
@@ -56,9 +64,10 @@ const privacy = [
           <li>
             Groq, our current AI provider, receives your question, recent messages, your university,
             course, semester and admission year, the relevant syllabus text and, if you switched
-            memory on, your weak topics and short learning notes. We do not send your name or email.
-            Do not type personal information into a question. The provider may keep requests for a
-            limited time under its own policy.
+            memory on, your weak topics and short learning notes. It also receives the text of the
+            question papers you add, and the pictures of pages that hold no text. We do not send
+            your name or email. Do not type personal information into a question. The provider may
+            keep requests for a limited time under its own policy.
           </li>
           <li>
             Have I Been Pwned helps us refuse leaked passwords. When you choose a password, your
@@ -69,11 +78,16 @@ const privacy = [
             not see your conversations or own practice.
           </li>
           <li>
+            When a question paper that you offered is approved, other students see its questions,
+            but never its pages or your name.
+          </li>
+          <li>
             Administrators see your name, email and roles, your course, semester and college, when
             you joined and last logged in, how much you use each part, the classes you teach, and
-            any text that is reported to them. Reviewers see only the reported text. The website
-            gives them no way to open your conversations, pictures or quiz answers. Whoever manages
-            the database itself has technical access to what is stored in it.
+            any text that is reported to them. Reviewers see only the reported text. Both see a
+            question paper with its pages once you ask to share it. The website gives them no way to
+            open your conversations, pictures, private question papers or quiz answers. Whoever
+            manages the database itself has technical access to what is stored in it.
           </li>
         </ul>
         <p>These companies may process data outside India. We do not sell your data.</p>
@@ -98,9 +112,10 @@ const privacy = [
       <>
         <p>
           We keep your data until you delete it. You can delete single conversations, notes,
-          pictures and quizzes, or your whole account. Deleting your account removes your data from
-          the live system at once. Usage records stay without your identity. Backups, if any, expire
-          later.
+          pictures, quizzes and question papers, or your whole account. Deleting your account
+          removes your data from the live system at once. Usage records stay without your identity,
+          and so do question papers that were shared with everyone. Notifications are deleted after
+          180 days, and those you have read after 60 days. Backups, if any, expire later.
         </p>
       </>
     ),
@@ -167,6 +182,18 @@ const terms = [
     ),
   },
   {
+    title: 'University news',
+    body: (
+      <>
+        <p>
+          Notices are collected from official websites and sorted by a program. They can come late,
+          be incomplete or be in the wrong place. Only the original on the website of the university
+          counts, so open it before you act on a notice.
+        </p>
+      </>
+    ),
+  },
+  {
     title: 'Please do not',
     body: (
       <>
@@ -187,7 +214,8 @@ const terms = [
       <>
         <p>
           What you write and upload stays yours. You allow us to store and process it only to
-          provide the service.
+          provide the service. If you offer a question paper to other students and a reviewer
+          approves it, its questions stay available to them, also after you delete your account.
         </p>
       </>
     ),

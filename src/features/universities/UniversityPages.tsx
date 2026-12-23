@@ -7,6 +7,7 @@ import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Select, TextField } from '@/components/ui/fields'
 import { findIn } from '@/components/ui/Finder'
 import { Card, List, Page, Pager, RowLink, Section } from '@/components/ui/Page'
+import { UniversityNews } from '@/features/news/UniversityNews'
 import { formatCount, formatDate, plural } from '@/lib/format'
 import {
   type College,
@@ -285,6 +286,7 @@ function Details({ university: u }: { university: University }) {
           </Card>
         </Section>
       </div>
+      <UniversityNews university={u} />
       <Section title="Courses">
         <Loaded query={courses}>{(list) => <Courses list={list} />}</Loaded>
       </Section>

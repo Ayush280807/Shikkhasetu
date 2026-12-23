@@ -6,6 +6,7 @@ import { useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
 import { usePlatform } from '@/lib/platform'
 import { type Area, areaNames, areaOf, areasFor, groupsFor } from './areas'
+import { BellLink } from './BellLink'
 import { CommandMenu } from './CommandMenu'
 import { Logo } from './Logo'
 import { ThemeToggle } from './ThemeToggle'
@@ -66,12 +67,13 @@ export function AppLayout() {
           <Link to="/app" onClick={close} aria-label="ShikkhaSetu dashboard" className="rounded-md">
             <Logo />
           </Link>
-          <div className="-mr-2 flex lg:hidden">
+          <div className="-mr-2 flex">
+            <BellLink onOpen={close} />
             <button
               type="button"
               aria-label="Search"
               onClick={() => search.current?.showModal()}
-              className="grid size-11 cursor-pointer place-items-center rounded-lg text-heading"
+              className="grid size-11 cursor-pointer place-items-center rounded-lg text-heading lg:hidden"
             >
               <Search aria-hidden="true" className="size-5.5" />
             </button>
@@ -82,7 +84,7 @@ export function AppLayout() {
               aria-controls="app-menu"
               aria-label={open ? 'Close menu' : 'Open menu'}
               onClick={() => setOpen(!open)}
-              className="grid size-11 cursor-pointer place-items-center rounded-lg text-heading"
+              className="grid size-11 cursor-pointer place-items-center rounded-lg text-heading lg:hidden"
             >
               {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
             </button>

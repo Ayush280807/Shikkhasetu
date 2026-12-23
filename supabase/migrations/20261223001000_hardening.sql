@@ -153,7 +153,7 @@ begin
       select coalesce(jsonb_agg(jsonb_build_object(
           'id', q.id, 'kind', q.kind, 'prompt', q.prompt, 'options', q.options,
           'hint', case when z.kind = 'practice' or a.submitted_at is not null then q.hint else '' end,
-          'points', q.points, 'origin', q.origin, 'checked', q.in_bank, 'topic', t.name
+          'points', q.points, 'origin', q.origin, 'source', q.source, 'checked', q.in_bank, 'topic', t.name
         ) || case when a.submitted_at is null then '{}'::jsonb else jsonb_build_object(
           'correct_option', k.correct_option, 'model_answer', k.model_answer, 'explanation', k.explanation,
           'option', x.option, 'response', x.response, 'score', x.score, 'feedback', x.feedback, 'graded_by', x.graded_by)

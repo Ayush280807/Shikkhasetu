@@ -111,14 +111,20 @@ export function RowLink({
 export function Disclosure({
   title,
   aside,
+  onOpen,
   children,
 }: {
   title: ReactNode
   aside?: ReactNode
+  /** For content that is only loaded when somebody wants to see it. */
+  onOpen?: () => void
   children: ReactNode
 }) {
   return (
-    <details className="group soft-open min-w-0 flex-1">
+    <details
+      className="group soft-open min-w-0 flex-1"
+      onToggle={(event) => event.currentTarget.open && onOpen?.()}
+    >
       <summary className="flex min-h-14 list-none items-center gap-4 px-5 py-3 text-heading transition-colors hover:bg-raised [&::-webkit-details-marker]:hidden">
         <span className="min-w-0 flex-1 font-semibold break-words">{title}</span>
         {aside && <span className="shrink-0 text-muted">{aside}</span>}

@@ -33,13 +33,16 @@ describe('visitors who are not signed in', () => {
     institutions: 'id, name, kind, verification',
     institution_programmes: 'institution_id, programme_id',
     curriculum_transitions: 'id, rule, source_url',
+    news_sources: 'id, name, url, checked_at, succeeded_at',
+    news_items: 'id, title, url, status',
   }
+  const stillEmpty = ['curriculum_transitions', 'news_items']
 
   it('can read the notice, the papers and the important questions, and nothing else', async () => {
     for (const [table, columns] of Object.entries(open)) {
       const rows = await d.as(null, `select ${columns} from ${table} limit 1`)
-      // No official rule for a change of syllabus has been added yet.
-      expect(rows, table).toHaveLength(table === 'curriculum_transitions' ? 0 : 1)
+      // No official rule for a change of syllabus and no notice has been added yet.
+      expect(rows, table).toHaveLength(stillEmpty.includes(table) ? 0 : 1)
     }
     const tables = await d.setup<{ tablename: string }>(
       `select tablename from pg_tables where schemaname = 'public' and tablename <> all ($1)`,
@@ -61,6 +64,9 @@ describe('visitors who are not signed in', () => {
       'curriculum_transitions',
     ])
       await expect(d.as(null, `select verified_by from ${table}`), table).rejects.toThrow(denied)
+    for (const column of ['note', 'problem', 'failures', 'robots', 'etag'])
+      await expect(d.as(null, `select ${column} from news_sources`), column).rejects.toThrow(denied)
+    await expect(d.as(null, 'select reviewed_by from news_items')).rejects.toThrow(denied)
     for (const table of Object.keys(open)) {
       await expect(d.as(null, `delete from ${table}`), table).rejects.toThrow(denied)
       await expect(d.as(null, `insert into ${table} default values`), table).rejects.toThrow(denied)

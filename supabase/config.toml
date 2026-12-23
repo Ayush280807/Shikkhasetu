@@ -50,6 +50,18 @@ import_map = "./functions/deno.json"
 verify_jwt = false
 import_map = "./functions/deno.json"
 
+[functions.jobs]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.news]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
+[functions.voice]
+verify_jwt = false
+import_map = "./functions/deno.json"
+
 [functions.account]
 verify_jwt = false
 import_map = "./functions/deno.json"

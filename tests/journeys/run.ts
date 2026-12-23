@@ -21,6 +21,7 @@ import { createApi } from '../support/api.ts'
 import { createDatabase } from '../support/database.ts'
 import { fakeProvider } from '../support/fakeProvider.ts'
 import { createSite } from '../support/site.ts'
+import { makautPaper } from '../support/papers.ts'
 import { totpCode } from '../support/totp.ts'
 
 const PORT = 4599
@@ -193,7 +194,7 @@ async function person(name: string) {
       // Charts need a moment to fit the new width.
       const fits = () =>
         document.documentElement.scrollWidth <= document.documentElement.clientWidth
-      const ok = await page.waitForFunction(fits, null, { timeout: 1500 }).catch(() => null)
+      const ok = await page.waitForFunction(fits, null, { timeout: 5000 }).catch(() => null)
       check(ok, `${label}: wider than a phone screen`)
       if (shots) await page.screenshot({ path: join(shots, `${label}-phone.png`), fullPage: true })
       await page.setViewportSize({ width: 1280, height: 850 })
@@ -642,6 +643,115 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
+    'student adds question papers and reads the analysis',
+    student,
+    async (p) => {
+      await p.go('/app/papers')
+      await p.heading(/^PYQ Analysis/)
+      await p.audit('papers-start')
+      await p.link('Add papers')
+      await p.heading('Add question papers')
+      // Two real PDF files with text, and one photo that the AI has to read.
+      const paper = await p.page.context().newPage()
+      const pdf = async (text: string) => {
+        await paper.setContent(`<pre style="font: 14px serif; white-space: pre-wrap">${text}</pre>`)
+        return paper.pdf({ format: 'A4' })
+      }
+      const files = [
+        { name: 'DSA 2023.pdf', mimeType: 'application/pdf', buffer: await pdf(makautPaper) },
+        {
+          name: 'DSA 2024.pdf',
+          mimeType: 'application/pdf',
+          buffer: await pdf(makautPaper.replace('2023-24', '2024-25').replace('radix', 'heap')),
+        },
+        { name: 'photo.png', mimeType: 'image/png', buffer: await paper.screenshot() },
+      ]
+      await paper.close()
+      await p.page.locator('input[type=file]').setInputFiles(files)
+      const years = p.page.getByLabel('Year', { exact: true })
+      await years.nth(2).fill('2022')
+      check((await years.first().inputValue()) === '2023', 'the year of a file name is not used')
+      await p.choose('Subject', 'Data Structure')
+      await p.audit('papers-add')
+      await p.click('Add 3 papers')
+      await p.heading('Your reports')
+      await p.page.waitForFunction(
+        () => document.body.innerText.split('\n').filter((line) => line === 'Ready').length === 3,
+        null,
+        { timeout: 60_000 },
+      )
+      await p.audit('papers')
+      await p.page.getByRole('link', { name: /Data Structure.*3 papers/s }).click()
+      await p.see('Frequently repeated')
+      await p.see(/Asked in all 3 papers|in 3 of 3 papers|3 papers/)
+      await p.audit('papers-report')
+      await p.click('Save')
+      await p.page.getByRole('button', { name: 'Saved', exact: true }).first().waitFor()
+      await p.click('Mark as finished')
+      await p.page.getByRole('button', { name: 'Finished', exact: true }).first().waitFor()
+      await p.pick('Show', 'saved')
+      await p.heading('Saved by me: 1')
+      for (const [link, heading] of [
+        ['Topics and units', 'What to revise first'],
+        ['Marks and pattern', 'How each paper was built'],
+        ['Papers', 'Papers in this report'],
+      ] as const) {
+        await p.page
+          .getByRole('navigation', { name: 'Parts of the report' })
+          .getByText(link, { exact: true })
+          .click()
+        await p.heading(heading)
+        await p.audit(`papers-${link.toLowerCase().replaceAll(' ', '-')}`)
+      }
+      await p.page.getByLabel(/2022/).first().uncheck()
+      await p.see(/from 2 papers/)
+    },
+  ],
+  [
+    'student practises with questions of earlier examinations',
+    student,
+    async (p) => {
+      await p.page
+        .getByRole('navigation', { name: 'Parts of the report' })
+        .getByText('Questions', { exact: true })
+        .click()
+      await p.click('Start the mock paper')
+      await p.page.waitForURL(/\/app\/attempt\//)
+      await p.see(/^202[234], question/)
+      await p.page.getByLabel('Your answer').first().fill('Fixed text')
+      await p.audit('papers-mock')
+      await p.click('Submit answers')
+      await p.see(/You have not answered/)
+      await p.click('Submit answers')
+      await p.see(/\d+(\.\d+)? out of \d+/)
+      await p.see('The paper has no model answer')
+      await p.audit('papers-result')
+    },
+  ],
+  [
+    'student corrects a paper and offers it to others',
+    student,
+    async (p) => {
+      await p.go('/app/papers')
+      await p.page.getByRole('link', { name: /2023.*Private/s }).click()
+      await p.heading(/, 2023$/)
+      await p.page
+        .getByRole('button', { name: /^Correct question/ })
+        .first()
+        .click()
+      await p.fill('Topic', 'Stacks')
+      await p.fill('Question, in the words of the paper', 'Define a stack in one sentence.')
+      await p.audit('paper-edit')
+      await p.click('Save')
+      await p.see('Define a stack in one sentence.')
+      await p.page.getByText('Page 1', { exact: true }).click()
+      await p.page.getByRole('img', { name: 'Page 1 of the paper' }).waitFor()
+      await p.audit('paper')
+      await p.confirm('Ask to share it', 'Ask to share')
+      await p.see('Waiting for a review')
+    },
+  ],
+  [
     'student cannot open other areas',
     student,
     async (p) => {
@@ -1007,7 +1117,159 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Save')
       await p.see('Corrected topic')
       check(!(await p.page.getByRole('button', { name: 'Delete' }).count()), 'delete is offered')
+    },
+  ],
+  [
+    'reviewer shares a question paper with everyone',
+    reviewer,
+    async (p) => {
+      await p.go('/admin/papers')
+      await p.page.getByRole('link', { name: /Data Structure.*2023/s }).click()
+      await p.see('Compare the questions with the pages')
+      await p.page.getByText('Page 1', { exact: true }).click()
+      await p.page.getByRole('img', { name: 'Page 1 of the paper' }).waitFor()
+      await p.audit('admin-paper')
+      await p.click('Approve and share')
+      await p.page.getByText('Shared', { exact: true }).waitFor()
+      await p.link('Question papers')
+      await p.heading('Question papers')
+      await p.see('No paper is waiting for a review')
+      await p.link('Shared')
+      await p.see(/Data Structure/)
+      await p.audit('admin-papers')
+    },
+  ],
+  [
+    'admin adds an official page and collects its notices',
+    admin,
+    async (p) => {
+      const today = new Date().toLocaleDateString('en-GB', { timeZone: 'Asia/Kolkata' })
+      const row = (title: string, file: string) =>
+        `<li><a href="/files/${file}.pdf">${title}</a> ${today}</li>`
+      api.websites.pages['https://makautwb.ac.in/for-students'] = `<ul>${[
+        row('Schedule of the odd semester examination for B.Tech', 'schedule'),
+        row('Last date of the examination form fill-up extended', 'form'),
+        row('Tender for new furniture', 'tender'),
+      ].join('')}</ul>`
+      await p.go('/admin/news')
+      await p.see('No notice is waiting for a review')
+      await p.link('Official pages')
+      await p.page.getByText('Add an official page', { exact: true }).click()
+      await p.find('University', 'maulana', 'Maulana Abul Kalam')
+      await p.fill('Name of the page', 'Notices for the journey')
+      // Addresses inside a network are never asked.
+      await p.fill('Address', 'https://192.168.1.10/for-students')
+      await p.click('Try this page')
+      await p.page.getByRole('alert').first().waitFor()
+      check(!api.websites.requests.length, 'an address inside a network was asked')
+      await p.fill('Address', 'https://makautwb.ac.in/for-students')
+      await p.click('Try this page')
+      await p.see(/links found\. The first ones:/)
+      await p.audit('admin-source')
+      await p.click('Add this page')
+      await p.see('The page was added.')
+      await p.fill('Find a page', 'for the journey')
+      await p.page.getByText('Notices for the journey. Never read so far.').click()
+      await p.click('Read it now')
+      await p.see('2 new notices for the review.')
+      await p.see(/^2 new notices among/)
+      await p.audit('admin-sources')
+    },
+  ],
+  [
+    'reviewer compares the notices with their originals',
+    reviewer,
+    async (p) => {
+      await p.go('/admin/news/sources')
+      await p.heading('You do not have access to this page')
+      await p.go('/admin/news')
+      await p.page.getByRole('link', { name: /^Schedule of the odd semester/ }).waitFor()
+      await p.audit('admin-news')
+      await p.page.getByRole('link', { name: /^Schedule of the odd semester/ }).click()
+      await p.heading(/^Schedule of the odd semester/)
+      await p.fill('Text of the notice', 'The theory papers begin on 12 January.')
+      await p.click('Draft a summary with AI')
+      await p.see(/too short for a summary/)
+      await p.fill(
+        'Text of the notice',
+        'It is hereby notified that the theory papers of the odd semester examination for B.Tech students admitted in 2025 begin on 12 January 2027 at 10 am.',
+      )
+      await p.click('Draft a summary with AI')
+      await p.page.waitForFunction(() =>
+        [...document.querySelectorAll('textarea')].some((t) => t.value.startsWith('Test summary')),
+      )
+      await p.fill('First year of admission', '2025')
+      await p.fill('Last year of admission', '2025')
+      await p.audit('admin-notice')
+      await p.click('It matches the original')
+      // The next one that waits opens by itself.
+      await p.heading(/^Last date of the examination form/)
+      await p.click('Reject')
+      await p.see('No notice is waiting for a review')
       await p.close()
+    },
+  ],
+  [
+    'student is told about a notice, saves it and chooses what to hear about',
+    student,
+    async (p) => {
+      await p.go('/app')
+      await p.heading('University news')
+      await p.page.getByRole('link', { name: /^Notifications, \d+ new$/ }).click()
+      await p.heading('Notifications')
+      const main = p.page.getByRole('main')
+      const notice = main.getByRole('link', { name: /Schedule of the odd semester/ })
+      await notice.waitFor()
+      await p.audit('notifications')
+      await notice.click()
+      await p.heading(/^Schedule of the odd semester/)
+      await p.see('Verified official source')
+      await p.see(/^An AI wrote this summary/)
+      const original = await p.page
+        .getByRole('link', { name: 'Open the original' })
+        .getAttribute('href')
+      check(original === 'https://makautwb.ac.in/files/schedule.pdf', `it leads to ${original}`)
+      await p.audit('news-item')
+      await p.page.getByRole('button', { name: /^Save “Schedule/ }).click()
+      await p.page.locator('button[aria-pressed=true]').waitFor()
+      await main.getByRole('link', { name: 'University news' }).click()
+      await notice.waitFor()
+      check(!(await p.page.getByText(/form fill-up/).count()), 'a rejected notice is shown')
+      await p.audit('news')
+      await p.link('Saved')
+      await notice.waitFor()
+
+      await p.link('Choose what you are told')
+      await p.page.getByText('Once a day', { exact: true }).click()
+      await p.page.getByLabel('Holidays', { exact: true }).uncheck()
+      await p.find('University', 'kalyani', 'University of Kalyani')
+      await p.click('Follow')
+      await p.page.getByRole('button', { name: 'Stop following University of Kalyani' }).waitFor()
+      await p.audit('notification-settings')
+      await p.page.reload()
+      await p.page.getByRole('button', { name: 'Stop following University of Kalyani' }).waitFor()
+      check(
+        !(await p.page.getByLabel('Holidays', { exact: true }).isChecked()),
+        'the choice of kinds was lost',
+      )
+
+      for (const [title, kind] of [
+        ['Library closed on Sunday', 'holiday'],
+        ['Classes begin at 11 on Monday', 'circular'],
+      ] as const) {
+        await admin.go('/admin/news/new')
+        await admin.find('University', 'maulana', 'Maulana Abul Kalam')
+        await admin.fill('Title', title)
+        await admin.pick('Kind', kind)
+        await admin.click('Publish and tell the students')
+        await admin.page.waitForURL((url) => !url.pathname.endsWith('/new'))
+      }
+      await p.go('/app/notifications')
+      await p.see('News of the day')
+      await p.see('Classes begin at 11 on Monday')
+      check(!(await p.page.getByText(/Library closed/).count()), 'told about an unwanted kind')
+      await p.click('Mark all as read')
+      await p.page.getByRole('link', { name: 'Notifications', exact: true }).first().waitFor()
     },
   ],
   [

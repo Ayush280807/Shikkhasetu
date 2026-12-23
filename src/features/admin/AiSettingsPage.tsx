@@ -29,6 +29,8 @@ const slots = {
     'Answers when the two others are busy. Each model has a limit of its own.',
   ],
   vision: ['Picture model', 'Reads photos of questions and scanned pages.'],
+  speech: ['Voice model', 'Turns a spoken question into text. Recordings are never stored here.'],
+  speech_backup: ['Second voice model', 'Listens when the first voice model is busy.'],
   embedding: [
     'Search model',
     'Turns documents and questions into vectors. Changing it makes existing documents unsearchable until they are added again.',
@@ -81,9 +83,9 @@ export function AiSettingsPage() {
             </Section>
             <Section title="Models">
               <Notice className="mb-4">
-                Prices are US dollars per million tokens and are used to calculate spending. Check
-                the provider’s official pricing page when you change a model. API keys are not kept
-                here: they are stored as Supabase function secrets.
+                Prices are US dollars per million tokens, or per hour of speech, and are used to
+                calculate spending. Check the provider’s official pricing page when you change a
+                model. API keys are not kept here: they are stored as Supabase function secrets.
               </Notice>
               <div className="grid gap-4">
                 {(Object.keys(slots) as Slot[]).map((slot) => (
@@ -315,7 +317,9 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
         .select('slot'),
     ),
   )
-  const isText = model.slot !== 'embedding'
+  const isSpeech = model.slot.startsWith('speech')
+  const isSearch = model.slot === 'embedding'
+  const isText = !isSearch && !isSpeech
   return (
     <Card>
       <h3 className="text-lg font-bold">{title}</h3>
@@ -359,7 +363,7 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
               options={[
                 ['openai', 'OpenAI'],
                 ['compatible', 'Groq or another compatible service'],
-                ...(isText ? [] : [['builtin', 'Built into Supabase (free)'] as const]),
+                ...(isSearch ? [['builtin', 'Built into Supabase (free)'] as const] : []),
               ]}
             />
             <TextField
@@ -372,7 +376,7 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
               hint="Exactly as in the provider’s documentation."
             />
             <TextField
-              label="Input price"
+              label={isSpeech ? 'Price for an hour of speech' : 'Input price'}
               name="input_usd"
               type="number"
               min={0}
@@ -380,15 +384,17 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
               required
               defaultValue={model.input_usd}
             />
-            <TextField
-              label="Cached input price"
-              name="cached_usd"
-              type="number"
-              min={0}
-              step={0.0001}
-              required
-              defaultValue={model.cached_usd}
-            />
+            {!isSpeech && (
+              <TextField
+                label="Cached input price"
+                name="cached_usd"
+                type="number"
+                min={0}
+                step={0.0001}
+                required
+                defaultValue={model.cached_usd}
+              />
+            )}
             {isText && (
               <TextField
                 label="Output price"
@@ -412,7 +418,7 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
                 hint="Includes the model’s own thinking."
               />
             )}
-            {isText ? (
+            {isText && (
               <TextField
                 label="Longest question (tokens)"
                 name="max_input_tokens"
@@ -423,7 +429,8 @@ function ModelForm({ model, state }: { model: Model; state?: ModelState }) {
                 defaultValue={model.max_input_tokens}
                 hint="With earlier messages and sources. 0 means no limit."
               />
-            ) : (
+            )}
+            {isSearch && (
               <TextField
                 label="Least similarity"
                 name="min_similarity"

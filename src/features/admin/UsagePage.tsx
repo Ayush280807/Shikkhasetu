@@ -43,7 +43,7 @@ function Table({
   rows: (string | number)[][]
 }) {
   return (
-    <div className="overflow-x-auto panel" role="region" aria-label={label} tabIndex={0}>
+    <div className="relative overflow-x-auto panel" role="region" aria-label={label} tabIndex={0}>
       <table className="w-full min-w-150 text-left">
         <thead className="border-b border-line text-sm text-muted">
           <tr>

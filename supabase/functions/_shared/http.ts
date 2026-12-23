@@ -1,13 +1,18 @@
 /** Request handling shared by every backend function: CORS, sign-in check and errors. */
 import { AppError, type Services } from './control.ts'
+import type { Web } from './web.ts'
 
 export type Context = Services & {
+  /** The address of this backend. */
+  url: string
   /** Websites allowed to call the backend from a browser. Empty means none. */
   allowedOrigins: string[]
   /** The address of the owner's account, from the secret OWNER_ADMIN_EMAIL. Empty means none. */
   ownerEmail: string
   /** Keeps work running after the response has been sent, where the platform supports it. */
   background: (work: Promise<unknown>) => void
+  /** The way to official websites. Only the functions in web.ts use it. */
+  web: Web
 }
 export type Handler = (request: Request, context: Context) => Promise<Response>
 export type Caller = {
@@ -96,23 +101,22 @@ function readSignIn(token: string, lastSignIn = '') {
 
 const tooLarge = () => new AppError(413, 'too_large', 'That is too large to send.')
 
-/** Reads the text of a request, and stops as soon as it is longer than allowed. */
+/** Reads what a request brings, and stops as soon as it is longer than allowed. */
 async function readBody(request: Request, limit: number) {
   if (Number(request.headers.get('content-length')) > limit) throw tooLarge()
-  if (!request.body) return ''
-  const decoder = new TextDecoder()
-  let text = ''
+  const parts: Uint8Array<ArrayBuffer>[] = []
   let size = 0
-  for (const reader = request.body.getReader(); ;) {
+  for (const reader = request.body?.getReader(); reader;) {
     const { value, done } = await reader.read()
-    if (done) return text + decoder.decode()
+    if (done) break
     size += value.byteLength
     if (size > limit) {
       await reader.cancel().catch(() => {})
       throw tooLarge()
     }
-    text += decoder.decode(value, { stream: true })
+    parts.push(value)
   }
+  return new Blob(parts)
 }
 
 const MAX_BYTES = 100_000
@@ -121,7 +125,36 @@ const MAX_BYTES = 100_000
  * Wraps an action with everything a request needs before it is allowed to run. Only
  * administrators may send more than MAX_BYTES, and only to actions that set a higher limit.
  */
-export function endpoint(action: Action, adminBytes = MAX_BYTES): Handler {
+export const endpoint = (action: Action, adminBytes = MAX_BYTES) =>
+  guard(async (caller, request) => {
+    let limit = MAX_BYTES
+    if (Number(request.headers.get('content-length')) > limit && adminBytes > limit) {
+      await requireRole(caller, 'admin')
+      limit = adminBytes
+    }
+    let body: unknown
+    const text = await (await readBody(request, limit)).text()
+    try {
+      body = JSON.parse(text)
+    } catch {
+      throw invalid('The request could not be read.')
+    }
+    if (typeof body !== 'object' || body === null) throw invalid('The request could not be read.')
+    return action({ ...caller, body: body as Record<string, unknown>, request })
+  })
+
+/** The same for a request that brings one file. Its details stand in the address. */
+export const fileEndpoint = (
+  maxBytes: number,
+  action: (input: Caller & { file: Blob; details: URLSearchParams }) => Promise<unknown>,
+) =>
+  guard(async (caller, request) => {
+    const file = await readBody(request, maxBytes)
+    return action({ ...caller, file, details: new URL(request.url).searchParams })
+  })
+
+/** The checks before every action: the website, the signed-in person and their account. */
+function guard(work: (caller: Caller, request: Request) => Promise<unknown>): Handler {
   return async (request, context) => {
     const origin = request.headers.get('origin') ?? ''
     const allowed = context.allowedOrigins.includes(origin)
@@ -162,22 +195,7 @@ export function endpoint(action: Action, adminBytes = MAX_BYTES): Handler {
       }
 
       const { id, email = '' } = data.user
-      const caller = { user: id, email, twoStep, signedInAt, context }
-      let limit = MAX_BYTES
-      if (Number(request.headers.get('content-length')) > limit && adminBytes > limit) {
-        await requireRole(caller, 'admin')
-        limit = adminBytes
-      }
-      let body: unknown
-      const text = await readBody(request, limit)
-      try {
-        body = JSON.parse(text)
-      } catch {
-        throw invalid('The request could not be read.')
-      }
-      if (typeof body !== 'object' || body === null) throw invalid('The request could not be read.')
-
-      const result = await action({ ...caller, body: body as Record<string, unknown>, request })
+      const result = await work({ user: id, email, twoStep, signedInAt, context }, request)
       if (result instanceof Response) {
         for (const [name, value] of Object.entries(headers)) result.headers.set(name, value)
         return result

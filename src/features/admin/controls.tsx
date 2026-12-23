@@ -5,7 +5,8 @@ import { backend, load, loadChange, useAction } from '@/lib/data'
 import { type Platform, usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 
-export type Slot = 'default' | 'advanced' | 'backup' | 'spare' | 'vision' | 'embedding'
+export type Slot =
+  'default' | 'advanced' | 'backup' | 'spare' | 'vision' | 'speech' | 'speech_backup' | 'embedding'
 export type Model = {
   slot: Slot
   provider: 'openai' | 'compatible' | 'builtin'
