@@ -8,13 +8,13 @@ Never put a secret in chat, in code or in Vercel. Run all commands in `C:\dev\sh
 
 ## What is done, and what only you can do
 
-| Step                               | State on 23 December 2026                                                                      |
-| ---------------------------------- | ---------------------------------------------------------------------------------------------- |
-| 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                        |
-| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code |
-| 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                 |
-| 5. Website settings in Vercel      | Done                                                                                           |
-| 6. First administrator             | **Yours to do**, after you register                                                            |
+| Step                               | State on 23 December 2026                                                                                       |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------- |
+| 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                                         |
+| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code                  |
+| 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                                  |
+| 5. Website settings in Vercel      | Done. GitHub is not connected to Vercel yet (point 2 of the step), so a push does not update the site by itself |
+| 6. First administrator             | **Yours to do**, after you register                                                                             |
 
 The steps below are complete, so they also work for a second project, such as staging.
 
