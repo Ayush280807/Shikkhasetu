@@ -14,6 +14,8 @@ const row =
   'group flex min-h-11 w-full items-center gap-3 rounded-lg px-3 font-medium lg:min-h-9.5 text-ink transition-colors hover:bg-raised hover:text-heading aria-[current=page]:bg-raised aria-[current=page]:text-heading'
 const symbol =
   'size-5 shrink-0 text-muted transition-colors group-hover:text-accent group-aria-[current=page]:text-sun-ink'
+const accountRow = `${row} lg:justify-center lg:px-1 lg:text-sm`
+const accountSymbol = `${symbol} lg:hidden`
 /** Pages where people concentrate. On a phone the bar at the bottom makes room for them. */
 const quiet = /^\/app\/(tutor|attempt)/
 
@@ -25,6 +27,7 @@ export function AppLayout() {
   const main = useRef<HTMLElement>(null)
   const toggle = useRef<HTMLButtonElement>(null)
   const search = useRef<HTMLDialogElement>(null)
+  const menu = useRef<HTMLElement>(null)
   const previousPath = useRef(pathname)
   const area = areaOf(pathname)
   const available = areasFor(me.roles)
@@ -37,6 +40,11 @@ export function AppLayout() {
     main.current?.focus({ preventScroll: true })
   }, [pathname])
 
+  // The menu can be longer than the screen. Then the current page has to be in sight.
+  useEffect(() => {
+    menu.current?.querySelector('[aria-current=page]')?.scrollIntoView({ block: 'nearest' })
+  }, [pathname])
+
   const close = () => setOpen(false)
   return (
     <div className="min-h-dvh lg:grid print:block lg:grid-cols-[17rem_minmax(0,1fr)]">
@@ -47,14 +55,14 @@ export function AppLayout() {
         Skip to content
       </a>
       <header
-        className="sticky top-0 z-30 border-b border-line bg-canvas/90 backdrop-blur-md print:hidden lg:h-dvh lg:overflow-y-auto lg:border-r lg:border-b-0 lg:bg-surface lg:backdrop-blur-none"
+        className="sticky top-0 z-30 border-b border-line bg-canvas/90 backdrop-blur-md print:hidden lg:flex lg:h-dvh lg:flex-col lg:overflow-y-auto lg:border-r lg:border-b-0 lg:bg-surface lg:backdrop-blur-none"
         onKeyDown={(event) => {
           if (event.key !== 'Escape' || !open) return
           close()
           toggle.current?.focus()
         }}
       >
-        <div className="flex h-16 items-center justify-between px-4 lg:px-6">
+        <div className="flex h-16 shrink-0 items-center justify-between px-4 lg:px-6">
           <Link to="/app" onClick={close} aria-label="ShikkhaSetu dashboard" className="rounded-md">
             <Logo />
           </Link>
@@ -82,7 +90,7 @@ export function AppLayout() {
         </div>
         <div
           id="app-menu"
-          className={`${open ? 'block' : 'hidden'} h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain px-3 pb-8 lg:block lg:h-auto lg:overflow-visible lg:pb-4`}
+          className={`${open ? 'block' : 'hidden'} h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain px-3 ${hasBar ? 'scroll-pb-24 pb-[calc(6rem+env(safe-area-inset-bottom))]' : 'pb-8'} lg:flex lg:h-auto lg:min-h-0 lg:flex-1 lg:flex-col lg:overflow-visible lg:pb-0`}
         >
           <button
             type="button"
@@ -110,7 +118,12 @@ export function AppLayout() {
               ))}
             </nav>
           )}
-          <nav aria-label={areaNames[area]} className="grid gap-4 lg:gap-3">
+          {/* On a computer only this part scrolls, so that search and account stay in sight. */}
+          <nav
+            ref={menu}
+            aria-label={areaNames[area]}
+            className="grid content-start gap-4 lg:-mx-3 lg:-mt-1.5 lg:min-h-24 lg:flex-1 lg:gap-3 lg:scroll-py-3 lg:overflow-y-auto lg:overscroll-contain lg:px-3 lg:pt-1.5 lg:pb-3 lg:[scrollbar-width:thin]"
+          >
             {areas[area].map(({ group, items }) => (
               <div key={group}>
                 {group && <p className="px-3 pb-1 text-sm font-semibold text-muted">{group}</p>}
@@ -127,7 +140,10 @@ export function AppLayout() {
               </div>
             ))}
           </nav>
-          <nav aria-label="Account" className="mt-5 border-t border-line pt-4 lg:mt-3 lg:pt-3">
+          <nav
+            aria-label="Account"
+            className="mt-5 border-t border-line pt-4 lg:-mx-3 lg:mt-0 lg:px-3 lg:py-3"
+          >
             <div className="flex items-center gap-3 pb-2 pl-3">
               <span
                 aria-hidden="true"
@@ -143,26 +159,28 @@ export function AppLayout() {
               </p>
               <ThemeToggle />
             </div>
-            <ul className="grid gap-0.5">
+            <ul className="grid gap-0.5 lg:grid-cols-3">
               <li>
-                <NavLink to="/app/profile" onClick={close} className={row}>
-                  <User aria-hidden="true" className={symbol} />
+                <NavLink to="/app/profile" onClick={close} className={accountRow}>
+                  <User aria-hidden="true" className={accountSymbol} />
                   Profile
                 </NavLink>
               </li>
               <li>
-                <NavLink to="/app/settings" onClick={close} className={row}>
-                  <Settings aria-hidden="true" className={symbol} />
-                  Settings and privacy
+                <NavLink to="/app/settings" onClick={close} className={accountRow}>
+                  <Settings aria-hidden="true" className={accountSymbol} />
+                  <span>
+                    Settings<span className="lg:sr-only"> and privacy</span>
+                  </span>
                 </NavLink>
               </li>
               <li>
                 <button
                   type="button"
                   onClick={() => void signOut()}
-                  className={`${row} cursor-pointer`}
+                  className={`${accountRow} cursor-pointer`}
                 >
-                  <LogOut aria-hidden="true" className={symbol} />
+                  <LogOut aria-hidden="true" className={accountSymbol} />
                   Log out
                 </button>
               </li>

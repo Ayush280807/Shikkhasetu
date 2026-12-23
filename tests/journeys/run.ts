@@ -1081,8 +1081,12 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       const download = p.page.waitForEvent('download')
       await p.page.getByRole('button', { name: /Download/ }).click()
       check((await download).suggestedFilename().endsWith('.json'), 'the data export is not JSON')
+      // On a phone, the last entry of the menu must not hide behind the bar at the bottom.
+      await p.page.setViewportSize({ width: 390, height: 700 })
+      await p.click('Open menu')
       await p.click('Log out')
       await p.page.waitForURL(/login|\/$/)
+      await p.page.setViewportSize({ width: 1280, height: 850 })
       await p.go('/app/history')
       await p.heading('Log in')
       await logIn(p, 'rina@example.test')

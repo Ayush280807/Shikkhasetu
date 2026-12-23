@@ -107,6 +107,7 @@ The [security audit](SECURITY_AUDIT.md) has every finding with place, evidence, 
 
 - One set of colours, sizes and parts for all pages, in a dark and a light theme.
 - Phones have their own bar at the bottom, larger targets and a separate menu. Tables become lists.
+- On a computer, search, account and log-out stay in sight. Only the list of pages scrolls.
 - Search and jump to any page with Ctrl+K.
 - Interactive parts do something real: the binary search lesson, search in papers, marks for revised questions, charts with values, switches that work at once.
 - Movement is short, answers an action, and stops when the device asks for less movement.

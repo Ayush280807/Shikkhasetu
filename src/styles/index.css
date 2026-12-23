@@ -99,6 +99,7 @@
   /* Keeps what someone jumps or tabs to clear of the bars at the top and bottom. */
   html {
     scroll-padding-block: 5.5rem;
+    scrollbar-color: var(--color-edge) transparent;
     &:has([data-covers-bottom]) {
       scroll-padding-bottom: 13rem;
     }
