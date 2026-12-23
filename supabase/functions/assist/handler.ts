@@ -1,6 +1,6 @@
 import { AppError, generateJson, must } from '../_shared/control.ts'
 import {
-  type Context,
+  type Caller,
   endpoint,
   invalid,
   readId,
@@ -23,7 +23,7 @@ import {
   questionSchema,
 } from './schemas.ts'
 
-type Input = { user: string; body: Record<string, unknown>; context: Context }
+type Input = Caller & { body: Record<string, unknown> }
 
 function readLanguage(value: unknown): Language {
   if (value !== 'en' && value !== 'bn' && value !== 'hi') throw invalid('Choose a language.')
@@ -31,7 +31,8 @@ function readLanguage(value: unknown): Language {
 }
 
 /** Writes new questions. Students get a private quiz; teachers and admins get drafts to edit. */
-async function generateQuestions({ user, body, context }: Input) {
+async function generateQuestions(input: Input) {
+  const { user, body, context } = input
   const key = readId(body.request_id, 'request_id')
   const subjectId = readId(body.subject_id, 'Subject')
   const topicId = readOptionalId(body.topic_id, 'Topic')
@@ -43,7 +44,7 @@ async function generateQuestions({ user, body, context }: Input) {
     kinds.includes(k),
   ) as Kind[]
   if (!wanted.length) throw invalid('Choose at least one question type.')
-  if (!body.make_quiz) await requireRole(context, user, 'teacher', 'admin')
+  if (!body.make_quiz) await requireRole(input, 'teacher', 'admin')
 
   const subject = must(
     await context.db.from('subjects').select('name, code').eq('id', subjectId).maybeSingle(),
@@ -198,7 +199,8 @@ async function gradeAttempt({ user, body, context }: Input) {
 const imageTypes = /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/]+=*$/
 
 /** Copies the text out of a picture. The student checks and corrects it before using it. */
-async function readImage({ user, body, context }: Input) {
+async function readImage(input: Input) {
+  const { user, body, context } = input
   const key = readId(body.request_id, 'request_id')
   let dataUrl: string
   let upload: { id: string } | null = null
@@ -222,7 +224,7 @@ async function readImage({ user, body, context }: Input) {
     upload = found
   } else {
     // Scanned document pages, sent while an administrator is importing a PDF.
-    await requireRole(context, user, 'admin')
+    await requireRole(input, 'admin')
     if (typeof body.image !== 'string' || !imageTypes.test(body.image))
       throw invalid('This page could not be read.')
     dataUrl = body.image

@@ -1,6 +1,7 @@
 import { Navigate, Outlet, useLocation } from 'react-router'
 import { PageLoading } from '@/app/PageLoading'
 import { Button } from '@/components/ui/Button'
+import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Notice } from '@/components/ui/feedback'
 import { db } from '@/lib/supabase'
 import { type Role, useAuth } from './auth'
@@ -14,7 +15,7 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
   const { pathname, search } = useLocation()
 
   if (auth.status === 'loading') return <PageLoading />
-  if (auth.status === 'signedOut') {
+  if (auth.status === 'signedOut' || auth.status === 'needsCode') {
     return (
       <>
         <Navigate to={`/login?next=${encodeURIComponent(pathname + search)}`} replace />
@@ -53,6 +54,19 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
     return (
       <Message title="You do not have access to this page">
         <p>This area is only for {role === 'admin' ? 'administrators' : 'approved teachers'}.</p>
+      </Message>
+    )
+  }
+  if (role === 'admin' && !auth.me.twoStep) {
+    return (
+      <Message title="Protect your administrator account first">
+        <p>
+          Administrators can change other people’s access, so they must sign in with their password
+          and a code from an authenticator app. It takes about two minutes to set up.
+        </p>
+        <ButtonLink to="/app/settings#two-step" className="mt-4">
+          Set up two-step verification
+        </ButtonLink>
       </Message>
     )
   }

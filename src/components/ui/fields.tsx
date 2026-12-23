@@ -1,4 +1,5 @@
-import { type ComponentProps, type ReactNode, useId } from 'react'
+import { Eye, EyeOff } from 'lucide-react'
+import { type ComponentProps, type ReactNode, useId, useState } from 'react'
 
 const box =
   'w-full rounded-lg border border-slate/40 bg-white px-3.5 text-ink placeholder:text-slate/80 focus-visible:outline-offset-0 disabled:bg-mist disabled:text-slate'
@@ -37,6 +38,42 @@ export function TextField({ label, hint, className, ...input }: Common & Compone
         className={`${box} h-12`}
         {...input}
       />
+    </Labelled>
+  )
+}
+
+/** A password box with a button that shows what was typed. */
+export function PasswordField({
+  label,
+  hint,
+  className,
+  ...input
+}: Common & ComponentProps<'input'>) {
+  const id = useId()
+  const [shown, setShown] = useState(false)
+  const Icon = shown ? EyeOff : Eye
+  return (
+    <Labelled {...{ id, label, hint, className }}>
+      <div className="relative">
+        <input
+          id={id}
+          type={shown ? 'text' : 'password'}
+          aria-describedby={hint ? `${id}-hint` : undefined}
+          autoCapitalize="none"
+          spellCheck={false}
+          className={`${box} h-12 pr-13`}
+          {...input}
+        />
+        <button
+          type="button"
+          aria-label={shown ? 'Hide password' : 'Show password'}
+          aria-controls={id}
+          onClick={() => setShown(!shown)}
+          className="absolute inset-y-0 right-0 grid w-12 cursor-pointer place-items-center rounded-lg text-slate hover:text-navy"
+        >
+          <Icon aria-hidden="true" className="size-5" />
+        </button>
+      </div>
     </Labelled>
   )
 }

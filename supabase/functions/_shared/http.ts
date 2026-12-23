@@ -8,12 +8,15 @@ export type Context = Services & {
   background: (work: Promise<unknown>) => void
 }
 export type Handler = (request: Request, context: Context) => Promise<Response>
-type Action = (input: {
+export type Caller = {
   user: string
-  body: Record<string, unknown>
-  request: Request
+  /** True when the code from an authenticator app was entered as well as the password. */
+  twoStep: boolean
   context: Context
-}) => Promise<unknown>
+}
+type Action = (
+  input: Caller & { body: Record<string, unknown>; request: Request },
+) => Promise<unknown>
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
@@ -39,13 +42,22 @@ export function readNumber(value: unknown, name: string, min: number, max: numbe
   return value as number
 }
 
-export async function requireRole(context: Services, user: string, ...roles: string[]) {
+export async function requireRole({ context, user, twoStep }: Caller, ...roles: string[]) {
   const { data } = await context.db.from('user_roles').select('role').eq('user_id', user)
-  const held = (data ?? []).map((row) => row.role as string)
+  // The admin role works only with two-step verification, the same rule as in the database.
+  const held = (data ?? [])
+    .map((row) => row.role as string)
+    .filter((role) => role !== 'admin' || twoStep)
   if (!held.some((role) => roles.includes(role))) {
     throw new AppError(403, 'forbidden', 'You do not have permission to do this.')
   }
   return held
+}
+
+/** How completely the person signed in, from a token the sign-in service has already checked. */
+function signInLevel(token: string) {
+  const part = token.split('.')[1]?.replace(/-/g, '+').replace(/_/g, '/')
+  return part ? (JSON.parse(atob(part)) as { aal?: string }).aal : undefined
 }
 
 /** Wraps an action with everything a request needs before it is allowed to run. */
@@ -71,6 +83,10 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
       const token = request.headers.get('authorization')?.replace(/^Bearer /i, '')
       const { data } = token ? await context.db.auth.getUser(token) : { data: { user: null } }
       if (!data.user) throw new AppError(401, 'signed_out', 'Please sign in again.')
+      const twoStep = signInLevel(token!) === 'aal2'
+      if (!twoStep && data.user.factors?.some((factor) => factor.status === 'verified')) {
+        throw new AppError(401, 'code_needed', 'Enter the code from your authenticator app first.')
+      }
       const profile = await context.db
         .from('profiles')
         .select('status')
@@ -92,6 +108,7 @@ export function endpoint(action: Action, maxBytes = 100_000): Handler {
 
       const result = await action({
         user: data.user.id,
+        twoStep,
         body: body as Record<string, unknown>,
         request,
         context,

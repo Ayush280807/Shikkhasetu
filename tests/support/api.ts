@@ -13,6 +13,7 @@ import { handler as tutor } from '../../supabase/functions/tutor/handler.ts'
 import type { Context, Handler } from '../../supabase/functions/_shared/http.ts'
 import type { Provider } from '../../supabase/functions/_shared/provider.ts'
 import type { Database } from './database.ts'
+import { totpCode, totpSecret } from './totp.ts'
 
 export const SECRET = 'test-backend-key'
 export const PUBLIC = 'test-public-key'
@@ -28,13 +29,17 @@ const reply = (status: number, body?: unknown, headers: Record<string, string> =
   })
 
 export function createApi(d: Database, provider: Provider | null, url = 'http://test.local') {
-  const sessions = new Map<string, string>()
+  type Level = 'aal1' | 'aal2'
+  /** Access and refresh tokens, with the person and how completely they signed in. */
+  const sessions = new Map<string, { id: string; level: Level }>()
   const files = new Map<string, { bytes: ArrayBuffer; type: string }>()
   const background: Promise<unknown>[] = []
   let googleEnabled = false
+  let passwordLevel: Level = 'aal1'
 
-  const run = (user: string | null | 'service', sql: string, params: unknown[] = []) =>
-    user === 'service' ? d.asService(sql, params) : d.as(user, sql, params)
+  type Caller = { id: string; level: Level } | null | 'service'
+  const run = (user: Caller, sql: string, params: unknown[] = []) =>
+    user === 'service' ? d.asService(sql, params) : d.as(user?.id ?? null, sql, params, user?.level)
 
   /** Turns ?status=eq.open&order=created_at.desc into SQL. */
   function conditions(query: URLSearchParams, params: unknown[]) {
@@ -76,7 +81,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       .map((c) => (c.trim() === '*' ? '*' : name(c.trim())))
       .join(', ')
 
-  async function rest(request: Request, path: string, query: URLSearchParams, user: string | null) {
+  async function rest(request: Request, path: string, query: URLSearchParams, user: Caller) {
     const prefer = request.headers.get('prefer') ?? ''
     const params: unknown[] = []
 
@@ -175,15 +180,21 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       : reply(406, { code: 'PGRST116', message: 'Expected one row' })
   }
 
-  async function auth(request: Request, path: string, query: URLSearchParams, user: string | null) {
+  async function auth(request: Request, path: string, query: URLSearchParams, user: Caller) {
     const describe = async (id: string) => {
       const [row] = await d.setup<Record<string, unknown>>(
         'select id, email, raw_user_meta_data, created_at from auth.users where id = $1',
         [id],
       )
+      const factors = await d.setup(
+        `select id, friendly_name, status, 'totp' as factor_type, created_at, updated_at
+         from auth.mfa_factors where user_id = $1`,
+        [id],
+      )
       return (
         row && {
           ...row,
+          factors,
           aud: 'authenticated',
           role: 'authenticated',
           app_metadata: { provider: 'email' },
@@ -192,13 +203,13 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         }
       )
     }
-    const session = async (id: string) => {
+    const session = async (id: string, level: Level = 'aal1') => {
       const encode = (value: object) => Buffer.from(JSON.stringify(value)).toString('base64url')
       const expires = Math.floor(Date.now() / 1000) + 3600
-      const token = `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ sub: id, exp: expires, jti: randomUUID() })}.test`
+      const token = `${encode({ alg: 'none', typ: 'JWT' })}.${encode({ sub: id, exp: expires, aal: level, jti: randomUUID() })}.test`
       const refresh = randomUUID()
-      sessions.set(token, id)
-      sessions.set(refresh, id)
+      sessions.set(token, { id, level })
+      sessions.set(refresh, { id, level })
       return {
         access_token: token,
         refresh_token: refresh,
@@ -233,7 +244,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
         [body.email, body.password],
       )
       return row
-        ? reply(200, await session(row.id))
+        ? reply(200, await session(row.id, passwordLevel))
         : reply(400, {
             code: 400,
             error_code: 'invalid_credentials',
@@ -241,9 +252,13 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
           })
     }
     if (path === 'token') {
-      const id = sessions.get(body.refresh_token)
-      return id
-        ? reply(200, await session(id))
+      const known = sessions.get(body.refresh_token)
+      const [factor] = await d.setup(
+        `select 1 from auth.mfa_factors where user_id = $1 and status = 'verified'`,
+        [known?.id ?? null],
+      )
+      return known
+        ? reply(200, await session(known.id, factor ? known.level : 'aal1'))
         : reply(400, {
             code: 400,
             error_code: 'refresh_token_not_found',
@@ -257,8 +272,49 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     }
     if (path === 'user' && user && user !== 'service') {
       if (request.method === 'PUT' && body.password)
-        await d.setup('update auth.users set password = $1 where id = $2', [body.password, user])
-      return reply(200, await describe(user))
+        await d.setup('update auth.users set password = $1 where id = $2', [body.password, user.id])
+      return reply(200, await describe(user.id))
+    }
+    if (path.startsWith('factors') && user && user !== 'service') {
+      const [, id, action] = path.split('/')
+      if (!id) {
+        const secret = totpSecret()
+        const [row] = await d.setup<{ id: string }>(
+          'insert into auth.mfa_factors (user_id, friendly_name, secret) values ($1, $2, $3) returning id',
+          [user.id, body.friendly_name, secret],
+        )
+        return reply(200, {
+          id: row!.id,
+          type: 'totp',
+          friendly_name: body.friendly_name,
+          totp: {
+            qr_code:
+              '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><path d="M0 0h9v9H0z"/></svg>',
+            secret,
+            uri: `otpauth://totp/test?secret=${secret}`,
+          },
+        })
+      }
+      if (action === 'challenge')
+        return reply(200, { id: randomUUID(), type: 'totp', expires_at: Date.now() / 1000 + 300 })
+      if (action === 'verify') {
+        const [factor] = await d.setup<{ secret: string }>(
+          'select secret from auth.mfa_factors where id = $1 and user_id = $2',
+          [id, user.id],
+        )
+        if (!factor || totpCode(factor.secret) !== body.code)
+          return reply(422, {
+            code: 422,
+            error_code: 'mfa_verification_failed',
+            msg: 'Invalid TOTP code entered',
+          })
+        await d.setup(`update auth.mfa_factors set status = 'verified' where id = $1`, [id])
+        return reply(200, await session(user.id, 'aal2'))
+      }
+      if (request.method === 'DELETE') {
+        await d.setup('delete from auth.mfa_factors where id = $1 and user_id = $2', [id, user.id])
+        return reply(200, { id })
+      }
     }
     if (path.startsWith('admin/users/') && user === 'service') {
       await d.setup('delete from auth.users where id = $1', [path.slice('admin/users/'.length)])
@@ -267,7 +323,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     return reply(401, { code: 401, error_code: 'no_authorization', msg: 'Not signed in' })
   }
 
-  async function storage(request: Request, path: string, user: string | null) {
+  async function storage(request: Request, path: string, user: Caller) {
     const [action, ...rest] = path.replace(/^object\//, '').split('/')
     if (action === 'list') {
       const { prefix } = await request.json()
@@ -348,7 +404,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     const path = decodeURIComponent(rest_.join('/'))
     if (service === 'functions') return functions[path]!(request, context)
     const token = request.headers.get('authorization')?.replace(/^Bearer /, '')
-    const user = token === SECRET ? 'service' : (sessions.get(token ?? '') ?? null)
+    const user: Caller = token === SECRET ? 'service' : (sessions.get(token ?? '') ?? null)
     try {
       if (service === 'rest') return await rest(request, path, searchParams, user)
       if (service === 'auth') return await auth(request, path, searchParams, user)
@@ -379,16 +435,19 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   }
 
   /** A signed-in client, exactly like the one in the browser. */
-  async function signIn(user: string) {
+  async function signIn(user: string, level: Level = 'aal2') {
     const [row] = await d.setup<{ email: string }>(
       `update auth.users set password = 'test-password' where id = $1 returning email`,
       [user],
     )
     const client = connect(PUBLIC)
+    // Tests start fully signed in, unless they are about the step in between.
+    passwordLevel = level
     const { error } = await client.auth.signInWithPassword({
       email: row!.email,
       password: 'test-password',
     })
+    passwordLevel = 'aal1'
     if (error) throw error
     return client
   }

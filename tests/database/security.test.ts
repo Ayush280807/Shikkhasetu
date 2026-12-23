@@ -41,6 +41,37 @@ describe('visitors who are not signed in', () => {
   })
 })
 
+describe('two-step verification', () => {
+  it('blocks a stolen password until the code was entered', async () => {
+    const person = await d.createUser('Careful')
+    await d.onboard(person)
+    const names = (level: 'aal1' | 'aal2') =>
+      d.as(person, 'select full_name from profiles', [], level)
+    expect(await names('aal1')).toHaveLength(1)
+    // An unfinished setup must not lock anyone out.
+    await d.setup('insert into auth.mfa_factors (user_id) values ($1)', [person])
+    expect(await names('aal1')).toHaveLength(1)
+
+    await d.setup(`update auth.mfa_factors set status = 'verified' where user_id = $1`, [person])
+    expect(await names('aal1')).toEqual([])
+    expect(await names('aal2')).toHaveLength(1)
+    for (const table of ['user_roles', 'student_subjects', 'learning_preferences', 'subjects'])
+      expect(await d.as(person, `select 1 from ${table}`, [], 'aal1'), table).toEqual([])
+    for (const action of [`join_class('ABCDEFGH')`, `apply_as_teacher('College', 'Maths')`])
+      await expect(d.as(person, `select ${action}`, [], 'aal1')).rejects.toThrow(/not active/)
+  })
+
+  it('gives administrators no power without it', async () => {
+    await expect(d.as(admin, 'select admin_overview()', [], 'aal1')).rejects.toThrow(denied)
+    await expect(
+      d.as(admin, `select admin_set_role($1, 'admin', true)`, [asha], 'aal1'),
+    ).rejects.toThrow(denied)
+    expect(await d.as(admin, 'select 1 from ai_models', [], 'aal1')).toEqual([])
+    expect(await d.as(admin, 'select 1 from activity_logs', [], 'aal1')).toEqual([])
+    expect((await d.as(admin, 'select 1 from ai_models')).length).toBeGreaterThan(0)
+  })
+})
+
 describe('students', () => {
   it('cannot give themselves a role or change their status', async () => {
     await expect(

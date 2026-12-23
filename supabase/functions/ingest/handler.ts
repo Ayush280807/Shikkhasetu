@@ -8,8 +8,9 @@ const BATCH = 32
  * Processes one small batch and returns. The admin page calls it again until the work is
  * done, so a large document never runs into the time limit of a single call.
  */
-export const handler = endpoint(async ({ user, body, context }) => {
-  await requireRole(context, user, 'admin')
+export const handler = endpoint(async (input) => {
+  await requireRole(input, 'admin')
+  const { user, body, context } = input
   const { db } = context
   const job = must(
     await db.rpc('claim_ingestion', { p_resource: readOptionalId(body.resource_id, 'Document') }),

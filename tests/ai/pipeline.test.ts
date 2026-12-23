@@ -27,7 +27,7 @@ beforeAll(async () => {
   subjects = await d.onboard(student, { memory: true })
   for (const user of [other, admin, teacher]) await d.onboard(user)
   ;[asStudent, asOther, asAdmin, asTeacher] = (await Promise.all(
-    [student, other, admin, teacher].map(api.signIn),
+    [student, other, admin, teacher].map((user) => api.signIn(user)),
   )) as [SupabaseClient, SupabaseClient, SupabaseClient, SupabaseClient]
   await d.setup('update ai_limits set per_minute = 100, per_day = 1000, monthly_budget_usd = 100')
 }, 60_000)
@@ -239,6 +239,22 @@ describe('tutor', () => {
     await ask(await newSession(), 'What is an array?')
     expect(ai.requests[0]!.system).not.toContain('difficulty with')
     expect(ai.requests[0]!.system).not.toContain('earlier conversations')
+  })
+})
+
+describe('two-step verification', () => {
+  it('is checked by the backend as well', async () => {
+    const person = await d.createUser('Careful')
+    await d.onboard(person)
+    await d.setup(`insert into auth.mfa_factors (user_id, status) values ($1, 'verified')`, [
+      person,
+    ])
+    const half = await api.signIn(person, 'aal1')
+    const refused = await call('account', { confirm: 'DELETE' }, half)
+    expect(refused).toMatchObject({ status: 401, last: { code: 'code_needed' } })
+
+    const admins = await api.signIn(admin, 'aal1')
+    expect(await call('ingest', {}, admins)).toMatchObject({ status: 403 })
   })
 })
 

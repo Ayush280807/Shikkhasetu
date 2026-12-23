@@ -8,7 +8,7 @@ import { join } from 'node:path'
 /**
  * A real PostgreSQL database running inside the test process, with the project's own
  * migrations applied. The few lines below stand in for what Supabase provides: its roles,
- * the auth and storage tables, and auth.uid().
+ * the auth and storage tables, auth.uid() and auth.jwt().
  */
 const supabaseStandIn = `
   create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;
@@ -22,6 +22,12 @@ const supabaseStandIn = `
     password text, raw_user_meta_data jsonb default '{}', created_at timestamptz default now());
   create function auth.uid() returns uuid language sql stable as
     $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
+  create function auth.jwt() returns jsonb language sql stable as
+    $$ select jsonb_build_object('sub', auth.uid(), 'aal', nullif(current_setting('request.jwt.claim.aal', true), '')) $$;
+  create type auth.factor_status as enum ('unverified', 'verified');
+  create table auth.mfa_factors (id uuid primary key default gen_random_uuid(), user_id uuid references auth.users on delete cascade,
+    friendly_name text, status auth.factor_status not null default 'unverified', secret text,
+    created_at timestamptz default now(), updated_at timestamptz default now());
   create table storage.buckets (id text primary key, name text, public boolean, file_size_limit bigint, allowed_mime_types text[]);
   create table storage.objects (id uuid primary key default gen_random_uuid(), bucket_id text references storage.buckets,
     name text, owner uuid default auth.uid(), unique (bucket_id, name));
@@ -63,10 +69,21 @@ async function openDatabase() {
 export async function createDatabase() {
   const db = await openDatabase()
 
-  /** Runs SQL exactly as the public API would for this user: same role, same RLS. */
-  async function as<T = Row>(user: string | null, sql: string, params: unknown[] = []) {
+  /**
+   * Runs SQL exactly as the public API would for this user: same role, same RLS. The level
+   * "aal2" means the code from an authenticator app was entered, "aal1" only the password.
+   */
+  async function as<T = Row>(
+    user: string | null,
+    sql: string,
+    params: unknown[] = [],
+    level: 'aal1' | 'aal2' = 'aal2',
+  ) {
     return db.transaction(async (tx) => {
-      await tx.query(`select set_config('request.jwt.claim.sub', $1, true)`, [user ?? ''])
+      await tx.query(
+        `select set_config('request.jwt.claim.sub', $1, true), set_config('request.jwt.claim.aal', $2, true)`,
+        [user ?? '', user ? level : ''],
+      )
       await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
       return (await tx.query<T>(sql, params)).rows
     })

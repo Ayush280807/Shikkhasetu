@@ -5,17 +5,22 @@ import { PageLoading } from '@/app/PageLoading'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { ActionError, Notice } from '@/components/ui/feedback'
-import { Choice, TextField } from '@/components/ui/fields'
+import { Choice, PasswordField, TextField } from '@/components/ui/fields'
 import { UserError } from '@/lib/data'
 import { db, isConfigured } from '@/lib/supabase'
 import { usePageTitle } from '@/lib/usePageTitle'
 import { safeNext, useAuth } from './auth'
+import { passwordRule, requireGoodPassword } from './password'
+import { CodeForm } from './TwoStep'
 
 const messages: Record<string, string> = {
   invalid_credentials: 'That email and password do not match. Check them, or reset your password.',
   email_not_confirmed: 'Confirm your email first. Open the link we sent when you registered.',
   user_already_exists: 'There is already an account with this email. Log in instead.',
-  weak_password: 'Choose a stronger password with at least 8 characters.',
+  weak_password: `Choose a stronger password. ${passwordRule}`,
+  email_address_not_authorized:
+    'The website cannot send emails to this address yet, so it cannot be registered right now. Please try again later.',
+  email_address_invalid: 'This email address does not look right. Check it and try again.',
   same_password: 'Choose a password that is different from your current one.',
   over_email_send_rate_limit: 'Too many emails were requested. Wait a few minutes and try again.',
   over_request_rate_limit: 'Too many attempts. Wait a few minutes and try again.',
@@ -144,7 +149,9 @@ export function LoginPage() {
       ),
   })
   const redirect = useSignedInRedirect()
+  const needsCode = useAuth().status === 'needsCode'
   if (redirect) return redirect
+  if (needsCode) return <CodePage />
   return (
     <AuthPage
       title="Log in"
@@ -163,13 +170,7 @@ export function LoginPage() {
           <Notice tone="error">Sign-in was not completed. Please try again.</Notice>
         )}
         <TextField label="Email" name="email" type="email" autoComplete="email" required />
-        <TextField
-          label="Password"
-          name="password"
-          type="password"
-          autoComplete="current-password"
-          required
-        />
+        <PasswordField label="Password" name="password" autoComplete="current-password" required />
         <ActionError error={login.error} />
         <Button type="submit" busy={login.isPending}>
           Log in
@@ -182,9 +183,22 @@ export function LoginPage() {
   )
 }
 
+/** The second step, for accounts that use an authenticator app. */
+function CodePage() {
+  return (
+    <AuthPage
+      title="Enter your code"
+      intro="Open your authenticator app and type the six digits it shows for ShikkhaSetu."
+    >
+      <CodeForm />
+    </AuthPage>
+  )
+}
+
 export function RegisterPage() {
   const register = useMutation({
     mutationFn: async ({ name, email, password }: Record<string, string>) => {
+      await requireGoodPassword(password!)
       const { data, error } = await db().auth.signUp({
         email: email!.trim(),
         password: password!,
@@ -235,14 +249,14 @@ export function RegisterPage() {
           maxLength={100}
         />
         <TextField label="Email" name="email" type="email" autoComplete="email" required />
-        <TextField
+        <PasswordField
           label="Password"
           name="password"
-          type="password"
           autoComplete="new-password"
           required
-          minLength={8}
-          hint="At least 8 characters."
+          minLength={10}
+          maxLength={72}
+          hint={passwordRule}
         />
         <Choice name="confirmed" required>
           I am 18 or over, and I accept the{' '}
@@ -304,10 +318,14 @@ export function ResetPasswordPage() {
   const navigate = useNavigate()
   const [mismatch, setMismatch] = useState(false)
   const save = useMutation({
-    mutationFn: async (password: string) => check((await db().auth.updateUser({ password })).error),
+    mutationFn: async (password: string) => {
+      await requireGoodPassword(password)
+      check((await db().auth.updateUser({ password })).error)
+    },
     onSuccess: () => navigate('/app', { replace: true }),
   })
   if (auth.status === 'loading') return <PageLoading />
+  if (auth.status === 'needsCode') return <CodePage />
   return (
     <AuthPage title="Choose a new password">
       {auth.status === 'signedOut' ? (
@@ -326,22 +344,20 @@ export function ResetPasswordPage() {
             if (password === again) save.mutate(password!)
           }}
         >
-          <TextField
+          <PasswordField
             label="New password"
             name="password"
-            type="password"
             autoComplete="new-password"
             required
-            minLength={8}
-            hint="At least 8 characters."
+            minLength={10}
+            maxLength={72}
+            hint={passwordRule}
           />
-          <TextField
+          <PasswordField
             label="New password again"
             name="again"
-            type="password"
             autoComplete="new-password"
             required
-            minLength={8}
           />
           {mismatch && <Notice tone="error">The two passwords are different.</Notice>}
           <ActionError error={save.error} />

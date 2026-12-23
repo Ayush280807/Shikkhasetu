@@ -12,10 +12,14 @@ export type Me = {
   language: Language | null
   level: 'simple' | 'standard' | 'advanced'
   memory: boolean
+  /** True when the code from an authenticator app was entered in this session. */
+  twoStep: boolean
 }
 export type AuthState =
   | { status: 'loading'; me: null }
   | { status: 'signedOut'; me: null }
+  /** The password was right, but the code from the authenticator app is still missing. */
+  | { status: 'needsCode'; me: null }
   | { status: 'error'; me: null; retry: () => void }
   | { status: 'signedIn'; me: Me }
 

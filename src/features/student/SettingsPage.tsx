@@ -1,9 +1,11 @@
 import { useQuery } from '@tanstack/react-query'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
-import { TextField } from '@/components/ui/fields'
+import { PasswordField, TextField } from '@/components/ui/fields'
 import { Card, List, Page, Section } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
+import { passwordRule, requireGoodPassword } from '@/features/auth/password'
+import { TwoStepSettings } from '@/features/auth/TwoStep'
 import { backend, load, useAction, UserError } from '@/lib/data'
 import { saveFile } from '@/lib/files'
 import { formatDateTime, plural } from '@/lib/format'
@@ -13,6 +15,7 @@ export function SettingsPage() {
   return (
     <Page title="Settings and privacy">
       <Usage />
+      <Security />
       <Memory />
       <Uploads />
       <YourData />
@@ -39,6 +42,83 @@ function Usage() {
         )}
       </Loaded>
     </Section>
+  )
+}
+
+function Security() {
+  const password = useAction(async (value: string) => {
+    await requireGoodPassword(value)
+    const { error } = await db().auth.updateUser({ password: value })
+    if (error) {
+      throw new UserError(
+        error.code === 'same_password'
+          ? 'Choose a password that is different from your current one.'
+          : 'Your password could not be changed. Log out, log in and try again.',
+      )
+    }
+    // Anyone who was using the old password somewhere else is logged out.
+    await db().auth.signOut({ scope: 'others' })
+  })
+  const leave = useAction(async () => {
+    const { error } = await db().auth.signOut({ scope: 'global' })
+    if (error) throw new UserError('That did not work. Check your connection and try again.')
+  })
+  return (
+    <>
+      <Section title="Password">
+        <Card>
+          <form
+            className="grid gap-4"
+            onSubmit={(event) => {
+              event.preventDefault()
+              const form = event.currentTarget
+              password.mutate(new FormData(form).get('password') as string, {
+                onSuccess: () => form.reset(),
+              })
+            }}
+          >
+            <PasswordField
+              label="New password"
+              name="password"
+              autoComplete="new-password"
+              required
+              minLength={10}
+              maxLength={72}
+              hint={passwordRule}
+            />
+            <div className="flex flex-wrap gap-3">
+              <Button type="submit" variant="secondary" busy={password.isPending}>
+                Change password
+              </Button>
+              <ConfirmButton
+                label="Log out on all devices"
+                title="Log out everywhere?"
+                confirm="Log out everywhere"
+                size="normal"
+                busy={leave.isPending}
+                onConfirm={() => leave.mutate()}
+              >
+                Use this if you lost a phone or used a shared computer. You will need to log in
+                again here too.
+              </ConfirmButton>
+            </div>
+          </form>
+          <div className="mt-3 empty:hidden">
+            <ActionError error={password.error ?? leave.error} />
+            {password.isSuccess && (
+              <Notice tone="success">
+                Your password was changed. Other devices have been logged out.
+              </Notice>
+            )}
+          </div>
+        </Card>
+      </Section>
+      <div id="two-step" className="scroll-mt-20">
+        <Section title="Two-step verification">
+          <TwoStepSettings />
+        </Section>
+      </div>
+    </>
   )
 }
 
@@ -249,67 +329,24 @@ function YourData() {
     }
     saveFile('shikkhasetu-my-data.json', JSON.stringify(data, null, 2))
   })
-  const password = useAction(async (value: string) => {
-    const { error } = await db().auth.updateUser({ password: value })
-    if (error) {
-      throw new UserError(
-        error.code === 'same_password'
-          ? 'Choose a password that is different from your current one.'
-          : 'Your password could not be changed. Log out, log in and try again.',
-      )
-    }
-  })
   return (
-    <>
-      <Section title="Password">
-        <Card>
-          <form
-            className="flex flex-wrap items-end gap-3"
-            onSubmit={(event) => {
-              event.preventDefault()
-              const form = event.currentTarget
-              password.mutate(new FormData(form).get('password') as string, {
-                onSuccess: () => form.reset(),
-              })
-            }}
-          >
-            <TextField
-              label="New password"
-              name="password"
-              type="password"
-              autoComplete="new-password"
-              required
-              minLength={8}
-              className="min-w-56 flex-1"
-            />
-            <Button type="submit" variant="secondary" busy={password.isPending}>
-              Change password
-            </Button>
-          </form>
-          <div className="mt-3 empty:hidden">
-            <ActionError error={password.error} />
-            {password.isSuccess && <Notice tone="success">Your password was changed.</Notice>}
-          </div>
-        </Card>
-      </Section>
-      <Section title="Your data">
-        <Card>
-          <p>Download your profile, conversations, notes and results as a JSON file.</p>
-          <Button
-            variant="secondary"
-            size="small"
-            className="mt-4"
-            busy={download.isPending}
-            onClick={() => download.mutate()}
-          >
-            Download my data
-          </Button>
-          <div className="mt-3 empty:hidden">
-            <ActionError error={download.error} />
-          </div>
-        </Card>
-      </Section>
-    </>
+    <Section title="Your data">
+      <Card>
+        <p>Download your profile, conversations, notes and results as a JSON file.</p>
+        <Button
+          variant="secondary"
+          size="small"
+          className="mt-4"
+          busy={download.isPending}
+          onClick={() => download.mutate()}
+        >
+          Download my data
+        </Button>
+        <div className="mt-3 empty:hidden">
+          <ActionError error={download.error} />
+        </div>
+      </Card>
+    </Section>
   )
 }
 

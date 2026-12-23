@@ -17,13 +17,14 @@ import { type BrowserContext, chromium, type Page } from 'playwright-core'
 import { createApi } from '../support/api.ts'
 import { createDatabase } from '../support/database.ts'
 import { fakeProvider } from '../support/fakeProvider.ts'
+import { totpCode } from '../support/totp.ts'
 
 const PORT = 4599
 const base = `http://127.0.0.1:${PORT}`
 const site = resolve('node_modules/.cache/journey-site')
 const shots = process.argv[2]
 if (shots) mkdirSync(shots, { recursive: true })
-const password = randomUUID()
+const password = `Aa1-${randomUUID()}`
 const failures: string[] = []
 const check = (ok: unknown, message: string) => {
   if (!ok) failures.push(message)
@@ -86,6 +87,8 @@ async function person(name: string) {
     viewport: { width: 1280, height: 850 },
     reducedMotion: 'reduce',
   })
+  // The list of leaked passwords is an outside service. Here it answers "not found".
+  await context.route('https://api.pwnedpasswords.com/**', (route) => route.fulfill({ body: '' }))
   const page: Page = await context.newPage()
   page.setDefaultTimeout(9000)
   page.on('pageerror', (error) => failures.push(`${name}: page error: ${error.message}`))
@@ -325,6 +328,30 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Log in')
       await p.page.getByRole('alert').first().waitFor()
       await logIn(p, 'admin@example.test')
+      // The password alone does not open the admin area.
+      await p.heading('Protect your administrator account first')
+      await p.link('Set up two-step verification')
+      await p.click('Set up two-step verification')
+      const secret = await p.page.locator('code').innerText()
+      await p.audit('two-step')
+      await p.fill('Six-digit code', '000000')
+      await p.click('Turn on')
+      await p.see('That code is not right')
+      await p.fill('Six-digit code', totpCode(secret))
+      await p.click('Turn on')
+      await p.see(/Logging in needs your password and a code/)
+      await p.click('Log out')
+      await p.heading('Log in')
+      await logIn(p, 'admin@example.test')
+      await p.heading('Enter your code')
+      await p.audit('login-code')
+      // Skipping the step by opening another page does not work either.
+      await p.go('/app')
+      await p.heading('Enter your code')
+      await p.fill('Six-digit code', totpCode(secret))
+      await p.click('Continue')
+      await p.heading('Welcome, Admin')
+      await p.go('/admin')
       await p.heading('Administration')
       await p.see('Teacher applications to review')
       await p.audit('admin')

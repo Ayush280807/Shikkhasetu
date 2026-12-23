@@ -14,3 +14,7 @@ kaggle.json
 .vercel/
 .vscode/*
 !.vscode/extensions.json
+
+# Local files of the Supabase command line tool.
+supabase/.temp/
+supabase/.branches/
