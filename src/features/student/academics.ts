@@ -8,7 +8,8 @@ export type Subject = {
   name: string
   code: string
   semester: number
-  notes: string
+  /** Papers of one syllabus with the same group are alternatives. Empty for compulsory papers. */
+  elective_group: string
   syllabus_version_id: string
 }
 export type Topic = { id: string; name: string; unit_id: string }
@@ -24,12 +25,26 @@ export type SyllabusVersion = {
   id: string
   programme_id: string
   label: string
+  official_code: string
   from_year: number
   to_year: number | null
   source_url: string
   source_status: string
   notes: string
   verification: 'verified' | 'unverified'
+}
+/** A programme and branch, such as B.Tech in Civil Engineering, with all its syllabus versions. */
+export type Stream = {
+  id: string
+  university_id: string
+  degree: string
+  branch: string
+  semesters: number
+  /** Used in web addresses. A stream without one has no public pages. */
+  slug: string | null
+  short_name: string
+  area: string
+  versions: SyllabusVersion[]
 }
 export type Enrolment = {
   syllabus_version_id: string
@@ -38,41 +53,98 @@ export type Enrolment = {
   admission_year: number
 }
 
-const subjectColumns = 'id, name, code, semester, notes, syllabus_version_id'
+// Everything here is public, so visitors use the same requests. Only these columns are open to them.
+const subjectColumns = 'id, name, code, semester, elective_group, syllabus_version_id'
+const versionColumns =
+  'id, programme_id, label, official_code, from_year, to_year, source_url, source_status, notes, verification'
+const RARELY_CHANGES = 10 * 60_000
 
-/** All active subjects. Teachers and admins choose from these. */
-export const useSubjects = () =>
+/** Every stream with its syllabus versions, oldest version first. */
+export const useStreams = () =>
   useQuery({
-    queryKey: ['subjects'],
+    queryKey: ['streams'],
+    staleTime: RARELY_CHANGES,
+    queryFn: async () => {
+      const [streams, versions] = await Promise.all([
+        load<Omit<Stream, 'versions'>[]>(
+          db()
+            .from('programmes')
+            .select('id, university_id, degree, branch, semesters, slug, short_name, area')
+            .eq('is_active', true)
+            .order('area')
+            .order('branch'),
+        ),
+        load<SyllabusVersion[]>(
+          db().from('syllabus_versions').select(versionColumns).order('from_year'),
+        ),
+      ])
+      return streams.map((stream): Stream => ({
+        ...stream,
+        versions: versions.filter((version) => version.programme_id === stream.id),
+      }))
+    },
+  })
+
+export const streamName = (stream: Pick<Stream, 'short_name' | 'degree' | 'branch'>) =>
+  stream.short_name
+    ? `${stream.short_name}: ${stream.branch}`
+    : [stream.degree, stream.branch].filter(Boolean).join(', ')
+
+/** The syllabus that applies to students admitted in a given year. */
+export const versionFor = (stream: Stream | undefined, year: number) =>
+  stream?.versions
+    .filter((v) => year >= v.from_year && (v.to_year === null || year <= v.to_year))
+    .at(-1)
+
+export const admissionYears = ({ from_year, to_year }: SyllabusVersion) =>
+  to_year === null ? `from ${from_year}` : `${from_year} to ${to_year}`
+
+/** The subjects of one syllabus version. There are too many subjects to load all of them. */
+export const useVersionSubjects = (version: string | undefined) =>
+  useQuery({
+    queryKey: ['version-subjects', version],
+    enabled: Boolean(version),
+    staleTime: RARELY_CHANGES,
     queryFn: () =>
       load<Subject[]>(
         db()
           .from('subjects')
           .select(subjectColumns)
+          .eq('syllabus_version_id', version!)
           .eq('is_active', true)
           .order('semester')
           .order('code'),
       ),
   })
 
-/** The subjects the signed-in student chose. */
-export function useMySubjects() {
+export const useSubject = (id: string | null | undefined) =>
+  useQuery({
+    queryKey: ['subject-name', id],
+    enabled: Boolean(id),
+    staleTime: RARELY_CHANGES,
+    queryFn: () =>
+      load<Subject | null>(
+        db().from('subjects').select(subjectColumns).eq('id', id!).maybeSingle(),
+      ),
+  })
+
+/** The subjects the student chose, and one more if a link or an old conversation needs it. */
+export function useMySubjects(extra?: string | null) {
   const { id } = useMe()
   return useQuery({
-    queryKey: ['my-subjects'],
+    queryKey: ['my-subjects', extra || null],
     queryFn: async () => {
       const chosen = await load<{ subject_id: string }[]>(
         db().from('student_subjects').select('subject_id').eq('user_id', id),
       )
-      if (!chosen.length) return []
+      const wanted = new Set(chosen.map((row) => row.subject_id))
+      if (extra) wanted.add(extra)
+      if (!wanted.size) return []
       return load<Subject[]>(
         db()
           .from('subjects')
           .select(subjectColumns)
-          .in(
-            'id',
-            chosen.map((row) => row.subject_id),
-          )
+          .in('id', [...wanted])
           .order('semester')
           .order('code'),
       )
@@ -144,6 +216,7 @@ export type Dashboard = {
     code: string
     topics: number
     practised: number
+    quizzes: number
     percent: number | null
   }[]
   weak_topics: {

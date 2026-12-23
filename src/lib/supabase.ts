@@ -10,6 +10,6 @@ const client = url && key ? createClient(url, key, { auth: { flowType: 'pkce' } 
 
 /** The database client. Both values above are public; Row Level Security protects the data. */
 export function db(): SupabaseClient {
-  if (!client) throw new Error('Supabase is not configured.')
+  if (!client) throw new Error('This website is not connected to its database yet.')
   return client
 }

@@ -6,8 +6,8 @@ export const formatDateTime = (value: string) => moment.format(new Date(value))
 export const formatUsd = (value: number) =>
   `$${value.toFixed(value !== 0 && Math.abs(value) < 0.1 ? 4 : 2)}`
 export const formatCount = (value: number) => value.toLocaleString('en-IN')
-export const plural = (count: number, word: string) =>
-  `${formatCount(count)} ${count === 1 ? word : `${word}s`}`
+export const plural = (count: number, one: string, many = `${one}s`) =>
+  `${formatCount(count)} ${count === 1 ? one : many}`
 export const percent = (score: number | null, max: number | null) =>
   score === null || !max ? null : Math.round((100 * score) / max)
 

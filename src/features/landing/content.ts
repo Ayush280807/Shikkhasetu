@@ -24,12 +24,42 @@ export const learningModes = [
   },
 ]
 
-/** Pilot subjects. Codes and units are shown inside the app, with their verification status. */
-export const pilotSubjects = [
-  { name: 'Data Structures & Algorithms', example: 'Arrays, linked lists, trees and sorting' },
-  { name: 'Discrete Mathematics', example: 'Logic, sets, counting and graphs' },
-  { name: 'Design & Analysis of Algorithms', example: 'Recurrences, greedy methods and more' },
-]
+/** Streams that have important questions. Each link opens the page of that stream. */
+export const streamAreas = [
+  {
+    name: 'Computing',
+    streams: [
+      ['CSE', 'cse'],
+      ['IT', 'it'],
+      ['CSE (AI & ML)', 'cse-aiml'],
+      ['AI & ML', 'aiml'],
+      ['Data Science', 'ds'],
+      ['Cyber Security', 'cse-cs'],
+    ],
+  },
+  {
+    name: 'Electronics and electrical',
+    streams: [
+      ['ECE', 'ece'],
+      ['EE', 'ee'],
+      ['EEE', 'eee'],
+      ['AEIE', 'aeie'],
+      ['Biomedical', 'bme'],
+    ],
+  },
+  {
+    name: 'Mechanical, civil and more',
+    streams: [
+      ['Mechanical', 'me'],
+      ['Automobile', 'ae'],
+      ['Civil', 'ce'],
+      ['Chemical', 'che'],
+      ['Food Technology', 'ft'],
+      ['Biotechnology', 'bt'],
+      ['Textile', 'tt'],
+    ],
+  },
+] as const
 
 export const contentLabels: { label: string; tone: BadgeTone; meaning: string }[] = [
   {
@@ -65,7 +95,7 @@ export const faqs = [
     ? {
         question: 'Does it cost anything?',
         answer:
-          'No. The pilot is free, with a daily limit on AI requests so that costs stay under control. The checked question bank does not use any of them.',
+          'No. It is free, with a daily limit on AI requests so that costs stay under control. The important questions and the checked question bank do not use any of them.',
       }
     : {
         question: 'Can I use ShikkhaSetu now?',
@@ -75,7 +105,12 @@ export const faqs = [
   {
     question: 'Who is it for?',
     answer:
-      'B.Tech students aged 18 or over, starting with three MAKAUT subjects. Support for younger students needs parental consent and extra safeguards, so it will come later.',
+      'MAKAUT B.Tech students of every stream. The important questions are open to everyone. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
+  },
+  {
+    question: 'Are the important questions from past papers?',
+    answer:
+      'No. They were written for ShikkhaSetu in the pattern of a MAKAUT paper. They show what to revise, but nobody can promise that one of them will be in your exam. A label says whether a teacher has checked them.',
   },
   {
     question: 'Which languages does it support?',

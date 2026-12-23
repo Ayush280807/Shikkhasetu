@@ -1,12 +1,13 @@
 import { useQuery } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
+import { SubjectPicker, useLastSubject } from '@/components/SubjectPicker'
 import { Badge, type BadgeTone } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { Card, List, Page, Pager, Section } from '@/components/ui/Page'
-import { useSubjects, useUnits } from '@/features/student/academics'
+import { useUnits } from '@/features/student/academics'
 import { backend, load, loadPage, useAction, UserError } from '@/lib/data'
 import { openPdf, pageImage, pageText, sha256, toDataUrl } from '@/lib/files'
 import { formatDateTime, plural } from '@/lib/format'
@@ -46,17 +47,34 @@ export function DocumentsPage() {
   const [page, setPage] = useState(0)
   const [status, setStatus] = useState('')
   const [adding, setAdding] = useState(false)
-  const subjects = useSubjects()
   const documents = useQuery({
     queryKey: ['documents', status, page],
     placeholderData: (previous) => previous,
-    queryFn: () => {
+    queryFn: async () => {
       const query = db().from('academic_resources').select('*', { count: 'exact' })
-      return loadPage<Resource>(
+      const { rows, total } = await loadPage<Resource>(
         (status ? query.eq('status', status) : query)
           .order('created_at', { ascending: false })
           .range(page * SIZE, page * SIZE + SIZE - 1),
       )
+      const subjects = rows.length
+        ? await load<{ id: string; name: string }[]>(
+            db()
+              .from('subjects')
+              .select('id, name')
+              .in(
+                'id',
+                rows.map((row) => row.subject_id),
+              ),
+          )
+        : []
+      return {
+        total,
+        rows: rows.map((row) => ({
+          ...row,
+          subject: subjects.find((s) => s.id === row.subject_id)?.name ?? '',
+        })),
+      }
     },
   })
   return (
@@ -96,8 +114,7 @@ export function DocumentsPage() {
                           {row.content_version > 1 && `, version ${row.content_version}`}
                         </span>
                         <span className="text-sm text-slate">
-                          {subjects.data?.find((s) => s.id === row.subject_id)?.name}.{' '}
-                          {trusts[row.trust]}
+                          {row.subject}. {trusts[row.trust]}
                         </span>
                       </span>
                       <Badge tone={statuses[row.status][1]}>{statuses[row.status][0]}</Badge>
@@ -124,9 +141,7 @@ const MAX_SCANNED = 40
 
 function UploadForm() {
   const navigate = useNavigate()
-  const subjects = useSubjects()
-  const [chosen, setSubject] = useState('')
-  const subject = chosen || (subjects.data?.[0]?.id ?? '')
+  const [subject, setSubject] = useLastSubject()
   const units = useUnits(subject)
   const [progress, setProgress] = useState('')
   const upload = useAction(
@@ -243,12 +258,7 @@ function UploadForm() {
         <div className="grid gap-4 sm:grid-cols-2">
           <TextField label="Title" name="title" required minLength={3} maxLength={200} />
           <Select label="Kind of source" name="trust" options={Object.entries(trusts)} />
-          <Select
-            label="Subject"
-            value={subject}
-            onChange={(event) => setSubject(event.target.value)}
-            options={(subjects.data ?? []).map((s) => [s.id, s.name])}
-          />
+          <SubjectPicker value={subject} onChange={setSubject} className="sm:col-span-2" />
           <Select
             key={subject}
             label="Unit"

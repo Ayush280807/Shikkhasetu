@@ -1,0 +1,234 @@
+# Papers that most branches share: science, basic engineering, programming, language and society.
+
+## oscillations-optics | Oscillations and optics
+> physics i; physics; engineering physics
+a* Oscillations | What is critical damping? | The smallest damping that brings the system back to rest without oscillating.
+a Oscillations | What does the quality factor of an oscillator measure? | The sharpness of resonance, or how slowly energy is lost per cycle.
+a* Interference | Why is the centre of Newton's rings dark in reflected light? | The path difference is zero but one reflection adds a phase change of $\pi$.
+a Diffraction | What decides the resolving power of a grating? | The order of the spectrum and the total number of lines used.
+a* Lasers | What is population inversion? | A state in which more atoms are in the upper level than in the lower one.
+a Polarisation | State Malus's law. | $I=I_0\cos^2\theta$
+b* Damped oscillations | Write and solve the equation of a damped harmonic oscillator and discuss the three cases. | $\ddot x+2b\dot x+\omega_0^2x=0$; under, critical and over damping; sketch of displacement against time
+b Interference | Derive the condition for bright and dark fringes in a thin film seen by reflected light. | path difference $2\mu t\cos r$; extra $\lambda/2$ from reflection; conditions; colours of oil films
+b* Newton's rings | Derive the formula for the wavelength of light from Newton's rings. | diameter of the $n$th dark ring; $\lambda=\dfrac{D_{n+p}^2-D_n^2}{4pR}$; why the difference is used
+b Diffraction | Discuss Fraunhofer diffraction at a single slit and find the condition for minima. | sum of wavelets; $I=I_0\left(\frac{\sin\beta}{\beta}\right)^2$; $a\sin\theta=m\lambda$
+b Optical fibre | Define numerical aperture and derive it for a step-index fibre. | total internal reflection; critical angle; $\sqrt{n_1^2-n_2^2}$
+c* Lasers | (a) Explain absorption, spontaneous and stimulated emission. (b) Derive the relation between Einstein's A and B coefficients. (c) Describe the He-Ne or ruby laser with an energy level diagram. | rates in equilibrium; compare with Planck's law; $\frac AB=\frac{8\pi h\nu^3}{c^3}$; pumping, resonator, output wavelength
+c Forced oscillations | (a) Set up the equation of a forced oscillator and find the steady amplitude. (b) Derive the condition for amplitude resonance. (c) Discuss sharpness of resonance and one useful and one harmful example. | driving force; amplitude formula; $\omega^2=\omega_0^2-2b^2$; radio tuning and bridges
+c Diffraction grating | (a) Give the theory of a plane transmission grating. (b) What are missing orders? (c) Define dispersive and resolving power and compare them. | $(a+b)\sin\theta=n\lambda$; order cancelled by the single-slit minimum; $d\theta/d\lambda$; $\lambda/d\lambda=nN$
+
+## modern-physics | Electromagnetism, quantum and statistical physics
+> physics i; physics; engineering physics
+a* Maxwell's equations | Which of Maxwell's equations says that there are no magnetic monopoles? | $\nabla\cdot\vec B=0$
+a Displacement current | What did Maxwell add to Ampère's law? | The displacement current density $\partial\vec D/\partial t$.
+a* Uncertainty | State Heisenberg's uncertainty principle for position and momentum. | $\Delta x\,\Delta p\ge\hbar/2$
+a Matter waves | What is the de Broglie wavelength of a particle with momentum $p$? | $\lambda=h/p$
+a Wave function | What does $|\psi|^2$ represent? | The probability density of finding the particle.
+a Statistics | Which statistics do electrons obey? | Fermi-Dirac statistics.
+b* Compton effect | Derive the Compton shift and explain why visible light does not show it noticeably. | energy and momentum conservation; $\Delta\lambda=\frac{h}{m_0c}(1-\cos\phi)$; 0.024 Å is tiny against visible wavelengths
+b Photoelectric effect | Explain how Einstein's equation accounts for the laws of the photoelectric effect. | $h\nu=W+\frac12mv^2$; threshold frequency; no time lag; intensity changes the current only
+b* Maxwell's equations | Write Maxwell's equations in differential and integral form with the meaning of each. | Gauss for E and B; Faraday; Ampère-Maxwell
+b Fermi level | Define the Fermi level and sketch the Fermi function at 0 K and at a higher temperature. | step at $E_F$; probability 1/2 at $E_F$; smearing by $kT$
+b Black body | State Planck's radiation law and show that it gives the Rayleigh-Jeans law at long wavelengths. | energy quanta; expansion of the exponential; ultraviolet catastrophe avoided
+c* Particle in a box | (a) Set up the time-independent Schrödinger equation. (b) Solve it for a particle in a one-dimensional box. (c) Find the probability of finding the particle in the middle half for $n=1$. | boundary conditions; $E_n=\frac{n^2h^2}{8mL^2}$; normalisation $\sqrt{2/L}$; $\frac12+\frac1\pi\approx0.82$
+c Electromagnetic waves | (a) Derive the wave equation for the electric field in free space. (b) Show that the waves are transverse and move with the speed of light. (c) Define the Poynting vector. | curl of Faraday's law; $c=1/\sqrt{\mu_0\epsilon_0}$; $\vec E$, $\vec B$ and direction at right angles; $\vec E\times\vec H$ is power per area
+c Quantum statistics | (a) Compare Maxwell-Boltzmann, Bose-Einstein and Fermi-Dirac statistics. (b) Define phase space and macrostate. (c) Derive the Fermi energy of free electrons at 0 K. | distinguishability and occupation; cells of size $h^3$; $E_F=\frac{h^2}{2m}\left(\frac{3n}{8\pi}\right)^{2/3}$
+
+## engineering-chemistry | Chemistry
+> chemistry i; chemistry; engineering chemistry
+a* Bonding | What is the bond order of O₂ and is it magnetic? | Bond order 2, and it is paramagnetic with two unpaired electrons.
+a Electrochemistry | Write the Nernst equation at 25 °C for an electrode. | $E=E^\circ-\dfrac{0.0591}{n}\log Q$
+a* Water | Which salts cause permanent hardness? | Chlorides and sulphates of calcium and magnesium.
+a Spectroscopy | State the Beer-Lambert law. | $A=\epsilon c l$
+a Thermodynamics | What sign must $\Delta G$ have for a spontaneous change at constant temperature and pressure? | Negative.
+a Stereochemistry | What are enantiomers? | Mirror-image isomers that cannot be placed on each other.
+b* Molecular orbitals | Draw the molecular orbital diagram of N₂ and O₂ and compare their bond order and magnetism. | order of orbitals; 3 and 2; diamagnetic and paramagnetic
+b Crystal field theory | Explain crystal field splitting in an octahedral complex and why transition metal complexes are coloured. | $t_{2g}$ and $e_g$; d-d transition; strong and weak ligands
+b* Corrosion | Explain the electrochemical mechanism of rusting and two methods of protection. | anode and cathode reactions; oxygen and moisture; galvanising, sacrificial anode
+b Spectroscopy | How do infrared and ultraviolet-visible spectroscopy differ in what they show? | vibrations and functional groups; electronic transitions and conjugation; one example each
+b Periodic properties | Define effective nuclear charge and explain how it changes ionisation energy across a period. | shielding, Slater's rules; smaller radius; exceptions at groups 13 and 16
+c* Free energy | (a) Define entropy and free energy. (b) Derive the Gibbs-Helmholtz equation. (c) Show how the e.m.f. of a cell gives $\Delta G$, $\Delta S$ and the equilibrium constant. | $G=H-TS$; temperature derivative; $\Delta G=-nFE$; $\Delta S=nF\,dE/dT$; $\Delta G^\circ=-RT\ln K$
+c Water treatment | (a) Define hardness and its units. (b) Describe the ion-exchange or zeolite method with equations. (c) Discuss scale, sludge and caustic embrittlement in boilers. | ppm of CaCO₃; exchange and regeneration; heat loss and danger; internal treatment
+c Organic reactions | (a) Compare SN1 and SN2 reactions. (b) Explain R and S configuration with an example. (c) Draw the conformations of butane and arrange them by energy. | rate laws, carbocation, inversion; priority rules; anti < gauche < eclipsed
+
+## basic-electrical | Basic electrical engineering
+> basic electrical engineering; basic electrical and electronics engineering; basic electrical gadgets and instruments
+a* Network theorems | When does a load receive maximum power from a DC source? | When its resistance equals the internal (Thevenin) resistance.
+a AC circuits | What is the power factor of a pure inductor? | Zero (lagging).
+a* AC circuits | What is the RMS value of a sine wave with peak 100 V? | 70.7 V
+a Transformers | Why can a transformer not work on DC? | A steady current gives no changing flux, so no e.m.f. is induced and the winding overheats.
+a Three phase | In a star connection, how are line and phase voltages related? | $V_L=\sqrt3\,V_{ph}$
+a Safety | What does an earth leakage breaker protect against? | Shock and fire caused by current leaking to earth.
+b* Network theorems | State Thevenin's theorem and explain the steps to use it, with a circuit of two loops. | open-circuit voltage; sources replaced by internal resistances; load current
+b AC circuits | A coil of 10 Ω and 0.1 H is in series with a 100 µF capacitor on 230 V, 50 Hz. Find the current and power factor. | $X_L=31.4$, $X_C=31.8$; $Z\approx10$ Ω; about 23 A; power factor nearly 1
+b* DC motor | Derive the torque equation of a DC motor and explain why a starter is needed. | $T\propto\phi I_a$; no back e.m.f. at start; large current
+b Three-phase power | Explain the two-wattmeter method of measuring three-phase power. | connection; $W_1+W_2=\sqrt3V_LI_L\cos\phi$; power factor from the readings
+b Transformers | Derive the e.m.f. equation of a transformer. | flux $\phi_m\sin\omega t$; $E=4.44f\phi_mN$; ratio of turns
+c* Transformers | (a) Explain the working principle and losses of a single-phase transformer. (b) Draw its equivalent circuit. (c) A 10 kVA transformer has iron loss 100 W and full-load copper loss 200 W. Find its efficiency at full load and power factor 0.8 and the load for maximum efficiency. | mutual induction; hysteresis, eddy and copper losses; 96.4 %; iron loss equals copper loss at 70.7 % of full load
+c Resonance | (a) Derive the condition for series resonance. (b) Define quality factor and bandwidth. (c) Compare series and parallel resonance. | $f_0=\frac{1}{2\pi\sqrt{LC}}$; $Q=\omega_0L/R$; minimum and maximum impedance; uses
+c Motors | (a) Explain how a rotating field is made in a three-phase induction motor. (b) Define slip and sketch the torque-slip curve. (c) Why is a single-phase induction motor not self-starting, and how is it started? | three currents 120° apart; $s=(N_s-N)/N_s$; pulsating field; auxiliary winding and capacitor
+
+## basic-electronics | Basic electronics
+> basic electrical and electronics engineering; basic electronics engineering; basic electrical gadgets and instruments
+a* Diodes | What is the barrier potential of a silicon p-n junction? | About 0.7 V.
+a Semiconductors | Which carriers are in the majority in an n-type semiconductor? | Electrons.
+a* Op-amp | What are the ideal input and output resistance of an op-amp? | Infinite and zero.
+a Transistors | If $\beta=100$, what is $\alpha$ of a transistor? | About 0.99
+a Rectifiers | What is the greatest possible efficiency of a full-wave rectifier? | About 81.2 %
+b* Diodes | Explain the working of a p-n junction diode in forward and reverse bias with its characteristic. | depletion layer; diffusion and drift; knee voltage and breakdown
+b Zener diode | Explain how a Zener diode regulates voltage. | reverse breakdown; series resistor; changes of load and supply
+b* Transistors | Sketch the input and output characteristics of a transistor in common-emitter mode and mark the three regions. | cut-off, active, saturation; $\beta=I_C/I_B$; switch and amplifier use
+b MOSFET | Describe the structure and working of an n-channel enhancement MOSFET. | gate oxide; threshold voltage; channel; drain characteristic
+b Op-amp | Derive the gain of the inverting and non-inverting amplifiers. | virtual ground; $-R_f/R_1$; $1+R_f/R_1$
+c* Rectifiers | (a) Describe a full-wave bridge rectifier with waveforms. (b) Derive its efficiency and ripple factor. (c) Explain the capacitor filter. | two diodes conduct at a time; 81.2 % and 0.48; charging and discharging; smaller ripple with larger C
+c Transistors | (a) Compare CB, CE and CC configurations. (b) Derive the relation between $\alpha$ and $\beta$. (c) Explain transistor biasing and why the operating point must be stable. | gain and resistance; $\beta=\alpha/(1-\alpha)$; voltage divider bias; temperature drift
+c Op-amp uses | (a) List the properties of an ideal op-amp. (b) Draw the summing, difference and integrator circuits with their outputs. (c) Explain slew rate and CMRR. | virtual short; output formulas; speed limit; rejection of common signals
+
+## programming-c | Programming in C
+> programming for problem solving; programming for problem solving and introduction to ai; computer programming and data structures; fundamentals of digital computer
+a* Basics | What is the difference between `=` and `==` in C? | `=` assigns a value; `==` compares two values.
+a Loops | Which loop always runs at least once? | `do-while`
+a* Pointers | What does `*p` give when `p` is a pointer? | The value stored at the address in `p`.
+a Arrays | What is the index of the last element of `int a[10]`? | 9
+a Strings | Which character ends a string in C? | The null character `'\0'`.
+a Memory | What does `malloc` return when it fails? | A null pointer.
+b* Loops | Write a C program to check whether a number is prime and explain its loop limit. | divide up to $\sqrt n$; early exit; handle 0 and 1
+b* Functions | Compare call by value and call by reference with a swap function. | copies and addresses; swap works only with pointers; memory picture
+b Recursion | Write a recursive function for the factorial and trace it for $n=4$. | base case; calls and returns; stack use
+b Arrays | Write a program to multiply two matrices and state the condition on their sizes. | columns of first = rows of second; three nested loops; set sum to zero
+b Structures | Distinguish a structure and a union with an example. | separate and shared memory; size; use of each
+b Storage classes | Explain the four storage classes in C. | auto, register, static, extern; scope, life and initial value
+c* Pointers | (a) Explain pointer arithmetic and the link between arrays and pointers. (b) Write a program that reverses a string with pointers. (c) Explain dynamic memory allocation and two common pointer errors. | `a[i]` is `*(a+i)`; two pointers moving inwards; malloc, calloc, realloc, free; dangling pointer and memory leak
+c* Sorting and searching | (a) Write a C function for binary search and trace it on 8 sorted numbers. (b) Write bubble sort with an early exit. (c) Compare linear and binary search. | low, high, mid; stop when no swap happens; $O(n)$ and $O(\log n)$; sorted input needed
+c Files | (a) Explain file modes in C. (b) Write a program that stores student records in a file and finds the highest mark. (c) Distinguish text and binary files. | fopen, fprintf, fscanf, fclose; check for a null pointer; fread and fwrite
+
+## computer-basics | Computers, algorithms and an introduction to AI
+> programming for problem solving and introduction to ai; fundamentals of digital computer; agricultural informatics and artificial intelligence
+a* Computer basics | Name the three main parts of a CPU. | Arithmetic logic unit, control unit and registers.
+a Software | Which program translates a whole source file before it runs? | A compiler.
+a* Artificial intelligence | What is weak (narrow) AI? | AI that does one kind of task, such as recognising faces.
+a Errors | What kind of error is a program that runs but gives a wrong answer? | A logical error.
+b* Algorithms | State the properties of a good algorithm and draw a flowchart to find the largest of three numbers. | finite, definite, input, output, effective; decision boxes
+b Memory | Compare primary and secondary memory, and RAM and ROM. | speed, cost, volatility; examples
+b* Artificial intelligence | Distinguish artificial intelligence, machine learning and deep learning with one example of each. | nested fields; learning from data; layers of a neural network
+b Agents | What is an intelligent agent? Describe its parts for a self-driving tractor or a chat helper. | sensors, actuators, environment, performance measure
+c Problem solving | (a) Explain decomposition, abstraction and pattern recognition. (b) Write pseudocode for the greatest common divisor by Euclid's method and trace it for 48 and 18. (c) Classify programming errors with examples. | stepwise refinement; 48,18 → 18,12 → 12,6 → 6; syntax, run-time, logical
+c* Artificial intelligence | (a) Give a short history of AI. (b) Compare human and machine intelligence. (c) Discuss two benefits and two risks of AI in your own branch. | Turing test, expert systems, deep learning; speed against common sense; bias, privacy, jobs
+
+## english-communication | English and communication skills
+> english; english for communication skills; communication skills
+a* Grammar | Correct the sentence: "Neither of the boys have done their work." | Neither of the boys has done his work.
+a Vocabulary | Give a one-word substitute for "one who can use both hands equally well". | Ambidextrous
+a* Voice | Change to the passive: "The engineer checked the bridge." | The bridge was checked by the engineer.
+a Reading | What is skimming? | Reading quickly to get the main idea.
+a Word formation | Form a noun from "decide". | Decision
+b* Letters | Write a letter to the manager of a bookshop about wrong books that were delivered. | sender, date, subject; order details; clear request; polite close
+b Summary | Explain the steps of writing a précis and reduce a paragraph to one-third of its length. | read twice; note points; own words; title and word count
+b* Paragraphs | What makes a paragraph coherent? Write one on "Learning in two languages". | topic sentence; linking words; one idea; short conclusion
+b Grammar | Explain subject-verb agreement with six examples, including collective nouns. | number and person; either-or; each and every; team is or are
+b Reading | Distinguish skimming, scanning and intensive reading with a situation for each. | main idea; finding a fact; full understanding
+c* Reports | (a) Describe the parts of a technical report. (b) Write a short report on the condition of your college laboratory. (c) What is the role of the abstract? | title, summary, introduction, findings, recommendations; facts before opinions; independent short version
+c Job application | (a) Write a covering letter for an internship. (b) Prepare a one-page CV. (c) List five ways to prepare for an interview. | link skills to the post; reverse date order; research, practice, questions, dress, punctuality
+c Essay | (a) Write an essay of about 300 words on "Artificial intelligence in education". (b) Point out how you planned its introduction, body and conclusion. | thesis; one idea per paragraph; example; balanced ending
+
+## technical-communication | Technical communication
+> effective technical communication; technical english
+a* Process | Name the elements of the communication process. | Sender, message, encoding, channel, receiver, decoding, feedback (and noise).
+a Reports | Where should the most important result appear in a technical report? | In the abstract or executive summary, and again in the conclusion.
+a Ethics | What is plagiarism? | Using someone's words or ideas without giving credit.
+b* Style | List the features of technical writing and rewrite one wordy sentence. | clear, exact, short, objective; active voice; defined terms
+b Barriers | Explain five barriers to communication at work and how to remove them. | language, noise, assumptions, status, culture; feedback and plain words
+b Description | Describe the working of a machine you know for a reader who has never seen it. | purpose; parts; steps in order; labelled figure
+c* Reports | (a) Distinguish informational and analytical reports. (b) Outline a feasibility report for solar panels on a hostel roof. (c) How should tables and figures be used? | facts or recommendations; need, data, cost, conclusion; number, title, source, mention in text
+c Presentations | (a) Plan a ten-minute technical presentation. (b) Discuss body language and slides. (c) How would you handle a hard question? | audience, aim, three points; few words per slide; listen, repeat, answer or offer to find out
+c Workplace writing | (a) Write a formal e-mail, a memo and minutes for the same meeting. (b) Compare their purpose and tone. | subject line; numbered decisions; names and dates; internal or external reader
+
+## biology-for-engineers | Biology for engineers
+> biology; biology for engineers; basic environmental engineering and elementary biology
+a* Cell | Name two differences between prokaryotic and eukaryotic cells. | Eukaryotic cells have a nucleus and membrane-bound organelles; prokaryotic cells do not.
+a Biomolecules | What are the building blocks of proteins? | Amino acids.
+a* Genetics | Write the usual flow of genetic information. | DNA → RNA → protein.
+a Enzymes | What does an enzyme do to the activation energy? | It lowers it.
+a Metabolism | Which molecule is the energy currency of the cell? | ATP
+a Genetics | What phenotypic ratio does a monohybrid cross give in the second generation? | 3:1
+b* Biomolecules | Describe the four classes of biomolecules with their monomers and one function each. | carbohydrates, lipids, proteins, nucleic acids; sugar, fatty acid, amino acid, nucleotide
+b Enzymes | Explain enzyme action and the effect of temperature, pH and substrate concentration. | active site; optimum; Michaelis-Menten curve and $K_m$
+b* Genetics | State Mendel's laws with a dihybrid cross. | segregation and independent assortment; 9:3:3:1
+b DNA | Describe the double helix and explain how DNA is copied. | base pairs, antiparallel strands; semi-conservative replication; polymerase
+b Bio-inspired design | Give three engineering ideas taken from living things and explain one. | lotus effect, Velcro, bird wing; structure and function
+c* Protein synthesis | (a) Explain transcription and translation. (b) What is the genetic code and why is it called degenerate? (c) What happens when one base changes? | mRNA, tRNA, ribosome; triplets with several codons per amino acid; silent, missense, nonsense mutation
+c Energy | (a) Compare photosynthesis and respiration. (b) Outline glycolysis and the Krebs cycle. (c) Explain exergonic and endergonic reactions and the role of ATP. | equations; place and products; coupling of reactions; $\Delta G$
+c Engineering uses | (a) Explain the principle of a biosensor with a block diagram. (b) Describe genetic engineering and two uses. (c) Compare the human eye with a camera or the brain with a computer. | receptor, transducer, signal; vector, host; insulin, crops; lens, sensor, processing
+
+## environmental-science | Environmental science
+> environmental science; environmental sciences; environmental science and safety; environmental studies and disaster management; basic environmental engineering and elementary biology
+a* Ecosystem | What is a food chain? | A sequence of organisms through which food energy passes.
+a Water | What does BOD measure? | The oxygen that microbes need to break down organic matter in water.
+a* Air | Name the main gases that cause acid rain. | Sulphur dioxide and nitrogen oxides.
+a Noise | In which unit is sound level measured? | Decibel (dB).
+a Climate | Name three greenhouse gases. | Carbon dioxide, methane and nitrous oxide.
+a Ozone | Which chemicals mainly damage the ozone layer? | Chlorofluorocarbons (CFCs).
+b* Ecosystem | Explain energy flow in an ecosystem and the 10 % law. | producers, consumers, decomposers; one-way flow; pyramid of energy
+b Water | Distinguish BOD and COD and explain the oxygen sag curve. | biological and chemical oxidation; deoxygenation and reaeration; critical point
+b* Waste | Describe the management of solid waste in a town. | segregation, collection, composting, recycling, landfill, energy; 3R
+b Air | Explain temperature inversion and its effect on pollution. | warm layer above cool air; no mixing; smog
+b Biodiversity | State the threats to biodiversity and the difference between in-situ and ex-situ conservation. | habitat loss, poaching, invasive species; national parks and zoos or seed banks
+c* Air pollution | (a) Classify air pollutants with sources and effects. (b) Describe an electrostatic precipitator and a cyclone separator. (c) What are photochemical smog and the air quality index? | primary and secondary; charging and collecting dust; sunlight, NOx and hydrocarbons; scale for the public
+c Water pollution | (a) List the sources and effects of water pollution. (b) Describe primary, secondary and tertiary treatment of waste water. (c) Explain eutrophication. | screening and settling; activated sludge; nutrients removal; algal bloom and oxygen loss
+c Law and climate | (a) Discuss the greenhouse effect and its consequences. (b) Outline the Environment (Protection) Act 1986 and the Water and Air Acts. (c) What is an environmental impact assessment? | trapped infrared; sea level, crops; powers and boards; steps from screening to monitoring
+
+## sustainable-living | Sustainability policy and Mission LiFE
+> environmental science@cse,it,cse-aiml,aiml,cse-ai,ai,cse-ds,ai-ds,csbs,csd,cse-iot-cs,cse-iot,cse-cs,cs-it,ece,ee,eee,aeie,ecs,ece-comp,bme,me,ae,ce,cve,che,ft,tt,apm,lt
+a* Mission LiFE | What does LiFE stand for in Mission LiFE? | Lifestyle for Environment.
+a Climate policy | What is a Nationally Determined Contribution? | A country's own climate target under the Paris Agreement.
+a Footprint | What does a carbon footprint measure? | The greenhouse gases caused by a person, product or activity.
+b* Mission LiFE | List the seven themes of Mission LiFE and give one habit for each. | energy, water, single-use plastic, food, waste, healthy lifestyle, e-waste
+b Behaviour | What is a behavioural nudge? Design one to reduce electricity use in a hostel. | small change in choice setting; feedback on use; no force
+b Circular economy | Compare a linear and a circular economy with an example from electronics. | take-make-waste; repair, reuse, recycle; e-waste
+c* National missions | (a) Describe the National Solar Mission and the Green Hydrogen Mission. (b) Explain the Jal Jeevan Mission and Atal Bhujal Yojana. (c) How do they support the Sustainable Development Goals? | aims and actions; tap water and groundwater; links with SDG 6, 7 and 13
+c Triple crisis | (a) Explain the triple planetary crisis. (b) How are lifestyle and consumption linked to it? (c) Plan a small field activity on your campus with a way to measure its result. | climate, pollution, biodiversity loss; footprint; baseline, action, comparison
+
+## indian-constitution | Constitution of India
+> constitution of india; indian constitution; indian constitution and cultures; indian constitution and culture
+a* Making | When did the Constitution of India come into force? | 26 January 1950
+a Making | Who chaired the drafting committee? | Dr B. R. Ambedkar
+a* Fundamental rights | Which article gives the right to constitutional remedies? | Article 32
+a Duties | Which article lists the fundamental duties? | Article 51A
+a Parliament | What is the usual term of the Lok Sabha? | Five years.
+a Amendment | Which article gives the procedure for amending the Constitution? | Article 368
+b* Preamble | Explain the ideals stated in the Preamble. | sovereign, socialist, secular, democratic, republic; justice, liberty, equality, fraternity
+b Rights | Describe the five writs. | habeas corpus, mandamus, prohibition, certiorari, quo warranto; one use of each
+b* Directive principles | Distinguish fundamental rights and directive principles of State policy. | enforceable or not; political and social aims; Articles 12-35 and 36-51
+b Local government | Explain the 73rd and 74th Amendments. | three-tier panchayats; municipalities; elections and reservation
+b President | Describe the emergency powers of the President. | Articles 352, 356 and 360; approval by Parliament; effect on rights
+c* Fundamental rights | (a) Describe the six groups of fundamental rights. (b) What reasonable limits can be placed on them? (c) Discuss the right to life under Article 21 with examples of its wider reading. | equality, freedom, exploitation, religion, culture, remedies; public order; privacy, clean environment
+c Parliament and courts | (a) Describe the composition of the two Houses. (b) Explain how an ordinary bill becomes law. (c) Explain judicial review and the basic structure idea. | numbers and terms; three readings, both Houses, assent; Kesavananda Bharati case
+c Federal system | (a) Explain the division of powers between the Union and the States. (b) Discuss the role of the Governor. (c) Describe the Election Commission and the Comptroller and Auditor-General. | three lists; residuary powers; independence of the bodies
+
+## indian-knowledge-system | Indian knowledge system
+> essence of indian knowledge tradition; indian knowledge system
+a* Texts | Name the four Vedas. | Rigveda, Yajurveda, Samaveda and Atharvaveda.
+a Mathematics | With which mathematician is the Āryabhaṭīya linked? | Āryabhaṭa
+a* Metallurgy | What is special about the iron pillar of Delhi? | It has resisted rust for about 1,600 years.
+a Philosophy | Name two of the six orthodox schools (darshanas). | Any two of Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa and Vedanta.
+b* Mathematics | Discuss the Indian contribution to the place-value system and zero. | decimal notation; Brahmagupta's rules for zero; spread to the Arab world and Europe
+b Ayurveda | Explain the basic ideas of Ayurveda. | three doshas; balance; diet and daily routine; Charaka and Sushruta
+b* Water | Describe two traditional methods of saving water in India. | stepwells, tanks, johads; local design; use today
+b Yoga | What are the eight limbs of yoga? | yama, niyama, asana, pranayama, pratyahara, dharana, dhyana, samadhi
+c* Science and technology | (a) Describe wootz steel and other metal work of early India. (b) Explain the geometry of the Śulba-sūtras. (c) How are such claims checked today? | crucible process; altar construction and the right-angle rule; texts, objects, tests and dates
+c Architecture | (a) Discuss town planning in the Harappan cities. (b) Describe temple architecture styles. (c) What can a modern engineer learn from lime mortar and natural cooling? | grid and drains; Nagara, Dravida, Vesara; breathable material, shade and air flow
+c Knowledge tradition | (a) What is meant by traditional knowledge? (b) Why does it need protection? (c) Describe the Traditional Knowledge Digital Library with the turmeric or neem case. | community knowledge; wrong patents; prior art for examiners
+
+## values-ethics | Professional ethics and human values
+> values and ethics in profession; values and ethics; universal human values
+a* Values | What is the difference between ethics and morals? | Ethics are shared rules of a group or profession; morals are personal beliefs of right and wrong.
+a Profession | What is a conflict of interest? | A situation where private interest may affect professional judgement.
+a* Whistle-blowing | What is whistle-blowing? | Reporting serious wrongdoing in an organisation to people who can act on it.
+a Human values | What is meant by sustainable development? | Meeting present needs without harming the ability of later generations to meet theirs.
+b* Ethical theories | Compare utilitarian, duty and virtue ethics with one engineering example. | results, rules, character; bridge safety or data privacy
+b Codes | Why do professions have a code of ethics? State four typical duties of an engineer. | public safety, honesty, competence, confidentiality; trust
+b* Safety and risk | Explain risk-benefit analysis and its limits. | probability and harm; who gains and who bears the risk; value of life problem
+b Harmony | Explain harmony in the individual, the family, society and nature. | self and body; trust and respect; mutual fulfilment; coexistence
+c* Case study | (a) Describe the Bhopal gas disaster or the Challenger accident. (b) Identify the ethical failures. (c) What should an engineer in that position have done? | facts first; safety cuts, ignored warnings; duty to report; public first
+c Technology and society | (a) Discuss the effects of technology transfer and appropriate technology. (b) Explain environmental ethics. (c) How should an engineer balance profit and safety? | local needs; duty to nature; law as minimum; open decision
+c Rights at work | (a) Explain professional rights and responsibilities. (b) When is whistle-blowing justified? (c) Discuss gifts, bribes and confidentiality. | conscientious refusal; serious harm, evidence, inside channels first; written policy

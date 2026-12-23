@@ -4,6 +4,7 @@ import { Badge } from '@/components/ui/Badge'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { List, Page, Section } from '@/components/ui/Page'
+import { paperPath } from '@/features/exam/exam'
 import { load } from '@/lib/data'
 import { db } from '@/lib/supabase'
 import {
@@ -12,6 +13,7 @@ import {
   type SyllabusVersion,
   useEnrolment,
   useMySubjects,
+  useStreams,
   useUnits,
 } from './academics'
 
@@ -84,8 +86,11 @@ export function SubjectPage() {
   const { id } = useParams()
   const subject = useQuery({
     queryKey: ['subject', id],
-    queryFn: () => load<Subject>(db().from('subjects').select('*').eq('id', id!).single()),
+    queryFn: () =>
+      load<Subject & { notes: string }>(db().from('subjects').select('*').eq('id', id!).single()),
   })
+  const streams = useStreams()
+  const questions = subject.data && paperPath(streams.data ?? [], subject.data)
   const versionId = subject.data?.syllabus_version_id
   const version = useQuery({
     queryKey: ['version', versionId],
@@ -129,47 +134,59 @@ export function SubjectPage() {
               <ButtonLink to={practiceLink(data.id)} variant="secondary">
                 Practise
               </ButtonLink>
+              {questions && (
+                <ButtonLink to={`/app/important-questions/${questions}`} variant="secondary">
+                  Important questions
+                </ButtonLink>
+              )}
             </>
           }
         >
           {version.data && <SyllabusStatus version={version.data} />}
           <Section title="Syllabus">
             <Loaded query={units}>
-              {(list) => (
-                <List>
-                  {list.map((unit) => (
-                    <li key={unit.id}>
-                      <details className="group">
-                        <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-5 py-3 font-semibold text-navy">
-                          <span>
-                            Unit {unit.number}: {unit.title}
-                          </span>
-                          {unit.hours !== null && (
-                            <span className="shrink-0 font-normal text-slate">
-                              {unit.hours} hours
+              {(list) =>
+                list.length ? (
+                  <List>
+                    {list.map((unit) => (
+                      <li key={unit.id}>
+                        <details className="group">
+                          <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-5 py-3 font-semibold text-navy">
+                            <span>
+                              Unit {unit.number}: {unit.title}
                             </span>
-                          )}
-                        </summary>
-                        <div className="px-5 pb-5">
-                          <p className="text-slate">{unit.content}</p>
-                          <ul className="mt-4 flex flex-wrap gap-2">
-                            {unit.topics.map((topic) => (
-                              <li key={topic.id}>
-                                <Link
-                                  to={`/app/tutor?${new URLSearchParams({ subject: data.id, ask: `Explain ${topic.name}.` })}`}
-                                  className="inline-flex min-h-11 items-center rounded-lg border border-line px-3.5 text-teal-deep hover:border-teal"
-                                >
-                                  {topic.name}
-                                </Link>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      </details>
-                    </li>
-                  ))}
-                </List>
-              )}
+                            {unit.hours !== null && (
+                              <span className="shrink-0 font-normal text-slate">
+                                {unit.hours} hours
+                              </span>
+                            )}
+                          </summary>
+                          <div className="px-5 pb-5">
+                            <p className="text-slate">{unit.content}</p>
+                            <ul className="mt-4 flex flex-wrap gap-2">
+                              {unit.topics.map((topic) => (
+                                <li key={topic.id}>
+                                  <Link
+                                    to={`/app/tutor?${new URLSearchParams({ subject: data.id, ask: `Explain ${topic.name}.` })}`}
+                                    className="inline-flex min-h-11 items-center rounded-lg border border-line px-3.5 text-teal-deep hover:border-teal"
+                                  >
+                                    {topic.name}
+                                  </Link>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        </details>
+                      </li>
+                    ))}
+                  </List>
+                ) : (
+                  <Empty title="The units of this paper have not been added">
+                    Read them in the official source above. The tutor and the practice questions
+                    work without them.
+                  </Empty>
+                )
+              }
             </Loaded>
             {data.notes && <p className="mt-3 text-sm text-slate">{data.notes}</p>}
           </Section>

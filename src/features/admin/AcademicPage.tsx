@@ -16,6 +16,7 @@ type Field = {
   type?: 'text' | 'number' | 'long' | 'url' | 'check'
   optional?: boolean
   hint?: string
+  pattern?: string
 }
 type Level = {
   table: string
@@ -58,6 +59,20 @@ const levels: Level[] = [
       { name: 'degree', label: 'Degree' },
       { name: 'branch', label: 'Branch', optional: true },
       { name: 'code', label: 'Official code', optional: true },
+      { name: 'short_name', label: 'Short name', optional: true, hint: 'Such as CSE or EE.' },
+      {
+        name: 'area',
+        label: 'Heading in lists',
+        optional: true,
+        hint: 'Streams with the same heading are shown together, such as Computing.',
+      },
+      {
+        name: 'slug',
+        label: 'Web address',
+        optional: true,
+        pattern: '[a-z0-9]+(-[a-z0-9]+)*',
+        hint: 'Small letters, numbers and hyphens. Without it, the stream has no page with important questions.',
+      },
       { name: 'semesters', label: 'Semesters', type: 'number' },
       { name: 'is_active', label: 'Students can choose it', type: 'check' },
     ],
@@ -73,6 +88,7 @@ const levels: Level[] = [
     note: (r) => `Admission years ${r.from_year} to ${r.to_year ?? 'now'}`,
     fields: [
       { name: 'label', label: 'Label' },
+      { name: 'official_code', label: 'Official programme code', optional: true },
       { name: 'from_year', label: 'First admission year', type: 'number' },
       {
         name: 'to_year',
@@ -99,6 +115,12 @@ const levels: Level[] = [
       { name: 'name', label: 'Name' },
       { name: 'code', label: 'Subject code' },
       { name: 'semester', label: 'Semester', type: 'number' },
+      {
+        name: 'elective_group',
+        label: 'Elective group',
+        optional: true,
+        hint: 'Papers with the same text here are alternatives. Leave it empty for a compulsory paper.',
+      },
       { name: 'notes', label: 'Source and code notes', type: 'long', optional: true },
       { name: 'is_active', label: 'Students can choose it', type: 'check' },
     ],
@@ -367,7 +389,8 @@ function RecordForm({
         const value = String(form.get(name) ?? '').trim()
         if (type === 'check') return [name, form.get(name) === 'on']
         if (type === 'number') return [name, value === '' ? null : Number(value)]
-        return [name, value]
+        // Web addresses are unique, and only "nothing" may repeat.
+        return [name, name === 'slug' && !value ? null : value]
       }),
     )
     return load(
@@ -386,7 +409,7 @@ function RecordForm({
         save.mutate(new FormData(event.currentTarget))
       }}
     >
-      {level.fields.map(({ name, label, type = 'text', optional, hint }) => {
+      {level.fields.map(({ name, label, type = 'text', optional, hint, pattern }) => {
         const value = row?.[name]
         if (type === 'check') {
           return (
@@ -405,7 +428,7 @@ function RecordForm({
         return type === 'long' ? (
           <TextArea key={name} {...common} rows={5} />
         ) : (
-          <TextField key={name} {...common} type={type} />
+          <TextField key={name} {...common} type={type} pattern={pattern} />
         )
       })}
       <ActionError error={save.error} />

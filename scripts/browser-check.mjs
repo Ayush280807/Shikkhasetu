@@ -101,11 +101,11 @@ async function checkNavigation() {
   await page.getByRole('button', { name: 'Open menu' }).click()
   await page
     .getByRole('navigation', { name: 'Mobile' })
-    .getByRole('link', { name: 'Subjects' })
+    .getByRole('link', { name: 'How it works' })
     .click()
   await page.waitForTimeout(300)
-  const top = await page.$eval('#subjects', (section) => section.getBoundingClientRect().top)
-  check(top >= 0 && top < 200, `Subjects link scrolled to the wrong place (top: ${top})`)
+  const top = await page.$eval('#how', (section) => section.getBoundingClientRect().top)
+  check(top >= 0 && top < 200, `"How it works" scrolled to the wrong place (top: ${top})`)
   check(!(await page.locator('#mobile-menu').isVisible()), 'mobile menu stayed open')
   await close()
 }
@@ -135,7 +135,7 @@ async function checkLesson() {
 
 let links = 0
 const widths = [375, 768, 1280]
-const paths = ['/', '/features', '/register', '/privacy', '/no-such-page']
+const paths = ['/', '/important-questions', '/features', '/register', '/privacy', '/no-such-page']
 const tasks = [
   async () => (links = await checkLinks()),
   checkNavigation,

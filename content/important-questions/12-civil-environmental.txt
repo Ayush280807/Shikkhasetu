@@ -1,0 +1,507 @@
+# Civil and environmental engineering.
+
+## intro-civil | Introduction to civil engineering
+> introduction to civil engineering; civil engineering societal and global impact
+a* Branches | Which branch of civil engineering deals with foundations and soil? | Geotechnical engineering.
+a Infrastructure | What does infrastructure mean? | The basic systems a society needs, such as roads, water, power and buildings.
+a Cities | What is a smart city meant to use to improve services? | Data and technology, together with good planning.
+b* Branches | Describe five branches of civil engineering and one project of each. | structures, soil, transport, water, environment
+b Impact | How do dams help and harm society? | water, power, flood control; displacement, forest, silt
+b Green building | What makes a building "green"? | site, energy, water, materials, air; rating systems
+c* Society | (a) Discuss how civil engineering changed human life. (b) Explain sustainable development in construction. (c) Suggest five changes for your town. | water, roads, sanitation; less cement, reuse, long life; reasons
+c Large projects | (a) Describe one great Indian project. (b) Explain its planning and problems. (c) Discuss its effect on people and nature. | aim, design, cost; land, finance; benefits and losses
+
+## soil-mechanics | Soil mechanics
+> soil mechanics i; soil mechanics
+a* Phases | The porosity of a soil is 0.4. Find its void ratio. | $n/(1-n)=0.67$
+a Limits | The liquid limit is 45 % and the plastic limit 25 %. Find the plasticity index. | 20 %
+a* Stress | State Terzaghi's principle of effective stress. | Effective stress = total stress $-$ pore water pressure.
+a Compaction | What does the optimum moisture content give? | The greatest dry density for a given compaction effort.
+a Strength | Write Coulomb's equation for shear strength. | $\tau=c+\sigma\tan\phi$
+b* Phases | A soil has $G=2.7$, water content 20 % and void ratio 0.6. Find the degree of saturation and dry unit weight. | $S=wG/e=0.9$; $G\gamma_w/(1+e)=16.6$ kN/m³
+b* Stress | Find the effective stress 5 m below ground in clay of 20 kN/m³ with water at the surface. | 100 kPa total; 49 kPa water; 51 kPa
+b Flow | Find the seepage for $k=10^{-5}$ m/s, gradient 0.5 and area 10 m². | Darcy's law; $5\times10^{-5}$ m³/s = 4.3 m³ a day
+b Consolidation | A 4 m clay layer drains both ways, with $c_v=1$ m² a year. Find the time for 50 % consolidation. | $T_v=0.197$; $H=2$ m; 0.79 year
+b Compaction | Compare standard and modified Proctor tests. | hammer, drop, layers; curves; zero-air line
+c* Consolidation | (a) Explain consolidation with the spring model. (b) Derive Terzaghi's equation. (c) Find the settlement for $C_c=0.3$, $H=4$ m, $e_0=1$ when stress rises from 100 to 200 kPa. | pore pressure moves to grains; $c_v$; $\frac{C_cH}{1+e_0}\log2=181$ mm
+c* Strength | (a) Compare direct shear, triaxial and vane tests. (b) Explain drained and undrained tests. (c) Find $c$ and $\phi$ from two Mohr circles. | control of drainage; which case each fits; common tangent
+c Seepage | (a) Draw a flow net under a dam and state its properties. (b) Find seepage and uplift. (c) Explain quick sand and filters. | square fields; $kHN_f/N_d$; critical gradient about 1
+
+## foundation-engineering | Foundations, earth pressure and slopes
+> foundation engineering; soil mechanics ii; deep foundations; stability of slopes
+a* Pressure | Find Rankine's active coefficient for $\phi=30°$. | 1/3
+a Piles | What is negative skin friction? | A downward drag on a pile by soil that settles.
+a* Bearing | Which three kinds of shear failure can a footing have? | General, local and punching shear.
+a Slopes | Which rough shape does the failure surface of a clay slope take? | A circular arc.
+b* Bearing | Find the safe pressure of a strip footing 1 m deep in clay with $c=20$ kPa, $\phi=0$, $\gamma=18$ kN/m³ and safety factor 3. | $cN_c=20\times5.7=114$; $114/3+18=56$ kPa
+b* Walls | Find the active thrust on a 6 m wall with $\gamma=18$ kN/m³ and $\phi=30°$. | $\frac12K_a\gamma H^2=108$ kN/m at 2 m; effect of water
+b Piles | Find the capacity of a 0.3 m by 10 m pile in clay with $c_u=50$ kPa and $\alpha=0.6$. | shaft 283 kN; tip 32 kN; 314 kN
+b Slopes | Find the safety factor of a dry, long sand slope of 20° with $\phi=30°$. | $\tan\phi/\tan\beta=1.59$; effect of seepage
+b Investigation | Explain the standard penetration test and its corrections. | N value; overburden, water; uses
+c* Shallow foundations | (a) Derive or explain Terzaghi's bearing capacity theory. (b) State the effect of shape, depth and water table. (c) Describe the plate load test. | three zones; factors; size effect
+c* Deep foundations | (a) Classify piles. (b) Find the capacity and settlement of a pile group. (c) Explain pile load tests, and well foundations. | action, material; group efficiency, block failure; tilt and shift
+c Earth pressure and slopes | (a) Compare Rankine's and Coulomb's theories. (b) Check a retaining wall for stability. (c) Explain the Swedish circle method and Bishop's method. | wall friction; sliding, turning, bearing; slices, pore pressure
+
+## ground-improvement | Ground improvement
+> ground improvement technique; soil stabilization and ground improvement
+a* Drains | Why are vertical drains used in soft clay? | They shorten the drainage path, so settlement finishes sooner.
+a Stabilising | Which additive suits plastic clay best: lime or bitumen? | Lime
+a Geosynthetics | Name two jobs of a geotextile. | Any two of separation, filtration, drainage and reinforcement.
+b* Compaction | A 15 t weight falls 15 m. Estimate the depth improved, with factor 0.5. | $0.5\sqrt{WH}=7.5$ m; sands
+b Lime | Explain what lime does to clay. | ion exchange, flocs, slow cementing; less plastic
+b Columns | Explain stone columns. | stiff, draining; load share; making
+c* Choice | (a) Classify ground improvement methods. (b) Choose one for soft clay, loose sand and swelling soil, with reasons. (c) How is success checked? | density, drain, bind, reinforce; tests before and after
+c Methods | (a) Explain preloading with drains. (b) Describe grouting and its types. (c) Design idea of a reinforced earth wall. | surcharge, time; fill, compaction, jet; pull-out, rupture
+
+## water-supply | Water supply engineering
+> environmental engineering i; environmental engineering
+a* Demand | How much water a person a day is commonly taken for Indian towns with sewers? | 135 litres
+a Quality | What pH range does the Indian drinking water standard allow? | 6.5 to 8.5
+a* Treatment | What does alum do in water treatment? | It makes fine particles join and settle (coagulation).
+a Chlorine | What is residual chlorine for? | To guard water against germs in the pipes.
+b* Population | A town of 1,00,000 grows by 10 % every ten years. Find its population after 20 years by the geometric method. | 1,21,000; compare other methods
+b* Tanks | A settling tank of 500 m³ treats 6000 m³ a day. Find the detention time. | 2 hours; surface loading; weir
+b Filters | Compare slow and rapid sand filters. | rate, size of sand, cleaning, use
+b Chlorine | Explain break-point chlorination with a curve. | combined, destroyed, free; dose
+c* Treatment plant | (a) Draw the flow diagram of a water treatment plant. (b) Explain coagulation, settling and filtration. (c) Compare disinfection methods. | raw to clear water; design values; chlorine, ozone, UV
+c Distribution | (a) Compare layouts of pipes. (b) Explain the Hardy Cross method. (c) Discuss leaks and storage tanks. | dead end, grid, ring; loop correction; mass curve
+
+## wastewater | Wastewater engineering
+> environmental engineering ii; environmental engineering
+a* Sewers | Why must sewage flow at a certain least velocity? | To carry solids and keep the sewer clean (about 0.6 m/s).
+a Tests | Which is usually larger for sewage: BOD or COD? | COD
+a* Sludge | What does the sludge volume index show? | How well sludge settles.
+b* BOD | Find the 5-day BOD for an ultimate BOD of 300 mg/L and $k=0.23$ per day. | $L_0(1-e^{-kt})=205$ mg/L
+b* Activated sludge | Find F/M for 5000 m³ a day with BOD 200 mg/L, tank 1000 m³ and solids 2500 mg/L. | 0.4 per day; effect on settling
+b Systems | Compare separate and combined sewers. | rain; size; cost, treatment
+b Rural | Explain the working of a septic tank and soak pit. | settling, digestion; cleaning; soil
+c* Treatment | (a) Draw a sewage treatment plant. (b) Explain the activated sludge process. (c) Compare trickling filter, UASB and ponds. | primary, secondary, tertiary; return sludge; area, energy, gas
+c Sludge and reuse | (a) Explain sludge thickening, digestion and drying. (b) Discuss reuse of treated water. (c) Explain nitrogen and phosphorus removal. | gas; limits for use; nitrify, denitrify, precipitate
+
+## water-treatment-processes | Physico-chemical treatment processes
+> physico chemical processes for water and wastewater treatment
+a* Membranes | Which membrane removes salts: microfiltration or reverse osmosis? | Reverse osmosis.
+a Adsorption | Which material is most used for adsorption in water treatment? | Activated carbon.
+a Mixing | Why is mixing slow in flocculation? | Fast mixing would break the flocs.
+b* Settling | State Stokes' law and its use for tanks. | $v=\dfrac{g(\rho_s-\rho)d^2}{18\mu}$; ideal tank; small particles
+b Adsorption | Compare Langmuir and Freundlich isotherms. | one layer; empirical; constants from a graph
+b Oxidation | Explain advanced oxidation. | hydroxyl radicals; ozone, UV, peroxide; hard-to-break wastes
+c* Membranes | (a) Compare four membrane processes. (b) Explain osmotic pressure and flux. (c) How is fouling controlled? | pore size, pressure; net pressure; pretreatment, cleaning
+c Chemistry | (a) Explain coagulation and zeta potential. (b) Describe softening by lime-soda and ion exchange. (c) Find the dose by a jar test. | charge neutralised; equations; clearest jar
+
+## waste-management | Solid, hazardous and industrial waste
+> solid and hazardous waste treatment; industrial waste treatment; cost effective effluent treatment; environmental engineering of leather processing
+a* Compost | What carbon to nitrogen ratio suits composting? | About 30 : 1
+a Hazard | Name the four features that can make a waste hazardous. | It can burn, corrode, react or poison.
+a* Landfill | What is leachate? | The polluted liquid that drains from waste.
+b* Quantity | A town of 1,00,000 people makes 0.5 kg each a day. Find the yearly waste and the landfill volume at 800 kg/m³. | 50 t a day; 18,250 t; 22,800 m³
+b Effluent | Why is equalisation used before treatment? | even flow and strength; smaller plant
+b* Tannery | Explain removal of chromium from tannery waste. | separate stream; raise pH; settle, reuse; sludge care
+b Low cost | Explain constructed wetlands. | plants, gravel, microbes; land; care
+c* Solid waste | (a) Explain storage, collection, transfer and disposal. (b) Draw a sanitary landfill. (c) Compare composting, incineration and landfill. | separate at source; liner, gas, cover; cost, area, ash
+c Industrial waste | (a) Describe waste of a tannery, paper mill, dairy or textile unit. (b) Draw its treatment plant. (c) Discuss common plants and zero liquid discharge. | flows, strength; stages; shared cost, evaporators
+c Hazardous waste | (a) Explain storage, labels and transport. (b) Describe fixing, secure landfill and incineration. (c) Explain rules in India. | manifest; temperature, time; authorisation, records
+
+## quality-modelling | Water and air quality modelling
+> water and air quality modelling
+a* Rivers | What do the two rates in the Streeter-Phelps model describe? | Use of oxygen by waste, and supply of oxygen from air.
+a Air | In which stability class is mixing strongest: A or F? | A
+a Models | What is calibration? | Adjusting model constants until results fit measured data.
+b* Rivers | Find the critical time for $k_d=0.2$, $k_r=0.4$ per day and no first deficit. | $\dfrac{\ln(k_r/k_d)}{k_r-k_d}=3.5$ days
+b* Plume | Find the ground-level value below a plume with $Q=100$ g/s, $u=5$ m/s, $\sigma_y=50$ m, $\sigma_z=25$ m and $H=50$ m. | $\dfrac{Q}{\pi u\sigma_y\sigma_z}e^{-H^2/2\sigma_z^2}$; about 690 µg/m³
+b Boxes | Explain a box model of city air. | inflow, sources, height; steady value
+c* Water | (a) Derive the oxygen sag equation. (b) Draw the curve. (c) How is a model of a lake different? | balance of two rates; critical point; layers, nutrients
+c Air | (a) State assumptions of the Gaussian plume model. (b) Explain plume rise and inversion. (c) Discuss checking and limits. | steady wind, flat land; effective height; data, uncertainty
+
+## environmental-law | Environmental law and policy
+> environmental laws and policy
+a* Acts | In which year was India's Environment (Protection) Act passed? | 1986
+a Courts | Which special court was set up in 2010 for environmental cases? | The National Green Tribunal.
+a Duty | Which article of the Constitution makes protecting nature a duty of citizens? | Article 51A(g)
+b* Acts | Describe the Water Act (1974) and the Air Act (1981). | boards, consent, limits, penalties
+b Principles | Explain "polluter pays" and the precautionary principle. | cost of damage; act before full proof; cases
+b World | List important global agreements. | Stockholm, Montreal, Rio, Kyoto, Paris
+c* System | (a) Explain the work of central and State pollution control boards. (b) How does a factory get consent? (c) Discuss public interest cases. | standards, checks; two consents; M. C. Mehta cases
+c Policy | (a) Discuss India's environmental policy. (b) Compare rules, taxes and permits. (c) Explain laws on forests and wildlife. | aims; certainty, cost; 1980 and 1972 Acts
+
+## impact-assessment | Environmental impact assessment and eco-audit
+> environmental impact assessment and life cycle analysis; ecological engineering and eco audit
+a* India | Which notification of 2006 controls environmental clearance in India? | The EIA Notification, 2006.
+a Life cycle | How many phases has a life-cycle assessment under ISO 14040? | Four
+a Audit | Which ISO standard is for environmental management systems? | ISO 14001
+b* Steps | Explain the steps of an EIA. | screening, scoping, study, public hearing, appraisal, monitoring
+b Methods | Compare checklists, matrices and networks. | simple; cause and effect; chains
+b Audit | What is an eco-audit? | check of materials, water, energy, waste; report, savings
+c* Case | (a) Prepare an EIA outline for a highway, dam or tannery. (b) List main impacts and remedies. (c) What does a management plan contain? | base data; air, water, people; duties, cost, checks
+c Life cycle | (a) Explain goal, inventory, impact and interpretation. (b) Compare a plastic and a cloth or leather bag. (c) Discuss ecological engineering. | same function; many uses; wetlands, natural design
+
+## natural-resources | Natural resources
+> natural resources
+a* Kinds | Give two examples of resources that do not renew in human time. | Coal and petroleum.
+a Water | About what share of the Earth's water is fresh? | About 2.5 to 3 %
+a Forests | Name two services of forests. | For example, storing carbon and protecting soil.
+b* Use | Explain sustainable yield. | use not above growth; fish, forest, groundwater
+b Land | What causes land degradation? | erosion, salt, mining, overgrazing; cures
+b Minerals | Discuss effects of mining. | land, water, dust, people; closing plan
+c* Management | (a) Discuss water, soil and forest management in India. (b) Explain community forests. (c) How can use of materials be reduced? | basin plans; shared rights; repair, reuse, design
+c Energy | (a) Compare energy resources. (b) Discuss the move to clean energy. (c) Explain fair sharing of resources. | reserves, effects; storage, jobs; present and future people
+
+## groundwater | Groundwater engineering
+> groundwater contamination; groundwater wells and pumps
+a* Layers | What is a confined aquifer? | A water-bearing layer between two layers that hardly let water pass.
+a Quality | Which natural poison is found in groundwater of many districts of West Bengal? | Arsenic
+a Wells | What is drawdown? | The fall of water level in a well during pumping.
+b* Wells | Find the steady flow to a well in a confined aquifer with $T=500$ m² a day, if drawdown differs by 2 m between points at 10 m and 100 m. | Thiem equation; 2730 m³ a day
+b* Movement | Find the real speed of water for $K=10$ m a day, slope 0.005 and porosity 0.25. | $Ki/n=0.2$ m a day; sorbed matter is slower
+b Pumps | Compare submersible, turbine and centrifugal pumps. | depth, efficiency, repair
+c* Pollution | (a) Explain advection, dispersion and sorption. (b) Describe sources of pollution. (c) Compare pump-and-treat, reactive barriers and bioremediation. | plume; tanks, landfill, farms; time, cost
+c Wells | (a) Describe building and developing a tube well. (b) Explain a pumping test. (c) Discuss recharge and salt water entry. | bore, screen, gravel; time-drawdown; $z=40h$
+
+## climate-oceans | Climate and ocean currents
+> climate and ocean currents
+a* Pacific | What happens to the surface water of the eastern Pacific during El Niño? | It becomes unusually warm.
+a Ocean | What drives the deep "conveyor belt" of the ocean? | Differences in temperature and salt content.
+a Agreement | What limit does the Paris Agreement aim at? | Well below 2 °C, with efforts for 1.5 °C.
+b* Monsoon | Explain the Indian summer monsoon. | land and sea heating; winds turn; effect of El Niño
+b Currents | Compare surface and deep currents. | wind, density; speed; examples
+b Carbon | Explain ocean acidification. | CO₂ makes carbonic acid; shells, corals
+c* Climate change | (a) Explain natural and human causes. (b) Discuss effects on Bengal's coast. (c) Compare mitigation and adaptation. | gases, feedback; sea level, cyclones; energy, embankments, mangroves
+c Models | (a) Explain a simple energy balance of the Earth. (b) What do climate models contain? (c) Discuss their uncertainty. | sunlight in, infrared out; air, ocean, ice; scenarios
+
+## surveying | Surveying
+> surveying and geomatics; surveying; surveying and levelling
+a* Bearings | Change the whole circle bearing 210° to a quadrantal bearing. | S 30° W
+a Contours | What does it mean when contour lines are close together? | The slope is steep.
+a* Tacheometry | The staff intercept is 1.2 m, constants 100 and 0. Find the distance. | 120 m
+a Scale | A map has scale 1:50,000. How far is 4 cm on it? | 2 km
+b* Levelling | A bench mark is 100.000 m, the back sight 1.500 m and the fore sight 2.300 m. Find the level of the point. | height of instrument 101.500; 99.200 m; checks
+b* Correction | Find the joint correction for curvature and refraction over 2 km. | $0.0673d^2=0.27$ m; balancing sights
+b Curves | Find the tangent and curve length for $R=300$ m and deflection 60°. | 173.2 m; 314.2 m; setting out
+b Instruments | Explain a total station and GNSS survey. | angle and distance; satellites; errors
+c* Traverse | (a) Explain a theodolite traverse. (b) Find and correct the closing error by Bowditch's rule. (c) Find the area from coordinates. | latitudes, departures; in ratio of length; cross products
+c Levelling | (a) Compare rise-and-fall and height-of-instrument methods. (b) Describe contouring methods. (c) Find earthwork from cross-sections. | arithmetic checks; grid, direct; trapezoid and prismoid rules
+c Photographs | (a) Find the scale of a vertical photograph for $f=150$ mm and height 1500 m. (b) Explain relief displacement and overlap. (c) Discuss drones. | 1:10,000; stereo pairs; speed, permission
+
+## remote-sensing | Remote sensing and GIS
+> remote sensing and gis; gis and remote sensing; surveying and geomatics
+a* Index | Near infrared is 0.5 and red 0.1. Find the NDVI. | $0.4/0.6=0.67$
+a Data | Which GIS model stores data in cells: raster or vector? | Raster
+a* Orbits | Which orbit do most Earth-imaging satellites use? | Sun-synchronous, near-polar orbit.
+a Maps | How many zones has the UTM system? | 60
+b* Resolution | Explain spatial, spectral, radiometric and temporal resolution. | meaning; example; trade-off
+b Spectrum | Compare the spectral curves of water, soil and green plants. | near infrared; red absorption; use
+b* Analysis | Explain buffer and overlay with a school or road example. | distance zone; combine layers; answer
+c* Images | (a) Explain steps of remote sensing. (b) Compare supervised and unsupervised classification. (c) How is accuracy checked? | source to user; training areas; error matrix
+c GIS | (a) Describe the parts of a GIS. (b) Compare raster and vector data. (c) Plan a flood-risk map of a district. | data, software, people; size, exactness; height, rain, land use, weights
+
+## concrete | Concrete technology
+> concrete technology; building material and construction
+a* Grade | What does M25 mean? | Characteristic cube strength of 25 N/mm² at 28 days.
+a Cement | Why is gypsum added to cement? | To slow down the setting.
+a* Water | What happens to strength when the water-cement ratio rises? | It falls.
+a Tests | Which simple site test shows workability? | Slump test.
+b* Mix | Find the target mean strength of M25 with standard deviation 4 N/mm². | $25+1.65\times4=31.6$ N/mm²
+b* Cement | Explain the four main compounds of cement. | C₃S, C₂S, C₃A, C₄AF; early or late strength; heat
+b Curing | Why is curing needed? Compare methods. | hydration; ponding, cover, steam
+b Admixtures | Compare plasticisers, retarders and accelerators. | effect; dose; use
+c* Mix design | (a) Explain factors in mix design. (b) List steps of IS 10262. (c) Find the cement for 180 L water and ratio 0.45. | exposure, workability; volumes; 400 kg/m³
+c Hardened concrete | (a) Explain creep and shrinkage. (b) Describe rebound hammer and ultrasonic tests. (c) Discuss durability: sulphate, chloride, alkali-aggregate reaction. | time effects; surface, speed; low permeability
+c Special concretes | (a) Compare self-compacting, fibre, lightweight and high-strength concrete. (b) Discuss fly ash and slag. (c) Explain concreting in hot weather. | need, mix; slow, strong later; cool, cover, retard
+
+## reinforced-concrete | Design of reinforced concrete structures
+> design of rc structures
+a* Safety | What are the partial safety factors for concrete and steel in IS 456? | 1.5 and 1.15
+a Beams | What is the limiting $x_u/d$ for Fe 415 steel? | 0.48
+a* Beams | Why are under-reinforced sections preferred? | Steel yields first, so there is warning before failure.
+a Columns | What is the least number of main bars in a rectangular column? | 4
+b* Beams | Find the moment capacity of a beam with $b=250$ mm, $d=450$ mm, M20, Fe 415 and $A_{st}=942$ mm². | $x_u=189$ mm < 216 mm; about 126 kNm
+b* Columns | Find the load capacity of a short 300 mm square column with 1257 mm² steel, M20 and Fe 415. | $0.4f_{ck}A_c+0.67f_yA_{sc}$; about 1059 kN
+b Shear | Explain shear failure and design of stirrups. | diagonal cracks; concrete share; spacing limits
+b Bond | Derive the development length. | $\dfrac{\phi\sigma_s}{4\tau_{bd}}$; hooks, laps
+c* Beams and slabs | (a) State the assumptions of limit state design. (b) Design a simply supported beam or one-way slab. (c) Check deflection and draw the bars. | stress block; steps; span-depth ratio
+c* Columns and footings | (a) Design a column with axial load. (b) Design an isolated square footing. (c) Explain columns with bending. | ties; bending, one-way and punching shear; interaction curve
+c Other members | (a) Compare one-way and two-way slabs. (b) Design a doubly reinforced or T-beam. (c) Explain a dog-legged stair. | ratio 2; flange width; loads, waist
+
+## prestressed-concrete | Prestressed concrete
+> prestressed concrete
+a* Steel | Why is high-strength steel needed for prestressing? | Losses are a small part of its high stress.
+a Methods | In which method is steel pulled before the concrete is cast? | Pre-tensioning
+a Loss | Name two losses that grow with time. | Creep and shrinkage of concrete (also relaxation of steel).
+b* Stress | A 300 mm × 600 mm beam has 1000 kN at 150 mm eccentricity. Find the end stresses from prestress. | $P/A=5.56$; $Pe/Z=8.33$; 13.9 and $-2.8$ N/mm²
+b Load balance | Find the force that balances 20 kN/m on a 10 m span with a parabolic sag of 250 mm. | $wL^2/8e=1000$ kN
+b Loss | Find the steel stress loss for a shrinkage strain of $3\times10^{-4}$. | $E\epsilon=60$ N/mm²; other losses
+c* Design | (a) Compare pre- and post-tensioning. (b) Explain all losses. (c) Check stresses of a beam at transfer and in service. | anchors, bond; list; two load stages
+c Strength and ends | (a) Explain ultimate strength in bending and shear. (b) Describe stresses in the anchorage zone. (c) Explain continuous beams. | steel at failure; bursting steel; secondary moments
+
+## engineering-hydrology | Engineering hydrology
+> engineering hydrology; watershed hydrology
+a* Rain | What does a rain gauge measure? | Depth of rain.
+a Runoff | What is a unit hydrograph? | The direct runoff graph from one unit (1 cm) of excess rain in a given time.
+a* Rain | Name three ways to find mean rain over an area. | Arithmetic mean, Thiessen polygons and isohyets.
+b* Peak flow | Find the peak runoff for $C=0.5$, 40 mm/h and 90 ha by the rational method. | $CIA/360=5$ m³/s; limits
+b* Curve number | Find runoff from 100 mm of rain with curve number 80. | $S=63.5$ mm; $\dfrac{(P-0.2S)^2}{P+0.8S}=50.5$ mm
+b Risk | Find the chance that a 50-year flood comes at least once in 10 years. | $1-0.98^{10}=18$ %
+b Loss | Explain infiltration and the $\phi$-index. | Horton's curve; rain above the line equals runoff
+c* Hydrograph | (a) Draw a flood hydrograph and separate base flow. (b) Derive a unit hydrograph. (c) Explain the S-curve and its use. | parts; divide by depth; change of duration
+c Floods | (a) Explain flood frequency by Gumbel's method. (b) Describe flood routing by the Muskingum method. (c) Discuss flood control. | reduced variate; storage equation; reservoir, embankment, warning
+
+## structural-analysis-1 | Structural analysis
+> structural analysis i; structural analysis; theory of structures
+a* Tests | When is a plane truss statically determinate? | When $m+r=2j$ and it is properly arranged.
+a Beams | What is the fixed-end moment of a beam with uniform load? | $wL^2/12$
+a* Method | What is the carry-over factor of a beam fixed at the far end? | 1/2
+a Lines | What does an influence line show? | How one force or reaction changes as a unit load moves.
+b* Arch | A three-hinged arch of 20 m span and 4 m rise carries 10 kN/m. Find the horizontal thrust. | $wL^2/8h=125$ kN; zero moment for a parabola
+b* Lines | Find the greatest moment in a 10 m beam under a moving 100 kN load. | influence line; 250 kNm at mid-span
+b Props | Find the prop reaction of a propped cantilever with uniform load. | $3wL/8$; diagrams
+b Energy | State and use Castigliano's theorem. | $\partial U/\partial P$; deflection of a truss
+c* Indeterminate beams | (a) Explain the moment distribution method. (b) Solve a two-span beam. (c) Draw its shear and moment diagrams. | stiffness, factors, cycles; checks
+c* Slope and deflection | (a) Derive the slope-deflection equations. (b) Solve a portal frame. (c) Explain effect of support settlement. | end moments; joint and sway equations; $6EI\delta/L^2$
+c Moving loads and cables | (a) Draw influence lines of a truss. (b) Find the greatest moment under a train of loads. (c) Find tension in a suspension cable. | unit load; heavy wheel position; $H=wL^2/8d$
+
+## structural-analysis-2 | Advanced structural analysis
+> structural analysis ii; advanced structural analysis
+a* Matrix | What does a stiffness coefficient $k_{ij}$ mean? | The force at $i$ for a unit movement at $j$ alone.
+a Plastic | What is the shape factor of a rectangle? | 1.5
+a Matrix | How are the stiffness and flexibility matrices related? | Each is the inverse of the other.
+b* Plastic | Find the collapse load of a fixed beam with a central point load. | three hinges; $8M_p/L$
+b Frames | Compare the portal and cantilever methods. | assumptions; low and tall frames
+b Matrix | Compare force and displacement methods. | unknowns; compatibility or equilibrium; computers
+c* Stiffness method | (a) Derive the stiffness matrix of a beam member. (b) Solve a two-span beam. (c) Explain assembly and supports. | $12EI/L^3$ terms; load vector; remove fixed rows
+c Plastic analysis | (a) State upper and lower bound theorems. (b) Find the collapse load of a portal frame. (c) Discuss limits. | beam, sway, joint mechanisms; stability, axial load
+
+## steel-structures | Design of steel structures
+> design of steel structures; design of steel structure; industrial structures
+a* Code | Which Indian code is used for general steel construction? | IS 800
+a Weld | What is the throat of a fillet weld of size $s$? | $0.7s$
+a* Compression | What does slenderness ratio compare? | Effective length with least radius of gyration.
+b* Bolts | Find the shear capacity of an M20 bolt of grade 4.6 with threads in one shear plane (area 245 mm²). | $\dfrac{400}{\sqrt3}\times\dfrac{245}{1.25}=45$ kN; bearing check
+b* Welds | Find the strength per mm of a 6 mm shop fillet weld with 410 N/mm² steel. | $4.2\times189=795$ N/mm
+b Tension | Explain the three failure checks of a tension member. | yielding, rupture, block shear
+b Loads | Which loads act on an industrial roof? | dead, live, wind, crane; combinations
+c* Compression | (a) Design a built-up column. (b) Design lacing or battens. (c) Design its base plate. | buckling class; 2.5 % shear; pressure, bending
+c* Beams | (a) Design a laterally supported beam. (b) Explain lateral-torsional buckling. (c) Describe a plate girder and its stiffeners. | section, shear, deflection; restraint; web, bearing
+c Industrial buildings | (a) Design a purlin or roof truss member. (b) Explain a gantry girder. (c) Compare trusses and portal frames. | bending on two axes; impact, side force; span, cost
+
+## transportation-engineering | Transportation and highway engineering
+> transportation engineering; advanced highway and transportation engineering
+a* Roads | What is camber for? | To drain rain water from the road.
+a Traffic | How are flow, density and speed related? | Flow = density × speed.
+a* Curves | What is superelevation? | Raising the outer edge of a road on a curve.
+a Tests | What does the penetration test of bitumen show? | Its hardness or consistency.
+b* Sight distance | Find the stopping distance at 80 km/h with reaction time 2.5 s and friction 0.35. | $55.6+71.9=127.5$ m
+b* Curves | Find the least radius for 80 km/h with $e=0.07$ and $f=0.15$. | $\dfrac{V^2}{127(e+f)}=229$ m
+b Traffic | Free speed is 80 km/h and jam density 120 per km. Find the greatest flow. | Greenshields; $v_fk_j/4=2400$ per hour
+b Signals | Find Webster's best cycle for lost time 10 s and $Y=0.6$. | $\dfrac{1.5L+5}{1-Y}=50$ s; sharing of green
+c* Geometry | (a) Explain cross-section parts of a road. (b) Design a horizontal curve with transition. (c) Design a summit or valley curve. | widths; length rules; sight distance, comfort
+c Traffic | (a) Describe traffic surveys. (b) Compare junctions, roundabouts and flyovers. (c) Discuss road safety. | speed, volume, origin; conflict points; engineering, law, training
+c Materials | (a) List tests on aggregates and bitumen. (b) Explain the Marshall mix design. (c) Compare construction of bituminous and concrete roads. | strength, wear, shape; stability, flow, voids; layers, joints
+
+## pavement-design | Pavement materials and design
+> pavement design; pavement materials and design
+a* Loads | Axle load doubles. By about how much does damage rise under the fourth-power rule? | 16 times
+a Codes | Which IRC guide is for flexible pavements? | IRC 37
+a Tests | What does CBR compare? | Load needed to push a plunger into the soil with that for standard crushed stone.
+b* Traffic | Find the design traffic for 500 vehicles a day, growth 5 %, 15 years, lane factor 0.75 and damage factor 2.5. | $365A\dfrac{(1+r)^n-1}{r}DF$; 7.4 million axles
+b Types | Compare flexible and rigid pavements. | load spread, life, cost, repair
+b Joints | Explain joints in concrete pavements. | contraction, expansion, construction; dowel, tie
+c* Flexible pavement | (a) Explain the design by IRC 37. (b) Which strains are checked? (c) Describe failures and repair. | layers; tension under bitumen, compression on soil; cracks, ruts, overlay
+c Rigid pavement | (a) Explain Westergaard's load stresses. (b) Discuss temperature stress. (c) List design steps by IRC 58. | corner, edge, inside; curling; fatigue check
+
+## transport-planning | Transport planning
+> transport system planning; urban transport planning
+a* Steps | Name the four steps of transport planning. | Trip generation, distribution, mode choice and route assignment.
+a Survey | What does an origin-destination survey find? | Where trips start and end.
+a Cities | What does BRT stand for? | Bus rapid transit.
+b* Mode | The utilities of bus and car are $-1$ and $-2$. Find the share of bus by the logit model. | $\dfrac{1}{1+e^{-1}}=73$ %
+b Distribution | Explain the gravity model. | size of zones, distance; balancing
+b Assignment | State Wardrop's first principle. | used routes have equal time; no gain by changing
+c* Plan | (a) Prepare a transport plan for a growing town. (b) Which data are needed? (c) How are choices judged? | aims, zones; surveys, land use; cost-benefit, access, air
+c Public transport | (a) Compare bus, tram, metro and BRT. (b) Discuss walking and cycling. (c) Explain demand management. | capacity, cost; safe paths; parking price, timing
+
+## railway-metro-airport | Railways, metro systems and airports
+> metro systems and engineering; railway and airport engineering
+a* Track | What is the width of broad gauge in India? | 1676 mm
+a Metro | Which gauge do most new Indian metros use? | Standard gauge, 1435 mm
+a Runway | What decides the direction of a runway? | The main wind direction.
+b* Cant | Find the equilibrium cant for $G=1750$ mm, 100 km/h and radius 1000 m. | $GV^2/127R=138$ mm; cant deficiency
+b Runway | How is runway length corrected? | height 7 % per 300 m; temperature; slope
+b Tunnels | Compare cut-and-cover and tunnel boring for a metro. | depth, traffic, soil, cost
+c* Railway | (a) Draw the cross-section of a track and explain its parts. (b) Describe points and crossings. (c) Explain signalling. | rail, sleeper, ballast; tongue rail; safety systems
+c Metro and airport | (a) Plan a metro line: route, stations, power and air. (b) Describe train control. (c) Explain the layout of an airport. | demand; third rail or overhead; runway, taxiway, apron
+
+## construction-management | Construction management
+> construction engineering and management; construction planning and management
+a* Network | What is the float of a critical activity? | Zero
+a Machines | Which machine digs below its own level: backhoe or loader? | Backhoe
+a Contract | What is a bill of quantities? | A list of work items with their quantities, used for pricing.
+b* Machines | Find the hourly output of a 1 m³ excavator with a 30 s cycle and 80 % efficiency. | 96 m³; bucket fill, truck match
+b Network | Explain resource levelling and smoothing. | limited labour; use float; time may grow
+b Safety | List safety measures for work at height. | harness, guard rail, net, training
+c* Planning | (a) Prepare a bar chart and network for a small building. (b) Find the critical path. (c) Explain crashing and updating. | list, order, time; cost slope; progress
+c Contracts and quality | (a) Compare item-rate, lump-sum and turnkey contracts. (b) Explain tendering. (c) Describe quality control and BIM. | risk; notice to award; tests, shared model
+
+## estimation-costing | Estimating and costing
+> engineering economics estimation and costing; building construction and cost estimation
+a* Steel | Find the weight per metre of a 16 mm bar. | $d^2/162=1.58$ kg
+a Bricks | How many modular bricks (with mortar 200 × 100 × 100 mm) are in 1 m³? | 500
+a Terms | What is plinth area? | The covered area of a building at floor level, including walls.
+b* Concrete | Find the cement for 1 m³ of 1:2:4 concrete, with dry volume factor 1.54. | $1.54/7=0.22$ m³; 317 kg, about 6.3 bags
+b Methods | Compare the long-wall short-wall and centre-line methods. | order of lengths; junctions
+b Rates | Explain the analysis of rates. | material, labour, tools, profit
+c* Estimate | (a) Prepare a detailed estimate of a one-room building. (b) Write its abstract of cost. (c) Explain contingencies. | measurement sheet; quantities × rates; 3 to 5 %
+c Valuation | (a) Explain earthwork for a road. (b) Describe methods of valuation. (c) Explain specifications. | mid-section, prismoid; rent, land and building; general, detailed
+
+## building-construction | Building construction
+> building construction practice; building material and construction; building construction and cost estimation
+a* Damp | What is a damp-proof course for? | To stop water rising in walls.
+a Bricks | What is the greatest water absorption allowed for common bricks? | 20 % by weight
+a Openings | What does a lintel do? | It carries the wall above an opening.
+b* Bonds | Compare English and Flemish bond with sketches. | strength, look; queen closer
+b Stairs | The rise is 150 mm. Find the tread by the rule $2R+T=600$ and list needs of a good stair. | 300 mm; width, headroom, light
+b Formwork | What makes good formwork? When is it removed? | strong, tight, reusable; times for walls, slabs
+c* Building | (a) Explain the order of work of a small house. (b) Describe foundations and walls. (c) Discuss finishing work. | site to roof; spread, bond; plaster, floor, paint
+c Materials and services | (a) Compare brick, block, stone, timber and steel. (b) Explain ventilation, sound and fire safety. (c) Discuss low-cost housing. | strength, heat; openings, exits; local material, prefabrication
+
+## water-resources | Water resources engineering
+> water resources engineering; water resource engineering; water resource management and planning
+a* Irrigation | What is the duty of water? | The area that a unit flow can irrigate during the base period.
+a Storage | What is dead storage? | The part of a reservoir below the lowest outlet, kept for silt.
+a Canals | Why are canals lined? | To reduce seepage and allow faster flow.
+b* Duty | Find delta for a base of 120 days and duty 864 ha per m³/s. | $8.64B/D=1.2$ m
+b Storage | Explain the mass curve method for reservoir capacity. | total inflow; demand line; greatest gap
+b Canals | Compare Kennedy's and Lacey's theories. | critical speed; regime; silt factor
+c* Planning | (a) Explain integrated management of a river basin. (b) Discuss disputes between States. (c) Suggest water saving for a district. | uses, quality, people; law, tribunals; reuse, recharge
+c Irrigation | (a) Compare methods of irrigation. (b) Explain water needs of crops. (c) Discuss waterlogging and salt. | surface, sprinkler, drip; evapotranspiration; drains, lining
+
+## hydraulic-structures | Dams and hydraulic structures
+> hydraulic structure; hydraulic structures
+a* Dams | Which force mostly resists water pressure in a gravity dam? | Its own weight.
+a Spillway | What is a spillway for? | To pass extra flood water safely.
+a Earth dams | What is the phreatic line? | The top line of seepage in an earth dam.
+b* Dams | Find the least base of a 60 m elementary gravity dam with $G=2.4$ and no uplift, for no tension. | $H/\sqrt G=38.7$ m; with uplift it is wider
+b* Spillway | Find the flow over an ogee spillway with $C=2.2$, length 50 m and head 4 m. | $CLH^{3/2}=880$ m³/s
+b Seepage | Compare Bligh's and Khosla's theories. | creep length; exit gradient; piles
+c* Gravity dam | (a) List the forces on a gravity dam. (b) Check its stability. (c) Explain galleries and joints. | uplift, waves, earthquake; turning, sliding, stress; drains, inspection
+c Other works | (a) Compare earth, arch and gravity dams. (b) Explain energy dissipators. (c) Describe canal falls and cross-drainage works. | site, material; jump, bucket; aqueduct, siphon
+
+## coastal-engineering | Coastal hydraulics and sediment transport
+> coastal hydraulics and sediment transport
+a* Waves | Find the deep-water length of an 8 s wave. | $1.56T^2=100$ m
+a Shore | What does a groyne do? | It holds sand that moves along the shore.
+a Sediment | What is bed load? | Grains that roll, slide or hop along the bed.
+b* Waves | Explain shoaling, refraction and breaking. | speed falls; crests turn; depth limit about 0.78 of depth
+b Sediment | Explain Shields' curve. | bed stress against weight; start of motion
+b Shore | Compare hard and soft protection. | sea wall, groyne; sand supply, mangroves
+c* Breakwater | (a) Compare types of breakwater. (b) Explain Hudson's formula. (c) Discuss effects on the coast nearby. | rubble, wall; wave height cubed; sand loss downstream
+c Bengal coast | (a) Explain tides and storm surges. (b) Why are the Sundarbans sensitive? (c) Suggest protection. | low pressure, shallow shelf; sinking, salt; embankment, mangrove, shelter
+
+## repair-rehabilitation | Repair and rehabilitation of structures
+> repairs and rehabilitation of structures
+a* Tests | Which chemical shows carbonation in concrete? | Phenolphthalein: the carbonated part stays colourless.
+a Corrosion | What does a half-cell potential below $-350$ mV (copper sulphate electrode) suggest? | A high chance that steel is corroding.
+a Repair | What is guniting (shotcrete)? | Spraying mortar or concrete under pressure.
+b* Cracks | Explain causes of cracks and how each looks. | shrinkage, load, settlement, corrosion
+b Repair | Describe epoxy injection step by step. | clean, seal, ports, inject, finish
+b Strength | Compare concrete jacketing and fibre wrapping. | size, weight, cost, speed
+c* Survey | (a) Plan the survey of a 40-year-old building. (b) Which tests will you use? (c) How do you decide between repair and rebuilding? | look, tap, measure; hammer, ultrasonic, core; cost, life, safety
+c Corrosion | (a) Explain corrosion of steel in concrete. (b) Describe repair of a corroded beam. (c) How can it be prevented? | chloride, carbonation; remove, clean, coat, patch; cover, dense mix, cathodic protection
+
+## structural-dynamics | Structural dynamics and earthquakes
+> structural dynamics; earthquake engineering
+a* Period | Find the natural period for $m=20{,}000$ kg and $k=2\times10^6$ N/m. | 0.63 s
+a Scale | How much more energy has an earthquake of one magnitude unit more? | About 32 times
+a* Codes | Which Indian code gives ductile detailing of concrete frames? | IS 13920
+b* Base shear | Find the horizontal coefficient for $Z=0.16$, $I=1$, $R=5$ and $S_a/g=2.5$. | $\dfrac Z2\dfrac IR\dfrac{S_a}g=0.04$; times the weight
+b Spectrum | What is a response spectrum? | greatest response of many periods; damping
+b Soil | Explain liquefaction. | loose wet sand; pore pressure; loss of strength
+c* Dynamics | (a) Derive the free, damped motion of a one-storey frame. (b) Find modes of a two-storey frame. (c) Explain modal combination. | damped frequency; eigenvalues; SRSS, CQC
+c Safe buildings | (a) Which building shapes behave badly? (b) Explain strong column-weak beam and ductility. (c) Describe base isolation and dampers. | soft storey, twist; hinges in beams; longer period, energy loss
+
+## disaster-management | Disaster preparedness and planning
+> disaster preparedness and planning; environmental studies and disaster management
+a* Law | In which year was India's Disaster Management Act passed? | 2005
+a Bodies | Who heads the National Disaster Management Authority? | The Prime Minister
+a World | Which framework guides disaster risk reduction from 2015 to 2030? | The Sendai Framework.
+b* Terms | Explain hazard, exposure, vulnerability and risk. | event; people and things; weakness; combination
+b Cycle | Explain the disaster management cycle. | prevention, readiness, response, recovery
+b Warning | Describe a cyclone warning and evacuation system. | satellite, message, shelter, drill
+c* Plan | (a) Prepare a disaster plan for your college. (b) List roles, tools and drills. (c) How will people with disabilities be helped? | map, exits, team; first aid; buddy system
+c Case study | (a) Study cyclone Amphan or an earthquake. (b) What went well and badly? (c) Which lessons follow for engineers? | facts, losses; shelters, power; codes, lines, trees
+
+## ict-for-development | ICT for development
+> ict for development
+a* Terms | What is e-governance? | Using digital technology to give public services and information.
+a India | What are Common Service Centres? | Local centres that offer digital services in villages and towns.
+a Gap | What is the digital divide? | Unequal access to digital technology and skills.
+b* Uses | Give uses of ICT in farming, health and education. | prices, weather; remote care; lessons
+b Design | What makes a service useful to people who read little? | voice, pictures, local language, helper
+b Works | How does ICT help civil works? | maps, sensors, progress records, open data
+c* Project | (a) Plan an ICT project for a village. (b) Show cost, people and training. (c) How will results be measured? | need first; upkeep; users, time, income
+c Problems | (a) Why do many projects fail? (b) Discuss privacy and safety. (c) Discuss public and private partnership. | no need, no upkeep; consent; shared risk
+
+## professional-practice | Professional practice, law and ethics
+> professional practice law and ethics
+a* Contract | Name three things needed for a valid contract. | Offer, acceptance and lawful consideration (also ability and free consent).
+a Law | Which Indian Act of 1996 deals with arbitration? | The Arbitration and Conciliation Act.
+a Tender | What is earnest money? | A deposit with a tender to show serious intent.
+b* Contracts | Compare lump-sum, item-rate and cost-plus contracts. | risk; changes; use
+b Disputes | Compare negotiation, mediation, arbitration and court cases. | time, cost, privacy, force
+b Labour | List laws that protect construction workers. | wages, safety, insurance, registration
+c* Practice | (a) Explain duties of client, engineer and contractor. (b) Describe the tender process. (c) What happens when work is late? | roles; notice, opening, award; extension, damages
+c Ethics | (a) State a code of ethics for engineers. (b) Study a building failure caused by neglect. (c) Explain the law on real estate (RERA, 2016). | public safety first; causes, lessons; registration, delay
+
+## rock-mechanics | Rock mechanics
+> rock mechanics
+a* Quality | Pieces of core longer than 100 mm add up to 1.2 m in a 1.5 m run. Find the RQD. | 80 %
+a Tests | Which test finds tensile strength by loading a disc on its edge? | Brazilian test
+a Failure | Which is usually weaker: intact rock or a joint in it? | The joint.
+b* Tests | Find the tensile strength for 20 kN on a disc of 54 mm diameter and 27 mm thickness. | $2P/\pi Dt=8.7$ MPa
+b Classes | Compare RMR and the Q system. | five factors with groundwater; six numbers; support
+b Stress | How is stress in rock measured? | flat jack, overcoring, hydraulic fracture
+c* Tunnels | (a) Explain stress around a circular tunnel. (b) Describe types of failure. (c) Choose support. | up to three times; spalling, squeeze; bolts, shotcrete, ribs
+c Slopes | (a) Explain plane, wedge and toppling failure. (b) Find safety of a block on a plane. (c) Discuss drainage and bolts. | joint direction; friction, water; remedies
+
+## engineering-geology | Engineering geology
+> engineering geology
+a* Rocks | To which group do granite and basalt belong? | Igneous rocks
+a Minerals | Which mineral is hardest on Mohs' scale? | Diamond (10)
+a Layers | What is the dip of a bed? | Its greatest angle with the horizontal.
+b* Rocks | Compare igneous, sedimentary and metamorphic rocks for building use. | origin, texture, strength
+b Structures | Explain folds, faults and joints and their effect on works. | sketches; leaks, slips; site choice
+b Weathering | Compare physical and chemical weathering. | break, change; depth; soils
+c* Dam site | (a) What geological study does a dam need? (b) Draw good and bad sites. (c) How are weak zones treated? | bore holes, maps; bed dip; grout, cut-off
+c Hazards | (a) Explain landslides and their control. (b) Explain earthquakes. (c) Discuss groundwater in rocks. | slope, water, drains, walls; plates, waves; pores, joints
+
+## bridge-engineering | Bridge engineering
+> bridge engineering
+a* Parts | What is the part of a bridge above the bearings called? | Superstructure
+a Loads | Which body gives standard bridge loads for Indian roads? | The Indian Roads Congress (IRC).
+a Bearings | Why does a bridge need bearings? | To pass loads and allow movement from heat and bending.
+b* Waterway | Find Lacey's regime width for 400 m³/s. | $4.8\sqrt Q=96$ m; scour depth
+b Types | Compare girder, truss, arch, cable-stayed and suspension bridges. | span, material, load path
+b Loads | List loads on a bridge. | dead, live, impact, wind, water, earthquake, heat
+c* Design | (a) Explain choice of site and economical span. (b) Describe the design of a T-beam deck. (c) Explain load sharing between girders. | straight, firm banks; slab, girder; Courbon's method
+c Foundations and care | (a) Compare pile and well foundations for bridges. (b) Explain scour protection. (c) Describe inspection and repair. | depth, bed; aprons; cracks, bearings, load test
+
+## industrial-pollution | Industrial and air pollution control
+> industrial pollution and control; environmental pollution and control; environment pollution and control; air and noise pollution and control
+a* Dust | Which device removes fine dust by electric charge? | Electrostatic precipitator
+a Noise | By how much does the level rise when sound power doubles? | About 3 dB
+a* Gases | Which reagent is common for removing sulphur dioxide from flue gas? | Lime or limestone slurry.
+b* Precipitator | Find the efficiency for drift speed 0.1 m/s, plate area 500 m² and gas flow 10 m³/s. | $1-e^{-wA/Q}=99.3$ %
+b Devices | Compare settling chamber, cyclone, bag filter and scrubber. | size of dust, pressure loss, cost
+b Noise | Explain control of noise at source, path and receiver. | change, enclose, wall, ear guard; zones
+c* Air | (a) Classify pollutants and their effects. (b) Explain control of SO₂ and NOx. (c) Describe stack design and plume shapes. | primary, secondary; scrubber, low-NOx burner, SCR; stability
+c Water and land | (a) Explain treatment of waste from one industry. (b) Discuss cleaner production. (c) Outline laws and standards. | steps; reduce at source; consent, limits
+
+## waste-to-energy | Waste to energy
+> waste to energy
+a* Methods | Which process breaks organic waste without oxygen and gives biogas? | Anaerobic digestion
+a Heat | What is pyrolysis? | Heating without oxygen to give gas, oil and char.
+a Fuel | What does RDF stand for? | Refuse-derived fuel
+b* Power | Find the power from 100 t of waste a day at 8 MJ/kg with 25 % efficiency. | 9.3 MW heat; 2.3 MW
+b Methods | Compare incineration, gasification and pyrolysis. | air, temperature, product
+b Gas | Describe collection of landfill gas. | wells, pipes, flare or engine; methane share
+c* Plant | (a) Draw a waste-to-energy plant. (b) Explain its gas cleaning. (c) Why have some Indian plants failed? | bunker, grate, boiler; dioxin, acid; wet, mixed waste
+c Biogas | (a) Design a biogas plant for a hostel. (b) List factors that affect gas. (c) Discuss use of the slurry. | waste, volume, days; temperature, pH, C/N; manure

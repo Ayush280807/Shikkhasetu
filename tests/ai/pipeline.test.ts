@@ -29,13 +29,28 @@ beforeAll(async () => {
   ;[asStudent, asOther, asAdmin, asTeacher] = (await Promise.all(
     [student, other, admin, teacher].map((user) => api.signIn(user)),
   )) as [SupabaseClient, SupabaseClient, SupabaseClient, SupabaseClient]
-  await d.setup('update ai_limits set per_minute = 100, per_day = 1000, monthly_budget_usd = 100')
+  await d.setup(
+    'update ai_limits set per_minute = 100, per_day = 1000, per_month = 9000, monthly_budget_usd = 100',
+  )
+  await use('openai')
 }, 60_000)
 afterAll(() => d.close())
 beforeEach(() => {
   ai.requests.length = 0
-  Object.assign(ai.settings, { fail: false, cutOff: false, answer: '' })
+  Object.assign(ai.settings, { fail: false, cutOff: false, answer: '', busy: [] })
 })
+
+/** Changes the AI service the way the admin page does. */
+const use = (preset: 'groq' | 'openai') => d.as(admin, 'select use_ai_preset($1)', [preset])
+/** A paper of another branch, for which no units have been added. */
+const paperId = async (stream: string, code: string) =>
+  (
+    await d.setup<{ id: string }>(
+      `select s.id from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
+       join programmes p on p.id = v.programme_id where p.slug = $1 and s.code = $2 limit 1`,
+      [stream, code],
+    )
+  )[0]!.id
 
 const newSession = async (client = asStudent, values: object = {}) => {
   const { data, error } = await client
@@ -211,7 +226,65 @@ describe('tutor', () => {
         request_id: randomUUID(),
       }),
     })
-    expect(response.status).toBe(502)
+    expect(response.status).toBe(503)
+    expect(await response.json()).toMatchObject({ code: 'not_connected' })
+  })
+
+  it('lets the backup model answer when the main one has reached its limit', async () => {
+    await use('groq')
+    ai.settings.busy = ['openai/gpt-oss-120b']
+    const session = await newSession()
+    expect((await ask(session, 'What is a deque?')).last.type).toBe('done')
+    expect(ai.requests.map((r) => r.model)).toEqual(['openai/gpt-oss-120b', 'openai/gpt-oss-20b'])
+    const rows = await d.setup(
+      'select slot, status, error_code from ai_requests order by id desc limit 2',
+    )
+    expect(rows).toEqual([
+      { slot: 'backup', status: 'ok', error_code: null },
+      { slot: 'default', status: 'failed', error_code: 'http_429' },
+    ])
+
+    ai.settings.busy.push('openai/gpt-oss-20b')
+    expect(await ask(session, 'What is a trie?')).toMatchObject({
+      status: 503,
+      last: { code: 'busy' },
+    })
+    await use('openai')
+    // Without a backup model, the reason given is the first one.
+    ai.settings.busy = ['gpt-6-luna']
+    expect((await ask(session, 'What is a trie?')).last.code).toBe('busy')
+  })
+
+  it('keeps requests small enough for a free plan', async () => {
+    await use('groq')
+    const session = await newSession()
+    ai.settings.answer = 'A long answer about stacks and queues. '.repeat(120)
+    for (let i = 0; i < 4; i++) await ask(session, `Question ${i} about stacks`)
+    await api.settle()
+    const last = ai.requests.filter((r) => r.system.includes('ShikkhaSetu tutor')).at(-1)!
+    const size = (last.system + JSON.stringify(last.turns)).length / 3
+    expect(size).toBeLessThan(5200)
+    // The newest question is always there, and what was left out is the oldest part.
+    expect(last.turns.at(-1)!.content).toBe('Question 3 about stacks')
+    expect(last.turns.length).toBeGreaterThan(1)
+    expect(JSON.stringify(last.turns)).not.toContain('Question 0')
+
+    ai.requests.length = 0
+    expect(await ask(session, 'স্ট্যাক কী? '.repeat(480))).toMatchObject({
+      status: 400,
+      last: { code: 'too_long' },
+    })
+    expect(ai.requests).toHaveLength(0)
+    await use('openai')
+  })
+
+  it('knows the usual topics of a paper without units, and that they are not official', async () => {
+    const subject_id = await paperId('ee', 'PC-EE503')
+    await ask(await newSession(asStudent, { subject_id }), 'What is a root locus?')
+    const { system } = ai.requests[0]!
+    expect(system).toContain('Control System (PC-EE503)')
+    expect(system).toContain('has not been added')
+    expect(system).toContain('NOT official: Control systems: ')
   })
 
   it('uses weak topics only with consent, and only sends recent messages', async () => {
@@ -294,7 +367,7 @@ describe('knowledge base', () => {
 
     let steps = 0
     while ((await call('ingest', { resource_id: id }, asAdmin)).last.worked && steps < 10) steps++
-    expect(steps).toBe(2) // 40 chunks in batches of 32
+    expect(steps).toBe(4) // 40 chunks in batches of 10
     expect(
       (await asAdmin.from('academic_resources').select('status').eq('id', id).single()).data!
         .status,
@@ -365,6 +438,42 @@ describe('questions, marking and pictures', () => {
     ).toEqual([])
   })
 
+  it('writes questions for a paper that has no units', async () => {
+    const subject_id = await paperId('ee', 'PC-EE503')
+    const { status, last } = await call('assist', { ...wanted(), subject_id, make_quiz: true })
+    expect(status, JSON.stringify(last)).toBe(200)
+    expect(ai.requests[0]!.turns[0]!.content).toContain('Stay within these usual topics')
+    const { data } = await asStudent.rpc('start_attempt', { p_quiz: last.quiz_id })
+    expect(data).toBeTruthy()
+  })
+
+  it('marks a long test in groups, and continues where it stopped', async () => {
+    await use('groq')
+    const { last } = await call('assist', {
+      ...wanted(),
+      kinds: ['long'],
+      count: 8,
+      make_quiz: true,
+      minutes: 60,
+    })
+    const { data: id } = await asStudent.rpc('start_attempt', { p_quiz: last.quiz_id })
+    const { data: attempt } = await asStudent.rpc('get_attempt', { p_attempt: id })
+    const answers = attempt.questions.map((q: { id: string }) => ({
+      question_id: q.id,
+      response: 'A complete written answer with every step explained. '.repeat(60),
+    }))
+    await asStudent.rpc('submit_attempt', { p_attempt: id, p_answers: answers })
+    ai.requests.length = 0
+    expect((await call('assist', { action: 'grade_attempt', attempt_id: id })).last.status).toBe(
+      'graded',
+    )
+    expect(ai.requests.length).toBeGreaterThan(1)
+    for (const request of ai.requests) expect(JSON.stringify(request).length / 3).toBeLessThan(5200)
+    const { data: marked } = await asStudent.rpc('get_attempt', { p_attempt: id })
+    expect(marked).toMatchObject({ status: 'graded', score: 20, max_score: 40 })
+    await use('openai')
+  })
+
   it('reads a private picture, and rejects a disguised file', async () => {
     const upload = async (
       client: SupabaseClient,
@@ -402,6 +511,71 @@ describe('questions, marking and pictures', () => {
     )
     expect((await read(disguised)).status).toBe(400)
     await expect(upload(asOther, student, new Uint8Array([1]))).rejects.toThrow()
+  })
+})
+
+describe('full answers to important questions', () => {
+  const full = (question_id: string, client: SupabaseClient | null = asStudent, language = 'en') =>
+    call(
+      'assist',
+      { action: 'exam_answer', request_id: randomUUID(), question_id, language },
+      client,
+    )
+  const pick = async (marks: number, skip = 0) =>
+    (
+      await d.setup<{ id: string; prompt: string }>(
+        'select id, prompt from important_questions where marks = $1 order by id offset $2 limit 1',
+        [marks, skip],
+      )
+    )[0]!
+
+  it('asks the AI once, and gives the saved answer to everyone after that', async () => {
+    const question = await pick(15)
+    ai.settings.answer = 'The complete answer.'
+    expect((await full(question.id, null)).status).toBe(401)
+    expect((await full(question.id)).last).toEqual({
+      answer: 'The complete answer.',
+      incomplete: false,
+    })
+    expect(ai.requests).toHaveLength(1)
+    expect(ai.requests[0]!.model).toBe('gpt-6.1-terra')
+    expect(ai.requests[0]!.turns[0]!.content).toContain(question.prompt)
+    expect((await full(question.id, asTeacher)).last.answer).toBe('The complete answer.')
+    expect(ai.requests).toHaveLength(1)
+    // Another language is another answer, and a 5-mark question uses the everyday model.
+    await full(question.id, asStudent, 'bn')
+    expect(ai.requests.at(-1)!.system).toContain('Write in Bengali')
+    await full((await pick(5)).id)
+    expect(ai.requests.at(-1)!.model).toBe('gpt-6-luna')
+  })
+
+  it('does not keep an answer that was cut off, and refuses unknown questions', async () => {
+    const question = await pick(15, 1)
+    Object.assign(ai.settings, { cutOff: true, answer: 'Half of the' })
+    expect((await full(question.id)).last).toEqual({ answer: 'Half of the', incomplete: true })
+    expect(
+      await d.setup('select 1 from exam_answers where question_id = $1', [question.id]),
+    ).toEqual([])
+    expect((await full(randomUUID())).status).toBe(404)
+    expect((await full(question.id, asStudent, 'fr')).status).toBe(400)
+  })
+})
+
+describe('testing a model', () => {
+  const test = (slot: string, client = asAdmin) =>
+    call('assist', { action: 'test_model', request_id: randomUUID(), slot }, client)
+
+  it('tells only administrators what is wrong', async () => {
+    expect((await test('default', asStudent)).status).toBe(403)
+    expect((await test('other')).status).toBe(400)
+    for (const slot of ['default', 'advanced', 'vision', 'embedding'])
+      expect((await test(slot)).last, slot).toMatchObject({ ok: true })
+    await use('groq')
+    ai.settings.busy = ['openai/gpt-oss-120b']
+    // The backup model must not hide the problem here.
+    expect((await test('default')).last).toMatchObject({ ok: false, code: 'http_429' })
+    expect((await test('backup')).last.ok).toBe(true)
+    await use('openai')
   })
 })
 

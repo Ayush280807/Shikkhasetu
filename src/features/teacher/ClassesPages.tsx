@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
+import { SubjectPicker } from '@/components/SubjectPicker'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
@@ -9,7 +10,6 @@ import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { Card, List, Meter, Page, Section, Stat, Stats } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
-import { useSubjects } from '@/features/student/academics'
 import {
   type Announcement,
   type Assignment,
@@ -149,14 +149,14 @@ const ClassList = ({ classes }: { classes: Class[] }) => (
 
 export function TeacherClassesPage() {
   const classes = useClasses()
-  const subjects = useSubjects()
+  const [subject, setSubject] = useState('')
   const navigate = useNavigate()
   const create = useAction(
-    (form: Record<string, string>) =>
+    (name: string) =>
       load<{ id: string }>(
         db()
           .from('classes')
-          .insert({ name: form.name!.trim(), subject_id: form.subject || null })
+          .insert({ name: name.trim(), subject_id: subject || null })
           .select('id')
           .single(),
       ),
@@ -166,24 +166,15 @@ export function TeacherClassesPage() {
     <Page title="Classes">
       <Card>
         <form
-          className="grid gap-4 sm:grid-cols-[1fr_1fr_auto] sm:items-end"
+          className="grid gap-4"
           onSubmit={(event) => {
             event.preventDefault()
-            create.mutate(
-              Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>,
-            )
+            create.mutate(new FormData(event.currentTarget).get('name') as string)
           }}
         >
           <TextField label="Class name" name="name" required minLength={2} maxLength={120} />
-          <Select
-            label="Subject"
-            name="subject"
-            options={[
-              ['', 'No subject'],
-              ...(subjects.data ?? []).map((s) => [s.id, s.name] as const),
-            ]}
-          />
-          <Button type="submit" busy={create.isPending}>
+          <SubjectPicker value={subject} onChange={setSubject} optional />
+          <Button type="submit" busy={create.isPending} className="justify-self-start">
             Create class
           </Button>
         </form>

@@ -3,9 +3,16 @@
  * here, so no request can skip the limits, the budget or the usage log.
  */
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { type GenerateRequest, type Provider, ProviderError, type Usage } from './provider.ts'
+import {
+  type GenerateRequest,
+  type Provider,
+  ProviderError,
+  type Turn,
+  type Usage,
+} from './provider.ts'
 
-export type Slot = 'default' | 'advanced' | 'embedding'
+export const slots = ['default', 'advanced', 'backup', 'vision', 'embedding'] as const
+export type Slot = (typeof slots)[number]
 export type Services = {
   /** Database client with the backend's key. It bypasses RLS, so every query must check the user. */
   db: SupabaseClient
@@ -19,7 +26,10 @@ type Model = {
   input_usd: number
   cached_usd: number
   output_usd: number
+  /** 0 means no limit. */
+  max_input_tokens: number
   max_output_tokens: number
+  min_similarity: number
 }
 type Job = { user: string; key: string; purpose: string; slot: Slot }
 
@@ -27,10 +37,13 @@ type Job = { user: string; key: string; purpose: string; slot: Slot }
 export class AppError extends Error {
   status: number
   code: string
-  constructor(status: number, code: string, message: string) {
+  /** The technical reason. Only administrators see it. */
+  detail?: string
+  constructor(status: number, code: string, message: string, detail?: string) {
     super(message)
     this.status = status
     this.code = code
+    this.detail = detail
   }
 }
 
@@ -39,16 +52,56 @@ const refusals: Record<string, [number, string]> = {
   disabled: [503, 'The AI features are switched off right now. Please try again later.'],
   duplicate: [409, 'This request was already sent.'],
   minute: [429, 'You are sending requests very quickly. Wait a minute and try again.'],
-  day: [429, 'You have used all of today’s AI requests. They reset at 5:30 am IST.'],
+  day: [429, 'You have used all of today’s AI requests. They reset at midnight, Indian time.'],
   month: [429, 'You have used all of this month’s AI requests.'],
   budget: [503, 'The platform has reached its AI budget for this month.'],
 }
-export const aiUnavailable = () =>
+const aiUnavailable = (detail?: string) =>
   new AppError(
     502,
     'ai_failed',
     'The AI service did not respond properly. Your request was not counted. Please try again.',
+    detail,
   )
+const tooLong = () =>
+  new AppError(400, 'too_long', 'This is too long for the AI. Make it shorter and try again.')
+const cutOff = () =>
+  new AppError(
+    502,
+    'too_long',
+    'The AI answer was cut off before it was finished. Try asking for less at once.',
+  )
+
+/** Turns a provider's failure into a message that tells the user what to do. */
+function explain(error: unknown) {
+  if (!(error instanceof ProviderError)) return aiUnavailable((error as Error).name)
+  switch (error.code) {
+    case 'no_key':
+    case 'http_401':
+    case 'http_403':
+      return new AppError(
+        503,
+        'not_connected',
+        'The AI is not connected yet. An administrator has to add a working key first.',
+        error.code,
+      )
+    case 'http_413':
+      return tooLong()
+    case 'cut_off':
+      return cutOff()
+    case 'http_429':
+      return new AppError(
+        503,
+        'busy',
+        error.wait > 600
+          ? 'The AI has reached its limit for now, because everyone shares it. Please try again later today or tomorrow.'
+          : 'Many people are using the AI right now. Wait a minute and try again.',
+        error.code,
+      )
+    default:
+      return aiUnavailable(error.code)
+  }
+}
 
 /** Checks the result of a database call. Details go to the log, never to the user. */
 type DatabaseError = { message: string; code?: string }
@@ -74,6 +127,32 @@ export function estimateTokens(text: string) {
 }
 const IMAGE_TOKENS = 3000
 
+/** Shortens a text to about this many tokens. */
+export function clip(text: string, tokens: number) {
+  if (estimateTokens(text) <= tokens) return text
+  let used = 0
+  let end = 0
+  for (const letter of text) {
+    used += letter <= '\x7f' ? 1 / 3 : letter.length
+    if (used > tokens) break
+    end += letter.length
+  }
+  return `${text.slice(0, end)}…`
+}
+
+/** The most input that every writing model can take. Infinity when there is no limit. */
+export async function inputRoom(services: Services) {
+  const limits = must(
+    await services.db
+      .from('ai_models')
+      .select('max_input_tokens')
+      .in('slot', ['default', 'advanced', 'backup'])
+      .eq('is_enabled', true)
+      .gt('max_input_tokens', 0),
+  ) as { max_input_tokens: number }[]
+  return Math.min(...limits.map((row) => row.max_input_tokens))
+}
+
 export const costOf = (model: Model, usage: Usage) =>
   ((usage.input - usage.cached) * model.input_usd +
     usage.cached * model.cached_usd +
@@ -81,22 +160,13 @@ export const costOf = (model: Model, usage: Usage) =>
   1_000_000
 
 async function begin(services: Services, job: Job, inputTokens: number) {
-  const priced = must(
-    await services.db.from('ai_models').select('*').eq('slot', job.slot).maybeSingle(),
-  ) as Model | null
-  if (!priced) throw new AppError(503, 'disabled', refusals.disabled![1])
-  const estimate = costOf(priced, {
-    input: inputTokens,
-    cached: 0,
-    output: priced.max_output_tokens,
-  })
   const result = must(
     await services.db.rpc('begin_ai_request', {
       p_user: job.user,
       p_key: job.key,
       p_purpose: job.purpose,
       p_slot: job.slot,
-      p_estimate: estimate,
+      p_input: inputTokens,
     }),
   ) as { error?: string; id: number; model: Model }
   if (result.error) {
@@ -132,32 +202,44 @@ async function begin(services: Services, job: Job, inputTokens: number) {
 
 type Prompt = Pick<GenerateRequest, 'system' | 'turns' | 'schema'> & { signal?: AbortSignal }
 const TIME_LIMIT_MS = 120_000
+const nothing: Usage = { input: 0, cached: 0, output: 0 }
 
-/** Streams an answer. The last event says whether the answer was cut off. */
-export async function* generate(services: Services, job: Job, prompt: Prompt) {
-  const inputTokens =
-    estimateTokens(prompt.system + JSON.stringify(prompt.schema ?? '')) +
-    prompt.turns
-      .flatMap((turn) =>
-        typeof turn.content === 'string'
-          ? [{ type: 'text' as const, text: turn.content }]
-          : turn.content,
-      )
-      .reduce(
+const sizeOf = ({ content }: Turn) =>
+  typeof content === 'string'
+    ? estimateTokens(content)
+    : content.reduce(
         (sum, part) => sum + (part.type === 'text' ? estimateTokens(part.text) : IMAGE_TOKENS),
         0,
       )
-  const request = await begin(services, job, inputTokens)
+
+/** Leaves out the oldest messages until the rest fits. The newest one is never left out. */
+function fit(prompt: Prompt, room: number) {
+  const system = estimateTokens(prompt.system + JSON.stringify(prompt.schema ?? ''))
+  let turns = prompt.turns
+  const size = () => turns.reduce((sum, turn) => sum + sizeOf(turn), system)
+  while (size() > room && turns.length > 1) turns = turns.slice(turns[1]!.role === 'user' ? 1 : 2)
+  return { turns, size: size() }
+}
+
+/** Streams an answer from one model. The last event says whether the answer was cut off. */
+export async function* generateWith(services: Services, job: Job, prompt: Prompt) {
+  const request = await begin(services, job, fit(prompt, Infinity).size)
+  const room = request.model.max_input_tokens || Infinity
+  const { turns, size } = fit(prompt, room)
+  if (size > room) {
+    await request.finish('failed', nothing, 'too_long')
+    throw tooLong()
+  }
   let written = ''
   // Used when the provider never reports usage, for example when the student closes the page.
-  const guess = () => ({ input: inputTokens, cached: 0, output: estimateTokens(written) })
+  const guess = () => ({ input: size, cached: 0, output: estimateTokens(written) })
   try {
     if (!request.provider) throw new ProviderError('no_key')
     const limit = AbortSignal.timeout(TIME_LIMIT_MS)
     const stream = request.provider.generate({
       model: request.model.model,
       system: prompt.system,
-      turns: prompt.turns,
+      turns,
       schema: prompt.schema,
       maxOutputTokens: request.model.max_output_tokens,
       effort: job.slot === 'advanced' ? 'medium' : 'low',
@@ -166,7 +248,7 @@ export async function* generate(services: Services, job: Job, prompt: Prompt) {
     for await (const event of stream) {
       if (event.type === 'text') written += event.text
       else await request.finish(event.incomplete ? 'incomplete' : 'ok', event.usage)
-      yield event
+      yield { ...event, model: request.model.model }
     }
   } catch (error) {
     // A student who closes the page has still used a request, so it is counted.
@@ -176,11 +258,28 @@ export async function* generate(services: Services, job: Job, prompt: Prompt) {
     }
     const code = error instanceof ProviderError ? error.code : (error as Error).name
     console.error('ai', job.purpose, request.model.model, code)
-    await request.finish('failed', written ? guess() : { input: 0, cached: 0, output: 0 }, code)
-    throw aiUnavailable()
+    await request.finish('failed', written ? guess() : nothing, code)
+    throw explain(error)
   } finally {
     // Reached without finishing only when the reader stopped early.
     await request.finish('incomplete', guess(), 'stopped')
+  }
+}
+
+/** Streams an answer. When the chosen model is busy or down, the backup model answers. */
+export async function* generate(services: Services, job: Job, prompt: Prompt) {
+  try {
+    yield* generateWith(services, job, prompt)
+  } catch (error) {
+    // These codes come before the first word. The backup model cannot read pictures.
+    const refused = error instanceof AppError && /^http_(429|5\d\d)$/.test(error.detail ?? '')
+    if (!refused || job.slot === 'vision') throw error
+    try {
+      yield* generateWith(services, { ...job, slot: 'backup' }, prompt)
+    } catch (second) {
+      // Without a backup model, the first problem is the one to show.
+      throw second instanceof AppError && second.code === 'disabled' ? error : second
+    }
   }
 }
 
@@ -197,12 +296,7 @@ export async function generateJson<T, Raw>(
     if (event.type === 'text') text += event.text
     else incomplete = event.incomplete
   }
-  if (incomplete)
-    throw new AppError(
-      502,
-      'too_long',
-      'The AI answer was cut off before it was finished. Try asking for less at once.',
-    )
+  if (incomplete) throw cutOff()
   let value: T | null = null
   try {
     value = check(JSON.parse(text))
@@ -227,13 +321,13 @@ export async function embed(services: Services, job: Omit<Job, 'slot'>, texts: s
       AbortSignal.timeout(30_000),
     )
     await request.finish('ok', { input: result.tokens, cached: 0, output: 0 })
-    return result.vectors
+    return { vectors: result.vectors, minSimilarity: request.model.min_similarity }
   } catch (error) {
     await request.finish(
       'failed',
-      { input: 0, cached: 0, output: 0 },
-      error instanceof ProviderError ? error.code : 'unknown',
+      nothing,
+      error instanceof ProviderError ? error.code : (error as Error).name,
     )
-    throw aiUnavailable()
+    throw explain(error)
   }
 }

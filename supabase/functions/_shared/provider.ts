@@ -31,9 +31,12 @@ export interface Provider {
 /** A failure with a short code that is safe to log and show. Provider text is never exposed. */
 export class ProviderError extends Error {
   code: string
-  constructor(code: string) {
+  /** How many seconds the provider asked us to wait. */
+  wait: number
+  constructor(code: string, wait = 0) {
     super(code)
     this.code = code
+    this.wait = wait
   }
 }
 
@@ -53,17 +56,24 @@ async function call(settings: Settings, path: string, body: unknown, signal?: Ab
   try {
     response = await send()
     // One retry, only for temporary problems and only before any output has been produced.
-    if (response.status === 429 || response.status >= 500) {
+    // When the provider asks for a longer wait, the backup model is the faster way.
+    const wait = Number(response.headers.get('retry-after') ?? 0.8)
+    if ((response.status === 429 || response.status >= 500) && wait <= 2) {
       await response.body?.cancel()
-      await new Promise((resolve) => setTimeout(resolve, 800))
+      await new Promise((resolve) => setTimeout(resolve, wait * 1000))
       response = await send()
     }
   } catch (error) {
     throw new ProviderError((error as Error).name === 'TimeoutError' ? 'timeout' : 'network')
   }
   if (!response.ok) {
-    await response.body?.cancel()
-    throw new ProviderError(`http_${response.status}`)
+    const problem = await response.json().catch(() => null)
+    // Groq's way to say that an answer with a schema became too long to finish.
+    if (problem?.error?.code === 'json_validate_failed') throw new ProviderError('cut_off')
+    throw new ProviderError(
+      `http_${response.status}`,
+      Number(response.headers.get('retry-after')) || 0,
+    )
   }
   return response
 }
@@ -171,11 +181,14 @@ export function openai(settings: Settings): Provider {
   }
 }
 
-/** Any provider that offers the widely copied "chat completions" format. */
+/** Any provider that offers the widely copied "chat completions" format, such as Groq. */
 export function compatible(settings: Settings): Provider {
+  const groq = settings.baseUrl.includes('api.groq.com')
   return {
     embed: (model, texts, signal) => embed(settings, model, texts, signal),
     async *generate(request) {
+      // Groq cannot stream an answer that has to follow a schema.
+      const stream = !request.schema
       const response = await call(
         settings,
         '/chat/completions',
@@ -195,23 +208,26 @@ export function compatible(settings: Settings): Provider {
                     ),
             })),
           ],
-          max_tokens: request.maxOutputTokens,
+          max_completion_tokens: request.maxOutputTokens,
+          // Other services may refuse fields that they do not know.
+          ...(groq && { reasoning_effort: request.effort, include_reasoning: false }),
           ...(request.schema && {
             response_format: {
               type: 'json_schema',
               json_schema: { strict: true, ...request.schema },
             },
           }),
-          stream: true,
-          stream_options: { include_usage: true },
+          stream,
+          ...(stream && { stream_options: { include_usage: true } }),
         },
         request.signal,
       )
       let finish: string | null = null
       let usage: Usage = { input: 0, cached: 0, output: 0 }
-      for await (const event of readEvents(response.body!)) {
+      for await (const event of stream ? readEvents(response.body!) : [await response.json()]) {
         const choice = event.choices?.[0]
-        if (choice?.delta?.content) yield { type: 'text', text: choice.delta.content }
+        const text = (choice?.delta ?? choice?.message)?.content
+        if (text) yield { type: 'text', text }
         finish = choice?.finish_reason ?? finish
         if (event.usage) {
           usage = {
@@ -223,6 +239,26 @@ export function compatible(settings: Settings): Provider {
       }
       if (!finish) throw new ProviderError('stream_ended')
       yield { type: 'end', usage, incomplete: finish !== 'stop' }
+    },
+  }
+}
+
+/** The small search model inside Supabase's own servers. It is free and cannot write answers. */
+export function builtin(run: (text: string) => Promise<number[]>): Provider {
+  return {
+    async embed(_model, texts) {
+      const vectors: number[][] = []
+      // One after the other, because the server has little memory.
+      for (const text of texts) {
+        const short = await run(text)
+        if (!short.length || short.length > EMBEDDING_SIZE) throw new ProviderError('bad_embedding')
+        // Zeros at the end do not change how similar two vectors are.
+        vectors.push([...short, ...new Array<number>(EMBEDDING_SIZE - short.length).fill(0)])
+      }
+      return { vectors, tokens: 0 }
+    },
+    generate() {
+      throw new ProviderError('not_supported')
     },
   }
 }

@@ -1,0 +1,314 @@
+# Artificial intelligence, machine learning and data papers.
+
+## artificial-intelligence | Artificial intelligence
+> artificial intelligence; artificial intelligence and machine learning; iot and artificial intelligence; agricultural informatics and artificial intelligence
+a* Search | When is A* search sure to find a cheapest path in a tree? | When its heuristic never overestimates the true cost (it is admissible).
+a Agents | What does PEAS stand for? | Performance measure, environment, actuators, sensors.
+a* Search | Which uses less memory: breadth-first or depth-first search? | Depth-first search.
+a Games | What does alpha-beta pruning change: the result or the work? | Only the work; the minimax value stays the same.
+a Logic | Name the inference rule used in resolution theorem proving. | Resolution (with unification in predicate logic).
+a Uncertainty | What does a Bayesian network show? | Variables and their conditional dependencies as a directed acyclic graph.
+b* Search | Compare breadth-first, depth-first, uniform-cost and iterative deepening search. | completeness, optimality, time and memory in terms of $b$, $d$ and $m$
+b* Games | Explain minimax with alpha-beta pruning on a tree of depth 2 with leaves 3, 12, 8; 2, 4, 6; 14, 5, 2. | minimum values 3, 2, 2; root value 3; two leaves of the second branch are cut
+b Logic | Change "every student who studies passes" and "Rina studies" to predicate logic and prove that Rina passes, if Rina is a student. | $\forall x\,(S(x)\land T(x)\to P(x))$; clauses; resolution to the empty clause
+b Heuristics | Give two heuristics for the 8-puzzle and say which is better. | misplaced tiles; Manhattan distance; the larger admissible one expands fewer nodes
+b Knowledge | Compare semantic networks, frames and rules. | links and inheritance; slots; if-then; strengths and limits
+c* Heuristic search | (a) Explain the A* algorithm. (b) Trace it on a graph of 6 nodes. (c) Prove that A* is optimal with an admissible heuristic on a tree. | $f=g+h$; open and closed lists; no worse goal is chosen before a node on the best path
+c Reasoning | (a) Compare forward and backward chaining. (b) Describe the parts of an expert system. (c) Discuss MYCIN-type certainty factors or Bayes' rule for uncertain facts. | data-driven and goal-driven; knowledge base, inference engine, explanation; combining evidence
+c Planning and constraints | (a) Define a constraint satisfaction problem with map colouring. (b) Explain backtracking with forward checking. (c) Describe STRIPS planning with the blocks world. | variables, domains, constraints; remove values early; preconditions, add and delete lists
+
+## machine-learning | Machine learning
+> machine learning; introduction to machine learning; machine learning applications; machine learning foundation; artificial intelligence and machine learning; machine learning and deep learning; bioinformatics and expert system
+a* Basics | What is overfitting? | The model fits the training data very well but does poorly on new data.
+a Types | Is k-means supervised or unsupervised? | Unsupervised.
+a* Evaluation | A test has 8 true positives and 2 false positives. What is its precision? | 0.8
+a Trees | What is the entropy of a set with equal numbers of two classes? | 1 bit
+a Regularisation | Which penalty can make some weights exactly zero: L1 or L2? | L1 (lasso).
+a Support vectors | What does a support vector machine maximise? | The margin between the classes.
+b* Decision trees | Explain information gain. A set has 9 yes and 5 no; an attribute splits it into (6 yes, 2 no) and (3 yes, 3 no). Find the gain. | entropy 0.940; $\frac{8}{14}(0.811)+\frac{6}{14}(1)=0.892$; gain 0.048
+b* Evaluation | From a confusion matrix with TP 40, FP 10, FN 20, TN 30 find accuracy, precision, recall and F1. | 0.70; 0.80; 0.667; 0.727
+b Bayes | Explain the naive Bayes classifier and why Laplace smoothing is used. | independence assumption; product of likelihoods; zero counts
+b Regression | Derive the gradient descent update for linear regression. | squared error; partial derivative; learning rate; effect of a rate that is too large
+b Bias and variance | Explain the bias-variance trade-off with a sketch. | simple and complex models; total error; cross-validation
+b k-NN | How does k-nearest neighbours work, and how do $k$ and scaling affect it? | distance; vote; small $k$ is noisy; features on one scale
+c* Support vector machines | (a) Derive the hard-margin problem. (b) Explain slack variables and the kernel trick. (c) Compare SVM with logistic regression. | minimise $\frac12\|w\|^2$; penalty $C$; similarity in a larger space; margin and probability
+c* Clustering | (a) Explain k-means and run it on 2, 4, 10, 12, 3, 20, 30, 11, 25 with two clusters starting at 3 and 4. (b) How is $k$ chosen? (c) Compare it with hierarchical clustering and DBSCAN. | assign and update; final centres 7 and 25; elbow and silhouette; shape and noise
+c Ensembles and features | (a) Explain bagging and random forests. (b) Explain boosting with AdaBoost. (c) Describe principal component analysis step by step. | bootstrap and voting; weights on hard cases; covariance, eigenvectors, variance kept
+
+## deep-learning | Deep learning
+> deep learning; neural networks and deep learning; neural network and deep learning; machine learning and deep learning
+a* Activation | Why is ReLU preferred to sigmoid in deep hidden layers? | Its gradient does not shrink for positive inputs and it is cheap to compute.
+a Convolution | What is the output width for input 32, filter 5, padding 0, stride 1? | 28
+a* Training | What does dropout do? | It switches off random units during training to reduce overfitting.
+a Sequences | Which gates has an LSTM cell? | Forget, input and output gates.
+a Generative models | Name the two networks of a GAN. | Generator and discriminator.
+b* Backpropagation | Explain backpropagation for a network with one hidden layer. | forward pass; chain rule; weight update
+b Gradients | Explain vanishing and exploding gradients and three remedies. | product of small or large terms; ReLU, good starting weights, residual links, clipping
+b* CNN | Find the number of parameters in a convolution layer with 16 filters of 3×3 on a 3-channel image. | $(3\cdot3\cdot3+1)\cdot16=448$; shared weights
+b Optimisers | Compare SGD, momentum, RMSProp and Adam. | noise; velocity; scaled steps; both ideas together
+c* CNN | (a) Draw the parts of a convolutional network. (b) Explain convolution, pooling and stride with numbers. (c) What do residual connections add? | local features; output size $\lfloor(n+2p-f)/s\rfloor+1$; identity path helps gradients
+c* Sequence models | (a) Explain a recurrent network and training through time. (b) Describe the LSTM equations. (c) How does attention in a transformer remove the need for recurrence? | unrolling; gates keep the cell state; query, key and value; parallel training
+c Unsupervised deep learning | (a) Explain autoencoders and one use. (b) Describe how a GAN is trained and mode collapse. (c) Compare GAN and variational autoencoder. | bottleneck; two-player game; sharp pictures or smooth latent space
+
+## neural-networks | Neural networks
+> neural network; neural networks and deep learning; neural network and deep learning; neural network and fuzzy logic control
+a* Perceptron | Why can a single perceptron not learn XOR? | Its classes are not linearly separable.
+a Learning | State Hebb's rule. | A weight grows when both of its units are active together: $\Delta w=\eta xy$.
+a* Hopfield | What does a Hopfield network do with a noisy pattern? | It settles to the nearest stored pattern.
+a Models | Name the basic unit of the McCulloch-Pitts model. | A neuron with a threshold.
+b* Perceptron | Train a perceptron for the AND function and show the final weights. | weighted sum and threshold; update rule; for example $w=(1,1)$ with threshold 1.5
+b Architectures | Compare feed-forward, recurrent and radial basis function networks. | flow of signals; memory; local units
+b Self-organising map | Explain Kohonen's self-organising map. | competition; neighbourhood; map keeps the order of the data
+c* Multi-layer networks | (a) Derive the backpropagation rule. (b) Solve XOR with one hidden layer. (c) Discuss learning rate, momentum and stopping. | error derivative layer by layer; two hidden lines; local minima
+c Associative memory | (a) Explain auto- and hetero-associative memory. (b) Store two patterns in a Hopfield network and recall one. (c) State its capacity. | outer-product weights with zero diagonal; energy never rises; about $0.14n$ patterns
+
+## soft-computing | Soft computing
+> soft computing; soft computing techniques; soft computing and image processing; neural network and fuzzy logic control
+a* Fuzzy sets | How does a fuzzy set differ from a crisp set? | Membership is any degree from 0 to 1 instead of only 0 or 1.
+a Fuzzy operations | If $\mu_A(x)=0.6$ and $\mu_B(x)=0.3$, what is the membership in $A\cup B$ by the max rule? | 0.6
+a* Genetic algorithms | What does the fitness function do? | It measures how good a solution is.
+a Defuzzification | Name the most common defuzzification method. | Centroid (centre of gravity).
+a Hybrid systems | What does ANFIS combine? | Neural networks and fuzzy inference.
+b* Fuzzy relations | Find the max-min composition of $R=\begin{pmatrix}0.7&0.5\\0.8&0.4\end{pmatrix}$ and $S=\begin{pmatrix}0.9&0.6\\0.1&0.7\end{pmatrix}$. | rows with columns; $\begin{pmatrix}0.7&0.6\\0.8&0.6\end{pmatrix}$
+b Soft computing | Compare hard and soft computing. | exact and tolerant; examples; parts of soft computing
+b* Genetic algorithms | Explain selection, crossover and mutation with 8-bit strings. | roulette wheel; one-point crossover; bit flip; purpose of each
+b Neural networks | Compare supervised, unsupervised and reinforcement learning. | teacher, structure, reward; one use of each
+c* Fuzzy control | (a) Describe the parts of a fuzzy controller. (b) Design rules for a washing machine or room cooler. (c) Compare Mamdani and Sugeno inference. | fuzzifier, rules, inference, defuzzifier; membership graphs; fuzzy output or formula
+c* Genetic algorithms | (a) Draw the flowchart of a genetic algorithm. (b) Do one generation for maximising $x^2$, $0\le x\le31$, with four strings. (c) Discuss convergence and elitism. | coding with 5 bits; fitness share; new average; keep the best
+c Swarm methods | (a) Explain particle swarm optimization with its equations. (b) Explain ant colony optimization for the travelling salesman problem. (c) Compare both with genetic algorithms. | personal and global best; pheromone and visibility; parameters
+
+## data-mining | Data mining and warehousing
+> data mining; data warehousing and data mining; data mining and analytics; knowledge discovery
+a* Association rules | What is the confidence of the rule $A\Rightarrow B$? | support$(A\cup B)$ ÷ support$(A)$, where the numerator counts baskets with both.
+a Warehousing | Which schema has one fact table joined directly to dimension tables? | Star schema.
+a* Apriori | State the Apriori property. | Every subset of a frequent itemset is also frequent.
+a OLAP | Which OLAP operation goes from months to days? | Drill-down.
+a Preprocessing | Scale 40 to the range 0 to 1 when the minimum is 20 and the maximum is 100. | 0.25
+b* Apriori | Find the frequent itemsets with minimum support 2 in {A,C,D}, {B,C,E}, {A,B,C,E}, {B,E}. | A, B, C, E; AC, BC, BE, CE; BCE
+b Preprocessing | Explain cleaning, integration, reduction and transformation of data. | missing and noisy values; conflicts; fewer rows or columns; scaling
+b* Warehousing | Compare OLTP and OLAP systems. | daily work and analysis; data size, users, queries, design
+b Clustering | Explain DBSCAN with core, border and noise points. | radius and minimum points; any shape; choice of parameters
+c* Association rules | (a) Explain the Apriori algorithm with an example. (b) Describe the FP-growth method. (c) What do support, confidence and lift tell, and why can high confidence mislead? | candidate generation; tree without candidates; lift near 1 means independence
+c Warehousing | (a) Draw the architecture of a data warehouse. (b) Compare star, snowflake and galaxy schemas. (c) Explain slice, dice, roll-up and pivot on a sales cube. | sources, ETL, storage, front end; normalised dimensions; small table for each
+c Classification | (a) Explain decision tree induction with the Gini index. (b) Describe Bayesian classification. (c) How do you compare two classifiers fairly? | $1-\sum p_i^2$; pruning; cross-validation, same folds
+
+## big-data | Big data analytics
+> big data; big data analysis; big data analytics; big data technology
+a* Basics | Name the first three V's of big data. | Volume, velocity and variety.
+a HDFS | What is the default block size in Hadoop 2 and later? | 128 MB
+a* HDFS | How many copies of a block does HDFS keep by default? | 3
+a MapReduce | What happens between the map and reduce steps? | Shuffle and sort.
+a NoSQL | Name the four kinds of NoSQL database. | Key-value, document, column-family and graph.
+b* MapReduce | Write the map and reduce functions for counting words and trace them on two short lines. | emit (word, 1); group by key; sum; combiner
+b HDFS | Explain reading and writing a file in HDFS. | name node gives places; client talks to data nodes; pipeline of copies
+b* Spark | Why is Spark often faster than Hadoop MapReduce? | data in memory; lazy plan as a DAG; fewer disk writes; suits repeated work
+b NoSQL | Compare a relational database and a document database. | fixed and flexible schema; joins; scaling; transactions
+c* Hadoop | (a) Draw the Hadoop architecture with HDFS and YARN. (b) How are failures of a data node and the name node handled? (c) Describe Hive, Pig, HBase and Sqoop in one line each. | heartbeats and new copies; standby name node; query, script, store, transfer
+c Streams | (a) What is a data stream? (b) Explain a Bloom filter and find what kind of error it makes. (c) Describe sliding-window counting or the Flajolet-Martin method. | one pass, little memory; false positives only; approximate answers
+c Uses | (a) Design a big data system for a bank or a city's traffic. (b) Which tools suit each stage? (c) Discuss privacy and quality of data. | collect, store, process, show; batch and stream; consent, bias
+
+## data-science | Data science
+> data science; introduction to data science; data sciences; data analytics; data preparation and analysis; data analysis and modeling technique
+a* Process | Name the steps of a data science project. | Question, collection, cleaning, exploration, modelling, evaluation, use.
+a Data types | Is a pin code nominal or numerical data? | Nominal: the digits are only labels.
+a* Statistics | Which measure of centre is least affected by outliers: mean or median? | Median.
+a Plots | Which plot shows the quartiles and outliers of a variable? | Box plot.
+a Validation | Why is a test set kept apart? | To judge the model on data it has never seen.
+b* Cleaning | Describe four ways to treat missing values and when each is safe. | drop, mean or median, model-based, flag; reason why values are missing
+b Exploration | What is exploratory data analysis? List the first six checks you make on a new table. | size, types, missing, spread, relations, odd values
+b* Outliers | For 2, 4, 5, 6, 7, 8, 30 find outliers with the interquartile range rule. | quartiles 4 and 8; range 4; limits $-2$ and 14; 30 is an outlier
+b Correlation | Explain why correlation does not prove cause, with an example. | common cause; chance; experiment or controls
+c* Modelling | (a) Explain linear and logistic regression. (b) How are they evaluated? (c) Describe k-fold cross-validation. | line and S-curve; $R^2$, RMSE, ROC; average over folds
+c Case study | (a) Plan a study that predicts which students need help in a course. (b) List the data and features. (c) Discuss fairness and privacy. | clear target; attendance, marks; consent, wrong alarms, human check
+c Features | (a) Explain feature selection and feature extraction. (b) Show one-hot encoding and scaling with small tables. (c) What is data leakage? | filter, wrapper, embedded; PCA; information from the future or the test set
+
+## business-analytics | Business analytics
+> business analytics; cognitive science and analytics
+a* Types | Name the three main types of analytics. | Descriptive, predictive and prescriptive.
+a Measures | What is a KPI? | A key performance indicator: a number that shows progress towards a goal.
+a Customers | What does customer churn rate measure? | The share of customers who leave in a period.
+b* Types | Explain descriptive, diagnostic, predictive and prescriptive analytics for one shop. | what happened, why, what next, what to do
+b Forecasting | Forecast the next value of 20, 22, 25, 27 with a 3-period moving average and with exponential smoothing ($\alpha=0.5$, first forecast 20). | average 24.67; smoothing gives 20, 21, 23, then 25
+b Decisions | Explain a decision tree with expected value using a small example. | choices and chances; pay-offs; roll back
+c* Dashboards | (a) Design a sales dashboard for a manager. (b) Which charts suit which question? (c) What makes a dashboard misleading? | few measures; trend, comparison, share; cut axes, clutter
+c Optimisation and tests | (a) Explain an A/B test from question to decision. (b) Formulate a product-mix problem as a linear programme. (c) Discuss limits of analytics. | random groups, sample size, significance; objective and constraints; data quality, ethics
+
+## time-series | Time series analysis
+> time series analysis and forecasting
+a* Components | Name the four components of a time series. | Trend, seasonal, cyclic and irregular.
+a Stationarity | What is a stationary series? | One whose mean, variance and autocorrelation do not change with time.
+a* ARIMA | What does the "d" in ARIMA(p,d,q) stand for? | The number of times the series is differenced.
+b* Smoothing | Explain simple, double and triple exponential smoothing. | level; trend; season; choice of constants
+b Stationarity | How can you test and obtain stationarity? | plot, ADF test; differencing; logarithm
+b Accuracy | Define MAE, RMSE and MAPE and find them for actual 100, 110, 120 and forecast 98, 113, 118. | MAE 2.33; RMSE 2.38; MAPE about 2.1 %
+c* ARIMA models | (a) Explain AR, MA and ARMA models. (b) How do ACF and PACF help to choose the order? (c) List the Box-Jenkins steps. | dependence on past values or errors; cut-off patterns; identify, estimate, check, forecast
+c Decomposition | (a) Compare additive and multiplicative models. (b) Find seasonal indices from quarterly data. (c) Explain how a model is validated on time-ordered data. | constant or growing swings; ratio to moving average; no random shuffling
+
+## data-visualization | Data visualisation
+> data visualization
+a* Charts | Which chart suits the relation between two numerical variables? | Scatter plot.
+a Perception | Which is judged more accurately: length or area? | Length.
+a* Honesty | Why should a bar chart start at zero? | Bar length shows the value, so a cut axis exaggerates differences.
+b* Choice | Match charts to purposes: comparison, trend, share, distribution, relation. | bar, line, stacked bar, histogram or box, scatter
+b Colour | Explain sequential, diverging and categorical colour scales and colour blindness. | order, middle value, groups; add labels or shapes
+b Marks | Explain marks and channels with examples. | points, lines, areas; position, size, colour
+c* Design | (a) State the principles of good graphics. (b) Improve a cluttered pie chart. (c) Explain interaction: filter, zoom, details on demand. | data first; sorted bars and labels; overview first
+c Special data | (a) How are hierarchies, networks and maps shown? (b) Describe treemap, node-link diagram and choropleth. (c) What can mislead in each? | nested areas; crossing lines; large regions look important
+
+## data-science-ethics | Data science ethics
+> data science ethics
+a* Consent | What is informed consent? | Agreement given after clearly learning what will be collected and why.
+a Privacy | What is anonymisation? | Removing details so that people cannot be identified.
+a Bias | Give one source of bias in a data set. | For example, some groups are missing or under-represented.
+b* Fairness | Explain two ways to measure the fairness of a classifier. | equal selection rates; equal error rates; they can conflict
+b Privacy | Why can removing names be too little? Explain k-anonymity. | linking with other data; groups of at least $k$; limits
+b Transparency | What should a model card or data sheet contain? | purpose, data, results by group, limits
+c* Case study | (a) Discuss bias in hiring or loan software. (b) How would you find and reduce it? (c) Who should be answerable? | past data; audit by group; human review, appeal
+c Law and practice | (a) Explain the main ideas of data protection law. (b) Apply them to a college app. (c) Discuss research with public social media posts. | purpose, consent, minimum data, security, rights; notice; expectations of people
+
+## natural-language-processing | Natural language processing
+> natural language processing; speech and natural language processing; advanced social text and media analytics
+a* Preprocessing | What is lemmatisation? | Changing a word to its dictionary form.
+a Models | What does a bigram model use to predict a word? | The one word before it.
+a* Tagging | What does a part-of-speech tagger do? | It marks each word as noun, verb and so on.
+a Weighting | What does a high TF-IDF value mean? | The word is frequent in this document but rare in others.
+b* Language models | Explain n-gram models, maximum likelihood estimates and smoothing. | counts; chain rule; unseen words; add-one, back-off
+b Ambiguity | Explain lexical, syntactic and semantic ambiguity with examples. | bank; "I saw the man with the telescope"; meaning in context
+b* Word vectors | How does word2vec learn word meaning? | context words; skip-gram and CBOW; similar vectors
+b Edit distance | Find the edit distance between "sitting" and "kitten". | table; 3 operations
+c* Tagging and parsing | (a) Explain a hidden Markov model tagger. (b) Trace the Viterbi algorithm on a short sentence. (c) Describe CYK or dependency parsing. | transition and emission; best path; table of spans or head words
+c* Applications | (a) Describe a machine translation system for Bengali and English. (b) Explain attention and transformers. (c) How is translation quality measured? | parallel text; weights on source words; BLEU and human checks
+c Sentiment | (a) Design a sentiment classifier. (b) Discuss negation, sarcasm and mixed languages. (c) Explain named entity recognition. | features or fine-tuned model; hard cases; BIO tags
+
+## speech-processing | Speech and audio processing
+> speech and natural language processing; speech and audio processing
+a* Production | What makes voiced sounds? | Vibration of the vocal cords.
+a Sampling | What is the least sampling rate for speech limited to 4 kHz? | 8 kHz
+a* Features | What does MFCC stand for? | Mel-frequency cepstral coefficients.
+b* Features | Explain the steps for finding MFCCs. | frames, window, FFT, mel filters, logarithm, DCT
+b Prediction | Explain linear predictive coding. | sample from past samples; all-pole model of the vocal tract; low bit rate
+b Short-time analysis | What do short-time energy and zero-crossing rate show? | voiced or unvoiced; end points of speech
+c* Recognition | (a) Draw the blocks of a speech recogniser. (b) Explain the acoustic and language models. (c) Compare HMM-based and neural systems. | features, decoder; word error rate; end-to-end training
+c Coding and synthesis | (a) Compare waveform coders and vocoders. (b) Describe text-to-speech conversion. (c) Explain noise reduction by spectral subtraction. | quality and bit rate; text analysis, prosody, waveform; estimate of the noise spectrum
+
+## computer-vision | Computer vision
+> computer vision
+a* Camera | What does the pinhole camera model describe? | How a 3-D point is projected to a 2-D image point.
+a Edges | Name the steps of the Canny edge detector. | Smoothing, gradient, thinning, double threshold with edge tracking.
+a* Features | Why are SIFT features useful? | They match across changes of scale and rotation.
+b* Stereo | Derive the depth formula for two parallel cameras. | similar triangles; $Z=\dfrac{fB}{d}$; error grows with distance
+b Hough transform | Explain how the Hough transform finds lines. | $\rho=x\cos\theta+y\sin\theta$; votes; peaks
+b Optical flow | State the brightness constancy equation and the aperture problem. | $I_xu+I_yv+I_t=0$; one equation, two unknowns; extra assumption
+c* Object detection | (a) Compare classification, detection and segmentation. (b) Explain a two-stage and a one-stage detector. (c) Define IoU and mean average precision. | boxes and masks; region proposals or grid; overlap ratio
+c Geometry | (a) Explain intrinsic and extrinsic camera parameters. (b) Describe calibration with a chessboard. (c) What is epipolar geometry? | focal length, centre, rotation, translation; many views; search along a line
+
+## pattern-recognition | Pattern recognition
+> pattern recognition
+a* Bayes | What does the Bayes classifier minimise? | The probability of error (or the expected loss).
+a Estimation | What does maximum likelihood estimation choose? | The parameters that make the observed data most probable.
+a* Reduction | How do PCA and LDA differ? | PCA ignores class labels; LDA uses them to separate classes.
+b* Bayes | Two classes have equal priors and normal densities with means 0 and 4 and equal variance. Find the decision boundary. | equal posteriors; $x=2$; shift when priors differ
+b Non-parametric methods | Explain Parzen windows and the k-nearest neighbour rule. | fixed volume or fixed count; window width; error at most twice the Bayes error in the limit
+b Clustering | Compare k-means and Gaussian mixture models. | hard and soft assignment; EM steps
+c* Discriminants | (a) Derive discriminant functions for normal densities. (b) When is the boundary linear and when quadratic? (c) Explain Fisher's linear discriminant. | logarithm of density; equal covariance; ratio of between and within scatter
+c Hidden Markov models | (a) Define an HMM. (b) State its three basic problems. (c) Explain the forward and Viterbi algorithms. | states and outputs; evaluation, decoding, learning; sums and best path
+
+## image-processing | Digital image processing
+> image processing; digital image processing; digital image and video processing; soft computing and image processing; medical image processing
+a* Basics | How many bits does a 512×512 image with 256 grey levels need? | $512\times512\times8=2{,}097{,}152$ bits
+a Filters | Which filter removes salt-and-pepper noise best: mean or median? | Median.
+a* Histogram | What does histogram equalisation improve? | Contrast.
+a Morphology | What is opening? | Erosion followed by dilation.
+a Colour | Which colour model separates colour from brightness: RGB or HSI? | HSI
+b* Histogram | Equalise a small image with 8 grey levels whose counts are given in a table of your own. | probabilities; running sum; multiply by 7 and round; new table
+b Spatial filters | Compare smoothing and sharpening filters with masks. | averages; Laplacian; high-boost
+b* Edges | Compare Roberts, Prewitt, Sobel and Laplacian operators. | first and second derivative; masks; noise
+b Neighbours | Define 4-, 8- and m-adjacency and three distance measures. | sets of neighbours; Euclidean, city-block, chessboard
+c* Frequency domain | (a) State the 2-D DFT and its main properties. (b) Compare ideal, Butterworth and Gaussian low-pass filters. (c) Explain homomorphic filtering. | separability, shift; ringing; light and reflectance separated by a logarithm
+c* Compression | (a) Explain coding, spatial and visual redundancy. (b) Describe JPEG step by step. (c) Compare lossless and lossy methods. | blocks, DCT, quantisation, zigzag, entropy code; ratio and quality
+c Segmentation | (a) Explain Otsu's threshold. (b) Compare region growing and split-and-merge. (c) Describe watershed segmentation or active contours. | largest variance between classes; seeds; over-segmentation
+
+## computer-graphics | Computer graphics
+> computer graphics; computer graphics and animation
+a* Lines | Why is Bresenham's line method faster than DDA? | It uses only integer addition.
+a Transformations | Why are homogeneous coordinates used? | They let translation be written as a matrix product too.
+a* Clipping | How many bits has a Cohen-Sutherland region code? | 4
+a Curves | How many control points has a cubic Bézier curve? | 4
+a Shading | Which shading interpolates normals: Gouraud or Phong? | Phong.
+b* Lines | Find the points of the line from (2,3) to (8,6) with Bresenham's algorithm. | $\Delta x=6$, $\Delta y=3$, first $p=0$; (2,3), (3,4), (4,4), (5,5), (6,5), (7,6), (8,6)
+b* Transformations | Find the matrix for rotating by 90° about the point (2,1). | move to the origin, rotate, move back; $(x,y)\to(3-y,\ x-1)$
+b Clipping | Clip a line against a window with the Cohen-Sutherland method. | region codes; accept or reject; find the intersection
+b Filling | Compare boundary fill, flood fill and scan-line fill. | seeds; colours; edge table
+c* Curves | (a) Derive the cubic Bézier curve and list its properties. (b) Compare it with B-splines. (c) Find the point at $t=0.5$ for (0,0), (1,2), (3,2), (4,0). | Bernstein polynomials; local control; $(2,\ 1.5)$
+c Three dimensions | (a) Compare parallel and perspective projection. (b) Explain the z-buffer and painter's algorithms. (c) Describe the Phong lighting model. | vanishing points; depth per pixel; ambient, diffuse, specular
+c Animation | (a) Explain key frames and in-betweens. (b) Describe morphing. (c) State four principles of animation. | interpolation; matching points; squash, anticipation, timing, follow-through
+
+## social-network-analysis | Social network analysis
+> social network analysis; social computing; advanced social text and media analytics
+a* Centrality | What does betweenness centrality count? | How many shortest paths pass through a node.
+a Structure | What is a bridge in a network? | An edge whose removal separates the network.
+a* Small world | What does "six degrees of separation" say? | Most people are linked by short chains of acquaintances.
+b* Centrality | Compare degree, closeness, betweenness and eigenvector centrality. | links, distance, control, important neighbours
+b Clustering | Define the clustering coefficient and find it for a node with 4 neighbours that have 3 links among them. | $3/6=0.5$; tight groups
+b Ranking | Explain PageRank with a 3-page example. | random surfer; damping 0.85; repeated update
+c* Communities | (a) What is a community? (b) Explain the Girvan-Newman method. (c) Define modularity. | dense inside; remove edges with highest betweenness; links compared with chance
+c Spread | (a) Describe the independent cascade and linear threshold models. (b) How are influential users found? (c) Discuss fake news and privacy. | probability or threshold; greedy choice; checks and consent
+
+## bioinformatics | Bioinformatics
+> bioinformatics; bio informatics; bioinformatics and expert system
+a* Databases | Name two databases of nucleotide sequences. | GenBank and ENA (also DDBJ).
+a Alignment | Which method gives the best global alignment? | Needleman-Wunsch.
+a* Tools | What does BLAST do? | It searches a database for sequences similar to a query.
+a Biology | Which base does RNA have in place of thymine? | Uracil.
+b* Alignment | Compare global and local alignment. | whole length or best part; Needleman-Wunsch and Smith-Waterman; negative scores set to zero
+b Scoring | Explain PAM and BLOSUM matrices and gap penalties. | accepted changes; blocks; opening and extension
+b BLAST | What does the E-value of a BLAST hit mean? | hits expected by chance; smaller is better; depends on database size
+c* Alignment | (a) Align `GATTACA` and `GCATGCU` with match +1, mismatch $-1$, gap $-1$. (b) Trace back one best alignment. (c) Give the cost of the method. | dynamic programming table; best score 0; $O(mn)$
+c Trees and structure | (a) Explain UPGMA and neighbour joining. (b) Describe levels of protein structure. (c) How is protein structure predicted? | equal rates or not; primary to quaternary; homology, threading, learning-based methods
+
+## robotics | Robotics
+> robotics; robotics and embedded systems; mechatronics and robotics; robotics and automation; medical robotics and automation; robotics and robot application; robotic digital control system; automation in manufacturing
+a* Basics | What are the degrees of freedom needed to place an object anywhere in space with any orientation? | Six.
+a Joints | Name the two basic joints of an industrial robot. | Revolute and prismatic.
+a* Kinematics | What does forward kinematics find? | The position and orientation of the end effector from the joint values.
+a Sensors | Which sensor measures joint rotation most often? | An encoder.
+b* Transformations | Write the homogeneous matrix for a rotation of $\theta$ about z followed by a move, and explain its parts. | rotation block, position column, bottom row; order matters
+b* Configurations | Compare Cartesian, cylindrical, spherical, SCARA and articulated robots. | joints, workspace, use
+b Grippers | Describe mechanical, vacuum and magnetic grippers. | grip force; surface and material; safety
+b Sensors | Explain proximity, force and vision sensors in robots. | principle; place of use; one example
+c* Kinematics | (a) Explain Denavit-Hartenberg parameters. (b) Derive forward and inverse kinematics of a two-link planar arm. (c) What is a singular position? | four parameters; $x=l_1\cos\theta_1+l_2\cos(\theta_1+\theta_2)$; elbow up and down; determinant of the Jacobian is zero
+c Control and paths | (a) Compare joint-space and Cartesian path planning. (b) Fit a cubic path from rest to rest. (c) Explain PID control of a joint. | smooth joints or straight line; four end conditions; error, its sum and its rate
+c Applications | (a) Discuss robots in welding, assembly and surgery. (b) How is a robot cell made safe? (c) How is the cost justified? | accuracy, repeatability; fences, light curtains, stops; payback time
+
+## multi-agent-systems | Multi-agent systems
+> multi agent intelligent systems; multi agent intelligent system
+a* Agents | Name three properties of an intelligent agent. | Autonomy, reaction to the environment, and pursuit of goals (also social ability).
+a Communication | What is an agent communication language? | A standard form for messages between agents, such as FIPA-ACL.
+a BDI | What does BDI stand for? | Beliefs, desires and intentions.
+b* Architectures | Compare reactive, deliberative and hybrid agents. | rules; plans; layers
+b Cooperation | Explain the contract net protocol. | announce, bid, award, report
+b Voting | Why can group decisions be hard? Give the Condorcet example. | preferences form a cycle; method changes the winner
+c* Coordination | (a) Explain cooperation, competition and negotiation. (b) Find the Nash equilibrium of a small game. (c) Describe an auction for sharing tasks. | shared or own goals; best replies; bids and prices
+c Applications | (a) Design a multi-agent system for traffic lights or a warehouse. (b) List its agents and messages. (c) How would you test it? | roles; protocol; simulation, failure of one agent
+
+## cognitive-science | Cognitive science
+> cognitive science and analytics
+a* Basics | What does cognitive science study? | How minds and machines perceive, think, learn and remember.
+a Memory | About how many items can short-term memory hold, in Miller's well-known estimate? | Seven, plus or minus two.
+a Attention | What is selective attention? | Focusing on one input while ignoring others.
+b* Memory | Compare sensory, short-term and long-term memory. | time, size, loss; rehearsal
+b Models | Compare symbolic and connectionist models of the mind. | rules and symbols; networks; strengths
+b Decisions | Explain two mental shortcuts and the errors they cause. | availability; anchoring; example
+c* Cognitive computing | (a) What is a cognitive system? (b) Describe its design for medical advice. (c) Discuss trust and limits. | learns, reasons, talks; evidence and confidence; human decision
+c Learning | (a) Explain perception, learning and problem solving. (b) How do they guide the design of a learning app? (c) How would you measure success? | attention, feedback, spacing; small steps; tests over time
+
+## computational-statistics | Computational statistics
+> computational statistics; statistics for data science; statistics and foundations of data science
+a* Simulation | What does the Monte Carlo method use to estimate a quantity? | Random samples.
+a Resampling | What is a bootstrap sample? | A sample of the same size drawn from the data with replacement.
+a Multivariate | What does the covariance matrix hold on its diagonal? | The variances of the variables.
+b* Monte Carlo | Explain how to estimate $\pi$ with random points and how the error falls with $n$. | quarter circle; ratio times 4; error like $1/\sqrt n$
+b Random numbers | Generate exponential random numbers by the inverse transform method. | $x=-\ln(1-u)/\lambda$; proof with the distribution function
+b Bootstrap | Use the bootstrap to find a confidence interval for a median. | resample; compute; take percentiles
+c* Principal components | (a) Derive the first principal component. (b) How many components are kept? (c) Compare with factor analysis. | largest eigenvalue of the covariance matrix; share of variance; model with common factors
+c Markov chain Monte Carlo | (a) Explain a Markov chain and its steady state. (b) Describe the Metropolis-Hastings algorithm. (c) What is Gibbs sampling? | transition matrix; accept with a ratio; one variable at a time

@@ -1,0 +1,283 @@
+# Manufacturing, industrial and automobile engineering.
+
+## manufacturing-processes | Manufacturing processes
+> manufacturing processes
+a* Casting | What is a riser for? | It feeds liquid metal to the casting as it shrinks.
+a Forming | Above which temperature is hot working done? | The recrystallisation temperature.
+a* Welding | Which gas is mostly used in TIG welding? | Argon
+a Casting | Why is draft given to a pattern? | So that it can be taken out of the mould without damage.
+a Forming | Which process makes long parts of constant section by pushing metal through a die? | Extrusion.
+b* Casting | Use Chvorinov's rule for a 10 cm cube with a constant of 2 min/cm². | $V/A=1.67$ cm; 5.6 minutes; riser must freeze later
+b* Rolling | Find the greatest draft for $\mu=0.1$ and roll radius 300 mm. | $\mu^2R=3$ mm; how to increase it
+b Welding | Find the heat input for 25 V, 200 A, 5 mm/s and 80 % efficiency. | $\eta VI/v=800$ J/mm; effect on the heat-affected zone
+b Defects | List casting defects with causes and cures. | blow hole, shrinkage, cold shut, misrun, hot tear
+b Powder | Explain the steps of powder metallurgy. | powder, mix, press, sinter; porous bearings
+c* Casting | (a) Explain sand moulding with a sketch. (b) Design a gating system. (c) Compare sand, die, investment and centrifugal casting. | cope, drag, core; sprue, runner, gate; finish, cost, size
+c* Welding | (a) Compare arc, gas, resistance and friction welding. (b) Draw arc characteristics. (c) Discuss welding defects and residual stress. | heat source; voltage and current; cracks, porosity, preheat
+c Forming | (a) Compare hot and cold working. (b) Explain forging and extrusion with defects. (c) Describe sheet metal work: blanking, bending, deep drawing. | grain, finish, force; laps, piping; clearance, spring-back, blank holder
+
+## manufacturing-technology | Machining and manufacturing technology
+> manufacturing technology; manufacturing processes
+a* Cutting | Find the cutting speed for a 50 mm bar at 400 rpm. | $\pi DN/1000=62.8$ m/min
+a Tools | What does Taylor's tool life equation link? | Cutting speed and tool life: $VT^n=C$.
+a* Fixtures | How many points locate a block in the 3-2-1 rule? | Six
+a Chips | Which chip forms in machining cast iron? | Discontinuous chip.
+b* Cutting | Find the shear angle for a chip ratio of 0.4 and rake angle 10°. | $\tan\phi=\dfrac{r\cos\alpha}{1-r\sin\alpha}$; 22.9°
+b* Tool life | The cutting speed is doubled and $n=0.25$. Find the change in tool life. | one sixteenth; economy of cutting
+b Machines | Compare lathe, milling, shaping and drilling machines. | motion of tool and work; surfaces made
+b Grinding | Explain the marking on a grinding wheel. | grit, size, grade, structure, bond
+c* Metal cutting | (a) Draw Merchant's force circle and derive the relations. (b) Explain tool wear. (c) Discuss cutting fluids and tool materials. | shear and friction force; flank and crater; heat, hardness
+c Machines | (a) Explain capstan and turret lathes. (b) Describe gear cutting methods. (c) Compare jigs and fixtures with sketches. | tool heads; forming, hobbing, shaping; guide or hold
+
+## advanced-manufacturing | Advanced manufacturing
+> advanced manufacturing technology; automation in manufacturing; cad cam and modern manufacturing methods
+a* EDM | Must the work in electric discharge machining conduct electricity? | Yes
+a Ultrasonic | Which materials suit ultrasonic machining? | Hard and brittle materials such as glass and ceramics.
+a Systems | What does FMS stand for? | Flexible manufacturing system.
+b* ECM | Find the metal removed per second from iron (atomic weight 55.85, valency 2) by 1000 A. | Faraday's law; 0.29 g/s
+b Comparison | Compare EDM, ECM, USM and laser machining. | energy; material; finish; heat effect
+b Automation | Compare fixed, programmable and flexible automation. | volume, variety, cost
+c* Non-traditional methods | (a) Explain EDM with a sketch. (b) Discuss its variables and wire EDM. (c) Compare abrasive and water jet machining. | sparks in a fluid; pulse, gap; no heat, any material
+c Systems | (a) Describe the parts of a flexible manufacturing system. (b) Explain group technology. (c) Discuss transfer lines and robots. | machines, handling, control; part families; volume, stoppage
+
+## metrology | Metrology and measurement
+> metrology and instrumentation
+a* Gauges | Which limit does a GO plug gauge check? | The smallest hole size (greatest metal).
+a Sine bar | A 200 mm sine bar is set to 30°. Find the height of the slip gauges. | 100 mm
+a* Surface | What does $R_a$ stand for? | The average roughness of a surface.
+b* Fits | A hole is 50.000 to 50.025 mm and the shaft 49.975 to 49.991 mm. Find the clearances and the type of fit. | least 0.009; most 0.050 mm; clearance fit
+b Principle | State Taylor's principle of gauge design. | GO checks all sizes and form; NOT GO checks one size
+b Comparators | Compare mechanical, optical, pneumatic and electrical comparators. | magnification; contact; speed
+c* Limits and fits | (a) Explain hole-basis and shaft-basis systems. (b) Explain a code such as H7/g6. (c) Design gauges for one part. | why hole basis is common; grade and position; wear allowance
+c Measurement | (a) Measure a screw thread by the two-wire method. (b) Explain gear tooth measurement. (c) Describe coordinate measuring machines and interferometry. | best wire; vernier, base tangent; probe, fringes
+
+## material-handling | Material handling
+> material handling; materials handling
+a* Ideas | What is the unit load principle? | Move many items together as one load.
+a Equipment | Which device moves bulk material without stopping: a crane or a belt conveyor? | A belt conveyor.
+a Systems | What does AGV stand for? | Automated guided vehicle.
+b* Conveyors | Find the capacity of a belt with load area 0.05 m², speed 2 m/s and density 800 kg/m³. | 80 kg/s, or 288 t/h; angle of repose
+b Choice | How do you choose handling equipment? | material, path, distance, rate, cost
+b Cranes | Compare jib, overhead and gantry cranes. | area; load; use
+c* Systems | (a) State ten principles of material handling. (b) Design handling for a cement or food plant. (c) Discuss safety. | gravity, short path, fewer lifts; flow chart; load limits, guards
+c Storage | (a) Explain automated storage and retrieval. (b) Describe pneumatic conveying. (c) Compare bucket elevators and screw conveyors. | racks, computer; light powders; height, distance
+
+## welding-technology | Advanced welding technology
+> advanced welding technology
+a* Friction stir | Does the metal melt in friction stir welding? | No, it is joined in the solid state.
+a Heat | What does HAZ stand for? | Heat-affected zone.
+a Beams | Why is electron beam welding done in vacuum? | Air would scatter the electrons.
+b* Weldability | Find the carbon equivalent of steel with C 0.2 % and Mn 1.2 %. | $C+Mn/6=0.40$; preheat and crack risk
+b Processes | Compare submerged arc, TIG and MIG welding. | flux or gas; electrode; thickness
+b Stress | How do residual stress and distortion arise? | uneven heating; sequence, clamps, heat treatment
+c* Processes | (a) Explain friction stir, laser and electron beam welding. (b) Compare their heat input and depth. (c) Give a use of each. | keyhole; narrow zone; aluminium, thin parts
+c Quality | (a) Describe defects and tests of welds. (b) Explain welding of stainless steel, aluminium and cast iron. (c) Describe robotic welding. | cracks, radiography; carbide, oxide, preheat; sensors, path
+
+## industrial-engineering | Industrial engineering
+> industrial engineering; quantity production methods
+a* Output | What does OEE combine? | Availability, performance and quality.
+a Study | Who developed the study of basic hand motions (therbligs)? | Frank and Lillian Gilbreth
+a Production | What is takt time? | Working time available divided by customer demand.
+b* Output | Find OEE for availability 0.90, performance 0.95 and quality 0.98. | 0.84; six big losses
+b Work | Explain work sampling and find the number of observations for a share of 0.3 with error 0.03 at 95 %. | $n=\dfrac{1.96^2p(1-p)}{e^2}\approx896$
+b Ergonomics | What is ergonomics? Apply it to an assembly bench. | fit work to the person; reach, height, light
+c* Production methods | (a) Compare job, batch and mass production. (b) Explain transfer machines and special tools. (c) Discuss lean production. | cost against volume; fixtures; seven wastes
+c Planning | (a) Explain plant layout with a relationship chart. (b) Describe value engineering. (c) Explain job evaluation and wage plans. | closeness; function ÷ cost; points, incentive
+
+## product-design | Product design and life cycle
+> product design and development; product life cycle management
+a* Needs | What does QFD turn into engineering targets? | The needs of the customer.
+a Method | What is a prototype for? | To test form, function or use before production.
+a Life cycle | What does PLM manage? | All information about a product from idea to disposal.
+b* Choice | Choose among three ideas with a weighted decision matrix. | criteria, weights, scores, total; check of close results
+b Making | Explain design for manufacture and assembly. | fewer parts, easy joints, standard sizes
+b Data | What is product data management? | versions, bill of materials, approval, access
+c* Process | (a) Describe the steps of product development. (b) Apply them to a water bottle or lamp. (c) Discuss cost and time to market. | needs, ideas, design, test, launch; sketches; parallel work
+c Life cycle | (a) Explain life-cycle assessment. (b) Discuss design for repair and recycling. (c) How does PLM software help a team? | aim, list, effects, result; joints, marks; shared, controlled data
+
+## additive-manufacturing | 3D printing and design
+> 3d printing and design
+a* Files | Which file format describes a surface by triangles? | STL
+a Methods | Which method melts and lays a plastic filament? | Fused deposition modelling (FDM).
+a Terms | What is infill? | The inner pattern that partly fills a printed part.
+b* Methods | Compare FDM, SLA and SLS. | material, finish, support, cost
+b Steps | List the steps from model to finished part. | model, STL, slice, print, clean
+b Design | Which design rules reduce support and warping? | 45° rule; round corners; first layer; direction
+c* Design | (a) Design a phone stand or bracket for printing. (b) Choose material, layer height and direction. (c) Estimate its time and cost. | load, layers; PLA or ABS; volume ÷ rate
+c Uses | (a) Compare additive and subtractive methods. (b) Discuss uses in medicine, space and building. (c) Explain metal printing and its faults. | waste, shape freedom; implants; pores, stress
+
+## micro-nano-manufacturing | Micro and nano manufacturing
+> micro and nano manufacturing
+a* Steps | Which process copies a mask pattern into a light-sensitive film? | Photolithography.
+a Tools | What does LIGA make? | Tall, precise micro parts by X-ray lithography, electroplating and moulding.
+a Beams | What does FIB stand for? | Focused ion beam.
+b* Methods | Compare micro-milling, micro-EDM and laser micromachining. | tool size, burr, heat, material
+b Size | Explain size effects in micro cutting. | edge radius and chip; ploughing; higher specific energy
+b Copying | Explain nano-imprint lithography. | stamp, press, cure, release; low cost
+c* Processes | (a) Describe steps for a silicon micro part. (b) Compare wet and dry etching. (c) How are such parts measured? | film, mask, etch; direction; SEM, AFM
+c Finishing | (a) Explain diamond turning. (b) Describe magnetic or abrasive flow finishing. (c) Discuss clean rooms. | nanometre finish; gentle abrasives; particle classes
+
+## process-planning | Process planning and cost estimation
+> process planning and cost estimation
+a* Planning | What is a route sheet? | A list of operations, machines, tools and times for a part.
+a Types | Which CAPP method changes an old plan of a similar part? | The variant method.
+a Cost | What is prime cost? | Direct material + direct labour + direct expenses.
+b* Time | Find the turning time for 100 mm length, feed 0.2 mm and 500 rpm. | $L/fN=1$ minute; approach, passes
+b Types | Compare variant and generative process planning. | group codes; rules, logic
+b Choice | A part costs ₹50 to buy, or ₹30 each plus ₹40,000 to make. From what quantity should it be made? | break-even 2000 pieces
+c* Estimate | (a) Explain elements of cost with a chart. (b) Estimate the cost of a turned or welded part. (c) Compare estimating and costing. | material, labour, overhead, profit; weights, times; before and after
+c Plan | (a) Prepare a process plan for a stepped shaft. (b) Choose machines, tools and speeds. (c) Discuss inspection steps. | order of operations; data tables; where and how to check
+
+## maintenance | Maintenance engineering
+> maintenance engineering; plant maintenance safety and hygiene; technology of apparel machinery and maintenance
+a* Terms | MTBF is 95 hours and MTTR 5 hours. Find the availability. | 95 %
+a Types | What is condition-based maintenance? | Repair decided by the measured state of the machine.
+a* TPM | What does TPM stand for? | Total productive maintenance.
+b* Risk | Find the risk priority number for severity 8, occurrence 5 and detection 4. | 160; order of action; FMEA
+b Types | Compare breakdown, preventive and predictive maintenance. | cost, planning, examples
+b Oiling | Prepare a lubrication schedule for a motor, gearbox or sewing machine. | points, oil, time, person
+c* Plan | (a) Set up a maintenance department. (b) Prepare a yearly plan and spare parts list. (c) Which records and measures are used? | roles; ABC of spares; MTBF, cost
+c Hygiene and monitoring | (a) Explain vibration and oil analysis. (b) Describe cleaning in place in a food plant. (c) Discuss guards and lock-out before repair. | peaks, metal bits; rinse, caustic, rinse, acid; tag, test
+
+## industrial-safety | Industrial safety and health
+> safety and occupational health; safety and occupational health of leather industry; industrial safety and hazard analysis; plant maintenance safety and hygiene
+a* Law | In which year was India's Factories Act passed? | 1948
+a Equipment | What does PPE stand for? | Personal protective equipment.
+a* Fire | Which extinguisher should not be used on a live electrical fire: water or CO₂? | Water
+a Limits | What is a threshold limit value? | The level in air that most workers can meet daily without harm.
+b* Records | Five injuries happen in 5,00,000 working hours. Find the frequency rate per million hours. | 10; severity rate; use
+b Accidents | Explain Heinrich's accident triangle and domino idea. | many near misses; remove one cause
+b* Hazards | Identify hazards in a tannery, foundry or chemical store and suggest controls. | remove, replace, engineer, train, PPE
+b Fire | Explain fire classes and extinguishers. | solids, liquids, gases, metals; right agent
+c* Analysis | (a) Explain HAZOP with guide words. (b) Draw a fault tree and an event tree. (c) Work out the risk of one case. | more, less, no, reverse; gates, branches; chance × effect
+c Case study | (a) Describe the Bhopal accident. (b) Which safety systems failed? (c) What changed in law and practice? | gas leak of 1984; refrigeration, scrubber, flare; Environment Act, emergency plans
+c Health | (a) Discuss occupational diseases. (b) Explain control of dust, noise and heat. (c) Prepare an emergency plan. | lung, skin, hearing; enclosure, extraction; alarm, exits, drill
+
+## automobile-engineering | Automobile engineering
+> automobile engineering
+a* Clutch | What does a clutch do? | It joins and separates the engine and the gearbox.
+a Differential | Why does a car need a differential? | So that the outer wheel can turn faster than the inner one in a bend.
+a* Brakes | What does ABS prevent? | Locking of the wheels during braking.
+a Tyres | What does "R15" mean in 185/65 R15? | Radial tyre for a 15-inch rim.
+b* Steering | Explain Ackermann steering. | one turning centre; $\cot\phi-\cot\theta=c/b$
+b Suspension | Compare rigid axle and independent suspension. | ride, cost, weight; springs, dampers
+b Ignition | Draw a battery ignition system. | coil, breaker or electronic switch, distributor, plug
+c* Power train | (a) Draw the power path of a rear-wheel-drive car. (b) Explain a synchromesh gearbox. (c) Compare manual and automatic transmission. | clutch to wheels; equal speeds; converter, planetary gears
+c Control systems | (a) Explain hydraulic and disc brakes. (b) Describe steering geometry: camber, caster, toe. (c) Explain power steering. | pressure; stability, wear; hydraulic or electric help
+
+## automotive-chassis | Automobile body, chassis and special vehicles
+> automotive body and chassis; automotive component and system design; two and three wheelers; off road vehicles
+a* Frames | What is a monocoque body? | One where the body shell itself carries the loads.
+a Two-wheelers | Which transmission do most scooters use? | A continuously variable (belt) transmission.
+a Off-road | Why do heavy off-road vehicles use tracks? | To spread the weight and get more grip.
+b* Frames | Compare ladder, backbone and monocoque frames. | stiffness, weight, repair, use
+b Safety | Explain crumple zones and side beams. | longer stopping time; strong cabin
+b Two-wheelers | Compare two-stroke and four-stroke engines for two-wheelers. | power, fuel, smoke, cost
+c* Loads | (a) Explain bending, twisting and braking loads on a frame. (b) Find the bending moment of a simple frame. (c) Discuss body materials. | load cases; diagram; steel, aluminium, plastics
+c Vehicles | (a) Describe the layout of a scooter, motorcycle or three-wheeler. (b) Explain its frame and suspension. (c) Describe earth-moving machines. | engine place; fork, swing arm; dozer, loader, dumper
+c Design | (a) Design a leaf spring or front axle. (b) Design a clutch or brake for given data. (c) Which tests follow? | stress, deflection; torque; fatigue, road
+
+## automotive-transmission | Automotive transmission
+> automotive transmission
+a* Ratios | Why does first gear have the largest ratio? | It gives the greatest torque for starting.
+a Converter | Which part of a torque converter raises the torque? | The stator (reactor).
+a Drive | What does a universal joint allow? | Drive between shafts at an angle.
+b* Effort | Engine torque is 100 Nm, first gear 3, final drive 4, efficiency 0.9 and wheel radius 0.3 m. Find the tractive effort. | 1080 Nm; 3600 N
+b Types | Compare automatic, CVT and dual-clutch gearboxes. | parts, comfort, efficiency
+b Gears | Explain a planetary gear set and its ratios. | sun, ring, carrier; hold one, drive one
+c* Gearbox | (a) Choose gear ratios from vehicle data. (b) Draw a five-speed gearbox. (c) Explain hill-climbing ability. | speed in steps; top speed, slope; effort minus resistance
+c Final drive | (a) Compare Hotchkiss and torque tube drives. (b) Explain the differential and its lock. (c) Compare front-, rear- and four-wheel drive. | springs or tube; equal torque; grip, cost
+
+## vehicle-dynamics | Vehicle dynamics
+> vehicle dynamics
+a* Bends | What is understeer? | The front tyres slip more, so the car turns less than intended.
+a Tyres | What is slip angle? | The angle between where a tyre points and where it moves.
+a Ride | About which natural frequency is comfortable for a car body? | 1 to 1.5 Hz
+b* Load transfer | Find the load moved to the front for 1200 kg, 5 m/s² braking, centre height 0.5 m and wheelbase 2.5 m. | $mah/L=1200$ N
+b Bends | Derive the understeer gradient. | bicycle model; critical and characteristic speed
+b Braking | Find the ideal braking force distribution. | dynamic axle loads; which wheels lock first
+c* Ride | (a) Model a quarter car. (b) Explain bounce and pitch. (c) Compare passive, semi-active and active suspension. | two masses; two modes; sensor, control, cost
+c Performance | (a) Derive total resistance to motion. (b) Explain limits of grip and roll-over. (c) Discuss stability control. | rolling, air, slope; $V^2/gR$ against $t/2h$; brake one wheel
+
+## vehicle-electronics | Vehicle electronics and management systems
+> electronic vehicle management system
+a* Sensors | What does a lambda sensor measure? | Oxygen in the exhaust gas.
+a Networks | Which data bus is most common in cars? | CAN
+a Faults | What does OBD stand for? | On-board diagnostics.
+b* Engine | Explain closed-loop control of the air-fuel ratio. | lambda sensor; correction of fuel; catalyst
+b Sensors | List engine sensors and their work. | crank, air mass, temperature, throttle, knock
+b Safety | Explain how an airbag works. | crash sensor; gas; time in milliseconds; belt
+c* Engine control | (a) Draw an engine management system. (b) Explain fuel and spark maps. (c) Discuss cold start and idle control. | inputs, ECU, outputs; speed and load tables; richer mixture
+c Driver help | (a) Explain ABS, traction control and stability control. (b) Describe driver assistance with radar and camera. (c) Discuss failures and cyber safety. | wheel speed; warning, braking; backup, updates
+
+## motor-vehicles-act | Transport management and the Motor Vehicles Act
+> transport management and motor vehicles act
+a* Law | In which year was the present Motor Vehicles Act of India passed? | 1988
+a Licence | What is the least age for a licence to drive a car in India? | 18 years
+a* Insurance | Which insurance is compulsory for every motor vehicle? | Third-party insurance.
+b* Papers | Which papers must a driver carry or show? | licence, registration, insurance, pollution certificate; digital copies
+b Permits | Explain types of transport permits. | goods, contract carriage, stage carriage, national
+b Signs | Compare mandatory, warning and information signs. | shape, colour, examples
+c* Management | (a) Describe the organisation of a transport company. (b) Explain routing and scheduling of buses. (c) How is fleet cost worked out? | roles; load factor; fixed and running cost per km
+c Safety | (a) Discuss causes of road accidents. (b) Explain duties of a driver after an accident. (c) Which measures would reduce deaths? | speed, alcohol, roads; help, inform; helmets, design, enforcement
+
+## ic-engines | Internal combustion engines
+> internal combustion engines and gas turbines; automotive engines; tractor and automotive engines
+a* Fuel | What does an octane number describe? | A petrol's resistance to knocking.
+a Cycles | How many turns of the crank make one four-stroke cycle? | Two
+a* Mixture | What is the chemically correct air-fuel ratio of petrol by mass? | About 14.7 to 1
+a Power | How is mechanical efficiency defined? | Brake power divided by indicated power.
+b* Power | A 4-cylinder, four-stroke engine has bore 100 mm, stroke 100 mm, mean effective pressure 7 bar and speed 1500 rpm. Find the indicated power. | $p\,LAN/120$ for each cylinder; 27.5 kW
+b* Knock | Compare knocking in petrol and diesel engines. | end or start of burning; opposite remedies
+b Fuel systems | Compare carburettor, port injection and common-rail injection. | control, pressure, emission
+b Timing | Draw the valve timing diagram of a four-stroke engine. | early opening, late closing, overlap
+c* Combustion | (a) Explain stages of combustion in petrol and diesel engines. (b) Discuss ignition delay. (c) Compare combustion chambers. | lag, flame; delay and pressure rise; swirl, squish
+c Testing | (a) Explain the Morse test and Willans line. (b) Draw up a heat balance. (c) Discuss supercharging and turbocharging. | cut one cylinder; coolant, exhaust; more air, lag
+c Emissions and systems | (a) Explain formation of CO, HC, NOx and soot. (b) Describe catalysts, EGR and particle filters. (c) Explain cooling and lubrication. | mixture, temperature; reactions; circuits
+
+## alternate-fuels | Alternative fuels and energy systems
+> alternate fuels and energy systems
+a* Ethanol | What does E20 mean? | Petrol with 20 % ethanol by volume.
+a Biodiesel | Which reaction makes biodiesel from vegetable oil? | Transesterification.
+a Hydrogen | What is the lower heating value of hydrogen? | About 120 MJ/kg
+b* Gas | Compare CNG and LPG as engine fuels. | storage, octane, power, emission
+b Biodiesel | Discuss properties of biodiesel and changes needed in the engine. | viscosity, cold flow, cetane; seals, blends
+b Alcohol | What problems come with alcohol fuels? | water, corrosion, cold start; lower heating value
+c* Hydrogen | (a) Compare hydrogen engines and fuel cells. (b) Discuss making and storing hydrogen. (c) What are the safety needs? | efficiency; electrolysis, pressure tanks; leaks, sensors
+c Choice | (a) Compare electric, hybrid and biofuel vehicles for India. (b) Explain dual-fuel engines. (c) Discuss well-to-wheel emissions. | supply, cost; pilot spray; whole chain
+
+## refrigeration | Refrigeration and air conditioning
+> refrigeration and air conditioning; automotive air conditioning
+a* Units | How many kilowatts is one ton of refrigeration? | About 3.5 kW
+a Refrigerants | What is the ozone depletion potential of R-134a? | Zero
+a* Air | What is dew point temperature? | The temperature at which moisture in air starts to condense.
+a Parts | Where does the refrigerant boil? | In the evaporator.
+b* Cycle | Enthalpies are 400 (compressor inlet), 430 (outlet) and 250 kJ/kg (after condenser). Find the COP and the flow for 10 tons. | $150/30=5$; $35.2/150=0.23$ kg/s
+b* Air | Show cooling with dehumidifying on a psychrometric chart. | apparatus dew point; bypass factor; sensible and latent heat
+b Refrigerants | List properties of a good refrigerant and discuss R-744 and R-290. | pressure, safety, ozone, warming; high pressure, flammable
+b Effects | How do suction pressure and subcooling change the COP? | cycle on p-h chart
+c* Systems | (a) Compare vapour compression and absorption systems. (b) Explain lithium bromide-water absorption. (c) Discuss multi-stage compression. | work or heat; vacuum, crystals; flash chamber, intercooler
+c Air conditioning | (a) Find the cooling load of a room step by step. (b) Design ducts by the equal friction method. (c) Explain summer and winter air conditioning. | walls, sun, people, fresh air; chart; heating, humidifying
+c Vehicle systems | (a) Draw a car air-conditioning system. (b) Explain its controls. (c) How is it serviced? | belt compressor, clutch, expansion valve; pressure switch; leak test, recovery
+
+## fluid-power | Fluid power and control
+> fluid power control; fluid power and control
+a* Law | Which law explains a hydraulic press? | Pascal's law.
+a Valves | What does "4/3 valve" mean? | Four ports and three positions.
+a* Air | What does an FRL unit do? | It filters, regulates and lubricates compressed air.
+b* Cylinder | Find the force of a 50 mm cylinder at 10 MPa and its speed for 10 L/min. | 19.6 kN; 0.085 m/s
+b Pumps | Compare gear, vane and piston pumps. | pressure, noise, variable flow
+b Circuits | Compare meter-in, meter-out and bleed-off circuits. | place of valve; load type; heat
+c* Circuits | (a) Draw a circuit for two cylinders in sequence. (b) Explain accumulators. (c) Describe a hydraulic servo system. | sequence valves; store, shock; feedback spool
+c Pneumatics | (a) Compare hydraulics and pneumatics. (b) Draw an automatic back-and-forth circuit. (c) Explain electro-pneumatic control. | force, speed, leak; limit valves; solenoids, relays, PLC
+
+## mechatronics | Mechatronics
+> mechatronics; mechatronic systems; mechatronics and robotics
+a* Basics | Which fields does mechatronics join? | Mechanics, electronics, control and computing.
+a Signals | Why is a signal conditioned before conversion? | To amplify, filter and scale it for the converter.
+a Motion | Which device turns rotation into exact straight motion in a CNC table? | A ball screw.
+b* System | Draw the block diagram of a washing machine as a mechatronic system. | sensors, controller, actuators, feedback
+b Models | Show how mechanical and electrical systems are alike. | mass-inductor, damper-resistor, spring-capacitor
+b Drives | Compare stepper and servo motors. | open or closed loop; torque; cost
+c* Design | (a) Compare traditional and mechatronic design. (b) Design an automatic door or pick-and-place unit. (c) Choose its sensors and controller. | together from the start; steps; PLC or microcontroller
+c Control | (a) Explain a closed-loop position system. (b) Derive its transfer function. (c) Discuss faults and maintenance. | motor, load, encoder; second order; signals to check

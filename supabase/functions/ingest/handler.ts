@@ -2,7 +2,8 @@ import { embed, must } from '../_shared/control.ts'
 import { chunkPages, type Page } from '../_shared/chunk.ts'
 import { endpoint, readOptionalId, requireRole } from '../_shared/http.ts'
 
-const BATCH = 32
+// Small, because the free search model runs on the same server with little computing time.
+const BATCH = 10
 
 /**
  * Processes one small batch and returns. The admin page calls it again until the work is
@@ -41,13 +42,13 @@ export const handler = endpoint(async (input) => {
           .order('position')
           .limit(BATCH),
       )
-      const vectors = chunks.length
+      const { vectors } = chunks.length
         ? await embed(
             context,
             { user, key: crypto.randomUUID(), purpose: 'ingest' },
             chunks.map((c) => c.content),
           )
-        : []
+        : { vectors: [] }
       must(
         await db.rpc('save_embeddings', {
           p_resource: id,

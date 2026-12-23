@@ -1,0 +1,354 @@
+# Electronics, circuits, signals, communication and VLSI.
+
+## analog-electronics | Analog electronics
+> analog and digital electronics; analog electronic circuits; analog electronics
+a* Biasing | What is the operating (Q) point of a transistor? | The DC collector current and voltage when no signal is applied.
+a Feedback | What does negative feedback do to the bandwidth of an amplifier? | It increases it.
+a* Oscillators | State the Barkhausen criterion. | The loop gain must be 1 and the total phase shift 0° or 360°.
+a Power amplifiers | What is the greatest efficiency of an ideal class B push-pull amplifier? | 78.5 %
+a Timers | How many stable states has a monostable multivibrator? | One.
+a Feedback | An amplifier has gain 1000 and feedback factor 0.01. Find the gain with negative feedback. | $1000/11\approx91$
+b* Biasing | In a voltage-divider bias circuit $V_{CC}=12$ V, $R_1=10$ kΩ, $R_2=2$ kΩ, $R_C=4$ kΩ, $R_E=1$ kΩ. Find $I_C$ and $V_{CE}$ for large $\beta$. | base 2 V; emitter 1.3 V; $I_C\approx1.3$ mA; $V_{CE}\approx5.5$ V
+b* Feedback | Compare the four feedback connections and their effect on input and output resistance. | series or shunt mixing; voltage or current sampling; table
+b Oscillators | Derive the frequency of a Wien bridge oscillator. | $f=\dfrac{1}{2\pi RC}$; gain at least 3; amplitude control
+b 555 timer | For an astable 555 circuit with $R_A=2$ kΩ, $R_B=5$ kΩ and $C=0.1$ µF find the frequency and duty cycle. | $T=0.693(R_A+2R_B)C$; about 1.2 kHz; 58 %
+b Amplifiers | Explain cross-over distortion and its cure. | dead zone of 0.7 V; small forward bias; class AB
+c* Amplifiers | (a) Draw the small-signal model of a CE amplifier. (b) Derive voltage gain, input and output resistance. (c) Explain its frequency response. | hybrid-π model; $-g_mR_C'$; coupling and bypass capacitors at low, junction capacitance at high frequency
+c* Op-amps | (a) Explain the differential amplifier and CMRR. (b) Design a Schmitt trigger and draw its transfer curve. (c) Explain a precision rectifier. | common and difference gain; upper and lower levels; diode inside the loop
+c Power amplifiers | (a) Compare class A, B, AB and C. (b) Derive the efficiency of class B. (c) Explain heat sinks. | conduction angle; $\pi/4$; thermal resistance
+
+## digital-electronics | Digital electronics
+> analog and digital electronics; digital electronics; digital system design; digital electronic circuits; digital electronics and integrated circuits; digital electronics and microprocessor; fundamentals of digital computer
+a* Codes | Convert binary 1011 to Gray code. | 1110
+a Gates | Name the two universal gates. | NAND and NOR.
+a* Flip-flops | What does a JK flip-flop do when J = K = 1? | It toggles.
+a Counters | How many flip-flops are needed for a mod-10 counter? | 4
+a Converters | How many comparators does an 8-bit flash ADC need? | 255
+a Counters | How many states has a 4-bit Johnson counter? | 8
+b* Minimisation | Minimise $F(A,B,C,D)=\sum(0,1,2,5,8,9,10)$ with a K-map. | groups of four and two; $F=B'D'+B'C'+A'C'D$
+b* Combinational circuits | Build a full adder with a 3-to-8 decoder and OR gates. | sum minterms 1, 2, 4, 7; carry minterms 3, 5, 6, 7
+b Flip-flops | Convert a JK flip-flop to D and T types, and explain race-around. | excitation table; $K=D'$; master-slave or edge trigger
+b Converters | Explain an R-2R ladder DAC and find the step of an 8-bit converter with 5 V reference. | two resistor values; $5/256=19.5$ mV
+b Logic families | Compare TTL, CMOS and ECL. | power, speed, noise margin, fan-out
+c* Counters | (a) Compare synchronous and ripple counters. (b) Design a synchronous mod-6 counter with JK flip-flops. (c) What is lock-out? | delay; state and excitation tables; unused states return to the sequence
+c* Sequential circuits | (a) Explain shift registers and their four modes. (b) Design a detector for the sequence 101. (c) Compare Mealy and Moore designs. | serial and parallel; state diagram with overlap; output timing
+c Converters and memory | (a) Explain successive-approximation and dual-slope ADCs. (b) Compare ROM, PLA and PAL. (c) Implement two functions with a PLA. | binary search; noise and time; which array can be programmed
+
+## analog-integrated-circuits | Analog integrated circuits
+> analog integrated circuit; analog integrated circuits; digital electronics and integrated circuits
+a* Op-amp | What is the slew rate of an op-amp? | The greatest rate of change of its output voltage, in V/µs.
+a Filters | What is the slope of a second-order low-pass filter beyond cut-off? | $-40$ dB per decade
+a* PLL | Name the three main blocks of a phase-locked loop. | Phase detector, low-pass filter and voltage-controlled oscillator.
+a Regulators | What output does a 7805 give? | $+5$ V
+b* Slew rate | An op-amp has a slew rate of 0.5 V/µs. Find the highest frequency for a 10 V peak sine output. | $f=\dfrac{SR}{2\pi V_p}$; about 8 kHz
+b Instrumentation amplifier | Derive the gain of a three op-amp instrumentation amplifier. | $\left(1+\dfrac{2R}{R_g}\right)$ and the difference stage; high CMRR
+b Filters | Design a first-order low-pass filter with cut-off 1 kHz and gain 2. | choose C; $R=1/2\pi f_cC$; equal gain resistors
+c* PLL | (a) Explain the working of a PLL. (b) Define lock range and capture range. (c) Describe two uses. | free, capture, lock; frequency multiplication, FM detection
+c Circuits | (a) Draw practical integrator and differentiator circuits. (b) Explain logarithmic amplifiers. (c) Describe a function generator. | resistor across C; diode law; comparator and integrator loop
+c Regulators | (a) Compare linear and switching regulators. (b) Explain a series regulator with protection. (c) Explain current mirrors. | heat and noise; pass transistor, current limit; matched transistors
+
+## electronic-devices | Electronic devices
+> electronic devices; solid state devices
+a* Carriers | State the mass action law. | $np=n_i^2$ in thermal equilibrium.
+a Hall effect | What does the sign of the Hall voltage show? | Whether electrons or holes are the main carriers.
+a* Junction | What happens to the depletion width under reverse bias? | It increases.
+a Diodes | On what effect does a tunnel diode work? | Quantum tunnelling through a very thin junction.
+a Transport | Write Einstein's relation. | $D/\mu=kT/q$
+b* Carriers | Silicon has $N_D=10^{16}$ per cm³ and $n_i=1.5\times10^{10}$ per cm³. Find the hole density. | $n\approx N_D$; $p=n_i^2/n=2.25\times10^4$ per cm³
+b Junction | Derive the built-in potential of a p-n junction. | no net current; $V_{bi}=\dfrac{kT}{q}\ln\dfrac{N_AN_D}{n_i^2}$
+b* MOS | Explain accumulation, depletion and inversion in a MOS capacitor. | band diagrams; threshold voltage; C-V curve
+b Optical devices | Compare LED, photodiode and solar cell. | bias; energy change; materials
+c* MOSFET | (a) Derive the drain current in the linear and saturation regions. (b) Explain body effect and channel-length modulation. (c) List short-channel effects. | gradual channel; $\frac12\mu C_{ox}\frac WL(V_{GS}-V_T)^2$; threshold change; leakage, velocity limit
+c Transistor | (a) Explain current components in a BJT. (b) Derive emitter efficiency and $\alpha$. (c) Describe the Ebers-Moll model and the Early effect. | diffusion in the base; doping ratio; base narrowing
+c Band theory | (a) Explain direct and indirect band gaps. (b) Derive the position of the Fermi level in doped silicon. (c) Explain drift and diffusion currents. | light emission; logarithm of doping; continuity equation
+
+## circuit-theory | Circuit theory and networks
+> network theory; electric circuit theory; network analysis; circuit theory and networks; electric circuits and network analysis; signals and networks
+a* Theorems | What does Norton's theorem put in place of a linear network? | A current source in parallel with a resistance.
+a Transients | What is the time constant of a series RL circuit? | $L/R$
+a* Resonance | What is the power factor at series resonance? | 1
+a Two-port | What is the condition for reciprocity in Z parameters? | $Z_{12}=Z_{21}$
+a Topology | A connected graph has 6 nodes. How many branches has its tree? | 5
+a Coupled coils | $L_1=4$ H, $L_2=9$ H and $M=3$ H. Find the coefficient of coupling. | 0.5
+b* Resonance | A series circuit has $R=10$ Ω, $L=0.1$ H, $C=10$ µF. Find the resonant frequency, Q factor and bandwidth. | 159.2 Hz; 10; 15.9 Hz
+b* Transients | A 1 kΩ resistor and 100 µF capacitor are connected to 10 V. Find the capacitor voltage after 0.1 s and the first current. | $\tau=0.1$ s; 6.32 V; 10 mA
+b Theorems | State and prove the maximum power transfer theorem for an AC source. | load is the complex conjugate of the source impedance; efficiency 50 %
+b Two-port | Find the ABCD parameters of a series impedance and a shunt admittance and multiply them. | matrices; $AD-BC=1$; cascade rule
+b Topology | Explain tree, co-tree, tie-set and cut-set matrices. | links $b-n+1$; loop and node equations
+c* Transients | (a) Derive the current in a series RLC circuit after a DC source is switched on, using the Laplace transform. (b) Discuss the three damping cases. (c) Explain initial and final value theorems. | $s$-domain circuit; roots; check with limits
+c* Theorems | (a) State superposition, Thevenin, Norton, reciprocity and Millman's theorems. (b) Solve one circuit with a dependent source by Thevenin's theorem. (c) When does superposition fail? | open-circuit voltage and short-circuit current; not for power or non-linear parts
+c Two-port networks | (a) Define Z, Y, h and ABCD parameters. (b) Derive Z in terms of h. (c) Explain series, parallel and cascade connections. | open and short tests; matrix sums and products
+
+## signals-systems | Signals and systems
+> signals and systems; signals and networks; signals and systems in biomedical engineering
+a* Systems | Is $y[n]=n\,x[n]$ time-invariant? | No (but it is linear).
+a Sampling | What is the Nyquist rate for $\cos200\pi t+\sin500\pi t$? | 500 Hz
+a* Systems | When is an LTI system stable? | When its impulse response is absolutely summable (or integrable).
+a Signals | Is a sine wave an energy or a power signal? | A power signal.
+a Transform | What is the Fourier transform of $e^{-at}u(t)$ for $a>0$? | $\dfrac{1}{a+j\omega}$
+b* Convolution | Find the convolution of $\{1,2,3\}$ and $\{1,1\}$. | slide and add; $\{1,3,5,3\}$; length 4
+b Systems | Test $y(t)=x(t)+2$ for linearity, time invariance, memory and causality. | zero input gives 2, so not linear; time-invariant; no memory; causal
+b* Fourier | Find the Fourier transform of a rectangular pulse and sketch its spectrum. | sinc shape; first zero at $1/\tau$; wide pulse has narrow spectrum
+b Z transform | Find the Z transform of $a^nu[n]$ and $-a^nu[-n-1]$ with regions of convergence. | same formula $z/(z-a)$; $|z|>|a|$ and $|z|<|a|$
+c* LTI systems | (a) Derive the convolution sum. (b) Find the output of $h[n]=(1/2)^nu[n]$ for a unit step. (c) State the properties of convolution. | impulses; $2-(1/2)^n$ for $n\ge0$; commutative, associative, distributive
+c Sampling | (a) State and prove the sampling theorem. (b) Explain aliasing with a sketch. (c) How is a signal rebuilt? | copies of the spectrum; overlap; low-pass filter
+c Transforms | (a) Compare the Fourier series, Fourier transform and Laplace transform. (b) Solve $y'+3y=x$ for a step input. (c) How do poles show stability? | periodic or not; $\frac13(1-e^{-3t})$; left half plane
+
+## electromagnetic-theory | Electromagnetic theory and transmission lines
+> electromagnetic waves; electromagnetic field theory; electromagnetic theory; electromagnetics and antenna
+a* Waves | What is the intrinsic impedance of free space? | About 377 Ω ($120\pi$)
+a Fields | State Gauss's law in differential form. | $\nabla\cdot\vec D=\rho_v$
+a* Lines | What is the VSWR of a perfectly matched line? | 1
+a Boundary | Which component of $\vec E$ is continuous across a boundary? | The tangential component.
+a Skin effect | How does skin depth change with frequency? | It falls as $1/\sqrt f$.
+b* Lines | A 50 Ω line ends in 100 Ω. Find the reflection coefficient and VSWR. | $1/3$; 2; power reflected 11 %
+b* Skin depth | Derive the skin depth and find it for copper at 1 MHz ($\sigma=5.8\times10^7$ S/m). | $\delta=1/\sqrt{\pi f\mu\sigma}$; about 0.066 mm
+b Matching | Design a quarter-wave transformer between 50 Ω and 200 Ω. | $\sqrt{Z_0Z_L}=100$ Ω; one frequency only
+b Electrostatics | Find the field of an infinite line charge with Gauss's law. | cylinder; $E=\dfrac{\lambda}{2\pi\epsilon_0r}$
+b Potential | Derive Poisson's and Laplace's equations and use them for a parallel-plate capacitor. | $\nabla^2V=-\rho/\epsilon$; linear potential; capacitance
+c* Maxwell's equations | (a) Write Maxwell's equations and explain displacement current. (b) Derive the wave equation. (c) Prove Poynting's theorem. | continuity; speed $1/\sqrt{\mu\epsilon}$; stored, lost and outgoing power
+c Transmission lines | (a) Derive the telegrapher's equations. (b) Find the input impedance of a lossless line. (c) Explain the Smith chart and single-stub matching. | R, L, G, C per metre; $Z_0\frac{Z_L+jZ_0\tan\beta l}{Z_0+jZ_L\tan\beta l}$; circles, stub place and length
+c Reflection | (a) Derive reflection and transmission for normal incidence. (b) Explain Brewster's angle. (c) Explain linear, circular and elliptical polarisation. | boundary conditions; no reflected parallel wave; amplitude and phase
+
+## antennas | Antennas and propagation
+> antennas and propagation; electromagnetics and antenna
+a* Dipole | What is the radiation resistance of a half-wave dipole? | About 73 Ω
+a Terms | What is beamwidth? | The angle between the half-power points of the main lobe.
+a* Propagation | Which waves use the ionosphere? | Sky waves (about 3 to 30 MHz).
+a Gain | What is an isotropic radiator? | An ideal antenna that radiates equally in all directions.
+b* Link | Find the received power for $P_t=10$ W, both gains 100, frequency 3 GHz and distance 1 km. | Friis formula; $\lambda=0.1$ m; about 6.3 µW
+b Reflector | Find the gain of a 2 m dish at 10 GHz with 60 % efficiency. | $\eta(\pi D/\lambda)^2$; about 26,300 or 44 dB
+b Sky wave | The critical frequency is 5 MHz. Find the maximum usable frequency at an angle of incidence of 60°. | secant law; 10 MHz; skip distance
+b* Yagi antenna | Explain the parts of a Yagi-Uda antenna. | driven element, reflector, directors; pattern; use
+c* Dipole | (a) Derive the far field of a short dipole. (b) Find its radiation resistance. (c) Define directivity, gain and effective area. | retarded potential; $80\pi^2(l/\lambda)^2$; $A_e=\lambda^2G/4\pi$
+c Arrays | (a) Derive the array factor of $n$ equal elements. (b) Compare broadside and end-fire arrays. (c) Explain microstrip antennas. | $\frac{\sin(n\psi/2)}{\sin(\psi/2)}$; phase; low height, narrow band
+
+## microwave-engineering | Microwave engineering
+> microwave theory and techniques; microwave technology
+a* Waveguides | Which is the dominant mode of a rectangular waveguide? | TE₁₀
+a Parameters | Why are S-parameters used at microwave frequencies? | Matched loads are easier than open or short circuits, and power waves can be measured.
+a* Sources | Name two microwave tubes. | Klystron and magnetron (also travelling-wave tube).
+a Ferrites | What does an isolator do? | It lets waves pass in one direction only.
+b* Waveguides | Find the cut-off frequency of the TE₁₀ mode for $a=2.286$ cm. | $f_c=c/2a$; 6.56 GHz; use in the X band
+b Couplers | A directional coupler has 100 mW input, 1 mW at the coupled port and 1 µW at the isolated port. Find coupling and directivity. | 20 dB; 30 dB; uses
+b Diodes | Explain the Gunn effect. | transferred electrons; negative resistance; domains
+b Tees | Compare E-plane, H-plane and magic tees. | phase of outputs; S matrix; mixer use
+c* Tubes | (a) Explain the two-cavity klystron with an Applegate diagram. (b) Describe the magnetron. (c) Compare the klystron and travelling-wave tube. | velocity modulation, bunching; crossed fields; bandwidth
+c S-parameters | (a) State the properties of the S matrix. (b) Find it for a matched, lossless, reciprocal three-port and discuss the result. (c) Explain measurement of VSWR and impedance. | unitary, symmetric; not possible for all three together; slotted line
+
+## microwave-integrated-circuits | Microwave integrated circuits
+> microwave integrated circuits
+a* Lines | Between which values does the effective permittivity of a microstrip lie? | Between 1 (air) and the relative permittivity of the substrate.
+a Types | What does MMIC stand for? | Monolithic microwave integrated circuit.
+a Materials | Name a semiconductor often used for MMICs. | Gallium arsenide.
+b* Lines | Compare microstrip, stripline and coplanar waveguide. | field pattern; loss; grounding; easy mounting
+b Types | Compare hybrid and monolithic circuits. | separate parts; one chip; cost, size, repair
+b Components | How are inductors and capacitors made on a chip? | spiral, loop; interdigital, sandwich; losses
+c* Circuits | (a) Explain the design of a branch-line coupler. (b) Describe a Wilkinson divider. (c) Give their uses. | 90° phase; equal split with matched ports; mixers, amplifiers
+c Amplifiers | (a) Explain stability of a microwave transistor amplifier. (b) Discuss matching for gain and noise. (c) List the steps of MMIC making. | stability factor above 1; circles on the chart; epitaxy, masks, via holes
+
+## analog-communication | Analog communication
+> analog communication; communication engineering; analog and digital communication; communication techniques; communication engineering and bio telemetry
+a* AM | What is the greatest power efficiency of ordinary AM with a sine message? | 33.3 %
+a FM | State Carson's rule. | $B=2(\Delta f+f_m)$
+a* Receivers | What is the usual intermediate frequency of a medium-wave AM receiver? | 455 kHz
+a SSB | What bandwidth does an SSB signal need for a message of bandwidth $W$? | $W$
+a Noise | What does thermal noise power depend on? | Temperature and bandwidth ($kTB$).
+b* AM | A 100 W carrier is modulated to a depth of 50 %. Find the total and sideband power. | $P_c(1+m^2/2)=112.5$ W; 12.5 W
+b* FM | An FM signal has 75 kHz deviation and 15 kHz message. Find the modulation index and bandwidth. | 5; 180 kHz; wide-band FM
+b Receivers | Find the image frequency for a 1000 kHz station with 455 kHz intermediate frequency and explain how it is rejected. | 1910 kHz; tuned RF stage
+b Noise | Two stages have noise factors 2 and 6 and the first has gain 10. Find the overall noise factor. | $2+(6-1)/10=2.5$; first stage matters most
+c* AM | (a) Derive the spectrum of an AM wave. (b) Explain the envelope detector and choice of its time constant. (c) Compare AM, DSB-SC, SSB and VSB. | carrier and sidebands; diagonal clipping; power, bandwidth, receiver
+c FM | (a) Compare FM and PM. (b) Explain the Armstrong method. (c) Describe an FM detector and the use of pre-emphasis. | instantaneous frequency; narrow band and multipliers; slope, PLL; noise at high frequency
+c Receivers | (a) Draw a superheterodyne receiver and explain each block. (b) Define sensitivity, selectivity and fidelity. (c) Explain automatic gain control. | mixer, IF, detector; graphs; steady output
+
+## digital-communication | Digital communication
+> digital communication and stochastic process; analog and digital communication; communication techniques
+a* PCM | Find the bit rate of PCM telephone speech sampled at 8 kHz with 8 bits. | 64 kb/s
+a Noise | By how many decibels does each extra bit improve PCM quantisation noise? | About 6 dB
+a* Modulation | How many bits does one QPSK symbol carry? | 2
+a Filters | What does a matched filter maximise? | The signal-to-noise ratio at the sampling instant.
+a Processes | When is a random process wide-sense stationary? | When its mean is constant and its autocorrelation depends only on the time difference.
+b* PCM | Derive the signal-to-quantisation-noise ratio of uniform PCM and find it for 8 bits. | step size, $\Delta^2/12$; $6.02n+1.76$; 49.9 dB
+b Delta modulation | Explain slope overload and granular noise. | steep and flat signals; $\Delta f_s\ge2\pi f_mA$; adaptive step
+b* Pulse shaping | Find the bandwidth for 10 kb/s with a raised-cosine pulse of roll-off 0.5. | $(1+\alpha)R/2=7.5$ kHz; no intersymbol interference
+b Modulation | Compare ASK, FSK and PSK. | waveforms; bandwidth; error rate
+b Line codes | Draw NRZ, RZ, Manchester and AMI for 10110. | DC part, clock, bandwidth
+c* Receivers | (a) Derive the impulse response of the matched filter. (b) Find the error probability of BPSK. (c) Compare BPSK, QPSK and 16-QAM. | reversed, delayed copy; $Q(\sqrt{2E_b/N_0})$; bandwidth and power
+c Random processes | (a) Define autocorrelation and power spectral density. (b) State the Wiener-Khinchin theorem. (c) Find the output spectrum of a filter with white noise. | Fourier pair; $|H(f)|^2N_0/2$; ergodic process
+c Spread spectrum | (a) Explain direct sequence and frequency hopping. (b) Define processing gain. (c) Compare TDMA, FDMA and CDMA. | code; $W/R$; time, frequency, code
+
+## mobile-communication | Mobile communication
+> mobile communication and networks; mobile communication
+a* Cells | Find the cluster size for $i=1$, $j=2$. | $i^2+ij+j^2=7$
+a Fading | Which distribution describes fading without a direct path? | Rayleigh distribution.
+a* OFDM | Why is a cyclic prefix used in OFDM? | To stop interference between symbols caused by multipath.
+a Diversity | What does MIMO mean? | Several antennas at both the sender and the receiver.
+b* Cells | A system has 490 channels and cluster size 7. Find channels per cell and the reuse ratio $D/R$. | 70; $\sqrt{3N}=4.58$; interference
+b Doppler | Find the largest Doppler shift at 900 MHz for a speed of 30 m/s. | $v/\lambda=90$ Hz; coherence time
+b Capacity | Explain cell splitting and sectoring. | smaller cells; 120° antennas; cost and handover
+b* Models | Compare free-space, two-ray and log-distance path loss. | $d^2$, $d^4$, exponent $n$; shadowing
+c* Multipath | (a) Explain large- and small-scale fading. (b) Define delay spread, coherence bandwidth, Doppler spread and coherence time. (c) Explain equalisation and diversity. | flat or selective; fast or slow; combining methods
+c Systems | (a) Draw the architecture of GSM or LTE. (b) Explain OFDMA. (c) Compare 4G and 5G. | core and radio parts; subcarriers for users; delay, bands, massive MIMO
+
+## satellite-communication | Satellite communication
+> satellite communication
+a* Orbits | At what height above the Earth is a geostationary satellite? | About 35,786 km
+a Links | Why is the uplink frequency higher than the downlink frequency? | Path loss is greater, and the ground station can supply more power than the satellite.
+a* GPS | What is the least number of satellites a GPS receiver needs for position and time? | Four.
+b* Path loss | Find the free-space loss for 36,000 km at 6 GHz. | $32.44+20\log d+20\log f$; about 199 dB
+b Orbits | Compare LEO, MEO and GEO. | height, delay, number of satellites, use
+b Access | Compare FDMA, TDMA and CDMA for satellites. | guard bands, timing, codes; amplifier back-off
+c* Link design | (a) Derive the link equation with EIRP and G/T. (b) Explain rain fade and margins. (c) How are uplink and downlink combined? | $C/N_0$; reciprocal sum; frequency and site choice
+c Satellite | (a) Describe the subsystems of a satellite. (b) Explain a transponder. (c) Explain station keeping and eclipse. | power, attitude, TT&C, antenna; receive, change frequency, amplify; thrusters, batteries
+
+## optical-communication | Optical fibre communication
+> fiber optic communication; optical communication; photonic integrated circuit
+a* Fibre | Below what V number is a step-index fibre single-mode? | 2.405
+a Loss | At which wavelength has silica fibre its lowest loss? | About 1550 nm
+a* Sources | Which has the narrower spectrum: LED or laser diode? | Laser diode.
+a Detectors | Which photodiode has internal gain? | The avalanche photodiode.
+b* Fibre | Find the numerical aperture and acceptance angle for $n_1=1.50$ and $n_2=1.47$. | 0.298; about 17.4°; light-gathering power
+b Dispersion | Explain intermodal, material and waveguide dispersion. | pulse spreading; graded index; zero near 1310 nm
+b Detectors | Find the responsivity at 1550 nm for a quantum efficiency of 0.8. | $\eta\lambda/1.24$; about 1 A/W
+b* Losses | Explain absorption, scattering and bending losses. | impurity; $1/\lambda^4$; radius of bend
+c* System | (a) Draw an optical link and explain its parts. (b) Prepare power and rise-time budgets. (c) Compare LED and laser, PIN and APD. | source, fibre, detector; margin; cost, speed, noise
+c Photonic circuits | (a) Explain a Mach-Zehnder modulator. (b) Describe a ring resonator filter. (c) Compare silicon and indium phosphide platforms. | interference; resonance condition; light sources, cost
+
+## microprocessor | Microprocessors and microcontrollers
+> microprocessor and microcontrollers; microprocessor and microcontroller; microcontroller and its application; digital electronics and microprocessor
+a* 8085 | How much memory can the 8085 address? | 64 KB
+a 8085 | Which interrupt of the 8085 has the highest priority? | TRAP
+a* 8086 | Find the physical address for segment 2000H and offset 1234H. | 21234H
+a 8051 | How many bytes of internal RAM for general use has the basic 8051? | 128
+a 8085 | What is the ALE signal used for? | To separate the low address byte from the data on the shared lines.
+b* 8085 | Write an 8085 program to add ten bytes stored from 2050H. | counter, pointer, carry; loop; store the result
+b* 8051 | Find the timer count for a 50 ms delay at 12 MHz in mode 1. | $65536-50000=15536$; 3CB0H; TH = 3C, TL = B0
+b 8086 | Explain the bus interface unit and execution unit of the 8086. | instruction queue; segments; overlap of fetch and execute
+b 8255 | Explain the modes of the 8255. | simple, handshake, two-way; control word
+b 8085 | Draw the timing diagram of a memory read cycle. | T-states; ALE, address, RD
+c* Microcontroller | (a) Draw the architecture of the 8051. (b) Explain its ports, timers, serial port and interrupts. (c) Write a program to blink an LED or drive a stepper motor. | memory areas; SFRs; step pattern and delay
+c* Interfacing | (a) Interface 8 KB of memory to the 8085 and show its address map. (b) Compare memory-mapped and I/O-mapped I/O. (c) Interface an ADC. | 13 address lines, decoder; instructions, space; start and end signals
+c Instructions | (a) Explain addressing modes of the 8086 with examples. (b) Compare maximum and minimum mode. (c) Compare a microprocessor and a microcontroller. | eight or so modes; coprocessor, controller chip; parts on one chip
+
+## embedded-systems | Embedded systems
+> embedded system; embedded systems; robotics and embedded systems; vlsi and embedded system
+a* Basics | What is a watchdog timer for? | It resets the system if the program hangs.
+a Buses | How many wires does the I²C bus use? | Two: SDA and SCL.
+a* Real time | What is a hard real-time system? | One where missing a deadline is a failure.
+a Tools | What does a cross-compiler do? | It makes code on one machine for a different processor.
+b* Scheduling | Test two tasks (run time 1 ms every 4 ms, and 2 ms every 6 ms) with the rate-monotonic bound. | use $0.25+0.33=0.58$; bound 0.83; can be scheduled
+b Buses | Compare UART, SPI, I²C and CAN. | wires, speed, distance, number of devices
+b* RTOS | Explain tasks, semaphores and priority inversion. | states; shared resource; priority inheritance
+b Design | Explain hardware-software co-design. | specification, partition, together test
+c* Design | (a) Design an embedded system for a washing machine or vending machine. (b) Draw its block and state diagrams. (c) How is it tested? | sensors, controller, actuators; states; simulator, debugger
+c ARM | (a) Describe features of the ARM processor. (b) Explain its interrupt handling. (c) Compare polling and interrupts. | load-store, registers, modes; vector table; delay and power
+c Memory and power | (a) Compare flash, SRAM and EEPROM. (b) Explain direct memory access. (c) Discuss methods for low power. | write life, speed; free CPU; sleep, clock and voltage
+
+## digital-signal-processing | Digital signal processing
+> digital signal processing; biomedical digital signal processing
+a* FFT | How many complex multiplications does a radix-2 FFT of 8 points need? | $\frac N2\log_2N=12$
+a Filters | When does an FIR filter have linear phase? | When its coefficients are symmetric or antisymmetric.
+a* Filters | Which are always stable: FIR or IIR filters? | FIR filters.
+a DFT | What is the DFT of $\{1,0,0,0\}$? | $\{1,1,1,1\}$
+a Windows | Which effect causes ripples near the edge of a truncated ideal filter? | The Gibbs phenomenon.
+b* DFT | Find the 4-point DFT of $\{1,1,0,0\}$. | formula with $W_4=-j$; $\{2,\ 1-j,\ 0,\ 1+j\}$
+b* Convolution | Find the circular convolution of $\{1,2,3,4\}$ and $\{1,1,0,0\}$. | circle or matrix method; $\{5,3,5,7\}$; zero padding gives linear convolution
+b FFT | Draw the 8-point decimation-in-time butterfly diagram. | bit-reversed input; three stages; saving over the direct DFT
+b IIR filters | Explain the bilinear transformation and frequency warping. | $s=\dfrac2T\dfrac{z-1}{z+1}$; no aliasing; pre-warping
+c* FIR filters | (a) Explain the window method. (b) Design a low-pass FIR filter of 7 taps with cut-off $\pi/2$. (c) Compare rectangular, Hamming and Blackman windows. | ideal response, delay 3; centre value 0.5; width and ripple
+c IIR filters | (a) Design a Butterworth filter for given limits. (b) Compare impulse invariance and bilinear methods. (c) Compare IIR and FIR filters. | order and cut-off; aliasing; phase, order, stability
+c Structures | (a) Draw direct form I and II, cascade and parallel forms for one filter. (b) Explain finite word-length effects. (c) Describe a DSP processor. | fewer delays; rounding, limit cycles; MAC, separate buses
+
+## adaptive-signal-processing | Adaptive signal processing
+> adaptive signal processing
+a* LMS | Write the LMS weight update. | $w(n+1)=w(n)+\mu\,e(n)\,x(n)$
+a Filters | What does a Wiener filter minimise? | The mean square error.
+a Uses | Give one use of an adaptive filter. | For example, echo cancelling in a telephone.
+b* Wiener filter | Derive the Wiener-Hopf equation. | error, expected square; gradient zero; $Rw=p$
+b LMS | How does the step size affect the LMS algorithm? | stable for $0<\mu<2/\lambda_{max}$; speed against leftover error
+b Prediction | Explain forward linear prediction. | next sample from past; Levinson-Durbin
+c* Algorithms | (a) Explain the method of steepest descent. (b) Derive LMS from it. (c) Compare LMS and RLS. | true and instant gradient; cost $O(N)$ and $O(N^2)$; speed
+c Applications | (a) Describe adaptive noise cancelling. (b) Explain channel equalisation. (c) Describe the Kalman filter in steps. | reference input; training; predict and correct
+
+## wavelets | Wavelet transforms
+> wavelet transforms
+a* Basics | What is the main advantage of wavelets over the Fourier transform? | They show both time and frequency (scale) information.
+a Haar | Which is the simplest wavelet? | The Haar wavelet.
+a Condition | What must be the average value of a wavelet? | Zero.
+b* Haar | Find one level of averages and half-differences for 4, 6, 10, 12. | averages 5, 11; differences $-1$, $-1$; exact rebuild
+b Short-time Fourier | Compare the short-time Fourier transform and the wavelet transform. | fixed and changing window; tiling of the plane
+b Analysis | Explain multiresolution analysis. | nested spaces; scaling function; detail
+c* Filter banks | (a) Explain the discrete wavelet transform with a two-channel filter bank. (b) State the condition for exact rebuilding. (c) Draw a three-level tree. | low and high pass, keep every second; no aliasing; low part split again
+c Applications | (a) Explain noise removal by thresholds. (b) Describe image compression with wavelets. (c) Compare it with the DCT. | hard and soft; few large values; no blocks
+
+## vlsi-design | Microelectronics and VLSI design
+> micro electronics and vlsi design; microelectronics and vlsi; cmos vlsi design; vlsi and microelectronics; microelectronics and vlsi technology; vlsi and embedded system
+a* CMOS | Why does static CMOS use little power when idle? | One of the two networks is always off, so there is no direct path.
+a Power | What happens to dynamic power when the supply voltage is halved? | It falls to one quarter.
+a* Gates | How many transistors has a two-input static CMOS NAND gate? | 4
+a Fabrication | Which step draws the pattern on the wafer? | Photolithography.
+a Scaling | What does Moore's law say? | The number of transistors on a chip doubles about every two years.
+b* CMOS inverter | Draw the voltage transfer curve of a CMOS inverter and mark its regions. | five regions; switching point; noise margins
+b* Logic | Draw the CMOS circuit and stick diagram of $Y=\overline{AB+C}$. | series and parallel networks; pull-up is the dual; 6 transistors
+b Latch-up | What is latch-up and how is it prevented? | parasitic thyristor; guard rings, contacts
+b Dynamic logic | Explain domino logic. | precharge, evaluate; inverter at the output; charge sharing
+b FPGA | Compare full-custom, standard-cell and FPGA design. | cost, time, speed; volume
+c* Fabrication | (a) Describe the n-well CMOS process with sketches. (b) Explain oxidation, diffusion and ion implantation. (c) What are design rules for? | order of masks; dose and energy; safe spacing, $\lambda$ rules
+c* Inverter | (a) Derive the switching threshold and noise margins. (b) Derive the delay. (c) Find ways to reduce power. | $V_{OH}-V_{IH}$; $\propto C_L/(kV_{DD})$; voltage, activity, clock gating
+c Subsystems | (a) Explain the 6-transistor SRAM cell. (b) Compare it with a DRAM cell. (c) Describe a VHDL or Verilog design flow. | read and write; refresh; code, simulate, synthesise, place, test
+
+## vlsi-design-automation | VLSI design automation
+> vlsi design automation
+a* Steps | Name the steps of physical design in order. | Partitioning, floorplanning, placement, routing and compaction.
+a Languages | Name two hardware description languages. | Verilog and VHDL.
+a Routing | Which algorithm always finds a shortest path in maze routing if one exists? | Lee's algorithm.
+b* Partitioning | Explain the Kernighan-Lin algorithm. | equal halves; gain of swaps; lock and repeat
+b Scheduling | Compare ASAP and ALAP scheduling. | earliest and latest steps; mobility
+b Routing | Explain channel routing with the left-edge algorithm. | intervals in tracks; density; vertical limits
+c* High-level synthesis | (a) Explain scheduling, allocation and binding. (b) Show them for $y=(a+b)(c+d)$. (c) Discuss speed against area. | data flow graph; two adders or one; more steps
+c Verification | (a) Compare simulation and formal verification. (b) Build a binary decision diagram for $ab+c$. (c) Explain the use of simulated annealing in placement. | tests or proof; order of variables; accept worse moves early
+
+## mixed-signal-design | Mixed-signal design
+> mixed signal design
+a* Converters | What does INL describe in a converter? | The largest deviation of its real curve from a straight line.
+a Switched capacitor | Find the resistance equal to a 1 pF capacitor switched at 100 kHz. | $1/fC=10$ MΩ
+a Converters | What is the ideal signal-to-noise ratio of a 10-bit ADC? | About 62 dB
+b* Converters | Compare flash, pipeline, successive-approximation and sigma-delta ADCs. | speed, bits, power, area
+b Sampling | Explain sample-and-hold errors. | aperture, droop, charge injection, $kT/C$ noise
+b Comparators | Describe a latched comparator. | regeneration; offset; clock
+c* Sigma-delta | (a) Explain oversampling. (b) Describe a first-order sigma-delta modulator. (c) How does noise shaping help? | 3 dB per doubling; loop with integrator; noise moved to high frequency
+c PLL | (a) Describe a charge-pump PLL. (b) Discuss its stability. (c) How is digital noise kept away from analog parts on one chip? | phase detector, pump, filter; zero in the filter; separate supplies, guard rings
+
+## nano-electronics | Nanoelectronics
+> nano electronics
+a* Confinement | In how many directions are electrons confined in a quantum dot? | Three.
+a Devices | What does a single-electron transistor control? | The movement of electrons one at a time through a small island.
+a* Transport | What is the quantum of conductance (with spin)? | $2e^2/h\approx77.5$ µS
+b* Confinement | Compare quantum well, wire and dot by density of states. | steps, spikes, discrete lines; uses
+b Tunnelling | Explain the resonant tunnelling diode. | two barriers; levels line up; negative resistance
+b Transistors | Why did FinFETs replace planar transistors? | gate on three sides; less leakage; short channel
+c* Coulomb blockade | (a) Explain Coulomb blockade. (b) State the conditions on capacitance and resistance. (c) Discuss uses and limits. | $e^2/2C>kT$; $R>h/e^2$; low temperature or very small islands
+c Materials and spin | (a) Describe carbon nanotubes and graphene. (b) Explain giant magnetoresistance. (c) What is a spin transistor? | chirality; parallel and opposite layers; control of spin
+
+## nanotechnology | Nanotechnology
+> nano technology; nano science and nano technology; nanoscience in food technology; nano biotechnology; biomedical mems and nanotechnology
+a* Scale | What size range is called the nanoscale? | About 1 to 100 nm
+a Surface | How does the surface-to-volume ratio of a sphere depend on its radius? | It is $3/r$, so it grows as the particle gets smaller.
+a* Tools | Which microscope can show a surface by touching it with a very fine tip? | The atomic force microscope.
+b* Making | Compare top-down and bottom-up methods. | milling, lithography; sol-gel, deposition, self-assembly
+b Size | Find the crystal size from X-ray data: $\lambda=0.154$ nm, width 0.01 rad, $\theta=20°$. | Scherrer formula; about 14.7 nm
+b Microscopes | Compare SEM, TEM and AFM. | surface or through; vacuum; resolution; sample
+c* Materials | (a) Describe carbon nanotubes and their properties. (b) Explain quantum confinement with coloured dots. (c) Give uses in your own field: food, cloth, medicine or energy. | strength, conduction; smaller dot, larger gap; packaging, finishes, drug carriers
+c Safety | (a) Discuss the risks of nanoparticles to health and nature. (b) How are they tested? (c) What rules would you propose? | entry, dose, build-up; cell and field tests; labels, limits
+
+## mems | Micro-electro-mechanical systems
+> introduction to mems; mems; mems technology; biomedical mems and nanotechnology
+a* Making | What is a sacrificial layer? | A layer that is later removed to free a moving part.
+a Terms | What does DRIE stand for? | Deep reactive ion etching.
+a* Actuators | At what part of the gap does a parallel-plate electrostatic actuator pull in? | When the plate has moved one third of the gap.
+b* Making | Compare bulk and surface micromachining. | etch the wafer; build layers; thickness, stress
+b Sensing | Compare piezoresistive, capacitive and piezoelectric sensing. | what changes; temperature; circuit
+b Scaling | How do weight, surface and electrostatic forces change with size? | cube, square; surface effects win at small size
+c* Devices | (a) Explain a MEMS accelerometer. (b) Derive its response as a spring-mass system. (c) Describe its making steps. | proof mass, comb; $x=ma/k$; layers, etch, release
+c Applications | (a) Describe a micro pressure sensor. (b) Explain micro-pumps and lab-on-a-chip. (c) Discuss packaging problems. | membrane; small samples; stress, sealing, contact with the medium

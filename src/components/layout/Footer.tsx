@@ -5,7 +5,7 @@ import { footerLinks } from './navigation'
 
 export function Footer() {
   return (
-    <footer className="bg-navy text-white">
+    <footer className="bg-navy text-white print:hidden">
       <Container className="flex flex-col gap-8 py-12 md:flex-row md:items-start md:justify-between">
         <div className="max-w-md">
           <Logo onDark />

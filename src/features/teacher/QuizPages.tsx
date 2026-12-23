@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router'
+import { SubjectPicker, useLastSubject } from '@/components/SubjectPicker'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { ActionError, ConfirmButton, Empty, Loaded } from '@/components/ui/feedback'
@@ -8,7 +9,7 @@ import { Choice, Select, TextField } from '@/components/ui/fields'
 import { Card, List, Page, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
-import { useSubjects } from '@/features/student/academics'
+import { useSubject } from '@/features/student/academics'
 import { load, useAction } from '@/lib/data'
 import { formatDate, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -129,37 +130,20 @@ const useQuiz = (id: string | undefined) =>
 export function QuizEditorPage() {
   const { id } = useParams()
   const quiz = useQuiz(id)
-  const subjects = useSubjects()
   if (id && !quiz.data)
     return (
       <Page title="Quiz">
         <Loaded query={quiz}>{() => null}</Loaded>
       </Page>
     )
-  return (
-    <Loaded query={subjects}>
-      {(list) => (
-        <Editor
-          subjects={list.map((s) => [s.id, s.name] as const)}
-          quiz={quiz.data?.quiz}
-          questions={quiz.data?.questions ?? []}
-        />
-      )}
-    </Loaded>
-  )
+  return <Editor quiz={quiz.data?.quiz} questions={quiz.data?.questions ?? []} />
 }
 
-function Editor({
-  subjects,
-  quiz,
-  questions,
-}: {
-  subjects: (readonly [string, string])[]
-  quiz?: Quiz
-  questions: BankQuestion[]
-}) {
+function Editor({ quiz, questions }: { quiz?: Quiz; questions: BankQuestion[] }) {
   const navigate = useNavigate()
-  const [subject, setSubject] = useState(quiz?.subject_id ?? subjects[0]?.[0] ?? '')
+  const [last, setLast] = useLastSubject()
+  const subject = quiz?.subject_id ?? last
+  const name = useSubject(quiz?.subject_id).data?.name
   const [picked, setPicked] = useState(questions)
   const [shelf, setShelf] = useState<'mine' | 'bank'>('mine')
   const save = useAction(
@@ -182,7 +166,7 @@ function Editor({
     setPicked(next)
   }
   return (
-    <Page title={quiz ? quiz.title : 'New quiz or worksheet'}>
+    <Page title={quiz ? quiz.title : 'New quiz or worksheet'} intro={name}>
       <form
         className="grid gap-5"
         onSubmit={(event) => {
@@ -202,16 +186,6 @@ function Editor({
             defaultValue={quiz?.title}
           />
           <Select
-            label="Subject"
-            value={subject}
-            disabled={Boolean(quiz)}
-            onChange={(event) => {
-              setSubject(event.target.value)
-              setPicked([])
-            }}
-            options={subjects}
-          />
-          <Select
             label="Type"
             name="kind"
             defaultValue={quiz?.kind ?? 'test'}
@@ -229,6 +203,16 @@ function Editor({
             defaultValue={quiz?.time_limit_minutes ?? ''}
             hint="Leave empty for no limit."
           />
+          {!quiz && (
+            <SubjectPicker
+              className="sm:col-span-2"
+              value={subject}
+              onChange={(id) => {
+                setLast(id)
+                setPicked([])
+              }}
+            />
+          )}
         </Card>
         <Section
           title={`${plural(picked.length, 'question')} chosen, ${plural(
@@ -297,26 +281,30 @@ function Editor({
             ['bank', 'The checked question bank'],
           ]}
         />
-        <QuestionShelf
-          key={`${shelf}${subject}`}
-          shelf={shelf}
-          subject={subject}
-          readOnly
-          extra={(question) => (
-            <Choice
-              checked={picked.some((q) => q.id === question.id)}
-              onChange={(event) =>
-                setPicked(
-                  event.target.checked
-                    ? [...picked, question]
-                    : picked.filter((q) => q.id !== question.id),
-                )
-              }
-            >
-              Use this question
-            </Choice>
-          )}
-        />
+        {subject ? (
+          <QuestionShelf
+            key={`${shelf}${subject}`}
+            shelf={shelf}
+            subject={subject}
+            readOnly
+            extra={(question) => (
+              <Choice
+                checked={picked.some((q) => q.id === question.id)}
+                onChange={(event) =>
+                  setPicked(
+                    event.target.checked
+                      ? [...picked, question]
+                      : picked.filter((q) => q.id !== question.id),
+                  )
+                }
+              >
+                Use this question
+              </Choice>
+            )}
+          />
+        ) : (
+          <Empty title="Choose a subject first" />
+        )}
       </Section>
     </Page>
   )

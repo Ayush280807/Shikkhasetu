@@ -26,7 +26,8 @@ export function useOpenQuiz() {
 }
 
 export function PracticePage() {
-  const subjects = useMySubjects()
+  const [params] = useSearchParams()
+  const subjects = useMySubjects(params.get('subject'))
   return (
     <Page
       title="Practice"

@@ -1,4 +1,12 @@
-import { AppError, embed, generate, must } from '../_shared/control.ts'
+import {
+  AppError,
+  clip,
+  embed,
+  estimateTokens,
+  generate,
+  inputRoom,
+  must,
+} from '../_shared/control.ts'
 import { type Context, endpoint, readId, readText } from '../_shared/http.ts'
 import { chooseLanguage, greetingReply, type Language } from '../_shared/language.ts'
 import {
@@ -10,8 +18,6 @@ import {
   type TutorContext,
 } from './prompt.ts'
 
-/** Sources less similar than this are treated as unrelated. Tune it with real documents. */
-const MIN_SIMILARITY = 0.3
 const SUMMARISE_AFTER = 12
 
 async function findSources(
@@ -21,22 +27,30 @@ async function findSources(
   question: string,
   subject: string | null,
 ) {
-  const [vector] = await embed(context, { user, key: `${key}:search`, purpose: 'search' }, [
-    question.slice(0, 4000),
-  ])
+  const { vectors, minSimilarity } = await embed(
+    context,
+    { user, key: `${key}:search`, purpose: 'search' },
+    [question.slice(0, 4000)],
+  )
   const found = must(
     await context.db.rpc('search_knowledge', {
-      p_embedding: JSON.stringify(vector),
+      p_embedding: JSON.stringify(vectors[0]),
       p_query: question.slice(0, 500),
       p_subject: subject,
       p_limit: 5,
     }),
   ) as Source[]
-  return found.filter((source) => source.similarity >= MIN_SIMILARITY)
+  return found.filter((source) => source.similarity >= minSimilarity)
 }
 
 /** Replaces older messages with short notes, so later requests stay small. */
-async function summarise(context: Context, user: string, session: string, tutor: TutorContext) {
+async function summarise(
+  context: Context,
+  user: string,
+  session: string,
+  tutor: TutorContext,
+  room: number,
+) {
   const covered = tutor.summary?.covers ?? 0
   const older = must(
     await context.db
@@ -50,6 +64,8 @@ async function summarise(context: Context, user: string, session: string, tutor:
   const last = older.at(-1)
   if (!last) return
   let notes = ''
+  // Some room is needed for the instructions.
+  const each = Math.min(600, Math.floor((room - 500) / (older.length + 1)))
   const stream = generate(
     context,
     { user, key: `summary:${session}:${last.id}`, purpose: 'summary', slot: 'default' },
@@ -59,8 +75,8 @@ async function summarise(context: Context, user: string, session: string, tutor:
       turns: [
         {
           role: 'user',
-          content: `Earlier notes:\n${tutor.summary?.text ?? 'None'}\n\nConversation:\n${older
-            .map((m) => `${m.role}: ${m.content.slice(0, 1500)}`)
+          content: `Earlier notes:\n${clip(tutor.summary?.text ?? 'None', each)}\n\nConversation:\n${older
+            .map((m) => `${m.role}: ${clip(m.content, each)}`)
             .join('\n')}`,
         },
       ],
@@ -85,9 +101,11 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
   const session = readId(body.session_id, 'session_id')
   const question = readText(body.message, 'Your message', 6000)
 
-  const tutor = must(
-    await context.db.rpc('tutor_context', { p_user: user, p_session: session }),
-  ) as TutorContext | null
+  const [found, room] = await Promise.all([
+    context.db.rpc('tutor_context', { p_user: user, p_session: session }),
+    inputRoom(context),
+  ])
+  const tutor = must(found) as TutorContext | null
   if (!tutor) throw new AppError(404, 'not_found', 'This conversation no longer exists.')
   const language: Language = chooseLanguage(question, tutor.language)
 
@@ -124,6 +142,9 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
     } catch {
       searchFailed = true
     }
+    // The best sources that fit, with some room left for the conversation so far.
+    let left = 0.6 * (room - estimateTokens(buildSystemPrompt(tutor, language, []) + question))
+    sources = sources.filter((source) => (left -= estimateTokens(source.content) + 40) >= 0)
   }
 
   const stream = generate(
@@ -180,7 +201,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
         })
         if (tutor.waiting + 2 >= SUMMARISE_AFTER) {
           context.background(
-            summarise(context, user, session, tutor).catch((error) =>
+            summarise(context, user, session, tutor, room).catch((error) =>
               console.error('summary', (error as Error).message),
             ),
           )

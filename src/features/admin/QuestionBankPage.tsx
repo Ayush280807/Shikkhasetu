@@ -1,10 +1,12 @@
+import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import { QuestionGenerator } from '@/components/QuestionGenerator'
+import { SubjectPicker, useLastSubject } from '@/components/SubjectPicker'
 import { Button } from '@/components/ui/Button'
-import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
+import { ActionError, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Select, TextField } from '@/components/ui/fields'
-import { Card, Page } from '@/components/ui/Page'
-import { type Subject, useSubjects, useUnits } from '@/features/student/academics'
+import { Card, List, Page, Section } from '@/components/ui/Page'
+import { type Subject, useSubject, useUnits } from '@/features/student/academics'
 import { QuestionEditor } from '@/features/teacher/QuestionEditor'
 import { QuestionShelf } from '@/features/teacher/QuestionShelf'
 import type { Shelf } from '@/features/teacher/questions'
@@ -15,21 +17,80 @@ import { plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
 export function QuestionBankPage() {
-  const subjects = useSubjects()
+  const [chosen, setChosen] = useLastSubject()
+  const subject = useSubject(chosen)
   return (
     <Page
       title="Question bank"
       intro="Students practise with bank questions, so check the question and its answer before you add one."
     >
-      <Loaded query={subjects}>
-        {(list) => (list.length ? <Bank subjects={list} /> : <Notice>Add a subject first.</Notice>)}
-      </Loaded>
+      <SubjectPicker value={chosen} onChange={setChosen} />
+      {subject.data ? (
+        <Bank key={chosen} chosen={subject.data} />
+      ) : (
+        <DraftList onChoose={setChosen} />
+      )}
     </Page>
   )
 }
 
-function Bank({ subjects }: { subjects: Subject[] }) {
-  const [subject, setSubject] = useState(subjects[0]!.id)
+/** Subjects that have shared drafts, so nobody has to look through every paper. */
+function DraftList({ onChoose }: { onChoose: (subject: string) => void }) {
+  const drafts = useQuery({
+    queryKey: ['questions', 'subjects-with-drafts'],
+    queryFn: async () => {
+      const rows = await load<{ subject_id: string }[]>(
+        db()
+          .from('questions')
+          .select('subject_id')
+          .eq('in_bank', false)
+          .is('owner_id', null)
+          .limit(1000),
+      )
+      const ids = [...new Set(rows.map((row) => row.subject_id))]
+      if (!ids.length) return []
+      const subjects = await load<Pick<Subject, 'id' | 'name' | 'code'>[]>(
+        db().from('subjects').select('id, name, code').in('id', ids).order('name'),
+      )
+      return subjects.map((subject) => ({
+        ...subject,
+        count: rows.filter((row) => row.subject_id === subject.id).length,
+      }))
+    },
+  })
+  return (
+    <Section title="Drafts to check">
+      <Loaded query={drafts}>
+        {(list) =>
+          list.length ? (
+            <List>
+              {list.map((subject) => (
+                <li key={subject.id}>
+                  <button
+                    type="button"
+                    onClick={() => onChoose(subject.id)}
+                    className="flex w-full cursor-pointer justify-between gap-3 px-5 py-4 text-left hover:bg-mist"
+                  >
+                    <span>
+                      <span className="block font-semibold text-navy">{subject.name}</span>
+                      <span className="text-sm text-slate">{subject.code}</span>
+                    </span>
+                    {plural(subject.count, 'draft')}
+                  </button>
+                </li>
+              ))}
+            </List>
+          ) : (
+            <Empty title="No shared drafts">Choose a stream and a subject to add questions.</Empty>
+          )
+        }
+      </Loaded>
+    </Section>
+  )
+}
+
+function Bank({ chosen }: { chosen: Subject }) {
+  const subject = chosen.id
   const [shelf, setShelf] = useState<Shelf>('drafts')
   const [panel, setPanel] = useState<'write' | 'ai' | 'import' | null>(null)
   const toggle = (name: typeof panel) => setPanel(panel === name ? null : name)
@@ -48,7 +109,6 @@ function Bank({ subjects }: { subjects: Subject[] }) {
         <Card>
           {panel === 'write' && (
             <QuestionEditor
-              key={subject}
               subject={subject}
               question={null}
               canApprove
@@ -57,8 +117,7 @@ function Bank({ subjects }: { subjects: Subject[] }) {
           )}
           {panel === 'ai' && (
             <QuestionGenerator
-              subjects={subjects}
-              subject={subject}
+              subjects={[chosen]}
               makeQuiz={false}
               onDone={() => {
                 setPanel(null)
@@ -69,25 +128,18 @@ function Bank({ subjects }: { subjects: Subject[] }) {
           {panel === 'import' && <Import subject={subject} onDone={() => setShelf('drafts')} />}
         </Card>
       )}
-      <div className="grid gap-4 sm:grid-cols-2">
-        <Select
-          label="Subject"
-          value={subject}
-          onChange={(event) => setSubject(event.target.value)}
-          options={subjects.map((s) => [s.id, s.name])}
-        />
-        <Select
-          label="Show"
-          value={shelf}
-          onChange={(event) => setShelf(event.target.value as Shelf)}
-          options={[
-            ['drafts', 'Shared drafts to check'],
-            ['mine', 'Your drafts'],
-            ['bank', 'In the question bank'],
-          ]}
-        />
-      </div>
-      <QuestionShelf key={`${shelf}${subject}`} shelf={shelf} subject={subject} canApprove />
+      <Select
+        label="Show"
+        className="max-w-md"
+        value={shelf}
+        onChange={(event) => setShelf(event.target.value as Shelf)}
+        options={[
+          ['drafts', 'Shared drafts to check'],
+          ['mine', 'Your drafts'],
+          ['bank', 'In the question bank'],
+        ]}
+      />
+      <QuestionShelf key={shelf} shelf={shelf} subject={subject} canApprove />
     </>
   )
 }

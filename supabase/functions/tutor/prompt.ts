@@ -24,6 +24,8 @@ export type TutorContext = {
     version: string
     verified: boolean
     units: { number: number; title: string; content: string }[]
+    /** Topics of the important questions, when the official units have not been added. */
+    topics: string[]
   } | null
   summary: { text: string; covers: number } | null
   messages: { id: number; role: 'user' | 'assistant'; content: string }[]
@@ -74,14 +76,17 @@ export function buildSystemPrompt(context: TutorContext, language: Language, sou
   const { subject, memory } = context
   const parts = [rules]
   if (subject) {
+    const outline = subject.units.length
+      ? `Syllabus outline, version "${subject.version}", ${
+          subject.verified
+            ? 'checked against the official source by an administrator'
+            : 'NOT YET VERIFIED by an administrator. Say this if the student asks what is officially in the syllabus'
+        }:
+${subject.units.map((unit) => `Unit ${unit.number}: ${unit.title}. ${unit.content}`).join('\n')}`
+      : `The official outline of this paper ("${subject.version}") has not been added. If the student asks what is officially in the syllabus, say so and point to the university's website.
+Topics that ShikkhaSetu's own practice questions cover. This list is NOT official: ${subject.topics.join('; ')}`
     parts.push(
-      `Subject: ${subject.name} (${subject.code}), semester ${subject.semester}, ${subject.university}.
-Syllabus outline, version "${subject.version}", ${
-        subject.verified
-          ? 'checked against the official source by an administrator'
-          : 'NOT YET VERIFIED by an administrator. Say this if the student asks what is officially in the syllabus'
-      }:
-${subject.units.map((unit) => `Unit ${unit.number}: ${unit.title}. ${unit.content}`).join('\n')}`,
+      `Subject: ${subject.name} (${subject.code}), semester ${subject.semester}, ${subject.university}.\n${outline}`,
     )
   }
   parts.push(`Mode: ${modes[context.mode]}`, `Level: ${levels[context.level]}`)

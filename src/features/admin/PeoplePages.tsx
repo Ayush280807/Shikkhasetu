@@ -19,6 +19,7 @@ type Overview = Record<
   | 'documents_approved'
   | 'documents_waiting'
   | 'unverified_syllabi'
+  | 'unchecked_sets'
   | 'open_reports'
   | 'bank_questions'
   | 'spent_usd'
@@ -45,6 +46,11 @@ export function AdminHomePage() {
               count: o.unverified_syllabi,
               label: 'Syllabus versions to verify',
               to: '/admin/academic',
+            },
+            {
+              count: o.unchecked_sets,
+              label: 'Sets of important questions to check',
+              to: '/admin/important-questions?show=unverified',
             },
             { count: o.documents_waiting, label: 'Documents to review', to: '/admin/documents' },
             { count: o.open_reports, label: 'Content reports to answer', to: '/admin/reports' },

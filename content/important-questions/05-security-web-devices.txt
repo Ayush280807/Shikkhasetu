@@ -1,0 +1,371 @@
+# Security, networks and the web, devices and design.
+
+## cryptography | Cryptography and network security
+> cryptography and network security; cryptology; cryptography and cyber security; quantum cryptography and network security
+a* Basics | Which key does a sender use to encrypt a message in public-key encryption? | The receiver's public key.
+a AES | How many rounds has AES with a 128-bit key? | 10
+a* Hashing | What does collision resistance mean? | It is not practical to find two inputs with the same hash.
+a DES | What is the effective key length of DES? | 56 bits
+a Signatures | Which key makes a digital signature? | The signer's private key.
+b* RSA | Encrypt $M=5$ with RSA for $p=3$, $q=11$, $e=7$, then decrypt it. | $n=33$, $\phi=20$, $d=3$; $C=5^7\bmod33=14$; $14^3\bmod33=5$
+b* Diffie-Hellman | Find the shared key for $p=23$, $g=5$, $a=6$, $b=15$ and explain the man-in-the-middle attack. | public values 8 and 19; key 2; no proof of identity, so sign the values
+b Classical ciphers | Encrypt "ATTACK" with a Caesar shift of 3 and explain how such ciphers are broken. | DWWDFN; 25 keys; letter frequencies
+b Modes | Compare ECB, CBC and CTR modes. | equal blocks show in ECB; chaining and IV; stream of blocks, parallel
+b Authentication | Explain a message authentication code and compare it with a digital signature. | shared key; integrity; non-repudiation only with a signature
+c* Block ciphers | (a) Explain the Feistel structure and one round of DES. (b) Describe the four steps of an AES round. (c) Compare DES, triple DES and AES. | halves and round function; SubBytes, ShiftRows, MixColumns, AddRoundKey; key and block size
+c* Network security | (a) Explain the TLS handshake. (b) Describe IPsec with AH and ESP in transport and tunnel mode. (c) Compare types of firewall. | certificate, key exchange, session keys; integrity and secrecy; packet, stateful, application
+c Trust | (a) Describe X.509 certificates and certificate authorities. (b) Explain Kerberos. (c) How does PGP protect e-mail? | binding of name and key; tickets; sign, compress, encrypt
+
+## quantum-cryptography | Quantum-safe cryptography
+> quantum cryptography and network security; cryptology
+a* Threat | Which quantum algorithm would break RSA on a large quantum computer? | Shor's algorithm.
+a BB84 | What does the BB84 protocol share between two people? | A secret key.
+a Physics | What does the no-cloning theorem say? | An unknown quantum state cannot be copied exactly.
+b* BB84 | Explain the steps of BB84. | random bits and bases; measure; compare bases; check errors; shorten the key
+b Threat | What does Grover's algorithm mean for symmetric keys? | square-root speed-up; use 256-bit keys
+b Post-quantum methods | Name three families of post-quantum cryptography and the hard problem of one. | lattice, hash, code based; learning with errors
+c* Key distribution | (a) How does BB84 show an eavesdropper? (b) What error rate does intercept-and-resend cause? (c) Discuss practical limits. | disturbance; 25 %; distance, detectors, need for authentication
+c Migration | (a) Compare quantum key distribution and post-quantum cryptography. (b) Plan the change for a bank. (c) What is "store now, decrypt later"? | special hardware or software; list, rank, replace; long-lived secrets
+
+## information-security | Information security
+> information security; data security and access control; infrastructure security
+a* Goals | What do the letters CIA stand for in security? | Confidentiality, integrity and availability.
+a Access | What does least privilege mean? | Each user gets only the rights needed for the work.
+a* Passwords | Why is a salt added before a password is hashed? | So that equal passwords give different stored values and ready-made tables do not work.
+a Models | Which rule does the Bell-LaPadula model use to protect secrecy? | No read up, no write down.
+b* Access control | Compare discretionary, mandatory and role-based access control. | owner decides; labels; roles; example for each
+b Authentication | Explain multi-factor authentication and its factors. | know, have, are; one-time codes; phishing risks
+b Models | Compare the Bell-LaPadula and Biba models. | secrecy and integrity; opposite rules
+b Databases | Explain SQL injection and how to prevent it. | input becomes code; parameterised queries; least privilege; checks
+c* Secure design | (a) State Saltzer and Schroeder's design principles. (b) Apply five of them to an online exam system. (c) What is defence in depth? | fail-safe defaults, open design, separation; several layers
+c Infrastructure | (a) Draw a secure network for a college. (b) Explain firewall, DMZ, IDS and VPN. (c) How are servers hardened and backed up? | zones; monitor or block; patches, few services, tested backups
+
+## security-management | Security management and risk
+> information security management system; security operations management; security assessment and risk analysis
+a* Standards | Which ISO standard sets requirements for an information security management system? | ISO/IEC 27001
+a Risk | How is annual loss expectancy found? | Single loss expectancy × yearly rate of occurrence.
+a* Operations | What does a SIEM do? | It collects and connects logs to find security events.
+b* Risk | An asset is worth ₹10,00,000, a flood would damage 25 % of it and happens once in 10 years. Find SLE and ALE. | ₹2,50,000; rate 0.1; ₹25,000 a year; limit for a control's cost
+b Cycle | Explain the plan-do-check-act cycle for an ISMS. | policy and risk; controls; audit; improvement
+b Treatment | Explain the four ways to treat a risk. | avoid, reduce, share, accept; one example each
+c* Incidents | (a) Describe the phases of incident response. (b) Apply them to a ransomware case. (c) What goes into the report afterwards? | prepare, detect, contain, remove, recover, learn; isolate, restore; timeline and actions
+c Assessment | (a) Compare vulnerability assessment and penetration testing. (b) Explain qualitative and quantitative risk analysis. (c) Describe a security operations centre. | list and proof with written permission; matrix or money; people, process, tools
+
+## cyber-security | Cyber security
+> cyber security; cryptography and cyber security; surveillance and cyber security; cyber security law and ethics; cyber security in blockchain technology
+a* Attacks | What is phishing? | Tricking people with false messages into giving secrets or opening harmful files.
+a Malware | How does a worm differ from a virus? | A worm spreads by itself; a virus needs a host file.
+a* Availability | What does a DDoS attack do? | It floods a service from many machines so that users cannot reach it.
+a Defence | Give one sign of a phishing e-mail. | For example, a sender address or link that does not match the real organisation.
+b* Attacks | Explain five kinds of cyber attack and one defence for each. | phishing, malware, DDoS, man in the middle, password guessing; training, updates, filters, TLS, MFA
+b Social engineering | Why does social engineering work? | trust, fear, hurry; check by another channel
+b Intrusion detection | Compare signature-based and anomaly-based detection. | known patterns; unusual behaviour; false alarms
+b Surveillance | Discuss the balance between surveillance and privacy. | purpose, law, limits, oversight, data kept for a short time
+c* Protection | (a) Explain the layers of protection for a small company. (b) Write a password and backup policy. (c) How would you train staff? | device, network, people; long unique passwords, MFA; 3-2-1 copies
+c Cyber crime | (a) Classify cyber crimes with examples. (b) Explain identity theft and financial fraud. (c) What should a victim in India do first? | against people, property, State; save proof; call 1930 and report on the national portal
+
+## blockchain | Blockchain
+> blockchain technology; blockchain and cryptocurrency; blockchain technologies; block chain; cyber security in blockchain technology
+a* Blocks | What links a block to the block before it? | The hash of the previous block's header.
+a Consensus | What does a miner search for in proof of work? | A nonce that makes the block hash smaller than the target.
+a* Merkle tree | What does the Merkle root represent? | All transactions of the block in one hash.
+a Contracts | What is a smart contract? | A program stored on a blockchain that runs when its conditions are met.
+b* Structure | Draw the structure of a block and explain why changing an old block is hard. | header fields; hashes change; redo the work for all later blocks
+b Types | Compare public, private and consortium blockchains. | who may read, write and agree; speed; trust
+b* Consensus | Compare proof of work, proof of stake and practical Byzantine fault tolerance. | energy, stake, votes; faults tolerated less than one third
+b Double spending | How does Bitcoin prevent double spending? | shared ledger; longest chain; confirmations
+c* Applications | (a) Design a blockchain for degree certificates. (b) What goes on the chain and what stays off it? (c) When is an ordinary database better? | hash and signature; personal data off chain; one trusted owner
+c Security | (a) Explain the 51 % attack and Sybil attack. (b) Describe common smart contract faults. (c) How are wallets and keys protected? | majority of power; re-entrancy, unchecked input; hardware wallet, backup
+
+## ethical-hacking | Ethical hacking
+> ethical hacking
+a* Law | What must an ethical hacker have before testing a system? | Written permission from its owner, with a clear scope.
+a Phases | What is the first phase of a penetration test? | Planning and reconnaissance (collecting information).
+a* Types | What is grey-box testing? | Testing with partial knowledge of the system.
+b* Phases | Describe the phases of a penetration test. | scope, information, scanning, proof of weakness, report, retest
+b Web | Explain cross-site scripting and its prevention. | script from input runs in another user's browser; output encoding, content security policy
+b Reports | What should a good test report contain? | summary, risk level, proof, repair advice, no secret data left open
+c* Weaknesses | (a) Discuss five items of the OWASP Top 10. (b) Show how each is prevented. (c) How are weaknesses rated with CVSS? | access control, injection, configuration; design rules; score 0 to 10
+c Ethics | (a) Compare white, grey and black hat hackers. (b) Explain responsible disclosure. (c) Which parts of Indian law apply to unauthorised access? | permission; private report and time to repair; IT Act, sections 43 and 66
+
+## digital-forensics | Digital forensics
+> digital forensics
+a* Evidence | Why is a hash taken of a disk image? | To prove that the copy has not changed.
+a Order | Which should be collected first: RAM contents or hard-disk files? | RAM contents, because they vanish first.
+a* Custody | What is a chain of custody? | A record of who held the evidence, when and why.
+b* Process | Explain the steps of a digital investigation. | identify, preserve, collect, examine, analyse, report
+b Tools | What does a write blocker do? | reads without changing; needed for imaging; hash before and after
+b Files | How can deleted files be recovered? | directory entry removed, data remains; file carving; limits on SSDs
+c* Investigation | (a) Plan the examination of a seized laptop. (b) What can be learnt from logs, browser data and metadata? (c) How is a report written for a court? | image, notes; timeline; plain facts, method, limits
+c Mobile and network | (a) Compare disk, mobile and network forensics. (b) Discuss encryption and cloud data. (c) Which rules in India cover electronic evidence? | sources and tools; legal requests; certificate for electronic records under the evidence law
+
+## malware-analysis | Malware analysis
+> malware analysis
+a* Types | What does ransomware do? | It encrypts files and demands payment.
+a Methods | What is static analysis? | Studying a program without running it.
+a* Safety | Where should a suspicious file be examined? | In an isolated virtual machine without a normal network link.
+b* Methods | Compare static and dynamic analysis. | strings, imports, disassembly; behaviour in a sandbox; strengths
+b Signs | What are indicators of compromise? | hashes, addresses, file names, registry changes; use in detection
+b Hiding | Why do malware writers pack programs, and how do analysts notice it? | smaller and hidden code; high entropy, few imports; unpack in a safe place
+c* Lab | (a) Design a safe analysis lab. (b) List the steps from receiving a sample to the report. (c) How do findings become detection rules? | snapshots, isolation; hash, static, dynamic; patterns tested against clean files
+c Defence | (a) Describe how a worm spreads in a network. (b) Explain antivirus, behaviour blocking and application control. (c) Plan recovery after ransomware. | weak service; signatures, actions, allowed list; isolate, rebuild, restore clean backups
+
+## steganography | Steganography and watermarking
+> steganography and watermarking
+a* Basics | How does steganography differ from cryptography? | It hides that a message exists; cryptography hides its meaning.
+a Images | What does LSB stand for in image hiding? | Least significant bit.
+a Watermarks | What is a robust watermark? | One that survives compression, cropping and similar changes.
+b* LSB | Explain LSB hiding and find how many bytes fit in a 512×512 grey image with one bit per pixel. | replace last bits; 32,768 bytes; easy to detect or destroy
+b Quality | Which measures show the quality of a marked image? | MSE, PSNR; eye tests
+b Uses | Compare fragile and robust watermarks. | proof of change; proof of ownership
+c* Methods | (a) Compare spatial and frequency-domain methods. (b) Explain hiding in DCT coefficients. (c) Discuss the balance of capacity, robustness and invisibility. | pixels or coefficients; middle frequencies; three-way trade-off
+c Detection | (a) What is steganalysis? (b) Explain a statistical attack on LSB hiding. (c) Discuss lawful and harmful uses. | find hidden data; pairs of values; copyright, privacy, crime
+
+## cloud-computing | Cloud computing
+> cloud computing
+a* Models | Which service model gives virtual machines: IaaS, PaaS or SaaS? | IaaS
+a Virtualisation | What does a hypervisor do? | It creates and runs virtual machines on one physical machine.
+a* Features | What is elasticity in the cloud? | Resources grow or shrink with the demand.
+a Deployment | What is a hybrid cloud? | A mix of private and public clouds that work together.
+b* Models | Compare IaaS, PaaS and SaaS with examples and the user's duties. | who manages what; virtual server, app platform, e-mail service
+b Virtualisation | Compare type 1 and type 2 hypervisors, and containers. | on hardware or on an OS; shared kernel; size and start time
+b Agreements | A service promises 99.9 % availability. How much downtime is allowed in a 30-day month? | $0.001\times43200=43.2$ minutes; credits; what is excluded
+b Storage | Compare object, block and file storage. | keys and metadata; disks; shared folders
+c* Architecture | (a) State the NIST definition and five characteristics. (b) Draw a cloud reference architecture. (c) Explain load balancing and auto-scaling. | on demand, network access, pooling, elasticity, measured service; health checks, rules
+c Security and cost | (a) Explain the shared responsibility model. (b) List five cloud risks and controls. (c) Compare the costs of owning servers and renting them. | provider and customer; wrong settings, keys, isolation; capital and running cost
+c New directions | (a) Explain serverless computing. (b) Compare cloud, fog and edge computing. (c) Choose one for a village health sensor network. | functions, pay per use; place and delay; weak network needs local work
+
+## internet-of-things | Internet of Things
+> internet of things; iot application and design; smart sensors and internet of things; iot and artificial intelligence
+a* Protocols | Which messaging pattern does MQTT use? | Publish and subscribe through a broker.
+a Hardware | What is an actuator? | A device that turns a signal into action, such as a motor or valve.
+a* Addressing | Why is IPv6 useful for IoT? | It has enough addresses for a very large number of devices.
+a Networks | Which has the longest range: Bluetooth, Zigbee or LoRaWAN? | LoRaWAN
+b* Architecture | Explain the layers of an IoT system. | sensing, network, processing, application; example
+b* Protocols | Compare MQTT, CoAP and HTTP. | TCP or UDP; publish or request; message size; quality levels
+b Boards | Compare Arduino and Raspberry Pi. | microcontroller and small computer; pins, power, operating system
+b Links | Compare Wi-Fi, Bluetooth Low Energy, Zigbee and LoRaWAN. | range, speed, energy, use
+c* Design | (a) Design an IoT system for a greenhouse, flood alarm or classroom. (b) Choose sensors, board, link and cloud. (c) How will it save energy and work when the link fails? | block diagram; reasons; sleep, local store and later sending
+c Security | (a) List the weak points of IoT devices. (b) How can each be reduced? (c) Discuss privacy in a smart home. | default passwords, no updates, open ports; unique keys, signed updates; least data
+c Data | (a) How is sensor data collected, cleaned and stored? (b) Explain edge analytics. (c) Use a simple model to find faults in a machine. | sampling, filter, time stamps; less traffic; threshold or learnt pattern
+
+## wireless-sensor-networks | Ad hoc and wireless sensor networks
+> wireless sensor networks; ad hoc and sensor networks; telemetry and wireless sensor networks
+a* Energy | Which task usually uses most energy in a sensor node? | Radio communication.
+a Routing | Is AODV proactive or reactive? | Reactive: it finds a route when needed.
+a* Problems | What is the hidden terminal problem? | Two nodes that cannot hear each other send to the same receiver and collide.
+b* Routing | Compare DSDV, DSR and AODV. | tables; source route; next hop; overhead and delay
+b Media access | Explain how RTS and CTS reduce collisions, and the exposed terminal problem. | reservation; silence of neighbours; needless waiting
+b Clustering | Explain the LEACH protocol. | rounds; chance to be head; head collects and sends
+c* Sensor networks | (a) Draw the parts of a sensor node. (b) Discuss design issues of a sensor network. (c) Describe S-MAC and data-centric routing. | sensing, processing, radio, power; lifetime, size, faults; sleep times, directed diffusion
+c Localisation and safety | (a) Explain localisation with trilateration. (b) Describe time synchronisation. (c) List attacks on sensor networks. | three distances; reference broadcast; sinkhole, wormhole, node capture
+
+## mobile-computing | Mobile computing
+> mobile computing; mobile computing and applications
+a* Cells | Why are frequencies reused in distant cells? | To serve more users with a limited band.
+a Mobile IP | What is a care-of address? | The temporary address of a mobile node in a foreign network.
+a* GSM | Which GSM database holds the permanent data of a subscriber? | HLR (home location register).
+b* Mobile IP | Explain agent discovery, registration and tunnelling. | home and foreign agent; care-of address; triangle routing
+b Handover | Compare hard and soft handover. | break before make; make before break; systems
+b TCP | Why does ordinary TCP perform badly on wireless links? | loss taken as congestion; snooping, split connection
+c* GSM | (a) Draw the GSM architecture. (b) Describe how a call reaches a mobile phone. (c) Explain location update. | BSS, NSS, OSS; HLR, VLR, paging; moving to a new area
+c Data and power | (a) Explain data broadcasting and caching for mobile users. (b) How do 4G and 5G differ? (c) How can an app save battery? | push and pull; delay, speed, small cells; fewer wake-ups, batching
+
+## mobile-app-development | Mobile application development
+> mobile applications and services; mobile application and services; mobile application development
+a* Android | Name the four main Android app components. | Activity, service, broadcast receiver and content provider.
+a Files | What does the Android manifest describe? | The app's components, permissions and needed features.
+a* Types | What is a hybrid app? | One built with web technology inside a native shell.
+b* Life cycle | Explain the life cycle of an Android activity. | create, start, resume, pause, stop, destroy; save state
+b Storage | Compare preferences, files, SQLite and cloud storage. | size, structure, sharing, offline use
+b Types | Compare native, hybrid and progressive web apps. | speed, cost, device access, updates
+c* Design | (a) Design an attendance or bus-tracking app with screens. (b) Choose storage and web services. (c) How will it work offline? | user stories; REST; queue and later sync
+c Quality | (a) Explain permissions and secure storage. (b) How is an app tested on many devices? (c) Describe publishing and updating. | ask when needed; emulators and real phones; signing, staged release
+
+## web-technology | Web technology
+> web and internet technology; internet technology; web technology; web design and development; full stack for web technology
+a* HTTP | Which HTTP method should not change data on the server? | GET
+a CSS | Which has higher priority: an id selector or a class selector? | An id selector.
+a* JavaScript | What does `===` compare? | Value and type.
+a Status codes | What does status code 404 mean? | The page or resource was not found.
+a Forms | Where must form input always be checked? | On the server (checks in the browser only help the user).
+b* HTTP | Explain an HTTP request and response with status code groups. | method, headers, body; 1xx to 5xx; stateless
+b* State | Compare cookies, sessions and local storage. | place, size, life; security flags
+b CSS | Explain the box model and responsive design. | margin, border, padding; flexible grid, media queries
+b XML and JSON | Compare XML and JSON with one record in both. | tags, schema; shorter, maps to objects
+c* Browser code | (a) Explain the document object model. (b) Write a page that checks a registration form. (c) Explain asynchronous requests. | tree; events; fetch without reload
+c* Server side | (a) Explain three-tier architecture. (b) Write steps to insert form data in a database safely. (c) Describe a REST service for student records. | presentation, logic, data; parameterised query; URLs, methods, codes
+c Internet | (a) Trace what happens after a URL is typed. (b) Compare HTTP and HTTPS. (c) Explain two web attacks and their prevention. | DNS, TCP, TLS, render; certificate; XSS and CSRF
+
+## full-stack-development | Full-stack development
+> full stack for web technology
+a* Front end | What does a component mean in a front-end framework? | A reusable part of the screen with its own logic.
+a Back end | What is middleware in a web server? | Code that runs between receiving a request and sending the answer.
+a Tools | What is version control used for? | To keep the history of code and let people work together.
+b* State | Explain props and state in a component with an example. | passed in; changes inside; render again
+b APIs | Compare REST and GraphQL. | many URLs; one endpoint and a query; over-fetching
+b Sign-in | Compare session cookies and tokens for sign-in. | server memory; signed data; ending a session
+c* Application | (a) Design a full-stack task manager with its tables, API and screens. (b) Where are checks made? (c) How is it tested? | CRUD; both sides, server decides; unit, integration, end to end
+c Delivery | (a) Explain containers and continuous integration. (b) How are secrets kept out of code? (c) What would you monitor after release? | same surroundings, automatic tests; environment settings; errors, speed, use
+
+## quantum-computing | Quantum computing
+> quantum computing
+a* Qubits | How many basis states has a register of $n$ qubits? | $2^n$
+a Gates | What does the Hadamard gate do to $|0\rangle$? | It gives $(|0\rangle+|1\rangle)/\sqrt2$.
+a* Algorithms | What speed-up does Grover's search give? | About $\sqrt N$ steps instead of $N$.
+a Measurement | In the state $\frac{1}{\sqrt3}|0\rangle+\sqrt{\frac23}|1\rangle$, what is the chance of measuring 1? | $2/3$
+b* Gates | Write the matrices of X, Z, H and CNOT and show their action. | flip, phase, equal mix; controlled flip; all are unitary
+b* Entanglement | Make a Bell state from $|00\rangle$ and explain why it is entangled. | H then CNOT; $(|00\rangle+|11\rangle)/\sqrt2$; cannot be written as a product
+b Bloch sphere | Explain the Bloch sphere. | two angles; pure states on the surface; gates are rotations
+b Teleportation | Explain quantum teleportation. | shared Bell pair; two classical bits; no faster-than-light message
+c* Algorithms | (a) Explain the Deutsch-Jozsa algorithm. (b) Describe Grover's search with its two reflections. (c) How many steps are best for $N=4$? | one query; mark and invert about the mean; one step finds it
+c Shor's algorithm | (a) Explain the quantum Fourier transform. (b) Outline Shor's algorithm. (c) What does it mean for present encryption? | phases; order finding; RSA at risk, new methods
+c Machines | (a) Compare two ways to build qubits. (b) Explain decoherence and noise. (c) Why is error correction needed? | superconducting, ions; loss of phase; several physical qubits for one logical qubit
+
+## information-theory | Information theory and coding
+> information theory and coding; error correcting codes
+a* Entropy | Find the entropy of a source with probabilities 1/2, 1/4, 1/8, 1/8. | 1.75 bits per symbol
+a Channels | What is the capacity of a noiseless binary channel? | 1 bit per use
+a* Codes | How many errors can a code with minimum distance 3 correct? | 1
+a Codes | What is the code rate of a (7,4) Hamming code? | 4/7
+b* Source coding | Find a Huffman code for probabilities 0.4, 0.2, 0.2, 0.1, 0.1 and its efficiency. | average 2.2 bits; entropy 2.12; about 96 %
+b* Channels | Derive the capacity of a binary symmetric channel. | $C=1-H(p)$; zero at $p=0.5$; equal inputs
+b Linear codes | Explain generator and parity-check matrices. | $c=mG$; $GH^T=0$; syndrome
+b Cyclic codes | Encode 1001 with $g(x)=x^3+x+1$ in systematic form. | multiply by $x^3$; remainder 110; code word 1001110
+c* Hamming codes | (a) Build the (7,4) Hamming code. (b) Correct one received word with one error. (c) Explain perfect codes. | parity positions; syndrome shows the place; spheres fill the space
+c Convolutional codes | (a) Describe a rate-1/2 encoder with its state diagram. (b) Draw the trellis. (c) Explain Viterbi decoding. | shift register; paths; keep the best path into each state
+c Shannon's theorems | (a) State the source and channel coding theorems. (b) Explain mutual information. (c) Find the capacity of a 3 kHz channel with a signal-to-noise ratio of 30 dB. | average length at least the entropy; reduction of uncertainty; about 29.9 kb/s
+
+## multimedia | Multimedia systems
+> multimedia systems; multimedia technology; multimedia system
+a* Compression | Is JPEG usually lossy or lossless? | Lossy.
+a Audio | How many bits per second does CD audio (44.1 kHz, 16 bits, stereo) need? | 1,411,200 bits per second
+a* Text | What does kerning adjust? | The space between two letters.
+b* Images | Compare bitmap and vector images. | pixels and shapes; scaling, size, editing
+b Coding | Encode AAAABBBCCD with run-length coding and discuss when it helps. | 4A3B2C1D; long runs; may grow otherwise
+b Synchronisation | What is synchronisation in multimedia? | order in time; lip-sync; time stamps
+c* Video | (a) Explain I, P and B frames. (b) Describe motion compensation. (c) Compare streaming and downloading. | key and predicted frames; vectors and difference; buffer and changing bit rate
+c Systems | (a) Describe the parts of a multimedia system. (b) Plan a multimedia lesson with all media. (c) Discuss storage and network needs. | capture, store, edit, show; story board; rates and delay
+
+## e-commerce | E-commerce and ERP
+> e commerce and erp; e commerce and digital payment system; e commerce; enterprise resource planning; e commerce and application
+a* Models | What does B2C mean? | Business to consumer.
+a ERP | What does an ERP system join together? | The main processes of an organisation in one shared database.
+a* Payments | What does UPI stand for? | Unified Payments Interface.
+b* Models | Compare B2B, B2C, C2C and C2B with examples. | parties; order size; example sites
+b Payments | Describe the steps of a card or UPI payment in an online shop. | customer, shop, gateway, banks; approval; settlement
+b ERP | List the modules of an ERP system and the benefits. | finance, HR, production, sales; one record, less repetition; cost of change
+c* Security | (a) List threats to an online shop. (b) Explain encryption, certificates and signatures in payments. (c) How is customer data protected? | fraud, theft, fake sites; TLS; least data, law
+c ERP projects | (a) Describe the life cycle of an ERP project. (b) Why do some fail? (c) Compare supply chain and customer relationship systems. | choose, map, test, train, go live; weak support, too many changes; suppliers and customers
+
+## human-computer-interaction | Human-computer interaction
+> human computer interaction; interactive interface design; prototyping interactive system
+a* Laws | What does Fitts's law predict? | The time needed to point at a target from its distance and size.
+a Usability | What is a mental model? | The user's idea of how a system works.
+a* Evaluation | How many usability heuristics did Nielsen list? | Ten.
+b* Heuristics | Explain five of Nielsen's heuristics with examples from an app. | visible status, undo, consistency, error prevention, recognition
+b Prototypes | Compare low- and high-fidelity prototypes. | paper and clickable; cost, speed, kind of feedback
+b Methods | Explain think-aloud testing. | tasks; users speak; observer notes; about five users find many problems
+c* User-centred design | (a) Describe the steps of user-centred design. (b) Make a persona and scenario for a rural student. (c) How would you test the design? | understand, specify, design, evaluate; needs and limits; tasks, time, errors
+c Models | (a) Explain the GOMS and keystroke-level models. (b) Discuss accessibility rules. (c) Compare interface styles: menu, form, command, direct manipulation. | operators and times; contrast, keyboard, screen reader; user type
+
+## design-thinking | Design thinking
+> design thinking; creative thinking process and design; design processes and perspectives; inclusive design; prototyping interactive system
+a* Stages | Name the five usual stages of design thinking. | Empathise, define, ideate, prototype and test.
+a Ideas | What is the main rule in the first part of brainstorming? | Do not judge ideas; collect many.
+a* Inclusion | What does inclusive design aim at? | Products that people with a wide range of abilities can use.
+b* Empathy | Describe three ways to learn about users. | interview, observation, empathy map; open questions
+b Problem | Write a good problem statement for students who miss the last bus. | user, need, insight; no solution inside; "how might we"
+b Inclusion | Explain permanent, temporary and situational limits with examples. | one arm, broken arm, holding a child; one solution helps all
+c* Project | (a) Apply the five stages to a water-saving problem in a hostel. (b) Show two sketches or prototypes in words. (c) What did the test change? | interviews; cheap model; feedback and next round
+c Creativity | (a) Explain SCAMPER, mind maps and lateral thinking. (b) Use one on a school bag. (c) Discuss barriers to creativity. | seven prompts; changed product; fear, habit, hurry
+
+## visual-design | Visual design, art and aesthetics
+> visual design and communication; aesthetics and arts; introduction to arts and aesthetics
+a* Elements | Name four elements of visual design. | Any four of line, shape, colour, texture, space, form and value.
+a Colour | What are complementary colours? | Colours opposite each other on the colour wheel.
+a* Indian art | From which State does Madhubani painting come? | Bihar (Mithila region).
+b* Principles | Explain balance, contrast, emphasis, rhythm and unity. | meaning and one example each
+b Type | How do typeface, size and spacing change reading? | serif, sans serif; line length; contrast
+b Rasa | Explain the idea of rasa in Indian aesthetics. | Bharata's Natyashastra; feeling shared with the audience; nine rasas in later tradition
+c* Communication | (a) Design a poster for a blood donation camp. (b) Explain its layout, colour and message. (c) How would you test it? | one message; order of reading; ask viewers
+c Art history | (a) Compare classical and modern art. (b) Describe two schools of Indian painting. (c) Discuss art as social comment. | aims and methods; Mughal, Rajput, Bengal school; example
+
+## game-design | Game design
+> games and applications design
+a* Loop | What is a game loop? | The repeated cycle of input, update and drawing.
+a Play | What does "flow" mean for a player? | Full attention, when challenge and skill are in balance.
+a Tools | What does a physics engine calculate? | Movement, forces and collisions.
+b* Elements | Explain rules, goals, feedback and rewards with one game. | clear goal; quick feedback; fair reward
+b Collisions | Compare bounding box and circle collision tests. | simple comparison; distance of centres; accuracy and cost
+b Levels | How is difficulty raised from level to level? | learn, practise, test; player data
+c* Design | (a) Write a short design document for a learning game. (b) Describe its characters, levels and scores. (c) How is it tested with players? | aim, audience; progress; watch, note, change
+c Technology | (a) Describe the parts of a game engine. (b) Explain path finding for enemies. (c) Discuss addiction and fair selling in games. | graphics, sound, input, scripts; A*; limits, no hidden costs
+
+## ar-vr | Augmented and virtual reality
+> augmented reality virtual reality and mixed reality; virtual reality
+a* Basics | How does augmented reality differ from virtual reality? | It adds digital objects to the real world; virtual reality replaces the view.
+a Tracking | What does 6DoF tracking measure? | Movement along three axes and rotation about three axes.
+a Comfort | Give one cause of sickness in virtual reality. | Delay between head movement and the picture (or motion seen but not felt).
+b* Tracking | Compare marker-based and markerless tracking. | known pattern; features of the scene, SLAM; accuracy
+b Displays | Compare optical and video see-through displays. | direct view; camera view; delay and brightness
+b Stereo view | How does a headset give depth? | two views; parallax; lens; focus conflict
+c* System | (a) Draw the parts of a VR system. (b) Design a virtual laboratory for one experiment. (c) How will you check that students learn? | tracking, rendering, display, input; steps and errors; test before and after
+c Applications | (a) Explain the reality-virtuality continuum. (b) Discuss AR in repair work and medicine. (c) Discuss safety and privacy. | real to virtual; overlay of steps; surroundings, camera data
+
+## gpu-computing | GPU computing
+> gpu computing
+a* Architecture | For which kind of work is a GPU better than a CPU? | The same operation on very many data items at once.
+a Terms | What is a kernel in GPU programming? | A function that runs on the GPU in many threads.
+a* Memory | Which is faster for a GPU thread: registers or global memory? | Registers.
+b* Architecture | Compare the design of a CPU and a GPU. | few strong cores with large caches; many simple cores; delay and throughput
+b Model | Explain threads, blocks and grids in CUDA. | groups; shared memory inside a block; ids give the data index
+b Transfer | When does copying data make a GPU program slower than the CPU one? | transfer time; small problem; keep data on the GPU
+c* Programming | (a) Explain the steps of a simple GPU program that adds two vectors. (b) What are barriers used for? (c) Compare CUDA and OpenCL. | allocate, copy, run, copy back; wait for all threads in a block; one maker or many
+c Performance | (a) Explain Amdahl's law for a program that is 90 % parallel. (b) Describe the GPU memory types. (c) Discuss branches inside a kernel. | at most 10 times; registers, shared, constant, global; both paths take time
+
+## wearable-devices | Wearable devices
+> wearable devices; wearable electronics
+a* Sensors | How does an optical heart-rate sensor work? | Light is reflected differently as blood volume changes with each beat.
+a Links | Which radio link do most wearables use to reach a phone? | Bluetooth Low Energy.
+a Motion | What does an accelerometer measure? | Acceleration (including the effect of gravity).
+b* Parts | Draw the block diagram of a fitness band. | sensors, controller, memory, radio, battery, display
+b Power | How can battery life be extended? | sleep, fewer samples, batching, efficient display
+b E-textiles | How can electronics be joined to fabric? | conductive yarn, printed tracks, small modules; washing, bending
+c* Design | (a) Design a wearable that warns of falls in old people. (b) Choose sensors and the method of detection. (c) How are false alarms reduced? | acceleration and posture; threshold or model; ask the user before calling
+c Trust | (a) Discuss accuracy and medical claims. (b) Explain privacy of health data. (c) Discuss comfort and skin safety. | compare with standard device; consent; materials, heat
+
+## software-design-uml | Software design with UML
+> software design with uml; object oriented programming and design
+a* Diagrams | Which UML diagram shows messages in time order? | Sequence diagram.
+a Relations | What is composition? | A strong "part of" relation: the part does not live without the whole.
+a* Patterns | Which pattern allows only one object of a class? | Singleton.
+b* Use cases | Draw a use case diagram for a library and explain include and extend. | actors, cases; always or sometimes
+b Class diagram | Explain association, aggregation, composition and inheritance with symbols. | lines, open and filled diamond, triangle; numbers
+b Principles | Explain the SOLID principles in one line each. | one reason to change; open-closed; substitution; small interfaces; depend on abstractions
+c* Models | (a) Draw class, sequence and state diagrams for an ATM. (b) How do they check each other? (c) What is left out on purpose? | same names and messages; states of a session; detail for the reader
+c Patterns | (a) Explain factory, observer and strategy patterns. (b) Show one with code or a diagram. (c) When is a pattern a bad idea? | create, notify, exchange method; loose coupling; needless layers
+
+## cad-cam | CAD and CAM
+> computer aided design; cad and cam; cad cam; cad cam and modern manufacturing methods; it and cad and cam in textile; it and cad cam in apparel production
+a* CNC | Which G-code gives straight cutting motion at a set feed? | G01
+a Models | Which model holds complete volume information: wireframe, surface or solid? | Solid.
+a* Methods | What does CSG stand for in solid modelling? | Constructive solid geometry.
+a Data | Name a neutral file format for exchanging CAD models. | STEP (or IGES).
+b* Models | Compare wireframe, surface and solid models. | data, uses, limits; mass properties
+b Numerical control | Compare NC, CNC and DNC. | tape or program; own computer; many machines from one computer
+b* Programs | Write a CNC program to drill four holes at the corners of a 50 mm square. | zero point; tool, speed, feed; G00 and G01 or a drilling cycle; end code
+b Curves | Compare Bézier, B-spline and NURBS curves. | control points; local control; exact circles with weights
+c* Solid modelling | (a) Compare constructive solid geometry and boundary representation. (b) Build a bracket with both. (c) Explain parametric design. | Boolean tree; faces, edges, vertices; sizes linked by rules
+c Computer-integrated manufacturing | (a) Explain CAD/CAM integration. (b) Describe flexible manufacturing systems and group technology. (c) Discuss benefits and costs. | one database; cells, part families, coding; flexibility, capital
+
+## optical-networking | Optical networking
+> optical networking
+a* WDM | What does wavelength division multiplexing do? | It sends several signals on one fibre with different wavelengths.
+a Amplifiers | What does EDFA stand for? | Erbium-doped fibre amplifier.
+a Standards | What is the bit rate of STM-1? | 155.52 Mb/s
+b* WDM | Compare coarse and dense WDM. | channel spacing; number of channels; cost; amplifiers
+b Access | Explain a passive optical network. | central terminal, splitter, home units; broadcast down, time slots up
+b Switching | Compare optical circuit, burst and packet switching. | set-up; buffers; use of capacity
+c* Networks | (a) Describe SONET/SDH rings and protection. (b) Explain wavelength routing and assignment. (c) Discuss the working of an add-drop multiplexer. | self-healing; same wavelength on the path; drop and add channels
+c Design | (a) List the losses in an optical link. (b) Do a power budget for 50 km at 0.2 dB/km with 3 dB of other losses and 6 dB margin. (c) Discuss dispersion. | fibre, joints, connectors; 19 dB in all; pulse spreading and compensation

@@ -1,0 +1,316 @@
+# Electrical machines, power, control and measurement.
+
+## control-systems | Control systems
+> control system; control systems; control system i; control system engineering; control system and instrumentation
+a* Feedback | Write the closed-loop transfer function for forward path $G$ and negative feedback $H$. | $\dfrac{G}{1+GH}$
+a Stability | What does a pole in the right half plane mean? | The system is unstable.
+a* Response | What happens to overshoot when the damping ratio rises from 0.4 to 0.8? | It becomes smaller.
+a Errors | What is the steady-state error of a type 1 system for a unit step? | Zero.
+a Bode plot | What slope does one pole add to the magnitude plot after its corner? | $-20$ dB per decade
+a Controllers | Which part of a PID controller removes steady-state error? | The integral part.
+b* Response | A unity-feedback system has $G(s)=\dfrac{25}{s(s+6)}$. Find the natural frequency, damping ratio, peak overshoot and settling time. | 5 rad/s; 0.6; 9.5 %; 1.33 s (2 % rule)
+b* Routh test | Test $s^4+2s^3+3s^2+4s+5=0$ for stability. | array; first column 1, 2, 1, $-6$, 5; two sign changes; two poles on the right
+b Gain | Find the range of $K$ for stability of $s(s+2)(s+4)+K=0$ and the frequency at the limit. | $0<K<48$; $\sqrt8=2.83$ rad/s
+b Errors | Find the steady-state error for a unit ramp when $G(s)=\dfrac{10}{s(s+1)}$ with unity feedback. | $K_v=10$; 0.1
+b Diagrams | Reduce a block diagram with two loops and check the answer with Mason's gain formula. | rules; forward paths, loops, determinant
+c* Root locus | (a) State the rules for drawing a root locus. (b) Draw it for $G(s)=\dfrac{K}{s(s+2)(s+4)}$. (c) Read the gain at which the system becomes unstable. | asymptotes 60°, 180°, 300° from $-2$; breakaway at $-0.85$; axis crossing at $K=48$
+c* Frequency response | (a) Draw the Bode plot of $G(s)=\dfrac{10}{s(1+0.1s)}$. (b) Define gain and phase margin. (c) State the Nyquist criterion and apply it to one system. | slopes; margins from the plot; encirclements of $-1$
+c State space | (a) Write the state equations of a series RLC circuit. (b) Find the transfer function from them. (c) Test controllability and observability. | $C(sI-A)^{-1}B+D$; ranks of the two matrices
+
+## control-system-design | Control system design
+> control system ii; control system design
+a* Compensators | What does a lead compensator mainly improve? | Phase margin and speed of response.
+a State space | Which matrix must have full rank for controllability? | $[B\ AB\ \dots\ A^{n-1}B]$
+a* Non-linear | What is a limit cycle? | A steady oscillation of fixed size and frequency in a non-linear system.
+b* Compensators | Find the greatest phase lead of $\dfrac{1+Ts}{1+\alpha Ts}$ for $\alpha=1/3$. | $\sin\phi=\dfrac{1-\alpha}{1+\alpha}$; 30°; frequency $1/(T\sqrt\alpha)$
+b* Pole placement | For $\dot x=\begin{pmatrix}0&1\\0&0\end{pmatrix}x+\begin{pmatrix}0\\1\end{pmatrix}u$ find the state feedback that puts the poles at $-1\pm j$. | $s^2+k_2s+k_1=s^2+2s+2$; $K=(2\ \ 2)$
+b Lyapunov | State Lyapunov's direct method with an example. | positive function; derivative not positive; energy idea
+b Controllers | Compare P, PI, PD and PID control. | speed, error, noise; tuning
+c* Design | (a) Design a lag compensator for a given error constant and phase margin. (b) Compare lead, lag and lag-lead. (c) Draw their circuits. | steps with the Bode plot; bandwidth; RC networks
+c Non-linear systems | (a) Explain describing functions. (b) Find that of an ideal relay. (c) Explain the phase plane. | first harmonic; $4M/\pi X$; paths and singular points
+
+## digital-control | Digital control systems
+> digital control system; robotic digital control system
+a* Stability | Where must the poles of a stable discrete system lie? | Inside the unit circle of the z-plane.
+a Hold | Write the transfer function of a zero-order hold. | $\dfrac{1-e^{-sT}}{s}$
+a* Mapping | How are $z$ and $s$ related? | $z=e^{sT}$
+b* Pulse transfer function | Find it for $G(s)=\dfrac{1}{s+1}$ with a zero-order hold and $T=1$ s. | $\dfrac{1-e^{-1}}{z-e^{-1}}=\dfrac{0.632}{z-0.368}$
+b Stability | Test $z^2-1.2z+0.35=0$ by Jury's test and by finding the roots. | roots 0.5 and 0.7; stable
+b Sampling | How is the sampling time chosen? | several samples in the rise time; aliasing; computing load
+c* Digital PID | (a) Derive the digital PID law. (b) Write it as a program. (c) Explain wind-up and its cure. | sum and difference; loop with timer; stop the integral at the limit
+c State methods | (a) Derive the discrete state model from the continuous one. (b) Explain pole placement and dead-beat control. (c) What does an observer do? | $e^{AT}$; all poles at zero; estimate states that are not measured
+
+## power-electronics | Power electronics
+> power electronics; power electronics and drives
+a* Thyristor | What is the holding current of a thyristor? | The smallest current that keeps it on.
+a Devices | Which device joins MOSFET-type gating with BJT-type conduction? | The IGBT.
+a* Choppers | A buck converter has 48 V input and duty ratio 0.25. Find the output voltage. | 12 V
+a Protection | What does a snubber circuit limit? | The rate of rise of voltage across a device.
+a Converters | What does a cycloconverter change? | AC of one frequency directly to AC of another (usually lower) frequency.
+b* Converters | A single-phase full converter works from 230 V with firing angle 60° and continuous current. Find the average output voltage. | $\dfrac{2V_m}{\pi}\cos\alpha$; 103.5 V
+b Choppers | Derive the output voltage of a boost converter. | inductor volt-seconds; $V_s/(1-D)$; ripple
+b* Inverters | Explain a single-phase full-bridge inverter and sine PWM. | switches in pairs; carrier and sine; harmonics
+b Thyristor | Explain turn-on methods and the two-transistor model. | gate, voltage, $dv/dt$, light, heat; feedback
+b Freewheeling | What does a freewheeling diode do in a controlled rectifier with an inductive load? | path for current; no negative voltage; better power factor
+c* Three-phase converters | (a) Explain a three-phase full converter with waveforms. (b) Derive its average voltage and find it for 400 V supply and zero firing angle. (c) Discuss the effect of source inductance. | six pulses; $\dfrac{3\sqrt2}{\pi}V_L\cos\alpha$, 540 V; overlap
+c Inverters | (a) Compare 120° and 180° modes of a three-phase inverter. (b) Compare voltage- and current-source inverters. (c) How are harmonics reduced? | step waves; load effects; PWM, filters, multilevel
+c DC-DC converters | (a) Compare buck, boost and buck-boost converters. (b) Explain commutation of thyristor choppers. (c) Describe a switched-mode power supply. | formula of each; auxiliary circuit; high-frequency transformer, feedback
+
+## pwm-rectifiers | Line-commutated and active PWM rectifiers
+> line commutated and active pwm rectifiers
+a* Harmonics | Which current harmonics does a six-pulse rectifier draw? | Orders $6k\pm1$: 5, 7, 11, 13 and so on.
+a Pulses | Which are the lowest harmonics of a 12-pulse rectifier? | 11 and 13.
+a Active type | What power factor can a PWM rectifier reach? | Nearly 1.
+b* Power factor | Find the supply power factor of a single-phase full converter at 60° with smooth current. | $\dfrac{2\sqrt2}{\pi}\cos\alpha=0.45$; distortion and displacement
+b Pulses | How is a 12-pulse rectifier made? | star and delta windings; 30° shift; 5th and 7th cancel
+b Boost rectifier | Explain a single-phase boost rectifier for power factor correction. | input current follows voltage; inner and outer loops
+c* PWM rectifier | (a) Draw a three-phase PWM rectifier and explain it. (b) Explain its control in the rotating frame. (c) Compare it with a thyristor converter. | DC link above the line peak; $d$ and $q$ currents; two-way power, cost
+c Multilevel | (a) Compare diode-clamped and cascaded converters. (b) Discuss their harmonics. (c) Give uses. | more steps; smaller filters; drives, HVDC
+
+## electric-drives | Electric drives
+> electric drive; advanced electric drives; power electronics and drives
+a* Quadrants | What does second-quadrant operation mean? | Forward motion with braking torque.
+a Braking | Which braking returns energy to the supply? | Regenerative braking.
+a* Speed control | Why is $V/f$ kept constant in an induction motor drive? | To keep the air-gap flux nearly constant.
+b* Rating | A motor gives 100 kW for 10 minutes and rests for 20 minutes. Find the equivalent continuous rating. | rms method; 57.7 kW; assumption about cooling
+b Stability | State the condition for steady-state stability of a drive. | load torque rises faster with speed than motor torque; graph
+b* DC drives | Explain armature and field control of a DC motor. | below and above base speed; constant torque, constant power
+b Braking | Compare dynamic, plugging and regenerative braking. | circuit; heat; use
+c* Induction motor drives | (a) Explain $V/f$ control with characteristics. (b) Describe slip-power recovery. (c) Compare them with vector control. | boost at low speed; rotor converter; flux and torque controlled apart
+c Advanced drives | (a) Explain field-oriented control. (b) Describe direct torque control. (c) Compare BLDC, PMSM and switched reluctance drives. | axis transformation; hysteresis bands and switching table; back e.m.f., torque ripple
+c DC drives | (a) Draw a closed-loop speed control with an inner current loop. (b) Explain a dual converter. (c) Describe a chopper-fed four-quadrant drive. | limits on current; two bridges; four switches
+
+## electrical-machines-1 | DC machines and transformers
+> electric machine i; electric machines; electrical machines
+a* DC machines | What does the commutator of a DC generator do? | It turns the alternating e.m.f. of the coils into direct voltage outside.
+a DC motors | Why must a DC series motor not run without load? | Its speed would rise dangerously because the flux becomes small.
+a* Transformers | Which losses are found from the open-circuit test? | Core (iron) losses.
+a Transformers | At what load is transformer efficiency highest? | When copper loss equals iron loss.
+b* E.m.f. | A 4-pole lap-wound generator has 500 conductors, 0.02 Wb per pole and 1200 rpm. Find the e.m.f. | $E=\dfrac{P\phi NZ}{60A}=200$ V
+b Armature reaction | Explain armature reaction and its remedies. | shift and weakening of flux; interpoles, compensating winding
+b* Tests | How are the equivalent circuit constants found from open- and short-circuit tests? | which side; formulas; diagram
+b Autotransformer | Compare an autotransformer with a two-winding transformer for 200/250 V. | power by conduction; copper saving 80 %; no isolation
+b Parallel operation | State the conditions for parallel operation of transformers. | ratio, polarity, phase order, impedance; sharing of load
+c* DC motors | (a) Derive the speed and torque equations. (b) Draw the characteristics of shunt, series and compound motors. (c) Explain speed control and a three-point starter. | $N\propto E_b/\phi$; uses; field and armature control; safety coils
+c Transformers | (a) Derive the exact and approximate equivalent circuits. (b) Derive the regulation. (c) Explain three-phase connections and vector groups. | referred values; $I(R\cos\phi\pm X\sin\phi)$; star-delta, 30° shift, third harmonics
+c Testing | (a) Explain Swinburne's and Hopkinson's tests. (b) Explain Sumpner's test. (c) Define all-day efficiency. | losses only; two equal machines; energy over 24 hours
+
+## electrical-machines-2 | Induction and synchronous machines
+> electric machine ii; electric machines; electrical machines
+a* Induction motor | A 4-pole, 50 Hz motor runs at 1440 rpm. Find its slip. | 4 %
+a Induction motor | What is the rotor frequency at 4 % slip on a 50 Hz supply? | 2 Hz
+a* Synchronous motor | Why is a synchronous motor not self-starting? | The average torque of the fast rotating field on a standing rotor is zero.
+a Generators | What is a synchronous condenser? | An over-excited synchronous motor without load that supplies reactive power.
+b* Induction motor | The rotor input is 10 kW at a slip of 0.04. Find rotor copper loss and mechanical power. | ratio $1:s:1-s$; 400 W; 9600 W
+b Torque | Derive the slip for maximum torque and find it for $R_2=0.02$ Ω, $X_2=0.1$ Ω. | $s=R_2/X_2=0.2$; greatest torque does not depend on $R_2$
+b* Synchronous generator | Derive the power-angle equation of a round-rotor machine. | $P=\dfrac{EV}{X_s}\sin\delta$; limit at 90°
+b Starting | Compare direct-on-line, star-delta and autotransformer starting. | current and torque; one third with star-delta
+b Synchronising | State the conditions for joining a generator to the grid. | voltage, frequency, phase order, phase; lamps, synchroscope
+c* Induction motor | (a) Draw the equivalent circuit and find its constants by tests. (b) Derive the torque-slip curve. (c) Explain the effect of rotor resistance and deep-bar rotors. | no-load and blocked-rotor tests; stable part; high starting torque
+c Synchronous machines | (a) Explain armature reaction at different power factors. (b) Find regulation by the synchronous impedance method. (c) Draw V-curves. | cross, demagnetising, magnetising; open- and short-circuit curves; excitation
+c Special machines | (a) Explain double-field theory of single-phase motors. (b) Compare capacitor-start and shaded-pole motors. (c) Describe the two-reaction theory. | two fields; torque and use; $X_d$ and $X_q$
+
+## electrical-machine-design | Electrical machine design
+> electrical machine design
+a* Loading | What is specific magnetic loading? | The average flux density over the air-gap surface.
+a Transformers | Why is a stepped core used? | To fill the circular coil space better and shorten the winding.
+a Cooling | Why are ducts provided in large machines? | To carry heat away with air or gas.
+b* Output | Derive the output equation of a DC or AC machine. | $D^2L$ related to power, speed and loadings
+b* Transformer | For a 100 kVA, 50 Hz transformer with voltage per turn $0.45\sqrt{S}$ and flux density 1.2 T find the voltage per turn and core area. | 4.5 V; 0.0203 Wb; about 0.017 m²
+b Choice | What limits the choice of magnetic and electric loading? | saturation, loss; heating, leakage
+c* Induction motor | (a) Explain the choice of stator bore, length and slots. (b) How is the air gap chosen? (c) Why are some slot numbers avoided? | ratio of length to pole pitch; power factor; crawling, cogging, noise
+c Transformer | (a) Derive the output equation. (b) Design the core and window of a small transformer. (c) Find the no-load current and temperature rise. | window space factor; main sizes; magnetising part, tank and tubes
+
+## power-system-1 | Power systems: generation and transmission
+> power system i; power system
+a* Transmission | Why is power sent at high voltage? | The current is smaller, so line loss and conductor size fall.
+a Lines | What is the Ferranti effect? | The receiving-end voltage of a long, lightly loaded line is higher than the sending-end voltage.
+a* Corona | Give one sign of corona on a line. | A violet glow or hissing sound (also radio noise).
+a Conductors | Why are bundled conductors used? | They reduce corona and line reactance.
+b* Sag | Find the sag of a 200 m span with weight 0.8 kg/m and tension 1600 kg. | $\dfrac{wl^2}{8T}=2.5$ m; effect of wind and ice
+b* Insulators | In a string of three discs the earth capacitance is 0.1 of the disc capacitance. Find the string efficiency. | voltages 1, 1.1, 1.31; 86.8 %; guard ring
+b Constants | Derive the inductance of a single-phase two-wire line. | inside and outside flux; $4\times10^{-7}\ln(D/r')$ H/m
+b Loading | Find the surge impedance loading of a 400 kV line with 400 Ω surge impedance. | 400 MW; flat voltage; reactive balance
+c* Performance | (a) Derive ABCD constants of short, medium and long lines. (b) Find the regulation and efficiency of a medium line with the nominal-π method. (c) Explain power circle diagrams. | circuits; steps; hyperbolic functions
+c Cables and corona | (a) Compare underground cables and overhead lines. (b) Explain grading of cables. (c) Find the factors that affect corona loss. | cost, faults; capacitance or intersheath; weather, size, spacing
+c Distribution | (a) Compare radial, ring and interconnected systems. (b) Solve a DC distributor fed at both ends. (c) Explain tariffs. | reliability; point of least voltage; fixed and running charges
+
+## power-system-2 | Power system analysis and protection
+> power system ii; power system analysis; power system
+a* Per unit | A reactance is 0.1 pu on 50 MVA. What is it on 100 MVA at the same voltage? | 0.2 pu
+a Faults | Which fault is most common on overhead lines? | Single line-to-ground fault.
+a* Load flow | Which quantities are given at a PV bus? | Active power and voltage magnitude.
+a Protection | What does a differential relay compare? | The currents entering and leaving the protected part.
+b* Faults | The reactance up to a fault is 0.25 pu on 100 MVA, 11 kV. Find the fault MVA and current. | 400 MVA; about 21 kA; breaker rating
+b* Unsymmetrical faults | Find the current of a line-to-ground fault with $Z_1=Z_2=0.2$, $Z_0=0.1$ pu and 1 pu voltage. | networks in series; $3/0.5=6$ pu
+b Components | Explain symmetrical components. | positive, negative, zero sequence; operator $a$
+b Breakers | Compare SF₆ and vacuum circuit breakers. | medium, voltage, care; arc at current zero
+c* Load flow | (a) Form the bus admittance matrix of a 3-bus system. (b) Explain the Gauss-Seidel method. (c) Compare it with Newton-Raphson and fast decoupled methods. | sum and minus rules; update of voltage; speed and size
+c* Stability | (a) Derive the swing equation. (b) Explain the equal-area criterion. (c) List ways to improve transient stability. | $\dfrac{2H}{\omega_s}\ddot\delta=P_m-P_e$; critical angle; fast breakers, more lines
+c Protection | (a) Explain overcurrent, distance and differential protection. (b) Describe protection of a transformer. (c) Explain arc interruption. | time grading, zones; Buchholz relay; restriking voltage
+
+## power-system-dynamics | Power system dynamics and control
+> power system dynamics and control
+a* Frequency | What does a fall in system frequency show? | Load is more than generation.
+a Inertia | A 100 MVA machine has $H=4$ MJ/MVA. Find its stored energy. | 400 MJ
+a Voltage | Which quantity mainly controls bus voltage: active or reactive power? | Reactive power.
+b* Governor | Explain speed droop. How do two machines with 4 % and 5 % droop share extra load? | droop line; in the ratio of rating ÷ droop
+b Excitation | Describe an automatic voltage regulator. | sensor, amplifier, exciter; stabiliser
+b Small-signal | What does a power system stabiliser do? | adds damping torque; input speed; low-frequency swings
+c* Load-frequency control | (a) Draw the block diagram for one area. (b) Find the steady frequency error. (c) Extend it to two areas with tie-line control. | $-\Delta P/(D+1/R)$; area control error
+c Voltage stability | (a) Explain the P-V (nose) curve. (b) Compare angle and voltage stability. (c) Discuss prevention of blackouts. | limit of power; reactive support; load shedding, islands
+
+## hvdc | HVDC transmission
+> hvdc transmission
+a* Reasons | Why is HVDC preferred for long submarine cables? | An AC cable needs a large charging current; a DC cable does not.
+a Links | How many conductors has a bipolar link? | Two, of opposite polarity (with a ground or metallic return).
+a Converters | How many pulses has the usual thyristor converter station? | 12
+b* Comparison | Compare HVAC and HVDC with the break-even distance. | terminal and line cost; no skin effect; stability
+b Converters | Explain overlap and extinction angle. | commutation; $\gamma$ large enough to avoid failure
+b Links | Compare monopolar, bipolar and back-to-back links. | sketch; use; reliability
+c* Control | (a) Draw the characteristics of rectifier and inverter control. (b) Explain current margin. (c) How is power reversed? | constant current, constant extinction angle; polarity of voltage changed
+c Technology | (a) Compare thyristor and voltage-source converters. (b) Discuss filters and reactive power. (c) Explain faults and DC breakers. | black start, size, loss; 11th and 13th; no current zero
+
+## power-quality | Power quality and FACTS
+> power quality and facts
+a* Terms | What is a voltage sag? | A short fall of the rms voltage to between 0.1 and 0.9 pu.
+a FACTS | Which device can control voltage, impedance and angle together? | The UPFC.
+a* Harmonics | Which loads cause harmonics? | Non-linear loads such as rectifiers and drives.
+b* Harmonics | A voltage has a 100 V fundamental, 20 V third and 10 V fifth harmonic. Find the THD. | 22.4 %; heating, neutral current; filters
+b Compensation | Compare shunt and series compensation. | reactive power; line reactance; resonance
+b Devices | Compare SVC and STATCOM. | reactors and capacitors, or converter; output at low voltage
+c* FACTS | (a) Explain TCSC, STATCOM and UPFC. (b) Show their effect on the power-angle curve. (c) Where should each be placed? | reactance, voltage, angle; higher curve; line or bus
+c Quality | (a) Classify power quality problems. (b) Describe passive and active filters. (c) How is quality monitored? | sags, swells, transients, flicker; tuned or injected; standards and meters
+
+## high-voltage | High voltage engineering
+> high voltage engineering
+a* Breakdown | State Paschen's law. | In a uniform field the breakdown voltage depends on the product of gas pressure and gap length.
+a Tests | What do the numbers in a 1.2/50 µs impulse mean? | Front time 1.2 µs and time to half value 50 µs.
+a* Generation | What does a Marx generator produce? | High impulse voltages.
+b* Breakdown | Explain Townsend's mechanism and its limits. | primary and secondary ionisation; $\gamma(e^{\alpha d}-1)=1$; streamer theory
+b Measurement | Explain a sphere gap for measuring high voltage. | uniform field; standard tables; air density
+b Loss | How does the Schering bridge measure $\tan\delta$? | balance; $\omega R_4C_4$; state of insulation
+c* Generation | (a) Explain a cascade transformer set. (b) Describe the Cockcroft-Walton circuit. (c) Draw a five-stage Marx circuit. | tertiary winding; ripple, drop; charge in parallel, discharge in series
+c Protection | (a) Explain lightning and switching surges. (b) Describe a metal-oxide arrester. (c) Explain insulation coordination. | travelling waves; non-linear resistance; levels and margins
+
+## power-plants | Power plant engineering and economics
+> power plant engineering; power generation economics
+a* Economics | The average load is 60 MW and the peak is 100 MW. Find the load factor. | 0.6
+a Nuclear | What does a moderator do? | It slows down fast neutrons.
+a* Steam | Which cycle do steam power plants follow? | The Rankine cycle.
+a Hydro | Which turbine suits a very high head? | Pelton wheel.
+b* Hydro | Find the power from 100 m³/s at a head of 50 m with 85 % efficiency. | $\rho gQH\eta=41.7$ MW; choice of turbine
+b Efficiency | The heat rate of a plant is 10,000 kJ/kWh. Find its efficiency. | $3600/10000=36$ %; losses
+b Nuclear | Compare pressurised and boiling water reactors. | two loops or one; pressure; safety
+b* Dispatch | Two units have incremental costs $0.02P_1+16$ and $0.04P_2+14$. Share 300 MW between them at least cost. | equal incremental cost 19.33; 166.7 MW and 133.3 MW
+c* Steam plant | (a) Draw the layout of a coal-fired plant and explain its four circuits. (b) Explain reheat and regeneration. (c) Discuss ash and gas cleaning. | coal-ash, air-gas, water-steam, cooling; higher efficiency; precipitator, scrubber
+c Economics | (a) Define load, demand, diversity, capacity and use factors. (b) Draw a load duration curve and choose base and peak plants. (c) Explain two-part tariff and depreciation. | area is energy; cost structure; fixed and running charge
+c Gas and combined cycle | (a) Explain an open gas turbine cycle and ways to improve it. (b) Describe a combined-cycle plant. (c) Compare diesel, gas and hydro plants. | intercooling, reheat, regeneration; waste heat boiler; start time, cost
+
+## thermal-power | Thermal power engineering
+> thermal power engineering
+a* Boilers | In which boiler does hot gas pass inside the tubes? | Fire-tube boiler.
+a Turbines | Where does the pressure fall in an impulse turbine stage? | Only in the fixed nozzles.
+a Condensers | What does a condenser do for the turbine? | It lowers the exhaust pressure, so more work is obtained.
+b* Boilers | A boiler makes 5000 kg/h of steam of enthalpy 2800 kJ/kg from water of 200 kJ/kg. Find the equivalent evaporation. | $5000\times2600/2257=5760$ kg/h
+b Turbines | Compare impulse and reaction turbines. | pressure drop, blade shape, speed; compounding
+b* Gas turbines | Find the ideal efficiency of a Brayton cycle with pressure ratio 8. | $1-r^{-(\gamma-1)/\gamma}=44.8$ %
+c* Steam turbines | (a) Draw velocity triangles of an impulse stage. (b) Derive blade efficiency and its greatest value. (c) Explain governing. | work from whirl; $\cos^2\alpha$ at half speed ratio; throttle, nozzle
+c Engines | (a) Compare Otto, Diesel and dual cycles. (b) Draw a heat balance sheet of an engine. (c) Explain supercharging. | same compression or same peak; brake, coolant, exhaust; more air
+
+## renewable-energy | Renewable energy
+> renewable and non conventional energy; non conventional energy system; renewable and nonconventional energy systems; non conventional energy sources; renewable energy; renewable energy technology; renewable energy sources; energy science and engineering
+a* Wind | What is the Betz limit? | At most 59.3 % of the wind's power can be taken by a turbine.
+a Solar | What does MPPT stand for? | Maximum power point tracking.
+a* Biogas | Which gas gives biogas its heating value? | Methane.
+a Fuel cells | What is the only product, besides heat and electricity, of a hydrogen fuel cell? | Water.
+a Solar | About how much solar power falls on one square metre above the atmosphere? | About 1.36 kW
+b* Wind | Find the power of a 40 m rotor in 10 m/s wind with air density 1.225 kg/m³ and power coefficient 0.4. | $\frac12\rho Av^3C_p$; about 308 kW; cube law
+b* Solar cell | A cell has $V_{oc}=0.6$ V, $I_{sc}=8$ A and best point 0.5 V, 7.5 A. Find the fill factor. | $3.75/4.8=0.78$; effect of heat and shade
+b Biogas | Compare fixed-dome and floating-drum plants. | pressure, cost, life, repair
+b Ocean | Compare tidal, wave and ocean thermal energy. | source, place, limits
+c* Solar energy | (a) Explain flat-plate and concentrating collectors. (b) Design a small off-grid solar system for a school. (c) Discuss storage. | losses, tracking; load table, panel, battery, inverter; days without sun
+c Wind energy | (a) Derive the Betz limit. (b) Compare horizontal- and vertical-axis turbines. (c) Discuss choice of site and joining to the grid. | axial factor 1/3; height, noise; wind data, voltage control
+c Policy | (a) Compare conventional and renewable sources. (b) Discuss geothermal and small hydro power in India. (c) Explain net metering and national missions. | cost, carbon, steadiness; sites; export of extra units
+
+## electric-utilisation | Utilisation of electric power
+> utilization of electric power
+a* Light | What is the unit of illumination? | Lux (lumen per square metre).
+a Heating | Which heating works by eddy currents? | Induction heating.
+a Traction | What is the tractive effort needed for? | Acceleration, gradient and train resistance.
+b* Light | Find the illumination 5 m directly below a 1000 cd lamp, and at a point where the ray makes 60° with the vertical at the same height. | 40 lux; $\frac{I}{h^2}\cos^3\theta=5$ lux
+b Lumen method | A 20 m × 10 m hall needs 100 lux, with utilisation 0.5 and maintenance 0.8. Find the total lumens. | $E A/(CU\cdot MF)=50{,}000$; number of lamps
+b Traction | Explain a trapezoidal speed-time curve. | acceleration, free run, braking; average and schedule speed
+c* Traction | (a) Compare DC and AC traction. (b) Derive the specific energy consumption. (c) Explain series-parallel control and braking. | supply, motors; energy at axles; less loss at start
+c Heating and welding | (a) Compare resistance, arc, induction and dielectric heating. (b) Describe electric welding methods. (c) Explain electroplating. | frequency and material; arc, spot; Faraday's laws
+
+## energy-audit | Energy conservation and audit
+> electrical energy conservation and auditing; energy conservation and management
+a* Audit | What is an energy audit? | A study of where, how and how well energy is used, with ways to save it.
+a Law | In which year was India's Energy Conservation Act passed? | 2001
+a Labels | Which body runs the star-label programme in India? | The Bureau of Energy Efficiency.
+b* Power factor | Find the capacitor rating to raise a 100 kW load from power factor 0.8 to 0.95. | $P(\tan\phi_1-\tan\phi_2)=42$ kVAr
+b Payback | New lamps cost ₹50,000 and save ₹20,000 a year. Find the simple payback and discuss its limits. | 2.5 years; life, time value
+b Types | Compare preliminary and detailed audits. | time, data, results
+c* Audit | (a) Describe the steps of a detailed audit. (b) List instruments. (c) Prepare a short plan for your college. | data, measurement, balance, report; analyser, lux meter; lights, fans, pumps
+c Savings | (a) How is energy saved in motors, pumps and fans? (b) Explain cogeneration. (c) Discuss demand side management. | right size, speed control; heat and power together; shift of peak
+
+## electric-vehicles | Electric and hybrid vehicles
+> electrical and hybrid vehicle; electrical and hybrid transportation; hybrid and electric vehicles
+a* Types | What does PHEV stand for? | Plug-in hybrid electric vehicle.
+a Battery | What does a rate of 1C mean? | A current that empties the full battery in one hour.
+a* Braking | What happens to energy in regenerative braking? | Motion energy is turned into electricity and stored.
+b* Range | A car has a 40 kWh battery and uses 0.15 kWh per km. Find its range and list what reduces it. | 267 km; speed, heat, cold, load, age
+b* Power | Find the power at 20 m/s for mass 1500 kg, rolling coefficient 0.015, drag coefficient 0.3, front area 2 m² and air density 1.2. | 221 N + 144 N; about 7.3 kW
+b Motors | Compare motors used in electric vehicles. | induction, PMSM, BLDC, reluctance; torque, cost, magnets
+b Charging | Compare slow AC and fast DC charging. | charger in or outside; time; battery life
+c* Hybrids | (a) Compare series, parallel and series-parallel hybrids. (b) Explain modes of operation. (c) Discuss energy management. | power paths; start, cruise, braking; rules or optimum control
+c Battery | (a) Compare lead-acid, nickel and lithium-ion batteries. (b) Explain a battery management system. (c) Discuss safety and recycling. | energy, life, cost; cell balance, state of charge; heat, reuse
+
+## industrial-electrical | Industrial electrical systems
+> industrial electrical systems
+a* Protection | Which device protects against both overload and short circuit in a house? | A miniature circuit breaker (MCB).
+a Earthing | What is the main purpose of equipment earthing? | To keep metal parts safe to touch during a fault.
+a Supply | What does UPS stand for? | Uninterruptible power supply.
+b* Cable size | A single-phase load of 50 A is 100 m away on a cable of 0.4 Ω per km for each core. Find the voltage drop. | $2\times50\times0.04=4$ V; limit; heating
+b Earthing | Compare plate and pipe earthing. | sketch; resistance; care
+b Motors | Draw the control circuit of a star-delta starter. | contactors, timer, interlock, overload relay
+c* Design | (a) Prepare the load list and single-line diagram of a small factory. (b) Choose the transformer, breakers and cables. (c) How is the power factor corrected? | demand and diversity; rating, short circuit; capacitor bank
+c Safety and automation | (a) Explain MCB, MCCB, ELCB and fuse. (b) Discuss lightning protection. (c) Describe PLC and SCADA in a plant. | curve and use; air terminal, down conductor, earth; control and view
+
+## smart-grid | Smart grid
+> smart electric grid and energy management
+a* Meters | What can a smart meter do that an old meter cannot? | Send readings both ways and record use by time.
+a Measurement | What does a phasor measurement unit give? | Voltage and current phasors with an exact common time.
+a Microgrid | What is islanding? | A part of the grid runs alone on local sources.
+b* Comparison | Compare the conventional grid and a smart grid. | one-way or two-way; sensors; local generation
+b Demand | Explain demand response. | price signals; shifting; benefits
+b Security | Discuss cyber risks in a smart grid. | meters, control centre; encryption, zones
+c* Architecture | (a) Draw the architecture of a smart grid. (b) Explain metering infrastructure and communication. (c) How are solar and wind joined? | layers; radio, power line; forecast, storage, inverter control
+c Microgrids | (a) Design a microgrid for a village. (b) Explain its control when connected and alone. (c) Discuss vehicle-to-grid. | sources, loads, storage; droop; batteries as support
+
+## energy-storage | Energy storage systems
+> energy storage system
+a* Terms | What is round-trip efficiency? | Energy given out divided by energy put in.
+a Batteries | What is the usual voltage of one lead-acid cell? | About 2 V
+a Capacitors | Which stores more energy per kilogram: a lithium-ion battery or a supercapacitor? | A lithium-ion battery.
+b* Flywheel | Find the energy of a flywheel with inertia 100 kg m² at 300 rad/s. | $\frac12I\omega^2=4.5$ MJ (1.25 kWh); vacuum, bearings
+b Pumped storage | Find the energy of 10⁶ m³ of water at 100 m head with 85 % efficiency. | about 232 MWh; peak load use
+b Capacitors | Find the energy in a 3000 F, 2.7 V supercapacitor. | 10.9 kJ; high power, long life
+c* Batteries | (a) Explain charging and discharging of a lithium-ion cell. (b) Compare it with lead-acid and flow batteries. (c) Discuss ageing. | ions between layers; energy, cost, life; heat, deep discharge
+c Choice | (a) Choose storage for a solar plant, a bus and a grid. (b) Describe compressed air and hydrogen storage. (c) Discuss cost and safety. | power against energy; efficiency; fire, leaks
+
+## electrical-measurements | Electrical and electronic measurements
+> electronic measurements; electrical and electronics measurement; electrical and electronic measurement; electronic measurement; electrical and electronic measurements; electrical and electronics measurements; electricals and electronics instrumentations; control system and instrumentation
+a* Terms | How does accuracy differ from precision? | Accuracy is closeness to the true value; precision is closeness of repeated readings to each other.
+a Transformers | Why must the secondary of a current transformer never be left open? | A dangerous high voltage appears and the core overheats.
+a* Bridges | Which bridge measures very low resistance? | Kelvin's double bridge.
+a Displays | What is the highest count of a 3½-digit meter? | 1999
+b* Range | A meter of 1 mA and 50 Ω must read 1 A and 10 V. Find the shunt and the multiplier. | $50/999=0.05$ Ω; 9950 Ω
+b* Power | Two wattmeters read 500 W and 300 W on a balanced load. Find the power and power factor. | 800 W; $\tan\phi=\sqrt3\cdot200/800$; 0.92
+b Energy | A meter of 600 revolutions per kWh makes 100 turns in 5 minutes. Find the load. | 2 kW; creep, friction errors
+b Bridges | Derive the balance conditions of Maxwell's bridge. | $L=R_2R_3C_4$; Q factor range
+b Oscilloscope | How are frequency and phase found with Lissajous figures? | ratio of touching points; ellipse formula
+c* Instruments | (a) Compare moving-coil and moving-iron instruments. (b) Derive the torque of each. (c) Explain an electrodynamic wattmeter and its errors. | scale; AC or DC; pressure coil inductance
+c Oscilloscope | (a) Draw the block diagram of an oscilloscope. (b) Explain the time base and trigger. (c) Compare analog and digital storage types. | deflection; steady picture; sampling, memory
+c Potentiometers | (a) Explain a DC potentiometer and its uses. (b) Compare it with an AC type. (c) Describe a digital voltmeter. | standardising; magnitude and phase; ramp or successive approximation

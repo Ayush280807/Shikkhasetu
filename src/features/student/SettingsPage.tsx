@@ -36,7 +36,7 @@ function Usage() {
           <Card>
             <p>
               You have used <strong>{data.used_today}</strong> of {data.per_day}. The count starts
-              again at 5:30 am IST. Greetings and the question bank do not use any.
+              again at midnight, Indian time. Greetings and the question bank do not use any.
             </p>
           </Card>
         )}

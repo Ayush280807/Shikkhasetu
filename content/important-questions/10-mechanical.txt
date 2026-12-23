@@ -1,0 +1,293 @@
+# Mechanics, materials, thermal and fluid subjects, machines and design.
+
+## engineering-mechanics | Engineering mechanics
+> engineering mechanics; engineering and solid mechanics
+a* Statics | State Lami's theorem. | If three forces at a point are in balance, each is proportional to the sine of the angle between the other two.
+a Friction | How is the angle of friction related to the coefficient of friction? | $\tan\phi=\mu$
+a* Inertia | What is the moment of inertia of a rectangle ($b\times d$) about its centroidal axis parallel to $b$? | $bd^3/12$
+a Dynamics | State D'Alembert's principle. | The applied forces and the inertia force $-ma$ together are in balance.
+a Centroid | Where is the centroid of a semicircle of radius $r$ from its base? | $4r/3\pi$
+b* Friction | A 100 N block rests on a 30° slope with $\mu=0.2$. Find the force along the slope that just moves it up, and the force that just stops it from sliding down. | free-body diagram; 67.3 N; 32.7 N
+b* Trusses | Compare the method of joints and the method of sections. | two or three equations; all or a few bars; zero-force bars
+b Projectiles | A ball is thrown at 20 m/s at 45°. Find its range, height and time of flight. | 40.8 m; 10.2 m; 2.88 s
+b Energy | A 1000 kg car stops from 20 m/s in 40 m. Find the braking force. | work = change of energy; 5000 N
+b Virtual work | Use virtual work to find the reaction of a simply supported beam. | small rotation; work is zero; compare with moments
+c* Equilibrium | (a) State the conditions of equilibrium in a plane and in space. (b) Solve a ladder that rests on a rough floor and smooth wall. (c) Explain a wedge or belt with friction. | three and six equations; safe angle; $T_1/T_2=e^{\mu\theta}$
+c Properties of areas | (a) State the parallel-axis theorem. (b) Find the centroid and moment of inertia of a T-section. (c) Explain product of inertia and principal axes. | parts table; add $Ad^2$; zero product
+c Dynamics | (a) Derive the equations of motion in normal and tangential directions. (b) Explain impulse, momentum and impact. (c) Find speeds after an elastic collision of two balls. | $v^2/r$; coefficient of restitution; both laws kept
+
+## strength-of-materials | Strength of materials
+> strength of materials; solid mechanics; introduction to solid mechanics; engineering and solid mechanics
+a* Stress | Write the relation between $E$, $G$ and Poisson's ratio. | $E=2G(1+\nu)$
+a Beams | Where is the bending moment greatest: where shear is greatest or where it changes sign? | Where the shear force changes sign (is zero).
+a* Cylinders | Which is larger in a thin cylinder: hoop or longitudinal stress? | Hoop stress; it is twice the longitudinal stress.
+a Columns | What is the effective length of a column fixed at one end and free at the other? | $2L$
+a Energy | What is resilience? | The strain energy stored within the elastic limit.
+b* Bars | A steel bar of 100 mm² and 2 m carries 10 kN ($E=200$ GPa). Find stress and extension. | 100 MPa; 1 mm
+b* Beams | A simply supported beam of 4 m carries 10 kN/m. Its section is 100 mm × 200 mm. Find the greatest bending stress. | $wL^2/8=20$ kNm; $Z=666{,}667$ mm³; 30 MPa
+b Mohr's circle | Find the principal stresses for $\sigma_x=80$, $\sigma_y=20$ and $\tau=40$ MPa. | centre 50, radius 50; 100 MPa and 0; planes at 26.6°
+b* Torsion | Find the greatest shear stress in a 50 mm shaft with a torque of 1 kNm. | $16T/\pi d^3=40.7$ MPa; hollow shaft is lighter
+b Temperature | Find the stress in a steel bar held at both ends when it is heated by 50 °C ($\alpha=12\times10^{-6}$ per °C). | $\alpha E\Delta T=120$ MPa, compressive
+c* Bending | (a) State the assumptions of simple bending and derive the formula. (b) Draw shear force and bending moment diagrams for an overhanging beam. (c) Explain shear stress in an I-section. | $\frac MI=\frac\sigma y=\frac ER$; point of contraflexure; web carries most shear
+c* Deflection | (a) Derive the deflection of a cantilever with an end load. (b) Explain Macaulay's method. (c) Compare it with the moment-area method. | $PL^3/3EI$; brackets; two theorems
+c Columns and springs | (a) Derive Euler's formula. (b) State its limits and Rankine's formula. (c) Find the deflection of a close-coiled spring. | $\pi^2EI/L_e^2$; slenderness; $8WD^3n/Gd^4$
+
+## elasticity | Theory of elasticity
+> theory of elasticity
+a* Stress | How many independent stress components are there at a point? | Six.
+a Concentration | What is the stress concentration factor at a small circular hole in a wide plate under tension? | 3
+a States | In which state is $\sigma_z=0$: plane stress or plane strain? | Plane stress.
+b* Equilibrium | Derive the equations of equilibrium in two dimensions. | small element; $\partial\sigma_x/\partial x+\partial\tau_{xy}/\partial y+X=0$
+b Compatibility | What is meant by compatibility of strain? | single-valued displacement; one equation in two dimensions
+b Plane states | Compare plane stress and plane strain. | thin plate, long body; formula for $\sigma_z$
+c* Thick cylinder | (a) Derive Lamé's equations. (b) Draw the stresses under internal pressure. (c) Compare with a thin cylinder. | $A\pm B/r^2$; greatest at the inside; error for thick walls
+c Airy function | (a) Define Airy's stress function. (b) Use a polynomial for bending. (c) Explain anisotropic behaviour of cloth or fibre sheets. | biharmonic equation; end conditions; different constants in each direction
+
+## materials-science | Engineering materials
+> materials engineering; materials science; material science; engineering materials
+a* Crystals | What is the packing fraction of an FCC crystal? | 0.74
+a Crystals | Find the Miller indices of a plane with intercepts 1, 2 and ∞. | (210)
+a* Steel | What does eutectoid steel become on slow cooling? | Pearlite.
+a Failure | What is creep? | Slow, continued strain under constant load, mostly at high temperature.
+a Hardness | Which hardness test uses a diamond pyramid? | Vickers test.
+b* Phase diagram | Steel with 0.4 % carbon cools slowly to just below the eutectoid line (ferrite 0.02 %, eutectoid 0.8 %). Find the share of pro-eutectoid ferrite. | lever rule; about 51 %; rest pearlite
+b* Heat treatment | Compare annealing, normalising, hardening and tempering. | heating, cooling rate, structure, use
+b Defects | Explain point, line and surface defects. | vacancy, dislocation, grain boundary; effect on strength
+b Failure | Compare ductile, brittle and fatigue fracture. | cup and cone, flat, beach marks; S-N curve
+b Polymers | Compare thermoplastics and thermosets. | chains, cross-links; heating; examples
+c* Iron-carbon diagram | (a) Draw the iron-carbon diagram. (b) Explain its reactions. (c) Follow the cooling of 0.3 % and 1.2 % carbon steel. | eutectic, eutectoid, peritectic; phases at each stage
+c Strength | (a) Explain four ways to strengthen metals. (b) Draw a TTT diagram. (c) Compare bainite and martensite. | grain size, solution, cold work, precipitates; cooling paths; hardness, toughness
+c Choice | (a) Compare metals, ceramics, polymers and composites. (b) Explain corrosion and protection. (c) Choose a material for a boiler tube, gear and bottle. | properties; anode, coating; reasons
+
+## fluid-mechanics | Fluid mechanics
+> fluid mechanics and fluid machines; fluid mechanics; introduction to fluid mechanics; fluid mechanics and open channel hydraulics
+a* Properties | What is viscosity? | A fluid's resistance to flow (shear stress ÷ velocity gradient).
+a Flow | Water flows at 1 m/s in a 50 mm pipe ($\nu=10^{-6}$ m²/s). Is the flow laminar? | No: the Reynolds number is 50,000.
+a* Continuity | The diameter of a pipe is halved. What happens to the velocity? | It becomes four times.
+a Friction | What is the Darcy friction factor for laminar flow in a pipe? | $64/Re$
+a Statics | Find the gauge pressure 10 m below a water surface. | 98.1 kPa
+b* Losses | Find the head loss for $f=0.02$, length 100 m, diameter 0.1 m and velocity 2 m/s. | Darcy-Weisbach; 4.08 m; minor losses
+b* Bernoulli's equation | Derive Bernoulli's equation and state its assumptions. | force on a stream tube; steady, no friction, constant density; three heads
+b Forces | Find the force of a 50 mm jet at 20 m/s on a fixed flat plate. | $\rho AV^2=785$ N; moving plate gets less
+b Floating bodies | Explain metacentre and stability. | $BM=I/V$; M above G
+b Dimensions | Use Buckingham's theorem for the drag of a sphere. | variables, repeating set; $C_D=f(Re)$
+c* Pipe flow | (a) Derive the Hagen-Poiseuille equation. (b) Compare laminar and turbulent profiles. (c) Explain pipes in series and parallel. | parabola, $u_{max}=2\bar u$; same flow or same loss
+c Statics and measurement | (a) Find the force and centre of pressure on a vertical plate. (b) Explain a venturi meter and derive its flow. (c) Compare it with an orifice meter and Pitot tube. | $\bar h+I/A\bar h$; coefficient; loss, use
+c Boundary layer | (a) Explain growth of a boundary layer on a plate. (b) Define displacement and momentum thickness. (c) What is separation and how is it controlled? | laminar, turbulent; integrals; adverse pressure, streamlining
+
+## open-channel-hydraulics | Open channel hydraulics
+> fluid mechanics and open channel hydraulics; introduction to fluid mechanics; water resources engineering; water resource engineering; computational hydraulics
+a* Types | What is the Froude number at critical flow? | 1
+a Section | What is the hydraulic radius? | Flow area divided by wetted perimeter.
+a* Best section | What is the best depth of a rectangular channel of width $b$? | $b/2$
+b* Manning's formula | Find the flow in a rectangular channel 3 m wide and 1.5 m deep with slope 1 in 1000 and $n=0.015$. | $R=0.75$ m; 1.74 m/s; 7.83 m³/s
+b Jump | Explain a hydraulic jump and derive the depth ratio. | momentum; $\frac12(\sqrt{1+8F_1^2}-1)$; energy loss
+b Critical flow | Find the critical depth for 2 m³/s per metre width. | $(q^2/g)^{1/3}=0.74$ m
+c* Varied flow | (a) Derive the equation of gradually varied flow. (b) Classify surface curves. (c) Give an example of M1 and S2 curves. | $\frac{S_0-S_f}{1-F^2}$; zones; backwater of a dam
+c Unsteady flow | (a) Write the Saint-Venant equations. (b) Explain a finite-difference solution. (c) Discuss stability of the method. | mass and momentum; grid in time and space; Courant number
+
+## advanced-fluid-mechanics | Advanced fluid mechanics
+> advanced fluid mechanics
+a* Equations | What do the Navier-Stokes equations express? | Balance of momentum for a viscous fluid.
+a Lift | State the Kutta-Joukowski theorem. | Lift per unit length $=\rho V\Gamma$.
+a Creeping flow | Write Stokes' drag on a small sphere. | $3\pi\mu dV$
+b* Exact solutions | Find the velocity in plane Couette flow with a pressure gradient. | straight line plus parabola; back flow
+b Boundary layer | Find the laminar thickness 1 m from the edge for $Re=10^5$. | $5x/\sqrt{Re}=15.8$ mm
+b Potential flow | Find the stream function of a doublet in uniform flow. | cylinder; stagnation points; zero drag paradox
+c* Boundary layer | (a) Derive Prandtl's boundary layer equations. (b) Explain the von Kármán integral method. (c) Discuss separation. | order of size; profile; adverse gradient
+c Turbulence | (a) Explain Reynolds averaging. (b) Describe the mixing length idea. (c) Draw the velocity profile near a wall. | extra stresses; $l=\kappa y$; sublayer and log law
+
+## fluid-machines | Fluid machines
+> fluid mechanics and fluid machines; turbo machinery; analysis and performance of fluid machines
+a* Turbines | Which turbine is an impulse turbine: Pelton, Francis or Kaplan? | Pelton
+a Pumps | What is priming? | Filling the pump and suction pipe with liquid before starting.
+a* Cavitation | What causes cavitation? | Local pressure falls below vapour pressure; bubbles form and collapse.
+a Turbines | At what bucket speed is a Pelton wheel most efficient in theory? | Half of the jet speed.
+b* Pumps | Find the shaft power of a pump that lifts 20 L/s through 25 m with 70 % efficiency. | $\rho gQH/\eta=7$ kW
+b* Similar machines | A pump runs at 1200 rpm instead of 1000. Find the change in flow, head and power. | 1.2; 1.44; 1.73 times
+b Specific speed | Define specific speed of turbines and pumps and its use. | formula; shape and choice
+b Reciprocating pumps | Explain slip and air vessels. | difference of flow; steady flow
+c* Turbines | (a) Draw velocity triangles of a Pelton or Francis turbine. (b) Derive the work and efficiency. (c) Compare the three main turbines. | Euler's equation; head and flow; draft tube
+c Pumps | (a) Explain a centrifugal pump and its velocity triangles. (b) Draw characteristic curves and the working point. (c) Explain NPSH. | manometric head; system curve; $H_a-H_v-H_s-h_f$
+c Compressors | (a) Compare axial and centrifugal compressors. (b) Explain surge and stall. (c) Derive the work of one stage. | flow, pressure ratio; unstable flow; change of whirl
+
+## thermodynamics | Engineering thermodynamics
+> thermodynamics; engineering thermodynamics; thermodynamics and heat transfer
+a* Laws | What is constant in an isentropic process? | Entropy.
+a Second law | Find the greatest efficiency of an engine between 600 K and 300 K. | 50 %
+a* Refrigerators | Find the greatest COP of a refrigerator between 270 K and 300 K. | 9
+a Properties | Is work a property of a system? | No, it depends on the path.
+a Steam | What is the dryness fraction? | The mass of dry steam divided by the total mass of wet steam.
+b* Entropy | 1000 kJ flows from a body at 500 K to one at 300 K. Find the change of entropy of both together. | $-2+3.33=1.33$ kJ/K; positive, so irreversible
+b* First law | Derive the steady-flow energy equation and use it for a nozzle with an enthalpy drop of 100 kJ/kg. | terms; $\sqrt{2\Delta h}=447$ m/s
+b Gases | One kilogram of air doubles its volume at 300 K. Find the work. | $RT\ln2=59.7$ kJ; heat is equal
+b Steam | Find the enthalpy of steam of dryness 0.9 when $h_f=763$ and $h_{fg}=2015$ kJ/kg. | 2576.5 kJ/kg; use of tables
+b Cycles | Find the air-standard efficiency of an Otto cycle with compression ratio 8. | $1-r^{1-\gamma}=56.5$ %
+c* Second law | (a) State the Kelvin-Planck and Clausius statements and show they agree. (b) Prove Carnot's theorem. (c) Derive the Clausius inequality. | joined machines; no engine is better; entropy defined
+c Pure substances | (a) Draw T-s, h-s and p-h diagrams of water. (b) Explain triple and critical points. (c) Work a throttling calorimeter problem. | dome, lines; constant enthalpy
+c Exergy and relations | (a) Define availability and irreversibility. (b) Derive Maxwell's relations. (c) Derive the Clapeyron equation. | $T_0S_{gen}$; exact differentials; slope of the boiling line
+
+## applied-thermodynamics | Applied thermodynamics
+> applied thermodynamics
+a* Nozzles | What is the critical pressure ratio for air? | 0.528
+a Compressors | Which intermediate pressure needs least work between 1 bar and 16 bar in two stages? | 4 bar
+a* Rankine cycle | Name one change that raises the efficiency of a Rankine cycle. | For example, a lower condenser pressure or a higher boiler pressure.
+b* Rankine cycle | Steam enters the turbine at 3200 kJ/kg, leaves at 2200 and the water is at 190. Find the efficiency, leaving out pump work. | $1000/3010=33.2$ %
+b Compressors | Find the volumetric efficiency for clearance 5 %, pressure ratio 7 and index 1.3. | $1+c-c\,r^{1/n}=82.7$ %
+b Combustion | Find the air needed to burn 1 kg of carbon. | 32/12 kg oxygen; about 11.6 kg air
+c* Steam cycles | (a) Explain the Rankine cycle with reheat and regeneration. (b) Draw the T-s diagrams. (c) Discuss their effects on turbine blades and efficiency. | dryness; mean temperature of heat addition
+c Nozzles and jets | (a) Derive the greatest flow through a nozzle. (b) Explain supersaturated flow. (c) Describe a turbojet cycle. | choked throat; delay of condensation; Brayton with nozzle
+c Compressors | (a) Derive the work with and without clearance. (b) Prove the best intermediate pressure. (c) Compare reciprocating and rotary compressors. | indicator diagram; equal ratios; flow and pressure
+
+## heat-transfer | Heat transfer
+> heat transfer; thermodynamics and heat transfer
+a* Conduction | Find the heat flow per square metre through a 0.2 m wall ($k=1$ W/mK) with a 20 K difference. | 100 W/m²
+a Transient | When can the lumped method be used? | When the Biot number is less than 0.1.
+a* Radiation | How does radiation from a black body change with absolute temperature? | As its fourth power.
+a Convection | What does the Nusselt number compare? | Convection with conduction across the fluid layer.
+b* Exchangers | Hot fluid cools from 90 to 60 °C while cold fluid warms from 20 to 40 °C. Find the LMTD for counter and parallel flow. | 44.8 K; 39.9 K; counter flow needs less area
+b* Insulation | Derive the critical radius of insulation for a pipe and find it for $k=0.1$ and $h=10$. | $k/h=10$ mm; heat loss may first rise
+b Fins | Derive the temperature along a long fin. | $\theta=\theta_0e^{-mx}$; $m=\sqrt{hP/kA}$; efficiency
+b Radiation | Find the black-body emission at 500 K and the effect of one shield between equal plates. | 3544 W/m²; heat flow halves
+c* Conduction | (a) Derive the general conduction equation. (b) Find the heat flow through a composite cylinder. (c) Explain contact resistance. | energy balance; $\ln(r_2/r_1)/2\pi kL$; gaps
+c Convection | (a) Explain velocity and thermal boundary layers. (b) Derive groups for forced and free convection. (c) Compare film and dropwise condensation, and draw the boiling curve. | Prandtl number; Re, Gr, Pr; critical heat flux
+c Exchangers and radiation | (a) Explain the effectiveness-NTU method. (b) Discuss fouling. (c) Explain view factors with reciprocity. | when outlets are unknown; added resistance; $A_1F_{12}=A_2F_{21}$
+
+## theory-of-machines | Theory of machines
+> kinematics and theory of machines; theory of machine; theory of machines
+a* Mobility | Find the degrees of freedom of a four-bar linkage. | $3(4-1)-2\times4=1$
+a Linkages | State Grashof's law. | One link can turn fully if the shortest plus the longest is not more than the sum of the other two.
+a* Acceleration | What is the size of the Coriolis component? | $2\omega v$
+a Gears | What is the law of gearing? | The common normal at the contact always passes through the pitch point.
+a Flywheel | How does a flywheel differ from a governor? | A flywheel limits speed change within a cycle; a governor controls mean speed when load changes.
+b* Belts | Find the tension ratio for $\mu=0.3$ and a wrap of 180°. | $e^{\mu\theta}=2.57$; effect of centrifugal force
+b Gyroscope | Find the gyroscopic couple for $I=10$ kg m², spin 100 rad/s and precession 0.5 rad/s. | $I\omega\omega_p=500$ Nm; effect on ships and planes
+b* Gear trains | Explain an epicyclic gear train and solve it by the table method. | arm fixed, then add; example
+b Cams | Draw the profile of a cam with uniform velocity rise, dwell and SHM return. | base circle; displacement diagram; pressure angle
+c* Mechanisms | (a) Draw velocity and acceleration diagrams of a slider-crank mechanism. (b) Explain instantaneous centres. (c) Describe inversions of the slider-crank chain. | relative motion; Kennedy's theorem; quick-return, oscillating cylinder
+c Balancing | (a) Explain static and dynamic balancing. (b) Balance four masses in one plane. (c) Discuss primary and secondary forces in an engine. | force and couple polygons; $m\omega^2r(\cos\theta+\cos2\theta/n)$
+c Governors and flywheels | (a) Compare Watt, Porter and Hartnell governors. (b) Define sensitivity and stability. (c) Derive the energy stored by a flywheel. | height, load, spring; hunting; $I\omega^2C_s$
+
+## machine-design | Design of machine elements
+> design of machine elements; design of machine element; machine design; mechanics of textile machines; mechanics of leather machines and design of machine parts
+a* Safety | What is a factor of safety? | Failure stress divided by allowed stress.
+a Bearings | How does ball bearing life change when the load is doubled? | It falls to one eighth.
+a* Keys | Why is a key made weaker than the shaft? | So that the cheap key fails first.
+a Fatigue | What does an S-N curve show? | Stress level against number of cycles to failure.
+b* Shafts | A shaft carries a bending moment of 300 Nm and a torque of 400 Nm. Find the diameter for a shear stress of 40 MPa. | equivalent torque 500 Nm; $d=39.9$ mm, use 40 mm
+b* Fatigue | For $\sigma_m=100$, $\sigma_a=50$, endurance limit 200 and ultimate strength 500 MPa find the safety factor by Goodman's rule. | $1/n=50/200+100/500$; 2.2
+b Bearings | Find the rated life of a ball bearing with $C=30$ kN and load 3 kN. | $(C/P)^3=1000$ million revolutions
+b Joints | Compare riveted, bolted and welded joints. | failure ways; strength; repair
+c* Transmission | (a) Design a spur gear pair with the Lewis equation. (b) Explain wear strength. (c) Compare gears, belts and chains. | form factor, face width; contact stress; slip, distance
+c Joints and springs | (a) Design a cotter or knuckle joint. (b) Design a helical spring for given load and deflection. (c) Explain Wahl's factor. | failure by failure; wire size, coils; curvature
+c Brakes and clutches | (a) Derive the torque of a plate clutch by uniform wear and uniform pressure. (b) Design a band brake. (c) Discuss heat in brakes. | mean radius; tension ratio; lining temperature
+
+## vibration | Mechanical vibration and noise
+> mechanical vibration; noise vibrations and harshness
+a* Free vibration | Find the natural frequency for $k=10{,}000$ N/m and $m=4$ kg. | 50 rad/s, about 8 Hz
+a Isolation | For which frequency ratio does an isolator reduce force? | Above $\sqrt2$
+a* Noise | Two equal machines each make 80 dB. What is the level together? | 83 dB
+b* Damping | Define critical damping and logarithmic decrement. | $2\sqrt{km}$; $\ln(x_1/x_2)$; finding damping from a record
+b Forced vibration | Derive the amplitude of a forced, damped system. | magnification factor; phase; resonance
+b Noise | List noise sources in a car and ways to reduce them. | engine, tyre, wind; source, path, receiver
+c* Two degrees | (a) Derive the equations of a two-mass system. (b) Find its natural frequencies and modes. (c) Explain a dynamic absorber. | matrix form; mode shapes; tuned mass
+c Shafts and control | (a) Explain whirling of shafts. (b) Compare Rayleigh's and Dunkerley's methods. (c) Discuss measurement of vibration and sound. | critical speed; upper and lower estimates; accelerometer, meter, weighting
+
+## finite-element-method | Finite element method
+> finite element analysis; finite element method; finite element method and its applications
+a* Elements | Write the stiffness matrix of a bar element. | $\dfrac{AE}{L}\begin{pmatrix}1&-1\\-1&1\end{pmatrix}$
+a Shape functions | What is the sum of all shape functions at any point? | 1
+a Integration | Up to which degree is $n$-point Gauss integration exact? | $2n-1$
+b* Bars | A bar with $A=200$ mm², $E=200$ GPa and $L=1$ m carries 10 kN at its end. Find the end movement with two elements. | assemble, apply support; 0.25 mm; same as theory
+b Steps | List the steps of a finite element study. | mesh, element equations, assembly, conditions, solve, stresses
+b Checks | How do you know the answer can be trusted? | finer mesh, balance of reactions, hand estimate
+c* Triangles | (a) Derive shape functions of a three-node triangle. (b) Form the strain matrix. (c) Why is it called a constant strain triangle? | area coordinates; $B^TDB\,tA$; straight-line displacement
+c Beams and mapping | (a) Derive the beam element matrix. (b) Explain isoparametric elements. (c) Compare h- and p-refinement. | four unknowns; Jacobian; size or order
+
+## computational-fluid-dynamics | Computational fluid dynamics
+> computational fluid dynamics; computational hydraulics
+a* Stability | What does the Courant number compare? | The distance flow travels in a time step with the cell size.
+a Methods | Which method keeps mass exactly in every cell: finite difference or finite volume? | Finite volume.
+a Errors | What is numerical diffusion? | False smoothing caused by a low-order scheme.
+b* Courant number | Find it for 10 m/s, time step 0.001 s and cell 0.02 m. | 0.5; limit for explicit schemes
+b Schemes | Compare central and upwind differences for convection. | accuracy; swings; cell Peclet number
+b Diffusion | Derive the explicit scheme of the heat equation and its limit. | $\alpha\Delta t/\Delta x^2\le1/2$; implicit scheme has no such limit
+c* Method | (a) Write the general transport equation. (b) Discretise steady diffusion by finite volumes. (c) Explain the SIMPLE method. | flux at faces; matrix; pressure correction
+c Practice | (a) List the steps of a CFD study. (b) Explain turbulence models. (c) How are results verified and validated? | geometry to report; $k$-$\epsilon$, wall layer; grid test, experiment
+
+## gas-dynamics | Gas dynamics and jet propulsion
+> gas dynamics and jet propulsion
+a* Sound | Find the speed of sound in air at 300 K. | About 347 m/s
+a Stagnation | Find $T_0/T$ for air at Mach 2. | 1.8
+a* Nozzles | What shape is needed to go from subsonic to supersonic flow? | Converging, then diverging.
+b* Nozzles | Derive the area-velocity relation. | $\frac{dA}{A}=(M^2-1)\frac{dV}{V}$; sonic throat
+b Shocks | What changes across a normal shock? | Mach number falls below 1; pressure, temperature, entropy rise; stagnation pressure falls
+b Rockets | Find the thrust for 100 kg/s and an exhaust speed of 2500 m/s at matched pressure. | 250 kN; specific impulse 255 s
+c* Flow in ducts | (a) Explain Fanno and Rayleigh flow. (b) Draw them on a T-s diagram. (c) What is choking? | friction, heat; lines meet at $M=1$
+c Propulsion | (a) Compare turbojet, turbofan, ramjet and rocket. (b) Derive thrust and propulsive efficiency. (c) Compare solid and liquid rockets. | air use; $2/(1+V_j/V)$; control, storage
+
+## atmospheric-flow | Atmospheric fluid dynamics
+> elements of atmospheric fluid dynamics
+a* Rotation | Find the Coriolis parameter at 30° latitude. | $2\Omega\sin\phi=7.3\times10^{-5}$ per second
+a Layers | In which layer does most weather occur? | The troposphere.
+a Lapse rate | How fast does dry air cool when it rises? | About 9.8 °C per km
+b* Winds | Explain geostrophic wind. | pressure force and Coriolis force balance; along isobars
+b Stability | Explain stable, neutral and unstable air. | compare lapse rates; effect on smoke
+b Numbers | What does the Rossby number show? | inertia against rotation; large weather systems have small values
+c* Circulation | (a) Explain the three-cell model. (b) Describe the Indian monsoon. (c) Explain jet streams. | Hadley cell; land and sea heating; thermal wind
+c Boundary layer | (a) Describe the atmospheric boundary layer over a day. (b) Derive the Ekman spiral idea. (c) Explain tropical cyclones. | mixing, night layer; friction turns wind; warm sea, spin
+
+## wind-engineering | Wind engineering
+> wind engineering
+a* Shedding | What is the usual Strouhal number of a circular cylinder? | About 0.2
+a Code | Which Indian standard gives wind loads on buildings? | IS 875 (Part 3)
+a Profile | Why does wind speed rise with height? | Ground friction has less effect higher up.
+b* Pressure | Find the design wind pressure for 40 m/s with $p=0.6V^2$. | 960 N/m²; shape and gust factors
+b Shedding | Find the shedding frequency for a 2 m chimney in a 20 m/s wind. | $StV/D=2$ Hz; danger of resonance
+b Profile | Wind is 30 m/s at 10 m. Find it at 100 m for exponent 0.15. | power law; 42.4 m/s
+c* Structures | (a) Explain static and dynamic wind effects. (b) Describe the failure of the Tacoma Narrows bridge. (c) How can swaying be reduced? | gust, vortex, flutter; twisting; shape, dampers
+c Tests | (a) Describe a boundary-layer wind tunnel. (b) Which similarity rules are needed? (c) Discuss comfort of people near tall buildings. | roughness; Reynolds, Strouhal; screens, corners
+
+## composites | Composite materials
+> composite materials; introduction to composites
+a* Parts | What does the matrix do in a composite? | It holds the fibres, passes load to them and protects them.
+a Fibres | Name three fibres used in composites. | Glass, carbon and aramid.
+a* Direction | Is a one-way fibre sheet equally strong in all directions? | No, it is strongest along the fibres.
+b* Rule of mixtures | Find the moduli along and across the fibres for $E_f=230$, $E_m=3.5$ GPa and 60 % fibre. | 139.4 GPa; 8.6 GPa
+b Making | Compare hand lay-up, pultrusion and autoclave moulding. | shape, quality, cost
+b Failure | Describe failure modes of a laminate. | fibre break, matrix crack, delamination
+c* Laminates | (a) Explain lay-up codes such as $[0/90]_s$. (b) Derive the stiffness of one layer. (c) Explain the A, B and D matrices. | symmetry; axes turned; stretching, coupling, bending
+c Uses | (a) Compare polymer, metal and ceramic matrix composites. (b) Discuss textile preforms and natural fibres. (c) How are composites tested and recycled? | temperature, cost; woven, braided; ultrasonics, reuse
+
+## tribology | Tribology
+> tribology
+a* Basics | What does tribology study? | Friction, wear and lubrication.
+a Oils | What does a high viscosity index mean? | Viscosity changes little with temperature.
+a Wear | Which wear happens when a hard particle scratches a soft surface? | Abrasive wear.
+b* Wear | Use Archard's law for $K=10^{-4}$, load 100 N, distance 1000 m and hardness $10^9$ Pa. | $V=KWL/H=10^{-8}$ m³ = 10 mm³
+b Lubrication | Explain the Stribeck curve. | boundary, mixed, full film; least friction
+b Friction | Explain the adhesion theory of friction. | true contact area; shear of junctions
+c* Bearings | (a) Derive Petroff's equation. (b) Explain hydrodynamic pressure with Reynolds' equation. (c) Compare hydrodynamic and hydrostatic bearings. | light load; wedge; outside pump
+c Control | (a) Classify wear. (b) Explain surface treatments. (c) How are oils tested and chosen? | adhesive, abrasive, corrosive, fatigue; coating, nitriding; viscosity, flash point
+
+## cryogenics | Cryogenics
+> cryogenics
+a* Range | Below what temperature is the cryogenic range usually said to begin? | About 123 K ($-150$ °C)
+a Fluids | At what temperature does liquid nitrogen boil at normal pressure? | About 77 K
+a Cooling | What is the inversion temperature? | Below it, throttling cools a gas; above it, throttling warms the gas.
+b* Liquefaction | Explain the Linde-Hampson process. | compress, cool, exchange heat, throttle; sketch
+b Insulation | Compare vacuum, powder and multilayer insulation. | paths of heat; cost, use
+b Uses | How is cryogenics used in food and medicine? | fast freezing, small crystals; cells, surgery
+c* Cycles | (a) Compare the simple Linde cycle with a liquefaction cycle that has an expander. (b) Draw their T-s diagrams. (c) How is hydrogen or helium made liquid? | throttling only, against work taken out in an expander; the expander gives a larger liquid yield; precooling below the inversion temperature
+c Storage and safety | (a) Describe a storage vessel. (b) List dangers and safety steps. (c) Explain effects of low temperature on metals. | double wall, vent; burns, lack of oxygen; brittle steel
+
+## engineering-material-testing | Selection and testing of materials
+> selection and testing of materials
+a* Tension | What does the 0.2 % proof stress stand for? | The stress that leaves a permanent strain of 0.2 %.
+a Impact | What does a Charpy test measure? | Energy absorbed in breaking a notched bar.
+a Hardness | In which test is depth of the mark read: Brinell or Rockwell? | Rockwell
+b* Tension | Draw stress-strain curves of mild steel, cast iron and rubber. | yield, brittle break, large strain
+b Choice | Find the material index of a light, stiff beam. | $E^{1/2}/\rho$; chart; aluminium, wood, composites
+b Fatigue | Explain a rotating-bending fatigue test. | many samples; S-N curve; endurance limit
+c* Choice | (a) Explain steps in choosing a material. (b) Apply them to a bicycle frame or kettle. (c) Discuss cost and recycling. | function, limits, index; compare; life cycle
+c Tests | (a) Compare tensile, hardness, impact and creep tests. (b) Explain ductile-brittle transition. (c) What do standards add? | what each gives; temperature; same method everywhere

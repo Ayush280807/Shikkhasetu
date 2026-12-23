@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
 import { Link } from 'react-router'
+import { streamOptions } from '@/components/SubjectPicker'
 import { Button } from '@/components/ui/Button'
 import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, ChoiceGroup, Select, TextField } from '@/components/ui/fields'
@@ -8,24 +9,17 @@ import { useMe } from '@/features/auth/auth'
 import { load, useAction } from '@/lib/data'
 import { db } from '@/lib/supabase'
 import {
+  type Stream,
   type Subject,
-  type SyllabusVersion,
   useEnrolment,
   useMySubjects,
-  useSubjects,
+  useStreams,
+  useVersionSubjects,
+  versionFor,
 } from './academics'
 
-type Programme = {
-  id: string
-  university_id: string
-  degree: string
-  branch: string
-  semesters: number
-}
 type Structure = {
   universities: { id: string; name: string; short_name: string }[]
-  programmes: Programme[]
-  versions: SyllabusVersion[]
   institutions: { name: string; university_id: string }[]
 }
 
@@ -33,7 +27,7 @@ const useStructure = () =>
   useQuery({
     queryKey: ['structure'],
     queryFn: async (): Promise<Structure> => {
-      const [universities, programmes, versions, institutions] = await Promise.all([
+      const [universities, institutions] = await Promise.all([
         load<Structure['universities']>(
           db()
             .from('universities')
@@ -41,32 +35,24 @@ const useStructure = () =>
             .eq('is_active', true)
             .order('name'),
         ),
-        load<Programme[]>(
-          db()
-            .from('programmes')
-            .select('id, university_id, degree, branch, semesters')
-            .eq('is_active', true)
-            .order('degree'),
-        ),
-        load<SyllabusVersion[]>(db().from('syllabus_versions').select('*')),
         load<Structure['institutions']>(
           db().from('institutions').select('name, university_id').order('name').limit(500),
         ),
       ])
-      return { universities, programmes, versions, institutions }
+      return { universities, institutions }
     },
   })
 
 /** Used for onboarding and for editing the profile later. */
 export function AcademicForm() {
   const structure = useStructure()
-  const subjects = useSubjects()
+  const streams = useStreams()
   const mine = useMySubjects()
   const enrolment = useEnrolment()
   return (
     <Loaded query={structure}>
       {(tree) => (
-        <Loaded query={subjects}>
+        <Loaded query={streams}>
           {(all) => (
             <Loaded query={mine}>
               {(chosen) => (
@@ -74,7 +60,7 @@ export function AcademicForm() {
                   {(current) => (
                     <Form
                       tree={tree}
-                      subjects={all}
+                      streams={all}
                       chosen={chosen.map((s) => s.id)}
                       current={current}
                     />
@@ -91,44 +77,47 @@ export function AcademicForm() {
 
 function Form({
   tree,
-  subjects,
+  streams,
   chosen,
   current,
 }: {
   tree: Structure
-  subjects: Subject[]
+  streams: Stream[]
   chosen: string[]
   current: ReturnType<typeof useEnrolment>['data']
 }) {
   const me = useMe()
-  const first =
-    tree.programmes.find((p) => p.id === current?.version.programme_id) ?? tree.programmes[0]
+  const saved = streams.find((s) => s.id === current?.version.programme_id)
   const thisYear = new Date().getFullYear()
-  const [university, setUniversity] = useState(first?.university_id ?? '')
-  const [programmeId, setProgramme] = useState(first?.id ?? '')
+  const [university, setUniversity] = useState(
+    saved?.university_id ?? tree.universities[0]?.id ?? '',
+  )
+  const [streamId, setStream] = useState(saved?.id ?? '')
   const [year, setYear] = useState(String(current?.admission_year ?? thisYear - 1))
-  const [picked, setPicked] = useState(chosen)
+  const [semester, setSemester] = useState(String(current?.semester ?? 1))
+  // Null until the student changes something: then the usual papers of the semester are ticked.
+  const [picked, setPicked] = useState<string[] | null>(chosen.length ? chosen : null)
 
-  const programme = tree.programmes.find((p) => p.id === programmeId)
-  const version = tree.versions
-    .filter(
-      (v) =>
-        v.programme_id === programmeId &&
-        Number(year) >= v.from_year &&
-        (v.to_year === null || Number(year) <= v.to_year),
-    )
-    .sort((a, b) => b.from_year - a.from_year)[0]
-  const offered = subjects.filter((s) => s.syllabus_version_id === version?.id)
-  const selected = picked.filter((id) => offered.some((s) => s.id === id))
+  const offeredStreams = streams.filter((s) => s.university_id === university)
+  const stream = streams.find((s) => s.id === streamId)
+  const version = versionFor(stream, Number(year))
+  const subjects = useVersionSubjects(version?.id)
+  const offered = subjects.data ?? []
+  const now = offered.filter((s) => s.semester === Number(semester))
+  const others = offered.filter((s) => s.semester !== Number(semester))
+  const selected =
+    picked === null
+      ? now.filter((s) => !s.elective_group).map((s) => s.id)
+      : picked.filter((id) => offered.some((s) => s.id === id))
 
   const save = useAction((form: Record<string, string>) =>
     load(
       db().rpc('save_academic_profile', {
         p_full_name: form.name,
-        p_programme: programmeId,
+        p_programme: streamId,
         p_institution: form.institution,
         p_admission_year: Number(year),
-        p_semester: Number(form.semester),
+        p_semester: Number(semester),
         p_subjects: selected,
         p_language: form.language || null,
         p_level: form.level,
@@ -137,8 +126,31 @@ function Form({
       }),
     ),
   )
+  const choices = (list: Subject[]) => (
+    <div className="grid gap-2.5 sm:grid-cols-2">
+      {list.map((subject) => (
+        <Choice
+          key={subject.id}
+          checked={selected.includes(subject.id)}
+          onChange={(event) =>
+            setPicked(
+              event.target.checked
+                ? [...selected, subject.id]
+                : selected.filter((id) => id !== subject.id),
+            )
+          }
+        >
+          <span className="font-semibold text-navy">{subject.name}</span>
+          <span className="block text-sm text-slate">
+            {subject.code}, semester {subject.semester}
+            {subject.elective_group && ', elective'}
+          </span>
+        </Choice>
+      ))}
+    </div>
+  )
 
-  if (!first)
+  if (!streams.length)
     return (
       <Notice tone="warning">No programmes have been added yet. Please check back later.</Notice>
     )
@@ -181,68 +193,76 @@ function Form({
           value={university}
           onChange={(event) => {
             setUniversity(event.target.value)
-            setProgramme(
-              tree.programmes.find((p) => p.university_id === event.target.value)?.id ?? '',
-            )
+            setStream('')
+            setPicked(null)
           }}
           options={tree.universities.map((u) => [u.id, `${u.short_name}: ${u.name}`])}
         />
         <Select
           label="Programme and branch"
-          value={programmeId}
-          onChange={(event) => setProgramme(event.target.value)}
-          options={tree.programmes
-            .filter((p) => p.university_id === university)
-            .map((p) => [p.id, p.branch ? `${p.degree}, ${p.branch}` : p.degree])}
+          value={streamId}
+          required
+          onChange={(event) => {
+            setStream(event.target.value)
+            setPicked(null)
+          }}
+          options={[['', 'Choose your branch'], ...streamOptions(offeredStreams)]}
         />
         <Select
           label="Admission year"
           value={year}
-          onChange={(event) => setYear(event.target.value)}
+          onChange={(event) => {
+            setYear(event.target.value)
+            setPicked(null)
+          }}
           options={Array.from({ length: 8 }, (_, i) => String(thisYear - i)).map((y) => [y, y])}
           hint="This decides which syllabus applies to you."
         />
         <Select
           label="Current semester"
-          name="semester"
-          defaultValue={String(current?.semester ?? 1)}
-          options={Array.from({ length: programme?.semesters ?? 8 }, (_, i) => String(i + 1)).map(
+          value={semester}
+          onChange={(event) => {
+            setSemester(event.target.value)
+            setPicked(null)
+          }}
+          options={Array.from({ length: stream?.semesters ?? 8 }, (_, i) => String(i + 1)).map(
             (s) => [s, `Semester ${s}`],
           )}
         />
       </div>
 
-      {version ? (
-        <ChoiceGroup
-          legend="Subjects"
-          hint={`From the syllabus “${version.label}”. Choose at least one.`}
-        >
-          <div className="grid gap-2.5 sm:grid-cols-2">
-            {offered.map((subject) => (
-              <Choice
-                key={subject.id}
-                checked={selected.includes(subject.id)}
-                onChange={(event) =>
-                  setPicked(
-                    event.target.checked
-                      ? [...picked, subject.id]
-                      : picked.filter((id) => id !== subject.id),
-                  )
-                }
-              >
-                <span className="font-semibold text-navy">{subject.name}</span>
-                <span className="block text-sm text-slate">
-                  {subject.code}, semester {subject.semester}
-                </span>
-              </Choice>
-            ))}
-          </div>
-        </ChoiceGroup>
-      ) : (
+      {stream && !version && (
         <Notice tone="warning">
           We do not have a syllabus for this programme and admission year yet, so we cannot set up
           your account for it. Please check that both are right.
         </Notice>
+      )}
+      {version && (
+        <Loaded query={subjects}>
+          {() => (
+            <ChoiceGroup
+              legend="Subjects"
+              hint={`From the syllabus “${version.label}”. The compulsory papers of semester ${semester} are ticked for you. Add your electives, and any paper from another semester that you still have to pass.`}
+            >
+              {now.length ? (
+                choices(now)
+              ) : (
+                <Notice>
+                  The papers of semester {semester} have not been added for this syllabus. Choose at
+                  least one from another semester below.
+                </Notice>
+              )}
+              {others.length > 0 && (
+                <details className="mt-3">
+                  <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep">
+                    Papers of other semesters
+                  </summary>
+                  <div className="mt-2">{choices(others)}</div>
+                </details>
+              )}
+            </ChoiceGroup>
+          )}
+        </Loaded>
       )}
 
       <div className="grid gap-4 sm:grid-cols-2">

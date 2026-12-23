@@ -1,11 +1,12 @@
 import { Check, ChevronDown } from 'lucide-react'
+import { Link } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Container } from '@/components/ui/Container'
 import { isConfigured } from '@/lib/supabase'
 import { usePageTitle } from '@/lib/usePageTitle'
 import { AcademicBackdrop } from './AcademicBackdrop'
-import { contentLabels, faqs, learningModes, pilotSubjects, teacherTools } from './content'
+import { contentLabels, faqs, learningModes, streamAreas, teacherTools } from './content'
 import { SampleLesson } from './SampleLesson'
 
 export function LandingPage() {
@@ -13,8 +14,8 @@ export function LandingPage() {
   return (
     <>
       <Hero />
+      {isConfigured && <Streams />}
       <HowItWorks />
-      <Subjects />
       <Trust />
       <Teachers />
       <Faq />
@@ -47,7 +48,7 @@ function Hero() {
           </div>
           <p className="mt-5 text-slate">
             {isConfigured
-              ? 'Free during the pilot, for students aged 18 or over.'
+              ? 'Free, for students aged 18 or over.'
               : 'Accounts aren’t open yet. The sample lesson on this page works now.'}
           </p>
         </div>
@@ -89,28 +90,40 @@ function HowItWorks() {
   )
 }
 
-function Subjects() {
+function Streams() {
   return (
-    <section id="subjects" aria-labelledby="subjects-title" className="py-16 sm:py-24">
+    <section id="streams" aria-labelledby="streams-title" className="pb-16 sm:pb-24">
       <Container className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
         <div>
-          <h2 id="subjects-title" className="text-3xl font-bold sm:text-4xl">
-            Starting with three B.Tech subjects
+          <h2 id="streams-title" className="text-3xl font-bold sm:text-4xl">
+            Important questions for every B.Tech stream
           </h2>
           <p className="mt-4 text-lg text-slate">
-            We’re starting small to get these right for MAKAUT’s CSE (AI & ML) students admitted
-            from 2020 to 2025. Each syllabus shows its official source and whether it has been
-            verified.
+            Open your paper and revise the 1-mark, 5-mark and 15-mark questions, with the points a
+            good answer needs. You do not need an account.
           </p>
+          <ButtonLink to="/important-questions" className="mt-6">
+            Find your paper
+          </ButtonLink>
         </div>
-        <ul className="grid content-start gap-3">
-          {pilotSubjects.map((subject) => (
-            <li key={subject.name} className="rounded-xl border border-line bg-white p-5 sm:p-6">
-              <h3 className="text-xl font-bold">{subject.name}</h3>
-              <p className="mt-1 text-slate">{subject.example}</p>
-            </li>
+        <dl className="grid content-start gap-6">
+          {streamAreas.map((area) => (
+            <div key={area.name}>
+              <dt className="mb-2.5 font-semibold text-navy">{area.name}</dt>
+              <dd className="flex flex-wrap gap-2.5">
+                {area.streams.map(([name, slug]) => (
+                  <Link
+                    key={slug}
+                    to={`/important-questions/${slug}`}
+                    className="inline-flex min-h-11 items-center rounded-lg border border-line bg-white px-4 font-medium text-navy hover:border-teal"
+                  >
+                    {name}
+                  </Link>
+                ))}
+              </dd>
+            </div>
           ))}
-        </ul>
+        </dl>
       </Container>
     </section>
   )

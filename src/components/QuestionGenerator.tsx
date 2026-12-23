@@ -51,12 +51,14 @@ export function QuestionGenerator({
       }}
     >
       <div className="grid gap-4 sm:grid-cols-2">
-        <Select
-          label="Subject"
-          value={subject}
-          onChange={(event) => setSubject(event.target.value)}
-          options={subjects.map((s) => [s.id, s.name])}
-        />
+        {subjects.length > 1 && (
+          <Select
+            label="Subject"
+            value={subject}
+            onChange={(event) => setSubject(event.target.value)}
+            options={subjects.map((s) => [s.id, s.name])}
+          />
+        )}
         <Select
           // Topics load after the subject, so the field is rebuilt to pick up its starting value.
           key={`${subject}${units.isSuccess}`}

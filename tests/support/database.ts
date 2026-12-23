@@ -110,11 +110,13 @@ export async function createDatabase() {
     return user!.id
   }
 
-  /** Completes onboarding for the pilot programme and returns the subject ids by code. */
+  /** Completes onboarding for CSE (AI & ML) with the subjects that have units, and returns their ids by code. */
   async function onboard(user: string, options: { memory?: boolean } = {}) {
-    const [programme] = await setup<{ id: string }>('select id from public.programmes')
+    const [programme] = await setup<{ id: string }>(
+      `select id from public.programmes where slug = 'cse-aiml'`,
+    )
     const subjects = await setup<{ id: string; code: string }>(
-      'select id, code from public.subjects',
+      'select id, code from public.subjects s where exists (select 1 from public.units u where u.subject_id = s.id)',
     )
     await as(
       user,

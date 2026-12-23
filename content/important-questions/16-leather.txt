@@ -1,0 +1,159 @@
+# Leather technology.
+
+## leather-histology | Histology of hides and skins
+> histology and microbiology of leather manufacture i
+a* Structure | Name the three main layers of a hide. | Epidermis, dermis (corium) and flesh layer.
+a Protein | Which protein makes up most of the dermis? | Collagen
+a* Hair | Which protein is hair mainly made of? | Keratin
+a Fibres | Which fibre in the grain layer gives skin its spring? | Elastic fibre (elastin)
+b* Skins | Compare the structure of cow, buffalo, goat and sheep skins. | thickness, grain pattern, looseness, fat; use
+b Hair | Draw a hair with its follicle and glands. | root, sheath, oil gland, sweat gland, muscle
+b Slides | How is a slide of skin prepared? | fix, dry, wax, cut, stain, mount
+c* Dermis | (a) Describe the fibre structure of the corium. (b) Explain the ground substance. (c) How does structure decide the feel of leather? | bundles, angle of weave; opening of fibres; tight or loose
+c Epidermis | (a) Classify epithelium. (b) Explain keratin formation. (c) Why must the epidermis be removed in tanning? | simple, layered; cells dry and harden; clean grain, even tanning
+
+## leather-microbiology | Microbiology and enzymes in leather making
+> histology and microbiology of leather manufacture ii
+a* Damage | What is putrefaction of a hide? | Breakdown of its proteins by bacteria.
+a Mould | On which kind of leather does mould often grow: wet chrome-tanned or fully dry finished? | Wet chrome-tanned leather
+a* Enzymes | Which kind of enzyme is used in bating? | Protein-splitting enzyme (protease)
+b* Mould | How is mould prevented on leather and leather goods? | dry store, fungicide, clean air; tests
+b Bacteria | Draw a bacterial cell and explain its parts. | wall, membrane, flagella, spore
+b Enzymes | Explain factors that affect enzyme action. | pH, temperature, time, amount, inhibitors
+c* Enzymes in tannery | (a) Explain enzymes in soaking, unhairing and bating. (b) Compare with chemicals. (c) How is their strength tested? | clean, loosen, soften; waste load; casein or gelatin test
+c Microbes | (a) Explain the growth curve and food needs of bacteria. (b) Explain sterilising and disinfecting. (c) Describe damage by salt-loving bacteria. | phases; heat, chemicals; red patches on salted hides
+
+## pre-tannage | Protein chemistry and pre-tannage
+> bio chemistry of protein and fundamentals of pre tannage
+a* Collagen | How many chains make the helix of collagen? | Three
+a Collagen | Which amino acid is measured to estimate collagen? | Hydroxyproline
+a* Curing | Which common chemical is mostly used to cure hides? | Common salt (sodium chloride)
+a Pickling | Why is salt used with acid in pickling? | To stop the skin from swelling.
+b* Curing | Why does a fresh hide need curing? Compare the methods. | about two-thirds water; salt, drying, cold; time, waste
+b* Liming | Explain the aims and controls of liming. | loosen hair, open fibres; pH about 12.5; sulphide, time, temperature
+b Deliming | Explain deliming and its test. | remove lime; ammonium salts or carbon dioxide; phenolphthalein
+b Water | A 1000 kg lot of pelt is limed in a 200 % float with 3 % lime. Find the water and lime. | 2000 L; 30 kg
+c* Beamhouse | (a) Draw the order of operations from raw hide to pickled pelt. (b) Give the aim of each. (c) Discuss faults. | soak, unhair, lime, flesh, delime, bate, pickle; loose grain, scud
+c Protein | (a) Explain the structure and reactions of collagen. (b) Explain isoelectric point and swelling. (c) Explain shrinkage temperature. | triple helix, side groups; acid and alkali swelling; about 60 °C raw, higher when tanned
+
+## inorganic-tannage | Inorganic (mineral) tannage
+> chemistry and technology of inorganic tannage
+a* Chrome | Which form of chromium is used in chrome tanning: trivalent or hexavalent? | Trivalent
+a Chrome | With which groups of collagen does chromium mainly join? | Carboxyl groups
+a* Test | What does the boil test check? | Whether chrome leather shrinks in boiling water.
+b* Basicity | Find the basicity of $Cr(OH)SO_4$. | one of three valencies; 33.3 %
+b* Offer | Find the $Cr_2O_3$ given by 8 % basic chromium sulphate (25 % $Cr_2O_3$) on 100 kg of pelt. | 2 kg; uptake 60 to 80 % in the usual process
+b Others | Compare aluminium, zirconium and titanium tannage. | colour, firmness, washing out; mixed use
+b Masking | What does masking do in chrome tanning? | formate or phthalate; slower fixing; even spread
+c* Chrome tannage | (a) Explain the chemistry of basic chromium salts. (b) Describe the process from pickle to basification. (c) Which factors control uptake? | water, OH and sulphate groups; pH 2.8 to about 3.8; time, heat, float
+c Theory | (a) Explain cross-linking and shrinkage temperature. (b) Compare chrome with other mineral tannages. (c) How can hexavalent chromium form, and how is it avoided? | bridges; use alone or in mixture; oxidation, light, high pH, antioxidants
+
+## organic-tannage | Vegetable, synthetic and other organic tannages
+> chemistry and technology of organic tannage
+a* Tannins | Is wattle (mimosa) a condensed or a hydrolysable tannin? | Condensed
+a Oil | Which leather is made by tanning with fish oil? | Chamois leather
+a* Bonds | Which bond mainly holds vegetable tannins to collagen? | Hydrogen bond
+b* Liquor | An extract has 30 % tans and 10 % non-tans. Find the ratio and purity. | 3; 75 %; effect on speed of tanning
+b* Tannins | Compare hydrolysable and condensed tannins. | parts, colour, deposits; myrobalan, chestnut, wattle, quebracho
+b Aldehyde | Explain tanning with glutaraldehyde. | joins amino groups; soft, washable; colour, safety
+c* Vegetable tanning | (a) Explain the chemistry of vegetable tanning. (b) Compare pit and drum tanning. (c) Discuss controls and faults. | diffusion, fixing; time; weak to strong liquor, pH, drawn grain
+c Syntans | (a) Explain how syntans are made. (b) Classify them. (c) Compare resin, aldehyde and oil tannages. | sulphonation, joining by formaldehyde; helping, replacing, bleaching; feel and use
+
+## post-tanning | Post-tanning operations
+> chemistry and technology of post tanning operations
+a* Order | Why is chrome leather neutralised before dyeing? | To remove free acid so that dye and oil go in evenly.
+a Oil | What is a fatliquor? | An oil-in-water emulsion that softens leather.
+a* Dyes | Which class of dye is most used for chrome leather? | Acid dyes
+b* Recipe | Find the dye and fatliquor for 200 kg of shaved leather at 2 % and 6 %. | 4 kg; 12 kg; dilution
+b Retanning | Why is leather retanned? | fullness, tight grain, even thickness; syntan, resin, vegetable
+b Dyeing | Which factors affect penetration of dye in leather? | pH, temperature, time, float, size of dye
+c* Dyeing | (a) Explain the theory of dyeing leather. (b) Compare acid, basic, direct and metal-complex dyes. (c) Explain colour matching. | charges on fibre; fastness; triangle of three dyes, light
+c Fatliquoring | (a) Explain sulphated and sulphited oils. (b) Describe the process. (c) Relate it with strength and feel, and list faults. | emulsion breaks inside; hot float, acid; greasy grain, stiffness
+
+## leather-finishing | Leather finishing
+> chemistry and technology of leather finishing operations
+a* Coats | Name the usual coats of a leather finish. | Base coat, colour (season) coat and top coat.
+a Binders | What does a binder do in a finish? | It forms a film and holds the pigment on the leather.
+a Drying | What is toggle drying? | Drying leather stretched on frames.
+b* Quantity | Find the finish needed for 100 ft² of leather with three coats of 10 g per ft² each. | 3 kg; add for spray loss
+b Finishes | Compare aniline, semi-aniline and pigment finishes. | natural look; cover; care
+b Binders | Compare protein, acrylic and polyurethane binders. | gloss, bend, water, plating
+c* Film | (a) Explain film formation from a polymer dispersion. (b) Explain adhesion and plasticisers. (c) Discuss gloss. | water leaves, particles join; wetting; smooth surface
+c Process | (a) Describe staking, buffing and impregnation. (b) Compare spray, roller and curtain coating. (c) Explain upgrading of poor grain and patent leather. | soften, smooth; waste, thickness; correct grain, emboss; thick glossy film
+
+## leather-analysis-1 | Analysis of leather auxiliaries I
+> analytical chemistry of leather auxiliaries i
+a* Water | Which reagent is used to find the total hardness of water by titration? | EDTA
+a Chrome | Which form of a chrome liquor's acid content does basicity describe? | The share of chromium valency joined to hydroxyl groups.
+a Tannin | Which material takes up the tans in the official tannin analysis? | Hide powder
+b* Water | 50 mL of water needs 10 mL of 0.01 M EDTA. Find the hardness as calcium carbonate. | 200 mg/L
+b Lime | Explain the finding of available lime. | sugar solution; acid titration; purity
+b* Sulphide | Explain the analysis of sodium sulphide. | iodine or ferricyanide titration; loss in air
+c* Chrome | (a) Explain finding $Cr_2O_3$ in a chrome powder. (b) Find its basicity. (c) What errors can arise? | oxidise, add iodide, titrate with thiosulphate; acid by hot alkali; incomplete oxidation
+c Liquors and tans | (a) Explain analysis of fresh and used lime liquor. (b) Explain total solids, tans and non-tans. (c) How do results guide the tanner? | alkali, sulphide, nitrogen; filter, hide powder; correct strength, reuse
+
+## leather-analysis-2 | Analysis of leather auxiliaries II
+> analytical chemistry of leather auxiliaries ii
+a* Oils | What does the acid value of an oil measure? | Free fatty acids.
+a Leather | By which factor is nitrogen multiplied to give hide substance? | 5.62
+a Oils | What does the saponification value depend on? | The average chain length (size) of the fats.
+b* Oils | 2 g of oil needs 5 mL of 0.1 N potassium hydroxide. Find the acid value. | $56.1VN/W=14$
+b* Leather | A leather has 14 % nitrogen. Find the hide substance. | 78.7 %
+b* Tannage | A vegetable leather has 60 % hide substance and 30 % fixed tannin. Find the degree of tannage. | 50 %
+c* Leather | (a) List the tests in full chemical analysis of chrome leather. (b) Explain finding chromic oxide and fat. (c) What does each figure mean? | moisture, ash, fat, nitrogen, pH; oxidise and titrate, extract; quality limits
+c Auxiliaries | (a) Explain analysis of a sulphated oil. (b) Explain tests on dyes. (c) Explain tests on finishes. | sulphate, water, alkali; strength, chromatography; solids, viscosity, film
+
+## leather-footwear | Leather footwear
+> leather footwear design and manufacture
+a* Last | What is a last? | The foot-shaped form on which a shoe is made.
+a Foot | How many bones has an adult human foot? | 26
+a* Sizes | How long is one Paris point? | Two thirds of a centimetre.
+b* Sizes | Find the last length for size 40 in Paris points. | 26.7 cm; includes toe allowance
+b Parts | Draw a shoe and name its parts. | vamp, quarter, tongue, lining, insole, sole, heel, shank
+b Build | Compare cemented, welted and moulded-on shoes. | strength, water, cost, repair
+c* Design | (a) Explain pattern making for a Derby or Oxford shoe. (b) Draw the pieces with allowances. (c) Choose leather for each part. | mean form; fold, lasting, seam; vamp needs the best area
+c Making | (a) Describe clicking, closing, lasting and finishing. (b) Explain foot care and comfort. (c) Which tests are done? | flow; fit, arch, breathing; flexing, sole bond, slip
+
+## leather-goods | Leather goods
+> leather goods design and manufacture
+a* Edges | Name two ways of finishing the edge of a leather article. | Cut (raw) edge and turned edge.
+a Material | Why is lining used in a bag? | To cover the inside, give strength and look neat.
+a Tools | Which machine reduces the thickness of a whole piece of leather? | A splitting machine.
+b* Leather | A bag needs 6 ft² of cut leather and 20 % of the bought leather is wasted. Find the leather to buy. | 7.5 ft²
+b Kinds | Classify leather goods. | small goods, bags, travel goods, belts, gloves, garments
+b Choice | How do you choose leather for a wallet, belt and travel bag? | thickness, softness, strength, finish
+c* Making | (a) Design a wallet. (b) Draw its patterns. (c) List the steps with tools. | card and note size; allowance; cut, skive, glue, fold, stitch, finish
+c Industry | (a) Compare turned-edge, cut-edge and piped constructions. (b) Explain cost estimation. (c) Discuss the leather goods cluster of Kolkata. | look, strength; area, labour, fittings; training, design, export
+
+## leather-testing | Physical testing of leather
+> physical testing of leather
+a* Place | From which part of a hide are test samples normally taken? | The official sampling position in the butt, near the backbone.
+a Heat | What does shrinkage temperature show? | How well leather resists wet heat, a sign of tanning.
+a Bending | Which kind of machine repeats bending of upper leather? | A flexometer
+b* Strength | A strip 10 mm wide and 2 mm thick breaks at 400 N. Find its tensile strength. | 20 N/mm²
+b Tear | Compare tongue tear, stitch tear and tensile tests. | sample; load; use
+b Water | Explain tests for water vapour and water penetration. | cup with drying agent; bending in water; comfort
+c* Upper leather | (a) List tests for shoe upper leather. (b) Explain the ball burst (lastometer) test. (c) What limits are asked for? | strength, flexing, rub, finish; grain crack while lasting; standards
+c Sampling | (a) Why are samples kept in a standard climate? (b) Explain sampling and averages. (c) Discuss tests of sole leather. | moisture changes strength; direction, number; abrasion, water uptake
+
+## green-leather | Eco-friendly leather processing
+> eco benign options for leather processing
+a* Curing | Which pollution does salt curing mainly cause? | High dissolved solids (salt) in waste water.
+a Unhairing | Which toxic gas can form when sulphide liquor meets acid? | Hydrogen sulphide
+a* Labels | What does an eco-label tell a buyer? | The product meets set environmental standards.
+b* Chrome | 2 kg of $Cr_2O_3$ is offered. Uptake rises from 70 % to 95 %. Find the fall in waste. | 0.6 to 0.1 kg; saving 0.5 kg
+b Unhairing | Compare sulphide and enzyme unhairing. | waste load, smell, hair saved, control
+b Deliming | How can ammonia be avoided in deliming? | carbon dioxide, organic acids; pH control
+c* Beamhouse | (a) Explain low-salt curing and pickling. (b) Explain reuse of liquors. (c) Compare waste figures before and after. | cold, less salt, boric acid; settle, filter, top up; BOD, COD, salts
+c Tanning | (a) Compare high-uptake chrome, chrome recovery and chrome-free tanning. (b) Discuss safer retanning and finishing agents. (c) Discuss cost and quality. | methods; low formaldehyde, water-based; customers, rules
+
+## leather-byproducts | Animal and tannery by-products
+> technology of animal and tannery byproducts utilization
+a* Glue | From which protein are glue and gelatin made? | Collagen
+a Blood | Name one use of dried blood from a slaughterhouse. | Feed or fertiliser (blood meal)
+a Bones | What is left when mineral matter is removed from bone by acid? | Ossein
+b* Gelatin | Explain the making of gelatin from trimmings or bones. | clean, lime or acid, extract, filter, dry; grades
+b Hair | List uses of hair, horn and hoof. | brush, felt, protein, fertiliser, foam
+b Fleshings | How can fleshings be used? | fat, glue, biogas, compost
+c* Slaughterhouse | (a) Draw a chart of by-products from one animal. (b) Explain rendering of fat and meat meal. (c) Discuss hygiene and disease risk. | hide, bone, blood, gut, fat; wet or dry heat; temperature, separate areas
+c Tannery | (a) Explain uses of chrome shavings and splits. (b) Describe casings from intestines and pet chews. (c) Prepare a business idea. | leather board, protein recovery; clean, grade, salt; amount, cost, market

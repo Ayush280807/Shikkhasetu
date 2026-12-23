@@ -93,14 +93,22 @@ export function TextArea({ label, hint, className, ...area }: Common & Component
   )
 }
 
+type Option = readonly [value: string, text: string]
+export type OptionGroup = { group: string; options: readonly Option[] }
+
 export function Select({
   label,
   hint,
   className,
   options,
   ...select
-}: Common & ComponentProps<'select'> & { options: readonly (readonly [string, string])[] }) {
+}: Common & ComponentProps<'select'> & { options: readonly (Option | OptionGroup)[] }) {
   const id = useId()
+  const show = ([value, text]: Option) => (
+    <option key={value} value={value}>
+      {text}
+    </option>
+  )
   return (
     <Labelled {...{ id, label, hint, className }}>
       <select
@@ -109,11 +117,15 @@ export function Select({
         className={`${box} h-12`}
         {...select}
       >
-        {options.map(([value, text]) => (
-          <option key={value} value={value}>
-            {text}
-          </option>
-        ))}
+        {options.map((item) =>
+          'group' in item ? (
+            <optgroup key={item.group} label={item.group}>
+              {item.options.map(show)}
+            </optgroup>
+          ) : (
+            show(item)
+          ),
+        )}
       </select>
     </Labelled>
   )

@@ -1,0 +1,379 @@
+# Chemical engineering, food technology and shared process subjects.
+
+## chemistry-2 | Chemistry II
+> chemistry ii; chemistry 2
+a* Kinetics | What is the half-life of a first-order reaction with $k=0.0693$ per minute? | 10 minutes
+a Colloids | What is the Tyndall effect? | Scattering of light by colloidal particles.
+a* Organic reactions | Which halide reacts faster by the $S_N1$ path: primary or tertiary? | Tertiary
+a Electrochemistry | What does Nernst's equation give? | The electrode potential at any concentration and temperature.
+a Complexes | What is the coordination number of iron in $[Fe(CN)_6]^{4-}$? | 6
+b* Kinetics | The rate constant doubles between 300 K and 310 K. Find the activation energy. | Arrhenius equation; $\dfrac{R\ln2}{1/T_1-1/T_2}=53.6$ kJ/mol
+b* Titration | 25 mL of an acid with one acidic proton needs 20 mL of 0.1 M NaOH. Find its molarity. | 0.08 M; choice of indicator
+b Surface chemistry | Compare physical and chemical adsorption. | force, heat, number of layers, effect of temperature
+b Organic reactions | Compare $S_N1$ and $S_N2$ reactions. | steps, rate law, shape, solvent
+c* Physical chemistry | (a) Derive the rate law of a second-order reaction. (b) Explain catalysis by enzymes or surfaces. (c) Describe a conductometric titration. | integrated form; lower barrier; graph with two lines
+c Organic chemistry | (a) Explain electrophilic substitution in benzene. (b) Discuss the directing effect of groups. (c) Describe two named reactions with a use. | ring stays aromatic; ortho, para or meta; Aldol, Cannizzaro, Diels-Alder
+c Analysis | (a) Explain UV-visible and infrared spectroscopy. (b) Describe chromatography. (c) Find concentration by the Beer-Lambert law. | electrons, bonds; partition; $A=\epsilon cl$
+
+## chemical-thermodynamics | Chemical thermodynamics
+> thermodynamics ii; thermodynamics and kinetics; thermodynamics and kinetics for biotechnology
+a* Equilibrium | What is the change of Gibbs energy at equilibrium, at constant temperature and pressure? | Zero
+a Mixtures | What is chemical potential? | The partial molar Gibbs energy of a component.
+a* Real gases | What is the fugacity coefficient of an ideal gas? | 1
+a Solutions | State Raoult's law. | Partial pressure = mole fraction in the liquid × vapour pressure of the pure liquid.
+b* Reaction | Find the equilibrium constant at 298 K for $\Delta G^\circ=-10$ kJ/mol. | $e^{-\Delta G^\circ/RT}=56.6$; products favoured
+b* Vapour-liquid | Two liquids have vapour pressures 136 and 54 kPa. Find the pressure and vapour composition over an ideal 50 % mixture. | 95 kPa; $68/95=0.72$ of the lighter one
+b Kinetics | Compare order and molecularity of a reaction. | measured, or from one step; order may be a fraction; example
+b Cells | How can a reaction with positive $\Delta G^\circ$ run in a living cell? | coupling with ATP; concentrations; example
+c* Solutions | (a) Derive the Gibbs-Duhem equation. (b) Explain activity coefficients and azeotropes. (c) Describe the Margules or Wilson model. | partial molar quantities; deviation from Raoult's law; two constants
+c Equations of state | (a) Explain the van der Waals equation and critical constants. (b) Discuss corresponding states. (c) Explain residual properties. | meaning of $a$ and $b$; reduced values; difference from an ideal gas
+c Reaction equilibrium | (a) Relate the equilibrium constant with temperature. (b) Discuss the effect of pressure and inert gas. (c) Show how conversion of a gas reaction is found. | van't Hoff equation; moles of gas; balance table
+
+## stoichiometry | Material and energy balances
+> material and energy balance computation; industrial stoichiometry
+a* Balance | Write the general material balance in words. | Input + generation $-$ output $-$ consumption = accumulation.
+a Streams | What is a purge stream for? | To stop inert material from building up in a recycle.
+a Units | Find the mole fraction of oxygen in a mixture of 2 mol oxygen and 8 mol nitrogen. | 0.2
+a* Method | What is a tie component? | A substance that passes through unchanged and links the streams.
+b* Drying | 100 kg of wet solid with 40 % water is dried to 10 % water. Find the water removed. | dry solid 60 kg; product 66.7 kg; 33.3 kg
+b* Combustion | 100 mol of methane burn with 20 % excess air. Find the air supplied. | 240 mol oxygen; 1143 mol air; list the flue gas
+b Energy | Find the heat needed to warm 100 kg of water from 30 to 100 °C and boil it (2257 kJ/kg). | 29,300 + 225,700 = 255,000 kJ
+b Cells | Cells grow with a yield of 0.5 g per g of glucose. How much glucose makes 10 g/L of cells? What is the respiratory quotient? | 20 g/L; carbon dioxide made ÷ oxygen used
+c* Recycle | (a) Explain recycle, bypass and purge with sketches. (b) A reactor converts 20 % in one pass and all unused feed is recycled. Find the recycle ratio. (c) Compare single-pass and overall conversion. | $0.2(F+R)=F$; ratio 4; overall 100 %
+c Energy balance | (a) Derive the energy balance of an open system. (b) Find a heat of reaction from heats of formation. (c) Explain adiabatic flame temperature. | enthalpy terms; products minus reactants; no heat loss
+
+## mass-transfer-1 | Mass transfer I
+> mass transfer i
+a* Diffusion | State Fick's first law. | Flux is proportional to the concentration gradient: $J=-D\,dC/dx$.
+a Theories | How does the transfer coefficient depend on diffusivity in the film and the penetration theory? | As $D$ and as $\sqrt D$.
+a Absorption | Does a larger absorption factor make absorption easier or harder? | Easier: fewer stages are needed.
+b* Diffusion | Find the steady flux (equal counter-diffusion) through a 1 mm gas film with $D=2\times10^{-5}$ m²/s and concentrations 10 and 2 mol/m³. | $D\Delta C/z=0.16$ mol/m² s
+b Theories | Explain the two-film theory. | two resistances; balance at the surface; overall coefficient
+b Humidity | Define humidity, relative humidity and wet-bulb temperature. | kg water per kg dry air; ratio of pressures; steady evaporation
+b Towers | Explain loading and flooding in a packed tower. | pressure drop against gas flow; working range
+c* Absorption | (a) Draw the operating and equilibrium lines. (b) Find the least liquid rate. (c) Derive the height from transfer units. | balance; line that touches; $H=HTU\times NTU$
+c Drying and cooling | (a) Explain the drying-rate curve. (b) Derive the drying time. (c) Describe a cooling tower. | constant and falling rate; critical moisture; enthalpy difference
+
+## mass-transfer-2 | Distillation, extraction and other separations
+> mass transfer ii; advanced separation process; unit operation of chemical engineering ii; unit operation ii transfer processes; transfer operation ii
+a* Distillation | What does a relative volatility of 1 mean? | The mixture cannot be separated by ordinary distillation.
+a Reflux | How many plates are needed at minimum reflux? | Infinitely many.
+a* Extraction | What does the distribution coefficient compare? | The concentrations of a solute in two liquids at equilibrium.
+a Drying | What is free moisture? | Moisture above the equilibrium value, which can be removed.
+b* Distillation | For relative volatility 2.5 find the vapour composition over a liquid with $x=0.4$. | $\dfrac{\alpha x}{1+(\alpha-1)x}=0.625$
+b* Stages | Find the least number of stages for $x_D=0.95$, $x_B=0.05$ and $\alpha=2.5$. | Fenske equation; $\dfrac{\ln361}{\ln2.5}=6.4$
+b* Extraction | A solute with distribution coefficient 4 is extracted once with an equal volume, or twice with half volumes. Compare what is left. | 20 %; 11 %; more stages work better
+b Membranes | Compare reverse osmosis, dialysis and pervaporation. | driving force; membrane; use
+c* Distillation | (a) Explain the McCabe-Thiele method. (b) Draw feed lines for five kinds of feed. (c) Discuss the best reflux ratio. | operating lines; slopes; cost curve
+c Other operations | (a) Explain leaching and crystallisation. (b) Describe adsorption and a breakthrough curve. (c) Compare azeotropic and extractive distillation. | stages, supersaturation; bed length; added solvent
+c Heat and mass | (a) Explain single- and multiple-effect evaporation. (b) Describe four dryers. (c) Choose equipment for a heat-sensitive product. | steam economy; tray, drum, spray, freeze; vacuum, short time
+
+## reaction-engineering-1 | Chemical reaction engineering I
+> chemical reaction engineering i
+a* Reactors | For a first-order reaction and the same conversion, which needs less volume: a stirred tank or a plug-flow reactor? | A plug-flow reactor.
+a Rate | What are the units of a second-order rate constant? | L/(mol s)
+a Terms | What is space time? | Reactor volume divided by the volume flow rate of the feed.
+b* Sizes | Find the volumes of a CSTR and a PFR for 90 % conversion with $k=0.1$ per minute and flow 10 L/min (first order). | 900 L; 230 L
+b* Data | Compare the integral and differential methods for batch data. | test a guess; slope; need of data
+b Several reactions | How is the wanted product favoured in parallel reactions? | orders; high or low concentration; temperature
+c* Design | (a) Derive the design equations of batch, stirred tank and plug-flow reactors. (b) Compare reactors in series by a graph. (c) Explain a recycle reactor. | $1/(-r_A)$ against $X$; areas; lies between the two
+c Heat effects | (a) Derive the energy balance of a stirred tank reactor. (b) Explain multiple steady states. (c) Discuss the best temperature for a reversible exothermic reaction. | heat made and removed; ignition, extinction; falling temperature path
+
+## reaction-engineering-2 | Chemical reaction engineering II
+> chemical reaction engineering ii
+a* Catalysts | What does the effectiveness factor compare? | The real rate with the rate if the whole inside had surface conditions.
+a Flow | What does a residence time distribution show? | How long different parts of the fluid stay in the reactor.
+a Catalysts | Which method finds the surface area of a catalyst from nitrogen adsorption? | The BET method.
+b* Pores | Find the effectiveness factor of a flat catalyst plate with Thiele modulus 2. | $\tanh\phi/\phi=0.48$; pore diffusion matters
+b Flow | Compare E and F curves for ideal reactors. | pulse, step; plug flow, stirred tank
+b* Surface rates | Derive a Langmuir-Hinshelwood rate law. | adsorption, surface reaction, desorption; slowest step
+c* Catalytic reactors | (a) Explain the steps of a gas-solid catalytic reaction. (b) Compare fixed and fluidised beds. (c) Discuss loss of activity. | film, pore, surface; heat, pressure, mixing; poison, coke, sintering
+c Non-catalytic reactions | (a) Derive the shrinking-core model for film, ash and reaction control. (b) How is the slowest step found? (c) Explain gas-liquid reactions. | time against conversion; change size and temperature; Hatta number
+
+## transport-phenomena | Transport phenomena
+> transport phenomena
+a* Idea | Which three quantities are treated together in transport phenomena? | Momentum, heat and mass.
+a Fluids | What is a power-law fluid with $n<1$ called? | Pseudoplastic (shear-thinning).
+a Numbers | What does the Schmidt number compare? | Momentum diffusivity with mass diffusivity, $\nu/D$.
+b* Falling film | Derive the velocity in a film that flows down a wall. | shell balance; parabola; mean is two thirds of the greatest
+b Viscosity | How does viscosity change with temperature in gases and in liquids? | gases rise; liquids fall; reasons
+b* Analogy | State the Chilton-Colburn analogy and its use. | $j_H=j_D=f/2$; limits
+c* Shell balance | (a) Derive flow in a pipe by a shell balance. (b) Repeat it for a power-law fluid. (c) Find the pressure drop for a given flow. | stress is a straight line; profile; flow rate
+c Equations of change | (a) Write the continuity, motion and energy equations. (b) Simplify them for flow between heated plates. (c) Discuss diffusion with reaction in a film. | drop terms; temperature profile; $\sqrt{kL^2/D}$
+
+## mechanical-operations | Mechanical operations and fluid-particle systems
+> particle and fluid particle processing; unit operation of chemical engineering i; unit operation i mechanical operations and separation process; transfer operation i
+a* Screens | What does mesh number mean? | The number of openings per linear inch of a screen.
+a Grinding | Whose law says that grinding energy is proportional to the new surface made? | Rittinger's law.
+a* Beds | What is the minimum fluidisation velocity? | The fluid speed at which a bed of particles just begins to lift.
+a Mixing | Which impeller mainly pushes liquid along the shaft: a propeller or a flat-blade turbine? | A propeller.
+b* Settling | Find the settling speed in water of a 50 µm particle of density 2600 kg/m³. | Stokes' law; 2.2 mm/s; check that Reynolds number is small
+b* Grinding | Bond's work index is 12 kWh/t. Find the energy to grind from 2000 µm to 100 µm. | $10W_i\left(\dfrac1{\sqrt P}-\dfrac1{\sqrt F}\right)=9.3$ kWh/t
+b Filtration | Explain filtration at constant pressure with its equation. | $t/V$ against $V$; cake and cloth resistance
+b Separation | Compare gravity settling, centrifuge and cyclone. | force; size of particles; use
+c* Flow through beds | (a) Derive or explain the Ergun equation. (b) Explain fluidisation. (c) Compare types of fluidised beds. | two terms; weight balance; bubbling, fast
+c Equipment | (a) Describe a jaw crusher, ball mill and hammer mill. (b) Find the critical speed of a 2 m ball mill with 50 mm balls. (c) Compare filter press, leaf filter and rotary drum. | size range; $\dfrac1{2\pi}\sqrt{\dfrac g{R-r}}$, about 30 rpm; batch or continuous
+c Mixing | (a) Find the power of an agitator from its power number. (b) Explain baffles. (c) Discuss scale-up. | $P=N_p\rho N^3D^5$; stop the vortex; same power per volume or tip speed
+
+## process-technology | Chemical and petrochemical process technology
+> process technology and economics; petrochemical technology
+a* Acid | Which catalyst is used in the contact process for sulphuric acid? | Vanadium pentoxide
+a Ammonia | Which metal is the main catalyst for making ammonia? | Iron
+a* Petroleum | What does catalytic cracking do? | It breaks heavy molecules into lighter, more useful ones.
+b* Acid | Draw the flow sheet of a sulphuric acid plant. | burn sulphur, convert, absorb in strong acid; double contact
+b Refinery | Explain crude oil distillation and its products. | atmospheric, vacuum; gas to bitumen; side streams
+b* Money | A plant costs ₹50 lakh and earns ₹10 lakh a year. Find the payback time and name two better measures. | 5 years; net present value, rate of return
+c* Products | (a) Explain the making of ammonia and urea. (b) Discuss conditions and heat recovery. (c) Compare routes for caustic soda. | synthesis loop; pressure, temperature; membrane, mercury cells
+c Petrochemicals | (a) Explain steam cracking of naphtha. (b) Draw routes from ethylene, propylene and benzene to products. (c) Discuss reforming and alkylation. | short time, quick cooling; polymers, phenol; octane number
+c Cost | (a) Explain fixed and working capital. (b) Explain the six-tenths rule. (c) Explain depreciation and break-even. | parts; $(Q_2/Q_1)^{0.6}$; straight line, example
+
+## polymer-science | Polymer science and technology
+> polymer science and engineering; science and technology of polymer and synthetics as leather substitute
+a* Types | Is nylon 6,6 made by addition or condensation polymerisation? | Condensation
+a Heat | What is the glass transition temperature? | Where a polymer changes from hard and glassy to soft and rubbery.
+a Substitutes | Name two polymers used to coat cloth for artificial leather. | Polyurethane and PVC.
+b* Molecular weight | Find $M_n$ and $M_w$ of a mixture with equal numbers of chains of mass 10,000 and 30,000. | 20,000; 25,000; spread 1.25
+b* Condensation | Find the degree of polymerisation at 99 % conversion. | $1/(1-p)=100$; effect of unequal amounts
+b Methods | Compare bulk, solution, suspension and emulsion polymerisation. | heat, purity, product
+b Substitutes | Compare leather, coated cloth and poromeric sheets. | breathing, strength, cost
+c* Kinetics | (a) Derive the rate of free-radical polymerisation. (b) Explain chain transfer. (c) Discuss composition of copolymers. | initiation, growth, end; shorter chains; reactivity ratios
+c Processing | (a) Compare extrusion, injection moulding, blow moulding and calendering. (b) Explain vulcanisation and additives. (c) Discuss recycling. | shapes; sulphur links; sorting, melting, breaking down
+
+## ceramics | Ceramic technology
+> ceramic technology
+a* Raw materials | Name the three main raw materials of traditional whiteware. | Clay, feldspar and quartz.
+a Glass | What does soda do in glass making? | It lowers the melting temperature.
+a Sintering | What drives sintering of a powder? | The fall in surface energy.
+b* Refractories | Compare acid, basic and neutral refractories. | silica, magnesia, chromite; slag; furnace
+b Shaping | Explain slip casting and dry pressing. | shape, water, drying; uses
+b Strength | Why are ceramics brittle, and how can they be made tougher? | flaws, no slip; fibres, zirconia
+c* Process | (a) Draw the steps from raw material to a finished tile. (b) Explain drying and firing. (c) Discuss glaze and its faults. | mix, shape, fire; shrinkage, new phases; cracks from unequal expansion
+c Products | (a) Explain the making of glass or cement. (b) Discuss bioceramics and electronic ceramics. (c) How are ceramics tested? | melt, form, anneal; bone, sensors; bending, hardness
+
+## project-engineering | Project engineering and plant layout
+> project engineering; project engineering and food plant layout
+a* Drawings | What does P&ID stand for? | Piping and instrumentation diagram.
+a Cost | What is working capital? | Money needed for daily running, such as stock and wages.
+a Layout | How should raw and cooked food areas be arranged? | Separately, with a one-way flow from raw to finished.
+b* Scale | A plant for 100 t a day costs ₹2 crore. Estimate the cost for 200 t a day by the six-tenths rule. | $2\times2^{0.6}=3.03$; about ₹3.03 crore; limits of the rule
+b Site | Which factors decide the site of a plant? | raw material, water, power, market, waste, law
+b Report | What does a feasibility report contain? | market, technique, money, risk, environment
+c* Plant | (a) Prepare a flow diagram of a plant of your choice. (b) Draw its layout. (c) Explain the choice of equipment and utilities. | one-way flow; clean and dirty areas; steam, water, air
+c Control of work | (a) Explain how a project network is used in plant building. (b) Discuss start-up and trial runs. (c) Which licences does a food plant need? | critical path; water run, checks; food, fire, pollution
+
+## bioprocess-engineering | Biochemical engineering and fermentation
+> bio technology and biochemical engineering; fermentation technology and biochemical engineering; bioreactor design and analysis
+a* Growth | Find the doubling time for a specific growth rate of 0.35 per hour. | $\ln2/\mu\approx2$ hours
+a Culture | At steady state in a chemostat, what equals the dilution rate? | The specific growth rate.
+a* Oxygen | What does $k_La$ describe? | How fast oxygen passes from air bubbles to the liquid.
+a Heat | What does sterilisation aim at? | Killing all living microbes, including spores.
+b* Growth | Find the specific growth rate for $\mu_m=0.5$ per hour, $K_s=0.2$ g/L and $S=0.8$ g/L. | Monod equation; 0.4 per hour
+b* Chemostat | Find the washout dilution rate for $\mu_m=0.5$ per hour, $K_s=0.2$ g/L and feed 10 g/L. | $\dfrac{\mu_mS_0}{K_s+S_0}=0.49$ per hour
+b Oxygen | Explain the dynamic method for finding $k_La$. | stop the air, start it again; slope
+b Fermenters | Compare stirred, bubble-column and airlift fermenters. | mixing, shear, cost
+c* Kinetics | (a) Draw the growth curve of a batch culture. (b) Derive the equations of a chemostat. (c) Compare batch, fed-batch and continuous culture. | phases; best dilution rate; control, risk
+c Design | (a) Draw a fermenter and explain its parts. (b) Discuss rules for scale-up. (c) Derive the time of batch sterilisation. | impeller, sparger, probes; oxygen, shear, power; $\ln(N_0/N)/k$
+c Products | (a) Explain the making of alcohol, citric acid or penicillin. (b) Give the organism and conditions. (c) Describe recovery of the product. | flow sheet; pH, air, temperature; filter, extract, dry
+
+## food-chemistry | Food chemistry, additives and flavour
+> chemistry of food; food additives; flavor technology
+a* Water | What is water activity? | Vapour pressure of water in the food divided by that of pure water.
+a Browning | Which two kinds of substances react in Maillard browning? | Amino compounds and reducing sugars.
+a* Fats | What does the iodine value of a fat show? | How unsaturated it is.
+a Additives | What does an E-number on a food label mean? | A code for an approved food additive.
+a Flavour | Which compound mainly gives vanilla its flavour? | Vanillin
+b* Browning | Compare enzymic and non-enzymic browning and their control. | enzyme, oxygen; sugar, heat; acid, sulphite, blanching
+b Starch | Explain gelatinisation and retrogradation of starch. | heat and water; cooling, staling
+b Additives | Explain preservatives, antioxidants, emulsifiers and sweeteners with examples. | job; example; safe limit
+b* Fats | Explain rancidity of fats and its control. | start, spread, end; light, metals; antioxidants, packing
+c* Parts of food | (a) Explain changes of protein in cooking. (b) Discuss pectin and gums. (c) Explain changes of natural colours and vitamins. | unfold, join; gel; heat, light, pH
+c Safety of additives | (a) What is an acceptable daily intake? (b) How is it found? (c) Discuss Indian rules and labels. | no-effect level ÷ 100; animal tests; permitted lists
+c Flavour | (a) Explain taste, smell and feel in flavour. (b) Describe extraction of flavours. (c) Compare natural and synthetic flavours, and explain encapsulation. | receptors; steam, solvent, carbon dioxide; slow release
+
+## food-microbiology | Food microbiology
+> food microbiology
+a* Growth | What is the "danger zone" of temperature for food? | About 5 to 60 °C
+a Spoilage | Which can grow at lower water activity: moulds or most bacteria? | Moulds
+a* Poisoning | Which bacterium causes botulism? | Clostridium botulinum
+a Heat | What is a D-value? | The time at one temperature that kills 90 % of a microbe.
+b* Heat | $D$ is 0.21 minutes at 121 °C. Find the time of a 12-D treatment. | 2.52 minutes; low-acid canned food
+b Growth | Explain factors inside and outside a food that affect growth. | water, pH, nutrients; temperature, gas
+b Poisoning | Compare food infection and food intoxication. | live cells or toxin; time; examples
+b Fermented food | Describe the microbes in curd, bread, idli or cheese. | organism; product; conditions
+c* Spoilage | (a) Explain spoilage of milk, meat, fruit and canned food. (b) Give organisms and signs. (c) Suggest control. | sour, slime, mould, gas; hygiene, cold, heat
+c Tests | (a) Describe the standard plate count and the MPN method. (b) Explain detection of coliforms and Salmonella. (c) Compare quick methods. | dilution, colonies; steps; ELISA, PCR
+
+## nutrition | Biochemistry and nutrition
+> biochemistry and nutrition
+a* Energy | How much energy does 1 g of fat give? | About 9 kcal
+a Vitamins | Lack of which vitamin causes scurvy? | Vitamin C
+a* Hormones | Which hormone lowers blood sugar? | Insulin
+b* Energy | Find the energy of a meal with 60 g carbohydrate, 15 g protein and 10 g fat. | 240 + 60 + 90 = 390 kcal
+b Protein | Explain biological value and essential amino acids. | nitrogen kept; limiting acid; cereal with pulse
+b Body mass | Find the body mass index of a person of 64 kg and 1.6 m. | 25 kg/m²; what the index cannot show
+b Lack | Describe problems caused by lack of iron, iodine and vitamin A. | anaemia, goitre, night blindness; foods
+c* Metabolism | (a) Explain glycolysis and the citric acid cycle. (b) Describe the use of fat for energy. (c) Where do these paths join? | ATP; beta oxidation; acetyl-CoA
+c Diet | (a) Plan a balanced diet for a student. (b) Explain needs in pregnancy and old age. (c) Discuss food fortification in India. | groups, energy; iron, calcium; salt, rice, oil
+
+## food-preservation | Principles of food preservation
+> principles of food preservation
+a* Heat | Which is the milder heat treatment: pasteurisation or sterilisation? | Pasteurisation
+a Cold | Why does quick freezing give better quality? | It makes small ice crystals, which harm cells less.
+a* Acid | Below which pH is a canned food called an acid food? | 4.6
+b* Hurdles | Explain hurdle technology with an example. | several mild steps together; pickle, sauce; less heat
+b Drying | Compare sun, spray and freeze drying. | quality, cost, speed
+b Freezing | Which factors decide the freezing time of a food? | thickness, temperature difference, air speed, water content
+b Radiation | Discuss irradiation of food. | dose in kGy; sprouting, insects; label; food does not become radioactive
+c* Canning | (a) Draw the steps of canning. (b) Explain $D$, $z$ and $F$ values. (c) Discuss spoilage of cans. | fill, exhaust, seal, heat, cool; curves; swelling, flat sour
+c New methods | (a) Explain high pressure, pulsed electric field and ohmic heating. (b) Compare them with normal heating. (c) Discuss modified atmosphere storage. | microbes, quality, cost; energy; gases for fruit and meat
+
+## food-technology-1 | Cereals, fruits, vegetables and tea
+> food process technology i
+a* Rice | What is parboiling of rice? | Soaking, steaming and drying paddy before milling.
+a Wheat | Which protein gives wheat dough its stretch? | Gluten
+a* Tea | Which step makes black tea different from green tea? | Oxidation ("fermentation") of the leaves.
+b* Rice | Explain the effects of parboiling. | fewer broken grains, more vitamins, colour
+b Vegetables | Explain blanching and its test. | stop enzymes; hot water or steam; peroxidase test
+b Jam | What do pectin, acid and sugar do in jam? | gel; pH about 3; 65 to 68 % solids
+b Tea | Describe the making of black tea. | wither, roll, oxidise, dry, sort
+c* Cereals | (a) Draw the milling of wheat or rice. (b) Explain extraction rate and flour grade. (c) Discuss pulses and their milling. | clean, temper, break, sieve; ash, colour; loosen husk, split
+c Fruit and vegetables | (a) Explain changes after harvest. (b) Describe the making of juice, ketchup or pickles. (c) Discuss storage in a controlled atmosphere. | breathing, ripening; steps, preservative; low oxygen, more carbon dioxide
+
+## food-technology-2 | Meat, fish and poultry technology
+> food process technology ii
+a* Meat | What is rigor mortis? | Stiffening of the muscles after death.
+a Eggs | Which test shows the quality of an egg without breaking it? | Candling
+a* Fish | Which compound gives spoiling sea fish its typical smell? | Trimethylamine
+b* Meat | Explain ageing and tenderness of meat. | enzymes; time, cold; other ways
+b Fish | Compare icing, drying, salting and smoking of fish. | water, shelf life, taste
+b Meat | Explain the colour changes of meat. | forms of myoglobin; oxygen; nitrite in curing
+c* Meat | (a) Draw the steps in a modern slaughterhouse. (b) Discuss hygiene and inspection. (c) Describe the making of sausages or ham. | stun, bleed, dress, chill; before and after; cure, fill, cook
+c Fish and eggs | (a) Describe the making of canned fish or surimi. (b) Explain egg powder. (c) Discuss use of by-products. | wash, mince, gel; remove sugar, spray dry; oil, meal, gelatin
+
+## dairy-technology | Milk and dairy technology
+> food process technology iii; food and dairy engineering
+a* Heat | State the common high-temperature short-time condition for pasteurising milk. | 72 °C for 15 seconds
+a Test | Which enzyme test shows that milk was pasteurised properly? | The alkaline phosphatase test.
+a* Fat | What does homogenisation do to milk? | It breaks fat globules, so cream does not rise.
+a Cheese | What does rennet do? | It clots the milk protein casein.
+b* Mixing | Milk of 6 % fat is mixed with skim milk of 0.1 % to give 100 kg at 3 %. Find the amounts. | Pearson's square; 49.2 kg and 50.8 kg
+b Heat | Compare LTLT, HTST and UHT treatment. | temperature, time, shelf life
+b Products | Describe the making of curd, paneer or ghee. | culture or acid; temperature; yield
+b Cream | Explain a cream separator. | centrifugal force; discs; fat loss in skim milk
+c* Plant | (a) Draw the flow of a liquid milk plant. (b) Explain a plate pasteuriser with heat regeneration. (c) Discuss cleaning in place. | receiving to packing; heat saved, flow diversion valve; rinse, alkali, acid
+c Products | (a) Explain the making of cheese or ice cream. (b) What is overrun? (c) Describe condensed and dried milk. | steps; volume gained ÷ volume of mix; vacuum, spray dryer
+
+## oils-and-fats | Oils and fats technology
+> food process technology iv
+a* Refining | Which step of refining removes free fatty acids with alkali? | Neutralisation
+a Tests | What does the peroxide value show? | Early oxidation of an oil.
+a* Hardening | Which metal is the common catalyst for hydrogenation of oils? | Nickel
+b* Extraction | Compare pressing and solvent extraction of oil. | oil left in the cake; hexane; safety, cost
+b Hardening | Explain hydrogenation and trans fats. | solid fat; health; limits; other methods
+b Tests | Explain acid value, saponification value and iodine value. | free acid; chain length; double bonds
+c* Refining | (a) Draw the refining of a crude vegetable oil. (b) Explain degumming, bleaching and deodorising. (c) Discuss losses. | gums, colour, smell; conditions; soapstock
+c Products | (a) Explain the making of margarine or vanaspati. (b) Discuss changes in oil during frying. (c) Compare interesterification and fractionation. | emulsion, chill, work; polar matter; rearrange or separate
+
+## bakery-confectionery | Bakery, confectionery and snacks
+> food process technology v
+a* Bread | Which gas makes bread rise? | Carbon dioxide
+a Chocolate | Why is chocolate tempered? | To get stable fat crystals, with gloss and snap.
+a* Flour | Which flour is better for biscuits: strong or weak? | Weak (low in protein).
+b* Bread | Explain the job of flour, yeast, salt, sugar and fat in bread. | gluten; gas; taste; food for yeast; softness
+b Sweets | Compare hard candy, toffee and fondant. | water, crystals, temperature
+b Snacks | Explain extrusion cooking. | screw, heat, pressure; puffing; control
+c* Baking | (a) Compare straight dough, sponge and no-time methods. (b) Explain changes in the oven. (c) Discuss faults and staling of bread. | time, taste; spring, crust; enzyme, fat, packing
+c Chocolate and drinks | (a) Draw the making of chocolate. (b) Explain fat bloom and sugar bloom. (c) Describe a carbonated drink plant. | roast, grind, conche, temper; storage; syrup, gas, fill
+
+## food-process-engineering | Food process engineering
+> food process engineering
+a* Evaporation | What is steam economy? | Water evaporated per kg of steam used.
+a Flow | Ketchup needs a push before it starts to flow. What is this property called? | Yield stress.
+a Heat | What is the cold point of a can? | The place inside that heats most slowly.
+b* Evaporation | 1000 kg/h of juice is concentrated from 10 % to 40 % solids. Find the water removed. | product 250 kg/h; 750 kg/h
+b* Freezing | Find the freezing time of a 5 cm slab with $\rho=1000$ kg/m³, latent heat 250 kJ/kg, $h=20$ W/m²K, $k=1.5$ W/mK and a 30 K temperature difference. | Plank's equation $\dfrac{\rho L}{\Delta T}\left(\dfrac a{2h}+\dfrac{a^2}{8k}\right)$; about 3.4 hours
+b Dryers | Compare tray, drum, fluid-bed and spray dryers for foods. | form of food; time; quality
+c* Heat process | (a) Explain heat transfer in canned food. (b) Find the process time by the general method. (c) Compare batch and continuous sterilisers. | cold point; add up lethal rates; retort, aseptic
+c Equipment | (a) Draw a multiple-effect evaporator. (b) Explain extruders and homogenisers. (c) Discuss hygienic design. | steam saved; pressure, shear; smooth, drains, no dead ends
+
+## food-process-models | Modelling and simulation of food processes
+> modeling and simulation of food processes
+a* Models | How does an empirical model differ from a mechanistic one? | One is fitted to data; the other is built from physical laws.
+a Kinetics | Which reaction order do heat losses of vitamins usually follow? | First order
+a Checks | What does it mean to validate a model? | To compare it with measurements that were not used to build it.
+b* Kinetics | Half of a vitamin is lost in 30 minutes at one temperature. How much is left after 90 minutes? | 12.5 %; first order
+b* Shelf life | The spoiling rate doubles for each 10 °C rise. A food keeps 40 days at 10 °C. Estimate its life at 30 °C. | $Q_{10}=2$; 10 days; limits
+b Drying | Write the Page model of drying and explain how it is fitted. | $MR=e^{-kt^n}$; take logarithms; error
+c* Simulation | (a) Write the heat equation of a cooling food slab. (b) Solve it by finite differences. (c) Check the stability and the result. | nodes; surface condition; step limit, data
+c Best conditions | (a) Explain response surface design. (b) Fit a second-order model. (c) Use it to choose drying or frying conditions. | few tests; terms; contour plot, check run
+
+## food-packaging | Food packaging technology
+> food packaging technology
+a* Barrier | Why is aluminium foil used in food packs? | It blocks light, oxygen and moisture.
+a Terms | What does MAP stand for in food packing? | Modified atmosphere packaging.
+a Cans | Why are food cans coated inside? | To stop the metal from reacting with the food.
+b* Barrier | A film passes 50 cm³ of oxygen per m² a day. How much enters a 0.1 m² pack in 10 days under the same conditions? | 50 cm³; compare with what the food can bear
+b Materials | Compare glass, metal, paper and plastic packs. | strength, barrier, cost, reuse
+b Pouches | Explain the layers of a retort pouch. | polyester, foil, polypropylene; print, barrier, seal
+c* Choice | (a) Choose packs for milk, chips, fresh fruit and meat. (b) Explain your choice. (c) Which tests are needed? | light, nitrogen, holes, gas mix; burst, drop, leak
+c New packs | (a) Compare active and smart packs. (b) Discuss movement of substances from pack to food. (c) Discuss plastic waste and labels. | absorbers, colour signs; limits; reuse, rules
+
+## food-safety | Food safety, quality and toxicology
+> food safety and quality; food quality and safety; food toxicology
+a* Systems | What does HACCP stand for? | Hazard Analysis and Critical Control Points.
+a India | Which authority sets food standards in India? | FSSAI
+a* Poisons | What does LD₅₀ mean? | The dose that kills half of the test animals.
+a Poisons | Which mould toxin is common in badly stored groundnuts? | Aflatoxin
+b* Systems | State the seven principles of HACCP. | find hazards; control points; limits; watching; correction; checking; records
+b* Limits | The no-effect level of a substance is 50 mg/kg a day. Find the acceptable daily intake with a factor of 100, and the amount for 60 kg. | 0.5 mg/kg; 30 mg a day
+b Adulteration | List common adulterants of milk, oil and spices, with tests. | water, starch; argemone oil; dyes; simple tests
+b Sense tests | Compare the triangle test and the hedonic scale. | find a difference; liking score
+c* Plan | (a) Prepare a HACCP plan for milk or juice. (b) Explain good manufacturing practice. (c) Compare HACCP and ISO 22000. | flow chart, table; people, water, pests; wider management
+c Poisons in food | (a) Classify poisons in food. (b) Explain how the body handles them. (c) Discuss pesticide residues, metals and allergens. | natural, added, formed; take in, change, remove; limits, labels
+c Law | (a) Explain the Food Safety and Standards Act, 2006. (b) Describe licences and inspection. (c) Explain recall and tracing. | one law; registration; one step back and forward
+
+## food-waste | Use of food industry waste
+> management and value addition of food industry wastes
+a* Whey | Which products give whey as a by-product? | Cheese and paneer
+a Fruit | Name a useful product made from citrus peel. | Pectin (also peel oil).
+a Rice | Which edible oil comes from a by-product of rice milling? | Rice bran oil
+b* Load | Why does waste water of food plants have a high BOD? | sugar, fat, protein; examples; keep streams separate
+b Pectin | Explain recovery of pectin from peel. | acid, filter, alcohol, dry
+b Fish | List products from fish and shrimp waste. | meal, oil, chitosan, gelatin
+c* Plan | (a) Plan the use of waste for a dairy, fruit or rice mill. (b) Draw a flow chart. (c) Estimate the gains. | amounts; product; cost, energy
+c Treatment | (a) Explain composting and biogas for food waste. (b) Describe treatment of the waste water. (c) Discuss a circular food system. | C/N, methane; screen, fat trap, biology; prevent, reuse, recycle
+
+## nutraceuticals | Nutraceuticals and functional foods
+> nutraceuticals and functional foods
+a* Terms | What are probiotics? | Live microbes that help health when taken in enough amounts.
+a Terms | Give one example of a prebiotic. | Inulin
+a Plants | Name a common vegetable rich in lycopene. | Tomato
+b* Groups | Compare probiotics, prebiotics and synbiotics. | live; food for them; both; examples
+b Antioxidants | How do antioxidants act? | stop free radicals; vitamins C and E, polyphenols; tests
+b Fats | Discuss omega-3 fats. | EPA, DHA; heart; fish, flax; oxidation
+c* Products | (a) Design a functional food for school children. (b) How will you keep its active part stable? (c) Which proof supports a health claim? | need, base food; capsule, pack; trials, rules
+c Health | (a) Discuss functional foods in diabetes and heart disease. (b) Explain curcumin or green tea. (c) Discuss safety and dose. | fibre, sterols; uptake; medicines, limits
+
+## food-security | Food security and sustainability
+> food security and sustainability
+a* Terms | Name the four pillars of food security. | Availability, access, use and stability.
+a India | In which year was India's National Food Security Act passed? | 2013
+a Loss | How do food loss and food waste differ? | Loss occurs before the shop; waste occurs in shops, eating places and homes.
+b* India | Explain the public distribution system. | buying, storage, ration shops; leaks, digital cards
+b Climate | How does climate change affect food supply? | heat, floods, pests; hardy crops, storage
+b Water | Explain the water footprint of food. | litres per kg; rice, meat; change of diet
+c* System | (a) Why can people be hungry when there is enough food? (b) Discuss buffer stock and price support. (c) Suggest steps for a district. | income, access; minimum price; storage, school meals
+c Sustainable food | (a) Compare conventional and organic farming. (b) Discuss local food and fair trade. (c) Explain the UN goal on hunger. | yield, soil; jobs; Goal 2 for 2030
+
+## enzyme-technology | Enzyme technology and industrial microbiology
+> enzyme technology; industrial microbiology and enzyme technology
+a* Kinetics | What does a small $K_m$ mean? | The enzyme has a high affinity for its substrate.
+a Uses | Which enzyme changes glucose to fructose in syrup making? | Glucose isomerase
+a* Fixing | What is enzyme immobilisation? | Fixing an enzyme on a support so that it can be used again.
+a Inhibition | In which kind of inhibition does $V_{max}$ stay the same? | Competitive inhibition.
+b* Kinetics | Find the rate for $V_{max}=100$ units, $K_m=2$ mM and $S=8$ mM. | Michaelis-Menten equation; 80 units
+b* Inhibition | Compare competitive and non-competitive inhibition with line plots. | $K_m$, $V_{max}$; where the lines meet
+b Fixing | Compare methods of immobilising an enzyme. | adsorb, bind, trap, cross-link; loss, cost
+b Microbes | How are industrial strains improved and kept? | screen, mutate, select; freeze-dry, store cold
+c* Kinetics | (a) Derive the Michaelis-Menten equation. (b) Draw the Lineweaver-Burk plot. (c) Discuss the effect of pH and temperature. | steady state; intercepts; bell curve
+c Production | (a) Describe the production of amylase or protease. (b) Compare solid-state and submerged fermentation. (c) Discuss purification and uses. | organism, medium; heat, water; salt out, column; food, detergent

@@ -1,0 +1,308 @@
+# Mathematics, topic by topic. Each branch's maths paper is put together from these sets.
+
+## calculus-one-variable | Calculus of one variable
+> mathematics ia; mathematics ib; mathematics i
+a* Mean value theorems | State the three conditions of Rolle's theorem. | $f$ is continuous on $[a,b]$, differentiable on $(a,b)$, and $f(a)=f(b)$.
+a Improper integrals | When is $\int_1^\infty x^{-p}\,dx$ convergent? | Only when $p>1$.
+a* Beta and Gamma functions | What is the value of $\Gamma(1/2)$? | $\sqrt{\pi}$
+a Beta and Gamma functions | Write the relation between the Beta and Gamma functions. | $B(m,n)=\dfrac{\Gamma(m)\Gamma(n)}{\Gamma(m+n)}$
+a Indeterminate forms | Find $\lim_{x\to0}\dfrac{x-\sin x}{x^3}$. | $1/6$
+a Evolutes | What is the evolute of a curve? | The locus of its centres of curvature.
+b* Mean value theorems | Verify Lagrange's mean value theorem for $f(x)=x^3-3x$ on $[0,2]$ and find the point $c$. | check continuity and differentiability; slope of the chord is 1; solve $3c^2-3=1$; $c=2/\sqrt3$ lies inside the interval
+b* Taylor series | Expand $\log(1+x)$ in Maclaurin's series with remainder and use it to estimate $\log 1.1$ to three decimal places. | derivatives at 0; series $x-x^2/2+x^3/3-\dots$; bound for the remainder; value about 0.095
+b Beta and Gamma functions | Prove that $\int_0^{\pi/2}\sqrt{\tan\theta}\,d\theta=\dfrac{\pi}{\sqrt2}$. | write it with powers of sine and cosine; change to a Beta function; use $\Gamma(1/4)\Gamma(3/4)=\pi\sqrt2$
+b Indeterminate forms | Evaluate $\lim_{x\to0}(\cos x)^{1/x^2}$. | take logarithm; apply L'Hospital's rule; answer $e^{-1/2}$
+b Maxima and minima | An open box with a square base must hold 32 m³. Find the dimensions that need the least sheet. | area $x^2+4xh$ with $x^2h=32$; reduce to one variable; derivative zero at $x=4$, $h=2$; second derivative test
+c* Mean value theorems | (a) State and prove Rolle's theorem and give its geometric meaning. (b) Use a mean value theorem to prove that $\dfrac{x}{1+x}<\log(1+x)<x$ for $x>0$. | extreme value argument; interior extremum has zero derivative; tangent parallel to the x-axis; apply Lagrange's theorem to $\log(1+t)$ on $[0,x]$; bound $1/(1+c)$
+c Improper integrals | (a) Explain improper integrals of the first and second kind with one example each. (b) Test $\int_0^1 \dfrac{dx}{\sqrt{1-x}}$ for convergence. (c) Prove that $\Gamma(n+1)=n\,\Gamma(n)$. | infinite limit and unbounded integrand; limit definition gives 2, so convergent; integration by parts and the vanishing boundary term
+c* Volumes and surfaces | (a) Find the volume made by revolving $y=\sqrt{x}$, $0\le x\le4$, about the x-axis. (b) Find the surface area of a sphere of radius $a$ by revolution. (c) Find the evolute of the parabola $y^2=4ax$. | disc method gives $8\pi$; $S=2\pi\int y\,ds=4\pi a^2$; centre of curvature in parametric form; eliminate the parameter to get $27ay^2=4(x-2a)^3$
+
+## matrices-eigenvalues | Matrices and eigenvalues
+> mathematics ia; mathematics ib; mathematics i; linear algebra; engineering mathematics i
+a* Rank | What is the rank of a matrix? | The number of linearly independent rows (or columns), which equals the number of non-zero rows in echelon form.
+a Eigenvalues | If the eigenvalues of $A$ are 2 and 3, what are the eigenvalues of $A^2$ and $A^{-1}$? | 4 and 9; 1/2 and 1/3.
+a* Eigenvalues | How are the trace and determinant of a matrix related to its eigenvalues? | Trace is their sum and determinant is their product.
+a Special matrices | What can you say about the eigenvalues of a real symmetric matrix? | They are all real.
+a Linear systems | When does a homogeneous system $AX=0$ in $n$ unknowns have a non-zero solution? | When the rank of $A$ is less than $n$.
+a Orthogonal matrices | What is the determinant of an orthogonal matrix? | $+1$ or $-1$
+b* Linear systems | For which values of $\lambda$ and $\mu$ do $x+y+z=6$, $x+2y+3z=10$, $x+2y+\lambda z=\mu$ have no solution, one solution, and infinitely many solutions? | reduce the augmented matrix; no solution $\lambda=3,\mu\ne10$; unique $\lambda\ne3$; infinite $\lambda=3,\mu=10$
+b* Cayley-Hamilton theorem | State the Cayley-Hamilton theorem and use it to find the inverse of $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$. | characteristic equation $\lambda^2-4\lambda+3=0$; replace $\lambda$ by $A$; $A^{-1}=\frac13(4I-A)$
+b Rank | Find the rank of $\begin{pmatrix}1&2&3\\2&4&6\\1&1&1\end{pmatrix}$ by elementary row operations. | show each operation; one row vanishes; rank 2
+b Eigenvectors | Prove that eigenvectors of a real symmetric matrix for different eigenvalues are orthogonal. | start with $AX=\lambda X$, $AY=\mu Y$; use $A^T=A$; $(\lambda-\mu)X^TY=0$
+b Gauss elimination | Solve $2x+y+z=10$, $3x+2y+3z=18$, $x+4y+9z=16$ by Gauss elimination. | augmented matrix; eliminate below the pivots; back substitution; $x=7,\ y=-9,\ z=5$
+c* Diagonalisation | (a) Find the eigenvalues and eigenvectors of $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$. (b) Diagonalise $A$ and hence find $A^5$. (c) When is a square matrix not diagonalisable? | characteristic equation gives 5 and 2; eigenvectors $(1,1)$ and $(1,-2)$; $A=PDP^{-1}$; $A^5=PD^5P^{-1}$; too few independent eigenvectors
+c* Orthogonal transformation | (a) Reduce $x^2+y^2+z^2+4xy$ or a similar quadratic form to diagonal form by an orthogonal transformation. (b) State its nature. (c) Prove that the eigenvalues of an orthogonal matrix have modulus 1. | write the symmetric matrix; eigenvalues; normalised eigenvectors as columns; signs of the eigenvalues decide the nature; use $\|AX\|=\|X\|$
+c Linear systems | (a) State the consistency theorem for $AX=B$. (b) Discuss Gauss-Jordan elimination for finding an inverse, with a 3×3 example. (c) Solve one system by Cramer's rule and say when the rule fails. | rank of $A$ equals rank of $[A|B]$; reduce $[A|I]$ to $[I|A^{-1}]$; determinants; it fails when $|A|=0$
+
+## vector-spaces | Vector spaces and linear maps
+> mathematics ia; linear algebra
+a* Basis | What is a basis of a vector space? | A linearly independent set that spans the space.
+a Dimension | What is the dimension of the space of all $2\times3$ real matrices? | 6
+a* Linear maps | State the rank-nullity theorem. | For a linear map $T:V\to W$, rank of $T$ + nullity of $T$ = dimension of $V$.
+a Subspaces | Is the set $\{(x,y): y=x+1\}$ a subspace of $\mathbb{R}^2$? | No, it does not contain the zero vector.
+a Inner products | When are two vectors orthogonal in an inner product space? | When their inner product is zero.
+a Kernel | What is the kernel of a one-to-one linear map? | Only the zero vector.
+b* Linear independence | Test whether $(1,2,1)$, $(2,1,4)$ and $(1,-1,3)$ are linearly independent. | set a combination equal to zero; determinant or row reduction; the determinant is zero, so they are dependent; write one in terms of the others
+b Subspaces | Prove that the intersection of two subspaces is a subspace, and give an example where the union is not. | closure under addition and scalar multiples; the x-axis and y-axis in the plane
+b* Matrix of a linear map | Find the matrix of $T(x,y)=(x+y,\ x-y,\ 2y)$ with respect to the standard bases. | images of basis vectors; use them as columns; $3\times2$ matrix
+b Change of basis | Find the coordinates of $(3,5)$ with respect to the basis $\{(1,1),(1,-1)\}$. | solve $a+b=3,\ a-b=5$; $a=4,\ b=-1$
+b Inner product spaces | State and prove the Cauchy-Schwarz inequality. | consider $\|u-tv\|^2\ge0$; discriminant is not positive; equality when dependent
+c* Rank-nullity theorem | (a) State and prove the rank-nullity theorem. (b) Verify it for $T(x,y,z)=(x+y,\ y+z)$. (c) Decide whether $T$ is one-to-one and onto. | extend a basis of the kernel; the images of the rest form a basis of the range; nullity 1 and rank 2; onto but not one-to-one
+c* Gram-Schmidt process | (a) Explain the Gram-Schmidt process. (b) Apply it to $(1,1,0)$, $(1,0,1)$, $(0,1,1)$. (c) Why is an orthonormal basis convenient? | subtract projections one after another; normalise each vector; coordinates become simple inner products
+c Vector spaces | (a) Define a vector space over a field and list the axioms. (b) Show that polynomials of degree at most 2 form a vector space and find a basis. (c) Find a basis and the dimension of the solution space of $x+y+z=0$. | closure, zero, negatives, distributive laws; basis $\{1,x,x^2\}$; solution space has dimension 2
+
+## series-fourier | Sequences, series and Fourier series
+> mathematics ib; mathematics iii differential calculus; engineering mathematics ii; mathematics ii; mathematics 3
+a* Convergence tests | State D'Alembert's ratio test. | If $\lim|u_{n+1}/u_n|=l$, the series converges for $l<1$ and diverges for $l>1$; the test fails for $l=1$.
+a Convergence | Does $\sum 1/n$ converge? | No, the harmonic series diverges.
+a Power series | What is the radius of convergence of $\sum x^n/n!$? | Infinite.
+a* Fourier series | Why does the Fourier series of an even function contain no sine terms? | Because $f(x)\sin nx$ is odd, so every $b_n$ is zero.
+a Fourier series | To what value does a Fourier series converge at a jump? | To the average of the left and right limits.
+a Alternating series | State Leibnitz's test. | An alternating series converges if its terms decrease in size and tend to zero.
+b* Convergence tests | Test the convergence of $\sum \dfrac{n^2}{2^n}$ and $\sum \dfrac{1}{n(n+1)}$. | ratio test limit 1/2, so convergent; comparison or telescoping sum equal to 1
+b Power series | Find the interval of convergence of $\sum \dfrac{(x-2)^n}{n}$. | ratio test gives $|x-2|<1$; check end points; $1\le x<3$
+b* Fourier series | Find the Fourier series of $f(x)=x$ on $(-\pi,\pi)$. | odd function; $b_n=\dfrac{2(-1)^{n+1}}{n}$; put $x=\pi/2$ to get the series for $\pi/4$
+b Alternating series | Distinguish absolute and conditional convergence with examples. | definitions; $\sum(-1)^n/n^2$ and $\sum(-1)^n/n$; absolute convergence implies convergence
+b Half-range series | Find the half-range sine series of $f(x)=1$ on $(0,\pi)$. | odd extension; $b_n=\dfrac{2(1-\cos n\pi)}{n\pi}$; only odd terms remain
+c* Fourier series | (a) Find the Fourier series of $f(x)=x^2$ on $(-\pi,\pi)$. (b) Deduce that $\sum 1/n^2=\pi^2/6$. (c) State Parseval's identity and one use. | even function, $a_0$ and $a_n=4(-1)^n/n^2$; put $x=\pi$; identity between mean square and coefficients; sum of $1/n^4$
+c Convergence tests | (a) State the comparison, ratio, root and integral tests. (b) Discuss the convergence of the p-series. (c) Test $\sum \left(\dfrac{n}{n+1}\right)^{n^2}$. | conditions of each test; integral test for $p>1$; root test limit $1/e$, so convergent
+c Taylor series | (a) Find the Taylor series of $e^x$, $\sin x$ and $\cos x$ with intervals of convergence. (b) Use them to find $\lim_{x\to0}\dfrac{e^x-1-x}{x^2}$. (c) Estimate $\sin 0.2$ to four decimal places. | derivatives at 0; all converge everywhere; limit 1/2; 0.1987 with error bound
+
+## multivariable-calculus | Functions of several variables
+> mathematics ib; mathematics iii differential calculus; mathematics i; engineering mathematics i
+a* Partial derivatives | State Euler's theorem for a homogeneous function $u(x,y)$ of degree $n$. | $x\,u_x+y\,u_y=n\,u$
+a* Gradient | In which direction does a scalar field increase fastest? | In the direction of its gradient.
+a Vector fields | When is a vector field called solenoidal and when irrotational? | Solenoidal when its divergence is zero; irrotational when its curl is zero.
+a Extreme values | What is a saddle point? | A stationary point that is neither a maximum nor a minimum.
+a Vector identities | What is $\nabla\times(\nabla\phi)$? | The zero vector.
+a Jacobian | What is the Jacobian of $x=r\cos\theta$, $y=r\sin\theta$? | $r$
+b* Euler's theorem | If $u=\tan^{-1}\dfrac{x^3+y^3}{x-y}$, show that $xu_x+yu_y=\sin 2u$. | $\tan u$ is homogeneous of degree 2; apply Euler's theorem; divide by $\sec^2u$
+b* Extreme values | Find the maxima, minima and saddle points of $f=x^3+y^3-3xy$. | stationary points $(0,0)$ and $(1,1)$; test $rt-s^2$; saddle at the origin and minimum $-1$ at $(1,1)$
+b Directional derivative | Find the directional derivative of $\phi=x^2yz$ at $(1,1,1)$ in the direction of $2\hat i-\hat j+2\hat k$. | gradient $(2,1,1)$; unit vector; dot product gives $5/3$
+b Continuity | Show that $f(x,y)=\dfrac{xy}{x^2+y^2}$ has no limit at the origin. | approach along $y=mx$; the value depends on $m$
+b Tangent plane | Find the tangent plane and normal line to $x^2+y^2+z^2=14$ at $(1,2,3)$. | gradient is normal; plane $x+2y+3z=14$; line through the origin
+c* Lagrange multipliers | (a) Explain the method of Lagrange multipliers. (b) Find the largest box with faces parallel to the axes inside the ellipsoid $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1$. (c) Find the point of the plane $x+2y+3z=14$ nearest to the origin. | gradients are parallel; each term equals 1/3; volume $\dfrac{8abc}{3\sqrt3}$; nearest point $(1,2,3)$
+c* Vector calculus | (a) Define gradient, divergence and curl and give the physical meaning of each. (b) Show that $\vec F=(y^2+z)\hat i+2xy\hat j+x\hat k$ is irrotational and find its potential. (c) Prove that $\nabla\cdot(\nabla\times\vec F)=0$. | slope, outflow, rotation; curl zero; potential $xy^2+xz$; equal mixed derivatives cancel
+c Partial derivatives | (a) State the chain rule for a function of several variables. (b) If $u=f(x-y,\ y-z,\ z-x)$, prove that $u_x+u_y+u_z=0$. (c) Find $\dfrac{\partial(u,v)}{\partial(x,y)}$ for $u=x^2-y^2$, $v=2xy$. | dependence diagram; add the three derivatives; Jacobian $4(x^2+y^2)$
+
+## multiple-integrals | Multiple integrals and the integral theorems
+> mathematics iib; mathematics iii differential calculus; mathematics i; mathematics ii; engineering mathematics i; engineering mathematics ii
+a* Double integrals | What does $\iint_R dA$ give? | The area of the region $R$.
+a Change of variables | What replaces $dx\,dy$ in polar coordinates? | $r\,dr\,d\theta$
+a* Integral theorems | State Gauss's divergence theorem. | $\iiint_V \nabla\cdot\vec F\,dV=\oiint_S \vec F\cdot\hat n\,dS$ for a closed surface $S$ around $V$.
+a Integral theorems | Which theorem changes a line integral round a closed curve into a surface integral of the curl? | Stokes' theorem.
+a Line integrals | When is a line integral independent of the path? | When the field is conservative, that is, the gradient of a scalar.
+b* Change of order | Change the order of integration in $\int_0^1\int_x^1 e^{y^2}\,dy\,dx$ and evaluate it. | sketch the triangle; $\int_0^1\int_0^y e^{y^2}dx\,dy$; answer $(e-1)/2$
+b Polar coordinates | Evaluate $\iint e^{-(x^2+y^2)}\,dx\,dy$ over the first quadrant and deduce $\int_0^\infty e^{-x^2}dx$. | polar limits; value $\pi/4$; square root gives $\sqrt\pi/2$
+b* Green's theorem | Verify Green's theorem for $\oint (x^2\,dx+xy\,dy)$ round the square with corners $(0,0),(1,0),(1,1),(0,1)$. | four line integrals; double integral of $y$; both equal 1/2
+b Triple integrals | Find the volume of the tetrahedron cut from the first octant by $\dfrac xa+\dfrac yb+\dfrac zc=1$. | limits of integration; answer $abc/6$
+b Area | Find the area between $y=x^2$ and $y=x$ by a double integral. | intersection points 0 and 1; inner integral; area $1/6$
+c* Integral theorems | (a) State Green's, Gauss's and Stokes' theorems. (b) Verify Gauss's theorem for $\vec F=x\hat i+y\hat j+z\hat k$ over the unit cube. (c) Use Stokes' theorem to evaluate one closed line integral. | hypotheses and formulas; divergence 3, both sides 3; choose the simplest surface with the given boundary; orientation
+c Applications | (a) Find the volume common to the cylinder $x^2+y^2=a^2$ and the planes $z=0$, $z=x+a$. (b) Find the centre of gravity of a semicircular lamina of constant density. (c) Evaluate $\iiint (x^2+y^2+z^2)\,dV$ over a sphere of radius $a$. | cylindrical limits give $\pi a^3$; symmetry, $\bar y=4a/3\pi$; spherical coordinates give $4\pi a^5/5$
+
+## ordinary-differential-equations | Ordinary differential equations
+> mathematics iib; mathematics iii differential calculus; mathematics ii; engineering mathematics i
+a* Exact equations | When is $M\,dx+N\,dy=0$ exact? | When $\partial M/\partial y=\partial N/\partial x$.
+a First order | What is the integrating factor of $\dfrac{dy}{dx}+Py=Q$? | $e^{\int P\,dx}$
+a Clairaut's equation | Write the general solution of $y=px+f(p)$. | $y=cx+f(c)$
+a* Higher order | Write the complementary function of $(D^2+4)y=0$. | $c_1\cos2x+c_2\sin2x$
+a Order and degree | Find the order and degree of $\left(\dfrac{d^2y}{dx^2}\right)^3+\dfrac{dy}{dx}=x$. | Order 2, degree 3.
+b* First order | Solve $\dfrac{dy}{dx}+\dfrac yx=y^2$. | Bernoulli's equation; put $v=1/y$; linear in $v$; $\dfrac1y=x(c-\log x)$
+b Exact equations | Solve $(2xy+y^2)\,dx+(x^2+2xy)\,dy=0$. | check exactness; integrate; $x^2y+xy^2=c$
+b* Particular integral | Solve $(D^2-5D+6)y=e^{4x}$. | roots 2 and 3; particular integral $e^{4x}/2$; add both parts
+b Cauchy-Euler equation | Solve $x^2y''-xy'+y=0$. | put $x=e^z$; repeated root 1; $y=(c_1+c_2\log x)x$
+b Clairaut's equation | Find the general and singular solutions of $y=px+\dfrac ap$. | lines $y=cx+a/c$; differentiate with respect to $c$; envelope $y^2=4ax$
+c* Variation of parameters | (a) Explain the method of variation of parameters. (b) Solve $y''+y=\sec x$. (c) Solve $(D^2+4)y=\sin2x$ by the operator method and explain the special case. | Wronskian; $y=c_1\cos x+c_2\sin x+x\sin x+\cos x\log\cos x$; the usual rule fails, so multiply by $x$: $-\dfrac x4\cos2x$
+c Applications | (a) A body cools from 80 °C to 60 °C in 10 minutes in a room at 30 °C. When will it reach 40 °C? (b) Set up and solve the equation of an undamped spring-mass system. (c) Explain resonance with a forcing term. | Newton's law gives $T=30+50e^{-kt}$; $k$ from the data and about 31.5 minutes; $y''+\omega^2y=0$; amplitude grows with time
+c Special functions | (a) Find the power series solution of $y''+y=0$ about $x=0$. (b) Write Legendre's equation and find $P_0$, $P_1$ and $P_2$. (c) State the orthogonality property of Legendre polynomials. | recurrence relation; sine and cosine series; Rodrigues' formula; $P_2=\frac12(3x^2-1)$; integral over $[-1,1]$ is zero for different orders
+
+## complex-variables | Functions of a complex variable
+> mathematics iib; mathematics ii; mathematics 3; engineering mathematics ii
+a* Analytic functions | Write the Cauchy-Riemann equations. | $u_x=v_y$ and $u_y=-v_x$
+a Singularities | What kind of singularity has $\dfrac{\sin z}{z}$ at $z=0$? | A removable singularity.
+a* Residues | Find the residue of $\dfrac{1}{z^2+1}$ at $z=i$. | $\dfrac{1}{2i}$
+a Complex integration | What is $\oint \dfrac{dz}{z}$ round the unit circle, taken anticlockwise? | $2\pi i$
+a Liouville's theorem | State Liouville's theorem. | A bounded entire function is constant.
+b* Harmonic functions | Show that $u=x^2-y^2+2x$ is harmonic and find its harmonic conjugate. | $u_{xx}+u_{yy}=0$; Cauchy-Riemann equations; $v=2xy+2y+c$; $f(z)=z^2+2z$
+b Cauchy's formula | Evaluate $\oint_{|z|=3}\dfrac{e^{2z}}{(z+1)^4}\,dz$. | the pole of order 4 is inside; third derivative formula; $\dfrac{8\pi i}{3e^2}$
+b Laurent series | Expand $\dfrac{1}{(z-1)(z-2)}$ for $1<|z|<2$. | partial fractions; expand each in the right region; positive and negative powers
+b* Bilinear maps | Find the bilinear transformation that takes $0,1,\infty$ to $i,1,-i$. | cross ratio; solve for $w$; check the three points
+b Analytic functions | Show that $f(z)=\bar z$ is nowhere differentiable. | $u=x,\ v=-y$; first Cauchy-Riemann equation fails
+c* Residue theorem | (a) State the residue theorem. (b) Evaluate $\int_0^{2\pi}\dfrac{d\theta}{2+\cos\theta}$. (c) Evaluate $\int_{-\infty}^{\infty}\dfrac{dx}{x^2+1}$ by contour integration. | sum of residues inside; put $z=e^{i\theta}$; answer $2\pi/\sqrt3$; semicircular contour; answer $\pi$
+c Analytic functions | (a) Derive the Cauchy-Riemann equations. (b) Find the analytic function whose real part is $e^x\cos y$. (c) Explain zeros and the types of singularity with an example of each. | limits along both axes; $e^z$; removable, pole and essential: $\frac{\sin z}{z}$, $\frac1{z^2}$, $e^{1/z}$
+
+## probability | Probability and random variables
+> mathematics iia; probability and statistics; mathematics iii probability transformations and numerical methods; mathematics iii probability and statistics; mathematics iii; digital communication and stochastic process; statistics for data science; statistics and foundations of data science
+a* Basic probability | State Bayes' theorem in words. | It gives the probability of a cause when the result is known: prior times likelihood, divided by the total probability of the result.
+a Independence | If $P(A)=0.5$, $P(B)=0.4$ and $A,B$ are independent, find $P(A\cup B)$. | 0.7
+a* Distributions | What are the mean and variance of a Poisson distribution with parameter $\lambda$? | Both are $\lambda$.
+a Distributions | What is the mean of a binomial distribution with $n=10$, $p=0.3$? | 3
+a Normal distribution | What fraction of values lies within one standard deviation of the mean in a normal distribution? | About 68 %.
+a Expectation | If $E(X)=4$, find $E(3X+2)$. | 14
+b* Bayes' theorem | Machines A, B and C make 50 %, 30 % and 20 % of the bolts, with 2 %, 3 % and 4 % defective. A bolt is defective. Find the probability that machine A made it. | total probability 0.027; Bayes' theorem; $0.010/0.027\approx0.37$
+b Binomial distribution | A fair coin is tossed 6 times. Find the probability of exactly 4 heads and of at least 1 head. | $15/64$; complement $63/64$
+b* Poisson distribution | Show that the binomial distribution tends to the Poisson distribution when $n$ is large and $p$ is small with $np=\lambda$. | write the binomial term; take the limit of each factor; $e^{-\lambda}\lambda^r/r!$
+b Continuous variables | The density of $X$ is $kx^2$ on $(0,3)$. Find $k$, the mean and $P(1<X<2)$. | total area 1 gives $k=1/9$; mean $9/4$; probability $7/27$
+b Chebyshev's inequality | State Chebyshev's inequality and use it for a variable with mean 50 and standard deviation 5 to bound $P(|X-50|\ge10)$. | $1/k^2$ with $k=2$; at most 0.25
+c* Normal distribution | (a) State the properties of the normal curve. (b) Marks are normal with mean 60 and standard deviation 10. Find the percentage of students above 75 and the mark exceeded by 10 % of them. (c) When does the normal distribution approximate the binomial? | symmetry, area 1; $z=1.5$ gives 6.7 %; $z=1.28$ gives 72.8; large $np$ and $nq$
+c Joint distributions | (a) The joint density of $X,Y$ is $x+y$ on the unit square. Find the marginal densities. (b) Are they independent? (c) Find the covariance. | $f_X=x+\frac12$; the product differs from the joint density, so not independent; covariance $-1/144$
+c Discrete variables | (a) Define random variable, distribution function, expectation and variance. (b) Derive the mean and variance of the binomial distribution. (c) A box has 5 good and 3 bad items; two are drawn without replacement. Find the distribution of the number of bad items. | definitions; $np$ and $npq$; probabilities $10/28,\ 15/28,\ 3/28$; mean 0.75
+
+## statistics | Statistics and tests of significance
+> mathematics iia; probability and statistics; mathematics iii probability and statistics; mathematics iii@me,ae,tt,apm; statistics for data science; computational statistics; statistics and foundations of data science; applied statistics in textile; applied statistics in apparel; applied statistics and quality control; agricultural statistics and data analysis; numerical methods and biostatistics; numerical methods and statistical techniques
+a* Correlation | Between which values does the correlation coefficient lie? | $-1$ and $+1$
+a Regression | At which point do the two regression lines cross? | At the point of the means $(\bar x,\bar y)$.
+a* Hypothesis tests | What is a type I error? | Rejecting a null hypothesis that is true.
+a Tests | Which test is used for goodness of fit? | The chi-square test.
+a Moments | What does a positive skewness tell you? | The longer tail is on the right.
+a Small samples | Which distribution is used for the mean of a small sample when the population variance is unknown? | Student's t distribution.
+b* Regression | From $n=5$, $\sum x=15$, $\sum y=25$, $\sum xy=88$, $\sum x^2=55$ find the regression line of $y$ on $x$. | slope $(5\cdot88-15\cdot25)/(5\cdot55-15^2)=1.3$; intercept 1.1; $y=1.1+1.3x$
+b Curve fitting | Derive the normal equations for fitting a straight line by least squares. | sum of squared errors; partial derivatives zero; two equations in $a$ and $b$
+b* Large samples | A coin is tossed 400 times and gives 216 heads. Test at the 5 % level whether it is fair. | null hypothesis $p=0.5$; standard error 0.025; $z=1.6<1.96$; accept that it may be fair
+b Rank correlation | Explain Spearman's rank correlation and find it for ranks $1,2,3,4,5$ and $2,1,4,3,5$. | $1-\dfrac{6\sum d^2}{n(n^2-1)}$; $\sum d^2=4$; 0.8
+b Analysis of variance | What is one-way ANOVA? State its assumptions and the test statistic. | compares several means; normality, equal variances, independence; ratio of between and within mean squares
+c* Tests of significance | (a) Explain null and alternative hypotheses, level of significance and critical region. (b) A sample of 16 has mean 52 and standard deviation 4. Test whether the population mean is 50 at the 5 % level. (c) Distinguish one-tailed and two-tailed tests. | steps of a test; $t=2.0$ with 15 degrees of freedom (1.94 if the given deviation used the divisor $n$); below 2.131, so accept; direction of the alternative
+c Chi-square test | (a) Explain the chi-square test for independence of attributes and its conditions. (b) A die is thrown 120 times with frequencies 15, 25, 20, 22, 18, 20. Test whether it is fair. (c) Mention two other uses of chi-square. | expected frequencies at least 5; expected 20 each; statistic 2.9 with 5 degrees of freedom; accept; variance test and homogeneity
+c Moments and shape | (a) Define raw and central moments and find the first four central moments in terms of raw moments. (b) Explain skewness and kurtosis with sketches. (c) Compare mean, median and mode as measures of centre. | relations; leptokurtic, mesokurtic, platykurtic; effect of outliers and use
+
+## transforms | Laplace, Fourier and Z transforms
+> mathematics iii probability transformations and numerical methods; mathematics iii transform and discrete mathematics; mathematics iii@tt,apm,ecs,ece-comp; mathematics ii; mathematics 3; engineering mathematics ii
+a* Laplace transform | What is the Laplace transform of $t^n$ for a positive integer $n$? | $\dfrac{n!}{s^{n+1}}$
+a Laplace transform | State the first shifting theorem. | $L\{e^{at}f(t)\}=F(s-a)$
+a* Inverse transform | Find $L^{-1}\left\{\dfrac{1}{s^2+9}\right\}$. | $\frac13\sin3t$
+a Fourier transform | What does the Fourier transform of a shifted function $f(x-a)$ gain? | A phase factor $e^{-i\omega a}$ (sign depends on the convention).
+a Z transform | What is the Z transform of the unit step sequence? | $\dfrac{z}{z-1}$ for $|z|>1$
+b* Laplace transform | Find the Laplace transforms of $t\sin2t$ and $\dfrac{\sin t}{t}$. | derivative rule gives $\dfrac{4s}{(s^2+4)^2}$; integral rule gives $\cot^{-1}s$
+b Convolution theorem | Use the convolution theorem to find $L^{-1}\left\{\dfrac{1}{s(s^2+1)}\right\}$. | product of $1/s$ and $1/(s^2+1)$; integral of $\sin u$; $1-\cos t$
+b* Fourier transform | Find the Fourier transform of $f(x)=1$ for $|x|<a$ and 0 elsewhere, and evaluate $\int_0^\infty \dfrac{\sin x}{x}dx$. | $\dfrac{2\sin a\omega}{\omega}$; inverse transform at 0; $\pi/2$
+b Z transform | Solve $y_{n+1}-2y_n=1$, $y_0=0$ by the Z transform. | transform both sides; partial fractions; $y_n=2^n-1$
+b Periodic functions | Derive the Laplace transform of a function with period $T$ and apply it to a square wave. | geometric series; $\dfrac{1}{1-e^{-sT}}\int_0^T e^{-st}f\,dt$; $\frac1s\tanh\frac{sT}{4}$ form
+c* Differential equations | (a) Find the Laplace transform of the first and second derivatives. (b) Solve $y''+4y'+3y=e^{-t}$, $y(0)=y'(0)=1$. (c) State two advantages of the method. | $sF-f(0)$ and $s^2F-sf(0)-f'(0)$; partial fractions with a repeated factor; $y=\frac74e^{-t}+\frac t2e^{-t}-\frac34e^{-3t}$; initial values enter at once
+c Fourier transform | (a) State the Fourier integral theorem. (b) Find the Fourier cosine and sine transforms of $e^{-ax}$. (c) State the convolution theorem and Parseval's identity and use one of them to evaluate an integral. | $\dfrac{a}{a^2+\omega^2}$ and $\dfrac{\omega}{a^2+\omega^2}$ with the factor of your convention; $\int_0^\infty\frac{dx}{(x^2+a^2)^2}=\frac{\pi}{4a^3}$
+c Improper integrals | (a) Evaluate $\int_0^\infty te^{-2t}\sin t\,dt$ using the Laplace transform. (b) Find $L^{-1}\left\{\log\dfrac{s+1}{s+2}\right\}$. (c) Express a pulse with unit step functions and transform it. | put $s=2$ in $\dfrac{2s}{(s^2+1)^2}$ to get $4/25$; differentiate first, $\dfrac{e^{-2t}-e^{-t}}{t}$; second shifting theorem
+
+## partial-differential-equations | Partial differential equations
+> mathematics iii@me,ae,tt,apm,ecs,ece-comp; engineering mathematics i
+a* Classification | When is $Au_{xx}+Bu_{xy}+Cu_{yy}+\dots=0$ parabolic? | When $B^2-4AC=0$.
+a Classification | What type is Laplace's equation? | Elliptic.
+a Formation | Form a partial differential equation from $z=ax+by$. | $z=px+qy$, with $p=z_x$ and $q=z_y$.
+a* Wave equation | Write the one-dimensional wave equation. | $u_{tt}=c^2u_{xx}$
+b* Lagrange's equation | Solve $x\,p+y\,q=z$. | auxiliary equations $\frac{dx}x=\frac{dy}y=\frac{dz}z$; two independent integrals; $f\left(\frac xy,\frac yz\right)=0$
+b Constant coefficients | Solve $(D^2-5DD'+6D'^2)z=e^{x+y}$. | roots 2 and 3; $f_1(y+2x)+f_2(y+3x)$; particular integral $\frac12e^{x+y}$
+b Wave equation | Derive D'Alembert's solution of the wave equation for an infinite string. | new variables $x\pm ct$; $u=f(x+ct)+g(x-ct)$; fit the initial shape and velocity
+b Classification | Classify $u_{xx}+4u_{xy}+4u_{yy}=0$ and explain why the type matters. | $B^2-4AC=0$, parabolic; it decides the conditions that make sense and the method
+c* Heat equation | (a) Derive the one-dimensional heat equation. (b) Solve it for a rod of length $l$ with both ends at 0 °C and initial temperature $f(x)$. (c) What happens after a long time? | heat balance for a small element; separation of variables; sine series with $e^{-n^2\pi^2\alpha t/l^2}$; temperature tends to zero
+c* Wave equation | (a) Solve the wave equation for a string fixed at both ends by separation of variables. (b) Find the motion when the string is released from rest in the shape $\sin(\pi x/l)$. (c) Explain fundamental frequency and harmonics. | three cases of the constant; $u=\sin\frac{\pi x}{l}\cos\frac{\pi ct}{l}$; frequencies $nc/2l$
+c Laplace's equation | (a) Write Laplace's equation in Cartesian and polar coordinates. (b) Solve it for a rectangular plate with three sides at 0 and one side at $f(x)$. (c) Give two physical situations it describes. | separation of variables; sine and hyperbolic sine terms; coefficients from the last side; steady heat flow and electrostatic potential
+
+## numerical-methods | Numerical methods
+> numerical methods; numerical methods and biostatistics; numerical methods and optimization; numerical methods and statistical techniques; numerical methods in chemical engineering; computational methods in engineering; scientific computing; mathematics iii probability transformations and numerical methods; mathematics iii@ee,eee,tt,apm,ecs,ece-comp; engineering mathematics ii
+a* Roots of equations | What is the order of convergence of the Newton-Raphson method for a simple root? | 2 (quadratic).
+a Errors | What is truncation error? | The error made by replacing an infinite process with a finite one.
+a* Numerical integration | For polynomials of which degree is Simpson's one-third rule exact? | Up to degree 3.
+a Interpolation | Which interpolation formula works for unequally spaced points? | Lagrange's formula (also Newton's divided differences).
+a Linear systems | Give a sufficient condition for Gauss-Seidel iteration to converge. | The coefficient matrix is diagonally dominant.
+a Differential equations | What is the order of the error per step in the classical Runge-Kutta method of order 4? | $h^5$ per step ($h^4$ overall).
+b* Newton-Raphson method | Derive the Newton-Raphson formula and find $\sqrt{12}$ correct to three decimals. | tangent or Taylor series; $x_{n+1}=\frac12\left(x_n+\frac{12}{x_n}\right)$; 3.464
+b Interpolation | Find $f(2.5)$ from $f(1)=1,\ f(2)=8,\ f(3)=27,\ f(4)=64$ with Newton's forward formula. | difference table; $u=1.5$; 15.625
+b* Simpson's rule | Evaluate $\int_0^1\dfrac{dx}{1+x}$ with four strips using Simpson's rule and compare with $\log2$. | ordinates 1, 0.8, 0.6667, 0.5714, 0.5; result 0.6933; error about 0.0001
+b Gauss-Seidel method | Do two iterations of the Gauss-Seidel method for $10x+y+z=12$, $2x+10y+z=13$, $2x+2y+10z=14$. | solve each equation for its diagonal unknown; use new values at once; tends to $(1,1,1)$
+b Bisection method | Explain the bisection method and find how many steps reduce an interval of length 1 below $10^{-3}$. | sign change; halve each time; $2^n>1000$, so 10 steps
+c* Runge-Kutta method | (a) Derive Euler's method and state its drawback. (b) Use the fourth-order Runge-Kutta method to find $y(0.1)$ for $y'=x+y$, $y(0)=1$. (c) Compare it with Taylor's series method. | first-order error; four slopes; 1.1103; no derivatives needed
+c* Systems of equations | (a) Explain LU decomposition. (b) Solve $x+y+z=3$, $2x-y+3z=4$, $3x+2y-z=4$ by LU or Gauss elimination. (c) Why is partial pivoting used? | $LY=B$ then $UX=Y$; answer $(1,1,1)$; avoids division by small numbers and limits rounding error
+c Numerical integration | (a) Derive the trapezoidal and Simpson's one-third rules from Newton-Cotes. (b) State their errors. (c) A table of velocity every 10 s is given; explain how to find the distance and which rule you would choose. | integrate the interpolating polynomial; orders $h^2$ and $h^4$; area under the curve; Simpson for an even number of strips
+
+## number-theory | Number theory
+> number theory
+a* Divisibility | Find gcd(252, 198). | 18
+a* Congruences | State Fermat's little theorem. | If $p$ is prime and does not divide $a$, then $a^{p-1}\equiv1 \pmod p$.
+a Euler's function | Find $\phi(36)$. | 12
+a Primes | How many primes are there? | Infinitely many.
+b* Linear congruences | Solve $7x\equiv5 \pmod{12}$. | gcd is 1, so one solution; inverse of 7 is 7; $x\equiv11$
+b Euclidean algorithm | Express gcd(119, 272) as $119x+272y$. | gcd 17; work backwards; $17=119\cdot7-272\cdot3$
+b Fermat and Euler | Find the last two digits of $7^{402}$. | $\phi(100)=40$; $7^{400}\equiv1$; answer 49
+b Primitive roots | Define a primitive root and find one modulo 7. | order $\phi(7)=6$; 3 works, and so does 5
+c* Chinese remainder theorem | (a) State and prove the Chinese remainder theorem. (b) Solve $x\equiv2\,(3)$, $x\equiv3\,(5)$, $x\equiv2\,(7)$. | construct the solution with inverses; uniqueness modulo the product; $x\equiv23 \pmod{105}$
+c RSA | (a) Prove Euler's theorem. (b) Explain how RSA uses it to encrypt and decrypt. (c) Work an example with $p=5$, $q=11$, $e=3$. | reduced residue system; $ed\equiv1 \pmod{\phi(n)}$; $n=55$, $\phi=40$, $d=27$
+c Quadratic residues | (a) Define quadratic residues and the Legendre symbol. (b) State the law of quadratic reciprocity. (c) Decide whether 3 is a quadratic residue modulo 13. | Euler's criterion; both primes; yes, because $4^2=16\equiv3$
+
+## optimization | Optimization techniques
+> optimization techniques; optimization technique; optimization and multi valued analysis; numerical methods and optimization
+a* Linear programming | Where does the optimum of a linear programme lie, if it exists? | At a corner (extreme point) of the feasible region.
+a Convexity | Why are convex problems easier? | Every local minimum is also a global minimum.
+a* Gradient methods | In which direction does steepest descent move? | Opposite to the gradient.
+a Constrained problems | Name the conditions that generalise Lagrange multipliers to inequality constraints. | The Karush-Kuhn-Tucker (KKT) conditions.
+a Genetic algorithms | Name the three main operators of a genetic algorithm. | Selection, crossover and mutation.
+b* Simplex method | Maximise $3x+2y$ subject to $x+y\le4$, $x+3y\le6$, $x\le3$, with $x,y\ge0$. | slack variables or corner points; optimum at $(3,1)$; value 11
+b One-dimensional search | Explain golden section search and why the ratio 0.618 is used. | interval reduction; one new evaluation per step; needs a single minimum
+b KKT conditions | State the KKT conditions and explain complementary slackness. | stationarity, feasibility, sign of multipliers; a multiplier is zero when its constraint is not active
+b* Newton's method | Compare steepest descent and Newton's method for minimising a function of several variables. | first and second derivatives; cost per step; speed near the minimum; zigzag path
+b Dynamic programming | State Bellman's principle of optimality with a stage-coach example. | optimal policy has optimal sub-policies; stages and states; backward recursion
+c* Linear programming | (a) Explain the simplex method step by step. (b) Solve one problem with an artificial variable by the Big-M method. (c) What are unbounded and degenerate solutions? | standard form; entering and leaving variables; optimality test; penalty; no leaving row, zero basic variable
+c Unconstrained methods | (a) State necessary and sufficient conditions for a minimum of $f(x)$ in $n$ variables. (b) Do two steps of steepest descent for $f=x^2+2y^2$ from $(2,1)$. (c) Explain the conjugate gradient idea. | zero gradient and positive definite Hessian; exact line search; conjugate directions avoid repeating work
+c Evolutionary methods | (a) Describe a genetic algorithm with a flowchart. (b) Explain particle swarm optimization and simulated annealing. (c) When would you choose them over classical methods? | population, fitness, operators; velocity update; cooling schedule; many local minima or no derivatives
+
+## operations-research | Operations research
+> operations research; operation research; quantitative methods for decision making
+a* Linear programming | What is a slack variable? | A non-negative variable added to turn a "≤" constraint into an equation.
+a Transportation | How many basic variables has a non-degenerate transportation problem with $m$ sources and $n$ destinations? | $m+n-1$
+a* Assignment | Name the usual method for the assignment problem. | The Hungarian method.
+a Queues | In an M/M/1 queue, what does $\rho=\lambda/\mu$ mean? | The share of time the server is busy.
+a Networks | What is the total float of a critical activity? | Zero.
+a Inventory | At the economic order quantity, how are yearly ordering and holding costs related? | They are equal.
+b* Duality | Write the dual of: maximise $5x+3y$ subject to $x+2y\le10$, $3x+y\le15$, $x,y\ge0$. State two uses of the dual. | minimise $10u+15v$; $u+3v\ge5$, $2u+v\ge3$; shadow prices; fewer constraints
+b* Assignment | Explain the Hungarian method with a 3×3 cost matrix of your own. | subtract row and column minimums; cover zeros; adjust; assign
+b Transportation | Compare the north-west corner rule, the least cost method and Vogel's approximation. | starting solutions; Vogel uses penalties; usually nearest to the optimum
+b Queues | Customers arrive at 10 per hour and are served at 15 per hour by one server. Find the average number in the system and the waiting time in the queue. | $\rho=2/3$; $L=2$; $W_q=2/15$ hour, that is 8 minutes
+b Inventory | Derive the economic order quantity formula with its assumptions. | constant demand, no shortage; total cost curve; $Q=\sqrt{2DS/H}$
+c* PERT and CPM | (a) Distinguish PERT and CPM. (b) Draw a network of 7 to 8 activities, find the critical path and the floats. (c) With three time estimates, find the probability of finishing on time. | probabilistic and deterministic; forward and backward pass; expected time $(a+4m+b)/6$; variance and normal table
+c* Transportation problem | (a) Formulate the transportation problem as a linear programme. (b) Find a starting solution by Vogel's method and test it by the MODI method. (c) How are unbalanced problems and degeneracy handled? | supply and demand constraints; opportunity costs; closed loop; dummy row or column; small $\epsilon$
+c Game theory | (a) Define pay-off matrix, pure and mixed strategy and saddle point. (b) Solve a 2×2 game without a saddle point. (c) Explain dominance and the graphical method. | maximin and minimax; formula for mixed strategies; remove dominated rows and columns; envelope of lines
+
+## game-theory | Game theory
+> game theory
+a* Nash equilibrium | What is a Nash equilibrium? | A set of strategies where no player gains by changing only their own.
+a Zero-sum games | What is a zero-sum game? | One player's gain is exactly the other player's loss.
+a* Dominance | What is a dominant strategy? | One that is best whatever the others do.
+a Extensive form | Which method finds a subgame perfect equilibrium in a finite game tree? | Backward induction.
+b* Prisoner's dilemma | Write the pay-off matrix of the prisoner's dilemma and explain why its equilibrium is not efficient. | defecting dominates; both would gain from cooperation; example from price competition
+b Mixed strategies | Find the mixed-strategy equilibrium of matching pennies. | make the opponent indifferent; each side plays 1/2; value 0
+b Repeated games | How can cooperation arise when a game is repeated? | future punishment; discount factor; tit for tat
+b Auctions | Compare first-price and second-price sealed auctions. | shading of bids; truthful bidding is dominant in the second-price auction; revenue equivalence
+c* Nash equilibrium | (a) State Nash's existence theorem. (b) Find all equilibria of the battle of the sexes. (c) Discuss how players choose between several equilibria. | finite games, mixed strategies; two pure and one mixed; focal points and communication
+c Cooperative games | (a) Define a coalition game and the core. (b) Compute the Shapley value for a three-player example. (c) Give one engineering use. | value of coalitions; stability; average marginal contribution; cost sharing or bandwidth allocation
+c Mechanism design | (a) What is mechanism design? (b) Explain the Vickrey-Clarke-Groves mechanism. (c) Discuss incentive compatibility and individual rationality. | design rules for selfish agents; pay the harm caused to others; truth-telling; nobody loses by joining
+
+## graph-theory | Graph theory
+> graph theory; mathematics iii differential calculus; discrete mathematics
+a* Basics | What is the sum of the degrees of all vertices in a graph with $e$ edges? | $2e$
+a Trees | How many edges has a tree with $n$ vertices? | $n-1$
+a* Euler graphs | When does a connected graph have an Euler circuit? | When every vertex has even degree.
+a Colouring | What is the chromatic number of a cycle with 5 vertices? | 3
+a Planar graphs | State Euler's formula for a connected planar graph. | $v-e+f=2$
+a Matching | What is a perfect matching? | A matching that covers every vertex.
+b* Degree | Prove that the number of vertices of odd degree in a graph is even. | sum of degrees is $2e$; split into odd and even; parity argument
+b* Euler and Hamilton | Distinguish Euler and Hamiltonian graphs and give a graph that is one but not the other. | every edge once and every vertex once; degree test exists only for Euler; two triangles sharing a vertex
+b Planarity | Show that $K_5$ is not planar. | $e\le3v-6$; $10>9$; contradiction
+b Shortest path | Apply Dijkstra's algorithm to a weighted graph with 6 vertices and show the labels at each step. | permanent and temporary labels; update rule; fails with negative weights
+b Isomorphism | When are two graphs isomorphic? List invariants that help to show they are not. | one-to-one map keeping adjacency; degree sequence, cycles, connectivity
+c* Trees | (a) Prove that a connected graph with $n$ vertices and $n-1$ edges is a tree. (b) Find a minimum spanning tree by Kruskal's and Prim's methods. (c) Compare the two methods. | no cycle argument; order of edges chosen; edge list for sparse and matrix for dense graphs
+c Colouring | (a) Define chromatic number and chromatic polynomial. (b) Find the chromatic polynomial of a triangle and of a path with 3 vertices. (c) Explain one use of colouring in timetables or registers. | proper colouring; $k(k-1)(k-2)$ and $k(k-1)^2$; conflict graph
+c Matrices and flows | (a) Write the adjacency and incidence matrices of a graph. (b) What do powers of the adjacency matrix count? (c) State the max-flow min-cut theorem and illustrate it. | walks of given length; augmenting paths; bottleneck cut equals the maximum flow
+
+## discrete-mathematics | Discrete mathematics
+> discrete mathematics; mathematics iii transform and discrete mathematics
+a* Relations | Which three properties make a relation an equivalence relation? | Reflexive, symmetric and transitive.
+a* Logic | Write the contrapositive of "if it rains, the match stops". | If the match does not stop, it does not rain.
+a Sets | How many subsets has a set with $n$ elements? | $2^n$
+a Counting | State the pigeon-hole principle. | If more than $n$ objects go into $n$ boxes, some box holds at least two.
+a Groups | What is the order of a subgroup of a finite group with 12 elements allowed to be? | A divisor of 12.
+a Functions | When does a function have an inverse? | When it is one-to-one and onto.
+b* Logic | Show that $(p\to q)$ and $(\neg p\lor q)$ are equivalent and use it to simplify $\neg(p\to q)$. | truth table; De Morgan's law; $p\land\neg q$
+b* Induction | Prove by induction that $1^2+2^2+\dots+n^2=\dfrac{n(n+1)(2n+1)}{6}$. | base case; induction step; algebra
+b Recurrence relations | Solve $a_n=5a_{n-1}-6a_{n-2}$ with $a_0=1$, $a_1=4$. | characteristic roots 2 and 3; $a_n=2\cdot3^n-2^n$
+b Posets | Draw the Hasse diagram of the divisors of 24 under divisibility and say whether it is a lattice. | levels of divisors; gcd and lcm exist, so yes
+b Inclusion and exclusion | How many integers from 1 to 100 are divisible by 2, 3 or 5? | 50+33+20-16-10-6+3 = 74
+c* Relations | (a) Define partial order and equivalence relation. (b) Prove that equivalence classes partition the set. (c) Find the classes of "same remainder modulo 4" on the integers. | definitions; classes are equal or disjoint and cover the set; four classes
+c* Groups | (a) Define a group and give a finite and an infinite example. (b) State and prove Lagrange's theorem. (c) Show that every group of prime order is cyclic. | axioms; cosets have equal size and partition the group; element of order $p$ generates it
+c Predicate logic | (a) Explain universal and existential quantifiers with examples. (b) Test the validity of an argument with rules of inference. (c) Prove that $\sqrt2$ is irrational by contradiction. | negation of quantifiers; modus ponens, syllogism; both numbers even contradicts lowest terms

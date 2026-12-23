@@ -29,7 +29,7 @@ describe('onboarding', () => {
   const save = (user: string, year: number, adult: boolean, semester = 3) =>
     d.as(
       user,
-      `select save_academic_profile('New Person', (select id from programmes), 'College', $1, $2, '{}', 'bn', 'simple', $3, true)`,
+      `select save_academic_profile('New Person', (select id from programmes where slug = 'cse-aiml'), 'College', $1, $2, '{}', 'bn', 'simple', $3, true)`,
       [year, semester, adult],
     )
 
@@ -49,9 +49,18 @@ describe('onboarding', () => {
     const user = await d.createUser('Young')
     await expect(save(user, 2025, false)).rejects.toThrow(/18 or over/)
   })
-  it('refuses 2026 admissions, because their syllabus has not been added', async () => {
+  it('finds the syllabus of each admission year, and refuses a year without one', async () => {
     const user = await d.createUser('Newer')
-    await expect(save(user, 2026, true)).rejects.toThrow(/do not have a syllabus/)
+    const syllabus = () =>
+      d.as(
+        user,
+        `select v.label from student_enrolments e join syllabus_versions v on v.id = e.syllabus_version_id`,
+      )
+    await save(user, 2026, true, 1)
+    expect(await syllabus()).toEqual([{ label: 'NEP 2020 curriculum, 2026-27' }])
+    await save(user, 2023, true)
+    expect(await syllabus()).toEqual([{ label: 'AICTE model curriculum, 2020-21' }])
+    await expect(save(user, 2019, true)).rejects.toThrow(/do not have a syllabus/)
   })
   it('refuses a semester that does not exist', async () => {
     const user = await d.createUser('Ninth')
@@ -131,6 +140,14 @@ describe('practice and quizzes', () => {
     expect(
       await d.as(student, 'select sum(answered)::int as answered from topic_progress'),
     ).toEqual([{ answered: 6 }])
+    const { r } = await one(
+      d.as<{ r: { subjects: { quizzes: number }[]; totals: object } }>(
+        student,
+        'select student_dashboard() as r',
+      ),
+    )
+    expect(r.subjects.map((s) => s.quizzes).sort()).toEqual([0, 0, 1])
+    expect(r.totals).toMatchObject({ quizzes: 1 })
   })
 
   it('finds weak topics only from real, repeated results', async () => {
@@ -272,11 +289,12 @@ describe('a class assignment from start to finish', () => {
 })
 
 describe('AI limits', () => {
-  const begin = (key: string, slot = 'default', estimate = 0.001) =>
+  beforeAll(() => d.as(admin, `select use_ai_preset('openai')`))
+  const begin = (key: string, slot = 'default', input = 1000) =>
     one(
       d.asService<{ r: { error?: string; id?: number; model?: { slot: string } } }>(
         'select begin_ai_request($1, $2, $3, $4, $5) as r',
-        [student, key, 'tutor', slot, estimate],
+        [student, key, 'tutor', slot, input],
       ),
     ).then((x) => x.r)
   const limits = (sql: string) => d.setup(`update ai_limits set ${sql}`)
@@ -290,7 +308,7 @@ describe('AI limits', () => {
     await limits('per_minute = 100, per_day = 2')
     expect(await begin('d')).toEqual({ error: 'day' })
     await limits('per_day = 100, monthly_budget_usd = 0.01')
-    expect(await begin('e', 'default', 0.5)).toEqual({ error: 'budget' })
+    expect(await begin('e', 'default', 1_000_000)).toEqual({ error: 'budget' })
     await limits('is_enabled = false')
     expect(await begin('f')).toEqual({ error: 'disabled' })
     await limits('is_enabled = true, monthly_budget_usd = 10')
@@ -300,6 +318,35 @@ describe('AI limits', () => {
     await limits('advanced_per_day = 1')
     expect((await begin('g', 'advanced')).model?.slot).toBe('advanced')
     expect((await begin('h', 'advanced')).model?.slot).toBe('default')
+  })
+
+  it('changes the whole service in one step, for administrators only', async () => {
+    const models = () =>
+      d.setup<{ slot: string; provider: string }>(
+        'select slot, provider from ai_models order by slot',
+      )
+    await expect(d.as(student, `select use_ai_preset('groq')`)).rejects.toThrow(/permission/)
+    await expect(d.as(admin, `select use_ai_preset('other')`)).rejects.toThrow(/listed/)
+    expect((await models()).every((m) => m.provider === 'openai')).toBe(true)
+    await d.as(admin, `select use_ai_preset('groq')`)
+    expect(await models()).toEqual([
+      { slot: 'advanced', provider: 'compatible' },
+      { slot: 'backup', provider: 'compatible' },
+      { slot: 'default', provider: 'compatible' },
+      { slot: 'embedding', provider: 'builtin' },
+      { slot: 'vision', provider: 'compatible' },
+    ])
+    // The search model cannot write answers.
+    await expect(
+      d.as(admin, `update ai_models set provider = 'builtin' where slot = 'default'`),
+    ).rejects.toThrow(/check constraint/)
+    // A free model may be used even when the budget is empty.
+    await limits('monthly_budget_usd = 0')
+    expect((await begin('free')).id).toBeGreaterThan(0)
+    await limits('monthly_budget_usd = 10')
+    await d.as(admin, `select use_ai_preset('openai')`)
+    expect(await begin('no-backup', 'backup')).toEqual({ error: 'disabled' })
+    expect((await begin('picture', 'vision')).model?.slot).toBe('vision')
   })
 
   it('counts days in Indian time', async () => {
@@ -376,27 +423,32 @@ describe('knowledge base', () => {
   })
 
   it('starts with an unverified syllabus that only an admin can verify', async () => {
-    expect(await d.as(student, 'select verification from syllabus_versions')).toEqual([
-      { verification: 'unverified' },
-    ])
+    const states = () => d.as(student, 'select distinct verification from syllabus_versions')
+    expect(await states()).toEqual([{ verification: 'unverified' }])
+    await expect(
+      d.as(student, 'select verify_syllabus(id, true) from syllabus_versions limit 1'),
+    ).rejects.toThrow(/permission/)
     await d.as(admin, 'select verify_syllabus(id, true) from syllabus_versions')
-    expect(await d.as(student, 'select verification from syllabus_versions')).toEqual([
-      { verification: 'verified' },
-    ])
+    expect(await states()).toEqual([{ verification: 'verified' }])
   })
 
   it.each([
     `update topics set name = name || ' (edited)' where id = (select id from topics limit 1)`,
     `update units set content = 'New text' where id = (select id from units limit 1)`,
-    `update subjects set code = 'NEW-1' where code = 'PCC-CS404'`,
+    `update subjects set code = 'NEW-1' where code = 'PCC-CS404' and exists (select 1 from units where subject_id = subjects.id)`,
     `insert into topics (unit_id, name) select id, 'Added topic' from units limit 1`,
-    `update syllabus_versions set to_year = 2024`,
+    `update syllabus_versions set to_year = 2024 where to_year = 2025
+       and programme_id = (select id from programmes where slug = 'cse-aiml')`,
   ])('removes the verified mark after a change: %s', async (change) => {
     await d.as(admin, 'select verify_syllabus(id, true) from syllabus_versions')
     await d.as(admin, change)
-    expect(await d.as(admin, 'select verification, verified_by from syllabus_versions')).toEqual([
-      { verification: 'unverified', verified_by: null },
-    ])
+    // Only the version that was changed loses its mark.
+    expect(
+      await d.as(
+        admin,
+        `select verified_by from syllabus_versions where verification = 'unverified'`,
+      ),
+    ).toEqual([{ verified_by: null }])
   })
 })
 

@@ -78,11 +78,11 @@ function Conversation({ session }: { session: Session | null }) {
   const location = useLocation()
   const navigate = useNavigate()
   const queries = useQueryClient()
-  const subjects = useMySubjects()
   // A question that was typed on the new-conversation screen, or prepared by Snap & Learn.
   const passed = location.state as { send?: string } | null
 
   const [subject, setSubject] = useState(session?.subject_id ?? params.get('subject') ?? '')
+  const subjects = useMySubjects(subject)
   const [mode, setMode] = useState<Mode>(
     session?.mode ?? ((params.get('mode') ?? 'explain') as Mode),
   )

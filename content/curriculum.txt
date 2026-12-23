@@ -1,0 +1,353 @@
+# MAKAUT B.Tech programmes and their theory papers, semester by semester.
+#
+# Source: the course structures on https://makautexam.net/aicte_details/ (read on 23 December 2026).
+# scripts/build-content.mjs turns this file into a database migration.
+#
+# area   : a heading for the streams that follow
+# block  : a list of papers that several programmes share
+# =      : slug | official code | short name | full name | first admission year | official document | NEP code and group
+# use    : adds a block to the programme
+# number : semester, then "CODE Name; CODE Name". {A First|B Second} lists elective options of one paper.
+
+block first-ia
+1 {BS-PH101 Physics-I|BS-CH101 Chemistry-I}; BS-M101 Mathematics-IA; ES-EE101 Basic Electrical Engineering
+2 {BS-CH201 Chemistry-I|BS-PH201 Physics-I}; BS-M201 Mathematics-IIA; ES-CS201 Programming for Problem Solving; HM-HU201 English
+
+block first-ib
+1 {BS-PH101 Physics-I|BS-CH101 Chemistry-I}; BS-M102 Mathematics-IB; ES-EE101 Basic Electrical Engineering
+2 {BS-CH201 Chemistry-I|BS-PH201 Physics-I}; BS-M202 Mathematics-IIB; ES-CS201 Programming for Problem Solving; HM-HU201 English
+
+block nep-a
+1 26-BS-M101 Mathematics-I; 26-BS-PH101 Physics; 26-ES-EE101 Basic Electrical and Electronics Engineering; 26-AEC-101 English for Communication Skills; 26-MC-181 Indian Constitution
+2 26-BS-M201 Mathematics-II; 26-BS-BI201 Biology for Engineers; 26-BS-CH201 Chemistry; 26-ES-CS201 Programming for Problem Solving and Introduction to AI; 26-VAC-201 Environmental Science; 26-MC-282 Indian Knowledge System
+
+block nep-b
+1 26-BS-M101 Mathematics-I; 26-BS-CH101 Chemistry; 26-ES-EE101 Basic Electrical and Electronics Engineering; 26-AEC-101 English for Communication Skills; 26-MC-182 Indian Knowledge System
+2 26-BS-M201 Mathematics-II; 26-BS-BI201 Biology for Engineers; 26-BS-PH201 Physics; 26-ES-CS201 Programming for Problem Solving and Introduction to AI; 26-VAC-201 Environmental Science; 26-MC-281 Indian Constitution
+
+area Computing
+
+= cse | 001 | CSE | Computer Science and Engineering | 2020 | CourseStructure/CSE20.pdf | 451 a
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organisation; BSC301 Mathematics-III (Differential Calculus); HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-CS402 Computer Architecture; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design & Analysis of Algorithms; BSC401 Biology; MC401 Environmental Sciences
+5 ESC501 Software Engineering; PCC-CS501 Compiler Design; PCC-CS502 Operating Systems; PCC-CS503 Object Oriented Programming; HSMC501 Introduction to Industrial Management; PEC-IT501{A Theory of Computation|B Artificial Intelligence|C Advanced Computer Architecture|D Computer Graphics}; MC-CS501{A Constitution of India|B Essence of Indian Knowledge Tradition}
+6 PCC-CS601 Database Management Systems; PCC-CS602 Computer Networks; PEC-IT601{A Advanced Algorithms|B Distributed Database Management System|C Signals & Systems|D Image Processing}; PEC-IT602{A Parallel and Distributed Algorithms|B Data Warehousing & Data Mining|C Human Computer Interaction|D Pattern Recognition}; OEC-IT601{A Numerical Methods|B Human Resource Development and Organizational Behavior}; PROJ-CS601 Research Methodology
+7 PEC-CS701{A Quantum Computing|B Cloud Computing|C Digital Signal Processing|D Multi-agent Intelligent Systems|E Machine Learning}; PEC-CS702{A Neural Networks and Deep Learning|B Soft Computing|C Ad-Hoc and Sensor Networks|D Information Theory and Coding|E Cyber Security}; OEC-CS701{A Operations Research|B Multimedia Systems|C Introduction to Philosophical Thoughts}; HSMC701 Project Management and Entrepreneurship
+8 PEC-CS801{A Signals and Networks|B Cryptography & Network Security|C Speech and Natural Language Processing|D Web and Internet Technology|E Internet of Things}; OEC-CS801{A Big Data Analysis|B Cyber Law and Ethics|C Mobile Computing|D Robotics|E Soft Skill}; OEC-CS802{A E-Commerce and ERP|B Micro-electronics and VLSI Design|C Economic Policies in India}
+
+= it | 002 | IT | Information Technology | 2018 | CourseStructure/IT.pdf | 452 b
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organisation; BSC301 Mathematics-III (Differential Calculus); HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-CS402 Computer Architecture; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design & Analysis of Algorithms; BSC401 Biology; MC401 Environmental Sciences
+5 ESC501 Software Engineering; PCC-CS501 Compiler Design; PCC-CS502 Operating Systems; PCC-CS503 Object Oriented Programming; HSMC501 Introduction to Industrial Management; PEC-IT501{A Theory of Computation|B Artificial Intelligence|C Advanced Computer Architecture|D Computer Graphics}; MC-CS501{A Constitution of India|B Essence of Indian Knowledge Tradition}
+6 PCC-CS601 Database Management Systems; PCC-CS602 Computer Networks; PEC-IT601{A Advanced Algorithms|B Distributed Systems|C Signals & Systems|D Image Processing}; PEC-IT602{A Parallel and Distributed Algorithms|B Data Warehousing & Data Mining|C Human Computer Interaction|D Pattern Recognition}; OEC-IT601{A Numerical Methods|B Human Resource Development and Organizational Behavior}
+7 PEC-IT701{A Internet Technology|B Quantum Computing|C Cloud Computing|D Machine Learning}; PEC-IT702{A Multimedia Technology|B Neural Networks and Deep Learning|C Soft Computing|D Ad-Hoc and Sensor Networks|E Information Theory and Coding|F Cyber Security}; OEC-IT701{A Operations Research|B Introduction to Philosophical Thoughts|C Soft Skill & Interpersonal Communication}; HSMC701 Project Management and Entrepreneurship
+8 PEC-IT801{A Signals and Networks|B Cryptography & Network Security|C Speech and Natural Language Processing|D Internet of Things|E Remote Sensing and GIS}; OEC-IT801{A Big Data Analysis|B Cyber Law and Ethics|C Mobile Computing|D Bioinformatics|E Robotics}; OEC-IT802{A E-Commerce and ERP|B Micro-electronics and VLSI Design|C Economic Policies in India}
+
+block aiml-upper
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; BSC-AIML301 Linear Algebra; HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-AIML401 Artificial Intelligence; PCC-AIML402 Optimization Techniques; PCC-CS404 Design and Analysis of Algorithm; BSC401 Biology; MC401 Environmental Science
+5 PCC-AIML501 Probability and Statistics; PCC-CS502 Operating System; PCC-CS503 Object Oriented Programming; PCC-AIML502 Introduction to Machine Learning; HSMC501 Introduction to Industrial Management; PEC-AIML501{A Cloud Computing|B Pattern Recognition|C Graph Theory}
+6 PCC-AIML601 Machine Learning Applications; PCC-AIML602 Deep Learning; PCC-AIML603 Soft Computing; PCC-CS602 Computer Networks; PEC-AIML601{A Big Data Analytics|B Data Mining|C Distributed System|D Game Theory}; OEC-AIML601{A Database Management System|B Human Computer Interaction|C Neural Network|D Cryptography and Network Security}
+7 PEC-AIML701{A Social Network Analysis|B Computer Vision|C Quantum Computing|D Multi Agent Intelligent System}; PEC-AIML702{A E-commerce and ERP|B Information Theory and Coding|C Computer Aided Design|D Digital Signal Processing}; OEC-AIML701{A Internet of Things|B Bio Informatics|C Robotics|D Compiler Design}; HSMC701 Project Management and Entrepreneurship
+8 PEC-AIML801{A Natural Language Processing|B Cyber Law and Ethics|C Mobile Computing}; OEC-AIML801{A Economic Policies in India|B Microelectronics and VLSI|C Software Engineering}; OEC-AIML802{A Organization Behaviour|B Research Methodology|C Soft Skill}
+
+= cse-aiml | 308 | CSE (AI & ML) | Computer Science and Engineering (Artificial Intelligence and Machine Learning) | 2020 | CourseStructure/CSEAIML20.pdf | 471 a
+use first-ia
+use aiml-upper
+
+= aiml | 306 | AI & ML | Artificial Intelligence and Machine Learning | 2020 | CourseStructure/AIML20.pdf | 470 a
+use first-ia
+use aiml-upper
+
+block ai-upper
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; BSC-AI301 Discrete Mathematics; HSMC301 Economics for Engineers
+4 PCC-AI401 Artificial Intelligence; PCC-AI402 Optimization Techniques; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design and Analysis of Algorithm; BSC401 Biology; MC401 Environmental Science
+5 PCC-AI501 Probability and Statistics; PCC-CS502 Operating System; PCC-CS503 Object Oriented Programming; PCC-AI502 Machine Learning; HSMC501 Introduction to Industrial Management; PEC-AI501{A Cloud Computing|B Internet of Things|C Graph Theory}
+6 PCC-AI601 Data Base Management System; PCC-AI602 Deep Learning; PCC-AI603 Soft Computing; PCC-CS602 Computer Networks; PEC-AI601{A Big Data Analytics|B Data Mining|C Game Theory}; OEC-AI601{A Human Computer Interaction|B Cryptography and Network Security}
+7 PEC-AI701{A Computer Graphics|B Computer Vision|C Quantum Computing|D Multi Agent Intelligent System}; PEC-AI702{A Robotics|B Information Theory and Coding|C Computer Aided Design|D Digital Signal Processing}; OEC-AI701{A Social Network Analysis|B Bio-Informatics|C E-commerce and ERP|D Optical Networking}; HSMC701 Project Management and Entrepreneurship
+8 PEC-AI801{A Natural Language Processing|B Cyber Law and Ethics|C Mobile Computing}; OEC-AI801{A Economic Policies in India|B Microelectronics and VLSI|C Software Engineering}; OEC-AI802{A Human Resource Development & Organization Behaviour|B Research Methodology|C Soft skill and Interpersonal Communication}
+
+= cse-ai | 324 | CSE (AI) | Computer Science and Engineering (Artificial Intelligence) | 2022 | Syllabus/CSEAI/AllSem22.pdf | 479 a
+use first-ia
+use ai-upper
+
+= ai | 325 | AI | Artificial Intelligence | 2023 | Syllabus/AI/AllSem23.pdf | 480 a
+use first-ia
+use ai-upper
+
+block ds-upper
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; PCC-DS301 Introduction to Data Science; BSC301 Mathematics-III (Differential Calculus); HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-DS401 Database Management System; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design & Analysis of Algorithms; PCC-DS402 Data Mining; BSC401 Biology; MC401 Environmental Sciences
+5 ESC501 Software Engineering; PCC-DS501 Statistics for Data Science; PCC-CS502 Operating Systems; PCC-CS503 Object Oriented Programming; HSMC501 Introduction to Industrial Management; PEC-DS501{A Theory of Computation|B Mobile Computing and Applications|C Advanced Computer Architecture|D Computer Graphics|E Compiler Design}; MC-CS501 Essence of Indian Knowledge Tradition
+6 PCC-DS601 Artificial Intelligence; PCC-DS602 Data Communication and Computer Networks; PCC-DS603 Big Data Technology; PEC-DS601{A Advanced Algorithms|B Distributed Systems|C Information Security|D Image Processing|E Machine Learning}; PEC-DS602{A Parallel Distributed Algorithms|B Data Warehousing and Data Mining|C Human Computer Interaction|D Data Analysis and Modeling Technique}; OEC-DS601{A Numerical Methods|B Human Resource Development and Organizational Behavior|C Social Computing}; PROJ-DS601 Research Methodology
+7 PEC-DS701{A Quantum Computing|B Cloud Computing|C Digital Signal Processing|D Multi-agent Intelligent Systems|E Time Series Analysis and Forecasting|F Data Visualization}; PEC-DS702{A Neural Networks and Deep Learning|B Soft Computing|C Ad-Hoc and Sensor Networks|D Information Theory and Coding|E Surveillance and Cyber Security|F Pattern Recognition}; OEC-DS701{A Operations Research|B Multimedia Technology|C Soft Skill}; HSMC701 Project Management and Entrepreneurship
+8 PEC-DS801{A Signals and Networks|B Quantum Cryptography and Network Security|C Natural Language Processing|D Computer Vision|E Internet of Things}; OEC-DS801{A Big Data Analysis|B Cyber Law and Ethics|C Mobile Computing|D Robotics}; OEC-DS802{A Business Analytics|B Data Science Ethics|C Number Theory}
+
+= cse-ds | 305 | CSE (Data Science) | Computer Science and Engineering (Data Science) | 2020 | CourseStructure/CSEDS20.pdf | 469 a
+use first-ia
+use ds-upper
+
+= ds | 304 | Data Science | Data Science | 2020 | CourseStructure/DS20.pdf |
+use first-ia
+use ds-upper
+
+= ai-ds | 310 | AI & DS | Artificial Intelligence and Data Science | 2020 | CourseStructure/AIDS20.pdf | 473 a
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; BSC-AIDS301 Linear Algebra; HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-AIDS401 Artificial Intelligence; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design and Analysis of Algorithm; BSC401 Biology; MC401 Environmental Science
+5 PCC-AIDS501 Probability and Statistics; PCC-CS502 Operating System; PCC-CS503 Object Oriented Programming; PCC-AIDS502 Data Science; HSMC501 Introduction to Industrial Management; PEC-AIDS501{A Soft Computing|B Cloud Computing|C Pattern Recognition|D Graph Theory}
+6 PCC-AIDS601 Data Preparation and Analysis; PCC-AIDS602 Big Data; PCC-CS601 Database Management System; PCC-CS602 Computer Networks; PEC-AIDS601{A Machine Learning Foundation|B Data Mining|C Distributed System|D Game Theory}; OEC-AIDS601{A Optimization and Multi valued Analysis|B Human Computer Interaction|C Neural Network|D Cryptography and Network Security}
+7 PEC-AIDS701{A Social Network Analysis|B Computer Vision|C Data Visualization|D Deep Learning}; PEC-AIDS702{A E-commerce and ERP|B Information Theory and Coding|C Data Security and Access Control|D Digital Signal Processing}; OEC-AIDS701{A Internet of Things|B Bio Informatics|C Robotics|D Compiler Design}; HSMC701 Project Management and Entrepreneurship
+8 PEC-AIDS801{A Natural Language Processing|B Cyber Law and Ethics|C Mobile Computing}; OEC-AIDS801{A Economic Policies in India|B Knowledge Discovery|C Software Engineering}; OEC-AIDS802{A Organization Behaviour|B Research Methodology|C Soft Skill}
+
+= csbs | 311 | CSBS | Computer Science and Business System | 2020 | CourseStructure/CSBS20.pdf | 474 a
+use first-ia
+3 ESC301 Digital Electronics; PCC-CSBS301 Data Structure & Algorithms; PCC-CSBS302 Discrete Mathematics; HSMC301 Economics for Engineers; BSC301 Computational Statistics
+4 HSMC401 Innovation, IP Management & Entrepreneurship; PCC-CSBS401 Formal Language & Automata Theory; PCC-CSBS402 Object Oriented Programming; PCC-CSBS403 Computer Organization & Architecture; BSC401 Biology; MC401 Environmental Sciences
+5 PCC-CSBS501 Computer Networks; ESC(CSBS)501 Software Engineering; PCC-CSBS502 Database Management Systems; HSMC(CSBS)501 Business Strategy; ESC(CSBS)502 Machine Learning; PEC-CSBS501{A Computer Graphics|B Artificial Intelligence|C E-Commerce and ERP}; MC-CSBS501 Constitution of India
+6 PCC-CSBS601 Design & Analysis of Algorithms; PCC-CSBS602 Operating Systems; ESC-CSBS601 Pattern Recognition; PEC-CSBS601{A Information Security|B Human Computer Interaction|C Cloud Computing|D Data Mining and Analytics}; PEC-CSBS602{A Compiler Design|B Image Processing|C Robotics and Embedded Systems|D Software Design with UML}; OEC-CSBS601{A Big Data Analytics|B Cyber Law Ethics|C Mobile Computing|D Bioinformatics|E Numerical Methods}; HSMC-CSBS601 Industrial Management
+7 PEC-CSBS701{A Internet of Things|B Cognitive Science & Analytics|C Advanced Social, Text and Media Analytics}; HSMC-CSBS701 Financial & Cost Accounting; HSMC-CSBS702 Human Resource Management
+8 PEC-CSBS801{A Cryptology|B Quantum Computing}; OEC-CSBS801{A Business Communication & Value Science|B Financial Management|C Computational Finance & Modeling|D Behavioral Economics}; HSMC-CSBS801 Services Science & Service Operational Management; PROJ-CSBS801 Research Methodologies
+
+= csd | 315 | CSD | Computer Science and Design | 2021 | CourseStructure/CSD21.pdf | 476 a
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organisation & Architecture; BSC301 Mathematics-III (Differential Calculus); HSMC301 Economics for Engineers
+4 PCC-CSD401 Computer Graphics & Animation; PCC-CSD402 Design and Analysis of Algorithm; PCC-CSD403 Object Oriented Programming and Design; PCC-CSD404 Computer Networks; BSC401 Biology; MC401 Environmental Sciences
+5 ESC501 Software Engineering; PCC-CSD501 Augmented Reality, Virtual Reality & Mixed Reality; PCC-CSD502 Database Management Systems; PCC-CSD503 Operating Systems; HSMC501 Introduction to Industrial Management; PEC-CSD501{A Digital Image Processing|B Creative Thinking Process and Design|C GPU Computing}; MC-CS501 Essence of Indian Knowledge Tradition
+6 PCC-CSD601 Games & Applications Design; PCC-CSD602 Artificial Intelligence & Machine Learning; PEC-CSD601{A Human Computer Interaction|B Data Visualization|C CAD & CAM}; PEC-CSD602{A Wearable Devices|B Interactive Interface Design|C Design Processes & Perspectives}; OEC-CSD601{A Robotics|B Computer Vision|C Wireless Sensor Networks|D Internet of Things}; PROJ-CSD601 Research Methodology
+7 PEC-CSD701{A Deep Learning|B Prototyping Interactive System|C Quantum Computing|D Multi-agent Intelligent Systems}; PEC-CSD702{A Blockchain Technology|B Information Security|C Cyber Security, Law and Ethics|D Cloud Computing}; OEC-CSD701{A Big Data Analysis|B Aesthetics & Arts|C Introduction to Philosophical Thoughts}; HSMC701 Project Management and Entrepreneurship
+8 PEC-CSD801{A Inclusive Design|B Multimedia Systems|C Web Design & Development}; OEC-CSD801{A Visual Design & Communication|B Compiler Design|C Mobile Computing|D Natural Language Processing}; OEC-CSD802{A Optical Networking|B 3D Printing & Design|C Micro-electronics and VLSI Design}
+
+block icb-upper
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; BSC-ICB301 Linear Algebra; HSMC301 Economics for Engineers
+4 PCC-CS401 Discrete Mathematics; PCC-ICB401 Data Communication and Networks; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design and Analysis of Algorithm; BSC401 Biology; MC401 Environmental Science
+5 PCC-ICB501 IoT Application and Design; PCC-CS502 Operating System; PCC-CS503 Object Oriented Programming; PCC-ICB502 Wireless Sensor Networks; HSMC501 Introduction to Industrial Management; PEC-ICB501{A Embedded System|B Internet Technology|C Smart Sensors and Internet of Things}
+6 PCC-ICB601 Cryptography and Network Security; PCC-CS601 Database Management System; PCC-CS602 Ethical Hacking; PEC-ICB601{A Cloud Computing|B Cyber Law and Cyber Crime|C Steganography and Watermarking|D Software Engineering|E Digital Forensics}; OEC-ICB601{A Human Resource Development and Organizational Behavior|B Indian Music System|C Economic Policies in India}
+7 PEC-ICB701{A Blockchain and Cryptocurrency|B Social Network Analysis|C E-commerce and ERP}; PEC-ICB702{A Machine Learning|B Information Theory and Coding|C Cyber Security in Blockchain Technology}; OEC-ICB701{A Soft Skill & Interpersonal Communication|B Bio Informatics|C Business Analytics}; HSMC701 Project Management and Entrepreneurship
+8 PEC-ICB801{A Security Assessment and Risk Analysis|B Mobile Applications and Services|C Deep Learning}; OEC-ICB801{A Operations Research|B Remote Sensing and GIS|C Digital Signal Processing}; OEC-ICB802{A Numerical Methods|B Multimedia Technology|C Introduction to Arts and Aesthetics}
+
+= cse-iot-cs | 309 | CSE (IoT, Cyber Security, Block Chain) | Computer Science and Engineering (Internet of Things and Cyber Security including Block Chain Technology) | 2020 | CourseStructure/CSEITCS20.pdf | 472 a
+use first-ia
+use icb-upper
+
+= cse-iot | 314 | CSE (IoT) | Computer Science and Engineering (Internet of Things) | 2022 | CourseStructure/CSEIOT22.pdf | 475 a
+use first-ia
+use icb-upper
+
+= cse-cs | 317 | CSE (Cyber Security) | Computer Science and Engineering (Cyber Security) | 2022 | CourseStructure/CSECS22.pdf | 477 a
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CS302 Computer Organization; BSC-CS301 Discrete Mathematics; HSMC301 Economics for Engineers
+4 PCC-CSY401 Probability and Statistics; PCC-ICB401 Data Communication and Networks; PCC-CS403 Formal Language & Automata Theory; PCC-CS404 Design and Analysis of Algorithm; BSC401 Biology; MC401 Environmental Science
+5 PCC-CS501 Cyber Security; PCC-CS502 Cyber Law & Cyber Crime; PCC-CS503 Operating System; PCC-ICB502 Object Oriented Programming; HSMC501 Introduction to Industrial Management; PEC-ICB501{A Mobile Computing|B Internet Technology|C Smart Sensors and Internet of Things}
+6 PCC-CS601 Cryptography and Network Security; PCC-CS602 Infrastructure Security; PCC-CS603 Database Management System; PEC-ICB601{A Cloud Computing|B Software Engineering|C Ethical Hacking}; OEC-ICB601{A Human Resource Development|B Design Thinking|C Economic Policies in India|D Organizational Behavior}; PROJ-CS601 Research Methodology
+7 PEC-ICB701{A Digital Forensics|B Information Theory and Coding|C Blockchain Technology}; PEC-ICB702{A Artificial Intelligence & Machine Learning|B Malware Analysis|C Mobile Application and Services}; OEC-ICB701{A Soft Skill & Interpersonal Communication|B Bio Informatics|C Business Analytics}; HSMC701 Project Management and Entrepreneurship
+8 PEC-ICB801{A Information Security Management System|B Distributed System}; OEC-ICB801{A Security Operations Management|B E-commerce and Digital Payment System|C Operations Research}; OEC-ICB802{A Management Information System|B Multimedia Technology|C Introduction to Arts and Aesthetics}
+
+= cs-it | 299 | CS & IT | Computer Science and Information Technology | 2025 | Syllabus/CSIT/AllSem25.pdf | 468 a
+use first-ia
+3 ESC301 Analog and Digital Electronics; PCC-CS301 Data Structure & Algorithms; PCC-CSIT301 Discrete Mathematics; PCC-CSIT302 Formal Language & Automata Theory; HSMC301 Economics for Engineers
+4 PCC-CSIT401 Computer Organisation; PCC-CSIT402 Computer Networks; PCC-CSIT403 Compiler Design; PCC-CS404 Design & Analysis of Algorithms; BSC401 Biology; MC401 Environmental Sciences; HSMC401 Introduction to Industrial Management
+5 ESC501 Software Engineering; PCC-CSIT501 Computer Architecture; PCC-CS502 Operating Systems; PCC-CSIT502 Advanced Programming for Real Life Applications; {PEC-IT501A Theory of Computation|PEC-CSIT501A Signals & Systems|PEC-CSIT501B Mobile Computing|PEC-IT501D Computer Graphics}; MC-CS501 Constitution of India
+6 PCC-CS601 Database Management Systems; PCC-CSIT601 Artificial Intelligence & Machine Learning; PCC-CSIT602 Full Stack for Web Technology; {PEC-IT601A Advanced Algorithms|PEC-IT601D Image Processing|PEC-CSIT601A Cyber Security|PEC-IT602D Pattern Recognition}; {OEC-IT601A Numerical Methods|OEC-IT601B Human Resource Development and Organizational Behavior}; PROJ-CS601 Research Methodology
+7 PCC-CSIT701 Mobile Application Development; {PEC-IT701B Quantum Computing|PEC-IT701C Cloud Computing|PEC-CSIT701A Data Warehousing & Data Mining|PEC-CSIT701B Computer Vision}; {OEC-IT701A Operations Research|OEC-IT701B Introduction to Philosophical Thoughts|OEC-IT701C Soft Skill & Interpersonal Communication}; HSMC701 Project Management and Entrepreneurship
+8 {PEC-IT801A Cryptography & Network Security|PEC-IT801B Speech and Natural Language Processing|PEC-IT801C Internet of Things|PEC-IT801D Remote Sensing and GIS}; {OEC-IT801B Cyber Law and Ethics|OEC-IT801D Bioinformatics|OEC-IT802C Economic Policies in India}; {OEC-IT801E Robotics|OEC-IT802A E-Commerce and ERP|OEC-IT802B Micro-electronics and VLSI Design|OEC-CSIT802A Data Analytics}
+
+area Electronics and electrical
+
+= ece | 003 | ECE | Electronics and Communication Engineering | 2018 | CourseStructure/ECE.pdf | 453 b
+use first-ib
+3 EC301 Electronic Devices; EC302 Digital System Design; EC303 Signals and Systems; EC304 Network Theory; ES-CS301 Data Structure & Algorithm; BS-M301 Probability & Statistics; MC381 Environmental Science
+4 EC401 Analog Communication; EC402 Analog Electronic Circuits; EC403 Microprocessor & Microcontrollers; ES-CS401 Design and Analysis of Algorithm; BS-M401 Numerical Methods; BS-B401 Biology for Engineers
+5 EC501 Electromagnetic Waves; EC502 Computer Architecture; EC503 Digital Communication & Stochastic Process; EC504 Digital Signal Processing; PE-EC505{A Nano Electronics|B Speech and Audio Processing|C Power Electronics|D Scientific Computing}; OE-EC506{A Soft Skill & Interpersonal Communication|B Cyber Law & IPR|C Human Resource Management}
+6 EC601 Control System & Instrumentation; EC602 Computer Network; PE-EC603{A Introduction to MEMS|B Bio-Medical Electronics|C CMOS VLSI Design|D Information Theory & Coding}; OE-EC604{A Electronic Measurements|B Operating System|C Object Oriented Programming}; HS-HU601 Economics for Engineers; MC681 Universal Human Values
+7 PE-EC701{A Microwave Theory and Techniques|B Satellite Communication|C Mobile Communication and Networks}; PE-EC702{A Adaptive Signal Processing|B Digital Image and Video Processing|C Neural Network and Fuzzy Logic Control}; PE-EC703{A Embedded System|B Wireless Sensor Networks|C Wavelet Transforms}; OE-EC704{A Web Technology|B Optimisation Technique|C Entrepreneurship}; HS-HU701 Principles of Management
+8 PE-EC801{A Antennas and Propagation|B Fibre Optic Communication|C Error Correcting Codes}; PE-EC802{A Mixed Signal Design|B Industrial Automation and Control|C VLSI Design Automation}; OE-EC803{A Internet of Things|B Big Data Analysis|C Cyber Security}; OE-EC804{A Artificial Intelligence|B Microwave Integrated Circuits|C Organisational Behaviour}
+
+= ee | 016 | EE | Electrical Engineering | 2018 | CourseStructure/EE.pdf | 458 b
+use first-ib
+3 PC-EE301 Electric Circuit Theory; PC-EE302 Analog Electronics; PC-EE303 Electromagnetic Field Theory; ES-ME301 Engineering Mechanics; BS-M301 Mathematics-III; BS-EE301 Biology for Engineers; MC-EE301 Indian Constitution
+4 PC-EE401 Electric Machine-I; PC-EE402 Digital Electronics; PC-EE403 Electrical and Electronics Measurement; ES-EE401 Thermal Power Engineering; HM-EE401 Values and Ethics in Profession; MC-EE401 Environmental Science
+5 PC-EE501 Electric Machine-II; PC-EE502 Power System-I; PC-EE503 Control System; PC-EE504 Power Electronics; PE-EE501{A High Voltage Engineering|B Power Plant Engineering|C Renewable & Non Conventional Energy}; OE-EE501{A Data Structure & Algorithm|B Object Oriented Programming|C Computer Organization & Architecture}
+6 PC-EE601 Power System-II; PC-EE602 Microprocessor & Microcontroller; PE-EE601{A Digital Control System|B HVDC Transmission|C Electrical Machine Design}; PE-EE602{A Electrical and Hybrid Vehicle|B Power Quality & FACTS|C Industrial Electrical Systems}; OE-EE601{A Digital Signal Processing|B Communication Engineering|C VLSI & Microelectronics}; HM-EE601 Economics for Engineers
+7 PC-EE701 Electric Drive; PE-EE701{A Control System Design|B Electrical Energy Conservation & Auditing|C Power Generation Economics}; OE-EE701{A Artificial Intelligence|B Internet of Things|C Computer Graphics}; OE-EE702{A Embedded System|B Digital Image Processing|C Computer Network}; HM-EE701 Principle of Management
+8 PC-EE801 Utilization of Electric Power; PE-EE801{A Line-commutated and Active PWM Rectifiers|B Power System Dynamics & Control|C Advanced Electric Drives|D Industrial Automation and Control}; OE-EE801{A Soft Computing Techniques|B Biomedical Instrumentation|C Introduction to Machine Learning|D Sensors and Transducers}
+
+= eee | 028 | EEE | Electrical and Electronics Engineering | 2018 | CourseStructure/EEE.pdf | 460 b
+use first-ib
+3 PC-EEE301 Electric Circuit Theory; PC-EEE302 Analog Electronics; PC-EEE303 Electromagnetic Field Theory; ES-ME301 Engineering Mechanics; BS-M301 Mathematics-III; BS-EEE301 Biology for Engineers; MC-EEE301 Indian Constitution
+4 PC-EEE401 Electric Machine-I; PC-EEE402 Digital Electronics; PC-EEE403 Electrical and Electronics Measurement; ES-EEE401 Thermal Power Engineering; HM-EEE401 Values and Ethics in Profession; MC-EEE401 Environmental Science
+5 PC-EEE501 Electric Machine-II; PC-EEE502 Power System-I; PC-EEE503 Control System; PC-EEE504 Power Electronics; PE-EEE501{A High Voltage Engineering|B Power Plant Engineering|C Renewable & Non Conventional Energy}; OE-EEE501{A Data Structure & Algorithm|B Object Oriented Programming|C Computer Organization & Architecture}
+6 PC-EEE601 Power System-II; PC-EEE602 Microprocessor & Microcontroller; PE-EEE601{A Nano Electronics|B Electrical Machine Design|C VLSI & Microelectronics}; PE-EEE602{A Electrical and Hybrid Vehicle|B Power Quality & FACTS|C Industrial Electrical Systems}; OE-EEE601{A Artificial Intelligence|B Database Management System|C Analytical Instrumentation}; HM-EEE601 Economics for Engineers
+7 PC-EEE701 Analog and Digital Communication; PE-EEE701{A Electric Drive|B Digital Control System|C HVDC Transmission}; OE-EEE701{A Embedded System|B Computer Network|C Introduction to Machine Learning}; OE-EEE702{A Internet of Things|B Computer Graphics|C Soft Computing Techniques}; HM-EEE701 Principle of Management
+8 PC-EEE801 Digital Signal Processing; PE-EEE801{A Utilization of Electric Power|B Advanced Electric Drives|C Power System Dynamics and Control|D Industrial Automation and Control}; OE-EEE801{A Digital Image Processing|B Biomedical Instrumentation|C Cryptography and Network Security|D Sensors and Transducers}
+
+block ei-upper
+3 BS-M301 Mathematics-III (Probability, Transformations and Numerical Methods); PC-EI301 Network Analysis; PC-EI302 Sensors and Transducers; PC-EI303 Analog Integrated Circuit; PC-EI304 Digital Electronic Circuits; MC-ES301 Environmental Science
+4 PC-EI401 Electrical & Electronic Measurement; PC-EI402 Industrial Instrumentation; PC-EI403 Microprocessor and Microcontroller; ES-CS401 Data Structure & Algorithm; BS-BIO401 Biology for Engineers; HM-HU401 Values and Ethics in Profession
+5 PC-EI501 Control System; PC-EI502 Communication Techniques; PC-EI503 Electromagnetic Theory; {PE-EI501 Optical Instrumentation|PE-EI502 Introduction to MEMS}; {PE-EI503 Embedded System|PE-EI504 Power Electronics & Drives}; {OE-EI501 Object Oriented Programming Language|OE-EI502 Database Management System}
+6 PC-EI601 Process Control; PC-EI602 Biomedical Instrumentation; {OE-EI601 Internet of Things|OE-EI602 Artificial Intelligence}; {OE-EI603 Digital Signal Processing|OE-EI604 Soft Computing}; HM-HU601 Economics for Engineers; MC-ES601 Indian Constitution and Cultures
+7 {PE-EI701 Mechatronics & Robotics|PE-EI702 Digital Control System}; {PE-EI703 Analytical Instrumentation|PE-EI704 Non Destructive Testing}; {OE-EI701 Telemetry & Wireless Sensor Networks|OE-EI702 Non-Conventional Energy System}; ES-CS701 Computer Networks
+8 {PE-EI801 Power Plant Instrumentation|PE-EI802 Nano Electronics}; {OE-EI801 Digital Image Processing|OE-EI802 Big Data Analysis}; HM-HU801 Project Management & Entrepreneurship
+
+= aeie | 055 | AEIE | Applied Electronics and Instrumentation Engineering | 2018 | CourseStructure/AEIE.pdf | 466 b
+use first-ib
+use ei-upper
+
+= eie | 053 | EIE | Electronics and Instrumentation Engineering | 2018 | CourseStructure/AEIE.pdf |
+use first-ib
+use ei-upper
+
+= ice | 040 | ICE | Instrumentation and Control Engineering | 2018 | CourseStructure/ICE.pdf |
+use first-ib
+3 BS-CS301 Numerical Methods; PC-IC301 Electric Circuit Theory; PC-IC302 Analog Integrated Circuits; PC-IC303 Digital Electronic Circuits; ES-CS301 Data Structure and Algorithms; MC-ES301 Environmental Science
+4 PC-IC401 Electrical & Electronic Measurement; PC-IC402 Sensor & Transducer; PC-IC403 Microprocessor and Microcontroller; PC-IC404 Control System I; BSC401 Biology; HM-HU401 Values and Ethics in Profession
+5 PC-IC501 Industrial Instrumentation; PC-IC502 Digital Signal Processing; PC-IC503 Control System II; {PE-IC501 Optical Instrumentation|PE-IC502 MEMS}; {OE-IC501 Embedded System|OE-IC502 Database Management System}; HM-HU501 Economics for Engineers
+6 PC-IC601 Process Control; PC-IC602 Data Communication and Telemetry; PC-IC603 Biomedical Instrumentation; {PE-IC601 Power Electronics & Drives|PE-IC602 Microelectronics and VLSI Technology}; {OE-IC601 Internet of Things|OE-IC602 Artificial Intelligence}; MC-ES601 Indian Constitution and Culture
+7 {PE-IC701 Control System Design|PE-IC702 Robotics and Automation}; {PE-IC703 Analytical Instrumentation|PE-IC704 Robotic Digital Control System}; {OE-IC701 Non-Conventional Energy System|OE-IC702 Non-destructive Testing}; ES-CS701 Computer Networks
+8 {PE-IC801 Power Plant Instrumentation|PE-IC802 Nano Electronics}; {OE-IC801 Logic and Distributed Control Systems|OE-IC802 Smart and Wireless Instrumentation}; HM-HU801 Management Concept and Practice
+
+= ecs | 322 | E & CS | Electronics and Computer Science | 2023 | CourseStructure/BTECH_ECS23.pdf | 478 a
+1 BS-CH101 Chemistry-I; BS-M102 Mathematics-IB; ES-EE101 Basic Electrical Engineering
+2 BS-PH201 Physics-I; BS-M202 Mathematics-IIB; ES-CS201 Programming for Problem Solving; HM-HU201 English
+3 BS-M301 Mathematics-III; ES-EC301 Analog & Digital Electronics; ES-EE302 Circuit Theory & Networks; PC-ECS301 Data Structure & Algorithm; PC-ECS302 Computer Organization; HM-HU301 Economics for Engineers; MC-ES301 Environmental Science
+4 ES-EC401 Electromagnetics and Antenna; PC-ECS401 Object Oriented Programming; PC-ECS402 Microprocessor & Microcontrollers; PC-ECS403 Communication Engineering; PC-ECS404 Operating Systems; BS-BIO401 Biology for Engineers; MC-ES401 Indian Constitution
+5 PC-ECS501 Artificial Intelligence; PC-ECS502 Computer Networks; PC-ECS503 Database Management System; PE-ECS501{A Design & Analysis of Algorithms|B Sensors and Transducers|C Embedded Systems}; PE-ECS502{A Control System Engineering|B Solid State Devices|C Theory of Computation}; HM-HU501 Industrial Management
+6 PC-ECS601 Industrial Automation; PC-ECS602 Machine Learning; PC-ECS603 Internet of Things; PE-ECS601{A Microelectronics & VLSI|B Electronic Measurement|C Industry 5.0}; PE-ECS602{A Robotics|B Information Theory and Coding|C Web Technology}; PE-ECS603{A Power Electronics|B Virtual Instrumentation|C Digital Signal Processing}
+7 PE-ECS701{A Cryptography & Cyber Security|B Digital Image Processing|C Soft Computing}; OE-ECS701{A Optical Communication|B Operation Research|C Economic Policies in India}; OE-ECS702{A Quantum Computing|B Cloud Computing|C Mobile Computing}; OE-ECS703{A Equity Stock Market|B Digital Marketing|C Multimedia System}
+8 OE-ECS801{A MEMS Technology|B Biomedical Electronics|C Mobile Communication}; OE-ECS802{A Nano Electronics|B Microwave Technology|C Photonic Integrated Circuit}; OE-ECS803{A Data Science|B Neural Network and Deep Learning|C Satellite Communication}
+
+= ece-comp | 298 | Electrical & Computer | Electrical and Computer Engineering | 2025 | CourseStructure/EECE25.pdf | 467 a
+1 BS-PH101 Physics-I; BS-M101 Mathematics-IA; ES-EE101 Basic Electrical Engineering; MC-ECS101 Environmental Science
+2 BS-CH201 Chemistry-I; BS-M201 Mathematics-IIA; ES-CS201 Programming for Problem Solving; HM-HU201 English; MC-ECS201 Constitution of India
+3 PC-ECS301 Electric Circuit Theory; PC-ECS302 Data Structure & Algorithms; ES-ECS301 Analog & Digital Electronics; BS-ECS301 Mathematics-III; BS301 Biology for Engineers; HM301 Economics for Engineers
+4 PC-ECS401 Electric Machines; PC-ECS402 Control Systems; PC-ECS403 Electricals & Electronics Instrumentations; PC-ECS404 Artificial Intelligence; PC-ECS405 Object Oriented Programming; PC-ECS406 Computer Organization and Architecture
+5 PC-ECS501 Operating Systems; PC-ECS502 Power System; PC-ECS503 Microcontroller & its Application; PE-ECS501{A Digital Signal Processing|B Digital Control System|C Electrical and Hybrid Transportation}; OE-ECS501{A Statistics and Foundations of Data Science|B VLSI & Microelectronics|C Mechatronics}; OE-ECS502{A Universal Human Values|B Soft Skill|C Organizational Behavior}
+6 PC-ECS601 Power Electronics and Drives; PC-ECS602 Database Management Systems; PE-ECS601{A Machine Learning & Deep Learning|B Soft Computing Techniques|C Power System Analysis}; PE-ECS602{A Design and Analysis of Algorithm|B Computer Network|C Software Engineering}; OE-ECS601{A Embedded System|B Robotics|C Sensors & Actuators}; HU601 Values and Ethics in profession
+7 PC-ECS701 Internet of Things; PC-ECS702 Signals & Systems; PE-ECS701{A Industrial Automation and Control|B Smart Electric Grid and Energy Management|C Renewable and Nonconventional Energy Systems}; OE-ECS701{A Project Management & Entrepreneurship|B Data Analytics|C Product Life Cycle Management}; OE-ECS702{A E-Commerce|B Energy Storage System|C Cyber Security}; HM701 Principles of Management
+8 PE-ECS801{A Biomedical Instrumentation|B Utilization of Electric Power|C Cloud Computing}; PE-ECS802{A Cryptography and Network Security|B Web and Internet Technology|C Speech and Natural Language Processing}; OE-ECS801{A Mobile Computing|B Cyber Law and Ethics|C Blockchain Technologies}
+
+= bme | 031 | BME | Biomedical Engineering | 2018 | CourseStructure/BME.pdf | 461 b
+use first-ib
+3 BS-M301 Mathematics-III (Probability & Statistics); ES-EC301 Analog Electronic Circuits; PC-BME301 Signals & Systems in Biomedical Engineering; PC-BME302 Engineering Physiology & Anatomy; PC-BME303 Biophysics & Biochemistry; HM-HU301 Technical English
+4 BS-M401 Numerical Methods; ES-EC401 Digital Electronics & Integrated Circuits; PC-BME401 Biosensors & Transducers; PC-BME402 Biomedical Instrumentation; PC-BME403 Analytical & Diagnostic Equipments; {PE-EE401 Electric Circuits & Network Analysis|PE-EE402 Electrical & Electronic Measurements}
+5 PC-BME501 Therapeutic Equipments & Assistive Devices; PC-BME502 Medical Imaging Techniques; {PE-BME501 Telehealth Technology|PE-BME502 Communication Engineering & Bio-Telemetry}; {OE-EI501 Microprocessor & Microcontroller|OE-EI502 VLSI & Embedded System}; {OE-CS501 Data Structure & Algorithm|OE-CS502 Database Management System}; MC-ES501 Environmental Science & Safety
+6 PC-BME601 Biomedical Digital Signal Processing; PC-BME602 Biomaterials & Tissue Engineering; PC-BME603 Biomechanics & Implants; PC-BME604 Advanced Medical Imaging Techniques; {PE-BME601 Artificial Organs & Rehabilitation Engineering|PE-BME602 LASER & Fiber Optics in Medicine|PE-BME603 IOT & Artificial Intelligence}; {OE-CS601 Object Oriented Programming|OE-CS602 Computer Network|OE-CS603 Software Engineering}
+7 HM-HU701 Principles of Management & Organizational Behaviour; PC-BME701 Medical Image Processing; {PE-BME701 Hospital Engineering & Management|PE-BME702 Hospital Safety & Management|PE-BME703 Sports Medicine}; {OE-BME701 Biological Control Systems & Modeling|OE-BME702 Biomedical MEMS & Nanotechnology|OE-BME703 Medical Robotics & Automation}; MC-HU701 Indian Constitution
+8 {PE-BME801 Home Medicare Technology|PE-BME802 Biomedical Hazards & Safety|PE-BME803 Bioinformatics & Expert System}; {OE-BME801 Quality Control & Regulatory Aspects of Medical Devices|OE-BME802 Design Concept & Maintenance of Biomedical Instruments|OE-BME803 Virtual Instrumentation Design for Medical System}
+
+area Mechanical and robotics
+
+= me | 007 | ME | Mechanical Engineering | 2018 | CourseStructure/ME.pdf | 455 b
+use first-ib
+3 BS-M301 Mathematics III; BS-BIO301 Biology for Engineers; ES-ECE301 Basic Electronics Engineering; ES-ME301 Engineering Mechanics; PC-ME301 Thermodynamics; PC-ME302 Manufacturing Processes
+4 ES-ME401 Materials Engineering; PC-ME401 Applied Thermodynamics; PC-ME402 Fluid Mechanics & Fluid Machines; PC-ME403 Strength of Materials; PC-ME404 Metrology and Instrumentation; MC481 Environmental Science
+5 PC-ME501 Heat Transfer; PC-ME502 Solid Mechanics; PC-ME503 Kinematics & Theory of Machines; HM-HU501 Effective Technical Communication; MC501 Essence of Indian Knowledge Tradition
+6 PC-ME601 Manufacturing Technology; PC-ME602 Design of Machine Elements; PE-ME601{A Internal Combustion Engines and Gas Turbines|B Refrigeration and Air Conditioning|C Turbo Machinery|D Fluid Power Control|E Advanced Fluid Mechanics|F Composite Materials|G Mechatronics|H Robotics|I Material Handling|J Principles and Practices of Management}; HM-HU601 Operations Research; MC601 Constitution of India
+7 PC-ME701 Advanced Manufacturing Technology; PE-ME701{A Automobile Engineering|B Gas Dynamics and Jet Propulsion|C Computational Fluid Dynamics|D Elements of Atmospheric Fluid Dynamics|E Selection and Testing of Materials|F Mechanical Vibration|G Finite Element Analysis|H Advanced Welding Technology|I Quantity Production Methods|J CAD/CAM}; OE-ME701{A Industrial Engineering|B Project Management|C Product Design and Development|D Non-conventional Energy Sources|E Biomechanics and Biomaterials|F Computational Methods in Engineering|G Artificial Intelligence|H Machine Learning|I Water Resource Engineering}; HM-HU701 Economics for Engineers
+8 PE-ME801{A Analysis and Performance of Fluid Machines|B Power Plant Engineering|C Cryogenics|D Wind Engineering|E Tribology|F 3D Printing and Design|G Micro and Nano Manufacturing|H Process Planning and Cost Estimation|I Maintenance Engineering}; OE-ME801{A Total Quality Management|B Entrepreneurship Development|C Safety and Occupational Health|D Industrial Pollution and Control|E Energy Conservation and Management|F Waste to Energy|G Automation & Control|H Internet of Things|I Block Chain|J Cyber Security|K Quantum Computing|L Data Sciences|M Virtual Reality}
+
+= ae | 032 | AUE | Automobile Engineering | 2018 | CourseStructure/AE.pdf | 462 b
+1 BS-PH101 Physics-I; BS-M102 Mathematics-IB; ES-EE101 Basic Electrical Engineering
+2 BS-CH201 Chemistry-I; BS-M202 Mathematics-IIB; ES-CS201 Programming for Problem Solving; HM-HU201 English
+3 BS-M301 Mathematics III; BS-BIO301 Biology for Engineers; ES-ECE301 Basic Electronics Engineering; ES-AUE301 Engineering Mechanics; PC-AUE301 Applied Thermodynamics; PC-AUE302 Manufacturing Processes
+4 ES-AUE401 Materials Engineering; PC-AUE401 Strength of Materials; PC-AUE402 Fluid Mechanics & Fluid Machines; PC-AUE403 Theory of Machine; PC-AUE404 Metrology and Instrumentation; MC481 Environmental Science
+5 PC-AUE501 Automotive Engines; PC-AUE502 Automotive Body & Chassis; PC-AUE503 Heat Transfer; PC-AUE504 Design of Machine Element; HM-HU511{A Values & Ethics|B Education, Technology & Society}
+6 PC-AUE601 Automotive Transmission; PC-AUE602 Hybrid & Electric Vehicles; PE-AUE611{A Electronic Vehicle Management System|B Transport Management & Motor Vehicles Act}; HM-HU611{A Introduction to Industrial Management|B Quantitative Methods for Decision Making}; MC-601 Essence of Indian Knowledge Tradition
+7 PC-AUE701 Vehicle Dynamics; PE-AUE711{A Alternate Fuels and Energy Systems|B CAD/CAM and Modern Manufacturing Methods}; PE-AUE712{A Automotive Component & System Design|B Two and Three Wheelers}; OE-AUE711{A Quality Control & Reliability Engineering|B Machine Learning|C Cloud Computing}; HM-HU701 Economics for Engineers
+8 PE-AUE811{A Off Road Vehicles|B Automotive Air Conditioning}; PE-AUE812{A Non-Destructive Testing Methods|B Noise, Vibrations and Harshness|C Finite Element Method & its Applications}; OE-AUE811{A Tribology|B Internet of Things|C Soft Computing}; OE-AUE812{A Computational Fluid Dynamics|B Entrepreneurship Development|C Robotics and Robot Application}
+
+= robotics | 320 | Robotics | Robotics | 2020 | CourseStructure/RBT20.pdf |
+1 BS-PH101 Physics-I; BS-M102 Mathematics-IB; ES-EE101 Basic Electrical Engineering
+2 BS-CH201 Chemistry-I; BS-M202 Mathematics-IIB; ES-CS201 Programming for Problem Solving; HM-HU201 English
+3 BS-M301 Numerical Methods & Optimization; BS-BIO301 Biology for Engineers; ES-ROB301 Thermodynamics; ES-ME301 Engineering Mechanics; PC-ROB301 Analog & Digital Electronics; PC-ROB302 Manufacturing Processes
+4 ES-ROB401 Materials Engineering; PC-ROB401 Fluid Power & Control; PC-ROB402 Strength of Materials; PC-EE403 Electrical & Electronics Measurements; PC-EE401 Electric Machines; MC481 Environmental Science
+5 PC-ROB501 Design of Machine Elements; PC-EE501 Power Electronics; PC-ROB502 Kinematics & Theory of Machines; HM-HU501 Effective Technical Communication; PC-EC501 Microprocessor & Microcontrollers; MC501 Essence of Indian Knowledge Tradition
+6 PC-CS601 Artificial Intelligence & Machine Learning; PC-ROB602 Computer Vision; PE-ROB601{A Mechatronic Systems|B Digital Signal Processing|C Human Computer Interaction|D Pattern Recognition}; PE-ROB602{A Bio-Medical Electronics|B Material Handling|C 3D Printing and Design|D CAD/CAM}; HM-HU601 Operations Research; MC601 Constitution of India
+7 PC-ROB701 Automation in Manufacturing; PC-ROB702 Embedded System; PE-ROB701{A Speech and Natural Language Processing|B Neural Network and Fuzzy Logic Control|C Wireless Sensor Networks|D Industrial Automation & Control}; OE-ROB701{A Industrial Pollution and Control|B Entrepreneurship|C Object Oriented Programming|D Cyber Law & IPR}; HM-HU701 Economics for Engineers
+8 PE-ROB801{A Multi-agent Intelligent Systems|B Internet of Things|C Cloud Computing}; PE-ROB802{A Mobile Communication and Networks|B Antennas and Propagation|C Fiber Optic Communication}; OE-ROB801{A Big Data Analysis|B Robotics|C Web Technology}; OE-ROB802{A Micro-Electronics and VLSI Design|B Microwave Integrated Circuits|C Nano Electronics}
+
+area Civil and environmental
+
+= ce | 013 | CE | Civil Engineering | 2018 | CourseStructure/CE.pdf | 456 b
+use first-ib
+3 CE(BS)301 Biology for Engineers; CE(BS)302 Mathematics-III (Transform & Discrete Mathematics); CE(ES)301 Engineering Mechanics; CE(ES)302 Energy Science & Engineering; CE(HS)301 Effective Technical Communication; CE(HS)302 Introduction to Civil Engineering
+4 CE(ES)401 Introduction to Fluid Mechanics; CE(ES)402 Introduction to Solid Mechanics; CE(PC)401 Soil Mechanics-I; CE(PC)402 Environmental Engineering-I; CE(PC)403 Surveying & Geomatics; CE(PC)404 Concrete Technology; CE(HS)401 Civil Engineering - Societal & Global Impact; CE(MC)401 Management I (Organizational Behavior)
+5 CE(PC)501 Design of RC Structures; CE(PC)502 Engineering Hydrology; CE(PC)503 Structural Analysis-I; CE(PC)504 Soil Mechanics-II; CE(PC)505 Environmental Engineering-II; CE(PC)506 Transportation Engineering; CE(MC)501{A Constitution of India|B Essence of Indian Knowledge Tradition}
+6 CE(PC)601 Construction Engineering & Management; CE(PC)602 Engineering Economics, Estimation & Costing; CE(PC)603 Water Resources Engineering; CE(PC)604 Design of Steel Structures; CE(PE)601{A Stability of Slopes|B Foundation Engineering|C Ground Improvement Technique}; CE(PE)602{A Building Construction Practice|B Structural Analysis-II|C Industrial Structures}; CE(OE)601{A Soft Skills and Interpersonal Communication|B Introduction to Philosophical Thoughts}
+7 CE(OE)701{A Metro Systems & Engineering|B ICT for Development|C Cyber Law & Ethics}; CE(PE)701{A Computational Hydraulics|B Disaster Preparedness and Planning|C Hydraulic Structure}; CE(PE)702{A Prestressed Concrete|B Repairs & Rehabilitation of Structures|C Finite Element Method}; CE(PE)703{A Air and Noise Pollution and Control|B Physico-Chemical Processes for Water and Wastewater Treatment|C Water and Air Quality Modelling}; CE(PE)704{A Structural Dynamics|B Advanced Structural Analysis|C Coastal Hydraulics and Sediment Transport}; CE(PE)705{A Railway and Airport Engineering|B Pavement Design|C Transport System Planning}
+8 CE(HS)801 Professional Practice, Law & Ethics; CE(PE)801{A GIS & Remote Sensing|B Rock Mechanics|C Environmental Laws and Policy|D Pavement Materials and Design}; CE(OE)801{A Human Resource Development and Organizational Behavior|B Bridge Engineering|C Deep Foundations|D Groundwater Contamination}; CE(OE)802{A Soft Skills and Personality Development|B Earthquake Engineering|C Urban Transport Planning|D Environmental Impact Assessment and Life Cycle Analysis}
+
+= cve | 054 | Civil & Environmental | Civil and Environmental Engineering | 2023 | CourseStructure/CVE23.pdf | 465 b
+use first-ib
+3 HU301 Values and Ethics in Profession; CH(CHE)302 Chemistry-2; CH(FT)301 Basic Environmental Engineering and Elementary Biology; FT301 Thermodynamics & Kinetics; CE302 Surveying; CE303A Building Material & Construction
+4 M(CS)401 Numerical Methods; CHE414 Unit Operation of Chemical Engineering-I; M402 Mathematics-3; CE402{A Structural Analysis}; CE403{A Soil Mechanics}
+5 HU501 Economics for Engineers; CHE514 Unit Operation of Chemical Engineering-II; CE502{A Design of RC Structures}; CE503{A Concrete Technology}; CE504{A Engineering Geology}
+6 HU601 Principles of Management; FT604 Microbial Technology & Biotechnology; CE602 Design of Steel Structure; CE603 Construction Planning & Management; CVE601{A Solid & Hazardous Waste Treatment|B Industrial Waste Treatment}; CVE602{A Operations Research|B Human Resource Management|C Materials Handling}
+7 CE701 Environmental Engineering; CE702 Water Resource Engineering; CVE701{A Soil Stabilization and Ground Improvement|B Advanced Highway and Transportation Engineering}; CVE702{A Advanced Structural Analysis|B Hydraulic Structures|C Climate & Ocean Currents}; CVE703{A Engineering Materials|B Electrical and Electronic Measurement}
+8 HU801{A Organizational Behavior|B Project Management}; CVE801{A Environment Pollution and Control|B Water Resource Management and Planning|C Remote Sensing and GIS}; CVE802{A Finite Element Method|B Pavement Design}; CVE803 Natural Resources; CVE804 Cost Effective Effluent Treatment
+
+area Chemical, food, life sciences and agriculture
+
+= che | 006 | ChE | Chemical Engineering | 2018 | CourseStructure/CHE.pdf | 454 b
+use first-ib
+3 CHE-ES301 Engineering and Solid Mechanics; CHE-BS302 Chemistry-II; CHE-PC303 Fluid Mechanics; CHE-BS304 Biology; CHE-PC305 Thermodynamics-II; CHE-PC306 Material & Energy Balance Computation
+4 CHE-ES401 Materials Science; CHE-PC402 Heat Transfer; CHE-PC403 Mass Transfer-I; CHE-PC404 Numerical Methods in Chemical Engineering; CHE-PC405 Chemical Reaction Engineering-I; CHE-MC Environmental Sciences
+5 CHE-PC501 Transport Phenomena; CHE-PC502 Mass Transfer-II; CHE-PC503 Chemical Reaction Engineering-II; CHE-PEC504 Renewable Energy; CHE-OE505{A Industrial Safety and Hazard Analysis|B Petrochemical Technology}; CHE-MC501-B Essence of Indian Knowledge Tradition
+6 CHE-PC601 Particle & Fluid Particle Processing; CHE-PC602 Process Technology & Economics; CHE-PC603 Process Control; CHE-PE604{A Nano Science & Nano Technology|B Polymer Science & Engineering}; CHE-OE605{A Ceramic Technology|B Project Engineering}
+7 CHE-PE701 Environmental Pollution & Control; CHE-PE702 Advanced Separation Process; CHE-OE703 Bio-Technology & Biochemical Engineering; CHE-OE704 Operation Research
+
+= ft | 034 | FT | Food Technology | 2018 | CourseStructure/FT.pdf | 463 b
+use first-ib
+3 BS-FT301 Chemistry-II; ES-FT301 Engineering Thermodynamics; ES-FT302 Unit Operation-I (Mechanical Operations and Separation Process); PC-FT301 Chemistry of Food; PC-FT302 Food Microbiology; BS-FT302 Biology for Engineers
+4 ES-FT401 Unit Operation-II (Transfer Processes); PC-FT401 Biochemistry & Nutrition; PC-FT402 Principles of Food Preservation; BS-FT401 Numerical Methods & Statistical Techniques; HU-FT401 Ethics & IPR; MC-401 Environmental Science
+5 PC-FT501 Food Process Technology-I; PC-FT502 Food Process Technology-II; PC-FT503 Food Process Engineering; PE-FT501{A Fermentation Technology & Biochemical Engineering|B Instrumental Methods of Food Analysis}; OE-FT501{A Process Instrumentation & Control|B Renewable Energy Technology|C Mechatronics}; HS-FT501 Engineering Economics; MC Essence of Indian Knowledge Tradition
+6 PC-FT601 Food Process Technology-III; PC-FT602 Food Process Technology-IV; PC-FT603 Food Process Technology-V; HS-FT601 Principles of Management; PE-FT601{A Enzyme Technology|B Plant Maintenance, Safety & Hygiene|C Food Additives}; OE-FT601{A Data Structure and Algorithm|B Database Management System}
+7 PC-FT701 Food Packaging Technology; PC-FT702 Food Safety & Quality; PE-FT701{A Management & Value Addition of Food Industry Wastes|B Nutraceuticals & Functional Foods|C Modeling & Simulation of Food Processes}; PE-FT702{A Project Engineering & Food Plant Layout|B Food Toxicology|C Food Security & Sustainability}; OE-FT701{A Entrepreneurship Development for Food Technologists|B Supply Chain Management & Food Marketing|C Smart Technology}; OE-FT702{A Nanoscience in Food Technology|B Cryogenics|C Flavor Technology}
+
+= bt | 004 | BT | Biotechnology | 2018 | CourseStructure/BT.pdf |
+use first-ib
+3 HM-BT301 Bioethics and IPR in Biotechnology; PC-BT301 Thermodynamics and Kinetics for Biotechnology; PC-BT302 Structure of Biomolecules; PC-BT303 Biochemistry; PE-BT301 Industrial Stoichiometry; BS-BT301 Microbiology
+4 OE-BT401 Numerical Methods and Biostatistics; OE-BT402 Data Structure and Algorithms; MC-BT401 Environmental Science; ES-BT401 Transfer Operation I; PC-BT402 Molecular Biology; PC-BT403 Industrial Microbiology and Enzyme Technology
+5 HM-BT501 Fundamentals of Management for Engineers; PC-BT501 Genetics; PC-BT502 Bioinformatics; ES-BT501 Transfer Operation-II; OE-BT501 Database Management System and Computer Networking; PE-BT501 Bioreactor Design and Analysis
+6 HM-BT601 Project Management and Entrepreneurship; PC-BT601 Recombinant DNA Technology; PC-BT602 Immunology; PC-BT603 Plant Biotechnology; PC-BT604 Bioseparation Technology; PE-BT602 Animal Cell Culture and Animal Biotechnology
+7 PC-BT701 Food Biotechnology; PE-BT701{A Renewable Energy Technology|B Bioprocess and Process Instrumentation|C Tissue Engineering|D Medical Informatics}; PE-BT702{A Biomaterials|B Nano Biotechnology|C Biosensors & Diagnostics|D Genomics and Proteomics|E Medical & Pharmaceutical Biotechnology}; OE-BT701{A Biosafety|B Soft Skill|C Research Methodology}
+
+= agri | 312 | Agricultural | Agricultural Engineering | 2026 | CourseStructure/CurriculumBAE26.pdf |
+1 BA-AG101 Crop Production and Protection Technologies; CAE-AG101 Introduction to Agricultural Engineering; ASCE-AG101 Surveying and Levelling; EE-AG101 Basic Electrical Gadgets and Instruments; CSE-AG101 Agricultural Informatics and Artificial Intelligence
+2 CSE-AG201 Computer Programming and Data Structures; BA-AG201 Farming Based Livelihood Systems; BA-AG202 Environmental Studies and Disaster Management; SS-AG201 Communication Skills
+3 BS-AG301 Engineering Mathematics-I; BS-AG302 Engineering Physics; BS-AG303 Engineering Chemistry; ASCE-AG301 Engineering Mechanics; ASCE-AG302 Soil Mechanics; SWCE-AG301 Fluid Mechanics and Open Channel Hydraulics; FPE-AG301 Engineering Properties of Agricultural Produce and Food Science; FMP-AG301 Farm Machinery & Equipment-I
+4 BS-AG401 Engineering Mathematics-II; ASCE-AG401 Theory of Structures; ASCE-AG402 Building Construction & Cost Estimation; SWCE-AG401 Watershed Hydrology; SWCE-AG402 Soil and Water Conservation Engineering; FMP-AG401 Farm Machinery & Equipment-II; RE-AG401 Renewable Energy Sources; FPE-AG401 Post-harvest Engineering of Cereals, Pulses and Oilseeds; SS-AG401 Entrepreneurship Development and Business Management
+5 ASCE-AG501 Strength of Materials; ME-AG501 Theory of Machines; ME-AG502 Thermodynamics and Heat Transfer; FMP-AG501 Tractor & Automotive Engines; IDE-AG501 Irrigation and Drainage Engineering; FPE-AG501 Food and Dairy Engineering; SS-AG501 Personality Development
+6 FMP-AG601 Tractor Systems & Controls; IDE-AG601 Groundwater, Wells and Pumps; CSE-AG601 Sensors, AI and Robotics in Agriculture; ASCE-AG601 Agricultural Structures & Environment Control; RE-AG601 Bioenergy Systems: Design and Applications; ME-AG601 Refrigeration and Air-conditioning; FPE-AG601 Post-harvest Engineering of Horticultural Crops
+7 FPE-AG701 Food Quality and Safety; SWCE-AG701 Watershed Planning and Management; IDE-AG701 Sprinkler & Micro Irrigation Systems; ME-AG702 Machine Design; EE-AG701 Electrical Machines; BA-AG701 Agricultural Statistics and Data Analysis
+
+area Textile, apparel and leather
+
+= tt | 014 | TT | Textile Technology | 2018 | CourseStructure/TT.pdf | 457 b
+use first-ib
+3 ES-TT301 Theory of Machines; BS-BIO301 Biology for Engineers; PC-TT301 Textile Fibre; PC-TT302 Yarn Formation I; PC-TT303 Textile Testing I; HM301 Economics for Engineers
+4 BS-TT401 Mathematics III; ES-TT401 Digital Electronics & Microprocessor; PC-TT401 Fabric Manufacturing I; PC-TT402 Textile Chemical Processing I; PE-TT401{A Instrumentation and Control in Textile Processing|B Mechanics of Textile Machines}; MC401 Environmental Science
+5 PC-TT501 Yarn Formation II; PC-TT502 Fabric Manufacturing II; PC-TT503 Textile Chemical Processing II; PC-TT504 Textile Testing II; PE-TT501{A Applied Statistics in Textile|B Statistical Quality Control in Textile}; OE-TT501{A Principles of Management|B Principle of Marketing and Management}
+6 PC-TT601 Yarn Formation III; PC-TT602 Fabric Manufacturing III; PC-TT603 Textile Chemical Processing III; PC-TT604 Fabric Design; PE-TT601{A Theory of Elasticity|B Theory of Textile Structure}; OE-TT601{A Introduction to Java|B Introduction to Python|C Internet of Things}
+7 PC-TT701 Technical Textile; PE-TT701{A Colour Science in Textile|B Home Furnishing|C IT and CAD & CAM in Textile}; PE-TT702{A Advances in Chemical Processing|B Apparel Technology}; PE-TT703{A New Generation Fibre|B Specialty Yarn & Nonwoven Technology|C Introduction to Composites}; OE-TT701{A Image Processing|B Nano Technology|C Robotics|D Soft Computing|E Wearable Electronics|F Medical Textiles}
+8 HM801{A Industrial Management|B Production Planning & Control}; PE-TT801{A Merchandising|B Supply Chain Management|C Textile Mill Planning & Organization}; OE-TT802{A Costing and Accountancy|B Entrepreneurship Development}; MC801{A Indian Constitution|B Essence of Indian Knowledge Tradition}
+
+= apm | 052 | APM | Apparel Production Management | 2018 | CourseStructure/APM.pdf | 464 b
+use first-ib
+3 ES-TT301 Theory of Machines; BS301 Biology for Engineers; PC-APM301 Textile Fibres and Yarns; PC-APM302 Apparel Production-I: Basic Pattern Making; PC-APM303 Elements of Fashion & Costume Design; HM301 Economics for Engineers
+4 BS-TT401 Mathematics III; ES-TT401 Digital Electronics & Microprocessor; PC-APM401 Textile Fabrics Formation; PC-APM402 Chemical Processing of Textiles-I; PC-APM403 Apparel Production-II; MC401 Environmental Science
+5 PC-APM501 Chemical Processing of Textile-II; PC-APM502 Apparel Production-III (Stitching, Finishing); PC-APM503 Testing of Fabrics and Design Analysis; PE-APM501{A Knitting & Knitwear Technology|B Manufacturing of Apparel Allied Accessory}; PE-APM502{A Statistical Quality Control in Apparel|B Applied Statistics in Apparel}; OE-TT501{A Principles of Management|B Principle of Marketing and Management}
+6 PC-APM601 Apparel Quality Assurance; PC-APM602 IT & CAD/CAM in Apparel Production; PC-APM603 Technology of Apparel Machinery and Maintenance; PC-APM604 Apparel Merchandising, Costing & Production Planning; PE-APM601{A Advance Pattern Making and Garment Construction|B Home Furnishing}; OE-TT601{A Introduction to Java|B Introduction to Python|C Internet of Things}
+7 PE-APM701{A Retail Management and Visual Merchandising|B Yarn and Fabric Sourcing in Apparel|C Modern Developments in Garment Manufacturing Process: Industry 4.0}; PE-APM702{A Clothing and Comfort Science|B Protective Clothing}; OE-APM701{A Nano Technology|B New Generation Fibre|C Robotics}; OE-APM702{A Supply Chain Management|B Entrepreneurship Development}; OE-APM703{A Enterprise Resource Planning|B Relational Database Management System|C Soft Computing & Image Processing}
+8 HM801{A Industrial Management|B Production Planning & Control}; MC801{A Indian Constitution|B Essence of Indian Knowledge Tradition}
+
+= lt | 018 | LT | Leather Technology | 2018 | CourseStructure/LT.pdf | 459 b
+use first-ib
+3 HU301 Values and Ethics in Profession; CH(LT)301 Histology and Microbiology of Leather Manufacture-I; CH(LT)302 Biology for Engineers; LT301 Fluid Mechanics; LT302 Bio Chemistry of Protein & Fundamentals of Pre-tannage; LT303 Fundamentals of Digital Computer
+4 M(CS)401 Numerical Methods; LT401 Thermodynamics; LT402 Chemistry & Technology of Inorganic Tannage; LT403 Analytical Chemistry of Leather Auxiliaries-I; LT404 Leather Footwear Design & Manufacture; LT405 Histology and Microbiology of Leather Manufacture-II
+5 HU(LT)501 Economics of Leather Industry; LT501 Chemistry & Technology of Organic Tannage; LT502 Applied Statistics and Quality Control; LT503 Environmental Engineering of Leather Processing; LT504 Studies on JAVA; LT505 Leather Goods Design & Manufacture
+6 HU601 Principles of Management; LT601 Chemistry & Technology of Post Tanning Operations; LT602 Physical Testing of Leather; LT603 Mechanics of Leather Machines and Design of Machine Parts; LT604{A Material Science|B Safety & Occupational Health of Leather Industry|C Industrial Sociology}; LT605{A Database Management System|B Industrial Psychology & Organisational Behaviour|C Ecological Engineering and Eco-Audit}
+7 LT701 Chemistry & Technology of Leather Finishing Operations; LT702 Eco-Benign Options for Leather Processing; LT703 Analytical Chemistry of Leather Auxiliaries-II; LT704 Science & Technology of Polymer & Synthetics as Leather Substitute; LT705 E-Commerce & Application
+8 HU801{A Organisational Behaviour|B Project Management|C Economic Policies in India}; LT801 Plant Layout and Entrepreneurship for Leather Sector; LT802 Technology of Animal and Tannery Byproducts Utilization

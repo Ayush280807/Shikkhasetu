@@ -21,7 +21,7 @@ export function Header() {
 
   return (
     <header
-      className="sticky top-0 z-40 border-b border-line bg-white"
+      className="sticky top-0 z-40 border-b border-line bg-white print:hidden"
       onKeyDown={(event) => {
         if (event.key !== 'Escape' || !open) return
         close()

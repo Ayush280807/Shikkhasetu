@@ -1,0 +1,376 @@
+# Textile technology and apparel production.
+
+## textile-fibres | Textile fibres
+> textile fiber; textile fibers and yarns
+a* Fineness | What does a linear density of 1 tex mean? | 1 gram per 1000 metres.
+a Cotton | What is cotton mainly made of? | Cellulose
+a* Fineness | Change 40s English cotton count to tex. | $590.5/40=14.8$ tex
+a Silk | Which natural fibre is a continuous filament? | Silk
+b* Moisture | Compare the moisture regain of cotton, wool, silk and polyester. | about 8.5, 16, 11 and 0.4 %; comfort, static
+b Burning | How can cotton, wool, polyester and nylon be told apart by burning? | paper smell; hair smell; bead and smoke; confirm by solvent
+b* Spinning | Compare melt, dry and wet spinning of man-made fibres. | polymer; solvent; speed; examples
+b Jute | Describe how jute fibre is taken from the plant. | cut, ret, strip, wash, grade
+c* Natural fibres | (a) Explain growth and structure of cotton. (b) Compare it with wool and silk. (c) Discuss length, fineness and maturity. | convolutions; scales, two threads and gum; effect on yarn
+c* Man-made fibres | (a) Explain the making of viscose and polyester. (b) Discuss drawing and heat setting. (c) Compare their uses. | cellulose dissolved, acid bath; melt; order, strength
+c Structure | (a) Explain ordered and disordered regions of a fibre. (b) Relate them with strength and dyeing. (c) How are they studied? | chains; dye enters loose regions; X-ray, infrared
+
+## new-fibres | New generation fibres
+> new generation fiber
+a* Strong fibres | For what are aramid fibres known? | High strength and resistance to heat.
+a Carbon | From which polymer fibre is most carbon fibre made? | Polyacrylonitrile (PAN)
+a Nanofibres | Which method draws nanofibres with a high voltage? | Electrospinning
+b* Strong fibres | Compare aramid, carbon, glass and high-strength polyethylene fibres. | strength, density, heat, use
+b Lyocell | Why is lyocell called a cleaner fibre than viscose? | solvent is reused; no carbon disulphide
+b Silk-like fibres | Explain ultra-fine and shaped man-made fibres. | feel, shine, water transport; split fibres
+c* Super-fibres | (a) Explain gel spinning and liquid crystal spinning. (b) Relate structure with strength. (c) Give uses. | long, aligned chains; few faults; armour, ropes
+c Smart fibres | (a) Explain phase-change, shape-memory and conducting fibres. (b) Discuss fibres from corn or recycled bottles. (c) Discuss care and cost. | store heat, return to shape; source, break-down; washing
+
+## yarn-formation-1 | Yarn formation I: blow room to draw frame
+> yarn formation i
+a* Carding | What does carding do? | It opens fibres to single ones, cleans them and forms a sliver.
+a Drawing | What does doubling on a draw frame improve? | Evenness of the sliver.
+a* Ginning | What does ginning separate? | Cotton fibres from the seeds.
+b* Drafting | Six slivers of 4 ktex are fed to a draw frame and one sliver of 4 ktex comes out. Find the draft. | 6; roller speeds
+b* Cleaning | Trash falls from 5 % to 2 % in the blow room. Find the cleaning efficiency. | 60 %
+b Carding | Compare carding action and stripping action. | direction of wires; speeds; sketch
+c* Blow room | (a) Draw a blow-room line for cotton. (b) Explain opening, cleaning and mixing. (c) Discuss chute feed. | gentle to strong; beaters, grid bars; no laps
+c Card and draw frame | (a) Draw a card and name its parts. (b) Explain settings, neps and the autoleveller. (c) Explain roller drafting and its faults. | licker-in, cylinder, flats, doffer; sensors; floating fibres, waves
+
+## yarn-formation-2 | Yarn formation II: combing to ring spinning
+> yarn formation ii
+a* Combing | What does combing take out? | Short fibres and neps.
+a Ring frame | What does the traveller do? | It puts in twist and helps to wind the yarn.
+a* Twist | How is twist per inch related to English count? | $TPI=TM\sqrt{N_e}$
+b* Twist | Find the twist per inch of 36s yarn with twist multiplier 4. | 24
+b* Output | Find the delivery of yarn for a spindle speed of 12,000 rpm and 24 turns per inch. | 500 inches or 12.7 m per minute
+b Breaks | Discuss the causes of end breaks in ring spinning. | fibre, draft, speed, traveller, humidity
+c* Ring spinning | (a) Draw a ring frame. (b) Explain drafting, twisting, winding and cop building. (c) What limits its speed? | traveller lags behind; heat of traveller, tension
+c Comber and speed frame | (a) Explain the combing cycle. (b) Why is a speed frame used? (c) Explain compact spinning. | feed, comb, detach; roving with little twist; fewer hairs
+
+## yarn-formation-3 | Yarn formation III: doubling and new spinning methods
+> yarn formation iii
+a* Rotor yarn | Is rotor yarn usually stronger or weaker than ring yarn of the same count? | Weaker
+a Two-for-one | How many turns does a two-for-one twister give for each turn of the spindle? | Two
+a Air-jet yarn | What holds the fibres of an air-jet yarn together? | Surface fibres that wrap around the core.
+b* Rotor | Find the twist for a rotor at 90,000 rpm and delivery of 120 m/min. | 750 turns per metre
+b* Doubling | Find the twist from a two-for-one twister at 10,000 rpm and 50 m/min. | 400 turns per metre; balance of twist
+b Compare | Compare ring, rotor, friction and air-jet yarns. | structure, count, strength, speed
+c* Rotor spinning | (a) Draw a rotor spinning unit. (b) Explain back-doubling and wrapper fibres. (c) Discuss its limits and uses. | opening roller, groove; evenness; coarse yarns, denim
+c Doubling | (a) Why are yarns doubled? (b) Draw a two-for-one twister. (c) Explain the making of sewing thread. | strength, evenness; hollow spindle, tension; ply, dye, finish
+
+## specialty-yarn | Specialty yarns and nonwovens
+> specialty yarn and nonwoven technology
+a* Nonwovens | Which nonwoven process joins fibres with barbed needles? | Needle punching
+a Spunbond | Which polymer is most used for spunbond fabric? | Polypropylene
+a Texturing | What does texturing give to a flat filament yarn? | Bulk and stretch.
+b* Texturing | Explain false-twist texturing. | heat, twist, cool, untwist; draw-texturing
+b Webs | Compare carded, air-laid, wet-laid and spunbond webs. | fibre direction, speed, use
+b Melt blowing | Explain melt blowing. | hot air, very fine fibres; filters, masks
+c* Bonding | (a) Compare needle, water-jet, thermal and chemical bonding. (b) Explain settings of a needle loom. (c) Choose for wipes, carpet and geotextile. | feel, strength; depth, density; reasons
+c Special yarns | (a) Explain core-spun, slub and chenille yarns. (b) Explain air-jet texturing. (c) How are such yarns tested? | core and cover; loops, no heat set; crimp, shrinkage
+
+## fabric-manufacturing-1 | Fabric manufacturing I: preparation for weaving
+> fabric manufacturing i; textile fabrics formation
+a* Terms | What is the warp of a woven cloth? | The set of lengthwise yarns.
+a Sizing | Why is warp yarn sized? | To protect it from rubbing and breaking during weaving.
+a* Winding | What does a yarn clearer do? | It finds and removes faults in the yarn.
+b* Warping | Compare beam warping and sectional warping. | long plain runs; coloured stripes; speed
+b* Sizing | A warp weighs 100 kg before and 110 kg after sizing (both dry). Find the size add-on. | 10 %; too little or too much
+b Fabrics | Compare woven, knitted and nonwoven fabrics. | structure, stretch, strength, use
+c* Winding | (a) Compare random and precision winding. (b) Explain the angle of wind and patterning. (c) Discuss tension and splicing. | drum or spindle drive; ribbon; faults
+c Sizing | (a) Draw a sizing machine. (b) Discuss recipe, pick-up and stretch. (c) What faults arise and how are they avoided? | creel, box, dryer; starch, PVA; sticking, hard beam
+
+## fabric-manufacturing-2 | Fabric manufacturing II: motions of the loom
+> fabric manufacturing ii; textile fabrics formation
+a* Motions | Name the three primary motions of a loom. | Shedding, picking and beat-up.
+a Patterns | Which shedding device suits very large patterns: tappet, dobby or jacquard? | Jacquard
+a Stop motion | What does a warp stop motion do? | It stops the loom when a warp end breaks.
+b* Output | Find the cloth woven in an hour at 600 picks/min, 20 picks/cm and 90 % efficiency. | 16.2 m
+b* Beat-up | Explain sley movement and its eccentricity. | crank, connecting arm; time for weft; jerks
+b Shed | Explain the types of shed. | bottom, centre, semi-open, open; strain in warp
+c* Shedding | (a) Explain tappet shedding with a sketch. (b) Explain a dobby. (c) Compare single- and double-lift jacquards. | cam, treadle; hooks, knives; speed, shed
+c Other motions | (a) Explain cone over-pick or under-pick motion. (b) Explain take-up and let-off. (c) Describe a loom timing diagram. | speed of shuttle; pick spacing, warp tension; angles of the crank
+
+## fabric-manufacturing-3 | Fabric manufacturing III: shuttleless weaving
+> fabric manufacturing iii
+a* Air-jet | Which loom carries weft by compressed air? | Air-jet loom
+a Projectile | What carries the weft in a projectile loom? | A small gripper projectile.
+a Water-jet | Do water-jet looms suit cotton or polyester filament better? | Polyester filament, because it takes up little water.
+b* Speed | Find the weft insertion rate at 500 picks/min for a 2 m wide cloth. | 1000 m/min
+b Compare | Compare projectile, rapier, air-jet and water-jet looms. | width, speed, yarn, energy
+b Selvedge | Explain kinds of selvedge on shuttleless looms. | tuck-in, leno, fused
+c* Weft insertion | (a) Explain projectile picking with a torsion bar. (b) Compare tip and loop transfer in rapier looms. (c) Explain relay nozzles in air-jet weaving. | stored energy; carriers; profile reed, timing
+c New looms | (a) Explain multiphase weaving. (b) Describe three-dimensional and circular weaving. (c) Discuss cloth faults and their remedies. | many sheds; bags, composites; marks, missing picks
+
+## knitting | Knitting and knitwear
+> knitting and knitwear technology; fabric manufacturing iii
+a* Terms | What is a wale? | A vertical column of loops in a knitted fabric.
+a Needles | Which needle closes by itself with a small hinged part? | The latch needle.
+a* Structures | Name the three basic stitches of weft knitting. | Knit, tuck and miss (float).
+b* Weight | Find the weight of a fabric with 200 loops/cm², loop length 3 mm and 20 tex yarn. | $\dfrac{S\,l\,T}{100}=120$ g/m²
+b Types | Compare warp and weft knitting. | yarn path; stretch; laddering; uses
+b Structures | Compare plain, rib, interlock and purl fabrics. | look, stretch, curling, needles
+c* Loop making | (a) Explain loop formation on a latch needle. (b) Explain cams and sinkers. (c) Draw knit, tuck and miss notation. | steps; raise and lower, hold down; diagrams
+c Machines and quality | (a) Describe a circular knitting machine. (b) Find its production. (c) Discuss faults, spirality and shrinkage. | feeders, gauge, diameter; courses per minute; causes, cures
+
+## textile-testing-1 | Textile testing I: fibres and yarns
+> textile testing i
+a* Fibre fineness | What does a micronaire value describe? | Fineness (with maturity) of cotton, measured by air flow.
+a Conditions | What is the standard temperature and humidity for textile tests? | 20 °C and 65 % relative humidity (27 °C in tropical test rooms).
+a* Strength | What does CSP mean for a cotton yarn? | Count × strength product.
+b* Strength | A lea of 40s yarn breaks at 60 lb. Find its CSP. | 2400; use
+b* Evenness | Find the least possible irregularity of a yarn with 100 fibres in its cross-section. | $100/\sqrt n=10$ %; index of irregularity
+b Twist | Explain two ways to measure twist. | straighten fibres; untwist and retwist
+b Fibre length | Compare the comb sorter and the fibrograph. | by hand or optical; span length
+c* Evenness | (a) Explain capacitance testing of evenness. (b) Explain a spectrogram. (c) How are periodic faults traced? | mass and U %; wavelength; roller size × draft
+c Strength | (a) Compare constant rate of loading, traverse and extension. (b) Explain effects of length, speed and moisture. (c) Compare single-yarn and lea tests. | machines; weak places; cotton and viscose when wet
+
+## textile-testing-2 | Textile testing II: fabrics and garments
+> textile testing ii; testing of fabrics and design analysis
+a* Weight | What does GSM mean? | Weight of a fabric in grams per square metre.
+a Pilling | What are pills on a cloth? | Small balls of tangled fibres on the surface.
+a* Drape | What does a drape test show? | How a cloth hangs in folds under its own weight.
+b* Weight | Find the weight of a cloth with 30 ends/cm and 25 picks/cm, both of 20 tex (leave out crimp). | $(30\times20+25\times20)/10=110$ g/m²
+b Strength | Compare strip, grab and tear tests. | sample; load; what they show
+b* Shrinkage | A 50 cm mark becomes 48 cm after washing. Find the shrinkage. | 4 %; warp and weft
+b Fastness | Explain tests of fastness to washing, rubbing and light. | grey and blue scales; staining
+c* Comfort and feel | (a) Explain stiffness, crease recovery and drape tests. (b) Explain air and water vapour tests. (c) Describe the Kawabata system. | bending length; units; low-stress properties
+c* Garments | (a) Explain seam strength, slippage and button tests. (b) Explain sampling with an accepted quality level. (c) Discuss harmful chemicals and labels. | load; sample table; azo dyes, formaldehyde, eco-label
+c Safety | (a) Explain burning tests and oxygen index. (b) Test a water-repellent cloth. (c) Analyse a cloth sample. | time, length; spray, water head; weave, count, spacing, crimp
+
+## textile-processing-1 | Chemical processing I: preparation of cloth
+> textile chemical processing i; chemical processing of textiles i
+a* Desizing | What does desizing remove from cloth? | Starch or other size put on the warp.
+a Scouring | Which alkali is mostly used to scour cotton? | Sodium hydroxide
+a* Bleaching | Which bleaching agent can be used on both cotton and wool? | Hydrogen peroxide
+b* Mercerising | Explain mercerising and its effects. | strong cold caustic soda under tension; shine, strength, dye uptake
+b* Recipe | Find the caustic soda for 100 kg of cloth at a liquor ratio of 1 : 5 with 20 g/L. | 500 L; 10 kg
+b Bleaching | Compare hypochlorite, chlorite and peroxide bleaching. | pH, temperature, damage, waste
+b Singeing | Explain gas singeing. | burn loose fibres; speed, flame, cooling; safety
+c* Cotton | (a) Draw the order of preparation of cotton cloth. (b) Compare acid, enzyme and oxidative desizing. (c) Explain scouring and its tests. | reasons for each step; damage, time; drop test, weight loss
+c Machines and other fibres | (a) Describe a J-box, kier and stenter. (b) Explain degumming of silk. (c) Explain scouring and carbonising of wool. | continuous, batch, drying; soap or enzyme; acid burns plant matter
+
+## textile-processing-2 | Chemical processing II: dyeing
+> textile chemical processing ii; chemical processing of textiles i
+a* Dyes | Which class of dye forms a chemical bond with cotton? | Reactive dyes
+a Dyes | Which class of dye is mostly used for polyester? | Disperse dyes
+a* Salt | Why is salt added when cotton is dyed with direct or reactive dyes? | It helps the dye to move from water to fibre.
+b* Recipe | Find the dye and water for 5 kg of cloth with a 2 % shade at a liquor ratio of 1 : 10. | 100 g; 50 L
+b* Uptake | The absorbance of a dye bath falls from 0.8 to 0.2. Find the exhaustion. | 75 %; fixation is another matter
+b Dyes | Compare vat dyes and reactive dyes on cotton. | reduction or bond; fastness; cost
+b Machines | Compare jigger, winch and jet dyeing machines. | tension, liquor ratio, cloth form
+c* Theory | (a) Explain the stages of dyeing. (b) Compare Nernst, Freundlich and Langmuir isotherms. (c) Explain half-dyeing time. | to surface, in, fixing; polyester, direct, acid dyes; rate curve
+c* Polyester and blends | (a) Compare carrier, high-temperature and thermosol dyeing. (b) Explain reduction clearing. (c) Plan the dyeing of a polyester-cotton blend. | swelling, pressure, dry heat; loose dye; two dyes, one or two baths
+c Wool, silk and continuous methods | (a) Explain dyeing of wool and nylon with acid dyes. (b) Explain metal-complex dyes. (c) Describe pad-batch and pad-steam dyeing. | charges, pH; fastness; time, energy
+
+## textile-processing-3 | Chemical processing III: printing and finishing
+> textile chemical processing iii; chemical processing of textile ii
+a* Paste | Why is a thickener added to a printing paste? | It keeps the colour in place, so edges stay sharp.
+a Styles | In which style of printing is colour removed from a dyed cloth? | Discharge style
+a* Finishing | What does a resin finish give to cotton? | Resistance to creases.
+b* Printing | Compare roller, flat-screen and rotary-screen printing. | cost, speed, repeat, colours
+b Pigments | Explain pigment printing. | binder, dry, cure; no washing; feel
+b* Finishing | Compare waterproof and water-repellent finishes. | closed film or treated yarn; air; tests
+b Shrinkage | Explain a compressive shrinkage (sanforising) machine. | damp cloth, rubber belt, pressure; warp shrinkage
+c* Printing | (a) Compare direct, discharge and resist styles. (b) Explain printing of cotton with reactive dyes. (c) Discuss faults and remedies. | sketches; paste, dry, steam, wash; colour bleeding, pinholes
+c* Finishing | (a) Classify finishes. (b) Explain softening, crease-resist and flame-retardant finishes. (c) Discuss formaldehyde and its limits. | mechanical, chemical; pad-dry-cure; low-formaldehyde agents
+c New printing | (a) Explain transfer printing. (b) Explain inkjet printing of cloth. (c) Compare with screen printing. | dye turns to vapour; pre-treatment, small runs; cost for each length
+
+## processing-advances | Advances in chemical processing
+> advances in chemical processing
+a* Water-free dyeing | Which fluid can dye polyester without water? | Supercritical carbon dioxide
+a Enzymes | Which enzyme is used to polish the surface of cotton? | Cellulase
+a Plasma | What is plasma? | A gas that contains charged and other active particles.
+b* Water | The liquor ratio falls from 1 : 10 to 1 : 5 for 1000 kg of cloth. Find the water saved for one bath. | 5000 L; also steam and salt
+b Foam | Explain foam finishing. | air replaces water; less drying; even foam
+b Plasma | How does plasma treatment change wool or polyester? | thin surface layer; wetting, less felting; dry process
+c* Cleaner processing | (a) Explain enzyme-based preparation of cotton. (b) Discuss salt-free or low-salt dyeing. (c) Compare water, energy and cost. | mild conditions; charged cotton, better dyes; per kg of cloth
+c Functional finishes | (a) Explain antimicrobial, UV and self-cleaning finishes. (b) Discuss nano-coatings and microcapsules. (c) How are fastness and safety checked? | agent, action; slow release; washes, skin tests
+
+## colour-science | Colour science
+> colour science in textile
+a* Attributes | Name the three attributes of a colour. | Hue, lightness (value) and chroma.
+a* Reflectance | Find $K/S$ for a reflectance of 0.2. | $(1-R)^2/2R=1.6$
+a Difference | Find the colour difference for $\Delta L^*=1$, $\Delta a^*=2$ and $\Delta b^*=2$. | 3
+b* Metamerism | What is metamerism? | match in one light only; different reflectance curves; how to avoid it
+b Light | Compare daylight, tungsten and fluorescent light for judging colour. | spectrum; standard illuminants; light cabinet
+b Order | Explain the Munsell system. | hue, value, chroma; notation; limits
+c* CIE system | (a) Explain tristimulus values. (b) Draw the chromaticity diagram. (c) Explain the L*a*b* system and tolerance. | light × object × eye; purity, wavelength; ellipses
+c Matching | (a) Derive or explain the Kubelka-Munk relation. (b) Explain computer colour matching. (c) Discuss measuring instruments and errors. | absorption, scattering; adding for dyes, correction; geometry, folding of sample
+
+## fabric-design | Fabric design
+> fabric design
+a* Plain weave | What is the smallest repeat of a plain weave? | 2 ends × 2 picks
+a Satin | Which is the smallest regular satin? | 5-end satin
+a* Twill | What mark does a twill weave show on cloth? | Diagonal lines.
+b* Drawing | Draw a 2/1 twill with its draft and lifting plan. | point paper; three healds; check with the weave
+b* Satin | Find the move numbers of an 8-end regular satin. | 3 and 5; no common factor with 8
+b Jacquard | A jacquard has 400 hooks and the cloth 100 ends per inch. Find the width of one repeat. | 4 inches; harness ties
+c* Basic weaves | (a) Explain derivatives of plain weave. (b) Explain derivatives of twill weave. (c) Compare satin and sateen. | rib, matt; pointed, herringbone, broken; warp or weft face
+c Special cloths | (a) Explain honeycomb, huckaback and crepe weaves. (b) Explain backed and double cloths. (c) Explain terry, velvet and corduroy. | sketches; stitches; loops, cut pile
+
+## textile-structure | Theory of textile structures
+> theory of textile structure
+a* Diameter | How does the diameter of a cotton yarn change with English count? | It falls as the square root of the count rises.
+a Cover | What does cover factor describe? | How much of the cloth area is covered by yarn.
+a Migration | What is fibre migration in a yarn? | Movement of fibres between the centre and the surface along the yarn.
+b* Cover | Find Peirce's cover factor for 60 ends per inch of 36s yarn. | $60/\sqrt{36}=10$
+b* Twist | Find the surface twist angle of a 0.2 mm yarn with 800 turns per metre. | $\tan\alpha=\pi dT$; about 27°
+b Strength | Explain the effect of twist on the strength of a staple yarn. | grip against slope; best twist
+c* Cloth | (a) Draw Peirce's model of plain cloth. (b) Explain crimp interchange. (c) What is a jammed cloth? | relations of crimp, spacing, height; stretch in one direction; closest setting
+c Yarn | (a) Explain the ideal helical yarn. (b) Discuss reasons for migration. (c) Explain the strength of a blended yarn. | equal pitch; tension, shape; fibre that breaks first
+
+## technical-textiles | Technical textiles
+> technical textile
+a* Terms | What are technical textiles? | Textiles made mainly for their performance, not for looks.
+a Soil | What is a geotextile? | A textile used with soil or rock in civil works.
+a Groups | Into how many use groups are technical textiles commonly divided? | 12
+b* Filters | Explain dry and wet filter fabrics. | catching, sieving; fibre, pores, cleaning
+b Cars | Give the needs of an airbag or tyre cord fabric. | strength, heat, low air flow; fibre, coating
+b Soil | Explain the jobs of a geotextile in a road. | separate, drain, filter, strengthen; tests
+c* Range | (a) Describe the main groups of technical textiles. (b) Choose fibres and structures for five products. (c) Discuss the market in India. | uses; reasons; national mission, imports
+c Composites and coats | (a) Explain textile reinforcement of composites. (b) Explain coating and laminating. (c) How are such products tested? | woven, braided, stitched; knife, transfer; peel, burst, ageing
+
+## protective-clothing | Protective clothing
+> protective clothing; clothing and comfort science
+a* Fire | What does a limiting oxygen index of 28 tell about a fibre? | It needs at least 28 % oxygen to keep burning, so it does not burn easily in air.
+a Bullets | Name a fibre used in bullet-resistant vests. | Aramid (also high-strength polyethylene).
+a Dust | What does N95 mean for a mask? | It stops at least 95 % of the test particles.
+b* Fire | Explain the layers of a firefighter's suit. | outer shell, moisture barrier, heat lining; weight, sweat
+b Rain | Compare microporous and solid breathable films. | holes; water passes by diffusion; care
+b Cold | Explain protection against cold. | still air, layers, wind, sweat
+c* Design | (a) Choose clothing for a welder, a chemical worker and a road worker. (b) Which tests are needed? (c) How is comfort kept? | heat drops, barrier, high visibility; standards; vents, layers
+c Special needs | (a) Explain ballistic and stab protection. (b) Explain clothing for clean rooms and radiation. (c) Discuss cleaning, life and disposal. | many layers; few particles, lead or tungsten; records
+
+## medical-textiles | Medical textiles
+> medical textiles
+a* Threads | Name an absorbable material for surgical stitches. | Polyglycolic acid (also catgut).
+a Dressings | Which polymer from shrimp shells is used in wound dressings? | Chitosan
+a Terms | What does biocompatible mean? | It works in contact with the body without causing harm.
+b* Groups | Classify medical textiles with examples. | implants, dressings, outside-body devices, hygiene
+b Masks | Explain the layers of a surgical mask. | spunbond, melt-blown, spunbond; charge; tests
+b Comfort | Explain how cloth keeps the skin comfortable. | heat, moisture, feel; pressure garments
+c* Implants | (a) Explain textile grafts for blood vessels. (b) Compare meshes, ligaments and sutures. (c) Which tests are needed? | pores, blood clotting; strength, life; cell, animal, trial
+c Hygiene and new ideas | (a) Draw the layers of a diaper. (b) Explain antimicrobial finishes. (c) Discuss nanofibres and sensors in healthcare. | top, spread, absorb, back; silver, chitosan; drug release, signals
+
+## home-furnishing | Home furnishing
+> home furnishing
+a* Towels | Which kind of weave is used for bath towels? | Terry (loop pile)
+a Carpets | How is a tufted carpet made? | Pile yarns are stitched into a ready base cloth.
+a Beds | Name three items of bed linen. | For example: sheet, pillow cover and quilt cover.
+b* Curtains | A window is 1.5 m wide. Find the cloth width for curtains with a fullness of 2.5. | 3.75 m; add hems
+b Carpets | Compare woven, tufted and needled floor coverings. | cost, life, feel
+b Upholstery | Which tests does upholstery cloth need? | rubbing, light, seam, burning
+c* Rooms | (a) Choose furnishings for a living room. (b) Explain effect of colour, light and texture. (c) Prepare a cost sheet. | sofa, curtain, cushion, rug; balance; length × rate
+c Floors and kitchens | (a) Explain types of floor coverings. (b) Discuss kitchen and bath linen. (c) Discuss care and new products. | hard, resilient, soft; absorb, shrink; stain guard, recycled fibre
+
+## clothing-comfort | Clothing and comfort
+> clothing and comfort science
+a* Units | What is 1 clo in SI units? | 0.155 m² K/W
+a Skin | At about which mean skin temperature do most people feel comfortable? | About 33 to 34 °C
+a Moisture | What is wicking? | Movement of liquid along fibres and yarns by capillary action.
+b* Warmth | Find the thermal resistance of a 3 mm cloth with conductivity 0.04 W/mK. | 0.075 m² K/W, about 0.48 clo; still air
+b Moisture | Compare air permeability and water vapour permeability. | wind; sweat vapour; tests
+b Feel | What does the Kawabata system measure? | stretch, shear, bending, compression, surface
+c* Heat balance | (a) Write the heat balance of the human body. (b) Explain transfer of heat and sweat through clothes. (c) Design layers for the hills. | made = lost + stored; conduction, evaporation; base, middle, shell
+c Kinds of comfort | (a) Compare thermal, touch and mental comfort. (b) Explain fit and pressure. (c) Choose clothes for the humid summer of Bengal. | cling, itch; ease; light, loose, quick-drying
+
+## pattern-making | Pattern making and garment construction
+> apparel production i basic pattern making; advance pattern making and garment construction; apparel technology
+a* Darts | What does a dart do? | It shapes flat cloth to the body.
+a Ease | What is ease in a garment? | Extra room for comfort and movement.
+a* Grain | What does the grain line on a pattern show? | The direction in which it must lie on the cloth.
+b* Methods | Compare drafting, flat pattern making and draping. | from measures; from blocks; on a dress form
+b Measures | Explain how body measurements are taken. | order, posture, tape; chart; common errors
+b Darts | Explain two ways to move a dart. | slash and spread; pivot; same angle
+c* Basic blocks | (a) Draft a basic bodice block. (b) Draft a sleeve that fits it. (c) Draft a collar. | measures, darts; cap and armhole; stand, fall
+c Advanced patterns | (a) Make princess lines or a yoke. (b) Draft trousers or a child's frock. (c) Explain fit problems and computer-aided patterns. | move darts to seams; rise, ease; creases, corrections
+
+## grading-cutting | Grading, marker planning and cutting
+> apparel production ii; apparel technology
+a* Grading | What is grading of a pattern? | Making larger and smaller sizes from a base size.
+a Cutting | Which machine is best for small, sharp curves: a straight knife or a band knife? | A band knife.
+a* Marker | What is marker efficiency? | Area of the patterns divided by the area of the marker.
+b* Marker | Patterns cover 8.4 m² on a marker 1.5 m wide and 7 m long. Find its efficiency. | 80 %; ways to raise it
+b* Cut plan | Plan 1200 garments in S : M : L = 1 : 2 : 1 with 4 garments in a marker and at most 100 layers. | 300 layers; three lays of 100
+b Spreading | Compare face-one-way and face-to-face spreading. | speed, shading, nap
+c* Grading | (a) Explain stack and track grading. (b) Grade a basic shirt front. (c) Grade a sleeve and collar. | growth at points; chest, length; match with body
+c Cutting room | (a) Draw the work flow of a cutting room. (b) Compare round, straight, band and automatic cutters. (c) Explain numbering, bundling and fusing. | relax, spread, cut; depth, accuracy; shade control, heat, pressure, time
+
+## sewing-finishing | Sewing and garment finishing
+> apparel production iii stitching finishing; apparel technology; technology of apparel machinery and maintenance
+a* Stitches | Which stitch does the number 301 stand for? | Lockstitch
+a Stitches | Which stretches more: a lockstitch or a chainstitch seam? | Chainstitch
+a* Feed | What do the feed dogs of a sewing machine do? | They move the cloth forward by one stitch length.
+b* Output | Find the daily output of 30 operators in 8 hours at 60 % efficiency when one garment takes 20 standard minutes. | $\dfrac{30\times480\times0.6}{20}=432$
+b Seams | Compare superimposed, lapped, bound and flat seams. | sketch; strength; use
+b Faults | Explain causes and cures of puckering and skipped stitches. | tension, feed, thread; needle, hook timing
+c* Lockstitch | (a) Explain how a lockstitch is formed. (b) Explain the needle, hook and take-up lever. (c) Find thread consumption. | loop caught by hook; timing; seam length × ratio + waste
+c* Sewing line | (a) Compare bundle, line and modular systems. (b) Balance a small line. (c) Explain work aids and automatic machines. | stock, flexibility; pitch time; folders, trimmers
+c Finishing | (a) Explain pressing and its controls. (b) Explain trims and labels. (c) Describe final inspection and packing. | heat, steam, pressure, vacuum; care symbols; measure, sample, carton
+
+## fashion-design | Elements of fashion and costume design
+> elements of fashion and costume design
+a* Cycle | Name the stages of a fashion cycle. | Introduction, rise, peak, decline and end.
+a Terms | What is a fad? | A fashion that comes and goes very quickly.
+a Colour | Which are the primary colours in the traditional paint system? | Red, yellow and blue
+b* Design | Compare the elements and the principles of design. | line, shape, colour, texture; balance, rhythm, emphasis, proportion
+b Colour | Explain four colour schemes with a dress for each. | one colour, neighbours, opposites, three-way
+b Heritage | Describe Jamdani, Baluchari and Kantha of Bengal. | weaving or stitch; motifs; use
+c* Collection | (a) Plan a small collection for college students. (b) Prepare a theme board and sketches. (c) Choose cloth and trims. | user, season; colours, shapes; cost, comfort
+c Fashion and industry | (a) Explain how fashion spreads. (b) Trace changes in Indian costume. (c) Discuss the garment industry and export bodies. | down, across, up; periods; strengths, weaknesses, AEPC
+
+## apparel-accessories | Apparel accessories
+> manufacturing of apparel allied accessory
+a* Skiving | What is skiving? | Thinning the edge of leather so that it folds and joins well.
+a Zips | Name the main parts of a zip. | Tape, teeth or coil, and slider.
+a Bags | What is the gusset of a bag? | The side piece that gives it depth.
+b* Bags | List the steps of making a handbag. | pattern, cut, skive, join, line, fittings, check
+b Trims | How are buttons and zips tested? | pull, torque, open and close, rust
+b Footwear | Compare sneakers, heels and boots. | parts, materials, comfort
+c* Design | (a) Design a jute or leather bag. (b) Draw its pattern. (c) Prepare its cost sheet. | use, size; pieces with allowance; material, labour, overhead
+c Production | (a) Explain machines and needles for sewing leather. (b) Describe the making of a cap, belt or umbrella. (c) Discuss quality checks. | walking foot, point shape; steps; strength, finish, size
+
+## apparel-merchandising | Apparel merchandising
+> merchandising
+a* Tech pack | What is a tech pack? | A file with all details needed to make a garment.
+a Price | Up to which point does an FOB price include the costs? | Until the goods are on board the ship.
+a Time | What is lead time? | Time from placing an order to receiving the goods.
+b* Cost | A garment needs 1.5 m of cloth at ₹200, trims of ₹50 and making of ₹100. Find the price with 20 % added to cost. | ₹450; ₹540
+b Samples | Explain the kinds of samples made for an order. | proto, fit, size set, pre-production, shipment
+b Plan | What is a time and action calendar? | list of steps, dates, person; early warning
+c* Order | (a) Follow an export order from enquiry to payment. (b) Explain the duties of a merchandiser. (c) What can go wrong? | sample, cost, approval, making, shipping; link of buyer and factory; delay, quality
+c Buyers and lines | (a) Compare types of buyers. (b) Explain line planning and sourcing. (c) List export papers. | brand, store, agent; range, season; invoice, packing list, bill of lading
+
+## retail-visual | Retail and visual merchandising
+> retail management and visual merchandising
+a* Terms | What is visual merchandising? | Showing goods in a shop so that people notice and buy them.
+a Plans | What is a planogram? | A drawing that shows where each product goes on a shelf.
+a* Stock | Sales are ₹60 lakh and average stock ₹15 lakh. Find the stock turn. | 4 times
+b* Price | A shirt costs ₹600 and sells for ₹1000. Find the margin and mark-up. | 40 % of price; 66.7 % of cost
+b Layout | Compare grid, loop and free-flow shop layouts. | path, space, use
+b Shops | Compare department stores, brand shops and online shops. | range, cost, service
+c* Shop | (a) Plan a small clothing shop. (b) Design its window. (c) Explain light, colour and signs. | site, layout; theme, focus; price, size, direction
+c Management | (a) Explain buying and stock control. (b) Discuss links between online and shop sales. (c) How is theft reduced? | plan, open-to-buy; same stock and price; tags, staff, layout
+
+## fabric-sourcing | Yarn and fabric sourcing
+> yarn and fabric sourcing in apparel
+a* Terms | What does MOQ stand for? | Minimum order quantity
+a Terms | What is grey (greige) fabric? | Fabric as it comes from the loom or knitting machine, before finishing.
+a Inspection | What does the four-point system judge? | Faults in a roll of fabric.
+b* Need | 1000 shirts need 1.8 m of cloth each. Find the order with 5 % extra. | 1890 m
+b* Inspection | A roll of 100 m × 1.5 m has 30 points. Find the points per 100 m². | 20; accept if below the agreed limit, often 40
+b Suppliers | How is a supplier rated? | quality, price, time, ethics; weights
+c* Plan | (a) Compare local and overseas sourcing. (b) Prepare a sourcing plan for denim and knitted shirts. (c) Discuss risk. | cost, time, duty; count, weight, finish; second supplier
+c Choice | (a) Choose yarn and cloth for a shirt, a sari and sportswear. (b) Which tests will you ask for? (c) Discuss green and fair-trade labels. | count, weave, finish; shrinkage, fastness; organic, recycled, audits
+
+## textile-mill-planning | Planning and organisation of a textile mill
+> textile mill planning and organization
+a* Air | Why is humidity controlled in a spinning mill? | To keep fibres strong and to reduce static and breaks.
+a Layout | Which type of layout suits a spinning mill? | Product (line) layout
+a Site | Name three factors in choosing a site for a mill. | For example: raw material, power and labour.
+b* Machines | How many spindles make 5000 kg a day if each gives 200 g a day? | 25,000; add for stops
+b* Balance | Ring frames use 200 kg/h and each card gives 50 kg/h. Find the number of cards. | 4; allow for waste
+b Buildings | Which needs decide the building of a mill? | floor load, light, dust, fire, air ducts
+c* Plan | (a) Choose a site and product for a new mill. (b) Prepare its spinning or weaving plan. (c) Draw the layout. | market; count, draft, speed; straight flow
+c Organisation | (a) Draw the organisation of a composite mill. (b) Discuss work loads and wages. (c) Explain modernising of an old mill. | departments; time study; cost, payback, training

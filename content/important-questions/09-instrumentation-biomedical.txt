@@ -1,0 +1,306 @@
+# Instrumentation, automation and biomedical engineering.
+
+## sensors-transducers | Sensors and transducers
+> sensors and transducers; sensor and transducer; sensors and actuators; biosensors and transducers
+a* Thermocouple | On which effect does a thermocouple work? | The Seebeck effect.
+a LVDT | What does an LVDT measure? | Small linear displacement.
+a* Strain gauge | A 120 Ω gauge of gauge factor 2 has a strain of 500 microstrain. Find the change of resistance. | 0.12 Ω
+a Thermistor | How does the resistance of an NTC thermistor change with temperature? | It falls as the temperature rises.
+a Motors | How many steps per turn has a 1.8° stepper motor? | 200
+b* Temperature | Find the resistance of a Pt100 sensor at 100 °C ($\alpha=0.00385$ per °C) and compare RTD, thermistor and thermocouple. | 138.5 Ω; range, accuracy, linearity
+b* Bridge | A quarter bridge with 5 V supply has a gauge of factor 2 at 500 microstrain. Find the output. | $V\cdot GF\cdot\epsilon/4=1.25$ mV; amplifier; temperature gauge
+b Characteristics | Define sensitivity, resolution, linearity, hysteresis and drift. | meaning; graph for each
+b Capacitive | Explain three ways in which a capacitive sensor works. | gap, area, dielectric; uses
+c* Displacement | (a) Explain the LVDT with its characteristic. (b) Compare resistive, inductive and capacitive sensors. (c) Choose one for measuring vibration. | null point, phase; range and loading; piezoelectric for high frequency
+c Actuators | (a) Classify actuators. (b) Explain a solenoid valve and a stepper motor. (c) Compare electric, pneumatic and hydraulic types. | signal to action; steps and holding torque; force, speed, cleanliness
+c Smart sensors | (a) Draw a smart sensor. (b) Explain Hall, ultrasonic and photoelectric sensors. (c) Discuss calibration. | sensing, processing, link; principle and use; standard, curve, records
+
+## industrial-instrumentation | Industrial instrumentation
+> industrial instrumentation
+a* Flow | The pressure difference across an orifice becomes four times. What happens to the flow? | It doubles.
+a Transmitters | What level does 12 mA show in a 4–20 mA loop? | 50 %
+a* Pressure | Which part of a Bourdon gauge changes shape with pressure? | The curved, flattened tube.
+a Temperature | What is a pyrometer used for? | Measuring high temperature without touching.
+b* Flow | Derive the flow equation of a venturi or orifice meter. | continuity, Bernoulli; discharge coefficient; recovery
+b Flow | Compare rotameter, turbine, electromagnetic and ultrasonic flow meters. | principle; fluid; loss
+b* Level | Explain level measurement by differential pressure, with wet leg correction. | $\rho gh$; zero shift; density
+b Temperature | Explain cold junction compensation and thermocouple laws. | reference; three laws; extension wires
+c* Pressure | (a) Compare manometer, bellows, diaphragm and Bourdon gauge. (b) Explain a differential pressure transmitter. (c) How is vacuum measured? | range; capacitance cell, 4–20 mA; McLeod, Pirani, ionisation gauges
+c Other measurements | (a) Explain measurement of viscosity, density and humidity. (b) Describe a load cell. (c) How are instruments made safe in explosive areas? | principle; strain gauges; intrinsic safety, barriers
+
+## process-control | Process control and instrumentation
+> process control; process instrumentation and control; instrumentation and control in textile processing; bioprocess and process instrumentation
+a* Controllers | What is offset? | The steady error left by a proportional controller after a load change.
+a Response | What part of its final change does a first-order system reach after one time constant? | 63.2 %
+a* Tuning | With ultimate gain 4 and period 2 minutes, what PID gain does Ziegler-Nichols give? | 2.4 (with $T_i=1$ min and $T_d=0.25$ min)
+a Valves | What does an air-to-open valve do when air fails? | It closes.
+b* Controllers | Compare P, PI and PID control for level, flow and temperature loops. | noise, offset, delay; usual choice
+b* Dynamics | Derive the transfer function of a tank with a linear outlet. | mass balance; $\dfrac{R}{ARs+1}$; time constant
+b Valves | Compare linear, equal-percentage and quick-opening valves. | flow curve; use; positioner
+b Dead time | Why is dead time harmful, and how is it handled? | phase lag; smaller gain; Smith predictor
+c* Advanced control | (a) Explain cascade, ratio and feed-forward control. (b) Draw each for a heat exchanger or burner. (c) When is each useful? | two loops; fixed ratio; measured disturbance
+c Tuning | (a) Explain closed-loop and open-loop tuning. (b) Describe integral wind-up. (c) Explain split-range and override control. | ultimate gain, reaction curve; limit; two valves, selector
+c Case | (a) Draw the control scheme of a dyeing machine, dryer, bioreactor or distillation column. (b) List the measured and controlled variables. (c) Explain alarms and interlocks. | loops on the diagram; pairs; safe shut-down
+
+## analytical-instrumentation | Analytical instrumentation
+> analytical instrumentation; instrumental methods of food analysis; analytical and diagnostic equipments
+a* pH | How much does the ideal pH electrode voltage change for one pH unit at 25 °C? | About 59 mV
+a Chromatography | What carries the sample through a gas chromatograph? | An inert carrier gas such as helium or nitrogen.
+a* Absorption | Absorbance is 0.5, path 1 cm and molar absorptivity 10,000. Find the concentration. | $5\times10^{-5}$ mol/L
+b* Spectrophotometer | Draw a double-beam spectrophotometer and explain its parts. | source, monochromator, cells, detector; removes drift
+b Chromatography | Two peaks appear at 5 and 6 minutes, each 0.5 minute wide at the base. Find the resolution. | $R_s=2(t_2-t_1)/(w_1+w_2)=2$; well separated
+b Gas analysis | Explain a paramagnetic oxygen analyser and an infrared gas analyser. | oxygen drawn to a field; absorption by CO or CO₂
+c* Chromatography | (a) Compare gas and high-pressure liquid chromatography. (b) Describe three detectors. (c) How is a mixture measured? | volatile or not; FID, TCD, UV; standards, area
+c Spectroscopy | (a) Compare infrared, atomic absorption and mass spectrometry. (b) Draw a mass spectrometer. (c) Choose a method for pesticide or metal traces. | what each shows; ion source, analyser, detector; reason
+c Electrochemical methods | (a) Explain pH and conductivity meters. (b) Describe a dissolved oxygen probe. (c) Discuss sampling and errors. | glass electrode; membrane cell; clean, standard, blank
+
+## optical-instrumentation | Optical instrumentation
+> optical instrumentation
+a* Interference | How far does a Michelson mirror move for 100 fringes of 632.8 nm light? | $N\lambda/2=31.6$ µm
+a Lasers | What does the word "coherent" mean for light? | Its waves keep a fixed phase relation.
+a Fibre | What does an OTDR find? | Faults and losses along an optical fibre.
+b* Fibre sensors | Compare intensity-type and phase-type fibre sensors. | simple or sensitive; microbend, interferometer
+b Holography | Explain making and viewing a hologram. | object and reference beams; stored interference; three-dimensional view
+b Bragg grating | How does a fibre Bragg grating measure strain and temperature? | $\lambda_B=2n\Lambda$; shift; separate the two effects
+c* Interferometers | (a) Explain the Michelson and Fabry-Perot interferometers. (b) Compare their fringes. (c) Give uses in measuring length and refractive index. | path difference; sharpness; counting fringes
+c Laser measurement | (a) Explain laser Doppler measurement of speed. (b) Describe distance measurement by laser. (c) Discuss laser safety. | frequency shift; time or phase; classes, eyewear
+
+## power-plant-instrumentation | Power plant instrumentation
+> power plant instrumentation
+a* Drum level | Which three signals does three-element drum level control use? | Drum level, steam flow and feed-water flow.
+a Combustion | Which gas in the flue shows excess air? | Oxygen.
+a Turbine | Name two quantities watched by turbine supervisory instruments. | For example, vibration and shaft speed (also expansion and eccentricity).
+b* Drum level | What are shrink and swell in a boiler drum? | false level after load change; bubbles; three-element control
+b Combustion | Explain cross-limited combustion control. | air leads on rise, lags on fall; safe ratio
+b Water | Which measurements guard feed-water quality? | pH, conductivity, silica, oxygen
+c* Boiler | (a) Draw the main control loops of a boiler. (b) Explain steam temperature control. (c) Describe furnace safety interlocks. | pressure, level, draught; spray, tilt; flame loss, purge
+c Plant | (a) Explain a distributed control system in a power plant. (b) Compare instruments of thermal and nuclear plants. (c) Discuss alarms. | layers, spare units; neutron flux; order of importance
+
+## industrial-automation | Industrial automation
+> industrial automation and control; industrial automation; logic and distributed control systems; automation and control
+a* PLC | Name the steps of a PLC scan. | Read inputs, run the program, update outputs.
+a SCADA | What does SCADA stand for? | Supervisory control and data acquisition.
+a* Signals | What is the step of a 12-bit input card with a 0–10 V range? | About 2.44 mV
+b* Ladder logic | Draw a ladder diagram for starting and stopping a motor with a seal-in contact. | start, stop, overload; own contact holds
+b Timers | Compare on-delay and off-delay timers. | time charts; example
+b* Systems | Compare PLC, DCS and SCADA. | speed, size, area, typical use
+b Networks | Explain HART, Modbus and fieldbus. | digital on 4–20 mA; master and slave; many devices on a pair
+c* Program | (a) Draw the parts of a PLC. (b) Write a program for a bottle-filling line or traffic light. (c) How is it tested? | input, CPU, output, supply; states and timers; simulation, forced inputs
+c Distributed control | (a) Draw the architecture of a DCS. (b) Explain operator displays and alarms. (c) Discuss spare units and safety systems. | field, control, supervision; views; two out of three voting
+
+## virtual-instrumentation | Virtual and wireless instrumentation
+> virtual instrumentation; smart and wireless instrumentation; virtual instrumentation design for medical system
+a* Basics | Name the two main windows of a LabVIEW program. | Front panel and block diagram.
+a Buses | What is IEEE 488 also called? | GPIB
+a* Flow | What decides the order of execution in a dataflow language? | A block runs when all its inputs have arrived.
+b* Comparison | Compare a traditional and a virtual instrument. | fixed or user-made; hardware and software; cost
+b Data | Explain single-ended and differential inputs of a data acquisition card. | number of channels; noise; ground loops
+b Wireless | Discuss energy use and protocols of wireless instruments. | sleep, duty cycle; Zigbee, WirelessHART
+c* Design | (a) Design a virtual instrument for heart rate or temperature. (b) Draw its front panel and blocks. (c) How is it checked? | sensor, card, filter, display; known signal
+c Programming | (a) Explain loops, shift registers and state machines. (b) Describe reading and saving of data. (c) Discuss errors in sampling. | repeated work with memory; file; aliasing, filter
+
+## non-destructive-testing | Non-destructive testing
+> non destructive testing; non destructive testing methods; selection and testing of materials
+a* Penetrant | Which cracks can a dye penetrant test find? | Cracks open to the surface.
+a Magnetic | On which materials does magnetic particle testing work? | Ferromagnetic materials.
+a* Ultrasonic | An echo returns after 20 µs in steel (5900 m/s). How deep is the flaw? | 59 mm
+b* Methods | Compare radiography and ultrasonic testing. | volume or plane flaws; safety; record; skill
+b Eddy current | Explain eddy current testing. | coil, impedance change; conductors; thin parts
+b Penetrant | List the steps of a dye penetrant test. | clean, apply, wait, wipe, develop, inspect
+c* Choice | (a) Compare destructive and non-destructive tests. (b) Choose tests for a weld, a casting and an aircraft skin. (c) What should the report contain? | purpose; surface or inside; limits, position, size
+c Ultrasonics | (a) Explain A, B and C scans. (b) Compare pulse-echo and through-transmission. (c) Explain acoustic emission. | displays; one or two probes; growing cracks
+
+## telemetry | Telemetry
+> telemetry and wireless sensor networks; communication engineering and bio telemetry; data communication and telemetry
+a* Basics | What is telemetry? | Measuring at a distance and sending the data to a receiver.
+a PCM | Ten channels are sampled 100 times a second with 8 bits. Find the least bit rate. | 8 kb/s
+a Biomedical | Why is an implant's transmitter power kept low? | To protect tissue and save the battery.
+b* Multiplexing | Compare frequency- and time-division multiplexing in telemetry. | bands or slots; cross-talk; synchronising
+b System | Draw a landline telemetry system using current. | transducer, transmitter, line, receiver; no loss from line resistance
+b Biotelemetry | Explain a single-channel ECG telemetry link. | electrodes, amplifier, modulator, antenna; motion noise
+c* PCM telemetry | (a) Draw a PCM telemetry system. (b) Explain frame and synchronising words. (c) Discuss errors and their control. | sampling to receiver; order of channels; parity, CRC
+c Uses | (a) Describe telemetry in space, power systems or medicine. (b) Choose a band and modulation. (c) Discuss security and privacy. | distance, rate; reasons; encryption
+
+## industry-four | Industry 4.0 and 5.0
+> industry 5 0; modern developments in garment manufacturing process industry 4 0; smart technology
+a* History | What marked the second industrial revolution? | Electricity and mass production.
+a Terms | What is a digital twin? | A live digital model of a real thing, fed with its data.
+a* Industry 5.0 | Name the three core ideas of Industry 5.0. | Human-centred, resilient and sustainable.
+b* Parts | Explain five technologies behind Industry 4.0. | sensors and IoT, cloud, robots, data analysis, 3-D printing
+b Maintenance | Compare breakdown, preventive and predictive maintenance. | time of repair; data; cost
+b People | How does work change with smart machines? | new skills, safety, fear of job loss; training
+c* Smart factory | (a) Design a smart line for garments, food or machines. (b) Show the flow of data. (c) Estimate its benefits and risks. | sensors to dashboard; quality, energy; cost, security
+c Comparison | (a) Compare Industry 4.0 and 5.0. (b) Discuss collaborative robots. (c) What stops small firms from adopting them, and what can help? | machines and people; shared space; money, skill, support
+
+## biomedical-instrumentation | Biomedical instrumentation
+> biomedical instrumentation; bio medical electronics; biomedical electronics; analytical and diagnostic equipments
+a* ECG | Which ECG wave shows depolarisation of the ventricles? | The QRS complex.
+a Electrodes | Which electrode is most used for body surface signals? | Silver/silver chloride.
+a* ECG | The R-R interval is 0.8 s. Find the heart rate. | 75 beats per minute
+a EEG | In which band do alpha waves lie? | About 8 to 13 Hz
+a Oximeter | Which two kinds of light does a pulse oximeter use? | Red and infrared.
+b* Amplifier | Why is an instrumentation amplifier used for biopotentials? | tiny signal, high CMRR, high input resistance; right-leg drive
+b* Blood pressure | Compare direct and indirect measurement of blood pressure, and find the mean pressure for 120/80. | catheter; cuff; about 93 mmHg
+b Blood flow | Find cardiac output by Fick's method for oxygen use 250 mL/min, artery 200 mL/L and vein 150 mL/L. | $250/50=5$ L/min
+b Safety | Explain macroshock and microshock. | current through skin or direct to the heart; leakage limits; isolation
+c* ECG | (a) Draw the block diagram of an ECG machine. (b) Explain the standard leads and Einthoven's triangle. (c) List common noises and their removal. | amplifier to recorder; I + III = II; 50 Hz, motion, muscle
+c Pacing and shock | (a) Explain a pacemaker and its modes. (b) Describe a defibrillator. (c) Compare internal and external types. | fixed and demand; capacitor discharge; energy
+c Monitoring | (a) Describe a patient monitor in intensive care. (b) Explain a pulse oximeter. (c) How is respiration measured? | signals, alarms, central station; ratio of absorption; impedance, thermistor
+
+## physiology | Engineering physiology and anatomy
+> engineering physiology and anatomy
+a* Heart | How many chambers has the human heart? | Four.
+a Nerve | What is the resting potential of a typical nerve cell? | About $-70$ mV
+a* Kidney | What is the working unit of the kidney? | The nephron.
+a Breathing | Tidal volume is 500 mL and the rate 12 a minute. Find the minute ventilation. | 6 L/min
+b* Nerve | Explain the action potential with a graph. | sodium in, potassium out; threshold; refractory time
+b Nerve | Find the equilibrium potential of potassium at 37 °C for 5 mM outside and 140 mM inside. | Nernst equation; about $-89$ mV
+b Heart | Describe the conducting system of the heart. | SA node, AV node, bundle, Purkinje fibres; link with ECG
+b Muscle | Explain the sliding filament theory. | actin, myosin; calcium; ATP
+c* Circulation | (a) Draw the heart and the flow of blood. (b) Explain the cardiac cycle. (c) How is blood pressure controlled? | valves; systole and diastole; nerves, kidney, vessels
+c Systems | (a) Describe gas exchange in the lungs. (b) Explain formation of urine. (c) Compare the eye and the ear as sensors. | diffusion; filter, take back, secrete; light and sound to nerve signals
+
+## biophysics-biochemistry | Biophysics and biochemistry
+> biophysics and biochemistry
+a* Membranes | What forms the basic layer of a cell membrane? | A double layer of phospholipids.
+a Enzymes | What does $K_m$ tell about an enzyme? | The substrate concentration at half of the greatest speed.
+a Radiation | What part of a radioactive sample is left after three half-lives? | One eighth.
+b* Transport | Compare diffusion, facilitated diffusion and active transport. | energy, carrier, direction
+b Proteins | Explain the four levels of protein structure. | sequence, helix and sheet, folding, several chains
+b Radiation | Discuss effects of radiation on tissue and units of dose. | ionisation; gray and sievert; time, distance, shield
+c* Energy | (a) Outline glycolysis, the Krebs cycle and electron transport. (b) Where is most ATP made? (c) What happens without oxygen? | place and products; mitochondria; lactic acid
+c Enzymes | (a) Derive the Michaelis-Menten equation. (b) Draw a Lineweaver-Burk plot. (c) Compare competitive and non-competitive inhibition. | steady state; slope and intercepts; change of $K_m$ or $V_{max}$
+
+## biosensors | Biosensors
+> biosensors and transducers; biosensors and diagnostics
+a* Parts | Name the two main parts of a biosensor. | A biological recognition element and a transducer.
+a Glucose | Which enzyme do most glucose strips use? | Glucose oxidase (or glucose dehydrogenase).
+a Tests | What does a lateral flow test show? | A coloured line when the target (or control) binds.
+b* Types | Compare electrochemical, optical and piezoelectric biosensors. | signal; example; strength
+b Fixing | Describe four ways to fix an enzyme on a sensor. | adsorption, covalent bond, entrapment, cross-linking
+b Quality | Define sensitivity, selectivity, detection limit and response time. | meaning; calibration curve
+c* Glucose sensor | (a) Explain three generations of glucose sensors. (b) Draw the current against concentration. (c) Discuss continuous monitoring. | oxygen, mediator, direct transfer; linear part; comfort, life, drift
+c Diagnostics | (a) Explain ELISA. (b) Describe a DNA-based test. (c) Design a low-cost test for a village clinic. | antibody and colour; copy and detect; simple, stable, clear result
+
+## therapeutic-devices | Therapeutic and assistive devices
+> therapeutic equipments and assistive devices
+a* Defibrillator | Find the energy of a 32 µF capacitor charged to 4000 V. | 256 J
+a Pacemaker | What does a demand pacemaker do when the heart beats normally? | It waits and does not pace.
+a* Kidney | What passes through the membrane of a dialyser? | Small wastes and water, but not blood cells or large proteins.
+b* Ventilator | Explain volume- and pressure-controlled ventilation. | set quantity; alarms; lung safety
+b Surgery | Explain cutting and coagulation in an electrosurgical unit. | high frequency; continuous or pulsed; return plate
+b Hearing | Compare a hearing aid and a cochlear implant. | louder sound; direct nerve stimulation
+c* Dialysis | (a) Draw a haemodialysis machine. (b) Explain diffusion and ultrafiltration. (c) List safety monitors. | blood and dialysate paths; pressure; air, leak, temperature
+c Assistive devices | (a) Describe powered wheelchairs and artificial limbs. (b) Explain aids for blind and deaf persons. (c) How are they fitted to the user? | control, battery; sound, touch, sight; trial, comfort, cost
+
+## medical-imaging | Medical imaging
+> medical imaging techniques; advanced medical imaging techniques; medical image processing
+a* CT | What is the CT number of water? | 0 HU
+a MRI | Find the resonance frequency of hydrogen at 1.5 T (42.58 MHz per tesla). | About 63.9 MHz
+a* Ultrasound | An echo returns after 65 µs in tissue (1540 m/s). Find the depth. | About 5 cm
+a PET | What energy has each photon in PET? | 511 keV
+b* X-rays | The attenuation coefficient is 0.2 per cm. Find the half-value layer. | $0.693/\mu=3.5$ cm; contrast; dose
+b Ultrasound | Compare A, B and M modes, and explain the Doppler method. | depth, picture, movement; $2fv\cos\theta/c$
+b Comparison | Compare X-ray, CT, MRI and ultrasound. | principle; tissue; risk; cost
+c* CT | (a) Describe generations of CT scanners. (b) Explain filtered back projection. (c) Discuss artefacts and dose. | beam and detectors; blur removed by a filter; metal, motion
+c* MRI | (a) Explain resonance, T1 and T2. (b) How do gradients locate the signal? (c) Compare MRI with nuclear imaging. | relaxation; slice, phase, frequency; structure and function
+c Image processing | (a) Explain enhancement and segmentation of medical images. (b) What is registration? (c) How is a computer-aided diagnosis judged? | contrast, noise, borders; match two scans; sensitivity, specificity, doctor's review
+
+## telehealth | Telehealth and medical informatics
+> telehealth technology; home medicare technology; medical informatics
+a* Standards | Which standard is used for storing and sending medical images? | DICOM
+a Types | What is store-and-forward telemedicine? | Data are saved and sent for a doctor to read later.
+a Records | What does EHR stand for? | Electronic health record.
+b* Types | Compare live and store-and-forward telemedicine. | network, time, use
+b Standards | What are HL7 and PACS used for? | messages between systems; image storage and viewing
+b Home care | Which devices can watch an elderly person at home? | pressure, glucose, fall sensor; alerts; ease of use
+c* System | (a) Design a telemedicine link between a village and a city hospital. (b) List equipment, network and staff. (c) Discuss consent, privacy and law. | camera, monitors; spare link; records, doctor's duty
+c Informatics | (a) Describe a hospital information system. (b) Explain decision support. (c) Discuss data security and quality. | modules; rules, alerts; access, backup, codes
+
+## biomaterials | Biomaterials and tissue engineering
+> biomaterials and tissue engineering; biomaterials; tissue engineering; biomechanics and biomaterials; biomechanics and implants
+a* Basics | What is biocompatibility? | The ability of a material to do its work in the body with a suitable response from the host.
+a Metals | Why is titanium used for implants? | It is strong, light, resists corrosion and joins well with bone.
+a* Tissue engineering | Name the three parts of the tissue engineering triad. | Cells, scaffold and signals.
+b* Classes | Compare metals, ceramics, polymers and composites as biomaterials. | strength, wear, use; one example each
+b Response | Describe the body's response to an implant. | proteins, inflammation, healing, capsule
+b Scaffolds | What makes a good scaffold? | pores, strength, breaks down safely, cells stick
+c* Implants | (a) Explain bioinert, bioactive and resorbable materials. (b) What is stress shielding? (c) How are implants tested and sterilised? | alumina, hydroxyapatite, polylactide; stiff implant weakens bone; cell, animal, clinical; steam, gas, gamma
+c Tissue engineering | (a) Explain steps to grow skin or cartilage. (b) Compare sources of stem cells. (c) Discuss ethics. | cells, culture, scaffold, implant; embryonic, adult, induced; consent
+
+## biomechanics | Biomechanics
+> biomechanics and implants; biomechanics and biomaterials
+a* Flow | The radius of a vessel is halved. By what factor does the flow fall at the same pressure? | 16
+a Gait | Which phase takes about 60 % of the walking cycle? | The stance phase.
+a Tissue | What is a viscoelastic material? | One whose response depends on both load and time.
+b* Joints | A 50 N weight is held 35 cm from the elbow and the biceps acts at 4 cm. Find the muscle force, leaving out the arm's weight. | moments; 437.5 N; short lever
+b Bone | Draw the stress-strain curve of bone and compare it with steel. | stiff but light; direction matters; repair
+b Tendon | Explain creep and stress relaxation. | models of spring and dashpot; Maxwell, Voigt
+c* Hip | (a) Draw the forces on the hip while standing on one leg. (b) Explain use of a stick. (c) Describe a hip replacement. | body weight and abductor muscle; less moment; ball, cup, stem
+c Blood flow | (a) Derive Poiseuille's law. (b) Discuss its limits for blood. (c) Explain flow in a narrowed artery. | laminar flow; pulses, cells; speed rises, pressure falls
+
+## artificial-organs | Artificial organs and rehabilitation
+> artificial organs and rehabilitation engineering
+a* Valves | Name the two main kinds of artificial heart valve. | Mechanical and tissue (biological).
+a Limbs | How does a prosthesis differ from an orthosis? | A prosthesis replaces a part; an orthosis supports one.
+a Heart-lung | What does an oxygenator do? | It adds oxygen to blood and removes carbon dioxide.
+b* Heart | Explain a ventricular assist device. | pump from ventricle to aorta; bridge to transplant; clotting
+b Kidney | Compare haemodialysis and peritoneal dialysis. | place, time, infection
+b Limbs | Explain a myoelectric hand. | muscle signal; threshold; motors, feedback
+c* Heart-lung machine | (a) Draw the circuit. (b) Compare bubble and membrane oxygenators. (c) List the risks. | pump, filter, heat exchanger; contact with gas; clots, cell damage
+c Rehabilitation | (a) Describe aids for movement, sight and hearing. (b) How is a user assessed? (c) Discuss access in public places. | goals, trial; ramps, sound, signs
+
+## laser-medicine | Lasers and fibre optics in medicine
+> laser and fiber optics in medicine
+a* Lasers | Which substance in tissue absorbs carbon dioxide laser light strongly? | Water.
+a Eye | Which laser is used to reshape the cornea? | The excimer laser (193 nm).
+a Safety | To which class do surgical lasers belong? | Class 4
+b* Tissue | Explain how laser light acts on tissue. | heat, chemical, breaking; wavelength, power, time
+b Dose | A 10 W beam acts for 0.1 s on 0.01 cm². Find the energy per area. | 100 J/cm²; effect of spot size
+b Endoscope | Describe a fibre endoscope. | light guide, ordered bundle, channel; camera type
+c* Surgery | (a) Compare CO₂, Nd:YAG and argon lasers. (b) Describe laser use in eye care. (c) List safety steps. | depth, absorption; retina, cornea; goggles, smoke, reflections
+c Therapy and sensing | (a) Explain photodynamic therapy. (b) Describe fibre sensors for pressure or oxygen. (c) Discuss advantages and limits. | drug, light, oxygen; no electrical noise; cost, depth
+
+## hospital-management | Hospital engineering and safety
+> hospital engineering and management; hospital safety and management; biomedical hazards and safety
+a* Waste | Name the four colours of bins in India's biomedical waste rules. | Yellow, red, white and blue.
+a Radiation | What does ALARA mean? | As low as reasonably achievable.
+a Fire | Which three things does a fire need? | Fuel, heat and oxygen.
+b* Waste | Explain sorting and treatment of biomedical waste. | colour and type; incinerator, autoclave, shredder; records
+b Electricity | How are patients protected from electric shock? | earthing, isolation, leakage tests
+b Equipment | Describe the life of a medical device in a hospital. | need, purchase, check, training, maintenance, disposal
+c* Safety | (a) List hazards in a hospital. (b) Prepare a plan for fire and power failure. (c) How is infection controlled? | biological, chemical, radiation; exits, generator; hands, air, sterilising
+c Management | (a) Describe hospital departments and services. (b) Explain medical gas supply. (c) Discuss quality standards. | line and support; manifold, alarms; accreditation, audit
+
+## sports-medicine | Sports medicine
+> sports medicine
+a* First aid | What does RICE stand for in first aid for a sprain? | Rest, ice, compression and elevation.
+a Fitness | Estimate the greatest heart rate of a 20-year-old with the common formula. | $220-20=200$ beats per minute
+a Fitness | What does VO₂ max measure? | The greatest rate at which the body can use oxygen.
+b* Injury | Compare sprain, strain and fracture. | ligament, muscle, bone; signs; care
+b Fitness | Find the body mass index for 70 kg and 1.75 m and discuss its limits. | 22.9; does not separate muscle and fat
+b Training | Explain warm-up, overload and recovery. | blood flow; slow rise; sleep, food
+c* Tests | (a) Describe tests of endurance, strength and flexibility. (b) Explain use of an ergometer and EMG. (c) How are results used in training? | step or treadmill; muscle signals; zones
+c Care | (a) Explain knee ligament injury and its recovery. (b) Discuss heat illness and water loss. (c) Discuss doping. | support, exercise, return tests; shade, fluids; harm, fairness, testing
+
+## biological-control | Biological control systems
+> biological control systems and modeling
+a* Basics | What is homeostasis? | Keeping the inside of the body nearly constant.
+a Drugs | A drug has a half-life of 4 hours. What part is left after 12 hours? | One eighth.
+a Feedback | Is control of blood glucose by insulin positive or negative feedback? | Negative feedback.
+b* Comparison | Compare engineering and biological control systems. | set point, sensor, controller; adaptation, spare paths
+b Pupil | Explain the pupil light reflex as a control loop. | light on retina; muscle; delay may cause swings
+b Drugs | Derive a one-compartment model of drug removal. | $C=C_0e^{-kt}$; half-life; repeated doses
+c* Models | (a) Model control of blood pressure or body temperature. (b) Draw its block diagram. (c) What happens when a part fails? | sensors, brain, heart, skin; disturbance; fever, fainting
+c Glucose | (a) Describe a simple glucose-insulin model. (b) Find its steady state. (c) How does an artificial pancreas work? | two equations; sensor, algorithm, pump; delay, safety
+
+## device-regulation | Medical device quality and regulation
+> quality control and regulatory aspects of medical devices; design concept and maintenance of biomedical instruments
+a* India | Into which risk classes does India place medical devices? | Classes A, B, C and D (low to high risk).
+a Standards | Which ISO standard covers quality systems for medical devices? | ISO 13485
+a Safety | Which family of standards covers electrical safety of medical equipment? | IEC 60601
+b* Risk | Explain risk management under ISO 14971. | hazard, chance, harm, control, check
+b Trials | Describe the stages of testing a new device. | bench, animal, clinical; ethics approval; follow-up
+b Maintenance | Compare preventive and corrective maintenance and calibration. | plan; repair; traceable standard
+c* Approval | (a) Outline how a device gets approval in India. (b) What papers are needed? (c) What must the maker do after sale? | class, licence, central authority; test, risk, label; complaints, recall
+c Design | (a) Explain design steps of a medical instrument. (b) Discuss reliability, earthing and circuit board layout. (c) Prepare a fault-finding chart. | need to validation; short paths, isolation; supply, signal, display

@@ -1,4 +1,4 @@
-import { Bot, Camera, ClipboardList, PencilLine } from 'lucide-react'
+import { Bot, Camera, ListChecks, PencilLine } from 'lucide-react'
 import { Link } from 'react-router'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Card, List, Meter, Page, Section, Stat, Stats } from '@/components/ui/Page'
@@ -21,10 +21,10 @@ const actions = [
   },
   { to: '/app/practice', label: 'Practise', note: 'Questions at your level', icon: PencilLine },
   {
-    to: '/app/quizzes',
-    label: 'Quizzes',
-    note: 'Continue one or see your results',
-    icon: ClipboardList,
+    to: '/app/important-questions',
+    label: 'Important questions',
+    note: 'Exam suggestions for your papers',
+    icon: ListChecks,
   },
 ]
 const link = 'font-semibold text-teal-deep underline underline-offset-4'
@@ -174,7 +174,11 @@ export function DashboardPage() {
                     <Meter
                       label={subject.name}
                       value={subject.percent}
-                      note={`${subject.practised} of ${plural(subject.topics, 'topic')} practised`}
+                      note={
+                        subject.topics > 0
+                          ? `${subject.practised} of ${plural(subject.topics, 'topic')} practised`
+                          : plural(subject.quizzes, 'marked quiz', 'marked quizzes')
+                      }
                     />
                     <Link
                       to={`/app/subjects/${subject.id}`}

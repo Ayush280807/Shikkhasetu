@@ -1,22 +1,25 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
+import { Link } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
-import { ActionError, Empty, Loaded, Notice } from '@/components/ui/feedback'
+import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { Card, Page, Pager, Section } from '@/components/ui/Page'
-import { load, loadPage, useAction, UserError } from '@/lib/data'
+import { backend, load, loadPage, useAction, UserError } from '@/lib/data'
 import { formatDateTime } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
 type Model = {
-  slot: 'default' | 'advanced' | 'embedding'
+  slot: keyof typeof slots
   provider: string
   model: string
   input_usd: number
   cached_usd: number
   output_usd: number
+  max_input_tokens: number
   max_output_tokens: number
+  min_similarity: number
   is_enabled: boolean
 }
 type Limits = {
@@ -28,16 +31,38 @@ type Limits = {
   monthly_budget_usd: number
 }
 const slots = {
-  default: [
-    'Everyday model',
-    'Answers ordinary questions, reads pictures, writes and marks questions.',
-  ],
-  advanced: ['Stronger model', 'Used for proofs, hard problems and hard questions.'],
+  default: ['Everyday model', 'Answers ordinary questions, writes and marks questions.'],
+  advanced: ['Stronger model', 'Used for proofs, hard problems and 15-mark answers.'],
+  backup: ['Backup model', 'Answers when the model above is busy or has reached its limit.'],
+  vision: ['Picture model', 'Reads photos of questions and scanned pages.'],
   embedding: [
     'Search model',
     'Turns documents and questions into vectors. Changing it makes existing documents unsearchable until they are added again.',
   ],
 } as const
+const presets = [
+  [
+    'groq',
+    'Groq, free plan',
+    'Free, with about 100 answers a day from each model for the whole website. Needs a key from console.groq.com, saved as AI_COMPATIBLE_API_KEY. The free search model understands English only.',
+  ],
+  [
+    'openai',
+    'OpenAI, paid',
+    'Paid by use, with much higher limits and a search model that understands Bengali and Hindi. Needs a key from platform.openai.com, saved as OPENAI_API_KEY.',
+  ],
+] as const
+/** What an administrator can do about a model that does not work. */
+const problems: Record<string, string> = {
+  no_key: 'No key has been saved for this provider yet.',
+  http_401: 'The provider does not accept the key. Create a new one and save it again.',
+  http_403: 'The provider does not allow this key to use the model.',
+  http_404: 'The provider does not know this model ID.',
+  http_429: 'The key works, but the provider’s limit has been reached. Try again later.',
+  network: 'The provider could not be reached.',
+  not_supported: 'This model cannot do this kind of work.',
+}
+
 /** An update that changes nothing means the person was not allowed to make it. */
 async function change(request: PromiseLike<{ data: unknown; error: { message: string } | null }>) {
   const rows = await load<unknown[]>(request)
@@ -66,6 +91,9 @@ export function AiSettingsPage() {
             <Section title="Limits and budget">
               <LimitsForm limits={limits} />
             </Section>
+            <Section title="AI service">
+              <Presets />
+            </Section>
             <Section title="Models">
               <Notice className="mb-4">
                 Prices are US dollars per million tokens and are used to calculate spending. Check
@@ -73,7 +101,7 @@ export function AiSettingsPage() {
                 here: they are stored as Supabase function secrets.
               </Notice>
               <div className="grid gap-4">
-                {(['default', 'advanced', 'embedding'] as const).map((slot) => (
+                {(Object.keys(slots) as Model['slot'][]).map((slot) => (
                   <ModelForm key={slot} model={models.find((m) => m.slot === slot)!} />
                 ))}
               </div>
@@ -82,6 +110,75 @@ export function AiSettingsPage() {
         )}
       </Loaded>
     </Page>
+  )
+}
+
+function Presets() {
+  const choose = useAction((preset: string) =>
+    load(db().rpc('use_ai_preset', { p_preset: preset })),
+  )
+  return (
+    <Card className="grid gap-5">
+      <p>
+        Choosing a service changes all the models below. The keys are saved in Supabase, under Edge
+        Functions and Secrets, never on this page.
+      </p>
+      {presets.map(([id, title, note]) => (
+        <div key={id} className="grid items-center gap-3 sm:grid-cols-[1fr_auto]">
+          <div>
+            <h3 className="font-bold">{title}</h3>
+            <p className="text-slate">{note}</p>
+          </div>
+          <ConfirmButton
+            label={`Use ${title.split(',')[0]}`}
+            variant="secondary"
+            title={`Change every model to ${title}?`}
+            confirm="Change the models"
+            busy={choose.isPending && choose.variables === id}
+            onConfirm={() => choose.mutate(id)}
+          >
+            Your own changes to the models are replaced. Documents have to be added again, because
+            each service has its own search model.
+          </ConfirmButton>
+        </div>
+      ))}
+      <ActionError error={choose.error} />
+      {choose.isSuccess && (
+        <Notice tone="success">
+          The models were changed. Test them below, and check that the limits still suit the
+          service.
+        </Notice>
+      )}
+    </Card>
+  )
+}
+
+/** Sends one tiny request, so an administrator can see whether the key and the model work. */
+function TestButton({ slot }: { slot: Model['slot'] }) {
+  const test = useAction(() =>
+    backend<{ ok: boolean; seconds?: number; code?: string; message?: string }>('assist', {
+      action: 'test_model',
+      request_id: crypto.randomUUID(),
+      slot,
+    }),
+  )
+  return (
+    <>
+      <Button variant="secondary" size="small" busy={test.isPending} onClick={() => test.mutate()}>
+        Test the {slots[slot][0].toLowerCase()}
+      </Button>
+      <div className="basis-full" role="status">
+        <ActionError error={test.error} />
+        {test.data?.ok && (
+          <Notice tone="success">It works. The reply took {test.data.seconds} seconds.</Notice>
+        )}
+        {test.data && !test.data.ok && (
+          <Notice tone="warning">
+            {problems[test.data.code!] ?? test.data.message} (Code: {test.data.code})
+          </Notice>
+        )}
+      </div>
+    </>
   )
 }
 
@@ -189,10 +286,14 @@ function ModelForm({ model }: { model: Model }) {
           provider: form.get('provider'),
           model: (form.get('model') as string).trim(),
           ...Object.fromEntries(
-            ['input_usd', 'cached_usd', 'output_usd', 'max_output_tokens'].map((name) => [
-              name,
-              Number(form.get(name) ?? 0),
-            ]),
+            [
+              'input_usd',
+              'cached_usd',
+              'output_usd',
+              'max_input_tokens',
+              'max_output_tokens',
+              'min_similarity',
+            ].map((name) => [name, Number(form.get(name) ?? 0)]),
           ),
         })
         .eq('slot', model.slot)
@@ -204,88 +305,127 @@ function ModelForm({ model }: { model: Model }) {
     <Card>
       <h3 className="text-lg font-bold">{title}</h3>
       <p className="text-slate">{note}</p>
-      <form
-        className="mt-4 grid gap-4"
-        onSubmit={(event) => {
-          event.preventDefault()
-          save.mutate(new FormData(event.currentTarget))
-        }}
-      >
-        <div className="grid gap-4 sm:grid-cols-2">
-          <Select
-            label="Provider"
-            name="provider"
-            defaultValue={model.provider}
-            options={[
-              ['openai', 'OpenAI'],
-              ['compatible', 'Other provider (OpenAI-compatible)'],
-            ]}
-          />
-          <TextField
-            label="Model ID"
-            name="model"
-            required
-            minLength={2}
-            maxLength={100}
-            defaultValue={model.model}
-            hint="Exactly as in the provider’s documentation."
-          />
-          <TextField
-            label="Input price"
-            name="input_usd"
-            type="number"
-            min={0}
-            step={0.0001}
-            required
-            defaultValue={model.input_usd}
-          />
-          <TextField
-            label="Cached input price"
-            name="cached_usd"
-            type="number"
-            min={0}
-            step={0.0001}
-            required
-            defaultValue={model.cached_usd}
-          />
-          {isText && (
+      <p className="mt-2 flex flex-wrap items-center gap-2">
+        <code className="rounded bg-mist px-1.5 py-0.5 text-sm">{model.model}</code>
+        {!model.is_enabled && <Badge tone="outline">Switched off</Badge>}
+      </p>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
+        <TestButton slot={model.slot} />
+      </div>
+      <details>
+        <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep">
+          Change the {title.toLowerCase()}
+        </summary>
+        <form
+          // Fills in the fields again when another service was chosen.
+          key={JSON.stringify(model)}
+          className="mt-2 grid gap-4"
+          onSubmit={(event) => {
+            event.preventDefault()
+            save.mutate(new FormData(event.currentTarget))
+          }}
+        >
+          <div className="grid gap-4 sm:grid-cols-2">
+            <Select
+              label="Provider"
+              name="provider"
+              defaultValue={model.provider}
+              options={[
+                ['openai', 'OpenAI'],
+                ['compatible', 'Groq or another compatible service'],
+                ...(isText ? [] : [['builtin', 'Built into Supabase (free)'] as const]),
+              ]}
+            />
             <TextField
-              label="Output price"
-              name="output_usd"
+              label="Model ID"
+              name="model"
+              required
+              minLength={2}
+              maxLength={100}
+              defaultValue={model.model}
+              hint="Exactly as in the provider’s documentation."
+            />
+            <TextField
+              label="Input price"
+              name="input_usd"
               type="number"
               min={0}
               step={0.0001}
               required
-              defaultValue={model.output_usd}
+              defaultValue={model.input_usd}
             />
-          )}
-          {isText && (
             <TextField
-              label="Longest answer (tokens)"
-              name="max_output_tokens"
+              label="Cached input price"
+              name="cached_usd"
               type="number"
-              min={500}
-              max={32000}
+              min={0}
+              step={0.0001}
               required
-              defaultValue={model.max_output_tokens}
-              hint="Includes the model’s own thinking."
+              defaultValue={model.cached_usd}
             />
-          )}
-        </div>
-        <Choice name="is_enabled" defaultChecked={model.is_enabled}>
-          Use this model
-        </Choice>
-        <ActionError error={save.error} />
-        {save.isSuccess && <Notice tone="success">Saved.</Notice>}
-        <Button
-          type="submit"
-          variant="secondary"
-          busy={save.isPending}
-          className="justify-self-start"
-        >
-          Save {title.toLowerCase()}
-        </Button>
-      </form>
+            {isText && (
+              <TextField
+                label="Output price"
+                name="output_usd"
+                type="number"
+                min={0}
+                step={0.0001}
+                required
+                defaultValue={model.output_usd}
+              />
+            )}
+            {isText && (
+              <TextField
+                label="Longest answer (tokens)"
+                name="max_output_tokens"
+                type="number"
+                min={500}
+                max={32000}
+                required
+                defaultValue={model.max_output_tokens}
+                hint="Includes the model’s own thinking."
+              />
+            )}
+            {isText ? (
+              <TextField
+                label="Longest question (tokens)"
+                name="max_input_tokens"
+                type="number"
+                min={0}
+                max={1000000}
+                required
+                defaultValue={model.max_input_tokens}
+                hint="With earlier messages and sources. 0 means no limit."
+              />
+            ) : (
+              <TextField
+                label="Least similarity"
+                name="min_similarity"
+                type="number"
+                min={0}
+                max={1}
+                step={0.01}
+                required
+                defaultValue={model.min_similarity}
+                hint="Raise it if the tutor cites sources that do not fit the question."
+              />
+            )}
+          </div>
+          <Choice name="is_enabled" defaultChecked={model.is_enabled}>
+            Use this model
+          </Choice>
+          <ActionError error={save.error} />
+          {save.isSuccess && <Notice tone="success">Saved.</Notice>}
+          <Button
+            type="submit"
+            variant="secondary"
+            busy={save.isPending}
+            className="justify-self-start"
+          >
+            Save {title.toLowerCase()}
+          </Button>
+        </form>
+      </details>
     </Card>
   )
 }
@@ -298,6 +438,7 @@ type Report = {
   resolution: string
   created_at: string
   question_id: string | null
+  exam_question_id: string | null
 }
 const SIZE = 20
 
@@ -348,9 +489,21 @@ export function ReportsPage() {
                     <Card>
                       <p className="flex flex-wrap items-center gap-2 text-sm text-slate">
                         <Badge tone="outline">
-                          {report.question_id ? 'Question' : 'Tutor answer'}
+                          {report.exam_question_id
+                            ? 'Important question'
+                            : report.question_id
+                              ? 'Question'
+                              : 'Tutor answer'}
                         </Badge>
                         {formatDateTime(report.created_at)}
+                        {report.exam_question_id && (
+                          <Link
+                            to={`/admin/important-questions?question=${report.exam_question_id}`}
+                            className="font-semibold text-teal-deep underline underline-offset-4"
+                          >
+                            Open the question
+                          </Link>
+                        )}
                       </p>
                       <p className="mt-2 font-semibold break-words text-navy">{report.reason}</p>
                       <blockquote

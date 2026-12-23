@@ -21,23 +21,49 @@ afterAll(() => d.close())
 const denied = /permission|not allowed|row-level security|cannot|do not|only/i
 
 describe('visitors who are not signed in', () => {
-  it('can read the platform notice and nothing else', async () => {
-    expect(await d.as(null, 'select notice from platform_settings')).toHaveLength(1)
+  const open = {
+    platform_settings: 'notice',
+    universities: 'id, name, short_name',
+    programmes: 'id, branch, slug',
+    syllabus_versions: 'id, label, source_url, verification',
+    subjects: 'id, name, code',
+    question_sets: 'id, title, verification',
+    important_questions: 'id, prompt, answer',
+    subject_question_sets: 'subject_id, set_id',
+  }
+
+  it('can read the notice, the papers and the important questions, and nothing else', async () => {
+    for (const [table, columns] of Object.entries(open)) {
+      const rows = await d.as(null, `select ${columns} from ${table} limit 1`)
+      expect(rows, table).toHaveLength(1)
+    }
     const tables = await d.setup<{ tablename: string }>(
-      `select tablename from pg_tables where schemaname = 'public' and tablename <> 'platform_settings'`,
+      `select tablename from pg_tables where schemaname = 'public' and tablename <> all ($1)`,
+      [Object.keys(open)],
     )
-    expect(tables.length).toBeGreaterThan(30)
+    expect(tables.length).toBeGreaterThan(24)
     for (const { tablename } of tables) {
       await expect(d.as(null, `select 1 from ${tablename}`), tablename).rejects.toThrow(denied)
     }
   })
 
-  it('cannot call any function', async () => {
+  it('cannot see who checked something, or change anything they can read', async () => {
+    for (const table of ['syllabus_versions', 'question_sets'])
+      await expect(d.as(null, `select verified_by from ${table}`), table).rejects.toThrow(denied)
+    for (const table of Object.keys(open)) {
+      await expect(d.as(null, `delete from ${table}`), table).rejects.toThrow(denied)
+      await expect(d.as(null, `insert into ${table} default values`), table).rejects.toThrow(denied)
+    }
+    await expect(d.as(null, `update important_questions set answer = 'x'`)).rejects.toThrow(denied)
+    await expect(d.as(null, `update programmes set branch = 'x'`)).rejects.toThrow(denied)
+  })
+
+  it('can call only the two functions that read papers', async () => {
     const functions = await d.setup<{ name: string }>(
-      `select p.oid::regprocedure::text as name from pg_proc p where pronamespace = 'public'::regnamespace
-         and has_function_privilege('anon', p.oid, 'execute')`,
+      `select p.proname as name from pg_proc p where pronamespace = 'public'::regnamespace
+         and has_function_privilege('anon', p.oid, 'execute') order by 1`,
     )
-    expect(functions).toEqual([])
+    expect(functions.map((f) => f.name)).toEqual(['exam_paper', 'search_papers'])
   })
 })
 
@@ -55,7 +81,7 @@ describe('two-step verification', () => {
     await d.setup(`update auth.mfa_factors set status = 'verified' where user_id = $1`, [person])
     expect(await names('aal1')).toEqual([])
     expect(await names('aal2')).toHaveLength(1)
-    for (const table of ['user_roles', 'student_subjects', 'learning_preferences', 'subjects'])
+    for (const table of ['user_roles', 'student_subjects', 'learning_preferences', 'units'])
       expect(await d.as(person, `select 1 from ${table}`, [], 'aal1'), table).toEqual([])
     for (const action of [`join_class('ABCDEFGH')`, `apply_as_teacher('College', 'Maths')`])
       await expect(d.as(person, `select ${action}`, [], 'aal1')).rejects.toThrow(/not active/)
@@ -168,7 +194,7 @@ describe('students', () => {
       expect(await d.as(asha, `select * from ${table}`), table).toEqual([])
     }
     await d.as(asha, 'update ai_limits set per_day = 5000')
-    expect(await d.setup('select per_day from ai_limits')).toEqual([{ per_day: 40 }])
+    expect(await d.setup('select per_day from ai_limits')).toEqual([{ per_day: 20 }])
     for (const call of ['admin_overview()', 'admin_ai_report(7)', `admin_list_users('')`]) {
       await expect(d.as(asha, `select * from ${call}`), call).rejects.toThrow(denied)
     }

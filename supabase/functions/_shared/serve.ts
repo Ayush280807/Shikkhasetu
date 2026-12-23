@@ -1,13 +1,16 @@
 /** Connects a handler to Supabase's Deno runtime. Only this file reads secrets. */
 import { createClient } from '@supabase/supabase-js'
 import type { Context, Handler } from './http.ts'
-import { compatible, openai } from './provider.ts'
+import { builtin, compatible, openai } from './provider.ts'
 
 declare const Deno: {
   env: { get(name: string): string | undefined }
   serve(handler: (request: Request) => Promise<Response>): void
 }
 declare const EdgeRuntime: { waitUntil(work: Promise<unknown>): void }
+declare const Supabase: {
+  ai: { Session: new (model: string) => { run(text: string, options: object): Promise<number[]> } }
+}
 
 export function serve(handler: Handler) {
   const env = (name: string) => Deno.env.get(name) || undefined
@@ -33,6 +36,10 @@ export function serve(handler: Handler) {
       }
       if (name === 'compatible' && otherKey && otherUrl) {
         return compatible({ baseUrl: otherUrl.replace(/\/$/, ''), apiKey: otherKey })
+      }
+      if (name === 'builtin') {
+        const session = new Supabase.ai.Session('gte-small')
+        return builtin((text) => session.run(text, { mean_pool: true, normalize: true }))
       }
       return null
     },

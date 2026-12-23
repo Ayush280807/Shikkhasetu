@@ -9,9 +9,11 @@ import { db } from '@/lib/supabase'
 export function ReportButton({
   messageId,
   questionId,
+  examQuestionId,
 }: {
   messageId?: number
   questionId?: string
+  examQuestionId?: string
 }) {
   const [open, setOpen] = useState(false)
   const report = useAction(
@@ -21,6 +23,7 @@ export function ReportButton({
           p_reason: reason,
           p_message: messageId ?? null,
           p_question: questionId ?? null,
+          p_exam_question: examQuestionId ?? null,
         }),
       ),
     () => setOpen(false),
@@ -59,7 +62,11 @@ export function ReportButton({
         required
         minLength={3}
         maxLength={1000}
-        hint="An administrator will see this text and your report, but not the rest of your conversation."
+        hint={
+          messageId
+            ? 'An administrator will see this text and your report, but not the rest of your conversation.'
+            : 'An administrator will see the question and your report.'
+        }
       />
       <ActionError error={report.error} />
       <div className="flex gap-3">

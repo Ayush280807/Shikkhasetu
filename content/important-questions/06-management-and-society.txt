@@ -1,0 +1,303 @@
+# Management, economics, law and society papers.
+
+## engineering-economics | Economics for engineers
+> economics for engineers; engineering economics; economics of leather industry; engineering economics estimation and costing
+a* Demand | State the law of demand. | Other things being equal, less is bought when the price rises.
+a Costs | What is an opportunity cost? | The value of the best choice that is given up.
+a* Interest | What does "time value of money" mean? | Money now is worth more than the same amount later, because it can earn.
+a Depreciation | An asset costs ₹1,00,000 and will sell for ₹10,000 after 5 years. Find the yearly straight-line depreciation. | ₹18,000
+a Inflation | What does the consumer price index measure? | Changes in the price of a basket of goods bought by households.
+a Markets | How many sellers does a monopoly have? | One.
+b* Break-even | Fixed cost is ₹2,00,000, price ₹50 and variable cost ₹30 a unit. Find the break-even output and the profit at 15,000 units. | contribution ₹20; 10,000 units; ₹1,00,000; chart
+b* Project choice | A machine costs ₹1,00,000 and gives ₹40,000 a year for 3 years. Find its net present value at 10 %. | factors 0.909, 0.826, 0.751; present value about ₹99,470; NPV about $-$₹530, so reject at 10 %
+b Elasticity | Price rises from ₹10 to ₹12 and demand falls from 100 to 80. Find the price elasticity and explain it. | $-20\ \%$ over $+20\ \%$; $-1$; unit elastic
+b Costs | Explain fixed, variable, marginal, sunk and life-cycle cost. | meaning and one example each
+b Depreciation | Compare straight-line, declining-balance and sum-of-years methods. | formula; first-year charge; effect on tax
+c* Investment | (a) Explain payback, NPV, IRR and benefit-cost ratio. (b) Compare two machines with unequal lives. (c) Which method is best, and why? | limits of payback; equal annual cost; NPV measures added value
+c Markets | (a) Compare perfect competition, monopoly, oligopoly and monopolistic competition. (b) Show equilibrium of demand and supply. (c) What happens after a tax or price limit? | sellers, product, entry; shift of curves; shortage or surplus
+c Accounts | (a) Explain a balance sheet and a profit and loss account. (b) Work four financial ratios from small figures. (c) How is cost estimated in engineering projects? | assets = liabilities + equity; liquidity, profit, debt; unit cost, index, power-sizing
+
+## principles-of-management | Principles of management
+> principles of management; principle of management; principles and practices of management; management concept and practice; fundamentals of management for engineers; principles of management and organizational behavior; entrepreneurship development and business management
+a* Functions | Name the main functions of management. | Planning, organising, staffing, directing and controlling.
+a Thinkers | Who is called the father of scientific management? | F. W. Taylor
+a* Span | What is span of control? | The number of people who report directly to one manager.
+a Planning | What does the S in SMART goals stand for? | Specific.
+b* Thinkers | Compare the ideas of Taylor and Fayol. | shop floor and whole firm; time study; 14 principles
+b Planning | Explain the steps of planning and its limits. | aims, choices, plan, budget, review; time, cost, change
+b* Organisation | Compare line, functional, line-and-staff and matrix structures. | chart; authority; use
+b Decisions | Describe the steps of rational decision making and what limits it. | problem, options, choice, review; bounded rationality
+c* Control and motivation | (a) Explain the steps of control. (b) Compare Maslow's and Herzberg's theories. (c) Apply them to a young engineer's job. | standard, measure, compare, correct; needs; hygiene factors and motivators
+c Leadership | (a) Compare autocratic, democratic and laissez-faire leaders. (b) Explain the managerial grid or situational leadership. (c) Discuss social responsibility of business. | who decides; care for people and production; owners, workers, society
+
+## industrial-management | Industrial management
+> introduction to industrial management; industrial management; modern developments in garment manufacturing process industry 4 0
+a* Work study | What are the two parts of work study? | Method study and work measurement.
+a Layout | Which layout suits continuous mass production? | Product (line) layout.
+a* Inventory | Yearly demand is 1200, ordering cost ₹100 and holding cost ₹6 a unit. Find the economic order quantity. | 200 units
+a Quality | Which chart is used for the number of defects? | c chart
+b* Time study | Observed time is 0.8 minute, rating 110 % and allowance 15 % of normal time. Find the standard time. | normal 0.88; standard 1.012 minutes; use for wages and planning
+b Layout | Compare process, product, cellular and fixed-position layouts. | flow, flexibility, handling, examples
+b* Inventory | Explain ABC analysis and just-in-time supply. | few costly items; close control; low stock, reliable suppliers
+b Wages | Compare time rate, piece rate and incentive plans. | quality, effort, fairness; one sum
+c* Productivity | (a) Define productivity and ways to raise it. (b) Explain method study with its steps and charts. (c) Give an example from a workshop. | output ÷ input; select, record, examine, develop, install; flow and man-machine charts
+c Plant | (a) List factors in plant location. (b) Compare two sites by break-even analysis. (c) Explain preventive and breakdown maintenance. | material, market, labour, law; fixed and variable cost; bath-tub curve
+
+## organisational-behaviour | Organisational behaviour
+> organizational behavior; organization behavior; human resource development and organizational behavior; human resource development and organization behavior; management i organizational behavior; principles of management and organizational behavior; industrial psychology and organizational behavior; industrial sociology
+a* Motivation | What is at the top of Maslow's pyramid of needs? | Self-actualisation.
+a Personality | Name the "Big Five" personality traits. | Openness, conscientiousness, extraversion, agreeableness and neuroticism.
+a* Groups | Name Tuckman's stages of group growth. | Forming, storming, norming, performing (and adjourning).
+a Perception | What is stereotyping? | Judging a person only by the group they belong to.
+b* Motivation | Compare Theory X and Theory Y, and explain Vroom's expectancy theory. | view of workers; effort, performance, reward, value
+b Perception | Explain the process of perception and four errors in it. | select, organise, interpret; halo, stereotype, projection, recency
+b* Conflict | Explain five styles of handling conflict. | compete, avoid, accommodate, compromise, collaborate; when to use each
+b Learning | Explain classical and operant conditioning at work. | link of signals; reward and punishment; schedules
+c* Groups and teams | (a) Compare groups and teams. (b) Explain group cohesion and groupthink. (c) How would you build a strong project team? | shared goal; pressure to agree; roles, trust, review
+c Change and stress | (a) Why do people resist change? (b) Explain Lewin's model. (c) Discuss causes and management of stress at work. | habit, fear; unfreeze, change, refreeze; load, support, rest
+c Culture and power | (a) Explain organisational culture. (b) Describe the bases of power. (c) Discuss trade unions and worker participation. | values and stories; reward, legal, expert, referent, coercive; joint councils
+
+## human-resource-management | Human resource management
+> human resource management; human resource development; human resource development and organizational behavior; human resource development and organization behavior
+a* Selection | What does a job description list? | The duties, responsibilities and conditions of a job.
+a Training | What is on-the-job training? | Learning by doing the work under guidance.
+a* Appraisal | What is 360-degree feedback? | Feedback from seniors, juniors, colleagues and often customers.
+b* Selection | Describe the steps of recruitment and selection. | need, sources, screening, tests, interview, checks, offer
+b Appraisal | Compare rating scales, ranking and management by objectives. | ease, bias, link with goals
+b Training | How are training needs found and results measured? | organisation, task, person; reaction, learning, behaviour, results
+c* Planning | (a) Explain human resource planning. (b) Prepare a plan for a new branch of 50 people. (c) Discuss reasons for staff leaving and how to keep them. | demand and supply forecast; mix of skills; pay, growth, respect
+c Relations | (a) Explain wages and employee benefits. (b) Describe the handling of grievances. (c) Discuss safety, diversity and fairness at work. | base, variable; steps with time limits; policy and committee
+
+## project-management | Project management
+> project management; project management and entrepreneurship
+a* Limits | Name the three classic limits of a project. | Scope, time and cost.
+a Planning | What is a work breakdown structure? | A tree that splits the project into smaller pieces of work.
+a* Networks | What is the critical path? | The longest path through the network; it fixes the shortest project time.
+b* Earned value | Planned value is ₹100 lakh, earned value ₹80 lakh and actual cost ₹90 lakh. Find CPI and SPI. | 0.89 and 0.80; over cost and behind time
+b Networks | Compare PERT and CPM, and explain crashing. | uncertain or known times; extra cost to save time on the critical path
+b Risk | Explain how project risks are found and handled. | list, chance and effect, response, owner, review
+c* Planning | (a) Describe the life cycle of a project. (b) Draw a network for 8 activities and find the critical path and floats. (c) Show it on a Gantt chart. | start, plan, do, control, close; forward and backward pass; bars and links
+c Feasibility | (a) Explain market, technical, financial and social feasibility. (b) What goes into a detailed project report? (c) Discuss finance sources. | demand, process, NPV, effects; bank loan, equity, grants
+
+## entrepreneurship | Entrepreneurship
+> entrepreneurship; entrepreneurship development; project management and entrepreneurship; innovation ip management and entrepreneurship; entrepreneurship development for food technologists; entrepreneurship development and business management; plant layout and entrepreneurship for leather sector
+a* Basics | How does an entrepreneur differ from a manager? | An entrepreneur starts the venture and bears its risk; a manager runs it for others.
+a Finance | What is an angel investor? | A person who puts their own money into a young company.
+a* Classes | On which two measures are Indian MSMEs classified? | Investment in plant and machinery (or equipment) and yearly turnover.
+a Models | What is a minimum viable product? | The simplest version that lets you learn from real customers.
+b* Plan | What does a business plan contain? | idea, market, product, team, money, risks
+b Ideas | How do you find and test a business idea? | problem, interviews, trial sale; opportunity against idea
+b* Ownership | Compare sole proprietorship, partnership, LLP and private company. | liability, tax, control, legal steps
+b Support | Describe help for start-ups in India. | incubators, Startup India, MSME schemes, bank loans; conditions
+c* Business model | (a) Explain the business model canvas. (b) Fill it for a small venture in your own branch. (c) Find its break-even sales. | nine blocks; customers and value; fixed cost ÷ contribution
+c Growth | (a) Compare stages of start-up finance. (b) Why do many start-ups fail? (c) Discuss social and women's entrepreneurship. | own money, seed, venture; no need, cash, team; examples and barriers
+
+## research-methodology | Research methodology
+> research methodology; research methodologies
+a* Basics | What is a hypothesis? | A testable statement about the relation between variables.
+a Sampling | In which sampling does every member have an equal chance? | Simple random sampling.
+a* Ethics | What is fabrication in research? | Making up data or results.
+a Papers | What does peer review mean? | Checking of a paper by experts before it is published.
+b* Problem | How is a good research problem chosen? | gap, interest, resources, value; clear question
+b Review | Explain the steps of a literature review. | keywords, databases, reading, notes, gap
+b* Sampling | Compare random, stratified, cluster and convenience sampling. | method, cost, bias
+b Types | Compare basic and applied, and qualitative and quantitative research. | aim, data, method; examples
+c* Design | (a) What is a research design? (b) Compare completely randomised, block and factorial designs. (c) Plan an experiment with controls for your own branch. | variables; error reduction; replication and random order
+c Report | (a) Describe the structure of a thesis or paper. (b) Explain citation and plagiarism checks. (c) How are tables, figures and results presented honestly? | introduction, method, results, discussion; style; units, error, all data
+
+## philosophical-thoughts | Introduction to philosophical thoughts
+> introduction to philosophical thoughts
+a* Branches | Which branch of philosophy studies knowledge? | Epistemology.
+a Western thought | Who wrote "I think, therefore I am"? | René Descartes
+a* Indian thought | What is the first noble truth of Buddhism? | Life involves suffering (duhkha).
+b* Knowledge | Compare rationalism and empiricism. | reason and experience; Descartes and Locke; Kant's middle way
+b Indian schools | Explain the means of knowledge (pramana) in Nyaya. | perception, inference, comparison, testimony; example with smoke and fire
+b Ethics | Compare duty ethics and utilitarian ethics. | rule and result; one case
+c* Schools | (a) Compare orthodox and heterodox Indian schools. (b) Explain the main ideas of Vedanta and Buddhism. (c) What do they say about a good life? | view of the Vedas; self and no-self; conduct and freedom
+c Science and society | (a) How does philosophy of science separate science from non-science? (b) Discuss free will. (c) Apply ethical ideas to artificial intelligence. | tests that could prove a claim false; causes and choice; duty, harm, fairness
+
+## cyber-law | Cyber law and ethics
+> cyber law and ethics; cyber law ethics; cyber law and ipr; cyber law and cyber crime; cyber security law and ethics
+a* IT Act | In which year was India's Information Technology Act passed? | 2000
+a Offences | Which section of the IT Act deals with identity theft? | Section 66C
+a* Court cases | Which section of the IT Act did the Supreme Court strike down in Shreya Singhal v. Union of India (2015)? | Section 66A
+a Agencies | What does CERT-In do? | It is the national agency that responds to computer security incidents.
+b* IT Act | State the aims of the IT Act and the main change made in 2008. | legal value of electronic records and signatures; new offences, data protection, intermediaries
+b Signatures | How does the law treat electronic signatures? | proof of signer and content; certifying authorities
+b* Offences | Explain hacking, phishing, stalking and cyber terrorism with the law on each. | sections 66, 66C and 66D, 66F; other criminal law; proof
+b Intermediaries | What is the safe harbour of intermediaries? | section 79; due care; removal after an order
+c* Cyber crime | (a) Classify cyber crimes. (b) Describe how a complaint is made and examined. (c) Discuss problems of place and jurisdiction. | person, property, State; portal and 1930; servers abroad, treaties
+c Privacy and ethics | (a) Explain the main ideas of the Digital Personal Data Protection Act, 2023. (b) Discuss freedom of speech online. (c) Write a code of conduct for a college network. | consent, purpose, duties, rights; reasonable limits; fair use, respect, reporting
+
+## intellectual-property | Intellectual property rights
+> cyber law and ipr; ethics and ipr; bioethics and ipr in biotechnology; innovation ip management and entrepreneurship
+a* Patents | How long does an Indian patent last? | 20 years from the date of filing.
+a Trade marks | For how long is a trade mark registered at a time in India? | 10 years, and it can be renewed.
+a* Indications | What does a geographical indication show? | That a product has qualities or fame linked to its place, such as Darjeeling tea.
+b* Patents | State the three conditions for a patent and four things that cannot be patented in India. | new, inventive, useful in industry; discoveries, methods of farming, plants and animals, mere new form
+b Types | Compare patent, copyright, trade mark, design and trade secret. | what is protected; time; registration
+b Filing | Describe the steps of a patent application. | search, provisional, complete, publication, examination, grant
+c* Case study | (a) Discuss the turmeric or neem case. (b) What does it teach about prior art? (c) How is traditional knowledge protected now? | cancelled patent; written proof; digital library, benefit sharing
+c Ethics and policy | (a) Discuss patents on medicines and public health. (b) Explain compulsory licences. (c) Discuss open source and creative commons. | access and reward; conditions; freedom with terms
+
+## soft-skills | Soft skills and personal communication
+> soft skill; soft skill and interpersonal communication; soft skills and interpersonal communication; soft skills and personality development; personality development; business communication and value science
+a* Awareness | What does SWOT stand for? | Strengths, weaknesses, opportunities and threats.
+a Listening | What is active listening? | Giving full attention, checking what you understood, and responding.
+a* Body language | Give two signs of open body language. | For example, relaxed arms and steady, friendly eye contact.
+a Time | What does the Eisenhower matrix sort tasks by? | Urgency and importance.
+b* Communication | Explain verbal, non-verbal and written communication with barriers to each. | words, tone, body; noise, culture, hurry; feedback
+b Self | Explain the Johari window. | open, blind, hidden, unknown; feedback and sharing
+b* Teams | What makes teamwork succeed? Describe roles in a student project. | clear aim, roles, trust, review
+b Feelings | Explain emotional intelligence and its parts. | self-awareness, self-control, motivation, empathy, social skill
+c* Interviews | (a) How do you prepare for a job interview? (b) Answer "Tell me about a problem you solved" with the STAR method. (c) Discuss group discussion skills. | company, CV, questions; situation, task, action, result; listen, add, sum up
+c Work life | (a) Write an e-mail that politely refuses a request. (b) Explain negotiation and conflict handling. (c) Make a weekly time plan for a student. | reason and option; shared interest; fixed work, study blocks, rest
+
+## economic-policies | Economic policies in India
+> economic policies in india
+a* Reforms | What does LPG stand for in the reforms of 1991? | Liberalisation, privatisation and globalisation.
+a Planning | Which body replaced the Planning Commission in 2015? | NITI Aayog
+a* Taxes | When was the Goods and Services Tax introduced in India? | 1 July 2017
+a Banking | What is the repo rate? | The rate at which the Reserve Bank lends to banks for a short time.
+b* Reforms | Explain the reasons for the 1991 reforms and their results. | payments crisis; open trade, less licensing; growth and gaps
+b Policy | Compare fiscal and monetary policy. | budget and taxes; interest and money supply; who decides
+b Agriculture | Discuss the Green Revolution. | seeds, water, fertiliser; output; regional and soil effects
+c* Problems | (a) Explain poverty and unemployment in India. (b) Describe two government programmes. (c) Suggest measures with reasons. | measures and types; work guarantee, skills; growth, education, health
+c Trade and industry | (a) Discuss industrial policy since Independence. (b) Explain foreign direct investment and the WTO. (c) What is meant by inclusive growth? | public sector, licences, reform; gains and risks; shared benefits
+
+## business-strategy | Business strategy
+> business strategy
+a* Analysis | Name Porter's five forces. | Rivalry, new entrants, substitutes, power of buyers and power of suppliers.
+a Portfolio | In the BCG matrix, what is a "star"? | A business with a high market share in a fast-growing market.
+a Aims | How does a mission differ from a vision? | The mission says what the firm does now; the vision says what it wants to become.
+b* Generic strategies | Explain cost leadership, differentiation and focus. | source of advantage; risk of being in the middle; examples
+b Growth | Explain the Ansoff matrix with a food company. | old and new products and markets; rising risk
+b Value chain | Describe Porter's value chain. | main and support activities; where value and cost arise
+c* Case | (a) Do a SWOT and five-forces analysis for an app-based cab firm. (b) Choose a strategy. (c) How will you measure success? | facts from the case; reason; balanced scorecard
+c Change | (a) Explain core competence. (b) Compare merger, joint venture and own growth. (c) Why do strategies fail in practice? | hard to copy; speed, control, cost; people, structure, money
+
+## accounting-finance | Accounting and financial management
+> financial and cost accounting; financial management; costing and accountancy
+a* Accounts | Write the accounting equation. | Assets = liabilities + owner's equity
+a Entries | Which side of an asset account records an increase? | The debit side.
+a* Ratios | Current assets are ₹6 lakh and current liabilities ₹3 lakh. Find the current ratio. | 2 : 1
+a Capital | What is working capital? | Current assets minus current liabilities.
+b* Journal | Pass journal entries for capital brought in, cash purchase, credit sale and rent paid. | two sides equal; cash and capital; purchases; debtor and sales; rent
+b Costing | Explain direct, indirect, prime and total cost with a cost sheet. | material, labour, expenses; overheads
+b* Capital budgeting | Compare payback, NPV and IRR. | time value; ranking conflict; cash flow, not profit
+b Leverage | Explain operating and financial leverage. | fixed cost; interest; effect on earnings
+c* Final accounts | (a) Prepare a trading account, profit and loss account and balance sheet from a small trial balance. (b) Explain depreciation and outstanding expenses. (c) Compute three ratios. | order of steps; adjustments in two places; gross profit, current, debt-equity
+c Funds | (a) Compare shares, debentures and loans. (b) Find the weighted average cost of capital for equity 60 % at 15 % and debt 40 % at 10 % with tax 30 %. (c) Explain marginal costing in decisions. | risk, control, cost; $0.6\times15+0.4\times7=11.8$ %; contribution, make or buy
+
+## computational-finance | Computational finance and the stock market
+> computational finance and modeling; equity stock market
+a* Risk | What does a beta of 1.5 mean? | The share tends to move 1.5 times as much as the market.
+a Options | What right does a call option give? | To buy an asset at a fixed price by (or on) a date.
+a* Market | Name the two main stock exchanges of India. | BSE and NSE
+a Control | Which body regulates India's securities market? | SEBI
+b* CAPM | Find the expected return if the risk-free rate is 6 %, the market return 12 % and beta 1.5. | $6+1.5(12-6)=15$ %
+b Options | Draw the pay-off of a call and a put, and explain put-call parity. | $\max(S-K,0)$; $C-P=S-Ke^{-rT}$
+b Analysis | Compare fundamental and technical analysis. | value from accounts; patterns of price; limits
+c* Pricing | (a) Explain a one-step binomial option model. (b) State the assumptions of the Black-Scholes model. (c) How does Monte Carlo simulation price an option? | risk-neutral probability; log-normal price, constant volatility; average of discounted pay-offs
+c Portfolio | (a) Explain diversification with two shares. (b) Describe the efficient frontier. (c) Explain primary and secondary markets and the risks for small investors. | correlation below 1; least risk for a return; IPO, trading; no sure profit
+
+## marketing | Marketing and digital marketing
+> principle of marketing and management; digital marketing; supply chain management and food marketing
+a* Mix | Name the four P's of marketing. | Product, price, place and promotion.
+a Segments | What is market segmentation? | Dividing a market into groups of buyers with similar needs.
+a* Digital | An advertisement is shown 2,000 times and clicked 50 times. Find its click-through rate. | 2.5 %
+b* Life cycle | Explain the product life cycle and the strategy at each stage. | start, growth, maturity, decline; price and promotion
+b Buyers | Describe the steps in a buyer's decision. | need, search, compare, buy, afterwards
+b Digital | Compare search engine optimisation and paid search. | time, cost, trust; keywords; measures
+c* Plan | (a) Prepare a marketing plan for a new product in your own field. (b) Explain segmentation, targeting and positioning in it. (c) How is the price fixed? | aim, budget, channels; one clear place in the mind; cost, value, rivals
+c Channels | (a) Compare traditional and digital marketing. (b) Explain social media, e-mail and content marketing. (c) Discuss honest advertising and consumer rights. | reach and measurement; aim of each; true claims, consent
+
+## management-information-systems | Management information systems
+> management information system
+a* Basics | How does information differ from data? | Data are raw facts; information is data processed so that it has meaning.
+a Systems | Which system supports daily transactions? | A transaction processing system.
+a Decisions | What does DSS stand for? | Decision support system.
+b* Levels | Match information systems to levels of management. | operational, tactical, strategic; TPS, MIS, DSS, EIS
+b Development | Describe the system development life cycle. | study, analysis, design, build, test, run
+b Value | What makes information good? | right, complete, timely, relevant, at fair cost
+c* Case | (a) Design an MIS for a hospital or college. (b) List inputs, outputs and users. (c) How is it secured and judged? | modules; reports; rights, backup, benefits
+c Systems | (a) Compare MIS, DSS, ERP and expert systems. (b) Explain how firms gain advantage from information. (c) Discuss ethical problems. | purpose and data; cost, service, speed; privacy, jobs
+
+## behavioural-economics | Behavioural economics
+> behavioral economics
+a* Loss | What is loss aversion? | A loss hurts more than an equal gain pleases.
+a Nudge | What is a default option? | The choice that applies when a person does nothing.
+a Thinkers | Who developed prospect theory? | Daniel Kahneman and Amos Tversky
+b* Prospect theory | Compare expected utility and prospect theory. | final wealth or gains and losses; curve steeper for losses; weights for chances
+b Time | Explain present bias with a saving example. | smaller now over larger later; commitment devices
+b Biases | Explain anchoring, framing and the endowment effect. | first number; words; owned things valued more
+c* Policy | (a) What is a nudge? (b) Design one to raise attendance or saving. (c) Discuss when nudges are unfair. | choice kept free; default, reminder; openness, harm
+c Social preferences | (a) Explain the ultimatum and trust games. (b) What do the results show? (c) How do firms use fairness in pricing? | offers near equal; unfair offers refused; reasons for a rise
+
+## service-science | Service science and operations
+> services science and service operational management
+a* Features | Name four features that make services different from goods. | Intangible, inseparable, variable and perishable.
+a Quality | Name the five dimensions of SERVQUAL. | Reliability, assurance, tangibles, empathy and responsiveness.
+a Design | What does a service blueprint show? | The steps a customer sees and the work behind them.
+b* Quality | Explain the gaps model of service quality. | expected and perceived service; five gaps; closing them
+b Capacity | How can demand and capacity be matched in a clinic? | appointments, price, part-time staff, self-service
+b Queues | Explain the psychology of waiting. | busy time feels shorter; tell the reason; fairness
+c* Design | (a) Draw a blueprint for a hospital visit or food delivery. (b) Mark likely failure points. (c) How will you recover from a failure? | line of visibility; checks; apology, repair, learning
+c Innovation | (a) Explain value co-creation. (b) Discuss service innovation with technology. (c) Compare off-shoring and self-service. | customer takes part; apps, data; cost, control, access
+
+## supply-chain | Supply chain management
+> supply chain management; supply chain management and food marketing
+a* Basics | What is the bullwhip effect? | Changes in orders grow larger as one moves up the supply chain.
+a Logistics | What is reverse logistics? | The flow of goods back from customers for return, repair or recycling.
+a* Stock | What is safety stock for? | Protection against uncertain demand and late supply.
+b* Strategy | Compare push and pull supply chains. | forecast or order; decoupling point; examples
+b Stock | Daily demand is 20, lead time 5 days and safety stock 30. Find the reorder point. | $20\times5+30=130$ units
+b Suppliers | How is a supplier chosen? | quality, cost, time, risk; weighted score
+c* Design | (a) Draw the supply chain of a garment, milk or phone. (b) Find its risks and costs. (c) How does information technology help? | stages and flows; transport, stock; tracking, shared data
+c Bullwhip effect | (a) Explain its causes. (b) Suggest remedies. (c) Discuss green supply chains or cold chains. | forecasts, batches, prices; shared data, small lots; packing, temperature
+
+## production-planning | Production planning and control
+> production planning and control; apparel merchandising costing and production planning
+a* Basics | What does routing decide? | The path and order of operations for a product.
+a Scheduling | Which chart shows jobs as bars on a time scale? | Gantt chart.
+a* Planning | What are the three main inputs of MRP? | Master schedule, bill of materials and stock records.
+b* Sequencing | Order the jobs A(5,2), B(1,6), C(9,7), D(3,8), E(10,4) on two machines by Johnson's rule and find the total time. | B, D, C, E, A; 30 units; idle time
+b Forecasting | Explain moving average and exponential smoothing. | weights; choice of constant; error measures
+b Line balancing | Explain cycle time and balance efficiency with a small example. | time ÷ output; stations; idle time
+c* Planning | (a) Explain aggregate planning with chase and level plans. (b) Compare their costs. (c) Show how an MRP table is worked out. | hire or store; total cost; gross to net, lead time
+c Control | (a) Describe functions of production planning and control. (b) Explain just-in-time and kanban. (c) How are progress and delays followed? | plan, route, schedule, dispatch, follow up; cards, small lots; reports
+
+## quality-management | Quality management and reliability
+> total quality management; quality control and reliability engineering; apparel quality assurance; statistical quality control in textile; statistical quality control in apparel; applied statistics and quality control
+a* Tools | Which quality tool is also called the fishbone diagram? | The cause-and-effect (Ishikawa) diagram.
+a Six Sigma | What does DMAIC stand for? | Define, measure, analyse, improve and control.
+a* Reliability | Two parts with reliability 0.9 and 0.95 work in series. Find the system reliability. | 0.855
+a Charts | Which control chart suits the fraction of defective items? | p chart
+b* Control charts | For samples of 5, the grand mean is 50 and the mean range 4. Find the control limits of the $\bar X$ chart ($A_2=0.577$). | $50\pm2.31$; 47.69 and 52.31; signs of trouble
+b Sampling | Explain an operating characteristic curve with producer's and consumer's risk. | chance of acceptance; AQL and LTPD; ideal curve
+b* Quality thinkers | Compare the ideas of Deming, Juran and Crosby. | 14 points and PDCA; trilogy; zero defects
+b Reliability | Explain the bath-tub curve and find the reliability of two parallel parts of 0.9 each. | early, random, wear-out failures; 0.99
+c* Tools | (a) Explain the seven quality tools. (b) Use a Pareto chart on a table of defects. (c) Describe quality circles, 5S and kaizen. | check sheet to scatter; few vital causes; small steady steps
+c Systems | (a) Explain ISO 9001 and audits. (b) Describe the costs of quality. (c) Compare process capability indices $C_p$ and $C_{pk}$ with a sum. | documents, review; prevention, appraisal, failure; spread and centring
+
+## education-technology-society | Education, technology and society
+> education technology and society
+a* Learning | Name the first and last levels of the revised Bloom's taxonomy. | Remember and create.
+a Technology | What is blended learning? | A mix of classroom and online learning.
+a Society | What is the digital divide? | The gap between people who have good access to digital technology and those who do not.
+b* Theories | Compare behaviourism, cognitivism and constructivism. | response; mental process; building knowledge; example lesson
+b Media | How should a teacher choose learning media? | aim, learners, access, cost, feedback
+b Society | How do education and technology change society, and the other way round? | jobs, equality; needs and policy
+c* Design | (a) Plan a lesson with technology for a rural school. (b) How will you test learning? (c) What will you do when the internet fails? | aim, activity, assessment; offline material
+c Issues | (a) Discuss online courses and open resources. (b) Explain ethics of student data. (c) Discuss artificial intelligence as a tutor. | reach, completion; consent; help, errors, human teacher
+
+## indian-music | Indian music system
+> indian music system
+a* Notes | Name the seven notes (swaras) of Indian music. | Sa, Re, Ga, Ma, Pa, Dha, Ni
+a Rhythm | How many beats has Teentaal? | 16
+a* Styles | Name the two main systems of Indian classical music. | Hindustani and Carnatic.
+b* Raga | What is a raga? Explain with one example. | ascending and descending notes; main notes; mood and time
+b Instruments | Classify Indian instruments into four groups. | string, wind, skin, solid; two examples of each
+b Styles | Compare dhrupad and khayal. | form, tempo, freedom
+c* Systems | (a) Compare Hindustani and Carnatic music. (b) Explain tala with two examples. (c) Describe the work of two great musicians. | raga names, form; cycle, first beat; life and gift
+c Music and science | (a) Explain pitch, loudness and timbre. (b) How does a sitar or tabla make sound? (c) Discuss Rabindrasangeet or folk music of Bengal. | frequency, amplitude, overtones; string and membrane; words, region, themes

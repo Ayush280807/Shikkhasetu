@@ -1,0 +1,256 @@
+# Core computer science papers.
+
+## data-structures | Data structures
+> data structure and algorithms; data structure and algorithm; computer programming and data structures
+a* Complexity | What is the worst-case time of binary search on $n$ sorted items? | $O(\log n)$
+a Stacks | Which data structure is used to evaluate a postfix expression? | A stack.
+a* Queues | In a circular queue of size $n$ that keeps one place empty, when is the queue full? | When `(rear + 1) % n == front`.
+a Trees | What is the maximum number of nodes in a binary tree of height $h$, if the root has height 0? | $2^{h+1}-1$
+a* Hashing | What is a collision in hashing? | Two different keys get the same hash address.
+a Sorting | Which of merge sort and quick sort is stable in its usual form? | Merge sort.
+b* Stacks | Convert `A + B * (C - D) / E` to postfix with a stack and show each step. | operator priority; stack contents; result `A B C D - * E / +`
+b* Linked lists | Write an algorithm to reverse a singly linked list and give its cost. | three pointers; change each link; $O(n)$ time and $O(1)$ extra space
+b Arrays | Derive the address formula for a two-dimensional array in row-major order. | base address; full rows before; elements in the row; $B+w[(i-L_1)n+(j-L_2)]$
+b Trees | The inorder of a tree is D B E A F C and its preorder is A B D E C F. Draw the tree. | the root is first in preorder; split the inorder; left subtree B with D and E; right subtree C with left child F
+b Hashing | Insert 23, 43, 13, 27 into a table of size 10 with $h(k)=k \bmod 10$, using linear probing and then chaining. | 23 at 3, 43 at 4, 13 at 5, 27 at 7; chain at 3; primary clustering
+b Heaps | Explain how a max-heap is built from 4, 10, 3, 5, 1. | complete binary tree; heapify from the last parent; result 10, 5, 3, 4, 1; $O(n)$
+c* Search trees | (a) Define a binary search tree and insert 50, 30, 70, 20, 40, 60, 80. (b) Explain deletion in the three cases. (c) Why are AVL trees needed? Show one rotation. | ordering rule; leaf, one child, two children with the inorder successor; worst-case height $n$; balance factor and LL or LR rotation
+c* Sorting | (a) Explain quick sort with an example. (b) Derive its best and worst cost. (c) Compare quick, merge, heap and insertion sort. | partition round a pivot; $T(n)=2T(n/2)+n$ and $T(n)=T(n-1)+n$; memory, stability, nearly sorted input
+c Graphs | (a) Compare adjacency matrix and adjacency list. (b) Write BFS and DFS and trace both on a graph of 6 vertices. (c) Give two uses of each. | space $n^2$ and $n+e$; queue and stack; $O(V+E)$; shortest path in edges, cycles, topological order
+c Linked lists | (a) Compare arrays with singly, doubly and circular linked lists. (b) Write insertion and deletion in a doubly linked list. (c) Represent a polynomial with a list and add two polynomials. | random access against easy insertion; both links change; node with coefficient and power; merge by power
+
+## algorithms | Design and analysis of algorithms
+> design and analysis of algorithms; design and analysis of algorithm
+a* Asymptotic notation | What does $f(n)=\Theta(g(n))$ mean? | $f$ is bounded above and below by constant multiples of $g$ for all large $n$.
+a Recurrences | Solve $T(n)=2T(n/2)+n$. | $\Theta(n\log n)$
+a* Greedy method | Which problem type can a greedy method solve exactly: fractional or 0/1 knapsack? | Fractional knapsack.
+a Dynamic programming | What is the time of the Floyd-Warshall algorithm? | $O(V^3)$
+a NP theory | Name the first problem proved to be NP-complete. | Boolean satisfiability (SAT).
+a Backtracking | How many solutions has the 4-queens problem? | 2
+b* Recurrences | State the master theorem and solve $T(n)=4T(n/2)+n$ and $T(n)=3T(n/4)+n\log n$. | compare $f(n)$ with $n^{\log_b a}$; $\Theta(n^2)$; $\Theta(n\log n)$
+b* Greedy method | Build a Huffman code for a:45, b:13, c:12, d:16, e:9, f:5 and find the average length. | join the two smallest each time; total cost 224; 2.24 bits per letter
+b Divide and conquer | Explain Strassen's matrix multiplication and derive its cost. | seven products; $T(n)=7T(n/2)+cn^2$; about $n^{2.81}$
+b Dynamic programming | Find the longest common subsequence of `ABCBDAB` and `BDCABA`. | table and recurrence; length 4; one answer is BCBA
+b Shortest paths | Why does Dijkstra's algorithm fail with negative edges, and how does Bellman-Ford handle them? | a finished vertex may improve; relax all edges $V-1$ times; an extra round shows a negative cycle
+b Lower bounds | Show that sorting by comparison needs at least $\Omega(n\log n)$ comparisons. | decision tree with $n!$ leaves; height at least $\log n!$
+c* Dynamic programming | (a) State the two properties needed for dynamic programming. (b) Find the best order to multiply matrices of sizes 10×30, 30×5, 5×60. (c) Compare dynamic programming with divide and conquer and greedy methods. | optimal substructure, overlapping subproblems; 4500 multiplications for $(AB)C$ against 27000; reuse of answers
+c* NP-completeness | (a) Define P, NP, NP-hard and NP-complete. (b) Explain polynomial-time reduction. (c) Show that vertex cover is NP-complete, starting from clique. | checking in polynomial time; reduction direction; complement graph and $|V|-k$
+c Minimum spanning trees | (a) Explain Kruskal's and Prim's algorithms with one graph. (b) Prove that the greedy choice is safe. (c) Give their costs with suitable data structures. | cut property; union-find $O(E\log V)$; heap $O(E\log V)$
+c Backtracking and branch and bound | (a) Solve the 4-queens problem with a state-space tree. (b) Explain branch and bound for the travelling salesman problem. (c) Compare the two methods. | pruning; lower bound; depth-first search against best-first search
+
+## advanced-algorithms | Advanced algorithms
+> advanced algorithms
+a* Amortised analysis | Name the three methods of amortised analysis. | Aggregate, accounting and potential methods.
+a Flows | What is the value of a maximum flow equal to? | The capacity of a minimum cut.
+a Randomised algorithms | How do Las Vegas and Monte Carlo algorithms differ? | Las Vegas is always correct with random time; Monte Carlo has fixed time and may be wrong with small probability.
+a Strings | What is the matching time of the Knuth-Morris-Pratt algorithm? | $O(n+m)$
+b* Amortised analysis | Show that a dynamic array that doubles has constant amortised insertion cost. | total copies less than $2n$; three units per insertion; potential function
+b Flows | Find a maximum flow in a small network with the Ford-Fulkerson method. | residual graph; augmenting path; stop when no path is left; check with a cut
+b Approximation | Give a 2-approximation for vertex cover and prove its bound. | take both ends of an uncovered edge; chosen edges form a matching; the optimum needs one end of each
+b FFT | How does the fast Fourier transform multiply two polynomials quickly? | evaluate at roots of unity; multiply; inverse transform; $O(n\log n)$
+c* Network flow | (a) Prove the max-flow min-cut theorem. (b) Explain the Edmonds-Karp method and its cost. (c) Solve bipartite matching with flow. | three equal statements; shortest augmenting paths, $O(VE^2)$; source and sink with unit capacities
+c String matching | (a) Build the prefix table for `ababaca`. (b) Trace KMP on a text. (c) Compare it with Rabin-Karp and the naive method. | table 0 0 1 2 3 0 1; no step back in the text; rolling hash
+c Randomised algorithms | (a) Analyse randomised quick sort. (b) Explain the Miller-Rabin primality test. (c) What is a skip list? | expected $O(n\log n)$; error at most $1/4$ per round; levels by coin tossing, expected $O(\log n)$ search
+
+## parallel-algorithms | Parallel and distributed algorithms
+> parallel and distributed algorithms; parallel distributed algorithms
+a* Speed-up | State Amdahl's law. | $S=\dfrac{1}{(1-p)+p/n}$, where $p$ is the parallel share and $n$ the number of processors.
+a Models | What does EREW stand for in the PRAM model? | Exclusive read, exclusive write.
+a Efficiency | If 8 processors give a speed-up of 6, what is the efficiency? | 75 %
+b* PRAM | Explain the PRAM model and its four variants. | shared memory; EREW, CREW, ERCW, CRCW; rules for write conflicts
+b Prefix sums | Describe a parallel prefix-sum algorithm and give its time and work. | up-sweep and down-sweep; $O(\log n)$ time, $O(n)$ work
+b Networks | Compare mesh, ring and hypercube by diameter and degree. | $2(\sqrt n-1)$, $\lfloor n/2\rfloor$, $\log n$; links per node
+c* Parallel sorting | (a) Explain odd-even transposition sort. (b) Describe bitonic sort. (c) Compare their time and cost with sequential sorting. | $n$ phases; $O(\log^2 n)$ steps; cost optimality
+c Distributed algorithms | (a) Explain leader election with the ring and bully algorithms. (b) Describe a distributed minimum spanning tree method. (c) What is message complexity? | ids passed round; highest id wins; fragments joined by the lightest edge; number of messages
+
+## computer-organisation | Computer organisation
+> computer organization; computer organization and architecture; fundamentals of digital computer
+a* Number systems | Write $-6$ in 8-bit two's complement. | 11111010
+a Memory | Why is DRAM refreshed? | Its bits are charges on small capacitors that leak away.
+a* Addressing modes | In which addressing mode is the operand part of the instruction itself? | Immediate mode.
+a Floating point | How many exponent bits has the IEEE 754 single-precision format? | 8 (with a bias of 127).
+a Input and output | What does DMA stand for? | Direct memory access.
+a Control unit | Which control unit is easier to change: hardwired or microprogrammed? | Microprogrammed.
+b* Floating point | Represent $-12.5$ in IEEE 754 single precision. | $-1.1001\times2^3$; exponent 130 = 10000010; sign 1; result C1480000 in hexadecimal
+b* Multiplication | Multiply $+7$ by $-3$ with Booth's algorithm. | rules for bit pairs; add, subtract, arithmetic shift; $-21$
+b Instruction cycle | Explain fetch, decode, execute and interrupt cycles with register transfers. | PC, MAR, MDR, IR; micro-operations; check for interrupt
+b Addressing modes | Explain six addressing modes with one example of each. | immediate, direct, indirect, register, indexed, relative; effective address
+b Input and output | Compare programmed I/O, interrupt-driven I/O and DMA. | CPU waiting; service routine; block transfer and cycle stealing
+c* Cache memory | (a) Explain direct, associative and set-associative mapping. (b) A 16 KB direct-mapped cache has 16-byte blocks and 32-bit addresses. Find the tag, line and offset bits. (c) Find the average access time for hit ratio 0.95, cache 2 ns and memory 100 ns more on a miss. | mapping diagrams; offset 4, line 10, tag 18; $2+0.05\times100=7$ ns
+c Arithmetic unit | (a) Design a 4-bit carry look-ahead adder. (b) Compare its delay with a ripple-carry adder. (c) Explain restoring division with an example. | generate and propagate; constant levels against $n$ stages; shift, subtract, restore
+c Control unit | (a) Compare hardwired and microprogrammed control. (b) Explain horizontal and vertical microinstructions. (c) Describe the memory hierarchy and virtual memory. | logic against control memory; width and speed; cost, size, speed; page table and TLB
+
+## computer-architecture | Computer architecture
+> computer architecture; advanced computer architecture; computer organization and architecture
+a* Pipelining | What is the ideal speed-up of a $k$-stage pipeline for many instructions? | $k$
+a Hazards | Name the three kinds of pipeline hazard. | Structural, data and control hazards.
+a* Classification | In Flynn's classification, what is SIMD? | Single instruction stream, multiple data streams.
+a Performance | Write CPU time in terms of instruction count, CPI and clock rate. | Instruction count × CPI ÷ clock rate
+a RISC | Which instructions access memory in a load-store architecture? | Only load and store instructions.
+b* Pipelining | A 5-stage pipeline has a 2 ns clock. Find the time for 100 instructions without stalls and the speed-up over a 10 ns unpipelined machine. | $(5+99)\times2=208$ ns; $1000/208\approx4.8$
+b Hazards | Explain read-after-write, write-after-read and write-after-write hazards and forwarding. | order of access; bypass path; load-use stall
+b* RISC and CISC | Compare RISC and CISC machines. | instruction length, registers, control, compiler work, pipelining
+b Cache coherence | What is the cache coherence problem? Explain the MESI protocol. | two copies differ; modified, exclusive, shared, invalid; snooping
+b Branches | How does a 2-bit branch predictor work and why is it better than a 1-bit one? | four states; one wrong guess does not change the prediction; loops
+c* Instruction-level parallelism | (a) Explain superscalar and VLIW processors. (b) Describe Tomasulo's algorithm. (c) What is the reorder buffer for? | hardware or compiler scheduling; reservation stations and renaming; in-order commit
+c Memory | (a) Explain interleaved memory. (b) Describe three ways to reduce cache misses. (c) Compare write-through and write-back caches. | banks work in overlap; compulsory, capacity, conflict; bandwidth and consistency
+c Multiprocessors | (a) Compare shared-memory and distributed-memory machines. (b) Describe interconnection networks: bus, crossbar, omega, hypercube. (c) Explain vector processing with a loop example. | UMA, NUMA, message passing; cost and blocking; vector registers and chaining
+
+## automata-theory | Formal languages and automata
+> formal language and automata theory; theory of computation
+a* Finite automata | Can every NFA be changed to an equivalent DFA? | Yes, by the subset construction.
+a Regular languages | Is $\{a^nb^n: n\ge0\}$ regular? | No.
+a* Chomsky hierarchy | Which machine accepts context-free languages? | A pushdown automaton.
+a Grammars | When is a grammar ambiguous? | When some string has two different parse trees.
+a Decidability | Is the halting problem decidable? | No.
+a Regular expressions | Write a regular expression for strings over $\{0,1\}$ that end in 01. | $(0+1)^*01$
+b* Finite automata | Design a DFA for binary strings whose value is divisible by 3. | three states for remainders; transition $r\to(2r+b)\bmod3$; start and accept state 0
+b* Pumping lemma | State the pumping lemma for regular languages and prove that $\{a^nb^n\}$ is not regular. | choose $a^pb^p$; the pumped part has only a's; contradiction
+b Minimisation | Explain how to minimise a DFA with the table-filling method. | mark pairs with final and non-final states; repeat; join unmarked pairs
+b Normal forms | Convert $S\to aSb\mid ab$ to Chomsky normal form. | $A\to a$, $B\to b$; $S\to AC\mid AB$; $C\to SB$
+b Machines | Distinguish Moore and Mealy machines and convert a small Mealy machine to a Moore machine. | output on state or transition; split states; one extra output
+c* Pushdown automata | (a) Define a pushdown automaton. (b) Design one for $\{wcw^R\}$. (c) Show how a context-free grammar is changed to a PDA. | seven parts; push, match, empty stack; expand variables and match terminals
+c* Turing machines | (a) Define a Turing machine. (b) Design one for $\{a^nb^nc^n\}$. (c) Explain variants and the Church-Turing thesis. | tape, head, transition function; mark one of each per round; multi-tape and non-deterministic machines have the same power
+c Decidability | (a) Distinguish recursive and recursively enumerable languages. (b) Prove that the halting problem is undecidable. (c) State Rice's theorem and the Post correspondence problem. | always halts or not; diagonal argument; non-trivial properties of languages; undecidable
+
+## compiler-design | Compiler design
+> compiler design
+a* Phases | Which phase of a compiler makes tokens? | Lexical analysis.
+a Parsing | What does LR(1) mean? | Left-to-right scan, rightmost derivation in reverse, one symbol of look-ahead.
+a* Parsing | Can a left-recursive grammar be LL(1)? | No.
+a Code | How many operands at most has a three-address instruction? | Three: two sources and one result.
+a Tools | What does YACC generate? | A parser (LALR).
+b* Phases | Explain the phases of a compiler with the statement `x = a + b * 60`. | tokens; tree; type check; intermediate code; optimised code; target code; symbol table
+b* First and Follow | Find FIRST and FOLLOW for $E\to TE'$, $E'\to+TE'\mid\epsilon$, $T\to id$. | FIRST(E)={id}; FIRST(E')={+, ε}; FOLLOW(E)=FOLLOW(E')={end marker}; FOLLOW(T)={+, end marker}
+b Left recursion | Remove left recursion from $A\to A\alpha\mid\beta$ and left-factor one grammar. | $A\to\beta A'$; $A'\to\alpha A'\mid\epsilon$; common prefix taken out
+b Intermediate code | Write quadruples, triples and indirect triples for `a = b * -c + b * -c`. | temporaries; references by number; pointer list
+b Symbol table | What is kept in a symbol table and how is it organised? | name, type, scope, address; hash table; nested scopes
+c* Bottom-up parsing | (a) Explain shift-reduce parsing and handles. (b) Build the SLR(1) table for $S\to CC$, $C\to cC\mid d$. (c) Compare SLR, LALR and canonical LR parsers. | item sets; goto graph; reductions on FOLLOW; power and table size
+c Optimisation | (a) What are basic blocks and flow graphs? (b) Explain constant folding, common subexpressions, dead code and loop-invariant code. (c) Draw the DAG for a small block. | leaders; one example of each; shared nodes
+c Run-time support | (a) Describe an activation record. (b) Compare static, stack and heap allocation. (c) Explain S-attributed and L-attributed definitions. | parameters, links, locals; recursion; order of evaluation
+
+## operating-systems | Operating systems
+> operating systems; operating system
+a* Processes | How does a thread differ from a process? | Threads of one process share its memory; processes have separate memory.
+a Deadlock | Name the four conditions needed for a deadlock. | Mutual exclusion, hold and wait, no pre-emption, circular wait.
+a* Memory | What is thrashing? | The system spends more time moving pages than running programs.
+a Scheduling | Which scheduling method can leave long jobs waiting for ever? | Shortest job first (or strict priority).
+a Paging | With 4 KB pages, how many offset bits has an address? | 12
+a Disks | Which disk scheduling method works like a lift? | SCAN.
+b* Scheduling | Jobs P1, P2, P3 arrive together with burst times 24, 3 and 3. Find the average waiting time for first-come-first-served and shortest-job-first. | Gantt charts; 17 and 3; convoy effect
+b* Synchronisation | Solve the producer-consumer problem with semaphores. | mutex, empty, full; order of wait calls; a wrong order causes deadlock
+b Page replacement | Count page faults for 7, 0, 1, 2, 0, 3, 0, 4 with 3 frames under FIFO and LRU. | show the frames; 7 faults with FIFO; 6 faults with LRU
+b Processes | Draw the process state diagram and explain a context switch. | new, ready, running, waiting, ended; saved registers in the PCB
+b Paging | Find the effective access time with TLB hit ratio 0.9, TLB time 10 ns and memory time 100 ns. | $0.9\times110+0.1\times210=120$ ns
+b File systems | Compare contiguous, linked and indexed file allocation. | external fragmentation; random access; index block
+c* Deadlock | (a) Explain deadlock prevention, avoidance and detection. (b) Work the banker's algorithm on a 5-process example. (c) How can a system recover? | break one condition; safe sequence; end or roll back a process
+c* Virtual memory | (a) Explain demand paging and the page-fault steps. (b) Compare FIFO, LRU and optimal replacement. (c) What are Belady's anomaly and the working-set model? | valid bit; more frames can give more faults in FIFO; locality
+c Critical section | (a) State the three requirements of a solution. (b) Explain Peterson's algorithm. (c) Solve the readers-writers or dining philosophers problem. | mutual exclusion, progress, bounded waiting; flag and turn; semaphores without deadlock
+
+## object-oriented-programming | Object-oriented programming and Java
+> object oriented programming; object oriented programming and design; object oriented programming language; introduction to java; studies on java
+a* Basics | Name the four main ideas of object-oriented programming. | Encapsulation, abstraction, inheritance and polymorphism.
+a Java | What does the Java compiler produce? | Bytecode for the Java virtual machine.
+a* Inheritance | Can a Java class extend two classes? | No, but it can implement many interfaces.
+a Keywords | What does `final` mean before a method? | The method cannot be overridden.
+a Exceptions | Which block runs whether or not an exception occurs? | `finally`
+a Strings | Which class would you use for a string that changes often in one thread? | `StringBuilder`
+b* Polymorphism | Distinguish method overloading and overriding with code. | same class with different parameters; subclass with the same signature; compile time and run time
+b* Interfaces | Compare an abstract class and an interface. | state, constructors, number allowed; default methods; when to use each
+b Constructors | Explain constructors, `this` and `super` with an example. | no return type; overloading; order of calls
+b Exceptions | Explain checked and unchecked exceptions and write your own exception class. | `throw` and `throws`; extends `Exception`; handling order
+b Threads | Show two ways to create a thread in Java. | extend `Thread`; implement `Runnable`; `start` and `run`; synchronisation
+c* Inheritance | (a) Explain the types of inheritance. (b) Write a program with a `Shape` class and three subclasses that find their area. (c) Explain dynamic method dispatch with it. | reuse; overridden method; reference of the parent type, object decides
+c Threads | (a) Draw the life cycle of a thread. (b) Write a producer-consumer program with `wait` and `notify`. (c) What is a race condition? | states; synchronised methods; shared data without a lock
+c Packages and collections | (a) Explain packages and access modifiers with a table. (b) Compare `ArrayList`, `LinkedList` and `HashMap`. (c) Write a program that counts words in a file. | private, default, protected, public; cost of access and insertion; map from word to count
+
+## python-programming | Python programming
+> introduction to python; advanced programming for real life applications
+a* Data types | Which Python sequence cannot be changed: list or tuple? | Tuple.
+a Slicing | What is `"python"[1:4]`? | `'yth'`
+a* Functions | What is a lambda in Python? | A small unnamed function written as one expression.
+a Generators | Which keyword turns a function into a generator? | `yield`
+b* Collections | Compare list, tuple, set and dictionary with one use of each. | order, change, duplicates, key-value; examples
+b Comprehensions | Write a list comprehension for the squares of even numbers up to 20 and the same with a loop. | `[n*n for n in range(2, 21, 2)]`; readability
+b Exceptions | Show `try`, `except`, `else` and `finally` in reading a file. | order of blocks; `with` closes the file
+b* Decorators | Explain a decorator with a function that measures run time. | function that takes and returns a function; `@` syntax; wrapper
+c* Classes | (a) Explain classes, objects and `self`. (b) Write a `BankAccount` class with checks. (c) Show inheritance and operator overloading. | `__init__`; deposit and withdraw rules; `__add__` and `__str__`
+c Concurrency | (a) Compare threads, processes and `asyncio`. (b) What is the global interpreter lock? (c) Which one suits downloading many files, and which suits heavy calculation? | waiting tasks and CPU tasks; one thread runs bytecode at a time in the usual interpreter; async or threads, processes
+c Data handling | (a) Read a CSV file and find the average of a column. (b) Do the same with pandas. (c) Plot the result and explain one unit test for the function. | loop or `csv` module; `read_csv`, `mean`; axis labels; known input and expected output
+
+## database-systems | Database management systems
+> database management systems; database management system; data base management system; relational database management system; database management system and computer networking
+a* Keys | What is a candidate key? | A minimal set of attributes that identifies each row.
+a Transactions | What does ACID stand for? | Atomicity, consistency, isolation, durability.
+a* Normal forms | When is a relation in BCNF? | When the left side of every non-trivial functional dependency is a super key.
+a SQL | Which clause filters groups after `GROUP BY`? | `HAVING`
+a Indexing | In which nodes does a B+ tree keep its data pointers? | Only in the leaf nodes.
+a Relational algebra | Which operation picks columns? | Projection ($\pi$).
+b* SQL | For `employee(id, name, dept, salary)` write queries for the highest salary in each department and for employees above the average salary. | `GROUP BY dept`; subquery with `AVG`; result columns
+b* Functional dependencies | Find the candidate keys of $R(A,B,C,D)$ with $A\to B$, $B\to C$, $C\to D$. | closure of A is ABCD; A is the only key; transitive dependencies
+b ER model | Draw an ER diagram for a college library and change it to tables. | entities, relationships, cardinality; many-to-many becomes a table; weak entity
+b Architecture | Explain the three-schema architecture and data independence. | external, conceptual, internal; logical and physical
+b Indexing | Compare B-tree and B+ tree indexes. | keys in inner nodes; linked leaves; range queries
+b Serialisability | Test whether r1(A) w2(A) r2(B) w1(B) is conflict serialisable. | precedence graph; edges T1→T2 and T2→T1; a cycle, so it is not
+c* Normalisation | (a) Explain insertion, update and deletion anomalies. (b) Define 1NF, 2NF, 3NF and BCNF with examples. (c) Decompose a given relation to 3NF and test it for lossless join. | partial and transitive dependency; synthesis from a minimal cover; common attribute is a key of one part
+c* Transactions | (a) Explain the ACID properties. (b) Describe two-phase locking and how deadlock is handled. (c) Explain log-based recovery with undo and redo. | growing and shrinking phase; wait-die and wound-wait; write-ahead log and checkpoint
+c Query processing | (a) Explain the steps of query processing. (b) Compare nested-loop, merge and hash join. (c) Show how pushing a selection down reduces cost. | parse, optimise, run; block transfers; smaller intermediate results
+
+## distributed-databases | Distributed databases
+> distributed database management system
+a* Fragmentation | Name the two basic kinds of fragmentation. | Horizontal and vertical.
+a Transparency | What is replication transparency? | The user need not know that several copies exist.
+a Commit | How many phases has the usual atomic commit protocol? | Two (2PC).
+b* Fragmentation | State the three correctness rules of fragmentation with an example. | completeness, reconstruction, disjointness; join or union
+b Queries | How does a semi-join reduce the cost of a distributed join? | send only join values; ship matching rows; compare bytes
+b Deadlock | Explain detection of global deadlock. | local wait-for graphs; central or path-pushing; false deadlock
+c* Two-phase commit | (a) Explain the two-phase commit protocol with its log records. (b) What happens when the coordinator fails? (c) How does the three-phase protocol help? | vote and decision; blocking; pre-commit state
+c Design | (a) Discuss the architecture of a distributed database. (b) Compare full, partial and no replication. (c) Explain concurrency control with locks and timestamps. | client-server and peer; read speed against update cost; primary copy, majority
+
+## distributed-systems | Distributed systems
+> distributed systems; distributed system
+a* Clocks | What does Lamport's "happened before" relation order? | Events by cause: within a process, and send before receive.
+a Transparency | What does location transparency hide? | Where a resource is.
+a* CAP theorem | Which three properties does the CAP theorem speak of? | Consistency, availability and partition tolerance.
+a Calls | What does RPC stand for? | Remote procedure call.
+b* Clocks | Compare Lamport clocks and vector clocks with an example. | update rules; vector clocks detect concurrent events
+b Mutual exclusion | Explain the Ricart-Agrawala algorithm and count its messages. | timestamped request to all; reply or defer; $2(n-1)$ messages
+b Remote calls | Explain the steps of a remote procedure call and its failure semantics. | stubs, marshalling; at-least-once and at-most-once
+b Election | Describe the bully algorithm. | highest number wins; election, answer and coordinator messages
+c* Consistency | (a) Explain strict, sequential, causal and eventual consistency. (b) Describe quorum-based replication. (c) Relate them to the CAP theorem. | examples of reads and writes; $R+W>N$; choice during a partition
+c Fault tolerance | (a) Classify failures. (b) Explain the Byzantine generals problem. (c) Describe checkpointing and the domino effect. | crash, omission, Byzantine; $3f+1$ nodes; coordinated checkpoints
+c File systems | (a) Describe the design of a distributed file system. (b) Compare stateless and stateful servers. (c) Explain the working of HDFS or NFS. | naming, caching, replication; recovery after a crash; blocks and name node
+
+## computer-networks | Computer networks
+> computer networks; computer network; data communication and computer networks; data communication and networks; data communication and telemetry; database management system and computer networking
+a* Layers | Which layer of the OSI model does routing? | The network layer.
+a Addressing | How many usable host addresses has a /26 IPv4 network? | 62
+a* Transport | How many segments does TCP exchange to open a connection? | Three.
+a Data link | Which protocol finds the MAC address for an IP address? | ARP
+a Applications | What is the job of DNS? | It turns names into IP addresses.
+a Channel | State Shannon's capacity formula. | $C=B\log_2(1+S/N)$
+b* Error detection | Find the CRC for data 1101 with generator 1011. | append three zeros; modulo-2 division; remainder 001; sent word 1101001
+b* Sliding window | A link is 1 Mb/s with a 20 ms one-way delay and 1000-bit frames. Find the utilisation of stop-and-wait and the window needed for full use. | frame time 1 ms; $1/41\approx2.4$ %; 41 frames
+b Subnets | Divide 192.168.10.0/24 into four equal subnets and list their ranges. | /26; steps of 64; network, broadcast and host addresses
+b Congestion | Explain slow start and congestion avoidance in TCP. | exponential then linear growth; threshold; reaction to loss
+b Media access | Why does CSMA/CD need a minimum frame size? | collision must be seen before sending ends; $2\tau$; 64 bytes in classic Ethernet
+b Delay | Distinguish transmission, propagation, queuing and processing delay with a small calculation. | $L/R$; $d/s$; total of the parts
+c* Routing | (a) Compare distance-vector and link-state routing. (b) Work Dijkstra's method on a 5-node network. (c) Explain the count-to-infinity problem and one cure. | tables to neighbours, or link states to all; routing table; split horizon
+c* Data link layer | (a) Explain framing and bit stuffing. (b) Compare Go-Back-N and Selective Repeat. (c) Derive the throughput of pure and slotted ALOHA. | flag pattern; window sizes; $Ge^{-2G}$ and $Ge^{-G}$; 18.4 % and 36.8 %
+c Transport and application | (a) Compare TCP and UDP. (b) Explain connection set-up and release with state changes. (c) Describe what happens when you open a web page. | reliability, order, cost; sequence numbers; DNS, TCP, TLS, HTTP
+
+## software-engineering | Software engineering
+> software engineering
+a* Process models | Which process model puts most weight on risk analysis? | The spiral model.
+a Testing | What is regression testing? | Repeating tests after a change to see that nothing else broke.
+a* Design | Which is better in a design: high or low coupling? | Low coupling (with high cohesion).
+a Estimation | What does COCOMO estimate? | Effort, time and staff from the size of the software.
+a Requirements | Give one non-functional requirement for a banking app. | For example, a page must open within two seconds.
+b* Process models | Compare the waterfall model and an agile method. | fixed stages against short cycles; change, documents, customer contact
+b* Testing | For a field that accepts 1 to 100, write test cases with boundary values and equivalence classes. | 0, 1, 2, 99, 100, 101; valid and invalid classes
+b Metrics | Find the cyclomatic complexity of a graph with 9 edges and 7 nodes and say what it means. | $E-N+2=4$; number of independent paths; minimum tests for basis paths
+b Estimation | Estimate effort and time for 40 KLOC in organic mode with basic COCOMO. | $2.4\times40^{1.05}\approx115$ person-months; $2.5\times115^{0.38}\approx15$ months; about 8 people
+b Design | Explain types of cohesion and coupling. | from functional to coincidental; from data to content coupling
+c* Requirements and design | (a) What makes a good SRS? (b) Draw context and level-1 data flow diagrams for a railway reservation or college fee system. (c) Change them to a structure chart. | complete, clear, testable; balanced diagrams; transform and transaction analysis
+c* Testing | (a) Distinguish verification and validation. (b) Compare black-box and white-box testing. (c) Explain unit, integration, system and acceptance testing. | building right and building the right thing; inputs or code paths; top-down, bottom-up, alpha and beta
+c Quality and maintenance | (a) Describe the levels of CMM. (b) Explain the types of maintenance. (c) What is software reliability and how is it measured? | initial to optimising; corrective, adaptive, perfective, preventive; MTBF, failure rate

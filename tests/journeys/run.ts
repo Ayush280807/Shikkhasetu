@@ -35,7 +35,7 @@ const ai = fakeProvider()
 const api = createApi(d, ai.provider, base)
 await d.createUser('Admin', ['admin'])
 await d.setup(`update auth.users set password = $1 where email = 'admin@example.test'`, [password])
-await d.setup('update public.ai_limits set per_minute = 60')
+await d.setup('update public.ai_limits set per_minute = 60, per_day = 200')
 
 // One address for the website and the backend, with production's security headers.
 const vercel = JSON.parse(await readFile('vercel.json', 'utf8'))
@@ -117,6 +117,12 @@ async function person(name: string) {
         .first()
         .click(),
     tick: (label: string | RegExp) => page.getByLabel(label).first().check(),
+    /** Chooses the option that contains this text. */
+    async choose(label: string, text: string) {
+      const option = page.getByLabel(label, exact).locator('option', { hasText: text }).first()
+      await option.waitFor({ state: 'attached' })
+      await page.getByLabel(label, exact).selectOption(await option.getAttribute('value'))
+    },
     see: (text: string | RegExp) => page.getByText(text).first().waitFor(),
     heading: (text: string | RegExp) => page.getByRole('heading', { name: text }).first().waitFor(),
     async confirm(label: string, answer: string) {
@@ -171,11 +177,78 @@ async function logIn(p: Person, email: string) {
   await p.click('Log in')
 }
 
+const visitor = await person('Visitor')
 const student = await person('Rina Das')
 const teacher = await person('Arun Sen')
 const admin = await person('Admin')
 
 const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = [
+  [
+    'visitor finds important questions without an account',
+    visitor,
+    async (p) => {
+      await p.go('/')
+      await p.heading('Important questions for every B.Tech stream')
+      const known = (await d.setup<{ slug: string }>('select slug from public.programmes')).map(
+        (row) => `/important-questions/${row.slug}`,
+      )
+      const linked = await p.page
+        .locator('a[href^="/important-questions/"]')
+        .evaluateAll((links) => links.map((link) => link.getAttribute('href')!))
+      check(linked.length > 15, 'the home page shows too few streams')
+      for (const href of linked) check(known.includes(href), `${href} is not a stream`)
+      await p.link('Find your paper')
+      await p.heading('Important questions')
+      await p.heading('Electronics and electrical')
+      await p.audit('streams')
+      await p.fill('Find a paper', 'control sys')
+      await p.click('Search')
+      await p.heading('Papers matching “control sys”')
+      await p.see(/PC-EE503/)
+      await p.audit('streams-search')
+      await p.fill('Find a paper', 'zzzz')
+      await p.click('Search')
+      await p.see('No paper matches')
+      await p.page.getByRole('link', { name: /^EE Electrical Engineering$/ }).click()
+      await p.heading('EE: important questions')
+      await p.pick('When were you admitted?', '2018')
+      await p.link('Semester 5')
+      await p.heading('Semester 5')
+      await p.see('Elective: one of these')
+      await p.audit('stream')
+      await p.page.getByRole('link', { name: /PC-EE503/ }).click()
+      await p.heading('Control System')
+      await p.heading('Group C: 15 marks each')
+      await p.see(/No teacher has checked these questions yet/)
+      const answers = p.page.locator('details[open]')
+      check(!(await answers.count()), 'the answers are open before anyone asks for them')
+      await p.tick('Show all answers')
+      await answers.first().waitFor()
+      await p.audit('paper')
+      const all = await p.page.locator('main details').count()
+      await p.pick('Show', '15')
+      await p.tick('Only what to revise first')
+      const some = await p.page.locator('main details').count()
+      check(some > 0 && some < all, `the filters show ${some} of ${all} questions`)
+      // On paper there are only the questions and answers.
+      await p.page.emulateMedia({ media: 'print' })
+      for (const hidden of ['banner', 'contentinfo'] as const)
+        check(!(await p.page.getByRole(hidden).count()), `the ${hidden} is printed`)
+      check(!(await p.page.getByLabel('Show', { exact: true }).isVisible()), 'filters are printed')
+      if (shots) await p.page.screenshot({ path: join(shots, 'paper-print.png'), fullPage: true })
+      await p.page.emulateMedia({ media: 'screen' })
+      await p.page.getByRole('link', { name: 'Log in for a full answer' }).first().click()
+      await p.heading('Log in')
+      check(
+        p.page.url().includes(encodeURIComponent('/app/important-questions/ee/2018/PC-EE503')),
+        'the log-in page forgets which paper was open',
+      )
+      await p.go('/important-questions/ee/2018/NONE')
+      await p.see('There is no such paper.')
+      await p.go('/important-questions/none')
+      await p.see('There is no such stream.')
+    },
+  ],
   [
     'student registers and sets up a profile',
     student,
@@ -183,9 +256,17 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await register(p, 'rina@example.test')
       await p.audit('onboarding')
       await p.fill('College', 'Test Engineering College')
+      await p.choose('Programme and branch', 'CSE (AI & ML)')
       await p.pick('Admission year', '2025')
       await p.pick('Current semester', '3')
-      for (const code of ['PCC-CS301', 'PCC-CS401', 'PCC-CS404']) await p.tick(new RegExp(code))
+      // The compulsory papers of the semester are ticked already.
+      const paper = (code: string) => p.page.getByLabel(new RegExp(code)).first()
+      await paper('PCC-CS301').waitFor()
+      check(await paper('PCC-CS301').isChecked(), 'the papers of the semester are not ticked')
+      await p.see('Papers of other semesters')
+      await p.audit('onboarding-papers')
+      await p.page.getByText('Papers of other semesters').click()
+      for (const code of ['PCC-CS401', 'PCC-CS404']) await p.tick(new RegExp(code))
       await p.tick(/I am 18 or over/)
       await p.click('Start learning')
       await p.heading('Welcome, Rina')
@@ -205,10 +286,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.see('The answer is ready.')
       await p.click('Report a problem')
       await p.fill('What is wrong?', 'The example is incorrect')
-      await p.page
-        .getByRole('button', { name: /report/i })
-        .last()
-        .click()
+      await p.click('Send report')
       await p.see('Reported. Thank you.')
       await p.fill('Your question', 'ধন্যবাদ, binary search আবার বোঝাও')
       await p.click('Send')
@@ -230,6 +308,45 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       ai.settings.fail = false
       await p.click('Send')
       await p.see('test answer')
+    },
+  ],
+  [
+    'student reads a full answer to an important question',
+    student,
+    async (p) => {
+      await p.link('Important questions')
+      await p.heading('Your papers')
+      await p.audit('my-papers')
+      await p.page
+        .getByRole('link', { name: /PCC-CS301/ })
+        .first()
+        .click()
+      await p.heading('Data Structure & Algorithms')
+      check(p.page.url().includes('/app/important-questions/'), 'the page left the app')
+      await p.pick('Show', '15')
+      await p.tick('Show all answers')
+      await p.click('Full answer')
+      await p.see('Nobody has checked it.')
+      await p.see('test answer')
+      const asked = ai.requests.length
+      await p.audit('full-answer')
+      await p.page.reload()
+      await p.pick('Show', '15')
+      await p.tick('Show all answers')
+      await p.click('Full answer')
+      await p.see('test answer')
+      check(ai.requests.length === asked, 'the AI wrote a saved answer again')
+      await p.click('Report a problem')
+      await p.fill('What is wrong?', 'The second point is wrong')
+      await p.click('Send report')
+      await p.see('Reported. Thank you.')
+      await p.link('Ask the tutor')
+      await p.page.waitForURL(/\/app\/tutor/)
+      await p.page.waitForFunction(
+        () =>
+          document.querySelector('textarea')?.value.startsWith('Help me understand this 15-mark') ||
+          document.body.innerText.includes('Help me understand this 15-mark'),
+      )
     },
   ],
   [
@@ -363,10 +480,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.link('Academic structure')
       await p.page.getByRole('button', { name: /Maulana/ }).click()
       await p.heading('Colleges')
-      await p.page
-        .getByRole('button', { name: /Artificial Intelligence|AI/ })
-        .first()
-        .click()
+      await p.page.getByRole('button', { name: /\(Artificial Intelligence and Machine/ }).click()
       await p.see('Not verified')
       await p.audit('admin-academic')
       await p.confirm('Mark as verified', 'Yes, mark as verified')
@@ -378,6 +492,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     admin,
     async (p) => {
       await p.link('Question bank')
+      // Without a chosen subject, the page lists the subjects that have something to check.
+      await p.heading('Drafts to check')
+      await p.audit('admin-bank')
+      await p.page.getByRole('button', { name: /^Data Structure & Algorithms/ }).click()
       await p.click('Review and edit')
       await p.tick(/bank/)
       await p.audit('admin-questions')
@@ -408,7 +526,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       })
       await p.fill('Title', 'Binary search notes')
       await p.pick('Kind of source', 'open_resource')
-      await p.pick('Subject', { label: 'Data Structure & Algorithms' })
+      await p.choose('Stream', 'CSE (AI & ML)')
+      await p.choose('Subject', 'PCC-CS301')
       await p.fill('Source', 'Test author')
       await p.fill('Licence or permission', 'CC BY 4.0')
       await p.tick(/We have the right/)
@@ -424,6 +543,42 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
+    'admin corrects important questions and marks them as checked',
+    admin,
+    async (p) => {
+      await p.link('Important questions')
+      await p.heading('Important questions')
+      await p.audit('admin-sets')
+      await p.fill('Topic', 'data struc')
+      await p.click('Search')
+      await p.page.getByRole('link', { name: /^Data structures/ }).click()
+      await p.heading(/^Data structures/)
+      await p.see('Not checked')
+      await p.heading('Answers written by the AI')
+      await p.audit('admin-set')
+      await p.click('Edit')
+      await p.fill('Answer', 'A corrected answer')
+      await p.click('Save')
+      await p.see('A corrected answer')
+      await p.click('Add a question')
+      await p.fill('Topic', 'Stacks')
+      await p.fill('Question', 'Which operation adds an item to a stack?')
+      await p.fill('Answer', 'Push')
+      await p.audit('admin-set-form')
+      await p.click('Save')
+      await p.see('Which operation adds an item to a stack?')
+      await p.confirm('Mark as checked', 'Yes, mark as checked')
+      await p.page.getByText('Checked', { exact: true }).waitFor()
+      await p.page.getByText(/^Used in \d+ papers$/).click()
+      await p.choose('Stream', 'Mechanical Engineering')
+      await p.choose('Subject', 'Strength of Materials')
+      await p.click('Add to this paper')
+      const added = p.page.getByRole('button', { name: /^Remove from Strength of Materials/ })
+      await added.click()
+      await added.waitFor({ state: 'detached' })
+    },
+  ],
+  [
     'admin checks AI settings, usage, reports, users and logs',
     admin,
     async (p) => {
@@ -431,15 +586,37 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.fill('Requests per person per day', '45')
       await p.click('Save limits')
       await p.see(/Limits saved/)
+      await p.click('Test the everyday model')
+      await p.see(/It works\. The reply took/)
       await p.audit('admin-ai')
+      await p.confirm('Use OpenAI', 'Change the models')
+      await p.see(/The models were changed/)
+      await p.see('gpt-6-luna')
+      await p.confirm('Use Groq', 'Change the models')
+      await p.see('gte-small')
+      // The stand-in for the search model gives lower numbers than the real one.
+      await p.page.getByText('Change the search model').click()
+      await p.fill('Least similarity', '0.3')
+      await p.click('Save search model')
+      await p.page.waitForFunction(() => document.body.innerText.includes('Saved.'))
       await p.link('AI usage')
       await p.heading('By model and purpose')
       await p.audit('admin-usage')
       await p.link('Content reports')
       await p.see('The example is incorrect')
       await p.audit('admin-reports')
-      await p.fill('What was done', 'Corrected')
-      await p.click('Mark as resolved')
+      await p.link('Open the question')
+      await p.page.waitForURL(/\/admin\/important-questions\/[0-9a-f-]+#/)
+      await p.page.goBack()
+      await p.link('Content reports')
+      for (let left = 1; left >= 0; left--) {
+        await p.page.getByLabel('What was done').first().fill('Corrected')
+        await p.click('Mark as resolved')
+        await p.page.waitForFunction(
+          (count) => document.querySelectorAll('[name=resolution]').length === count,
+          left,
+        )
+      }
       await p.see('No open reports')
       await p.link('Users and roles')
       await p.fill('Name or email', 'rina')
@@ -472,6 +649,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Create class')
       await p.heading('CSE AI 2025')
       await p.link('Questions')
+      await p.choose('Stream', 'CSE (AI & ML)')
+      await p.choose('Subject', 'PCC-CS301')
       await p.click('Write one')
       await p.fill('Question', 'Which structure is last in, first out?')
       await p.fill('Option 1', 'Queue')

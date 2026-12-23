@@ -1,0 +1,598 @@
+import { useQuery } from '@tanstack/react-query'
+import { Printer, Star } from 'lucide-react'
+import { type ReactNode, useState } from 'react'
+import { Link, useLocation, useParams, useSearchParams } from 'react-router'
+import { Badge } from '@/components/ui/Badge'
+import { Button } from '@/components/ui/Button'
+import { ButtonLink } from '@/components/ui/ButtonLink'
+import { Empty, Loaded, Notice } from '@/components/ui/feedback'
+import { Choice, Select, TextField } from '@/components/ui/fields'
+import { Card, List, Page, Section } from '@/components/ui/Page'
+import { RichText } from '@/components/ui/RichText'
+import { useAuth } from '@/features/auth/auth'
+import {
+  admissionYears,
+  type Stream,
+  type Subject,
+  useEnrolment,
+  useMySubjects,
+  useStreams,
+  useVersionSubjects,
+  versionFor,
+} from '@/features/student/academics'
+import { ReportButton } from '@/features/student/ReportButton'
+import { backend, load } from '@/lib/data'
+import { type Language, languages, plural } from '@/lib/format'
+import { db } from '@/lib/supabase'
+import {
+  asList,
+  examGroups,
+  type ExamQuestion,
+  inParts,
+  type Marks,
+  type Paper,
+  paperPath,
+  useExamBase,
+  usePaper,
+} from './exam'
+
+const link = 'font-semibold text-teal-deep underline underline-offset-4'
+const PATTERN = 'https://makautexam.net/aicte_details/Syllabus/CSEAI/AllSem22.pdf'
+
+/** What these questions are, and what they are not. Shown wherever they can be found. */
+function AboutTheQuestions() {
+  const signedIn = useAuth().status === 'signedIn'
+  return (
+    <Section title="About these questions">
+      <Card className="grid gap-3">
+        <p>
+          They were written for ShikkhaSetu from the papers in MAKAUT’s published course lists. They
+          are <strong>not past papers</strong>, they do not come from the university, and nobody can
+          promise that one of them will be in your exam. Use them to find out what you cannot
+          explain yet.
+        </p>
+        <p>
+          They follow the pattern printed in{' '}
+          <a href={PATTERN} target="_blank" rel="noopener noreferrer" className={link}>
+            MAKAUT’s CSE (AI) syllabus of 2022
+          </a>
+          : 70 marks in 3 hours, with ten 1-mark questions, three of five 5-mark questions and three
+          of five 15-mark questions. Some papers differ, so check your own syllabus.
+        </p>
+        <p>
+          “Checked” means that a teacher read the questions and answers. The others can contain
+          mistakes.{' '}
+          {signedIn
+            ? 'Use “Report a problem” under an answer when you find one.'
+            : 'Log in to report one.'}
+        </p>
+      </Card>
+    </Section>
+  )
+}
+
+// All streams ------------------------------------------------------------------
+
+export function StreamsPage() {
+  const streams = useStreams()
+  const base = useExamBase()
+  const [params, setParams] = useSearchParams()
+  const term = params.get('find') ?? ''
+  const signedIn = useAuth().status === 'signedIn'
+  return (
+    <Page
+      title="Important questions"
+      intro="Exam suggestions for every MAKAUT B.Tech stream: 1-mark, 5-mark and 15-mark questions for each paper, with the points a good answer needs."
+    >
+      <form
+        role="search"
+        className="flex flex-wrap items-end gap-3"
+        onSubmit={(event) => {
+          event.preventDefault()
+          const find = (new FormData(event.currentTarget).get('find') as string).trim()
+          setParams(find ? { find } : {})
+        }}
+      >
+        <TextField
+          key={term}
+          label="Find a paper"
+          name="find"
+          type="search"
+          className="min-w-56 flex-1 sm:max-w-md"
+          defaultValue={term}
+          placeholder="Name or code, such as Control System"
+          minLength={2}
+          maxLength={100}
+        />
+        <Button type="submit">Search</Button>
+      </form>
+      {term && <Results term={term} />}
+      {signedIn && !term && <MyPapers />}
+      <Loaded query={streams}>
+        {(list) => {
+          const shown = list.filter((stream) => stream.slug && stream.versions.length)
+          const inArea = (area: string) => shown.filter((stream) => stream.area === area)
+          // The largest group first, because most visitors look for something in it.
+          const areas = [...new Set(shown.map((stream) => stream.area))].sort(
+            (a, b) => inArea(b).length - inArea(a).length,
+          )
+          return areas.map((area) => (
+            <Section key={area} title={area}>
+              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {inArea(area).map((stream) => (
+                  <li key={stream.id}>
+                    <Link
+                      to={`${base}/${stream.slug}`}
+                      className="block h-full rounded-xl border border-line bg-white px-5 py-4 hover:border-teal"
+                    >
+                      <span className="block font-display text-lg font-bold text-navy">
+                        {stream.short_name}
+                      </span>
+                      <span className="text-sm text-slate">{stream.branch}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          ))
+        }}
+      </Loaded>
+      <AboutTheQuestions />
+    </Page>
+  )
+}
+
+type Found = {
+  name: string
+  code: string
+  semester: number
+  slug: string
+  stream: string
+  year: number
+}
+const MOST = 60
+
+function Results({ term }: { term: string }) {
+  const base = useExamBase()
+  const results = useQuery({
+    queryKey: ['paper-search', term],
+    queryFn: () => load<Found[]>(db().rpc('search_papers', { p_query: term })),
+  })
+  return (
+    <Section title={`Papers matching “${term}”`}>
+      <Loaded query={results}>
+        {(list) =>
+          list.length ? (
+            <>
+              <List>
+                {list.map((paper) => (
+                  <li key={`${paper.slug}${paper.year}${paper.code}`}>
+                    <Link
+                      to={`${base}/${paper.slug}/${paper.year}/${encodeURIComponent(paper.code)}`}
+                      className="block px-5 py-3.5 hover:bg-mist"
+                    >
+                      <span className="block font-semibold text-navy">{paper.name}</span>
+                      <span className="text-sm text-slate">
+                        {paper.stream}, semester {paper.semester}, {paper.code}, admitted from{' '}
+                        {paper.year}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </List>
+              {list.length === MOST && (
+                <p className="mt-3 text-slate">
+                  These are the first {MOST}. Add another word to narrow the list.
+                </p>
+              )}
+            </>
+          ) : (
+            <Empty title="No paper matches">
+              Try one word of its name, or open your stream below.
+            </Empty>
+          )
+        }
+      </Loaded>
+    </Section>
+  )
+}
+
+/** For someone who is signed in: their own papers, the current semester first. */
+function MyPapers() {
+  const subjects = useMySubjects()
+  const streams = useStreams()
+  const enrolment = useEnrolment()
+  const semester = enrolment.data?.semester
+  const rows = (subjects.data ?? [])
+    .flatMap((subject) => {
+      const path = paperPath(streams.data ?? [], subject)
+      return path ? [{ ...subject, path }] : []
+    })
+    .sort((a, b) => Number(b.semester === semester) - Number(a.semester === semester))
+  if (!rows.length) return null
+  return (
+    <Section title="Your papers">
+      <PaperList papers={rows} />
+    </Section>
+  )
+}
+
+function PaperList({
+  papers,
+}: {
+  papers: (Pick<Subject, 'id' | 'name' | 'code' | 'semester'> & { path: string })[]
+}) {
+  const base = useExamBase()
+  const mixed = papers.some((paper) => paper.semester !== papers[0]!.semester)
+  return (
+    <List>
+      {papers.map((paper) => (
+        <li key={paper.id}>
+          <Link to={`${base}/${paper.path}`} className="block px-5 py-3.5 hover:bg-mist">
+            <span className="block font-semibold text-navy">{paper.name}</span>
+            <span className="text-sm text-slate">
+              {paper.code}
+              {mixed && `, semester ${paper.semester}`}
+            </span>
+          </Link>
+        </li>
+      ))}
+    </List>
+  )
+}
+
+// One stream -------------------------------------------------------------------
+
+function NotFound({ children }: { children: ReactNode }) {
+  const base = useExamBase()
+  return (
+    <Page title="Not found">
+      <Notice tone="warning">{children}</Notice>
+      <ButtonLink to={base} className="justify-self-start">
+        See all streams
+      </ButtonLink>
+    </Page>
+  )
+}
+
+export function StreamPage() {
+  const { stream: slug } = useParams()
+  const streams = useStreams()
+  if (!streams.data)
+    return (
+      <Page title="Important questions">
+        <Loaded query={streams}>{() => null}</Loaded>
+      </Page>
+    )
+  const stream = streams.data.find((s) => s.slug === slug && s.versions.length)
+  return stream ? <OneStream stream={stream} /> : <NotFound>There is no such stream.</NotFound>
+}
+
+function OneStream({ stream }: { stream: Stream }) {
+  const base = useExamBase()
+  const [params, setParams] = useSearchParams()
+  const version =
+    stream.versions.find((v) => String(v.from_year) === params.get('admitted')) ??
+    // Most readers are in their second year or later.
+    versionFor(stream, new Date().getFullYear() - 1) ??
+    stream.versions.at(-1)!
+  const papers = useVersionSubjects(version.id)
+  return (
+    <Page
+      title={`${stream.short_name}: important questions`}
+      intro={
+        <>
+          {stream.degree} in {stream.branch}.{' '}
+          <Link to={base} className={link}>
+            All streams
+          </Link>
+        </>
+      }
+    >
+      {stream.versions.length > 1 && (
+        <Select
+          label="When were you admitted?"
+          className="max-w-xs"
+          value={String(version.from_year)}
+          onChange={(event) => setParams({ admitted: event.target.value }, { replace: true })}
+          options={stream.versions.map((v) => [String(v.from_year), admissionYears(v)])}
+        />
+      )}
+      <Loaded query={papers}>
+        {(list) => {
+          const semesters = [...new Set(list.map((paper) => paper.semester))]
+          const semester = semesters.includes(Number(params.get('semester')))
+            ? Number(params.get('semester'))
+            : semesters[0]
+          const here = list
+            .filter((paper) => paper.semester === semester)
+            .map((paper) => ({ ...paper, path: paperPath([stream], paper)! }))
+          const groups = [...new Set(here.map((paper) => paper.elective_group))].filter(Boolean)
+          return (
+            <>
+              <nav aria-label="Semesters">
+                <ul className="flex flex-wrap gap-2">
+                  {semesters.map((n) => (
+                    <li key={n}>
+                      <Link
+                        to={{
+                          search: String(
+                            new URLSearchParams({
+                              admitted: String(version.from_year),
+                              semester: String(n),
+                            }),
+                          ),
+                        }}
+                        replace
+                        preventScrollReset
+                        aria-current={n === semester ? 'page' : undefined}
+                        className={`inline-flex min-h-11 items-center rounded-lg px-4 font-semibold ${n === semester ? 'bg-navy text-white' : 'border border-line bg-white text-navy hover:border-teal'}`}
+                      >
+                        Semester {n}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+              <Section title={`Semester ${semester}`}>
+                <PaperList papers={here.filter((paper) => !paper.elective_group)} />
+                {groups.map((group) => (
+                  <div key={group} className="mt-6">
+                    <h3 className="mb-2 font-semibold text-navy">Elective: one of these</h3>
+                    <PaperList papers={here.filter((paper) => paper.elective_group === group)} />
+                  </div>
+                ))}
+              </Section>
+            </>
+          )
+        }}
+      </Loaded>
+      <p className="text-slate">
+        Paper list: {version.label}, from the{' '}
+        <a href={version.source_url} target="_blank" rel="noopener noreferrer" className={link}>
+          official course structure
+        </a>
+        .{' '}
+        {version.verification === 'verified'
+          ? 'An administrator compared it with the original.'
+          : 'It has not been compared with the original by an administrator yet.'}{' '}
+        {version.notes}
+      </p>
+      <AboutTheQuestions />
+    </Page>
+  )
+}
+
+// One paper --------------------------------------------------------------------
+
+export function PaperPage() {
+  const { stream = '', year = '', code = '' } = useParams()
+  const paper = usePaper(stream, year, code)
+  if (!paper.data && paper.data !== null)
+    return (
+      <Page title="Important questions">
+        <Loaded query={paper}>{() => null}</Loaded>
+      </Page>
+    )
+  if (!paper.data) return <NotFound>There is no such paper.</NotFound>
+  return <OnePaper key={paper.data.id} paper={paper.data} back={`${stream}?admitted=${year}`} />
+}
+
+function OnePaper({ paper, back }: { paper: Paper; back: string }) {
+  const base = useExamBase()
+  const [marks, setMarks] = useState('')
+  const [coreOnly, setCoreOnly] = useState(false)
+  const [answers, setAnswers] = useState(false)
+  const checked = paper.sets.length > 0 && paper.sets.every((set) => set.checked)
+  const shown = paper.questions.filter(
+    (q) => (!marks || q.marks === Number(marks)) && (!coreOnly || q.is_core),
+  )
+  return (
+    <Page
+      title={paper.name}
+      intro={
+        <>
+          {paper.code}, semester {paper.semester},{' '}
+          <Link to={`${base}/${back}&semester=${paper.semester}`} className={link}>
+            {paper.stream}
+          </Link>
+        </>
+      }
+      actions={
+        <div className="print:hidden">
+          <Button variant="secondary" onClick={() => window.print()}>
+            <Printer aria-hidden="true" className="size-5" />
+            Print
+          </Button>
+        </div>
+      }
+    >
+      <Notice tone={checked ? 'info' : 'warning'}>
+        {checked
+          ? 'A teacher checked these questions. '
+          : 'No teacher has checked these questions yet, so an answer can be wrong. '}
+        They were written for practice. They are not past papers or a prediction of your exam.
+      </Notice>
+      <div className="grid items-end gap-3 print:hidden sm:grid-cols-3">
+        <Select
+          label="Show"
+          value={marks}
+          onChange={(event) => setMarks(event.target.value)}
+          options={[
+            ['', `All ${paper.questions.length} questions`],
+            ...([1, 5, 15] as const).map((n) => [String(n), `${plural(n, 'mark')} each`] as const),
+          ]}
+        />
+        <Choice checked={coreOnly} onChange={(event) => setCoreOnly(event.target.checked)}>
+          Only what to revise first
+        </Choice>
+        <Choice checked={answers} onChange={(event) => setAnswers(event.target.checked)}>
+          Show all answers
+        </Choice>
+      </div>
+      {([1, 5, 15] as const).map((n) => (
+        <Group
+          key={n}
+          marks={n}
+          questions={shown.filter((q) => q.marks === n)}
+          paper={paper}
+          open={answers}
+        />
+      ))}
+      <AboutTheQuestions />
+    </Page>
+  )
+}
+
+function Group({
+  marks,
+  questions,
+  paper,
+  open,
+}: {
+  marks: Marks
+  questions: ExamQuestion[]
+  paper: Paper
+  open: boolean
+}) {
+  if (!questions.length) return null
+  return (
+    <Section title={examGroups[marks].title}>
+      <p className="-mt-2 mb-4 text-slate">{examGroups[marks].usual}</p>
+      <ol className="grid gap-4">
+        {questions.map((question, i) => (
+          <li key={question.id} className="break-inside-avoid">
+            <Card>
+              <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate">
+                <span className="font-semibold text-navy">{i + 1}.</span>
+                {question.topic}
+                {question.is_core && (
+                  <span className="inline-flex items-center gap-1 font-semibold text-ink">
+                    <Star aria-hidden="true" className="size-4 fill-sun text-sun" />
+                    Revise first
+                  </span>
+                )}
+              </p>
+              <div className="mt-2">
+                <RichText>{inParts(question.prompt)}</RichText>
+              </div>
+              <details open={open} className="mt-2">
+                <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep print:hidden">
+                  {marks === 1 ? 'Answer' : 'Points to write'}
+                </summary>
+                <RichText>{marks === 1 ? question.answer : asList(question.answer)}</RichText>
+                <More question={question} paper={paper} />
+              </details>
+            </Card>
+          </li>
+        ))}
+      </ol>
+    </Section>
+  )
+}
+
+/** What someone can do with a question after reading its answer. */
+function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
+  const { status, me } = useAuth()
+  const { pathname } = useLocation()
+  const [language, setLanguage] = useState<Language | null>(null)
+  const signedIn = status === 'signedIn'
+  const ask = `Help me understand this ${question.marks}-mark question: ${question.prompt}`
+  const inside = pathname.startsWith('/app/') ? pathname : `/app${pathname}`
+  return (
+    <div className="mt-3 print:hidden">
+      <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <Link
+          to={`/app/tutor?${new URLSearchParams({ subject: paper.id, ask })}`}
+          className={`${link} inline-flex min-h-11 items-center`}
+        >
+          Ask the tutor
+        </Link>
+        {question.marks > 1 &&
+          (signedIn ? (
+            !language && (
+              <button
+                type="button"
+                onClick={() => setLanguage(me?.language ?? 'en')}
+                className={`${link} min-h-11 cursor-pointer`}
+              >
+                Full answer
+              </button>
+            )
+          ) : (
+            <Link
+              to={`/login?next=${encodeURIComponent(inside)}`}
+              className={`${link} inline-flex min-h-11 items-center`}
+            >
+              Log in for a full answer
+            </Link>
+          ))}
+      </div>
+      {language && (
+        <FullAnswer question={question.id} language={language} onLanguage={setLanguage} />
+      )}
+      {signedIn && <ReportButton examQuestionId={question.id} />}
+    </div>
+  )
+}
+
+/** A complete written answer. The first person to ask waits for the AI; later it is saved. */
+function FullAnswer({
+  question,
+  language,
+  onLanguage,
+}: {
+  question: string
+  language: Language
+  onLanguage: (language: Language) => void
+}) {
+  const answer = useQuery({
+    queryKey: ['exam-answer', question, language],
+    staleTime: Infinity,
+    // Coming back to the page must not start another AI request.
+    refetchOnWindowFocus: false,
+    refetchOnReconnect: false,
+    queryFn: () =>
+      backend<{ answer: string; incomplete: boolean }>('assist', {
+        action: 'exam_answer',
+        request_id: crypto.randomUUID(),
+        question_id: question,
+        language,
+      }),
+  })
+  return (
+    <div className="mt-3 rounded-lg border border-line bg-mist p-4">
+      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <p className="flex flex-wrap items-center gap-2">
+          <Badge tone="sun">AI-generated</Badge>
+          <span className="text-sm text-slate">Nobody has checked it.</span>
+        </p>
+        <Select
+          label="Language"
+          className="min-w-36"
+          value={language}
+          onChange={(event) => onLanguage(event.target.value as Language)}
+          options={Object.entries(languages)}
+        />
+      </div>
+      {answer.isFetching && !answer.data ? (
+        <p role="status" className="animate-pulse text-slate">
+          Writing the answer. This can take up to a minute.
+        </p>
+      ) : (
+        <Loaded query={answer}>
+          {(data) => (
+            <>
+              <RichText lang={language}>{data.answer}</RichText>
+              {data.incomplete && (
+                <Notice tone="warning" className="mt-4">
+                  The AI stopped before the end of this answer.
+                </Notice>
+              )}
+            </>
+          )}
+        </Loaded>
+      )}
+    </div>
+  )
+}

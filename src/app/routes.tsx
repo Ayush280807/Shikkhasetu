@@ -22,12 +22,14 @@ const appLayout = async () => ({
 const authPages = () => import('@/features/auth/AuthPages')
 const publicPages = () => import('@/features/public/PublicPages')
 const legalPages = () => import('@/features/public/LegalPages')
+const examPages = () => import('@/features/exam/ExamPages')
 const subjectPages = () => import('@/features/student/SubjectPages')
 const classPages = () => import('@/features/student/ClassPages')
 const teacherPages = () => import('@/features/teacher/ClassesPages')
 const quizPages = () => import('@/features/teacher/QuizPages')
 const people = () => import('@/features/admin/PeoplePages')
 const documents = () => import('@/features/admin/DocumentPages')
+const examSets = () => import('@/features/admin/QuestionSetPages')
 const operations = () => import('@/features/admin/OperationsPages')
 
 export const routes: RouteObject[] = [
@@ -44,6 +46,9 @@ export const routes: RouteObject[] = [
           page('/contact', publicPages, 'ContactPage'),
           page('/privacy', legalPages, 'PrivacyPage'),
           page('/terms', legalPages, 'TermsPage'),
+          page('/important-questions', examPages, 'StreamsPage'),
+          page('/important-questions/:stream', examPages, 'StreamPage'),
+          page('/important-questions/:stream/:year/:code', examPages, 'PaperPage'),
           page('/login', authPages, 'LoginPage'),
           page('/register', authPages, 'RegisterPage'),
           page('/forgot-password', authPages, 'ForgotPasswordPage'),
@@ -84,6 +89,9 @@ export const routes: RouteObject[] = [
                 () => import('@/features/student/ProgressPage'),
                 'ProgressPage',
               ),
+              page('/app/important-questions', examPages, 'StreamsPage'),
+              page('/app/important-questions/:stream', examPages, 'StreamPage'),
+              page('/app/important-questions/:stream/:year/:code', examPages, 'PaperPage'),
               page('/app/subjects', subjectPages, 'SubjectsPage'),
               page('/app/subjects/:id', subjectPages, 'SubjectPage'),
               page('/app/classes', classPages, 'ClassesPage'),
@@ -132,6 +140,8 @@ export const routes: RouteObject[] = [
                     () => import('@/features/admin/QuestionBankPage'),
                     'QuestionBankPage',
                   ),
+                  page('/admin/important-questions', examSets, 'QuestionSetsPage'),
+                  page('/admin/important-questions/:id', examSets, 'QuestionSetPage'),
                   page('/admin/ai', operations, 'AiSettingsPage'),
                   page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
                   page('/admin/reports', operations, 'ReportsPage'),

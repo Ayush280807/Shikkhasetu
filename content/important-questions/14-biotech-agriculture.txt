@@ -1,0 +1,348 @@
+# Biotechnology and agricultural engineering.
+
+## biochemistry | Biochemistry and biomolecules
+> biochemistry; structure of biomolecules
+a* Amino acids | At which pH does an amino acid carry no net charge? | At its isoelectric point.
+a Proteins | Which bond joins amino acids in a protein? | The peptide bond.
+a* Nucleic acids | How many hydrogen bonds join guanine and cytosine? | Three
+a Buffers | Write the Henderson-Hasselbalch equation. | $pH=pK_a+\log\dfrac{[A^-]}{[HA]}$
+a Sugars | Is sucrose a reducing sugar? | No
+b* Buffers | Find the pH of a buffer with $pK_a=4.76$ and ten times more acetate than acetic acid. | $4.76+\log10=5.76$
+b* Proteins | Explain the four levels of protein structure. | sequence; helix, sheet; fold; subunits; bonds in each
+b Oxygen carriers | Compare haemoglobin and myoglobin. | four chains or one; S-shaped curve; effect of carbon dioxide
+b Membranes | Explain the structure of a cell membrane. | two lipid layers; proteins; fluid mosaic
+b DNA | Compare A-, B- and Z-DNA. | right- or left-handed; pairs per turn; conditions
+c* Energy paths | (a) Explain glycolysis and its control. (b) Draw the citric acid cycle. (c) Explain oxidative phosphorylation. | steps, ATP; NADH; proton gradient, ATP synthase
+c* Methods | (a) Explain chromatography of proteins. (b) Describe SDS-PAGE. (c) What do X-ray, NMR and circular dichroism show? | size, charge, affinity; mass; shape in crystal or solution
+c Other paths | (a) Explain beta oxidation. (b) Describe the urea cycle. (c) Outline photosynthesis. | acetyl-CoA; liver; light reactions, Calvin cycle
+
+## microbiology | Microbiology
+> microbiology; microbial technology and biotechnology
+a* Staining | What colour do Gram-positive bacteria show after Gram staining? | Purple (violet)
+a Growth | A cell divides every 20 minutes. How many cells come from one cell in 2 hours? | 64
+a* Sterile work | State the usual conditions in an autoclave. | 121 °C at 15 psi for at least 15 minutes.
+a Viruses | What is a bacteriophage? | A virus that infects bacteria.
+b* Growth | Find the generation time if cells rise from $10^3$ to $10^6$ in 200 minutes. | 9.97 generations; about 20 minutes
+b* Counting | 0.1 mL of a $10^{-5}$ dilution gives 150 colonies. Find the count per mL. | $1.5\times10^8$ CFU/mL
+b Cells | Compare bacteria, archaea and eukaryotes. | wall, membrane, ribosome; examples
+b Media | Compare selective, differential and enriched media. | purpose; one example of each
+c* Growth | (a) Draw a microbial growth curve. (b) Explain the effect of temperature, pH and oxygen. (c) Compare ways of counting microbes. | phases; groups; plate, microscope, turbidity
+c* Control | (a) Compare heat, filters, radiation and chemicals for killing microbes. (b) Explain the action of antibiotics. (c) Discuss resistance. | use; wall, protein, DNA; pumps, enzymes, genes
+c Uses | (a) Explain microbes in waste treatment, biofertiliser and metal recovery. (b) Describe the nitrogen cycle. (c) Explain bioremediation. | activated sludge, Rhizobium, bioleaching; steps and organisms; add food, air or microbes
+
+## molecular-biology | Molecular biology
+> molecular biology
+a* Replication | In which direction does DNA polymerase build a new strand? | 5′ to 3′
+a Genetic code | How many of the 64 codons are normally stop codons? | Three
+a* Transcription | Which enzyme makes messenger RNA from DNA? | RNA polymerase
+a Replication | What are Okazaki fragments? | Short pieces of DNA made on the lagging strand.
+b* Replication | Explain the Meselson-Stahl experiment. | heavy nitrogen; bands; one old and one new strand
+b* Operon | Explain the lac operon. | repressor, inducer, activator; glucose and lactose
+b Messenger RNA | Explain processing of messenger RNA in eukaryotes. | cap, tail, splicing; more than one protein
+b Repair | Compare ways of DNA repair. | mismatch, base, nucleotide, double-strand break
+c* Copying DNA | (a) Explain replication with its enzymes. (b) Compare bacteria and eukaryotes. (c) Discuss telomeres. | fork, helicase, primase, ligase; number of origins; end problem
+c* Making protein | (a) Explain transcription in bacteria. (b) Explain translation. (c) How do some antibiotics stop it? | promoter, sigma factor; start, growth, stop; bind the ribosome
+c Control of genes | (a) Compare gene control in bacteria and eukaryotes. (b) Explain chromatin and epigenetics. (c) Describe RNA interference. | operon, enhancer; acetyl and methyl groups; small RNA, cutting
+
+## genetics | Genetics
+> genetics
+a* Mendel | Which ratio does a cross of two heterozygotes give for a fully dominant trait? | 3 : 1
+a Linkage | To what map distance does 1 % recombination correspond? | 1 centimorgan
+a* Human genetics | Which sex is more often affected by X-linked recessive disorders? | Males
+a Mutation | What is a frameshift mutation? | A gain or loss of bases that shifts the reading of codons.
+b* Populations | 9 % of people show a recessive trait. Find the share of carriers under Hardy-Weinberg conditions. | $q=0.3$; $2pq=0.42$
+b* Two genes | Seeds are counted as 315, 108, 101 and 32. Test the 9 : 3 : 3 : 1 ratio. | $\chi^2=0.47$ with 3 degrees of freedom; below 7.81, so accept
+b Gene action | Explain incomplete dominance, co-dominance and epistasis. | ratios; one example of each
+b Bacteria | Compare transformation, transduction and conjugation. | free DNA; phage; contact
+c* Linkage | (a) Explain linkage and crossing over. (b) Draw a gene map from a three-point cross. (c) Explain interference. | parental and recombinant types; order, distance; double crossovers
+c Chromosomes | (a) Compare mitosis and meiosis. (b) Describe changes in chromosome number and structure. (c) Explain two human disorders. | products; trisomy, deletion; Down syndrome, haemophilia
+c Families | (a) Draw a pedigree with standard symbols. (b) How is the mode of inheritance found? (c) Discuss genetic counselling. | dominant, recessive, X-linked patterns; risk, consent
+
+## recombinant-dna | Recombinant DNA technology
+> recombinant dna technology
+a* Enzymes | Which enzyme joins two pieces of DNA? | DNA ligase
+a Enzymes | How often, on average, does an enzyme with a six-base site cut random DNA? | Once in 4096 bases.
+a* PCR | Why is Taq polymerase used in PCR? | It stays active at high temperature.
+a Vectors | What is an origin of replication for? | It lets the vector copy itself in the host.
+b* PCR | How many copies come from one molecule after 30 perfect cycles? | $2^{30}\approx1.07\times10^9$; three temperature steps
+b* Vectors | Compare plasmid, phage, cosmid, BAC and YAC vectors. | insert size; host; use
+b Screening | Explain blue-white screening. | lacZ gene, X-gal; the insert breaks the gene
+b Blots | Compare Southern, northern and western blots. | DNA, RNA, protein; probe or antibody
+c* Cloning | (a) Draw the steps of gene cloning. (b) Compare genomic and cDNA libraries. (c) How is the right clone found? | cut, join, insert, select; introns; probe, PCR
+c Products | (a) Explain how human insulin is made in microbes. (b) Discuss problems of expression. (c) Describe CRISPR-Cas9. | gene, promoter, host; folding, clumps; guide RNA, cut, repair
+c Reading DNA | (a) Explain Sanger sequencing. (b) Compare it with newer methods. (c) Explain real-time PCR. | chain stoppers; many reads together; threshold cycle
+
+## immunology | Immunology
+> immunology
+a* Antibodies | Which class of antibody is most common in blood? | IgG
+a Cells | Which cells release antibodies? | Plasma cells
+a* Types | Is the protection given by a vaccine active or passive? | Active
+a Allergy | Which class of antibody mainly causes common allergy? | IgE
+b* Antibodies | Draw an antibody and explain its parts. | two heavy and two light chains; Fab, Fc; variable part
+b Cells | Compare B cells and T cells. | where they mature; receptor; job
+b* Response | Compare the first and second immune response. | delay, amount, class; memory cells
+b Tests | Explain ELISA. | coat, bind, enzyme, colour; types
+c* Cell immunity | (a) Explain MHC class I and II. (b) Describe activation of T cells. (c) Discuss graft rejection. | inside or taken-in proteins; two signals; matching, medicine
+c* Antibodies | (a) How can the body make so many kinds of antibody? (b) Describe the hybridoma method. (c) Give uses of monoclonal antibodies. | joining of gene parts; B cell + myeloma, HAT medium; tests, cancer
+c Disease | (a) Compare four types of hypersensitivity. (b) Explain autoimmunity and HIV. (c) Compare kinds of vaccines. | IgE, cell-killing, complexes, delayed; loss of CD4 cells; live, killed, subunit, mRNA
+
+## plant-biotechnology | Plant biotechnology
+> plant biotechnology
+a* Idea | What is totipotency? | The ability of one cell to grow into a whole plant.
+a Genes | Which bacterium is widely used to put genes into plants? | Agrobacterium tumefaciens
+a* Hormones | Which two groups of hormones control roots and shoots in culture? | Auxins and cytokinins
+a Crops | Against what does Bt cotton protect itself? | Certain insects, mainly bollworms.
+b* Hormones | How does the ratio of auxin to cytokinin affect growth in culture? | high: roots; low: shoots; middle: callus
+b Haploids | Explain how haploid plants are made and used. | anther culture; doubling; pure lines
+b Protoplasts | Explain protoplast fusion. | remove the wall, PEG or current, select; new hybrids
+b Genes | Compare the gene gun and Agrobacterium methods. | crops; copies; cost
+c* Many plants | (a) Explain the stages of micropropagation. (b) How are virus-free plants made? (c) Explain synthetic seeds. | start, multiply, root, harden; meristem; embryo in gel
+c* Transgenic plants | (a) Describe the Ti plasmid. (b) Explain the parts of a gene construct. (c) Compare Bt crops, herbicide-tolerant crops and golden rice. | T-DNA, vir genes; promoter, gene, marker; aims and debate
+c Products and markers | (a) Explain how plant cells make useful chemicals. (b) Discuss marker-assisted breeding. (c) Discuss safety of genetically modified crops. | hairy roots, elicitors; DNA markers; gene flow, rules
+
+## bioseparation | Bioseparation technology
+> bioseparation technology
+a* Cells | Name a mechanical way of breaking microbial cells. | A high-pressure homogeniser or a bead mill.
+a Columns | Which chromatography separates proteins by size? | Gel filtration (size exclusion).
+a* Purity | What does the purification factor compare? | Specific activity after a step with that before it.
+b* Yield | A step raises specific activity from 10 to 80 units/mg and keeps 120 of 200 units. Find the factor and yield. | 8 times; 60 %
+b* Steps | Four steps give 90 % yield each. Find the total yield. | $0.9^4=65.6$ %; use few steps
+b Salt | Explain salting out by ammonium sulphate. | less free water; one protein after another; dialysis
+b Two phases | Explain aqueous two-phase extraction. | PEG and salt; gentle; partition
+c* Process | (a) Explain the main stages of product recovery. (b) Choose steps for an enzyme inside cells. (c) Discuss cost. | remove solids, isolate, purify, polish; break, clear, column; large share of the total
+c Columns | (a) Compare ion exchange, affinity, hydrophobic and gel filtration columns. (b) Explain plate height. (c) Discuss scale-up. | basis; $H=A+B/u+Cu$; bed height, speed
+c Membranes and finish | (a) Compare ultrafiltration and dialysis. (b) Explain centrifuges and their equal area. (c) Describe crystallisation and freeze-drying. | pressure or concentration; sigma factor; stable powder
+
+## animal-biotechnology | Animal cell culture and biotechnology
+> animal cell culture and animal biotechnology
+a* Conditions | Which carbon dioxide level is usual in an animal cell incubator? | 5 %
+a Cells | What is contact inhibition? | Normal cells stop dividing when they touch each other.
+a* Cells | What is a cell line? | Cells grown on from a primary culture.
+b* Medium | Explain the jobs of serum and buffer in a culture medium. | growth factors; pH; risks; serum-free media
+b Cells | Compare primary cells and continuous cell lines. | life, likeness to tissue, use
+b* Counting | 50 cells lie in 4 large squares of a counting chamber after a two-times dilution. Find the cells per mL. | $\dfrac{50}4\times2\times10^4=2.5\times10^5$
+c* Culture at scale | (a) Compare roller bottles, microcarriers and stirred tanks. (b) How are cells protected from shear? (c) Describe the making of a monoclonal antibody. | area; gentle stirring; mammalian cells, recovery
+c Animals | (a) Explain artificial insemination and embryo transfer. (b) Describe transgenic animals and cloning. (c) Discuss ethics. | steps; microinjection, nuclear transfer; welfare, need
+c Stem cells | (a) Compare embryonic, adult and induced stem cells. (b) Explain tissue engineering. (c) Discuss tests that replace animals. | source, ability; scaffold, cells, signals; cell tests, chips
+
+## genomics-proteomics | Genomics and proteomics
+> genomics and proteomics
+a* Terms | What is a proteome? | All the proteins made by a cell or organism at a given time.
+a Genome | About how many base pairs are in one set of human chromosomes? | About 3 billion
+a* Gels | By which two properties does two-dimensional electrophoresis separate proteins? | Isoelectric point and mass.
+b* Sequencing | Find the coverage given by 10 million reads of 150 bases for a genome of 100 million bases. | $NL/G=15$ times
+b Arrays | Explain a DNA microarray. | probes, dyes, ratio; RNA sequencing as another way
+b Mass | Explain peptide mass fingerprinting. | trypsin, mass spectrometer, database match
+c* Genomes | (a) Compare clone-by-clone and shotgun sequencing. (b) Explain assembly and gene finding. (c) Describe results of the Human Genome Project. | map first or not; contig, scaffold; gene count, uses
+c Function | (a) Explain ways to find protein partners. (b) Compare structural, functional and comparative genomics. (c) Discuss personalised medicine. | yeast two-hybrid, pull-down; aims; variants, dose, privacy
+
+## medical-biotechnology | Medical and pharmaceutical biotechnology
+> medical and pharmaceutical biotechnology
+a* Products | Which human hormone was the first approved recombinant medicine? | Insulin
+a Trials | In which phase of trials is a medicine first given to a small group of people? | Phase 1
+a* Delivery | What is bioavailability? | The share of a dose that reaches the blood circulation unchanged.
+b* Dose | The volume of distribution is 40 L and clearance 4 L/h. Find the loading dose for 5 mg/L and the half-life. | 200 mg; $0.693V/CL=6.9$ hours
+b Products | Explain therapeutic proteins with examples. | hormones, clotting factors, antibodies; host cells
+b Tests | Explain molecular diagnosis of an infection. | PCR, strip tests; sensitivity
+c* New medicine | (a) Describe the steps from idea to market. (b) Explain the phases of clinical trials. (c) What is a biosimilar? | target, lead, animals, people; aims, numbers; similar, not identical
+c Therapy | (a) Explain gene therapy with viral and other carriers. (b) Describe CAR-T cells. (c) Discuss safety and cost. | inside or outside the body; change, grow, return; strong immune reaction, access
+c Delivery | (a) Compare tablets, injections and patches. (b) Explain liposomes and nanoparticles. (c) Discuss stability of protein medicines. | path; slow, targeted; cold chain, freeze-drying
+
+## food-biotechnology | Food biotechnology
+> food biotechnology
+a* Starter | What is a starter culture? | Selected live microbes added to begin a fermentation.
+a Cheese | Which enzyme, now often made by microbes, replaces calf rennet? | Chymosin
+a Protein | What is single-cell protein? | Protein-rich food or feed made from microbes.
+b* Yoghurt | Explain the making of yoghurt with its two bacteria. | Lactobacillus bulgaricus, Streptococcus thermophilus; help each other; acid, clot
+b Enzymes | List enzymes used in food and their work. | amylase, pectinase, lactase, protease
+b New crops | Discuss safety testing of genetically modified food. | compare with the normal food; allergy, poisons; labels
+c* Drinks | (a) Explain the making of beer, wine or vinegar. (b) Give the microbes and conditions. (c) Discuss faults. | sugar, alcohol, acid; temperature, air; wild yeast, souring
+c New foods | (a) Explain single-cell protein from algae or fungi. (b) Compare cultured meat and plant-based meat. (c) Describe a biosensor for food. | medium, nucleic acid; cells, scaffold; sensing part, signal
+
+## biosafety | Biosafety
+> biosafety
+a* Levels | How many biosafety levels are used for laboratories? | Four
+a India | Which central committee appraises environmental release of genetically modified organisms in India? | The Genetic Engineering Appraisal Committee (GEAC).
+a World | What does the Cartagena Protocol deal with? | Safe movement of living modified organisms between countries.
+b* Levels | Compare biosafety levels 1 to 4. | risk; cabinet, air, suit; examples
+b Cabinets | Compare a fume hood and a biosafety cabinet. | chemicals or microbes; HEPA filter; who is protected
+b Waste | How is biological laboratory waste treated? | sorting by colour; autoclave, burning; sharps; records
+c* Rules | (a) Explain India's rules for genetically modified organisms. (b) Describe the committees. (c) Follow the approval steps of one crop. | 1989 Rules; institute, review, appraisal; trial stages
+c Ethics and rights | (a) Discuss ethics of cloning, gene editing and animal tests. (b) Explain patents on living things. (c) Explain sharing of benefits. | consent, welfare; Chakrabarty case; Biological Diversity Act, 2002
+
+## crop-production | Crop production and protection
+> crop production and protection technologies
+a* Seasons | In which season is aman paddy grown: kharif or rabi? | Kharif
+a Nutrients | Which nutrient mainly helps leaf growth? | Nitrogen
+a* Pests | What does IPM stand for? | Integrated pest management
+b* Fertiliser | Find the urea (46 % nitrogen) that supplies 60 kg of nitrogen per hectare. | $60/0.46=130$ kg; split doses
+b Seed | Explain seed treatment and tests of seed quality. | germination, purity, moisture; protecting layer, biofertiliser
+b Weeds | Compare ways of weed control. | hand, machine, chemical, cover; right time
+c* Crops | (a) Describe the growing of rice, wheat or potato step by step. (b) Explain cropping systems. (c) Discuss organic farming. | soil, seed, water, harvest; rotation, intercrop; manure, certificate
+c Protection | (a) Classify pests and diseases. (b) Explain integrated pest management. (c) Discuss safe use of pesticides. | signs; loss level, natural enemies; dose, clothing, waiting time
+
+## agricultural-engineering | Introduction to agricultural engineering
+> introduction to agricultural engineering
+a* Branches | Name four branches of agricultural engineering. | For example: farm machinery, soil and water, processing, and farm structures.
+a Area | How many square metres are in one hectare? | 10,000
+a Power | In which unit is farm power per area usually given? | kW per hectare
+b* Machines | Find the area covered in an hour by a 1.5 m implement at 4 km/h with 80 % efficiency. | $WS\eta/10=0.48$ ha
+b Small farms | Which machines suit small farms, and how can farmers share them? | light, cheap; custom hiring; timing
+b Water | Explain ways to save water on a farm. | level land, drip, mulch, pond
+c* Mechanisation | (a) Describe farm mechanisation in India. (b) Discuss its gains and problems. (c) Suggest machines for a 1 ha farm. | power per hectare; cost, jobs; tiller, seeder, sprayer
+c Farm as a system | (a) Explain links between soil, water, plant and machine. (b) Discuss losses after harvest. (c) Explain renewable energy on farms. | balance; drying, storage; solar pump, biogas
+
+## livelihood-systems | Farming-based livelihood systems
+> farming based livelihood systems
+a* Terms | What is a livelihood? | The abilities, assets and activities that a person needs to live.
+a Systems | What is integrated farming? | Joining crops, animals, fish and trees so that waste of one helps another.
+a Size | Up to which land size is an Indian farmer called marginal? | 1 hectare
+b* Systems | Explain rice-fish-duck farming. | shared water; pest control, manure; more income
+b Choice | Which factors affect the choice of a farming system? | climate, soil, market, labour, credit
+b Support | List kinds of support for farm incomes in India. | insurance, credit card, self-help groups, producer companies
+c* Plan | (a) Plan a 1 ha integrated farm in West Bengal. (b) Draw the flow of materials. (c) Discuss income and risk. | crops, pond, cow, trees; dung, straw; risk is spread
+c Enterprise | (a) Discuss dairy, poultry, mushroom or bee keeping as a business. (b) Explain value addition. (c) Discuss the role of women and youth. | need, cost; pack, brand; training, ownership
+
+## produce-properties | Properties of agricultural produce
+> engineering properties of agricultural produce and food science
+a* Shape | What does the sphericity of a grain describe? | How close its shape is to a sphere.
+a Flow | What is the angle of repose? | The angle that a free heap of grain makes with level ground.
+a* Moisture | What is moisture content on a dry basis? | Mass of water divided by mass of dry matter.
+b* Shape | A grain measures 8, 4 and 2 mm. Find its sphericity. | $(8\times4\times2)^{1/3}/8=0.5$
+b* Moisture | Change 20 % moisture (wet basis) to dry basis. | $20/80=25$ %
+b Density | Bulk density is 750 and true density 1250 kg/m³. Find the porosity. | 40 %; effect on drying air
+b Use | How are air speed and friction used in the design of a grain cleaner? | terminal speed, screens, slope
+c* Properties | (a) Explain measurement of size, density and friction. (b) Discuss thermal and electrical properties. (c) Give uses in machines. | simple tools; specific heat, dielectric constant; sorting, heating
+c Food science | (a) Explain flow behaviour of liquid foods. (b) Discuss texture tests. (c) Explain changes of food in storage. | Newtonian or not; force curve; moisture, enzymes, microbes
+
+## farm-machinery-1 | Farm machinery I: tillage and sowing
+> farm machinery and equipment i
+a* Ploughs | What is the draft of a plough? | The horizontal pull needed to move it.
+a Tillage | Which implement cuts and turns over the soil slice: a mould-board plough or a cultivator? | A mould-board plough.
+a* Sowing | What does a seed drill do? | It places seed in rows at a set depth and rate.
+b* Draft | Find the draft and power for a furrow 30 cm × 15 cm in soil of 60 kPa at 4 km/h. | 2.7 kN; 3 kW
+b* Seed drill | A 2 m wide drill drops 0.6 kg in 20 turns of a wheel of 1.5 m circumference. Find the seed rate. | 60 m²; 100 kg/ha
+b Cost | Explain fixed and running costs of a farm machine. | depreciation, interest; fuel, repair, labour
+c* Tillage | (a) Compare mould-board, disc and chisel ploughs. (b) Explain rotavators and puddlers. (c) Discuss zero tillage. | soil, depth; blades, power; residue, water, weeds
+c Sowing | (a) Draw a seed-cum-fertiliser drill. (b) Explain its calibration. (c) Describe a rice transplanter. | parts; steps; seedlings, rows, speed
+
+## farm-machinery-2 | Farm machinery II: crop care and harvest
+> farm machinery and equipment ii
+a* Sprayers | Which nozzle is common for weed killers: flat fan or hollow cone? | Flat fan
+a Harvest | What does a combine harvester do? | It cuts, threshes and cleans grain in one pass.
+a* Threshing | What is concave clearance? | The gap between the threshing drum and its grate.
+b* Sprayers | A sprayer gives 4 L/min over a width of 2 m at 3 km/h. Find the rate per hectare. | $\dfrac{600Q}{WS}=400$ L/ha
+b Cutting | Explain a cutter bar and its knife speed. | fingers, stroke; speed ratio; losses
+b Losses | List losses in combine harvesting and their control. | header, drum, straw walker, sieve; settings
+c* Harvest | (a) Draw the parts of a combine harvester. (b) Explain its settings. (c) Compare it with a reaper and thresher. | header to tank; drum speed, gap, air; cost, field size
+c Plant protection | (a) Compare hydraulic, air-blast and electrostatic sprayers. (b) Explain droplet size and drift. (c) Discuss spraying by drones. | coverage; wind; rules, speed, battery
+
+## tractor-systems | Tractor systems and controls
+> tractor systems and controls
+a* Power | What does PTO stand for on a tractor? | Power take-off
+a Power | What are the two common standard PTO speeds? | 540 and 1000 rpm
+a* Traction | What is wheel slip of a tractor? | Loss of forward travel because the wheels turn more than they move.
+b* Power | Find the drawbar power for a pull of 10 kN at 5 km/h. | 13.9 kW
+b* Slip | Ten wheel turns cover 50 m without load and 44 m with load. Find the slip. | 12 %; add ballast, better tyres
+b Brakes | Why can each rear brake of a tractor be used alone? | short turns; must be locked together on roads
+c* Systems | (a) Explain the clutch, gearbox and final drive of a tractor. (b) Describe the hydraulic lift and three-point linkage. (c) Compare position and draft control. | power path; links, weight transfer; fixed depth or fixed pull
+c Safety | (a) Derive the condition for tipping backward. (b) Explain safe hitching. (c) Discuss comfort and safety of the driver. | moments about the rear wheel; low hitch; seat, roll bar, guards
+
+## soil-conservation | Soil and water conservation
+> soil and water conservation engineering
+a* Erosion | Which kind of erosion removes a thin, even layer of soil? | Sheet erosion
+a Works | What is a contour bund for? | To hold water and shorten the slope.
+a Wind | How do rows of trees reduce wind erosion? | They slow the wind.
+b* Soil loss | Use the universal soil loss equation with $R=400$, $K=0.3$, $LS=0.5$, $C=0.2$ and $P=0.5$. | product is 6 t per hectare a year in matching units
+b Terraces | Compare bench terraces and bunds. | slope, cost, crops
+b Gullies | Explain check dams. | slow the water; hold silt; spacing from height and slope
+c* Design | (a) Explain the design of a contour bund. (b) Design a grassed waterway. (c) Compare drop and chute spillways. | spacing, height; flow, safe speed; height of fall
+c Erosion | (a) Explain the causes and stages of erosion. (b) Describe control by plants and by works. (c) Discuss river-bank erosion in Bengal. | loosen, carry, drop; cover, strips, bunds; spurs, bags, plants
+
+## grain-processing | Post-harvest engineering of grains
+> post harvest engineering of cereals pulses and oilseeds
+a* Storage | About which moisture (wet basis) is safe for keeping paddy for a few months? | About 14 % or less
+a Rice | What does a rubber-roll sheller do? | It removes the husk from paddy.
+a* Drying | What is equilibrium moisture content? | The moisture at which grain neither gains nor loses water in the given air.
+b* Drying | 1000 kg of paddy at 22 % is dried to 14 % (wet basis). Find the water removed. | $1000\times\dfrac{22-14}{100-14}=93$ kg
+b Dryers | Compare deep-bed, LSU and recirculating dryers. | air flow; mixing; cost
+b Pulses | Describe the milling of pulses. | oil or water treatment; husk; split; polish
+c* Rice mill | (a) Draw the flow of a modern rice mill. (b) Explain a parboiling plant. (c) Discuss head rice and by-products. | clean, husk, separate, polish, grade; soak, steam, dry; bran, husk
+c Storage | (a) Compare bags, silos and sealed stores. (b) Explain aeration. (c) Discuss insects and their control. | capacity, loss; cool air; cleaning, gas, sealed bags
+
+## horticulture-processing | Post-harvest engineering of fruits and vegetables
+> post harvest engineering of horticultural crops
+a* Ripening | Does a banana go on ripening after it is picked? | Yes, it is a climacteric fruit.
+a Ripening | Which plant gas speeds up ripening? | Ethylene
+a* Cooling | What is precooling? | Quick removal of field heat after harvest.
+b* Cooling | Find the heat removed to cool 1000 kg of fruit by 20 °C (3.8 kJ/kg K) and the refrigeration needed to do it in 4 hours. | 76,000 kJ; 5.3 kW; about 1.5 tons
+b Packing | Compare crates, boxes and net bags for vegetables. | damage, air, cost
+b Drying | Compare sun, solar, tray and osmotic drying of fruits. | hygiene, speed, quality
+c* Storage | (a) Explain a cold store and its heat load. (b) Compare controlled and modified atmosphere. (c) Discuss chilling injury. | walls, product, breathing, people; control of gases; banana, tomato
+c Chain | (a) Draw the cold chain from farm to shop. (b) Describe a pack house. (c) Suggest ways to cut losses of potato or mango in Bengal. | cool, van, shelf; wash, sort, wax, pack; causes, remedies
+
+## irrigation-drainage | Irrigation and drainage
+> irrigation and drainage engineering
+a* Soil water | What is available water? | Water held between field capacity and wilting point.
+a Need | What is evapotranspiration? | Water lost from the soil by evaporation and from plants by transpiration.
+a* Drainage | Why do some fields need drainage? | To let air reach the roots and to stop salt from collecting.
+b* Interval | Field capacity is 30 %, wilting point 14 % (by volume) and root depth 0.6 m. Find the available water, and the interval if half is used at 6 mm a day. | 96 mm; 8 days
+b* Flow | How long does a flow of 20 L/s take to put 60 mm of water on 1 ha? | 600 m³; 8.3 hours without losses
+b Measuring | Explain the use of weirs and flumes in field channels. | head, formula; small drop
+c* Methods | (a) Compare border, furrow, basin, sprinkler and drip irrigation. (b) Explain efficiency terms. (c) Choose a method for paddy, vegetables and an orchard. | slope, soil; stored, even; reasons
+c Drainage | (a) Explain Hooghoudt's equation for drain spacing. (b) Describe layouts of pipe drains. (c) Discuss treating salty soils. | depth to barrier, water table; grid, herringbone; leaching, gypsum
+
+## micro-irrigation | Sprinkler and micro-irrigation
+> sprinkler and micro irrigation systems
+a* Drip | Where does drip irrigation put water? | Near the roots, slowly, through emitters.
+a Drip | What is fertigation? | Giving fertiliser together with irrigation water.
+a* Filters | Why does a drip system need filters? | To stop the emitters from clogging.
+b* Drip | A plant needs 8 L a day and has two emitters of 4 L/h. Find the time of watering. | 1 hour; add for losses
+b* Sprinkler | Find the application rate of a 0.5 L/s sprinkler spaced 12 m × 12 m. | $\dfrac{3600q}{S_lS_m}=12.5$ mm/h; must not exceed soil intake
+b Even watering | Explain uniformity of sprinklers. | Christiansen's coefficient; overlap; wind
+c* Design | (a) Design a drip system for 1 ha of vegetables. (b) Choose the pipes and pump. (c) Draw its layout. | need, emitters; loss limits; head unit, main, laterals
+c Care | (a) Explain acid and chlorine treatment of drip lines. (b) Compare the cost with surface methods. (c) Discuss government support. | salts, algae; water saved, yield; subsidy, training
+
+## watershed-management | Watershed planning and management
+> watershed planning and management
+a* Terms | What is a watershed? | The land from which water drains to one point.
+a Order of work | In which order are works usually done in a watershed? | From ridge to valley.
+a Shape | What does drainage density mean? | Total length of streams divided by the area.
+b* Shape | Streams total 30 km in an area of 12 km². Find the drainage density. | 2.5 km per km²; quick or slow runoff
+b Priority | How are small watersheds ranked for treatment? | silt, slope, need of people; maps
+b People | Why must local people take part in watershed planning? | needs, work, upkeep; users' groups
+c* Plan | (a) Prepare a plan for a 500 ha watershed. (b) Choose soil and water works. (c) How will success be judged? | survey, map; bunds, ponds, trees; water level, yield, income
+c Water | (a) Explain rainwater harvesting and farm ponds. (b) Estimate the runoff that reaches a pond. (c) Discuss the use of satellite pictures. | $C\times P\times A$; losses; land use, change
+
+## farm-structures | Agricultural structures and environment control
+> agricultural structures and environment control
+a* Greenhouse | Why is it warmer inside a greenhouse in the day? | Sunlight enters, but much of the heat is trapped.
+a Bins | Whose theory gives the pressure in deep grain bins? | Janssen's
+a Animals | Why do animal houses need ventilation? | To remove heat, moisture and harmful gases.
+b* Cooling | Compare fan-and-pad cooling with natural ventilation in a greenhouse. | evaporation; power; weak in humid air
+b Dairy | Give the features of a good cow shed. | space, floor, drain, air, water
+b Storage | Compare a mud bin, a metal bin and a cold store. | crop, cost, loss
+c* Greenhouse | (a) Design a small greenhouse. (b) Explain control of heat, light and gas. (c) Discuss cost and crops. | direction, cover; vents, shade, carbon dioxide; tomato, flowers
+c Bins and farmstead | (a) Derive Janssen's equation. (b) Compare shallow and deep bins. (c) Plan a farmstead. | wall friction; height ratio; water, wind, roads
+
+## bioenergy | Bioenergy systems
+> bioenergy systems design and applications
+a* Biogas | What share of biogas is usually methane? | About 55 to 65 %
+a Biogas | Which group of microbes makes methane? | Methanogens
+a* Gasifier | Name the two main burning gases in producer gas. | Carbon monoxide and hydrogen
+b* Biogas | Four cows give 10 kg of dung each a day. Find the daily biogas at 0.04 m³/kg. | 1.6 m³; cooking for a small family
+b Plants | Compare floating-drum and fixed-dome biogas plants. | cost, pressure, life, repair
+b Stoves | Explain an improved cook stove. | better air supply; less smoke; efficiency test
+c* Design | (a) Design a biogas plant for 40 kg of dung a day mixed with 40 L of water, for 40 days. (b) List the conditions it needs. (c) Explain use of the slurry. | about 80 L a day; 3.2 m³ plus gas space; warmth, pH, C/N; manure
+c Other ways | (a) Compare updraft and downdraft gasifiers. (b) Explain ethanol and biodiesel from farm products. (c) Discuss briquettes. | tar; sugar, oil; density, transport
+
+## smart-farming | Sensors, AI and robotics in farming
+> sensors ai and robotics in agriculture
+a* Sensors | Which field measurement best helps to decide when to irrigate? | Soil moisture
+a Precision | What is variable-rate application? | Changing the seed or fertiliser rate from place to place in a field.
+a Robots | Name one farm task that robots already do. | For example, milking, weeding or fruit picking.
+b* Images | How can a phone picture help to find a leaf disease? | labelled pictures, trained network, field test; poor light, similar signs
+b Drones | Explain the use of drones in farming. | pictures, plant index, spraying; rules
+b Data | Discuss who should control farm data. | consent, price, trust
+c* System | (a) Design a sensor system for a vegetable field. (b) Draw the data flow from sensor to farmer. (c) Estimate cost and gain. | nodes, gateway, app; rule or model; water saved
+c Robots | (a) Explain the parts of a weeding or harvesting robot. (b) Discuss vision and gripping. (c) Explain limits on small Indian farms. | wheels, camera, arm; soft hand; cost, repair, sharing

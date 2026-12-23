@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import { looksLikeImage } from '../../supabase/functions/assist/handler'
 import { parseGrades, parseQuestions } from '../../supabase/functions/assist/schemas'
 import { chunkPages, cleanText } from '../../supabase/functions/_shared/chunk'
-import { estimateTokens } from '../../supabase/functions/_shared/control'
+import { clip, estimateTokens } from '../../supabase/functions/_shared/control'
 import {
   chooseLanguage,
   detectLanguage,
@@ -11,7 +11,9 @@ import {
   requestedLanguage,
 } from '../../supabase/functions/_shared/language'
 import {
+  builtin,
   compatible,
+  EMBEDDING_SIZE,
   type GenerateEvent,
   type GenerateRequest,
   openai,
@@ -132,6 +134,13 @@ describe('checks on AI output', () => {
   it('estimates Bengali as costing more tokens than English', () => {
     expect(estimateTokens('বাংলা লেখা')).toBeGreaterThan(estimateTokens('aaaaa aaaa'))
   })
+  it('shortens a text without breaking a letter', () => {
+    expect(clip('short', 10)).toBe('short')
+    expect(clip('a'.repeat(90), 10)).toBe(`${'a'.repeat(30)}…`)
+    expect(clip('বাংলা লেখা', 3)).toBe('বাং…')
+    expect(clip('😀😀', 3)).toBe('😀…')
+    expect(clip('any text', Infinity)).toBe('any text')
+  })
   it('sends only demanding questions to the stronger model', () => {
     expect(needsAdvancedModel('What is a queue?')).toBe(false)
     expect(needsAdvancedModel('Prove that vertex cover is NP-complete')).toBe(true)
@@ -213,6 +222,63 @@ describe('provider protocols', () => {
       incomplete: true,
       usage: { input: 3, cached: 0, output: 2 },
     })
+  })
+  it('gives Groq what it needs, and other services nothing they do not know', async () => {
+    const sent: Record<string, unknown>[] = []
+    const answer = {
+      choices: [{ message: { content: '{"a":1}' }, finish_reason: 'stop' }],
+      usage: { prompt_tokens: 7, completion_tokens: 3 },
+    }
+    const at = (baseUrl: string) =>
+      compatible({
+        baseUrl,
+        apiKey: 'k',
+        fetch: (async (_url: string, init: RequestInit) => {
+          sent.push(JSON.parse(init.body as string))
+          return Response.json(answer)
+        }) as typeof fetch,
+      })
+    const schema = { name: 'x', schema: {} }
+    const events = await collect(
+      at('https://api.groq.com/openai/v1').generate({ ...request, schema }),
+    )
+    // An answer with a schema comes in one piece.
+    expect(events).toEqual([
+      { type: 'text', text: '{"a":1}' },
+      { type: 'end', incomplete: false, usage: { input: 7, cached: 0, output: 3 } },
+    ])
+    expect(sent[0]).toMatchObject({
+      stream: false,
+      reasoning_effort: 'low',
+      include_reasoning: false,
+      max_completion_tokens: 100,
+      response_format: { json_schema: { strict: true } },
+    })
+    await collect(at('https://other.test/v1').generate({ ...request, schema }))
+    expect(sent[1]).not.toHaveProperty('include_reasoning')
+  })
+  it('waits only briefly for a busy provider, and passes on how long it asked for', async () => {
+    let calls = 0
+    const busy = (seconds: string) =>
+      compatible({
+        baseUrl: 'http://ai',
+        apiKey: 'k',
+        fetch: (async () => {
+          calls++
+          return new Response('{}', { status: 429, headers: { 'retry-after': seconds } })
+        }) as unknown as typeof fetch,
+      }).generate(request)
+    await expect(collect(busy('0'))).rejects.toMatchObject({ code: 'http_429' })
+    expect(calls).toBe(2)
+    await expect(collect(busy('900'))).rejects.toMatchObject({ code: 'http_429', wait: 900 })
+    expect(calls).toBe(3)
+  })
+  it('makes the free search vectors as long as the paid ones', async () => {
+    const provider = builtin(async (text) => [text.length, 0.5])
+    const { vectors } = await provider.embed('gte-small', ['ab', 'abc'])
+    expect(vectors.map((v) => v.length)).toEqual([EMBEDDING_SIZE, EMBEDDING_SIZE])
+    expect(vectors[1]!.slice(0, 4)).toEqual([3, 0.5, 0, 0])
+    await expect(builtin(async () => []).embed('gte-small', ['x'])).rejects.toThrow('bad_embedding')
   })
   it('never includes the provider’s own error text', async () => {
     const provider = openai({

@@ -24,7 +24,8 @@ if (local.includes(new URL(url).host) || url.includes('shikkhasetu-learn')) {
 }
 if (most < 1 || most > 200 || seconds < 1 || seconds > 120) stop('Use 1-200 students, 1-120 s.')
 
-const password = randomUUID()
+// Capital and small letters and digits, as the sign-in settings ask for.
+const password = `Aa1-${randomUUID()}`
 async function createStudent(i) {
   const client = createClient(url, key, { auth: { persistSession: false } })
   const email = `load-${Date.now()}-${i}@example.test`

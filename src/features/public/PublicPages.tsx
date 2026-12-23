@@ -64,6 +64,7 @@ const features = [
   {
     title: 'For students',
     items: [
+      'Important questions for the papers of 36 MAKAUT B.Tech streams, open to everyone',
       'An AI tutor with four modes: explain, practise, test and revise',
       'Answers in English, Bengali or Hindi, including questions that mix them',
       'Snap & Learn: turn a photo or PDF into text, correct it, then ask about it',
@@ -87,6 +88,7 @@ const features = [
     items: [
       'Teacher approval, roles and account status',
       'Syllabus versions with their official source and a verification step',
+      'Important questions to correct, and to mark as checked once a teacher has read them',
       'Document import with text review and approval before the tutor can cite anything',
       'AI models, request limits, a monthly budget and usage records',
       'Content reports and an activity log',
@@ -119,7 +121,16 @@ export function FeaturesPage() {
       <h2>Current limits</h2>
       <ul>
         <li>
-          Three MAKAUT B.Tech CSE (AI & ML) subjects, for students admitted from 2020 to 2025.
+          The important questions are not past papers. Each paper shows whether a teacher has
+          checked its questions.
+        </li>
+        <li>
+          Unit-by-unit syllabus text has been added for three CSE (AI & ML) subjects. For every
+          other paper, the tutor teaches from general knowledge.
+        </li>
+        <li>
+          Papers follow MAKAUT’s published course structures. An autonomous college can have its
+          own.
         </li>
         <li>Students must be 18 or over.</li>
         <li>Menus and buttons are in English. The tutor’s answers are multilingual.</li>

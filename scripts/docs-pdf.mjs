@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises'
 import { marked } from 'marked'
 import { chromium } from 'playwright-core'
 
-const output = 'docs/milestones/version-0.9.pdf'
+const output = 'docs/milestones/version-0.10.pdf'
 const files = [
   'PROJECT_OVERVIEW',
   'PROJECT_STATUS',
@@ -25,7 +25,7 @@ const files = [
 const sections = await Promise.all(
   files.map(async (name) => marked.parse(await readFile(`docs/${name}.md`, 'utf8'))),
 )
-const html = `<!doctype html><html lang="en"><meta charset="utf-8"><title>ShikkhaSetu 0.9</title><style>
+const html = `<!doctype html><html lang="en"><meta charset="utf-8"><title>ShikkhaSetu 0.10</title><style>
 body{font:10.5pt/1.55 'Segoe UI',sans-serif;color:#17293b}
 h1,h2,h3{color:#123b63;line-height:1.2;break-after:avoid}
 h1{font-size:21pt;margin:0 0 12pt}h2{font-size:14pt;margin:18pt 0 6pt}
@@ -48,7 +48,7 @@ try {
     displayHeaderFooter: true,
     headerTemplate: '<span></span>',
     footerTemplate:
-      '<div style="font-size:8px;width:100%;text-align:center;color:#465c71">ShikkhaSetu 0.9 &nbsp;·&nbsp; <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+      '<div style="font-size:8px;width:100%;text-align:center;color:#465c71">ShikkhaSetu 0.10 &nbsp;·&nbsp; <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
   })
 } finally {
   await browser.close()
