@@ -8,7 +8,7 @@ import { Container } from '@/components/ui/Container'
 import { Notice } from '@/components/ui/feedback'
 import { isConfigured } from '@/lib/supabase'
 
-const REPOSITORY = 'https://github.com/Ayush280807/sikshasetu'
+const REPOSITORY = 'https://github.com/Ayush280807/Shikkhasetu'
 const text =
   'max-w-3xl [&_h2]:mt-10 [&_h2]:mb-3 [&_h2]:text-2xl [&_h2]:font-bold [&_li+li]:mt-2 [&_p+p]:mt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul+p]:mt-4'
 

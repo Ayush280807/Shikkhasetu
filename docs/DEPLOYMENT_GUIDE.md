@@ -83,7 +83,7 @@ The free plan is small. See [AI_ENGINE](AI_ENGINE.md). **To switch to OpenAI lat
    | `VITE_SUPABASE_URL`             | `https://YOUR_PROJECT_REF.supabase.co`     |
    | `VITE_SUPABASE_PUBLISHABLE_KEY` | The key that starts with `sb_publishable_` |
 
-2. In **Settings > Git**, connect `Ayush280807/sikshasetu`, giving Vercel access only to that repository. Every push to `main` then updates the site.
+2. In **Settings > Git**, connect `Ayush280807/Shikkhasetu`, giving Vercel access only to that repository. Every push to `main` then updates the site.
 3. Redeploy. Environment variables are used only by new deployments.
 4. **Only for another Supabase project or another address:** the website may contact nothing but the addresses in `connect-src` in `vercel.json`, so put the new project there. The public address is in `src/lib/site.ts`, and in `ALLOWED_ORIGINS` (step 4).
 
