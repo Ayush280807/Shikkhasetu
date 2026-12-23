@@ -17,6 +17,7 @@ import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
 import { Card, Disclosure, List, Page, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { covers, useMe } from '@/features/auth/auth'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { load, loadChange, useAction, UserError } from '@/lib/data'
 import { difficulties, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -451,6 +452,7 @@ function QuestionForm({
         maxLength={6000}
         rows={5}
         defaultValue={question?.prompt}
+        tool={(id) => <VoiceInput field={id} />}
       />
       <TextArea
         label="Text that this question shares with others"

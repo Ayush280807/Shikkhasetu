@@ -92,18 +92,19 @@ export async function loadPage<T>(
   return { rows: data as T[], total: count ?? 0 }
 }
 
-/** Calls one of the backend functions as the signed-in user. */
+/** Calls one of the backend functions as the signed-in user, with details or with one file. */
 export async function callBackend(name: string, body: object, signal?: AbortSignal) {
   const { auth } = db()
+  const isFile = body instanceof Blob
   const ask = (session: { access_token: string } | null) =>
     fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/${name}`, {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',
+        'Content-Type': isFile ? 'application/octet-stream' : 'application/json',
         apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? '',
         Authorization: `Bearer ${session?.access_token ?? ''}`,
       },
-      body: JSON.stringify(body),
+      body: isFile ? body : JSON.stringify(body),
       signal,
     })
   let response: Response

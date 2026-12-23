@@ -7,6 +7,7 @@ import { List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/u
 import { useMe } from '@/features/auth/auth'
 import { useNews } from '@/features/news/news'
 import { NewsForYou } from '@/features/news/NewsList'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { formatCount, formatDate, formatDateTime, modes, plural } from '@/lib/format'
 import { practiceLink, reviseLink, useCurriculum, useDashboard } from './academics'
 
@@ -216,15 +217,18 @@ function AskBox() {
         What are you stuck on?
       </label>
       <div className="flex flex-col gap-3 sm:flex-row">
-        <input
-          id="ask"
-          name="question"
-          required
-          maxLength={6000}
-          autoComplete="off"
-          placeholder="Ask in English, বাংলা or हिन्दी"
-          className="h-13 min-w-0 rounded-lg border border-edge bg-well px-4 text-lg sm:flex-1  text-heading transition-colors placeholder:text-muted hover:border-muted focus-visible:border-accent focus-visible:outline-offset-0"
-        />
+        <div className="flex h-13 min-w-0 items-center rounded-lg border border-edge bg-well pr-1 transition-colors focus-within:border-accent hover:border-muted has-[input:focus-visible]:outline-3 has-[input:focus-visible]:outline-accent sm:flex-1">
+          <input
+            id="ask"
+            name="question"
+            required
+            maxLength={6000}
+            autoComplete="off"
+            placeholder="Ask in English, বাংলা or हिन्दी"
+            className="h-full min-w-0 flex-1 rounded-lg bg-transparent px-4 text-lg text-heading outline-none placeholder:text-muted"
+          />
+          <VoiceInput field="ask" />
+        </div>
         <Button type="submit" className="min-h-13">
           Ask the tutor
         </Button>

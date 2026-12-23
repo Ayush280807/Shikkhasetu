@@ -11,6 +11,8 @@ import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { Head } from '@/components/Head'
 import { Segmented, Select } from '@/components/ui/fields'
 import { RichText } from '@/components/ui/RichText'
+import { ReadAloud } from '@/features/voice/ReadAloud'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { load } from '@/lib/data'
 import { formatDateTime, type Language, type Mode, modes } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -118,6 +120,8 @@ function Conversation({ session }: { session: Session | null }) {
   // No model was free. The page asks again by itself, and the answer replaces the reply.
   const [later, setLater] = useState<Later | null>(null)
   const [replacing, setReplacing] = useState(false)
+  // The answer that has just come, which can be read aloud by itself.
+  const [newest, setNewest] = useState<number | null>(null)
   const busy = Boolean(asked) || replacing
   const [limit, setLimit] = useState(PAGE)
   const stop = useRef<AbortController | null>(null)
@@ -178,6 +182,7 @@ function Conversation({ session }: { session: Session | null }) {
         setWaiting,
       )
       setSearchFailed(Boolean(answer.search_failed))
+      setNewest(answer.message_id)
       requestId.current = null
       if (answer.wait && tries < RETRIES) {
         const seconds = Math.max(answer.wait, 5)
@@ -387,6 +392,11 @@ function Conversation({ session }: { session: Session | null }) {
                   <Sources citations={message.citations} general={message.origin === 'ai'} />
                   <div className="mt-1 flex flex-wrap items-start gap-x-2">
                     <CopyButton text={message.content} className="mt-1 -ml-3.5" />
+                    <ReadAloud
+                      text={message.content}
+                      isNew={message.id === newest}
+                      className="mt-1"
+                    />
                     <ReportButton messageId={message.id} className="" />
                   </div>
                 </>
@@ -448,6 +458,7 @@ function Conversation({ session }: { session: Session | null }) {
             }}
             className="field-sizing-content max-h-48 min-h-12 min-w-0 flex-1 resize-none bg-transparent px-2.5 py-1.5 text-heading outline-none placeholder:text-muted"
           />
+          <VoiceInput field="question" />
           {busy && session ? (
             <Button variant="secondary" size="small" onClick={() => stop.current?.abort()}>
               <Square aria-hidden="true" className="size-4" />

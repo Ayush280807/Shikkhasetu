@@ -17,6 +17,8 @@ export type Me = {
   language: Language | null
   level: 'simple' | 'standard' | 'advanced'
   memory: boolean
+  /** Agreed that recordings go to the service that turns them into text. */
+  voice: boolean
   /** True when the code from an authenticator app was entered in this session. */
   twoStep: boolean
 }

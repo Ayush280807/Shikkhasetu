@@ -11,13 +11,17 @@ export function Labelled({
   label,
   hint,
   className = '',
+  tool,
   children,
-}: Common & { id: string; children: ReactNode }) {
+}: Common & { id: string; tool?: ReactNode; children: ReactNode }) {
   return (
     <div className={className}>
-      <label htmlFor={id} className="mb-1.5 block font-semibold text-heading">
-        {label}
-      </label>
+      <div className="mb-1.5 flex items-end justify-between gap-3">
+        <label htmlFor={id} className="font-semibold text-heading">
+          {label}
+        </label>
+        {tool}
+      </div>
       {children}
       {hint && (
         <p id={`${id}-hint`} className="mt-1.5 text-sm text-muted">
@@ -78,10 +82,17 @@ export function PasswordField({
   )
 }
 
-export function TextArea({ label, hint, className, ...area }: Common & ComponentProps<'textarea'>) {
+/** The `tool` stands above the field and gets its id, for example a microphone. */
+export function TextArea({
+  label,
+  hint,
+  className,
+  tool,
+  ...area
+}: Common & ComponentProps<'textarea'> & { tool?: (field: string) => ReactNode }) {
   const id = useId()
   return (
-    <Labelled {...{ id, label, hint, className }}>
+    <Labelled {...{ id, label, hint, className }} tool={tool?.(id)}>
       <textarea
         id={id}
         aria-describedby={hint ? `${id}-hint` : undefined}

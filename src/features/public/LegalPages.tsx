@@ -3,7 +3,7 @@ import { TextPage } from './PublicPages'
 
 const Draft = () => (
   <Notice tone="warning">
-    Draft of 23 December 2026. It describes how the software works, but a lawyer has not reviewed it
+    Draft of 24 December 2026. It describes how the software works, but a lawyer has not reviewed it
     yet.
   </Notice>
 )
@@ -49,8 +49,8 @@ const privacy = [
         </ul>
         <p>
           We do not use advertising or tracking cookies. Your browser keeps your sign-in, unsent
-          quiz answers, the questions you marked as revised and your choice of light or dark on your
-          own device.
+          quiz answers, the questions you marked as revised, your voice settings and your choice of
+          light or dark on your own device.
         </p>
       </>
     ),
@@ -66,8 +66,18 @@ const privacy = [
             course, semester and admission year, the relevant syllabus text and, if you switched
             memory on, your weak topics and short learning notes. It also receives the text of the
             question papers you add, and the pictures of pages that hold no text. We do not send
-            your name or email. Do not type personal information into a question. The provider may
-            keep requests for a limited time under its own policy.
+            your name or email. Do not type personal information into a question. Groq works in the
+            USA. By its own rules it keeps no requests, unless it looks into a fault or misuse. Then
+            it can keep them for up to 30 days.
+          </li>
+          <li>
+            If you agree to voice input, Groq also receives your recordings and turns them into
+            text. The microphone is on only after you press its button and while the page shows that
+            it is recording.
+          </li>
+          <li>
+            Answers are read aloud by voices of your browser. Some of them work over the internet:
+            then the text goes to the maker of your browser. You are asked before that happens.
           </li>
           <li>
             Have I Been Pwned helps us refuse leaked passwords. When you choose a password, your
@@ -111,7 +121,8 @@ const privacy = [
     body: (
       <>
         <p>
-          We keep your data until you delete it. You can delete single conversations, notes,
+          Voice recordings are never stored here. They are forgotten as soon as their text is ready.
+          Everything else we keep until you delete it. You can delete single conversations, notes,
           pictures, quizzes and question papers, or your whole account. Deleting your account
           removes your data from the live system at once. Usage records stay without your identity,
           and so do question papers that were shared with everyone. Notifications are deleted after
@@ -125,8 +136,8 @@ const privacy = [
     body: (
       <>
         <p>
-          In Settings you can download your data, correct your profile, withdraw consent for memory,
-          and delete your account.
+          In Settings you can download your data, correct your profile, withdraw consent for memory
+          and voice input, and delete your account.
         </p>
       </>
     ),

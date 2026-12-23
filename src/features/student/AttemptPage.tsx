@@ -8,6 +8,8 @@ import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, TextArea, TextField } from '@/components/ui/fields'
 import { Card, Meter, Page } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
+import { ReadAloud } from '@/features/voice/ReadAloud'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { browserStore } from '@/lib/browserStore'
 import { backend, load, useAction } from '@/lib/data'
 import { formatDateTime, percent, plural, type QuestionKind, questionKinds } from '@/lib/format'
@@ -188,6 +190,8 @@ function Taking({ attempt, ahead }: { attempt: Attempt; ahead: number }) {
                     style={q.kind === 'code' ? { fontFamily: 'monospace' } : undefined}
                     value={answers[q.id]?.response ?? ''}
                     onChange={(event) => answer(q.id, { response: event.target.value })}
+                    // Nobody can dictate the brackets of a program.
+                    tool={q.kind === 'code' ? undefined : (id) => <VoiceInput field={id} />}
                   />
                 )}
               </div>
@@ -368,6 +372,10 @@ function Results({ attempt }: { attempt: Attempt }) {
                   </Part>
                 </div>
               )}
+              <ReadAloud
+                text={[q.feedback, q.model_answer, q.explanation].filter(Boolean).join('\n\n')}
+                className="mt-2 -ml-3.5"
+              />
               {attempt.is_teacher && q.kind !== 'mcq' ? (
                 <TeacherMark attempt={attempt.id} question={q} />
               ) : (

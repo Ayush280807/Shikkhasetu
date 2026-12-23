@@ -86,7 +86,9 @@ const build = spawn(process.execPath, ['scripts/build.mjs', site, '150'], {
 const [problem] = (await once(build, 'exit')) as [number | null]
 if (problem !== 0) throw new Error('The website could not be built')
 openSite = await createSite(site)
-const launch = (channel: string) => chromium.launch({ channel })
+// The microphone of this browser plays a beep every second, so recordings are real files.
+const launch = (channel: string) =>
+  chromium.launch({ channel, args: ['--use-fake-device-for-media-stream'] })
 const browser = await launch('chrome').catch(() => launch('msedge'))
 
 /** One person with their own browser profile, and short names for common actions. */
@@ -218,6 +220,52 @@ async function logIn(p: Person, email: string) {
   await p.fill('Email', email)
   await p.fill('Password', password)
   await p.click('Log in')
+}
+
+/** A browser without a screen has no voices. This one notes what it should say. */
+function noteVoices() {
+  const said: string[] = []
+  let current: Sentence | undefined
+  class Sentence {
+    text: string
+    onend?: () => void
+    constructor(text: string) {
+      this.text = text
+    }
+  }
+  const voice = (name: string, lang: string, localService: boolean) => ({
+    voiceURI: name,
+    name,
+    lang,
+    localService,
+  })
+  const voices = [voice('Test voice', 'en-IN', true), voice('Far voice', 'bn-IN', false)]
+  const device = Object.assign(new EventTarget(), {
+    getVoices: () => voices,
+    speak(sentence: Sentence) {
+      current = sentence
+      said.push(sentence.text)
+    },
+    cancel: () => (current = undefined),
+  })
+  Object.defineProperty(window, 'speechSynthesis', { value: device })
+  Object.assign(window, {
+    SpeechSynthesisUtterance: Sentence,
+    said,
+    endSentence: () => current?.onend?.(),
+  })
+}
+/** Keeps every microphone that the page turned on, to see that all are off afterwards. */
+function noteMicrophones() {
+  const tracks: MediaStreamTrack[] = []
+  const media = navigator.mediaDevices
+  const open = media.getUserMedia.bind(media)
+  media.getUserMedia = async (wanted) => {
+    const stream = await open(wanted)
+    tracks.push(...stream.getTracks())
+    return stream
+  }
+  Object.assign(window, { tracks })
 }
 
 const visitor = await person('Visitor')
@@ -1325,6 +1373,143 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('admin-settings')
       await p.click('Save')
       await p.see('Saved.')
+    },
+  ],
+  [
+    'owner tests the voice model and switches voice input on',
+    admin,
+    async (p) => {
+      await student.go('/app/tutor')
+      await student.page.getByLabel('Your question').waitFor()
+      await student.page.waitForLoadState('networkidle')
+      check(
+        !(await student.page.getByRole('button', { name: 'Speak instead of typing' }).count()),
+        'the microphone shows although voice input is off',
+      )
+      await p.link('AI settings and budget')
+      await p.click('Test the voice model')
+      await p.see(/It works\. The reply took/)
+      await p.audit('admin-ai-voice')
+      await p.turn('Voice input', 'on')
+    },
+  ],
+  [
+    'student speaks instead of typing, corrects the words and listens to the answer',
+    student,
+    async (p) => {
+      const { page } = p
+      const context = page.context()
+      await page.addInitScript(noteVoices)
+      await page.addInitScript(noteMicrophones)
+      const agreed = async () =>
+        (
+          await d.setup<{ yes: boolean }>(
+            `select voice_consented_at is not null as yes from learning_preferences
+               join auth.users u on u.id = user_id where u.email = 'rina@example.test'`,
+          )
+        )[0]!.yes
+      const microphones = () =>
+        page.evaluate(() =>
+          (window as unknown as { tracks: MediaStreamTrack[] }).tracks.map((t) => t.readyState),
+        )
+      const speak = () => p.click('Speak instead of typing')
+      const field = page.getByLabel('Your question', { exact: true })
+      await p.go('/app/tutor')
+
+      // First the student reads who gets the recording. Nothing is recorded before that.
+      await speak()
+      await p.see(/The recording goes to Groq, an AI company in the USA/)
+      await p.click('Not now')
+      check(!(await agreed()), 'closing the window counted as an agreement')
+      check(!(await microphones()).length, 'the microphone was on before the agreement')
+
+      // Then the browser asks as well, and typing stays possible after a no.
+      await speak()
+      await p.click('Agree and record')
+      await p.see(/Your browser does not allow this website to use the microphone/)
+      await p.click('Type instead')
+      check(await agreed(), 'the agreement was not saved')
+
+      await context.grantPermissions(['microphone'])
+      const asked = ai.requests.length
+      const heard = ai.recordings.length
+      await speak()
+      await p.heading('Recording')
+      await page.getByText('0:01').waitFor()
+      if (shots) await page.screenshot({ path: join(shots, 'voice-recording.png') })
+      await page.getByLabel('বাংলা').check()
+      check(ai.recordings.length === heard, 'the recording was sent before it was finished')
+      await p.click('Done')
+      await page.waitForFunction(
+        () => document.querySelector('textarea')?.value === 'বাইনারি সার্চ কীভাবে কাজ করে?',
+      )
+      const { language, type, sound } = ai.recordings.at(-1)!
+      check(ai.recordings.length === heard + 1, 'the recording was sent more than once')
+      check(language === 'bn' && type === 'webm', `the recording came as ${language} ${type}`)
+      check(sound.size > 2000, `the recording has only ${sound.size} bytes`)
+      check(
+        await field.evaluate((element) => element === document.activeElement),
+        'the text field is not ready for corrections',
+      )
+      check(ai.requests.length === asked, 'the tutor was asked without the student')
+      await p.audit('voice-text')
+
+      // A marked word is replaced, and nothing is sent when the student changes their mind.
+      await page.getByLabel('Your question').fill('Explain wrong please')
+      await field.evaluate((element: HTMLTextAreaElement) => element.setSelectionRange(8, 13))
+      await speak()
+      await p.heading('Recording')
+      await page.getByLabel('English', { exact: true }).check()
+      await p.click('Done')
+      await page.waitForFunction(
+        () =>
+          document.querySelector('textarea')?.value ===
+          'Explain How does binary search work? please',
+      )
+      const before = ai.recordings.length
+      await speak()
+      await p.heading('Recording')
+      await page.keyboard.press('Escape')
+      await page.getByRole('dialog').waitFor({ state: 'hidden' })
+      // A page in the background must not go on recording.
+      await speak()
+      await p.heading('Recording')
+      await page.getByText('0:01').waitFor()
+      await page.evaluate(() => {
+        Object.defineProperty(document, 'hidden', { value: true, configurable: true })
+        document.dispatchEvent(new Event('visibilitychange'))
+      })
+      await page.getByRole('dialog').waitFor({ state: 'hidden' })
+      check(ai.recordings.length === before + 1, 'a cancelled recording was sent')
+      const states = await microphones()
+      check(
+        states.length === 4 && states.every((state) => state === 'ended'),
+        `the microphone stayed on: ${states.join(', ')}`,
+      )
+
+      // The answer is read sentence by sentence.
+      await field.fill('Explain binary search')
+      await p.click('Send')
+      await p.see('test answer')
+      const said = () => page.evaluate(() => (window as unknown as { said: string[] }).said)
+      await p.click('Listen')
+      check(
+        /^This is a test answer with maths O\(log n\)\.$/.test((await said()).at(-1) ?? ''),
+        `the voice says: ${(await said()).at(-1)}`,
+      )
+      await p.audit('voice-listening')
+      await p.click('Pause')
+      await p.click('Continue')
+      check((await said()).length === 2, 'the sentence was not said again after the pause')
+      await p.click('Stop')
+
+      await p.go('/app/settings')
+      await p.heading('Listening to answers')
+      await p.see('This browser has no Hindi voice.')
+      await p.audit('settings-voice')
+      await p.click('Turn off voice input')
+      await p.see(/Before the first recording you read who turns it into text/)
+      check(!(await agreed()), 'the agreement stayed after it was taken back')
     },
   ],
   [

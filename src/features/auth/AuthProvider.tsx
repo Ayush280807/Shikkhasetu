@@ -25,10 +25,13 @@ async function loadMe({ id, email, twoStep }: User): Promise<Me> {
     ),
     load<{ role: Role }[]>(db().from('user_roles').select('role').eq('user_id', id)),
     // Suspended accounts cannot read their preferences, so this may be missing.
-    load<Pick<Me, 'language' | 'level'>[] & { memory_consented_at: string | null }[]>(
+    load<
+      (Pick<Me, 'language' | 'level'> &
+        Record<'memory_consented_at' | 'voice_consented_at', string | null>)[]
+    >(
       db()
         .from('learning_preferences')
-        .select('language, level, memory_consented_at')
+        .select('language, level, memory_consented_at, voice_consented_at')
         .eq('user_id', id),
     ),
   ])
@@ -42,6 +45,7 @@ async function loadMe({ id, email, twoStep }: User): Promise<Me> {
     language: preferences[0]?.language ?? null,
     level: preferences[0]?.level ?? 'standard',
     memory: Boolean(preferences[0]?.memory_consented_at),
+    voice: Boolean(preferences[0]?.voice_consented_at),
     twoStep,
   }
 }

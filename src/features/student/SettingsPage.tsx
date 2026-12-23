@@ -8,6 +8,7 @@ import { useMe } from '@/features/auth/auth'
 import { passwordRule, requireGoodPassword } from '@/features/auth/password'
 import { signOut } from '@/features/auth/session'
 import { TwoStepSettings } from '@/features/auth/TwoStep'
+import { VoiceSettings } from '@/features/voice/VoiceSettings'
 import { backend, load, useAction, UserError } from '@/lib/data'
 import { saveFile } from '@/lib/files'
 import { formatCount, formatDateTime, plural } from '@/lib/format'
@@ -19,6 +20,7 @@ export function SettingsPage() {
       <Usage />
       <Security />
       <Memory />
+      <VoiceSettings />
       <Uploads />
       <YourData />
       <DeleteAccount />

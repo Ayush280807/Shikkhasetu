@@ -9,6 +9,7 @@ import { Select, TextArea } from '@/components/ui/fields'
 import { Card, Page } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { backend, load, useAction, UserError } from '@/lib/data'
 import { openPdf, pageImage, pageText, shrinkImage } from '@/lib/files'
 import { db } from '@/lib/supabase'
@@ -210,6 +211,7 @@ export function SnapPage() {
               maxLength={5500}
               value={text}
               onChange={(event) => setText(event.target.value)}
+              tool={(id) => <VoiceInput field={id} />}
             />
             {text.includes('$') && (
               <div>

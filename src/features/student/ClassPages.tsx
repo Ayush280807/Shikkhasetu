@@ -8,6 +8,7 @@ import { TextArea, TextField } from '@/components/ui/fields'
 import { Card, Disclosure, List, Page, RowLink, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
+import { VoiceInput } from '@/features/voice/VoiceInput'
 import { load, useAction, UserError } from '@/lib/data'
 import { formatDateTime } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -398,6 +399,7 @@ export function AssignmentPage() {
                   required
                   maxLength={20000}
                   defaultValue={submission?.content}
+                  tool={(id) => <VoiceInput field={id} />}
                 />
                 <ActionError error={submit.error} />
                 {submission && (

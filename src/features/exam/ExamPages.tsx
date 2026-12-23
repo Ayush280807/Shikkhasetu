@@ -22,6 +22,7 @@ import {
   usualVersion,
 } from '@/features/student/academics'
 import { ReportButton } from '@/features/student/ReportButton'
+import { ReadAloud } from '@/features/voice/ReadAloud'
 import { browserStore } from '@/lib/browserStore'
 import { backend, load } from '@/lib/data'
 import { type Language, languages, plural } from '@/lib/format'
@@ -659,6 +660,7 @@ function FullAnswer({
           {(data) => (
             <>
               <RichText lang={language}>{data.answer}</RichText>
+              <ReadAloud text={data.answer} className="mt-3 -ml-3.5" />
               {data.incomplete && (
                 <Notice tone="warning" className="mt-4">
                   The AI stopped before the end of this answer.
