@@ -22,6 +22,10 @@ export function PrivacyPage() {
           name, email and profile picture address.
         </li>
         <li>
+          Password: only a one-way, salted hash of it, made by our sign-in provider. Nobody can read
+          your password back from it, including us.
+        </li>
+        <li>
           Studies: your university, college, programme, semester, admission year, subjects and
           language.
         </li>
@@ -42,10 +46,14 @@ export function PrivacyPage() {
       <ul>
         <li>Supabase stores the database and files. Vercel serves the website.</li>
         <li>
-          An AI provider (currently planned: OpenAI) receives your question, recent messages, the
-          relevant syllabus text and, if you switched memory on, your weak topics and short learning
-          notes. We do not send your name or email. Do not type personal information into a
-          question. The provider may keep requests for a limited time under its own policy.
+          Groq, our current AI provider, receives your question, recent messages, the relevant
+          syllabus text and, if you switched memory on, your weak topics and short learning notes.
+          We do not send your name or email. Do not type personal information into a question. The
+          provider may keep requests for a limited time under its own policy.
+        </li>
+        <li>
+          Have I Been Pwned helps us refuse leaked passwords. When you choose a password, your
+          browser sends it the first five characters of a one-way fingerprint, never the password.
         </li>
         <li>
           If you join a class, its teacher sees your name and your work for that class. They do not
