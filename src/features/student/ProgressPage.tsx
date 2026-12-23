@@ -1,14 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
 import { Link } from 'react-router'
-import {
-  CartesianGrid,
-  Line,
-  LineChart,
-  ResponsiveContainer,
-  Tooltip,
-  XAxis,
-  YAxis,
-} from 'recharts'
+import { TimeChart } from '@/components/ui/Charts'
 import { Empty, Loaded } from '@/components/ui/feedback'
 import { Card, List, Meter, Page, Section } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
@@ -109,7 +101,7 @@ function useResults(user: string) {
   })
 }
 
-const link = 'font-semibold text-teal-deep underline underline-offset-4'
+const link = 'text-link'
 
 export function ProgressPage() {
   const results = useResults(useMe().id)
@@ -137,7 +129,7 @@ export function ProgressPage() {
                         key={subject.id}
                         className="flex flex-wrap items-center justify-between gap-x-4 px-5 py-3"
                       >
-                        <span className="font-semibold text-navy">{subject.name}</span>
+                        <span className="font-semibold text-heading">{subject.name}</span>
                         <Link
                           to={practiceLink(subject.id)}
                           aria-label={`Practise ${subject.name}`}
@@ -168,44 +160,16 @@ function Scores({ data }: { data: { date: string; score: number | null }[] }) {
   }
   return (
     <Card>
-      <figure>
-        <div className="h-64" aria-hidden="true">
-          <ResponsiveContainer>
-            <LineChart
-              accessibilityLayer={false}
-              data={data}
-              margin={{ top: 8, right: 12, bottom: 0, left: -18 }}
-            >
-              <CartesianGrid stroke="var(--color-line)" vertical={false} />
-              <XAxis
-                dataKey="date"
-                tick={{ fill: 'var(--color-slate)', fontSize: 13 }}
-                tickLine={false}
-                minTickGap={40}
-              />
-              <YAxis
-                domain={[0, 100]}
-                unit="%"
-                tick={{ fill: 'var(--color-slate)', fontSize: 13 }}
-                axisLine={false}
-                tickLine={false}
-                width={64}
-              />
-              <Tooltip formatter={(value) => [`${value}%`, 'Score']} />
-              <Line
-                dataKey="score"
-                stroke="var(--color-teal)"
-                strokeWidth={2.5}
-                dot={{ r: 3.5 }}
-                isAnimationActive={false}
-              />
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
-        <figcaption className="mt-2 text-slate">
-          Your last {data.length} marked quizzes. The latest score was {data.at(-1)!.score}%.
-        </figcaption>
-      </figure>
+      <TimeChart
+        name="Your quiz scores"
+        kind="line"
+        top={100}
+        format={(value) => `${value}%`}
+        points={data.map((quiz) => ({ label: quiz.date, value: quiz.score ?? 0 }))}
+      />
+      <p className="mt-2 text-muted">
+        Your last {data.length} marked quizzes. The latest score was {data.at(-1)!.score}%.
+      </p>
     </Card>
   )
 }

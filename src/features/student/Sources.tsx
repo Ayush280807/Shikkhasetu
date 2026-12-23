@@ -11,20 +11,20 @@ const trust = {
 export function Sources({ citations }: { citations: Citation[] }) {
   if (!citations.length) return null
   return (
-    <div className="mt-4 rounded-lg border border-line bg-white p-4">
-      <p className="font-semibold text-navy">Sources</p>
+    <div className="mt-4 panel p-4 sm:p-5">
+      <p className="font-semibold text-heading">Sources</p>
       <ol className="mt-2 grid gap-2">
         {citations.map((source) => (
           <li key={source.number}>
-            <details>
-              <summary className="cursor-pointer">
+            <details className="soft-open">
+              <summary className="py-1 text-ink hover:text-heading">
                 [{source.number}] {source.title}, page {source.page}{' '}
                 <Badge tone={trust[source.trust].tone}>{trust[source.trust].label}</Badge>
               </summary>
-              <blockquote className="mt-2 border-l-3 border-line pl-4 text-slate">
+              <blockquote className="mt-2 border-l-3 border-edge pl-4 text-muted">
                 {source.excerpt}…
               </blockquote>
-              <p className="mt-1 text-sm text-slate">
+              <p className="mt-1 text-sm text-muted">
                 {source.source}
                 {source.url && (
                   <>
@@ -33,7 +33,7 @@ export function Sources({ citations }: { citations: Citation[] }) {
                       href={source.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-teal-deep underline"
+                      className="text-link"
                     >
                       Open the original
                     </a>

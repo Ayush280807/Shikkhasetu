@@ -1,13 +1,24 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router'
+import { useNavigate, useParams } from 'react-router'
 import { SubjectPicker } from '@/components/SubjectPicker'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
+import { CopyButton } from '@/components/ui/CopyButton'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
-import { Card, List, Meter, Page, Section, Stat, Stats } from '@/components/ui/Page'
+import {
+  Card,
+  List,
+  Meter,
+  Page,
+  RowLink,
+  Section,
+  Stat,
+  Stats,
+  TabLinks,
+} from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
 import {
@@ -92,16 +103,15 @@ export function TeacherHomePage() {
                       <List>
                         {items.map((item) => (
                           <li key={item.id}>
-                            <Link
+                            <RowLink
                               to={`/teach/assignments/${item.id}`}
-                              className="flex flex-wrap justify-between gap-2 px-5 py-4 hover:bg-mist"
+                              aside={<Badge tone="sun">{plural(item.count, 'submission')}</Badge>}
                             >
-                              <span className="font-semibold text-navy">{item.title}</span>
-                              <span className="text-slate">
-                                {plural(item.count, 'submission')},{' '}
+                              <span className="block font-semibold text-heading">{item.title}</span>
+                              <span className="text-sm text-muted">
                                 {list.find((c) => c.id === item.class_id)?.name}
                               </span>
-                            </Link>
+                            </RowLink>
                           </li>
                         ))}
                       </List>
@@ -133,15 +143,12 @@ const ClassList = ({ classes }: { classes: Class[] }) => (
   <List>
     {classes.map((item) => (
       <li key={item.id}>
-        <Link
-          to={`/teach/classes/${item.id}`}
-          className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 hover:bg-mist"
-        >
-          <span className="font-semibold text-navy">{item.name}</span>
-          <span className="text-slate">
+        <RowLink to={`/teach/classes/${item.id}`}>
+          <span className="block font-semibold text-heading">{item.name}</span>
+          <span className="text-sm text-muted">
             {item.is_archived ? 'Archived' : `Code ${item.join_code}`}
           </span>
-        </Link>
+        </RowLink>
       </li>
     ))}
   </List>
@@ -201,7 +208,6 @@ type Tab = keyof typeof tabs
 export function TeacherClassPage() {
   const { id, tab = 'assignments' } = useParams()
   const navigate = useNavigate()
-  const [copied, setCopied] = useState(false)
   const room = useQuery({
     queryKey: ['teacher-class', id],
     queryFn: () =>
@@ -220,26 +226,28 @@ export function TeacherClassPage() {
     () => load(db().from('classes').delete().eq('id', id!)),
     () => navigate('/teach/classes'),
   )
-  const Content = {
+  const contents = {
     assignments: Assignments,
     students: Students,
     performance: Performance,
     resources: Resources,
     announcements: Announcements,
-  }[tab as Tab]
+  }
+  const Content = Object.hasOwn(contents, tab) ? contents[tab as Tab] : null
   return (
     <Loaded query={room}>
       {(info) =>
         info && Content ? (
           <Page
             title={info.name}
+            back={{ to: '/teach/classes', label: 'Classes' }}
             intro={
               info.is_archived ? (
                 'Archived. Nobody new can join.'
               ) : (
                 <>
                   Students join with the code{' '}
-                  <strong className="font-mono text-lg tracking-wider text-navy">
+                  <strong className="font-mono text-lg tracking-wider text-heading">
                     {info.join_code}
                   </strong>
                   .
@@ -248,17 +256,7 @@ export function TeacherClassPage() {
             }
             actions={
               <>
-                {!info.is_archived && (
-                  <Button
-                    variant="secondary"
-                    size="small"
-                    onClick={() => {
-                      void navigator.clipboard.writeText(info.join_code).then(() => setCopied(true))
-                    }}
-                  >
-                    {copied ? 'Copied' : 'Copy code'}
-                  </Button>
-                )}
+                {!info.is_archived && <CopyButton text={info.join_code} label="Copy code" />}
                 <Button
                   variant="secondary"
                   size="small"
@@ -281,22 +279,15 @@ export function TeacherClassPage() {
             }
           >
             <ActionError error={archive.error ?? remove.error} />
-            <nav aria-label="Class" className="-mx-4 overflow-x-auto border-b border-line px-4">
-              <ul className="flex gap-1">
-                {Object.entries(tabs).map(([key, label]) => (
-                  <li key={key}>
-                    <Link
-                      to={`/teach/classes/${id}/${key}`}
-                      replace
-                      aria-current={tab === key ? 'page' : undefined}
-                      className={`inline-flex min-h-12 items-center border-b-3 px-3 font-semibold whitespace-nowrap ${tab === key ? 'border-teal text-navy' : 'border-transparent text-slate hover:text-navy'}`}
-                    >
-                      {label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
+            <TabLinks
+              label="Class"
+              current={tab}
+              tabs={Object.entries(tabs).map(([key, label]) => ({
+                key,
+                label,
+                to: `/teach/classes/${id}/${key}`,
+              }))}
+            />
             <Content classId={info.id} />
           </Page>
         ) : (
@@ -401,19 +392,16 @@ function Assignments({ classId }: { classId: string }) {
             <List>
               {list.map((item) => (
                 <li key={item.id}>
-                  <Link
+                  <RowLink
                     to={`/teach/assignments/${item.id}`}
-                    className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 hover:bg-mist"
+                    aside={!item.is_published && <Badge tone="outline">Hidden from students</Badge>}
                   >
-                    <span>
-                      <span className="block font-semibold text-navy">{item.title}</span>
-                      <span className="text-sm text-slate">
-                        {item.quiz_id ? 'Quiz' : 'Written work'}
-                        {item.due_at && `, due ${formatDateTime(item.due_at)}`}
-                      </span>
+                    <span className="block font-semibold text-heading">{item.title}</span>
+                    <span className="text-sm text-muted">
+                      {item.quiz_id ? 'Quiz' : 'Written work'}
+                      {item.due_at && `, due ${formatDateTime(item.due_at)}`}
                     </span>
-                    {!item.is_published && <Badge tone="outline">Hidden from students</Badge>}
-                  </Link>
+                  </RowLink>
                 </li>
               ))}
             </List>
@@ -458,8 +446,8 @@ function Students({ classId }: { classId: string }) {
               {students.map((student) => (
                 <li key={student.id} className="flex flex-wrap items-center gap-4 px-5 py-4">
                   <div className="min-w-48 flex-1">
-                    <p className="font-semibold text-navy">{student.full_name || 'No name'}</p>
-                    <p className="text-sm text-slate">
+                    <p className="font-semibold text-heading">{student.full_name || 'No name'}</p>
+                    <p className="text-sm text-muted">
                       {student.submitted} of {assignments} assignments submitted.{' '}
                       {student.quiz_percent === null
                         ? 'No marked quizzes yet.'
@@ -666,7 +654,7 @@ function Announcements({ classId }: { classId: string }) {
                 <li key={item.id} className="flex items-start gap-4 px-5 py-4">
                   <div className="min-w-0 flex-1">
                     <p className="break-words whitespace-pre-wrap">{item.body}</p>
-                    <p className="mt-1 text-sm text-slate">{formatDateTime(item.created_at)}</p>
+                    <p className="mt-1 text-sm text-muted">{formatDateTime(item.created_at)}</p>
                   </div>
                   <Button variant="danger" size="small" onClick={() => remove.mutate(item.id)}>
                     Delete
@@ -723,6 +711,7 @@ export function TeacherAssignmentPage() {
         info ? (
           <Page
             title={info.title}
+            back={{ to: `/teach/classes/${info.class_id}`, label: 'Back to the class' }}
             intro={info.due_at ? `Due ${formatDateTime(info.due_at)}` : 'No due date'}
             actions={
               <>
@@ -797,14 +786,14 @@ function SubmissionCard({ submission: s, due }: { submission: Submission; due: s
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h3 className="font-bold">{s.full_name}</h3>
-          <p className="text-sm text-slate">
+          <p className="text-sm text-muted">
             {formatDateTime(s.submitted_at)}
             {late && ', late'}
           </p>
         </div>
         {s.attempt_id ? (
           <div className="flex flex-wrap items-center gap-3">
-            <span className="font-semibold text-navy">
+            <span className="font-semibold text-heading">
               {s.attempt_status === 'graded'
                 ? `${s.score} of ${s.max_score} (${percent(s.score, s.max_score)}%)`
                 : 'Waiting for marks'}
@@ -818,7 +807,7 @@ function SubmissionCard({ submission: s, due }: { submission: Submission; due: s
         )}
       </div>
       {s.content && (
-        <p className="mt-4 rounded-lg bg-mist p-4 break-words whitespace-pre-wrap">{s.content}</p>
+        <p className="mt-4 rounded-lg bg-well p-4 break-words whitespace-pre-wrap">{s.content}</p>
       )}
       <form
         className="mt-4 grid gap-3"

@@ -1,28 +1,25 @@
 import type { ReactNode } from 'react'
-import { Link } from 'react-router'
-
-const styles = {
-  primary: 'bg-navy text-white hover:bg-navy-deep',
-  secondary: 'border border-navy/30 bg-white text-navy hover:border-navy',
-}
+import { Link, type To } from 'react-router'
+import { type ButtonSize, buttonStyle } from './buttonStyle'
 
 /** A link that looks like a button. Use it for navigation, and a real <button> for actions. */
 export function ButtonLink({
   to,
+  state,
   children,
-  variant = 'primary',
+  variant,
+  size,
   className = '',
 }: {
-  to: string
+  to: To
+  state?: unknown
   children: ReactNode
-  variant?: keyof typeof styles
+  variant?: 'primary' | 'secondary'
+  size?: ButtonSize
   className?: string
 }) {
   return (
-    <Link
-      to={to}
-      className={`inline-flex min-h-12 items-center justify-center rounded-lg px-5 font-semibold transition-colors ${styles[variant]} ${className}`}
-    >
+    <Link to={to} state={state} className={`${buttonStyle(variant, size)} ${className}`}>
       {children}
     </Link>
   )

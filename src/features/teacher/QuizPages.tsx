@@ -61,11 +61,11 @@ export function TeacherQuizzesPage() {
                   <div className="min-w-56 flex-1">
                     <Link
                       to={`/teach/quizzes/${quiz.id}`}
-                      className="font-semibold text-navy underline-offset-4 hover:underline"
+                      className="font-semibold text-heading underline-offset-4 hover:underline"
                     >
                       {quiz.title}
                     </Link>
-                    <p className="text-sm text-slate">
+                    <p className="text-sm text-muted">
                       {quiz.kind === 'worksheet' ? 'Worksheet' : 'Quiz'}
                       {quiz.time_limit_minutes && `, ${quiz.time_limit_minutes} minutes`}, made on{' '}
                       {formatDate(quiz.created_at)}
@@ -166,7 +166,11 @@ function Editor({ quiz, questions }: { quiz?: Quiz; questions: BankQuestion[] })
     setPicked(next)
   }
   return (
-    <Page title={quiz ? quiz.title : 'New quiz or worksheet'} intro={name}>
+    <Page
+      title={quiz ? quiz.title : 'New quiz or worksheet'}
+      back={{ to: '/teach/quizzes', label: 'Quizzes and worksheets' }}
+      intro={name}
+    >
       <form
         className="grid gap-5"
         onSubmit={(event) => {
@@ -321,6 +325,7 @@ export function QuizPrintPage() {
       {({ quiz: info, questions }) => (
         <Page
           title={info.title}
+          back={{ to: '/teach/quizzes', label: 'Quizzes and worksheets' }}
           intro={
             <>
               {plural(
@@ -350,7 +355,7 @@ export function QuizPrintPage() {
           <ol className="grid gap-6">
             {questions.map((q, i) => (
               <li key={q.id} className="break-inside-avoid">
-                <p className="font-semibold text-slate">
+                <p className="font-semibold text-muted">
                   {i + 1}. {plural(q.points, 'point')}
                 </p>
                 <RichText>{q.prompt}</RichText>
@@ -368,7 +373,7 @@ export function QuizPrintPage() {
                   )
                 )}
                 {answers && (
-                  <div className="mt-2 border-l-3 border-line pl-4">
+                  <div className="mt-2 border-l-3 border-edge pl-4">
                     {q.kind === 'mcq' && (
                       <p>Answer: {String.fromCharCode(65 + (q.correct_option ?? 0))}</p>
                     )}

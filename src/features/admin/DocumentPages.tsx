@@ -1,14 +1,15 @@
 import { useQuery } from '@tanstack/react-query'
 import { useEffect, useRef, useState } from 'react'
-import { Link, useNavigate, useParams } from 'react-router'
+import { useNavigate, useParams } from 'react-router'
 import { SubjectPicker, useLastSubject } from '@/components/SubjectPicker'
 import { Badge, type BadgeTone } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
-import { Card, List, Page, Pager, Section } from '@/components/ui/Page'
+import { Card, List, Page, Pager, RowLink, Section } from '@/components/ui/Page'
 import { useUnits } from '@/features/student/academics'
-import { backend, load, loadPage, useAction, UserError } from '@/lib/data'
+import { useAddress } from '@/lib/address'
+import { backend, load, loadChange, loadPage, useAction, UserError } from '@/lib/data'
 import { openPdf, pageImage, pageText, sha256, toDataUrl } from '@/lib/files'
 import { formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -44,8 +45,8 @@ const trusts = {
 const SIZE = 20
 
 export function DocumentsPage() {
-  const [page, setPage] = useState(0)
-  const [status, setStatus] = useState('')
+  const { get, set, page, setPage } = useAddress()
+  const status = Object.hasOwn(statuses, get('status')) ? get('status') : ''
   const [adding, setAdding] = useState(false)
   const documents = useQuery({
     queryKey: ['documents', status, page],
@@ -88,10 +89,7 @@ export function DocumentsPage() {
         label="Show"
         className="max-w-xs"
         value={status}
-        onChange={(event) => {
-          setStatus(event.target.value)
-          setPage(0)
-        }}
+        onChange={(event) => set({ status: event.target.value })}
         options={[
           ['', 'All documents'],
           ...Object.entries(statuses).map(([key, [label]]) => [key, label] as const),
@@ -104,21 +102,20 @@ export function DocumentsPage() {
               <List>
                 {rows.map((row) => (
                   <li key={row.id}>
-                    <Link
+                    <RowLink
                       to={`/admin/documents/${row.id}`}
-                      className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 hover:bg-mist"
+                      aside={
+                        <Badge tone={statuses[row.status][1]}>{statuses[row.status][0]}</Badge>
+                      }
                     >
-                      <span>
-                        <span className="block font-semibold text-navy">
-                          {row.title}
-                          {row.content_version > 1 && `, version ${row.content_version}`}
-                        </span>
-                        <span className="text-sm text-slate">
-                          {row.subject}. {trusts[row.trust]}
-                        </span>
+                      <span className="block font-semibold break-words text-heading">
+                        {row.title}
+                        {row.content_version > 1 && `, version ${row.content_version}`}
                       </span>
-                      <Badge tone={statuses[row.status][1]}>{statuses[row.status][0]}</Badge>
-                    </Link>
+                      <span className="text-sm text-muted">
+                        {row.subject}. {trusts[row.trust]}
+                      </span>
+                    </RowLink>
                   </li>
                 ))}
               </List>
@@ -303,7 +300,7 @@ function UploadForm() {
           {upload.isPending ? progress || 'Opening the file' : 'Upload and process'}
         </Button>
         {upload.isPending && (
-          <p className="text-slate">Keep this page open until the upload is finished.</p>
+          <p className="text-muted">Keep this page open until the upload is finished.</p>
         )}
       </form>
     </Card>
@@ -348,15 +345,27 @@ export function DocumentPage() {
   const retry = useAction(() => load(db().rpc('retry_ingestion', { p_resource: id })))
   const remove = useAction(
     async (path: string | null) => {
-      if (path) await db().storage.from('documents').remove([path])
-      await load(db().from('academic_resources').delete().eq('id', id!))
+      if (path) {
+        const { error } = await db().storage.from('documents').remove([path])
+        if (error) throw new UserError('The file could not be deleted. Please try again.')
+      }
+      await loadChange(db().from('academic_resources').delete().eq('id', id!).select('id'))
     },
     () => navigate('/admin/documents'),
   )
-  const openFile = useAction(async (path: string) => {
+  // Browsers allow a new tab only at the moment of the click, so it opens before the address is known.
+  const openFile = useAction(async ({ path, tab }: { path: string; tab: Window | null }) => {
+    if (!tab)
+      throw new UserError(
+        'Your browser blocked the new tab. Allow pop-ups for this website and try again.',
+      )
+    tab.opener = null
     const { data, error } = await db().storage.from('documents').createSignedUrl(path, 60)
-    if (error) throw new UserError('The file could not be opened.')
-    window.open(data.signedUrl, '_blank', 'noopener')
+    if (error) {
+      tab.close()
+      throw new UserError('The file could not be opened.')
+    }
+    tab.location.replace(data.signedUrl)
   })
   return (
     <Loaded query={document}>
@@ -364,6 +373,7 @@ export function DocumentPage() {
         resource ? (
           <Page
             title={resource.title}
+            back={{ to: '/admin/documents', label: 'Documents' }}
             intro={
               <>
                 <Badge tone={statuses[resource.status][1]}>{statuses[resource.status][0]}</Badge>{' '}
@@ -377,7 +387,12 @@ export function DocumentPage() {
                     variant="secondary"
                     size="small"
                     busy={openFile.isPending}
-                    onClick={() => openFile.mutate(resource.storage_path!)}
+                    onClick={() =>
+                      openFile.mutate({
+                        path: resource.storage_path!,
+                        tab: window.open('', '_blank'),
+                      })
+                    }
                   >
                     Open original
                   </Button>
@@ -407,7 +422,7 @@ export function DocumentPage() {
                   ],
                 ].map(([label, value]) => (
                   <div key={label}>
-                    <dt className="text-sm text-slate">{label}</dt>
+                    <dt className="text-sm text-muted">{label}</dt>
                     <dd>{value}</dd>
                   </div>
                 ))}
@@ -417,7 +432,7 @@ export function DocumentPage() {
                   href={resource.source_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-3 inline-block break-all text-teal-deep underline"
+                  className="mt-3 inline-block break-all text-accent underline"
                 >
                   {resource.source_url}
                 </a>
@@ -441,7 +456,7 @@ export function DocumentPage() {
             {['review', 'approved', 'rejected'].includes(resource.status) && (
               <Card>
                 <h2 className="text-xl font-bold">Review</h2>
-                <p className="mt-1 text-slate">
+                <p className="mt-1 text-muted">
                   Compare the text below with the original, then decide.
                 </p>
                 <form
@@ -553,7 +568,13 @@ function Chunks({ id }: { id: string }) {
   })
   const save = useAction(
     (input: { chunk: string; content: string }) =>
-      load(db().from('document_chunks').update({ content: input.content }).eq('id', input.chunk)),
+      loadChange(
+        db()
+          .from('document_chunks')
+          .update({ content: input.content })
+          .eq('id', input.chunk)
+          .select('id'),
+      ),
     () => setEditing(null),
   )
   return (
@@ -565,7 +586,7 @@ function Chunks({ id }: { id: string }) {
               <List>
                 {rows.map((chunk) => (
                   <li key={chunk.id} className="px-5 py-4">
-                    <p className="mb-1 text-sm text-slate">
+                    <p className="mb-1 text-sm text-muted">
                       Part {chunk.position + 1}, page {chunk.page}
                     </p>
                     {editing === chunk.id ? (

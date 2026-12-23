@@ -2,15 +2,18 @@ import { useMutation, useQuery } from '@tanstack/react-query'
 import { type FormEvent, type ReactNode, useState } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
 import { PageLoading } from '@/app/PageLoading'
+import { Head } from '@/components/Head'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
-import { ActionError, Notice } from '@/components/ui/feedback'
+import { ActionError, Loading, Notice } from '@/components/ui/feedback'
 import { Choice, PasswordField, TextField } from '@/components/ui/fields'
 import { UserError } from '@/lib/data'
+import { useEntrance } from '@/lib/entrance'
+import { usePlatform } from '@/lib/platform'
 import { db, isConfigured } from '@/lib/supabase'
-import { usePageTitle } from '@/lib/usePageTitle'
 import { safeNext, useAuth } from './auth'
 import { passwordRule, requireGoodPassword } from './password'
+import { signOut } from './session'
 import { CodeForm } from './TwoStep'
 
 const messages: Record<string, string> = {
@@ -25,6 +28,7 @@ const messages: Record<string, string> = {
   over_email_send_rate_limit: 'Too many emails were requested. Wait a few minutes and try again.',
   over_request_rate_limit: 'Too many attempts. Wait a few minutes and try again.',
   signup_disabled: 'New registrations are paused right now.',
+  unexpected_failure: 'Your account could not be created right now. Please try again later.',
   provider_disabled: 'Google sign-in is not switched on yet. Use your email instead.',
   validation_failed: 'Check the email address and password.',
 }
@@ -37,24 +41,42 @@ const readForm = (event: FormEvent<HTMLFormElement>) => {
   event.preventDefault()
   return Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>
 }
-const quietLink = 'font-semibold text-teal-deep underline underline-offset-4'
+const quietLink = 'text-link'
+
+/** The heads of the pages that search engines may list. The others stay out of the results. */
+const loginPage = {
+  title: 'Log in',
+  description:
+    'Log in to ShikkhaSetu to ask the AI tutor, practise for your B.Tech papers and see your progress.',
+}
+const registerPage = {
+  title: 'Create your account',
+  description:
+    'Create a free ShikkhaSetu account: ask an AI tutor in Bengali, Hindi or English, practise your B.Tech subjects and see your progress. For people aged 18 or over.',
+}
 
 function AuthPage({
   title,
+  description,
   intro,
   children,
 }: {
   title: string
+  description?: string
   intro?: ReactNode
   children: ReactNode
 }) {
-  usePageTitle(title)
+  const entrance = useEntrance()
   return (
-    <div className="mx-auto w-full max-w-md px-4 py-10 sm:py-16">
-      <h1 className="text-3xl font-bold">{title}</h1>
-      {intro && <div className="mt-2 text-slate">{intro}</div>}
-      <div className="mt-6 rounded-xl border border-line bg-white p-5 sm:p-7">
-        {isConfigured ? children : <NotOpenYet />}
+    // The lamp of the home page, shining on the form.
+    <div className="bg-[radial-gradient(46rem_30rem_at_50%_-6rem,rgb(242_184_75/0.17),transparent)]">
+      <Head title={title} description={description} hidden={!description} />
+      <div className={`mx-auto w-full max-w-md ${entrance} px-4 pt-12 pb-20 sm:pt-20 sm:pb-28`}>
+        <h1 className="text-center text-4xl font-extrabold">{title}</h1>
+        {intro && <div className="mt-3 text-center text-pretty text-muted">{intro}</div>}
+        <div className="mt-8 rounded-2xl border border-line bg-surface p-5 shadow-float sm:p-8">
+          {isConfigured ? children : <NotOpenYet />}
+        </div>
       </div>
     </div>
   )
@@ -124,7 +146,7 @@ function GoogleButton() {
         </svg>
         Continue with Google
       </Button>
-      <p className="flex items-center gap-3 text-slate before:h-px before:flex-1 before:bg-line after:h-px after:flex-1 after:bg-line">
+      <p className="flex items-center gap-3 text-muted before:h-px before:flex-1 before:bg-line after:h-px after:flex-1 after:bg-line">
         or use your email
       </p>
     </div>
@@ -132,10 +154,15 @@ function GoogleButton() {
 }
 
 /** People who are already signed in do not need these pages. */
-function useSignedInRedirect() {
+function useSignedInRedirect(page: { title: string; description: string }) {
   const auth = useAuth()
   const [params] = useSearchParams()
-  if (auth.status === 'loading') return <PageLoading />
+  if (auth.status === 'loading')
+    return (
+      <AuthPage {...page}>
+        <Loading />
+      </AuthPage>
+    )
   if (auth.status === 'signedIn') return <Navigate to={safeNext(params.get('next'))} replace />
   return null
 }
@@ -148,13 +175,13 @@ export function LoginPage() {
         (await db().auth.signInWithPassword({ email: email!.trim(), password: password! })).error,
       ),
   })
-  const redirect = useSignedInRedirect()
+  const redirect = useSignedInRedirect(loginPage)
   const needsCode = useAuth().status === 'needsCode'
   if (redirect) return redirect
   if (needsCode) return <CodePage />
   return (
     <AuthPage
-      title="Log in"
+      {...loginPage}
       intro={
         <>
           New here?{' '}
@@ -211,8 +238,22 @@ export function RegisterPage() {
       return { needsEmail: !data.session, email: email! }
     },
   })
-  const redirect = useSignedInRedirect()
+  const platform = usePlatform()
+  const redirect = useSignedInRedirect(registerPage)
   if (redirect) return redirect
+  if (platform.data?.signups_open === false) {
+    return (
+      <AuthPage {...registerPage}>
+        <Notice tone="warning">
+          New registrations are paused right now. If you already have an account, you can still log
+          in.
+        </Notice>
+        <ButtonLink to="/login" className="mt-5 w-full">
+          Go to log in
+        </ButtonLink>
+      </AuthPage>
+    )
+  }
   if (register.data?.needsEmail) {
     return (
       <AuthPage title="Check your email">
@@ -228,7 +269,7 @@ export function RegisterPage() {
   }
   return (
     <AuthPage
-      title="Create your account"
+      {...registerPage}
       intro={
         <>
           Already registered?{' '}
@@ -321,6 +362,12 @@ export function ResetPasswordPage() {
     mutationFn: async (password: string) => {
       await requireGoodPassword(password)
       check((await db().auth.updateUser({ password })).error)
+      // Someone who knew the old password may still be logged in somewhere.
+      await signOut('others').catch(() => {
+        throw new UserError(
+          'Your password was changed, but your other devices are still logged in. Open Settings and privacy and use “Log out on all devices”.',
+        )
+      })
     },
     onSuccess: () => navigate('/app', { replace: true }),
   })

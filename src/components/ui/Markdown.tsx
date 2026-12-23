@@ -4,6 +4,22 @@ import rehypeKatex from 'rehype-katex'
 import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
 
+/**
+ * Rewrites everything between two markers. This looks for the markers one after the other,
+ * because a pattern would search a long text again and again when the end marker is missing.
+ */
+function rewrite(text: string, open: string, close: string, change: (inside: string) => string) {
+  let result = ''
+  let from = 0
+  while (true) {
+    const start = text.indexOf(open, from)
+    const end = start < 0 ? -1 : text.indexOf(close, start + open.length)
+    if (end < 0) return result + text.slice(from)
+    result += text.slice(from, start) + change(text.slice(start + open.length, end).trim())
+    from = end + close.length
+  }
+}
+
 /** AI models often write \( \) and \[ \] for maths, but the renderer needs dollar signs. */
 export function normaliseMaths(text: string) {
   return text
@@ -11,9 +27,12 @@ export function normaliseMaths(text: string) {
     .map((part, i) =>
       i % 2
         ? part
-        : part
-            .replace(/\\\[([\s\S]*?)\\\]/g, (_, maths) => `\n$$\n${maths.trim()}\n$$\n`)
-            .replace(/\\\(([\s\S]*?)\\\)/g, (_, maths) => `$${maths.trim()}$`),
+        : rewrite(
+            rewrite(part, '\\[', '\\]', (maths) => `\n$$\n${maths}\n$$\n`),
+            '\\(',
+            '\\)',
+            (maths) => `$${maths}$`,
+          ),
     )
     .join('')
 }
@@ -24,7 +43,8 @@ export function normaliseMaths(text: string) {
  */
 export default function Markdown({ children }: { children: string }) {
   return (
-    <div className="prose-lesson">
+    // The mark tells the build and main.tsx that a finished page needs this renderer.
+    <div className="prose-lesson" data-renderer="">
       <ReactMarkdown
         remarkPlugins={[remarkGfm, remarkMath]}
         rehypePlugins={[[rehypeKatex, { throwOnError: false, strict: false }]]}

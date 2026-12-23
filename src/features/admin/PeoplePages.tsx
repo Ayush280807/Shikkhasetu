@@ -1,242 +1,169 @@
 import { useQuery } from '@tanstack/react-query'
-import { useState } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
-import { ActionError, ConfirmButton, Empty, Loaded } from '@/components/ui/feedback'
+import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Select, TextField } from '@/components/ui/fields'
-import { Card, List, Meter, Page, Pager, Section, Stat, Stats } from '@/components/ui/Page'
+import { Card, List, Page, Pager, RowLink } from '@/components/ui/Page'
 import { type Role, useMe } from '@/features/auth/auth'
+import { useAddress } from '@/lib/address'
 import { load, useAction } from '@/lib/data'
-import { formatCount, formatDate, formatUsd } from '@/lib/format'
+import { formatAgo, formatDate, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
-type Overview = Record<
-  | 'users'
-  | 'new_users_7d'
-  | 'teachers'
-  | 'pending_teachers'
-  | 'documents_approved'
-  | 'documents_waiting'
-  | 'unverified_syllabi'
-  | 'unchecked_sets'
-  | 'open_reports'
-  | 'bank_questions'
-  | 'spent_usd'
-  | 'budget_usd',
-  number
->
-
-export function AdminHomePage() {
-  const overview = useQuery({
-    queryKey: ['admin-overview'],
-    queryFn: () => load<Overview>(db().rpc('admin_overview')),
-  })
-  return (
-    <Page title="Administration">
-      <Loaded query={overview}>
-        {(o) => {
-          const tasks = [
-            {
-              count: o.pending_teachers,
-              label: 'Teacher applications to review',
-              to: '/admin/teachers',
-            },
-            {
-              count: o.unverified_syllabi,
-              label: 'Syllabus versions to verify',
-              to: '/admin/academic',
-            },
-            {
-              count: o.unchecked_sets,
-              label: 'Sets of important questions to check',
-              to: '/admin/important-questions?show=unverified',
-            },
-            { count: o.documents_waiting, label: 'Documents to review', to: '/admin/documents' },
-            { count: o.open_reports, label: 'Content reports to answer', to: '/admin/reports' },
-          ].filter((task) => task.count > 0)
-          return (
-            <>
-              <Section title="Needs your attention">
-                {tasks.length ? (
-                  <List>
-                    {tasks.map((task) => (
-                      <li key={task.to}>
-                        <Link
-                          to={task.to}
-                          className="flex justify-between gap-3 px-5 py-4 font-semibold text-navy hover:bg-mist"
-                        >
-                          {task.label}
-                          <span>{formatCount(task.count)}</span>
-                        </Link>
-                      </li>
-                    ))}
-                  </List>
-                ) : (
-                  <Empty title="Everything is up to date" />
-                )}
-              </Section>
-              <Stats>
-                <Stat
-                  label="Users"
-                  value={formatCount(o.users)}
-                  note={`${formatCount(o.new_users_7d)} new in 7 days`}
-                />
-                <Stat label="Teachers" value={formatCount(o.teachers)} />
-                <Stat label="Approved documents" value={formatCount(o.documents_approved)} />
-                <Stat label="Bank questions" value={formatCount(o.bank_questions)} />
-              </Stats>
-              <Card>
-                <Meter
-                  label="AI budget used this month"
-                  value={
-                    o.budget_usd > 0
-                      ? Math.min(100, Math.round((100 * o.spent_usd) / o.budget_usd))
-                      : 100
-                  }
-                  note={`${formatUsd(o.spent_usd)} of ${formatUsd(o.budget_usd)} (calculated from token prices)`}
-                />
-              </Card>
-            </>
-          )
-        }}
-      </Loaded>
-    </Page>
-  )
-}
-
+type Status = 'active' | 'suspended'
 type UserRow = {
   id: string
   full_name: string
   email: string
-  status: 'active' | 'suspended'
+  status: Status
   roles: Role[]
   created_at: string
+  last_sign_in_at: string | null
+  is_confirmed: boolean
+  has_two_step: boolean
   total: number
 }
 const SIZE = 25
+const roleNames = { student: 'Student', teacher: 'Teacher', admin: 'Administrator' }
+const roleTones = { student: 'outline', teacher: 'teal', admin: 'navy' } as const
+const roleFilter = { teacher: 'Teachers', admin: 'Administrators', student: 'Students' }
+const stateFilter = {
+  new: 'Joined in the last 7 days',
+  unconfirmed: 'Email not confirmed',
+  suspended: 'Suspended',
+}
+
+export function RoleBadges({
+  roles,
+  status,
+  confirmed = true,
+}: {
+  roles: Role[]
+  status: Status
+  confirmed?: boolean
+}) {
+  return (
+    <span className="mt-2 flex flex-wrap gap-1.5">
+      {roles.map((role) => (
+        <Badge key={role} tone={roleTones[role]}>
+          {roleNames[role]}
+        </Badge>
+      ))}
+      {status === 'suspended' && <Badge tone="danger">Suspended</Badge>}
+      {!confirmed && <Badge tone="sun">Email not confirmed</Badge>}
+    </span>
+  )
+}
 
 export function UsersPage() {
   const me = useMe()
-  const [search, setSearch] = useState('')
-  const [page, setPage] = useState(0)
+  const { deleted } = (useLocation().state ?? {}) as { deleted?: string }
+  const { get, set, page, setPage } = useAddress()
+  const find = get('find')
+  // An unknown value in the address counts as no filter.
+  const role = Object.hasOwn(roleFilter, get('role')) ? get('role') : ''
+  const state = Object.hasOwn(stateFilter, get('state')) ? get('state') : ''
   const users = useQuery({
-    queryKey: ['users', search, page],
+    queryKey: ['users', find, role, state, page],
     placeholderData: (previous) => previous,
     queryFn: () =>
       load<UserRow[]>(
-        db().rpc('admin_list_users', { p_search: search, p_limit: SIZE, p_offset: page * SIZE }),
+        db().rpc('admin_list_users', {
+          p_search: find,
+          p_role: role || null,
+          p_state: state || null,
+          p_limit: SIZE,
+          p_offset: page * SIZE,
+        }),
       ),
   })
-  const setRole = useAction((change: { user: string; role: Role; grant: boolean }) =>
-    load(
-      db().rpc('admin_set_role', {
-        p_user: change.user,
-        p_role: change.role,
-        p_grant: change.grant,
-      }),
-    ),
-  )
-  const setStatus = useAction((change: { user: string; status: UserRow['status'] }) =>
-    load(db().rpc('admin_set_status', { p_user: change.user, p_status: change.status })),
-  )
   return (
-    <Page title="Users and roles" intro="Every change here is recorded in the activity log.">
+    <Page
+      title="Users and roles"
+      intro="Open an account to change its roles, access and AI limit. Every change is recorded in the activity log."
+    >
+      {deleted && <Notice tone="success">The account {deleted} was deleted.</Notice>}
       <form
-        className="flex flex-wrap items-end gap-3"
+        className="grid grid-cols-2 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_12rem_15rem_auto]"
         onSubmit={(event) => {
           event.preventDefault()
-          setSearch((new FormData(event.currentTarget).get('search') as string).trim())
-          setPage(0)
+          set({ find: (new FormData(event.currentTarget).get('find') as string).trim() })
         }}
       >
-        <TextField label="Name or email" name="search" type="search" className="min-w-56 flex-1" />
-        <Button type="submit" variant="secondary">
+        <TextField
+          key={find}
+          label="Name or email"
+          name="find"
+          type="search"
+          maxLength={100}
+          defaultValue={find}
+          className="max-lg:col-span-2"
+        />
+        <Select
+          label="Role"
+          value={role}
+          onChange={(event) => set({ role: event.target.value })}
+          options={[['', 'Every role'], ...Object.entries(roleFilter)]}
+        />
+        <Select
+          label="Show"
+          value={state}
+          onChange={(event) => set({ state: event.target.value })}
+          options={[['', 'All accounts'], ...Object.entries(stateFilter)]}
+        />
+        <Button type="submit" variant="secondary" className="max-lg:col-span-2">
           Search
         </Button>
       </form>
-      <ActionError error={setRole.error ?? setStatus.error} />
       <Loaded query={users}>
         {(list) =>
           list.length ? (
             <div>
+              <p className="mb-3 text-muted">{plural(list[0]!.total, 'account')}</p>
               <List>
                 {list.map((user) => (
-                  <li
-                    key={user.id}
-                    className="flex flex-wrap items-center gap-x-4 gap-y-3 px-5 py-4"
-                  >
-                    <div className="min-w-56 flex-1">
-                      <p className="font-semibold break-words text-navy">
-                        {user.full_name || 'No name yet'}{' '}
-                        {user.id === me.id && <span className="font-normal text-slate">(you)</span>}
-                      </p>
-                      <p className="text-sm break-all text-slate">
-                        {user.email}, joined {formatDate(user.created_at)}
-                      </p>
-                      <p className="mt-1.5 flex flex-wrap gap-1.5">
-                        {user.roles.map((role) => (
-                          <Badge
-                            key={role}
-                            tone={
-                              role === 'admin' ? 'navy' : role === 'teacher' ? 'teal' : 'outline'
-                            }
-                          >
-                            {role}
-                          </Badge>
-                        ))}
-                        {user.status === 'suspended' && <Badge tone="sun">suspended</Badge>}
-                      </p>
-                    </div>
-                    {user.id !== me.id && (
-                      <div className="flex flex-wrap gap-2">
-                        {(['teacher', 'admin'] as const).map((role) => {
-                          const has = user.roles.includes(role)
-                          return (
-                            <ConfirmButton
-                              key={role}
-                              label={`${has ? 'Remove' : 'Make'} ${role}`}
-                              variant={has ? 'danger' : 'secondary'}
-                              title={`${has ? 'Remove' : 'Give'} the ${role} role?`}
-                              confirm={has ? 'Remove role' : 'Give role'}
-                              onConfirm={() => setRole.mutate({ user: user.id, role, grant: !has })}
-                            >
-                              {role === 'admin'
-                                ? 'Administrators can change users, content, AI settings and the budget.'
-                                : 'Teachers can create classes and see the results of students who join them.'}
-                            </ConfirmButton>
-                          )
-                        })}
-                        {user.status === 'active' ? (
-                          <ConfirmButton
-                            label="Suspend"
-                            title="Suspend this account?"
-                            confirm="Suspend"
-                            onConfirm={() =>
-                              setStatus.mutate({ user: user.id, status: 'suspended' })
-                            }
-                          >
-                            {user.full_name || user.email} loses access at once. Nothing is deleted,
-                            and you can undo this.
-                          </ConfirmButton>
-                        ) : (
-                          <Button
-                            variant="secondary"
-                            size="small"
-                            onClick={() => setStatus.mutate({ user: user.id, status: 'active' })}
-                          >
-                            Reactivate
-                          </Button>
-                        )}
-                      </div>
-                    )}
+                  <li key={user.id}>
+                    <RowLink
+                      to={`/admin/users/${user.id}`}
+                      aside={
+                        <span className="text-sm max-sm:hidden">
+                          {user.last_sign_in_at
+                            ? `Last login ${formatAgo(user.last_sign_in_at)}`
+                            : 'Never logged in'}
+                        </span>
+                      }
+                    >
+                      <span className="font-semibold break-words text-heading">
+                        {user.full_name || 'No name yet'}
+                      </span>
+                      {user.id === me.id && <span className="text-muted"> (you)</span>}
+                      <span className="block text-sm text-muted">
+                        <span className="break-all">{user.email}</span>
+                        <span className="block sm:inline">
+                          <span className="max-sm:hidden">, </span>joined{' '}
+                          {formatDate(user.created_at)}
+                        </span>
+                      </span>
+                      <RoleBadges
+                        roles={user.roles}
+                        status={user.status}
+                        confirmed={user.is_confirmed}
+                      />
+                    </RowLink>
                   </li>
                 ))}
               </List>
               <Pager page={page} size={SIZE} total={list[0]!.total} onChange={setPage} />
             </div>
           ) : (
-            <Empty title="Nobody matches" />
+            <Empty title="Nobody matches">
+              {(find || role || state) && (
+                <Link to="/admin/users" className="text-link">
+                  Show all accounts
+                </Link>
+              )}
+            </Empty>
           )
         }
       </Loaded>
@@ -253,9 +180,11 @@ type Application = {
   review_note: string
   created_at: string
 }
+const applicationFilter = { pending: 'Waiting', approved: 'Approved', rejected: 'Not approved' }
 
 export function TeacherApplicationsPage() {
-  const [status, setStatus] = useState('pending')
+  const { get, set } = useAddress()
+  const status = Object.hasOwn(applicationFilter, get('status')) ? get('status') : 'pending'
   const applications = useQuery({
     queryKey: ['applications', status],
     queryFn: async () => {
@@ -301,12 +230,8 @@ export function TeacherApplicationsPage() {
         label="Show"
         className="max-w-xs"
         value={status}
-        onChange={(event) => setStatus(event.target.value)}
-        options={[
-          ['pending', 'Waiting'],
-          ['approved', 'Approved'],
-          ['rejected', 'Not approved'],
-        ]}
+        onChange={(event) => set({ status: event.target.value })}
+        options={Object.entries(applicationFilter)}
       />
       <ActionError error={review.error} />
       <Loaded query={applications}>
@@ -316,16 +241,20 @@ export function TeacherApplicationsPage() {
               {list.map((item) => (
                 <li key={item.user_id}>
                   <Card>
-                    <h2 className="text-lg font-bold">{item.name || 'No name'}</h2>
+                    <h2 className="text-lg font-bold">
+                      <Link to={`/admin/users/${item.user_id}`} className="hover:underline">
+                        {item.name || 'No name'}
+                      </Link>
+                    </h2>
                     <p>
                       {item.institution_name}. {item.expertise}
                     </p>
                     {item.message && (
-                      <p className="mt-2 break-words whitespace-pre-wrap text-slate">
+                      <p className="mt-2 break-words whitespace-pre-wrap text-muted">
                         {item.message}
                       </p>
                     )}
-                    <p className="mt-1 text-sm text-slate">
+                    <p className="mt-1 text-sm text-muted">
                       Applied on {formatDate(item.created_at)}
                     </p>
                     <form
@@ -372,6 +301,123 @@ export function TeacherApplicationsPage() {
             </ul>
           ) : (
             <Empty title="Nothing here" />
+          )
+        }
+      </Loaded>
+    </Page>
+  )
+}
+
+type ClassRow = {
+  id: string
+  name: string
+  subject: string | null
+  teacher_id: string
+  teacher: string
+  students: number
+  assignments: number
+  is_archived: boolean
+  created_at: string
+  total: number
+}
+
+/** Every class on the website. Its work stays between the teacher and the students. */
+export function AllClassesPage() {
+  const { get, set, page, setPage } = useAddress()
+  const find = get('find')
+  const classes = useQuery({
+    queryKey: ['admin-classes', find, page],
+    placeholderData: (previous) => previous,
+    queryFn: () =>
+      load<ClassRow[]>(
+        db().rpc('admin_classes', { p_search: find, p_limit: SIZE, p_offset: page * SIZE }),
+      ),
+  })
+  const archive = useAction((change: { id: string; archived: boolean }) =>
+    load(db().rpc('admin_archive_class', { p_class: change.id, p_archived: change.archived })),
+  )
+  return (
+    <Page
+      title="All classes"
+      intro="Archive a class that should not take new students. Its work and marks are kept."
+    >
+      <form
+        className="flex flex-wrap items-end gap-3"
+        onSubmit={(event) => {
+          event.preventDefault()
+          set({ find: (new FormData(event.currentTarget).get('find') as string).trim() })
+        }}
+      >
+        <TextField
+          key={find}
+          label="Class or teacher"
+          name="find"
+          type="search"
+          maxLength={100}
+          defaultValue={find}
+          className="min-w-56 flex-1"
+        />
+        <Button type="submit" variant="secondary">
+          Search
+        </Button>
+      </form>
+      <ActionError error={archive.error} />
+      <Loaded query={classes}>
+        {(list) =>
+          list.length ? (
+            <div>
+              <p className="mb-3 text-muted">{plural(list[0]!.total, 'class', 'classes')}</p>
+              <List>
+                {list.map((item) => {
+                  const busy = archive.isPending && archive.variables.id === item.id
+                  return (
+                    <li key={item.id} className="flex flex-wrap items-center gap-4 px-5 py-4">
+                      <div className="min-w-56 flex-1">
+                        <p className="font-semibold break-words text-heading">
+                          {item.name} {item.is_archived && <Badge tone="outline">Archived</Badge>}
+                        </p>
+                        <p className="text-sm text-muted">
+                          <Link to={`/admin/users/${item.teacher_id}`} className="text-link">
+                            {item.teacher || 'No name'}
+                          </Link>
+                          {item.subject && `, ${item.subject}`}
+                        </p>
+                        <p className="text-sm text-muted">
+                          {plural(item.students, 'student')},{' '}
+                          {plural(item.assignments, 'assignment')}, since{' '}
+                          {formatDate(item.created_at)}
+                        </p>
+                      </div>
+                      {item.is_archived ? (
+                        <Button
+                          variant="secondary"
+                          size="small"
+                          busy={busy}
+                          onClick={() => archive.mutate({ id: item.id, archived: false })}
+                        >
+                          Reopen
+                        </Button>
+                      ) : (
+                        <ConfirmButton
+                          label="Archive"
+                          variant="secondary"
+                          title={`Archive “${item.name}”?`}
+                          confirm="Archive"
+                          busy={busy}
+                          onConfirm={() => archive.mutate({ id: item.id, archived: true })}
+                        >
+                          Nobody new can join. Students and the teacher keep what is in it, and you
+                          can reopen it.
+                        </ConfirmButton>
+                      )}
+                    </li>
+                  )
+                })}
+              </List>
+              <Pager page={page} size={SIZE} total={list[0]!.total} onChange={setPage} />
+            </div>
+          ) : (
+            <Empty title={find ? 'No class matches' : 'No teacher has made a class yet'} />
           )
         }
       </Loaded>

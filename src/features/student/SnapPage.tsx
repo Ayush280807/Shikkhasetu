@@ -1,7 +1,8 @@
 import { useMutation } from '@tanstack/react-query'
-import { Upload } from 'lucide-react'
+import { Camera } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router'
+import { AiNotice } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { ActionError, Notice } from '@/components/ui/feedback'
 import { Select, TextArea } from '@/components/ui/fields'
@@ -26,9 +27,11 @@ export function SnapPage() {
   const [page, setPage] = useState('1')
   const [text, setText] = useState('')
   const [subject, setSubject] = useState('')
+  const [isOver, setIsOver] = useState(false)
 
   // Previews hold the whole file in memory until they are released.
   useEffect(() => () => void (picture && URL.revokeObjectURL(picture.url)), [picture])
+  useEffect(() => () => void pdf?.loadingTask.destroy(), [pdf])
 
   const choose = useMutation({
     mutationFn: async (file: File) => {
@@ -48,6 +51,16 @@ export function SnapPage() {
     },
   })
 
+  const take = choose.mutate
+  useEffect(() => {
+    const onPaste = (event: ClipboardEvent) => {
+      const file = event.clipboardData?.files[0]
+      if (file) take(file)
+    }
+    window.addEventListener('paste', onPaste)
+    return () => window.removeEventListener('paste', onPaste)
+  }, [take])
+
   const read = useAction(
     async (): Promise<Reading> => {
       if (pdf) {
@@ -60,10 +73,14 @@ export function SnapPage() {
       const stored = await db()
         .storage.from('uploads')
         .upload(path, blob, { contentType: 'image/jpeg' })
-      if (stored.error)
+      if (stored.error) {
+        const refused = (stored.error as { statusCode?: string }).statusCode === '403'
         throw new UserError(
-          'The picture could not be uploaded. Check your connection and try again.',
+          refused
+            ? 'You can keep 60 pictures at a time. Delete some in Settings and privacy, then try again.'
+            : 'The picture could not be uploaded. Check your connection and try again.',
         )
+      }
       const { id } = await load<{ id: string }>(
         db()
           .from('uploads')
@@ -91,11 +108,28 @@ export function SnapPage() {
       title="Snap & Learn"
       intro="Turn a photo or PDF of a question into text, check it, then ask the tutor about it."
     >
+      <AiNotice feature="image" />
       <Card>
-        <label className="flex min-h-36 cursor-pointer flex-col items-center justify-center gap-2 rounded-lg border-2 border-dashed border-slate/40 p-5 text-center hover:border-teal has-focus-visible:border-teal">
-          <Upload aria-hidden="true" className="size-7 text-teal-deep" />
-          <span className="font-semibold text-navy">Take a photo or choose a file</span>
-          <span className="text-sm text-slate">JPEG, PNG, WebP or PDF, up to 20 MB</span>
+        <label
+          onDragOver={(event) => {
+            event.preventDefault()
+            setIsOver(true)
+          }}
+          onDragLeave={() => setIsOver(false)}
+          onDrop={(event) => {
+            event.preventDefault()
+            setIsOver(false)
+            const file = event.dataTransfer.files[0]
+            if (file) choose.mutate(file)
+          }}
+          className={`flex min-h-52 cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed p-5 text-center transition-colors hover:border-accent hover:bg-raised has-focus-visible:border-accent ${isOver ? 'border-sun-ink bg-sun-soft' : 'border-edge bg-well'}`}
+        >
+          <Camera aria-hidden="true" className="mb-1 size-9 text-accent" />
+          <span className="font-display text-xl font-bold text-heading">
+            Take a photo or choose a file
+          </span>
+          <span className="text-muted">You can also drop a file here or paste a screenshot.</span>
+          <span className="text-sm text-muted">JPEG, PNG, WebP or PDF, up to 20 MB</span>
           <input
             type="file"
             accept="image/jpeg,image/png,image/webp,application/pdf"
@@ -138,7 +172,7 @@ export function SnapPage() {
           )}
           <ActionError error={read.error} />
         </div>
-        <p className="mt-4 text-sm text-slate">
+        <p className="mt-4 text-sm text-muted">
           Pictures are stored privately and sent to the AI provider to be read. Avoid photos that
           show people or personal details. You can delete them in Settings.
         </p>
@@ -179,8 +213,8 @@ export function SnapPage() {
             />
             {text.includes('$') && (
               <div>
-                <p className="mb-1.5 font-semibold text-navy">How it will look</p>
-                <div className="rounded-lg bg-mist p-4">
+                <p className="mb-1.5 font-semibold text-heading">How it will look</p>
+                <div className="rounded-lg border border-line bg-well p-4">
                   <RichText>{text}</RichText>
                 </div>
               </div>

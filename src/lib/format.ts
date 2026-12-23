@@ -3,6 +3,24 @@ const moment = new Intl.DateTimeFormat('en-IN', { dateStyle: 'medium', timeStyle
 
 export const formatDate = (value: string) => day.format(new Date(value))
 export const formatDateTime = (value: string) => moment.format(new Date(value))
+const relative = new Intl.RelativeTimeFormat('en', { numeric: 'auto' })
+const spans = [
+  ['day', 86_400],
+  ['hour', 3600],
+  ['minute', 60],
+] as const
+/** "5 minutes ago" for something recent, and the date for something older than a month. */
+export function formatAgo(value: string, now = Date.now()) {
+  const seconds = (new Date(value).getTime() - now) / 1000
+  const span = spans.find(([, size]) => Math.abs(seconds) >= size)
+  if (!span) return 'just now'
+  if (Math.abs(seconds) > 30 * 86_400) return formatDate(value)
+  return relative.format(Math.round(seconds / span[1]), span[0])
+}
+export const formatBytes = (bytes: number) =>
+  bytes < 1024 * 1024
+    ? `${Math.ceil(bytes / 1024)} KB`
+    : `${(bytes / 1024 / 1024).toLocaleString('en-IN', { maximumFractionDigits: 1 })} MB`
 export const formatUsd = (value: number) =>
   `$${value.toFixed(value !== 0 && Math.abs(value) < 0.1 ? 4 : 2)}`
 export const formatCount = (value: number) => value.toLocaleString('en-IN')

@@ -1,24 +1,48 @@
 @import 'tailwindcss';
 
-/* Design tokens. Each one becomes a Tailwind class: --color-navy -> bg-navy, text-navy. */
+/*
+ * Design tokens. Each one becomes a Tailwind class: --color-surface -> bg-surface.
+ *
+ * The design is a study desk at night: deep navy with one warm lamp. The lamp colour marks
+ * what to do next, and teal marks what can be opened. All of it grows from the brand colours
+ * navy #123b63, teal #167d8d, mist #f2f7fa and sun #f2b84b. Every pair of text and background
+ * has a contrast of at least 5.5:1, and borders of controls at least 3:1.
+ */
 @theme {
-  /* Brand colours from the specification */
-  --color-navy: #123b63;
-  --color-teal: #167d8d;
-  --color-mist: #f2f7fa;
-  --color-sun: #f2b84b;
+  --color-*: initial;
 
-  /* Supporting colours. teal-deep exists because brand teal is slightly too light
-     for small text on the mist background (4.48:1, and WCAG AA needs 4.5:1). */
-  --color-teal-deep: #0f6674;
-  --color-navy-deep: #0d2c4b;
-  --color-ink: #17293b;
-  --color-slate: #465c71;
-  --color-line: #d3e0e8;
-  --color-sun-soft: #fdf1d8;
-  --color-teal-soft: #dff0f2;
-  --color-danger: #a32622;
-  --color-danger-soft: #fbe9e7;
+  --color-canvas: #07121f; /* the page */
+  --color-surface: #0d1c2d; /* cards and menus */
+  --color-raised: #152a40; /* hovered or selected */
+  --color-well: #091726; /* boxes to type in */
+  --color-line: #1f354c; /* quiet borders */
+  --color-edge: #5d7992; /* borders of controls */
+
+  --color-heading: #f2f7fa;
+  --color-ink: #d2dee8;
+  --color-muted: #9ab0c4;
+
+  --color-accent: #58c7d3; /* links, symbols, focus */
+  --color-accent-soft: #0f303c;
+  --color-action: #f2b84b; /* the main button */
+  --color-action-hover: #ffcd6e;
+  --color-on-action: #0b1b2c;
+  --color-sun: #f2b84b; /* the lamp itself, always with on-sun text */
+  --color-on-sun: #0b1b2c;
+  --color-sun-ink: #f2b84b; /* the lamp colour for text and symbols */
+  --color-sun-soft: #33280f;
+  --color-danger: #ff9d92;
+  --color-danger-soft: #3b1a1a;
+  --color-code: #050d17;
+  --color-mark: #2a9fb0; /* bars and lines of charts */
+
+  --shadow-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.3);
+  --shadow-float: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -20px rgb(0 0 0 / 0.75);
+  --shadow-lamp: 0 10px 28px -12px rgb(242 184 75 / 0.55);
+
+  --radius-lg: 0.625rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.375rem;
 
   --font-sans:
     'Inter Variable', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable', system-ui,
@@ -26,27 +50,85 @@
   --font-display:
     'Plus Jakarta Sans Variable', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable',
     system-ui, sans-serif;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* The same tokens for reading in daylight, and for paper. */
+@utility daylight {
+  color-scheme: light;
+  --color-canvas: #f2f7fa;
+  --color-surface: #ffffff;
+  --color-raised: #e8f0f5;
+  --color-well: #ffffff;
+  --color-line: #d3e0e8;
+  --color-edge: #73899d;
+  --color-heading: #123b63;
+  --color-ink: #17293b;
+  --color-muted: #465c71;
+  --color-accent: #0f6674;
+  --color-accent-soft: #dff0f2;
+  --color-action: #123b63;
+  --color-action-hover: #0d2c4b;
+  --color-on-action: #ffffff;
+  --color-sun-ink: #7d5208;
+  --color-sun-soft: #fdf1d8;
+  --color-danger: #a32622;
+  --color-danger-soft: #fbe9e7;
+  --color-code: #0d2c4b;
+  --color-mark: #007f9c;
+  --shadow-card: 0 1px 2px rgb(18 59 99 / 0.06);
+  --shadow-float: 0 24px 60px -24px rgb(18 59 99 / 0.4);
+  --shadow-lamp: 0 10px 24px -14px rgb(18 59 99 / 0.7);
 }
 
 @layer base {
+  :root {
+    color-scheme: dark;
+  }
+  :root[data-theme='light'] {
+    @apply daylight;
+  }
+  @media print {
+    :root:root {
+      @apply daylight;
+      --color-canvas: #ffffff;
+    }
+  }
+
+  /* Keeps what someone jumps or tabs to clear of the bars at the top and bottom. */
   html {
-    color-scheme: light;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-block: 5.5rem;
+    &:has([data-covers-bottom]) {
+      scroll-padding-bottom: 13rem;
+    }
+    -webkit-text-size-adjust: 100%;
+  }
+  /* Set only while a link to a section on the same page is followed. */
+  @media (prefers-reduced-motion: no-preference) {
+    html[data-gliding] {
+      scroll-behavior: smooth;
+    }
   }
   body {
-    background: var(--color-mist);
+    background: var(--color-canvas);
     color: var(--color-ink);
     font-family: var(--font-sans);
     line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
   }
   h1,
   h2,
   h3 {
     font-family: var(--font-display);
-    color: var(--color-navy);
+    color: var(--color-heading);
     line-height: 1.15;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.022em;
+    word-spacing: 0.08em;
     text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
   }
   /* Bengali and Hindi letters have parts above and below the line, so they need more room. */
   :lang(bn),
@@ -54,12 +136,25 @@
     line-height: 1.8;
     letter-spacing: 0;
   }
+  ::selection {
+    background: var(--color-sun);
+    color: var(--color-on-sun);
+  }
   :focus-visible {
-    outline: 3px solid var(--color-teal);
+    outline: 3px solid var(--color-accent);
     outline-offset: 3px;
   }
   main:focus {
     outline: none;
+  }
+  summary {
+    cursor: pointer;
+  }
+  dialog {
+    color: var(--color-ink);
+  }
+  ::backdrop {
+    background: rgb(3 9 16 / 0.72);
   }
 }
 
@@ -72,9 +167,13 @@
     margin-top: 1.3em;
     font-size: 1.1rem;
     font-weight: 700;
+    color: var(--color-heading);
   }
   .prose-lesson > :first-child {
     margin-top: 0;
+  }
+  .prose-lesson strong {
+    color: var(--color-heading);
   }
   .prose-lesson :is(ul, ol) {
     padding-left: 1.4rem;
@@ -85,29 +184,35 @@
   .prose-lesson ol {
     list-style: decimal;
   }
+  .prose-lesson li::marker {
+    color: var(--color-muted);
+  }
   .prose-lesson li + li {
     margin-top: 0.3em;
   }
   .prose-lesson a {
-    color: var(--color-teal-deep);
+    color: var(--color-accent);
     text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .prose-lesson blockquote {
-    border-left: 3px solid var(--color-line);
+    border-left: 3px solid var(--color-edge);
     padding-left: 1rem;
   }
   .prose-lesson :not(pre) > code {
-    border-radius: 0.25rem;
-    background: var(--color-teal-soft);
+    border-radius: 0.3rem;
+    background: var(--color-accent-soft);
     padding: 0.1em 0.35em;
     font-size: 0.92em;
+    color: var(--color-heading);
   }
   .prose-lesson pre {
     overflow-x: auto;
-    border-radius: 0.6rem;
-    background: var(--color-navy-deep);
+    border: 1px solid var(--color-line);
+    border-radius: 0.75rem;
+    background: var(--color-code);
     padding: 0.9rem 1rem;
-    color: white;
+    color: #e3edf5;
     font-size: 0.92rem;
     line-height: 1.55;
   }
@@ -119,19 +224,208 @@
     padding: 0.4rem 0.7rem;
     text-align: left;
   }
+  .prose-lesson th {
+    background: var(--color-raised);
+    color: var(--color-heading);
+  }
   .prose-lesson .katex-display {
     overflow: auto hidden;
     padding: 0.2rem 0;
   }
 }
 
+/* For long lists: the browser lays out an entry only when it comes near the screen. */
+@utility waits-outside {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 14rem;
+  @media print {
+    content-visibility: visible;
+  }
+}
+
+/* Checkboxes and radio buttons in the colours of the page. */
+@utility tick {
+  appearance: none;
+  display: grid;
+  place-content: center;
+  border: 2px solid var(--color-edge);
+  border-radius: 0.3rem;
+  background: var(--color-well);
+  transition:
+    background-color 120ms,
+    border-color 120ms;
+  &[type='radio'] {
+    border-radius: 50%;
+  }
+  &::before {
+    content: '';
+    width: 0.7rem;
+    height: 0.7rem;
+    background: var(--color-canvas);
+    clip-path: polygon(12% 47%, 0 60%, 40% 96%, 100% 22%, 86% 10%, 39% 70%);
+    transform: scale(0);
+    transition: transform 140ms var(--ease-out-soft);
+  }
+  &[type='radio']::before {
+    clip-path: circle(38%);
+  }
+  &:checked {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+  }
+  &:checked::before {
+    transform: scale(1);
+  }
+  &:disabled {
+    opacity: 0.6;
+  }
+  @media (forced-colors: active) {
+    appearance: auto;
+  }
+}
+
+/* A link inside text. */
+@utility text-link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, currentColor 45%, transparent);
+  text-underline-offset: 0.25em;
+  transition: text-decoration-color 150ms;
+  &:hover {
+    text-decoration-color: currentColor;
+  }
+}
+
+/* A box with a quiet edge that catches a little light at the top. */
+@utility panel {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+/* A panel that can be opened: it comes closer under the pointer. */
+@utility lift {
+  transition:
+    transform 220ms var(--ease-out-soft),
+    border-color 160ms,
+    background-color 160ms;
+  &:hover {
+    transform: translateY(-3px);
+    border-color: var(--color-accent);
+    background: var(--color-raised);
+  }
+  &:active {
+    transform: translateY(0);
+  }
+}
+
 @utility animate-settle {
-  animation: settle 220ms ease-out;
+  animation: settle 320ms var(--ease-out-soft) backwards;
 }
 @keyframes settle {
   from {
     opacity: 0;
-    transform: translateY(4px);
+    transform: translateY(8px);
+  }
+}
+
+@utility animate-grow {
+  transform-origin: left;
+  animation: grow 700ms var(--ease-out-soft) backwards;
+}
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Placeholders while something loads. */
+@utility shimmer {
+  background: linear-gradient(
+      100deg,
+      transparent 35%,
+      color-mix(in oklab, var(--color-heading) 9%, transparent) 50%,
+      transparent 65%
+    )
+    var(--color-raised);
+  background-size: 250% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+@keyframes shimmer {
+  from {
+    background-position: 130% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+
+/*
+ * Things that happen while scrolling. They run without JavaScript, and browsers that do not
+ * know them, printers and people who prefer less motion simply see the finished page.
+ */
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+@keyframes light-up {
+  from {
+    background: var(--color-raised);
+    box-shadow: none;
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal linear backwards;
+      animation-timeline: view();
+      animation-range: entry 0 entry 12rem;
+    }
+    .light-up {
+      animation: light-up linear backwards;
+      animation-timeline: --row;
+      animation-range: cover calc(12% + var(--i) * 7%) cover calc(19% + var(--i) * 7%);
+    }
+    .draw {
+      stroke-dasharray: 1;
+      animation: draw linear backwards;
+      animation-timeline: --row;
+      animation-range: cover calc(17% + var(--i) * 7%) cover calc(24% + var(--i) * 7%);
+    }
+    .lamp-row {
+      view-timeline-name: --row;
+    }
+  }
+}
+
+/* Dialogs and menus open softly where the browser can animate them. */
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: settle 240ms var(--ease-out-soft) backwards;
+  }
+  @supports (interpolate-size: allow-keywords) {
+    :root {
+      interpolate-size: allow-keywords;
+    }
+    .soft-open::details-content {
+      height: 0;
+      overflow: clip;
+      transition:
+        height 260ms var(--ease-out-soft),
+        content-visibility 260ms allow-discrete;
+    }
+    .soft-open[open]::details-content {
+      height: auto;
+    }
   }
 }
 
@@ -140,6 +434,8 @@
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
   }
 }

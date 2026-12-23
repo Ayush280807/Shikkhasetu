@@ -1,9 +1,7 @@
-/** "Setu" means bridge, so the mark is an arch bridge. */
-export function Logo({ onDark = false }: { onDark?: boolean }) {
+/** "Setu" means bridge, so the mark is an arch bridge under a lamp. */
+export function Logo() {
   return (
-    <span
-      className={`inline-flex items-center gap-2.5 font-display text-xl font-extrabold tracking-tight ${onDark ? 'text-white' : 'text-navy'}`}
-    >
+    <span className="inline-flex items-center gap-2.5 font-display text-xl font-extrabold tracking-tight text-heading">
       <svg
         viewBox="0 0 32 24"
         className="h-6 w-8"

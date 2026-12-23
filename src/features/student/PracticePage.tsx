@@ -67,7 +67,7 @@ function Choices({ subjects }: { subjects: Subject[] }) {
     <div className="grid items-start gap-6 lg:grid-cols-[1fr_1.35fr]">
       <Card>
         <h2 className="text-xl font-bold">Question bank</h2>
-        <p className="mt-1 text-slate">Checked questions. This does not use your AI requests.</p>
+        <p className="mt-1 text-muted">Checked questions. This does not use your AI requests.</p>
         <form
           className="mt-4 grid gap-4"
           onSubmit={(event) => {
@@ -110,7 +110,7 @@ function Choices({ subjects }: { subjects: Subject[] }) {
       </Card>
       <Card>
         <h2 className="text-xl font-bold">New questions from AI</h2>
-        <p className="mb-4 mt-1 text-slate">
+        <p className="mb-4 mt-1 text-muted">
           Written for you now. Nobody has checked them, so report anything that looks wrong.
         </p>
         <QuestionGenerator

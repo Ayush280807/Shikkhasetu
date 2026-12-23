@@ -1,0 +1,65 @@
+/** What the entries of the activity log mean, in plain words. */
+const actions: Record<string, string> = {
+  'role.grant': 'Gave a role',
+  'role.revoke': 'Removed a role',
+  'user.active': 'Reactivated an account',
+  'user.suspended': 'Suspended an account',
+  'user.sign_out': 'Logged an account out everywhere',
+  'user.ai_limit': 'Changed the AI limit of an account',
+  'user.delete': 'Deleted an account',
+  'user.confirm_email': 'Confirmed an email address',
+  'user.remove_two_step': 'Removed two-step verification',
+  'teacher.apply': 'Applied for teacher tools',
+  'teacher.approve': 'Approved a teacher',
+  'teacher.reject': 'Did not approve a teacher',
+  'class.archive': 'Archived a class',
+  'class.reopen': 'Reopened a class',
+  'syllabus.verify': 'Verified a syllabus',
+  'syllabus.unverify': 'Withdrew the check of a syllabus',
+  'document.upload': 'Added a document',
+  'document.approve': 'Approved a document',
+  'document.reject': 'Rejected a document',
+  'document.edit_text': 'Corrected the text of a document',
+  'questions.import': 'Imported questions',
+  'report.resolve': 'Answered a content report',
+  'question_sets.check': 'Marked important questions as checked',
+  'question_sets.uncheck': 'Withdrew the check of important questions',
+  'ai_models.update': 'Changed an AI model',
+  'ai_limits.update': 'Changed the AI settings',
+  'platform_settings.update': 'Changed the platform settings',
+}
+const things: Record<string, string> = {
+  universities: 'a university',
+  institutions: 'a college',
+  programmes: 'a stream',
+  syllabus_versions: 'a syllabus version',
+  subjects: 'a subject',
+  units: 'a unit',
+  topics: 'a topic',
+  academic_resources: 'a document',
+  question_sets: 'a set of important questions',
+  important_questions: 'an important question',
+  subject_question_sets: 'the papers of a question set',
+  exam_answers: 'a saved AI answer',
+}
+const verbs: Record<string, string> = { insert: 'Added', update: 'Changed', delete: 'Deleted' }
+
+/** Which records belong to each filter of the log. */
+export const logKinds: Record<string, string[]> = {
+  people: ['user'],
+  classes: ['class'],
+  content: [...Object.keys(things), 'resource', 'subject', 'report'],
+  settings: ['ai_models', 'ai_limits', 'platform_settings'],
+}
+
+export function describeAction(action: string) {
+  const [thing = '', verb = ''] = action.split('.')
+  if (actions[action]) return actions[action]
+  if (things[thing] && verbs[verb]) return `${verbs[verb]} ${things[thing]}`
+  return action.replace(/[._]/g, ' ')
+}
+
+export const describeDetails = (details: Record<string, unknown>) =>
+  Object.entries(details)
+    .map(([key, value]) => `${key.replaceAll('_', ' ')}: ${String(value)}`)
+    .join(', ')

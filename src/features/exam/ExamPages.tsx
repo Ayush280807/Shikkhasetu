@@ -1,13 +1,14 @@
 import { useQuery } from '@tanstack/react-query'
-import { Printer, Star } from 'lucide-react'
-import { type ReactNode, useState } from 'react'
+import { Check, ChevronDown, Printer, Star } from 'lucide-react'
+import { type ReactNode, useState, useSyncExternalStore } from 'react'
 import { Link, useLocation, useParams, useSearchParams } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextField } from '@/components/ui/fields'
-import { Card, List, Page, Section } from '@/components/ui/Page'
+import { breadcrumbs } from '@/components/Head'
+import { Card, List, Meter, Page, RowLink, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useAuth } from '@/features/auth/auth'
 import {
@@ -18,12 +19,13 @@ import {
   useMySubjects,
   useStreams,
   useVersionSubjects,
-  versionFor,
+  usualVersion,
 } from '@/features/student/academics'
 import { ReportButton } from '@/features/student/ReportButton'
+import { browserStore } from '@/lib/browserStore'
 import { backend, load } from '@/lib/data'
 import { type Language, languages, plural } from '@/lib/format'
-import { db } from '@/lib/supabase'
+import { openDb } from '@/lib/openDb'
 import {
   asList,
   examGroups,
@@ -31,12 +33,13 @@ import {
   inParts,
   type Marks,
   type Paper,
+  paperHead,
   paperPath,
   useExamBase,
   usePaper,
 } from './exam'
 
-const link = 'font-semibold text-teal-deep underline underline-offset-4'
+const link = 'text-link'
 const PATTERN = 'https://makautexam.net/aicte_details/Syllabus/CSEAI/AllSem22.pdf'
 
 /** What these questions are, and what they are not. Shown wherever they can be found. */
@@ -83,9 +86,15 @@ export function StreamsPage() {
     <Page
       title="Important questions"
       intro="Exam suggestions for every MAKAUT B.Tech stream: 1-mark, 5-mark and 15-mark questions for each paper, with the points a good answer needs."
+      head={{
+        title: 'Important questions for MAKAUT B.Tech',
+        description:
+          'Free important questions for every MAKAUT B.Tech stream and semester: 1-mark, 5-mark and 15-mark questions for each paper, with the points of a good answer.',
+      }}
     >
       <form
         role="search"
+        action={base}
         className="flex flex-wrap items-end gap-3"
         onSubmit={(event) => {
           event.preventDefault()
@@ -118,17 +127,17 @@ export function StreamsPage() {
           )
           return areas.map((area) => (
             <Section key={area} title={area}>
-              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className="max-sm:divide-y max-sm:divide-line max-sm:overflow-hidden max-sm:panel sm:grid sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
                 {inArea(area).map((stream) => (
                   <li key={stream.id}>
                     <Link
                       to={`${base}/${stream.slug}`}
-                      className="block h-full rounded-xl border border-line bg-white px-5 py-4 hover:border-teal"
+                      className="block h-full px-5 py-3.5 max-sm:active:bg-raised sm:panel sm:py-4 sm:lift"
                     >
-                      <span className="block font-display text-lg font-bold text-navy">
+                      <span className="block font-display text-lg font-bold text-heading">
                         {stream.short_name}
                       </span>
-                      <span className="text-sm text-slate">{stream.branch}</span>
+                      <span className="text-sm text-muted">{stream.branch}</span>
                     </Link>
                   </li>
                 ))}
@@ -156,7 +165,7 @@ function Results({ term }: { term: string }) {
   const base = useExamBase()
   const results = useQuery({
     queryKey: ['paper-search', term],
-    queryFn: () => load<Found[]>(db().rpc('search_papers', { p_query: term })),
+    queryFn: () => load<Found[]>(openDb().rpc('search_papers', { p_query: term })),
   })
   return (
     <Section title={`Papers matching “${term}”`}>
@@ -167,21 +176,20 @@ function Results({ term }: { term: string }) {
               <List>
                 {list.map((paper) => (
                   <li key={`${paper.slug}${paper.year}${paper.code}`}>
-                    <Link
+                    <RowLink
                       to={`${base}/${paper.slug}/${paper.year}/${encodeURIComponent(paper.code)}`}
-                      className="block px-5 py-3.5 hover:bg-mist"
                     >
-                      <span className="block font-semibold text-navy">{paper.name}</span>
-                      <span className="text-sm text-slate">
+                      <span className="block font-semibold text-heading">{paper.name}</span>
+                      <span className="text-sm text-muted">
                         {paper.stream}, semester {paper.semester}, {paper.code}, admitted from{' '}
                         {paper.year}
                       </span>
-                    </Link>
+                    </RowLink>
                   </li>
                 ))}
               </List>
               {list.length === MOST && (
-                <p className="mt-3 text-slate">
+                <p className="mt-3 text-muted">
                   These are the first {MOST}. Add another word to narrow the list.
                 </p>
               )}
@@ -228,13 +236,13 @@ function PaperList({
     <List>
       {papers.map((paper) => (
         <li key={paper.id}>
-          <Link to={`${base}/${paper.path}`} className="block px-5 py-3.5 hover:bg-mist">
-            <span className="block font-semibold text-navy">{paper.name}</span>
-            <span className="text-sm text-slate">
+          <RowLink to={`${base}/${paper.path}`}>
+            <span className="block font-semibold text-heading">{paper.name}</span>
+            <span className="text-sm text-muted">
               {paper.code}
               {mixed && `, semester ${paper.semester}`}
             </span>
-          </Link>
+          </RowLink>
         </li>
       ))}
     </List>
@@ -246,7 +254,7 @@ function PaperList({
 function NotFound({ children }: { children: ReactNode }) {
   const base = useExamBase()
   return (
-    <Page title="Not found">
+    <Page title="Not found" head={{ hidden: true }}>
       <Notice tone="warning">{children}</Notice>
       <ButtonLink to={base} className="justify-self-start">
         See all streams
@@ -273,21 +281,21 @@ function OneStream({ stream }: { stream: Stream }) {
   const [params, setParams] = useSearchParams()
   const version =
     stream.versions.find((v) => String(v.from_year) === params.get('admitted')) ??
-    // Most readers are in their second year or later.
-    versionFor(stream, new Date().getFullYear() - 1) ??
-    stream.versions.at(-1)!
+    usualVersion(stream)!
   const papers = useVersionSubjects(version.id)
   return (
     <Page
       title={`${stream.short_name}: important questions`}
-      intro={
-        <>
-          {stream.degree} in {stream.branch}.{' '}
-          <Link to={base} className={link}>
-            All streams
-          </Link>
-        </>
-      }
+      back={{ to: base, label: 'All streams' }}
+      intro={`${stream.degree} in ${stream.branch}`}
+      head={{
+        title: `${stream.short_name} important questions for MAKAUT B.Tech`,
+        description: `Important questions for ${stream.degree} in ${stream.branch} at MAKAUT, semester by semester: 1, 5 and 15 marks, with the points a good answer needs.`,
+        facts: breadcrumbs([
+          { name: 'Important questions', path: '/important-questions' },
+          { name: stream.short_name, path: `/important-questions/${stream.slug}` },
+        ]),
+      }}
     >
       {stream.versions.length > 1 && (
         <Select
@@ -326,7 +334,7 @@ function OneStream({ stream }: { stream: Stream }) {
                         replace
                         preventScrollReset
                         aria-current={n === semester ? 'page' : undefined}
-                        className={`inline-flex min-h-11 items-center rounded-lg px-4 font-semibold ${n === semester ? 'bg-navy text-white' : 'border border-line bg-white text-navy hover:border-teal'}`}
+                        className={`inline-flex min-h-11 items-center rounded-lg border px-4 font-semibold text-heading transition-colors ${n === semester ? 'border-accent bg-accent-soft' : 'border-edge/70 bg-surface hover:border-accent hover:bg-raised'}`}
                       >
                         Semester {n}
                       </Link>
@@ -338,7 +346,7 @@ function OneStream({ stream }: { stream: Stream }) {
                 <PaperList papers={here.filter((paper) => !paper.elective_group)} />
                 {groups.map((group) => (
                   <div key={group} className="mt-6">
-                    <h3 className="mb-2 font-semibold text-navy">Elective: one of these</h3>
+                    <h3 className="mb-2 font-semibold text-heading">Elective: one of these</h3>
                     <PaperList papers={here.filter((paper) => paper.elective_group === group)} />
                   </div>
                 ))}
@@ -347,7 +355,7 @@ function OneStream({ stream }: { stream: Stream }) {
           )
         }}
       </Loaded>
-      <p className="text-slate">
+      <p className="text-muted">
         Paper list: {version.label}, from the{' '}
         <a href={version.source_url} target="_blank" rel="noopener noreferrer" className={link}>
           official course structure
@@ -378,33 +386,67 @@ export function PaperPage() {
   return <OnePaper key={paper.data.id} paper={paper.data} back={`${stream}?admitted=${year}`} />
 }
 
+function readMarks(saved: string | null): string[] {
+  try {
+    const marks: unknown = JSON.parse(saved ?? '[]')
+    return Array.isArray(marks) ? marks.filter((id) => typeof id === 'string') : []
+  } catch {
+    return []
+  }
+}
+
+const neverChanges = () => () => {}
+/** Which questions of a paper someone has ticked off. Only this browser knows. */
+function useRevised(paper: string) {
+  const name = `revised-${paper}`
+  // Finished HTML cannot know the marks, so they appear as soon as React has taken over.
+  const saved = useSyncExternalStore(
+    neverChanges,
+    () => browserStore.get(name),
+    () => null,
+  )
+  const [changed, setChanged] = useState<string[] | null>(null)
+  const revised = changed ?? readMarks(saved)
+  function toggle(question: string) {
+    const next = revised.includes(question)
+      ? revised.filter((id) => id !== question)
+      : [...revised, question]
+    setChanged(next)
+    browserStore.set(name, JSON.stringify(next))
+  }
+  return [revised, toggle] as const
+}
+
 function OnePaper({ paper, back }: { paper: Paper; back: string }) {
   const base = useExamBase()
+  const { pathname } = useLocation()
   const [marks, setMarks] = useState('')
   const [coreOnly, setCoreOnly] = useState(false)
   const [answers, setAnswers] = useState(false)
+  const [revised, toggle] = useRevised(paper.id)
+  const [hideRevised, setHideRevised] = useState(false)
+  const done = paper.questions.filter((q) => revised.includes(q.id)).length
   const checked = paper.sets.length > 0 && paper.sets.every((set) => set.checked)
   const shown = paper.questions.filter(
-    (q) => (!marks || q.marks === Number(marks)) && (!coreOnly || q.is_core),
+    (q) =>
+      (!marks || q.marks === Number(marks)) &&
+      (!coreOnly || q.is_core) &&
+      (!hideRevised || !revised.includes(q.id)),
   )
   return (
     <Page
       title={paper.name}
-      intro={
-        <>
-          {paper.code}, semester {paper.semester},{' '}
-          <Link to={`${base}/${back}&semester=${paper.semester}`} className={link}>
-            {paper.stream}
-          </Link>
-        </>
-      }
+      back={{
+        to: `${base}/${back}&semester=${paper.semester}`,
+        label: `${paper.stream}, semester ${paper.semester}`,
+      }}
+      intro={paper.code}
+      head={paperHead(paper, pathname.replace(/^\/app/, ''))}
       actions={
-        <div className="print:hidden">
-          <Button variant="secondary" onClick={() => window.print()}>
-            <Printer aria-hidden="true" className="size-5" />
-            Print
-          </Button>
-        </div>
+        <Button variant="secondary" onClick={() => window.print()}>
+          <Printer aria-hidden="true" className="size-5" />
+          Print
+        </Button>
       }
     >
       <Notice tone={checked ? 'info' : 'warning'}>
@@ -413,9 +455,17 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
           : 'No teacher has checked these questions yet, so an answer can be wrong. '}
         They were written for practice. They are not past papers or a prediction of your exam.
       </Notice>
-      <div className="grid items-end gap-3 print:hidden sm:grid-cols-3">
+      <div className="grid gap-3 print:hidden sm:grid-cols-3">
+        <div className="mb-2 sm:col-span-3">
+          <Meter
+            label={`${done} of ${paper.questions.length} revised`}
+            value={Math.round((100 * done) / Math.max(paper.questions.length, 1))}
+            note="Kept in this browser only."
+          />
+        </div>
         <Select
           label="Show"
+          className="sm:col-span-3 sm:max-w-xs"
           value={marks}
           onChange={(event) => setMarks(event.target.value)}
           options={[
@@ -429,7 +479,13 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
         <Choice checked={answers} onChange={(event) => setAnswers(event.target.checked)}>
           Show all answers
         </Choice>
+        <Choice checked={hideRevised} onChange={(event) => setHideRevised(event.target.checked)}>
+          Hide what I have revised
+        </Choice>
       </div>
+      {!shown.length && (
+        <Empty title="Nothing left to show">Change the choices above to see more questions.</Empty>
+      )}
       {([1, 5, 15] as const).map((n) => (
         <Group
           key={n}
@@ -437,6 +493,8 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
           questions={shown.filter((q) => q.marks === n)}
           paper={paper}
           open={answers}
+          revised={revised}
+          onRevised={toggle}
         />
       ))}
       <AboutTheQuestions />
@@ -449,36 +507,53 @@ function Group({
   questions,
   paper,
   open,
+  revised,
+  onRevised,
 }: {
   marks: Marks
   questions: ExamQuestion[]
   paper: Paper
   open: boolean
+  revised: string[]
+  onRevised: (question: string) => void
 }) {
   if (!questions.length) return null
   return (
     <Section title={examGroups[marks].title}>
-      <p className="-mt-2 mb-4 text-slate">{examGroups[marks].usual}</p>
-      <ol className="grid gap-4">
+      <p className="-mt-2 mb-4 text-muted">{examGroups[marks].usual}</p>
+      <ol className="grid grid-cols-1 gap-4">
         {questions.map((question, i) => (
-          <li key={question.id} className="break-inside-avoid">
+          <li key={question.id} className="waits-outside break-inside-avoid">
             <Card>
-              <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate">
-                <span className="font-semibold text-navy">{i + 1}.</span>
+              <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+                <span className="font-semibold text-heading">{i + 1}.</span>
                 {question.topic}
                 {question.is_core && (
                   <span className="inline-flex items-center gap-1 font-semibold text-ink">
-                    <Star aria-hidden="true" className="size-4 fill-sun text-sun" />
+                    <Star aria-hidden="true" className="size-4 fill-sun-ink text-sun-ink" />
                     Revise first
                   </span>
                 )}
+                <button
+                  type="button"
+                  aria-pressed={revised.includes(question.id)}
+                  onClick={() => onRevised(question.id)}
+                  className="-my-1.5 -mr-2 ml-auto inline-flex min-h-11 cursor-pointer items-center gap-1.5 rounded-md px-2 font-semibold text-muted transition-colors hover:text-heading aria-pressed:text-accent print:hidden"
+                >
+                  <Check aria-hidden="true" className="size-4.5" />
+                  {revised.includes(question.id) ? 'Revised' : 'Mark as revised'}
+                </button>
               </p>
               <div className="mt-2">
                 <RichText>{inParts(question.prompt)}</RichText>
               </div>
-              <details open={open} className="mt-2">
-                <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep print:hidden">
+              <details open={open} className="group mt-2 soft-open">
+                <summary className="flex w-fit list-none items-center gap-1.5 py-2 font-semibold text-accent print:hidden [&::-webkit-details-marker]:hidden">
                   {marks === 1 ? 'Answer' : 'Points to write'}
+                  <ChevronDown
+                    aria-hidden="true"
+                    className="size-4.5 transition-transform duration-300 group-open:rotate-180"
+                  />
                 </summary>
                 <RichText>{marks === 1 ? question.answer : asList(question.answer)}</RichText>
                 <More question={question} paper={paper} />
@@ -561,11 +636,11 @@ function FullAnswer({
       }),
   })
   return (
-    <div className="mt-3 rounded-lg border border-line bg-mist p-4">
+    <div className="mt-3 animate-settle rounded-xl border border-line bg-well p-4 sm:p-5">
       <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
         <p className="flex flex-wrap items-center gap-2">
           <Badge tone="sun">AI-generated</Badge>
-          <span className="text-sm text-slate">Nobody has checked it.</span>
+          <span className="text-sm text-muted">Nobody has checked it.</span>
         </p>
         <Select
           label="Language"
@@ -576,7 +651,7 @@ function FullAnswer({
         />
       </div>
       {answer.isFetching && !answer.data ? (
-        <p role="status" className="animate-pulse text-slate">
+        <p role="status" className="animate-pulse text-muted">
           Writing the answer. This can take up to a minute.
         </p>
       ) : (

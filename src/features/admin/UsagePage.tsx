@@ -1,6 +1,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { useState } from 'react'
-import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
+import { aiFeatures } from '@/components/AiNotice'
+import { TimeChart } from '@/components/ui/Charts'
 import { Empty, Loaded } from '@/components/ui/feedback'
 import { Select } from '@/components/ui/fields'
 import { Card, Page, Section, Stat, Stats } from '@/components/ui/Page'
@@ -23,6 +24,15 @@ type Usage = {
   failures: { created_at: string; purpose: string; model: string; error_code: string | null }[]
 }
 
+const purposes: Record<string, string> = {
+  ...aiFeatures,
+  search: 'Searching documents',
+  summary: 'Notes about long conversations',
+  ingest: 'Preparing documents',
+  test: 'Test by an administrator',
+}
+const purposeName = (purpose: string) => purposes[purpose] ?? purpose
+
 function Table({
   label,
   headings,
@@ -33,14 +43,9 @@ function Table({
   rows: (string | number)[][]
 }) {
   return (
-    <div
-      className="overflow-x-auto rounded-xl border border-line bg-white"
-      role="region"
-      aria-label={label}
-      tabIndex={0}
-    >
+    <div className="overflow-x-auto panel" role="region" aria-label={label} tabIndex={0}>
       <table className="w-full min-w-150 text-left">
-        <thead className="border-b border-line text-sm text-slate">
+        <thead className="border-b border-line text-sm text-muted">
           <tr>
             {headings.map((heading) => (
               <th key={heading} scope="col" className="px-4 py-3 font-semibold">
@@ -102,40 +107,13 @@ export function UsagePage() {
               </Stats>
               <Section title="Requests per day">
                 <Card>
-                  <p className="sr-only">
-                    {data.by_day.map((d) => `${formatDate(d.day)}: ${d.requests}`).join(', ')}
-                  </p>
-                  <div className="h-64" aria-hidden="true">
-                    <ResponsiveContainer>
-                      <BarChart
-                        accessibilityLayer={false}
-                        data={data.by_day.map((d) => ({ ...d, day: formatDate(d.day) }))}
-                        margin={{ top: 8, right: 8, bottom: 0, left: -18 }}
-                      >
-                        <CartesianGrid stroke="var(--color-line)" vertical={false} />
-                        <XAxis
-                          dataKey="day"
-                          tick={{ fill: 'var(--color-slate)', fontSize: 13 }}
-                          tickLine={false}
-                          minTickGap={36}
-                        />
-                        <YAxis
-                          allowDecimals={false}
-                          tick={{ fill: 'var(--color-slate)', fontSize: 13 }}
-                          axisLine={false}
-                          tickLine={false}
-                        />
-                        <Tooltip formatter={(value) => [value, 'Requests']} />
-                        <Bar
-                          dataKey="requests"
-                          fill="var(--color-teal)"
-                          radius={[4, 4, 0, 0]}
-                          maxBarSize={36}
-                          isAnimationActive={false}
-                        />
-                      </BarChart>
-                    </ResponsiveContainer>
-                  </div>
+                  <TimeChart
+                    name="Requests per day"
+                    points={data.by_day.map((d) => ({
+                      label: formatDate(d.day),
+                      value: d.requests,
+                    }))}
+                  />
                 </Card>
               </Section>
               <Section title="By model and purpose">
@@ -153,7 +131,7 @@ export function UsagePage() {
                   ]}
                   rows={data.by_model.map((m) => [
                     m.model,
-                    m.purpose,
+                    purposeName(m.purpose),
                     formatCount(m.requests),
                     formatCount(m.failed),
                     formatCount(m.input_tokens),
@@ -170,7 +148,7 @@ export function UsagePage() {
                     headings={['Time', 'Purpose', 'Model', 'Reason']}
                     rows={data.failures.map((f) => [
                       formatDateTime(f.created_at),
-                      f.purpose,
+                      purposeName(f.purpose),
                       f.model,
                       f.error_code ?? 'Unknown',
                     ])}

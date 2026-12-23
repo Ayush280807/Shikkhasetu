@@ -1,14 +1,16 @@
 import { useQuery } from '@tanstack/react-query'
+import { useAiUsage } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { PasswordField, TextField } from '@/components/ui/fields'
-import { Card, List, Page, Section } from '@/components/ui/Page'
+import { Card, List, Meter, Page, Section } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
 import { passwordRule, requireGoodPassword } from '@/features/auth/password'
+import { signOut } from '@/features/auth/session'
 import { TwoStepSettings } from '@/features/auth/TwoStep'
 import { backend, load, useAction, UserError } from '@/lib/data'
 import { saveFile } from '@/lib/files'
-import { formatDateTime, plural } from '@/lib/format'
+import { formatCount, formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
 export function SettingsPage() {
@@ -25,19 +27,17 @@ export function SettingsPage() {
 }
 
 function Usage() {
-  const usage = useQuery({
-    queryKey: ['ai-usage'],
-    queryFn: () => load<{ per_day: number; used_today: number }>(db().rpc('my_ai_usage')),
-  })
+  const usage = useAiUsage()
   return (
     <Section title="AI requests today">
       <Loaded query={usage}>
         {(data) => (
           <Card>
-            <p>
-              You have used <strong>{data.used_today}</strong> of {data.per_day}. The count starts
-              again at midnight, Indian time. Greetings and the question bank do not use any.
-            </p>
+            <Meter
+              label={`${formatCount(data.used_today)} of ${formatCount(data.per_day)} used`}
+              value={Math.min(100, Math.round((100 * data.used_today) / data.per_day))}
+              note="The count starts again at midnight, Indian time. Greetings and the question bank do not use any."
+            />
           </Card>
         )}
       </Loaded>
@@ -57,12 +57,13 @@ function Security() {
       )
     }
     // Anyone who was using the old password somewhere else is logged out.
-    await db().auth.signOut({ scope: 'others' })
+    await signOut('others').catch(() => {
+      throw new UserError(
+        'Your password was changed, but your other devices are still logged in. Use “Log out on all devices”.',
+      )
+    })
   })
-  const leave = useAction(async () => {
-    const { error } = await db().auth.signOut({ scope: 'global' })
-    if (error) throw new UserError('That did not work. Check your connection and try again.')
-  })
+  const leave = useAction(() => signOut('global'))
   return (
     <>
       <Section title="Password">
@@ -192,7 +193,7 @@ function Memory() {
                   <li key={note.session_id} className="flex items-start gap-4 px-5 py-4">
                     <div className="min-w-0 flex-1">
                       <p className="whitespace-pre-wrap">{note.summary}</p>
-                      <p className="mt-1 text-sm text-slate">{formatDateTime(note.updated_at)}</p>
+                      <p className="mt-1 text-sm text-muted">{formatDateTime(note.updated_at)}</p>
                     </div>
                     <Button
                       variant="danger"
@@ -274,7 +275,7 @@ function Uploads() {
                 <li key={item.id} className="flex items-center gap-4 px-5 py-3">
                   <p className="min-w-0 flex-1 truncate">
                     {item.extracted_text || 'No text was read'}
-                    <span className="block text-sm text-slate">
+                    <span className="block text-sm text-muted">
                       {formatDateTime(item.created_at)}
                     </span>
                   </p>
@@ -354,7 +355,7 @@ function DeleteAccount() {
   const me = useMe()
   const remove = useAction(
     (confirm: string) => backend('account', { confirm }),
-    () => void db().auth.signOut({ scope: 'local' }),
+    () => void signOut(),
   )
   return (
     <Section title="Delete account">

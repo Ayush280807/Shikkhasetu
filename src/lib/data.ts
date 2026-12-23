@@ -19,7 +19,14 @@ type Failure = { message: string; code?: string }
 export function explain(error: Failure): UserError {
   const code = error.code ?? ''
   // Raised on purpose by our own database functions, with messages meant for people.
-  if (code === '22023' || code === 'P0002') return new UserError(error.message, code)
+  if (code === '22023' || code === 'P0002' || code === 'PT429')
+    return new UserError(error.message, code)
+  // The address holds an id that is damaged, or that belongs to something deleted or private.
+  if (code === '22P02' || code === 'PGRST116')
+    return new UserError(
+      'This was not found. The link may be old, or it is not yours to see.',
+      code,
+    )
   if (code === '42501') {
     const raw = /permission denied|row-level security/.test(error.message)
     return new UserError(raw ? 'You do not have permission to do this.' : error.message, code)
@@ -47,6 +54,17 @@ export async function load<T>(
   return data as T
 }
 
+/** Saves something. An answer without rows means that nothing was changed, so it says so. */
+export async function loadChange(
+  request: PromiseLike<{ data: unknown; error: Failure | null }>,
+): Promise<void> {
+  const rows = await load<unknown[]>(request)
+  if (!rows.length)
+    throw new UserError(
+      'Nothing was changed. This was deleted, or you do not have permission to change it.',
+    )
+}
+
 export type Paged<T> = { rows: T[]; total: number }
 export async function loadPage<T>(
   request: PromiseLike<{ data: unknown; count: number | null; error: Failure | null }>,
@@ -58,19 +76,29 @@ export async function loadPage<T>(
 
 /** Calls one of the backend functions as the signed-in user. */
 export async function callBackend(name: string, body: object, signal?: AbortSignal) {
-  const { data } = await db().auth.getSession()
-  let response: Response
-  try {
-    response = await fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/${name}`, {
+  const { auth } = db()
+  const ask = (session: { access_token: string } | null) =>
+    fetch(`${import.meta.env.VITE_SUPABASE_URL}/functions/v1/${name}`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         apikey: import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY ?? '',
-        Authorization: `Bearer ${data.session?.access_token ?? ''}`,
+        Authorization: `Bearer ${session?.access_token ?? ''}`,
       },
       body: JSON.stringify(body),
       signal,
     })
+  let response: Response
+  try {
+    response = await ask((await auth.getSession()).data.session)
+    if (response.status === 401) {
+      // The clock of this device may be wrong. Then a new session helps.
+      const { data, error } = await auth.refreshSession()
+      if (data.session) response = await ask(data.session)
+      // The session was ended somewhere else, so this browser logs out too. The page then leads
+      // to the log-in and back. Without a connection the status is 0, and nothing is decided.
+      else if ([400, 401, 403].includes(error?.status ?? 0)) await auth.signOut({ scope: 'local' })
+    }
   } catch (error) {
     if (signal?.aborted) throw error
     throw new UserError(OFFLINE, 'offline')

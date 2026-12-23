@@ -77,14 +77,14 @@ export function QuizzesPage() {
                     <div className="min-w-56 flex-1">
                       <Link
                         to={`/app/attempt/${row.id}`}
-                        className="font-semibold text-navy underline-offset-4 hover:underline"
+                        className="font-semibold text-heading underline-offset-4 hover:underline"
                       >
                         {row.quiz?.title ?? 'Class quiz'}
                       </Link>
-                      <p className="text-sm text-slate">{formatDateTime(row.started_at)}</p>
+                      <p className="text-sm text-muted">{formatDateTime(row.started_at)}</p>
                     </div>
                     {row.status === 'graded' ? (
-                      <span className="font-semibold text-navy">
+                      <span className="font-semibold text-heading">
                         {row.score} of {row.max_score} ({percent(row.score, row.max_score)}%)
                       </span>
                     ) : (

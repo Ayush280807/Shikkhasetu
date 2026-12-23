@@ -8,6 +8,7 @@ import { useMe } from '@/features/auth/auth'
 import { load, loadPage, useAction } from '@/lib/data'
 import { formatDateTime, type Mode, modes } from '@/lib/format'
 import { db } from '@/lib/supabase'
+import { useDebounced } from '@/lib/useDebounced'
 
 const SIZE = 20
 
@@ -15,7 +16,8 @@ export function HistoryPage() {
   const me = useMe()
   const [page, setPage] = useState(0)
   const [mode, setMode] = useState('')
-  const [search, setSearch] = useState('')
+  const [typed, setTyped] = useState('')
+  const search = useDebounced(typed)
   const sessions = useQuery({
     queryKey: ['history', page, mode, search],
     placeholderData: (previous) => previous,
@@ -40,9 +42,9 @@ export function HistoryPage() {
         <TextField
           label="Search titles"
           type="search"
-          value={search}
+          value={typed}
           onChange={(event) => {
-            setSearch(event.target.value)
+            setTyped(event.target.value)
             setPage(0)
           }}
         />
@@ -68,10 +70,10 @@ export function HistoryPage() {
                       to={`/app/tutor/${row.id}`}
                       className="min-w-0 flex-1 underline-offset-4 hover:underline"
                     >
-                      <span className="line-clamp-2 font-semibold break-words text-navy">
+                      <span className="line-clamp-2 font-semibold break-words text-heading">
                         {row.title}
                       </span>
-                      <span className="block text-sm text-slate">
+                      <span className="block text-sm text-muted">
                         {modes[row.mode]}, {formatDateTime(row.updated_at)}
                       </span>
                     </Link>

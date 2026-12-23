@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
-import { List, Page, Section } from '@/components/ui/Page'
+import { Disclosure, List, Page, RowLink, Section } from '@/components/ui/Page'
 import { paperPath } from '@/features/exam/exam'
 import { load } from '@/lib/data'
 import { db } from '@/lib/supabase'
@@ -30,7 +30,7 @@ function SyllabusStatus({ version }: { version: SyllabusVersion }) {
           href={version.source_url}
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold underline"
+          className="text-link"
         >
           Official source
         </a>
@@ -59,17 +59,14 @@ export function SubjectsPage() {
             <List>
               {list.map((subject) => (
                 <li key={subject.id}>
-                  <Link
-                    to={`/app/subjects/${subject.id}`}
-                    className="block px-5 py-4 hover:bg-mist"
-                  >
-                    <span className="block font-display text-lg font-bold text-navy">
+                  <RowLink to={`/app/subjects/${subject.id}`}>
+                    <span className="block font-display text-lg font-bold text-heading">
                       {subject.name}
                     </span>
-                    <span className="text-slate">
+                    <span className="text-muted">
                       {subject.code}, semester {subject.semester}
                     </span>
-                  </Link>
+                  </RowLink>
                 </li>
               ))}
             </List>
@@ -127,6 +124,7 @@ export function SubjectPage() {
       {(data) => (
         <Page
           title={data.name}
+          back={{ to: '/app/subjects', label: 'Subjects' }}
           intro={`${data.code}, semester ${data.semester}`}
           actions={
             <>
@@ -150,33 +148,25 @@ export function SubjectPage() {
                   <List>
                     {list.map((unit) => (
                       <li key={unit.id}>
-                        <details className="group">
-                          <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-4 px-5 py-3 font-semibold text-navy">
-                            <span>
-                              Unit {unit.number}: {unit.title}
-                            </span>
-                            {unit.hours !== null && (
-                              <span className="shrink-0 font-normal text-slate">
-                                {unit.hours} hours
-                              </span>
-                            )}
-                          </summary>
-                          <div className="px-5 pb-5">
-                            <p className="text-slate">{unit.content}</p>
-                            <ul className="mt-4 flex flex-wrap gap-2">
-                              {unit.topics.map((topic) => (
-                                <li key={topic.id}>
-                                  <Link
-                                    to={`/app/tutor?${new URLSearchParams({ subject: data.id, ask: `Explain ${topic.name}.` })}`}
-                                    className="inline-flex min-h-11 items-center rounded-lg border border-line px-3.5 text-teal-deep hover:border-teal"
-                                  >
-                                    {topic.name}
-                                  </Link>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        </details>
+                        <Disclosure
+                          title={`Unit ${unit.number}: ${unit.title}`}
+                          aside={unit.hours !== null && `${unit.hours} hours`}
+                        >
+                          <p className="text-muted">{unit.content}</p>
+                          <p className="mt-4 font-semibold text-heading">Ask the tutor about</p>
+                          <ul className="mt-2 flex flex-wrap gap-2">
+                            {unit.topics.map((topic) => (
+                              <li key={topic.id}>
+                                <Link
+                                  to={`/app/tutor?${new URLSearchParams({ subject: data.id, ask: `Explain ${topic.name}.` })}`}
+                                  className="inline-flex min-h-11 items-center rounded-lg border border-edge/70 bg-well px-3.5 text-heading lift"
+                                >
+                                  {topic.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </Disclosure>
                       </li>
                     ))}
                   </List>
@@ -188,7 +178,7 @@ export function SubjectPage() {
                 )
               }
             </Loaded>
-            {data.notes && <p className="mt-3 text-sm text-slate">{data.notes}</p>}
+            {data.notes && <p className="mt-3 text-sm text-muted">{data.notes}</p>}
           </Section>
           <Section title="Documents the tutor can cite">
             <Loaded query={documents}>
@@ -197,7 +187,7 @@ export function SubjectPage() {
                   <List>
                     {list.map((item) => (
                       <li key={item.id} className="px-5 py-4">
-                        <p className="font-semibold text-navy">
+                        <p className="font-semibold text-heading">
                           {item.title}{' '}
                           <Badge
                             tone={
@@ -215,14 +205,14 @@ export function SubjectPage() {
                                 : 'Open resource'}
                           </Badge>
                         </p>
-                        <p className="text-sm text-slate">
+                        <p className="text-sm text-muted">
                           {item.source_name}. {item.licence}{' '}
                           {item.source_url && (
                             <a
                               href={item.source_url}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-teal-deep underline"
+                              className="text-link"
                             >
                               Open the original
                             </a>

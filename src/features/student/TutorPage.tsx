@@ -1,16 +1,18 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { Send, Square } from 'lucide-react'
+import { Camera, Plus, Send, Square } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
+import { AiNotice } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
+import { CopyButton } from '@/components/ui/CopyButton'
 import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
-import { Select } from '@/components/ui/fields'
+import { Head } from '@/components/Head'
+import { Segmented, Select } from '@/components/ui/fields'
 import { RichText } from '@/components/ui/RichText'
 import { load } from '@/lib/data'
 import { type Language, type Mode, modes } from '@/lib/format'
 import { db } from '@/lib/supabase'
-import { usePageTitle } from '@/lib/usePageTitle'
 import { useMySubjects } from './academics'
 import { ReportButton } from './ReportButton'
 import { Sources } from './Sources'
@@ -26,6 +28,13 @@ type Message = {
 }
 type Session = { id: string; title: string; mode: Mode; subject_id: string | null }
 const PAGE = 30
+
+const what: Record<Mode, string> = {
+  explain: 'Breaks a concept into small steps.',
+  practice: 'Sets a problem and offers a hint before any solution.',
+  test: 'Asks you questions and shows which idea went wrong.',
+  revise: 'Brings back the points you need before an exam.',
+}
 
 const starters: Record<Mode, string[]> = {
   explain: [
@@ -83,8 +92,9 @@ function Conversation({ session }: { session: Session | null }) {
 
   const [subject, setSubject] = useState(session?.subject_id ?? params.get('subject') ?? '')
   const subjects = useMySubjects(subject)
+  const wanted = params.get('mode') ?? ''
   const [mode, setMode] = useState<Mode>(
-    session?.mode ?? ((params.get('mode') ?? 'explain') as Mode),
+    session?.mode ?? (Object.hasOwn(modes, wanted) ? (wanted as Mode) : 'explain'),
   )
   const [draft, setDraft] = useState(params.get('ask') ?? '')
   const [asked, setAsked] = useState<string | null>(null)
@@ -97,7 +107,6 @@ function Conversation({ session }: { session: Session | null }) {
   const requestId = useRef<string | null>(null)
   const end = useRef<HTMLDivElement>(null)
   const autoSent = useRef(false)
-  usePageTitle(session?.title ?? 'AI tutor')
 
   const messages = useQuery({
     queryKey: ['messages', session?.id, limit],
@@ -121,6 +130,11 @@ function Conversation({ session }: { session: Session | null }) {
   useEffect(() => {
     if (lastId || asked) end.current?.scrollIntoView({ block: 'end' })
   }, [lastId, asked])
+  useEffect(() => {
+    // Follows the answer while it is written, unless the reader has scrolled up.
+    const below = document.documentElement.scrollHeight - window.innerHeight - window.scrollY
+    if (partial && below < 240) end.current?.scrollIntoView({ block: 'end' })
+  }, [partial])
   useEffect(() => () => stop.current?.abort(), [])
 
   async function send(text: string) {
@@ -140,6 +154,7 @@ function Conversation({ session }: { session: Session | null }) {
         navigate(`/app/tutor/${created.id}`, { replace: true, state: { send: question } })
       } catch (problem) {
         setError(problem as Error)
+        setDraft(question)
         setAsked(null)
       }
       return
@@ -203,25 +218,39 @@ function Conversation({ session }: { session: Session | null }) {
 
   return (
     <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col px-4 sm:px-8 lg:min-h-dvh">
-      <div className="flex flex-wrap items-end gap-3 border-b border-line py-4">
-        <h1 className="w-full text-xl font-bold break-words">
+      <Head title={session?.title ?? 'AI tutor'} />
+      <div className="flex items-start justify-between gap-4 pt-6 pb-5 sm:pt-9">
+        <h1
+          className={
+            session
+              ? 'min-w-0 text-2xl font-bold break-words'
+              : 'text-3xl font-extrabold sm:text-[2.5rem]'
+          }
+        >
           {session ? session.title : 'AI tutor'}
         </h1>
-        <Select
-          label="Mode"
-          className="min-w-32 flex-1"
+        {session && (
+          <ButtonLink to="/app/tutor" variant="secondary" size="small" className="shrink-0">
+            <Plus aria-hidden="true" className="size-5" />
+            New
+          </ButtonLink>
+        )}
+      </div>
+      <div className="flex flex-wrap gap-4 border-b border-line pb-6">
+        <Segmented
+          legend="Mode"
+          className="w-full sm:w-auto"
           value={mode}
           disabled={Boolean(asked)}
-          onChange={(event) => {
-            const next = event.target.value as Mode
+          onChange={(next) => {
             setMode(next)
             void changeSetting({ mode: next })
           }}
-          options={Object.entries(modes)}
+          options={Object.entries(modes) as [Mode, string][]}
         />
         <Select
           label="Subject"
-          className="min-w-44 flex-[2]"
+          className="min-w-44 flex-1"
           value={subject}
           disabled={Boolean(asked)}
           onChange={(event) => {
@@ -233,27 +262,25 @@ function Conversation({ session }: { session: Session | null }) {
             ...(subjects.data ?? []).map((s) => [s.id, s.name] as const),
           ]}
         />
-        {session && (
-          <ButtonLink to="/app/tutor" variant="secondary">
-            New
-          </ButtonLink>
-        )}
       </div>
 
       <div className="flex-1 py-6">
         {!session && !asked && (
-          <div>
-            <p className="text-lg text-slate">
-              Ask in English, Bengali, Hindi or a mix. The tutor gives a hint first when you are
-              working on a problem.
+          <div key={mode} className="animate-settle">
+            <h2 className="text-2xl font-bold">What are you stuck on?</h2>
+            <p className="mt-2 max-w-xl text-muted">
+              {what[mode]} Ask in English, Bengali, Hindi or a mix.
             </p>
-            <ul className="mt-5 flex flex-wrap gap-2.5">
+            <ul className="mt-6 grid justify-items-start gap-3">
               {starters[mode].map((text) => (
                 <li key={text}>
                   <button
                     type="button"
-                    onClick={() => setDraft(text)}
-                    className="min-h-11 cursor-pointer rounded-2xl rounded-bl-sm bg-teal-soft px-4 py-2 text-left text-navy hover:bg-line"
+                    onClick={() => {
+                      setDraft(text)
+                      document.getElementById('question')?.focus()
+                    }}
+                    className="min-h-12 cursor-pointer rounded-2xl rounded-bl-sm border border-transparent bg-accent-soft px-4.5 py-2.5 text-left text-heading lift"
                   >
                     {text}
                   </button>
@@ -268,7 +295,7 @@ function Conversation({ session }: { session: Session | null }) {
             Show earlier messages
           </Button>
         )}
-        <ol className="grid gap-6" aria-label="Conversation">
+        <ol className="grid gap-8" aria-label="Conversation">
           {list.map((message) => (
             <li key={message.id}>
               {message.role === 'user' ? (
@@ -282,7 +309,10 @@ function Conversation({ session }: { session: Session | null }) {
                     </Notice>
                   )}
                   <Sources citations={message.citations} />
-                  <ReportButton messageId={message.id} />
+                  <div className="mt-1 flex flex-wrap items-start gap-x-2">
+                    <CopyButton text={message.content} className="mt-1 -ml-3.5" />
+                    <ReportButton messageId={message.id} className="" />
+                  </div>
                 </>
               )}
             </li>
@@ -296,7 +326,13 @@ function Conversation({ session }: { session: Session | null }) {
                 {partial ? (
                   <RichText>{partial}</RichText>
                 ) : (
-                  <p className="animate-pulse text-slate">Thinking…</p>
+                  <p className="flex items-center gap-3 text-muted">
+                    <span
+                      aria-hidden="true"
+                      className="size-3 animate-pulse rounded-full bg-sun shadow-[0_0_18px_4px_rgb(242_184_75/0.45)]"
+                    />
+                    Thinking…
+                  </p>
                 )}
               </li>
             </>
@@ -310,23 +346,24 @@ function Conversation({ session }: { session: Session | null }) {
               ? 'The answer is ready.'
               : ''}
         </p>
-        <div ref={end} className="h-2 scroll-mb-52" />
+        <div ref={end} className="h-2 scroll-mb-56" />
       </div>
 
       <form
-        className="sticky bottom-0 grid gap-2 bg-mist pt-2 pb-4"
+        data-covers-bottom=""
+        className="sticky bottom-0 grid gap-2 bg-canvas pt-2 pb-[calc(1rem+env(safe-area-inset-bottom))]"
         onSubmit={(event) => {
           event.preventDefault()
           void send(draft)
         }}
       >
-        <ActionError error={error} />
+        {error ? <ActionError error={error} /> : <AiNotice feature="tutor" />}
         {searchFailed && (
           <Notice tone="warning">
             Course documents could not be searched, so the last answer has no sources.
           </Notice>
         )}
-        <div className="flex items-end gap-2 rounded-xl border border-slate/40 bg-white p-2 focus-within:border-teal">
+        <div className="flex items-end gap-2 rounded-xl border border-edge bg-surface p-2 shadow-float transition-colors focus-within:border-accent has-[textarea:focus-visible]:outline-2 has-[textarea:focus-visible]:outline-accent">
           <label htmlFor="question" className="sr-only">
             Your question
           </label>
@@ -343,7 +380,7 @@ function Conversation({ session }: { session: Session | null }) {
               event.preventDefault()
               void send(draft)
             }}
-            className="field-sizing-content max-h-48 min-h-12 flex-1 resize-none bg-transparent px-2 py-1.5 outline-none"
+            className="field-sizing-content max-h-48 min-h-12 min-w-0 flex-1 resize-none bg-transparent px-2.5 py-1.5 text-heading outline-none placeholder:text-muted"
           />
           {asked && session ? (
             <Button variant="secondary" size="small" onClick={() => stop.current?.abort()}>
@@ -357,12 +394,10 @@ function Conversation({ session }: { session: Session | null }) {
             </Button>
           )}
         </div>
-        <p className="text-sm text-slate">
-          Answers are AI-generated and can be wrong.{' '}
-          <Link
-            to="/app/snap"
-            className="font-semibold text-teal-deep underline underline-offset-4"
-          >
+        <p className="flex flex-wrap items-center justify-between gap-x-4 text-sm text-muted">
+          Answers are AI-generated and can be wrong.
+          <Link to="/app/snap" className="inline-flex min-h-8 items-center gap-2 text-link">
+            <Camera aria-hidden="true" className="size-4.5" />
             Send a photo instead
           </Link>
         </p>
@@ -373,7 +408,7 @@ function Conversation({ session }: { session: Session | null }) {
 
 function Question({ children }: { children: string }) {
   return (
-    <p className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm bg-navy px-4 py-2.5 break-words whitespace-pre-wrap text-white">
+    <p className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm border border-line bg-raised px-4.5 py-3 break-words whitespace-pre-wrap text-heading">
       {children}
     </p>
   )

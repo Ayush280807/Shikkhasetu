@@ -10,10 +10,12 @@ export function ReportButton({
   messageId,
   questionId,
   examQuestionId,
+  className = '-ml-3.5',
 }: {
   messageId?: number
   questionId?: string
   examQuestionId?: string
+  className?: string
 }) {
   const [open, setOpen] = useState(false)
   const report = useAction(
@@ -30,7 +32,7 @@ export function ReportButton({
   )
   if (report.isSuccess) {
     return (
-      <p role="status" className="mt-2 text-sm text-slate">
+      <p role="status" className="mt-2 text-sm text-muted">
         Reported. Thank you.
       </p>
     )
@@ -40,7 +42,7 @@ export function ReportButton({
       <Button
         variant="quiet"
         size="small"
-        className="mt-1 -ml-3.5 text-sm"
+        className={`mt-1 text-sm ${className}`}
         onClick={() => setOpen(true)}
       >
         Report a problem
@@ -49,7 +51,7 @@ export function ReportButton({
   }
   return (
     <form
-      className="mt-3 grid gap-3 rounded-lg border border-line bg-white p-4"
+      className="mt-3 grid w-full animate-settle gap-3 rounded-xl border border-line bg-surface p-4 sm:p-5"
       onSubmit={(event) => {
         event.preventDefault()
         report.mutate(new FormData(event.currentTarget).get('reason') as string)

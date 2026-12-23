@@ -3,8 +3,8 @@ import { PageLoading } from '@/app/PageLoading'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Notice } from '@/components/ui/feedback'
-import { db } from '@/lib/supabase'
 import { type Role, useAuth } from './auth'
+import { signOut } from './session'
 
 /**
  * Sends people to the right place before showing a page. This is for convenience only:
@@ -15,6 +15,9 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
   const { pathname, search } = useLocation()
 
   if (auth.status === 'loading') return <PageLoading />
+  // A paper that a student shares from the app opens for everyone.
+  if (auth.status === 'signedOut' && pathname.startsWith('/app/important-questions'))
+    return <Navigate to={pathname.slice('/app'.length) + search} replace />
   if (auth.status === 'signedOut' || auth.status === 'needsCode') {
     return (
       <>
@@ -40,7 +43,7 @@ export function RequireUser({ role, onboarding = false }: { role?: Role; onboard
           An administrator has paused this account. Use the contact page if you think this is a
           mistake.
         </p>
-        <Button variant="secondary" className="mt-4" onClick={() => void db().auth.signOut()}>
+        <Button variant="secondary" className="mt-4" onClick={() => void signOut()}>
           Log out
         </Button>
       </Message>

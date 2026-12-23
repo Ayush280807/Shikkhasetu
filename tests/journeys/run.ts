@@ -6,22 +6,25 @@
  *
  * Usage: npm run test:journeys [-- folder-for-screenshots]
  */
+import { spawn } from 'node:child_process'
 import { randomUUID } from 'node:crypto'
-import { existsSync, mkdirSync } from 'node:fs'
+import { once } from 'node:events'
+import { mkdirSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
 import { createServer } from 'node:http'
-import { extname, join, resolve } from 'node:path'
+import { join, resolve } from 'node:path'
 import { Readable } from 'node:stream'
+import { isDeepStrictEqual } from 'node:util'
 import axe from 'axe-core'
 import { type BrowserContext, chromium, type Page } from 'playwright-core'
 import { createApi } from '../support/api.ts'
 import { createDatabase } from '../support/database.ts'
 import { fakeProvider } from '../support/fakeProvider.ts'
+import { createSite } from '../support/site.ts'
 import { totpCode } from '../support/totp.ts'
 
 const PORT = 4599
 const base = `http://127.0.0.1:${PORT}`
-const site = resolve('node_modules/.cache/journey-site')
 const shots = process.argv[2]
 if (shots) mkdirSync(shots, { recursive: true })
 const password = `Aa1-${randomUUID()}`
@@ -37,19 +40,8 @@ await d.createUser('Admin', ['admin'])
 await d.setup(`update auth.users set password = $1 where email = 'admin@example.test'`, [password])
 await d.setup('update public.ai_limits set per_minute = 60, per_day = 200')
 
-// One address for the website and the backend, with production's security headers.
-const vercel = JSON.parse(await readFile('vercel.json', 'utf8'))
-const headers = Object.fromEntries(
-  vercel.headers[0].headers.map((h: { key: string; value: string }) => [h.key, h.value]),
-)
-const types: Record<string, string> = {
-  '.html': 'text/html',
-  '.js': 'text/javascript',
-  '.mjs': 'text/javascript',
-  '.css': 'text/css',
-  '.svg': 'image/svg+xml',
-  '.woff2': 'font/woff2',
-}
+// One address for the website and the backend.
+let openSite: Awaited<ReturnType<typeof createSite>> | null = null
 const server = createServer((request, response) => {
   void (async () => {
     const { pathname } = new URL(request.url!, base)
@@ -68,16 +60,29 @@ const server = createServer((request, response) => {
       else response.end()
       return
     }
-    const file = join(site, pathname)
-    const found = extname(pathname) && existsSync(file) ? file : join(site, 'index.html')
-    response.writeHead(200, { ...headers, 'Content-Type': types[extname(found)] ?? 'text/plain' })
-    response.end(await readFile(found))
+    await openSite!(request, response)
   })().catch((error: Error) => {
     failures.push(`server: ${error.message}`)
     response.destroy()
   })
 })
 await new Promise<void>((done) => server.listen(PORT, '127.0.0.1', done))
+
+// The build asks the backend for the lists of papers, so it runs while the backend answers.
+// It goes to a cache folder, never to dist/, so test settings cannot be deployed.
+const site = resolve('node_modules/.cache/journey-site')
+// All papers are built the same way, so a part of them is enough here.
+const build = spawn(process.execPath, ['scripts/build.mjs', site, '150'], {
+  env: {
+    ...process.env,
+    VITE_SUPABASE_URL: base,
+    VITE_SUPABASE_PUBLISHABLE_KEY: 'test-public-key',
+  },
+  stdio: 'inherit',
+})
+const [problem] = (await once(build, 'exit')) as [number | null]
+if (problem !== 0) throw new Error('The website could not be built')
+openSite = await createSite(site)
 const launch = (channel: string) => chromium.launch({ channel })
 const browser = await launch('chrome').catch(() => launch('msedge'))
 
@@ -135,15 +140,40 @@ async function person(name: string) {
         .getByRole('button', { name: answer, ...exact })
         .click()
     },
-    /** Accessibility on a wide screen, and no sideways scrolling on a phone. */
+    /** Turns a switch, and waits until the server has accepted it. */
+    async turn(label: string, state: 'on' | 'off') {
+      const button = page.getByRole('switch', { name: label, ...exact })
+      await button.click()
+      await page
+        .locator(`[role=switch][aria-checked=${state === 'on'}]:enabled`)
+        .and(button)
+        .waitFor()
+    },
+    /** Accessibility on a wide screen in both colour themes, and no sideways scrolling on a phone. */
     async audit(label: string) {
       await page.getByRole('main').getByRole('heading', { level: 1 }).waitFor()
       await page.evaluate(axe.source)
       const violations = await page.evaluate(async () => {
-        const { violations } = await (window as unknown as { axe: typeof axe }).axe.run()
-        return violations.map(
-          (v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`,
-        )
+        const { axe: tool } = window as unknown as { axe: typeof axe }
+        const root = document.documentElement
+        const before = root.dataset.theme
+        const dark = await tool.run()
+        root.dataset.theme = 'light'
+        const light = await tool.run({ runOnly: ['color-contrast'] })
+        if (before) root.dataset.theme = before
+        else delete root.dataset.theme
+        const all = [
+          ...dark.violations,
+          ...light.violations.map((v) => ({ ...v, id: `light ${v.id}` })),
+        ]
+        return all.map(({ id, nodes }) => {
+          const places = nodes.slice(0, 4).map((node) => {
+            const { fgColor, bgColor, contrastRatio } = node.any[0]?.data ?? {}
+            const colours = contrastRatio ? ` (${fgColor} on ${bgColor} is ${contrastRatio})` : ''
+            return node.target.join(' ') + colours
+          })
+          return `${id}, ${nodes.length} places: ${places.join(', ')}`
+        })
       })
       failures.push(...violations.map((v) => `${label}: ${v}`))
       if (shots) await page.screenshot({ path: join(shots, `${label}.png`), fullPage: true })
@@ -197,7 +227,27 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
         .evaluateAll((links) => links.map((link) => link.getAttribute('href')!))
       check(linked.length > 15, 'the home page shows too few streams')
       for (const href of linked) check(known.includes(href), `${href} is not a stream`)
-      await p.link('Find your paper')
+      await p.fill('Find your paper', 'PC-EE503')
+      await p.click('Search')
+      await p.heading('Papers matching “PC-EE503”')
+      await p.page.goBack()
+      // The light colours stay after the page is loaded again.
+      const light = () => p.page.evaluate(() => document.documentElement.dataset.theme === 'light')
+      await p.click('Use light colours')
+      await p.page.reload()
+      check(await light(), 'the light colours were forgotten')
+      await p.click('Use dark colours')
+      check(!(await light()), 'the dark colours did not come back')
+      const finished = async (path: string) => {
+        const answer = await fetch(base + path)
+        return `${answer.status} ${await answer.text()}`
+      }
+      check(/^200 .*PC-EE503/s.test(await finished('/important-questions/ee')), 'EE has no papers')
+      check(/^404 .*noindex/s.test(await finished('/no-such-page')), 'a wrong address is not a 404')
+      const map = await finished('/sitemap.xml')
+      check(map.includes('/important-questions/ee</loc>'), 'the sitemap misses the streams')
+      check(map.split('<loc>').length > 1000, 'the sitemap misses the papers')
+      await p.link('See all streams')
       await p.heading('Important questions')
       await p.heading('Electronics and electrical')
       await p.audit('streams')
@@ -226,6 +276,14 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await answers.first().waitFor()
       await p.audit('paper')
       const all = await p.page.locator('main details').count()
+      await p.click('Mark as revised')
+      await p.see(`1 of ${all} revised`)
+      await p.page.reload()
+      await p.see(`1 of ${all} revised`)
+      await p.tick('Show all answers')
+      await p.tick('Hide what I have revised')
+      check((await p.page.locator('main details').count()) === all - 1, 'a revised question shows')
+      await p.page.getByLabel('Hide what I have revised').uncheck()
       await p.pick('Show', '15')
       await p.tick('Only what to revise first')
       const some = await p.page.locator('main details').count()
@@ -247,6 +305,67 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.see('There is no such paper.')
       await p.go('/important-questions/none')
       await p.see('There is no such stream.')
+    },
+  ],
+  [
+    'papers are finished pages for slow phones and search engines',
+    visitor,
+    async (p) => {
+      const text = async (path: string) => (await fetch(base + path)).text()
+      const canonical = (html: string) =>
+        /rel="canonical" href="https:\/\/[^/]+([^"]*)"/.exec(html)?.[1]
+      const homes = [...(await text('/sitemap.xml')).matchAll(/<loc>https:\/\/[^/]+(.*?)<\/loc>/g)]
+        .map(([, path]) => path!)
+        .filter((path) => path.split('/').length === 5)
+      const ready: { path: string; html: string }[] = []
+      for (const path of homes.slice(0, 150)) ready.push({ path, html: await text(path) })
+      let same = 0
+      for (const { path, html } of ready) {
+        const saved = /id="page-data">(.*?)<\/script>/s.exec(html)?.[1] ?? '{}'
+        const known = JSON.parse(saved).queries?.[0]
+        const [, , stream, year, code] = path.split('/')
+        const [now] = await d.as<{ paper: unknown }>(
+          null,
+          'select exam_paper($1, $2, $3) as paper',
+          [stream, Number(year), decodeURIComponent(code!)],
+        )
+        if (known && isDeepStrictEqual(known.state.data, now!.paper) && canonical(html) === path)
+          same++
+      }
+      check(same === 150, `only ${same} of 150 finished papers are what the database holds`)
+
+      // The same paper under another stream has its own title, and names its home address.
+      const other = await text('/important-questions/ee/2018/PC-EE503')
+      check(
+        /<title>[^<]+\(PC-EE503\): important questions for EE/.test(other),
+        'a paper has no title',
+      )
+      check(
+        homes.includes(canonical(other) ?? ''),
+        'a paper names a home that is not in the sitemap',
+      )
+
+      // React must take over the page that is there, with maths and with marks from earlier.
+      const maths = ready.find(({ html }) => html.includes('class="katex"'))!
+      await p.page.addInitScript(() =>
+        addEventListener('DOMContentLoaded', () =>
+          Object.assign(window, { first: document.querySelector('.katex') }),
+        ),
+      )
+      for (const round of [1, 2]) {
+        await p.go(maths.path)
+        const mark = p.page.getByRole('button', {
+          name: round === 1 ? 'Mark as revised' : 'Revised',
+        })
+        await mark.first().waitFor()
+        await p.page.waitForLoadState('networkidle')
+        const kept = await p.page.evaluate(
+          () => (window as { first?: Element }).first === document.querySelector('.katex'),
+        )
+        check(kept, 'the finished paper was thrown away and drawn again')
+        if (round === 1) await mark.first().click()
+      }
+      await p.audit('paper-finished')
     },
   ],
   [
@@ -294,6 +413,39 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('tutor')
       await p.page.reload()
       await p.page.getByText('test answer').nth(1).waitFor()
+    },
+  ],
+  [
+    'student finds the way with the quick menu and on a phone',
+    student,
+    async (p) => {
+      const at = (path: string) => p.page.waitForURL(base + path)
+      await p.go('/app')
+      await p.heading('Welcome, Rina')
+      await p.page.keyboard.press('Control+k')
+      const search = p.page.getByRole('combobox', { name: 'Search or jump to' })
+      await search.fill('prog')
+      await p.page.keyboard.press('Enter')
+      await at('/app/progress')
+      await p.page.keyboard.press('Control+k')
+      await search.fill('What is a queue?')
+      await p.page.getByRole('option', { name: /^Ask the tutor/ }).click()
+      await p.see('test answer')
+      await p.go('/app')
+      await p.page.setViewportSize({ width: 390, height: 844 })
+      const bar = p.page.getByRole('navigation', { name: 'Quick access' })
+      await bar.getByRole('link', { name: 'Practice' }).click()
+      await at('/app/practice')
+      check(
+        (await bar.getByRole('link', { name: 'Practice' }).getAttribute('aria-current')) === 'page',
+        'the bar does not show which page is open',
+      )
+      await p.click('Open menu')
+      await p.link('History')
+      await at('/app/history')
+      await p.page.getByRole('button', { name: 'Open menu' }).waitFor()
+      check(!(await p.page.getByRole('link', { name: 'Subjects' }).isVisible()), 'the menu is open')
+      await p.page.setViewportSize({ width: 1280, height: 850 })
     },
   ],
   [
@@ -478,9 +630,15 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Approve')
       await p.see('Nothing here')
       await p.link('Academic structure')
-      await p.page.getByRole('button', { name: /Maulana/ }).click()
+      await p.page.getByRole('link', { name: /Maulana/ }).click()
       await p.heading('Colleges')
-      await p.page.getByRole('button', { name: /\(Artificial Intelligence and Machine/ }).click()
+      await p.page.getByRole('link', { name: /\(Artificial Intelligence and Machine/ }).click()
+      await p.see('Not verified')
+      await p.page.reload()
+      await p.see('Not verified')
+      await p.page.goBack()
+      await p.heading('Colleges')
+      await p.page.goForward()
       await p.see('Not verified')
       await p.audit('admin-academic')
       await p.confirm('Mark as verified', 'Yes, mark as verified')
@@ -551,7 +709,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('admin-sets')
       await p.fill('Topic', 'data struc')
       await p.click('Search')
-      await p.page.getByRole('link', { name: /^Data structures/ }).click()
+      await p.page
+        .getByRole('main')
+        .getByRole('link', { name: /^Data structures/ })
+        .click()
       await p.heading(/^Data structures/)
       await p.see('Not checked')
       await p.heading('Answers written by the AI')
@@ -618,24 +779,125 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
         )
       }
       await p.see('No open reports')
+    },
+  ],
+  [
+    'admin looks after accounts',
+    admin,
+    async (p) => {
       await p.link('Users and roles')
+      await p.pick('Role', 'teacher')
+      await p.see('1 account')
+      await p.see('arun@example.test')
+      await p.pick('Role', '')
       await p.fill('Name or email', 'rina')
       await p.click('Search')
-      await p.see('rina@example.test')
+      await p.see('1 account')
       await p.audit('admin-users')
+      await p.page.getByRole('link', { name: /rina@example\.test/ }).click()
+      await p.heading('Rina Das')
+      await p.audit('admin-user')
+      // The AI can be switched off for one person.
+      await p.fill('Own limit for this person', '0')
+      await p.click('Save limit')
+      await p.see('The AI is switched off for this person.')
+      await student.go('/app/practice')
+      await student.see(/You have used your 0 AI requests|switched off/)
+      await p.click('Use the ordinary limit')
+      await p.see('The ordinary limit applies again.')
+      await p.confirm('Make teacher', 'Give role')
+      await p.see('Rina Das is now a teacher.')
+      await p.confirm('Remove teacher', 'Remove role')
+      await p.see('The role was removed.')
       await p.confirm('Suspend', 'Suspend')
-      await p.see('suspended')
+      await p.see('The account was suspended.')
       await student.go('/app')
-      await student.heading('Your account is suspended')
-      await p.click('Reactivate')
-      await p.page.getByRole('button', { name: 'Suspend' }).waitFor()
+      // Suspending ends every session, and logging in again does not help.
+      await student.page.getByRole('heading', { level: 1 }).waitFor()
+      check(
+        !(await student.page.getByText('Welcome, Rina').count()),
+        'a suspended person still sees the dashboard',
+      )
+      await p.confirm('Reactivate', 'Reactivate')
+      await p.see('The account is active again.')
+      await p.confirm('Log out all devices', 'Log out all devices')
+      await p.see(/Logged out on|was not logged in/)
+      check(
+        await p.page.getByRole('button', { name: 'Delete account' }).isDisabled(),
+        'an account can be deleted without typing its address',
+      )
+      await p.see('Suspended an account')
+      // The student's browser learns about it with the next question, and comes back afterwards.
+      await student.go('/app/tutor')
+      await student.fill('Your question', 'Hello')
+      await student.click('Send')
+      await student.heading('Log in')
+      await logIn(student, 'rina@example.test')
+      await student.page.waitForURL(/\/app\/tutor\/./)
+      // Someone who should not be here is deleted.
+      await d.createUser('Spam')
+      await p.go('/admin/users?find=spam')
+      await p.page.getByRole('link', { name: /spam@example\.test/ }).click()
+      await p.fill('Type the email address to confirm', 'spam@example.test')
+      await p.click('Delete account')
+      await p.see('The account spam@example.test was deleted.')
+      const left = await d.setup(`select 1 from auth.users where email = 'spam@example.test'`)
+      check(!left.length, 'the deleted account still exists')
+    },
+  ],
+  [
+    'admin controls the whole website from the overview',
+    admin,
+    async (p) => {
+      await p.link('Overview')
+      await p.heading('Administration')
+      await p.see('The functions answer')
+      await p.heading('Quick controls')
+      await p.page.getByText('7 days', { exact: true }).click()
+      const chart = p.page.getByRole('slider', { name: 'New accounts per day' })
+      await chart.focus()
+      await p.page.keyboard.press('Home')
+      check(
+        (await chart.getAttribute('aria-valuenow')) === '0',
+        'the arrow keys do not move through the chart',
+      )
+      await p.audit('admin-overview')
+      await p.turn('New accounts', 'off')
+      await visitor.go('/register')
+      await visitor.see('New registrations are paused right now.')
+      await p.turn('New accounts', 'on')
+      await visitor.page.reload()
+      await visitor.page.getByRole('button', { name: 'Create account' }).waitFor()
+      await p.turn('AI features', 'off')
+      await student.go('/app/practice')
+      await student.see(/paused by an administrator/)
+      await p.turn('AI features', 'on')
+      // One feature can be paused while the others keep working.
+      await p.link('AI settings and budget')
+      await p.turn('Reading pictures', 'off')
+      await student.go('/app/snap')
+      await student.see('Reading pictures is paused by an administrator right now.')
+      await p.turn('Reading pictures', 'on')
+      await p.link('All classes')
+      await p.see('No teacher has made a class yet')
+      await p.audit('admin-classes')
       await p.link('Activity log')
-      await p.see(/import/)
+      await p.pick('Show', 'content')
+      await p.see('Imported questions')
+      await p.pick('Show', 'settings')
+      await p.see('Changed the platform settings')
       await p.audit('admin-logs')
+      const download = p.page.waitForEvent('download')
+      await p.click('Download as CSV')
+      const file = await readFile((await (await download).path())!, 'utf8')
+      check(file.startsWith('Time (UTC),Person,What'), 'the downloaded log has no headings')
+      check(/Changed the AI settings/.test(file), 'the downloaded log misses a change')
+      check(!/Imported questions/.test(file), 'the downloaded log ignores the filter')
       await p.link('Platform settings')
       await p.fill('Notice for everyone', 'Maintenance on Sunday')
+      await p.audit('admin-settings')
       await p.click('Save')
-      await p.page.getByText('Maintenance on Sunday').first().waitFor()
+      await p.see('Saved.')
     },
   ],
   [
@@ -674,7 +936,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.page.getByRole('button', { name: 'Print' }).waitFor()
       await p.audit('teach-print')
       await p.link('Classes')
-      await p.page.getByRole('link', { name: /CSE AI 2025 Code/ }).click()
+      await p.page
+        .getByRole('main')
+        .getByRole('link', { name: /CSE AI 2025/ })
+        .click()
       await p.click('New assignment')
       await p.fill('Title', 'Week 1')
       await p.pick('What students do', { label: 'Quiz: Stacks quiz' })
@@ -729,7 +994,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.see(/out of/)
       await p.link('Teach')
       await p.link('Classes')
-      await p.page.getByRole('link', { name: /CSE AI 2025 Code/ }).click()
+      await p.page
+        .getByRole('main')
+        .getByRole('link', { name: /CSE AI 2025/ })
+        .click()
       await p.link('Performance')
       await p.see('Quiz average')
       await p.audit('teach-performance')
@@ -754,6 +1022,53 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('tutor-cited')
       await p.go('/app/practice')
       await p.audit('practice')
+    },
+  ],
+  [
+    'a new password logs out every other device',
+    student,
+    async (p) => {
+      /** Opens a page as if the session had to be renewed, which happens every hour. */
+      const later = async (device: Person, path: string) => {
+        await device.page.evaluate(() => {
+          for (const key of Object.keys(localStorage)) {
+            if (!key.endsWith('-auth-token')) continue
+            localStorage[key] = JSON.stringify({ ...JSON.parse(localStorage[key]), expires_at: 1 })
+          }
+        })
+        await device.go(path)
+      }
+      const other = await person('Rina Das')
+      await other.go('/reset-password')
+      await other.see('This link has expired or was already used.')
+      await other.go('/login')
+      await logIn(other, 'rina@example.test')
+      await other.heading('Welcome, Rina')
+      // The link in the email logs the person in and opens this page.
+      await other.go('/reset-password')
+      await other.fill('New password', `New-${password}`)
+      await other.fill('New password again', 'Something-else-1')
+      await other.click('Save password')
+      await other.see('The two passwords are different.')
+      await other.audit('reset-password')
+      await other.fill('New password again', `New-${password}`)
+      await other.click('Save password')
+      await other.heading('Welcome, Rina')
+      await later(p, '/app/settings')
+      await p.heading('Log in')
+      await later(other, '/app')
+      await other.heading('Welcome, Rina')
+
+      await p.fill('Email', 'rina@example.test')
+      await p.fill('Password', `New-${password}`)
+      await p.click('Log in')
+      await p.heading('Settings and privacy')
+      await p.fill('New password', password)
+      await p.click('Change password')
+      await p.see(/password was changed/i)
+      await later(other, '/app/history')
+      await other.heading('Log in')
+      await other.close()
     },
   ],
   [
@@ -801,7 +1116,7 @@ try {
       )
       console.log(`FAIL ${name}`)
       if (shots) await who.page.screenshot({ path: join(shots, `failed-${done}.png`) })
-      break // Later steps build on this one.
+      if (who !== visitor) break // Later steps build on this one.
     }
   }
 } finally {

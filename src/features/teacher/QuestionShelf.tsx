@@ -16,7 +16,7 @@ const origins = { ai: 'AI-generated', author: 'Written by a teacher', dataset: '
 export function QuestionView({ question }: { question: BankQuestion }) {
   return (
     <div className="min-w-0">
-      <div className="mb-2 flex flex-wrap items-center gap-2 text-sm text-slate">
+      <div className="mb-2 flex flex-wrap items-center gap-2 text-sm text-muted">
         {questionKinds[question.kind]}, {difficulties[question.difficulty].toLowerCase()},{' '}
         {plural(question.points, 'point')}
         <Badge tone={question.origin === 'ai' ? 'sun' : 'outline'}>
@@ -29,7 +29,7 @@ export function QuestionView({ question }: { question: BankQuestion }) {
           {question.options.map((option, i) => (
             <li
               key={i}
-              className={question.correct_option === i ? 'font-semibold text-teal-deep' : ''}
+              className={question.correct_option === i ? 'font-semibold text-accent' : ''}
             >
               <RichText>{option}</RichText>
               {question.correct_option === i && <span className="text-sm">Correct answer</span>}
@@ -38,8 +38,8 @@ export function QuestionView({ question }: { question: BankQuestion }) {
         </ol>
       )}
       {(question.model_answer || question.explanation) && (
-        <details className="mt-2">
-          <summary className="w-fit cursor-pointer py-1.5 font-semibold text-teal-deep">
+        <details className="mt-2 soft-open">
+          <summary className="w-fit py-1.5 font-semibold text-accent">
             Answer and explanation
           </summary>
           <div className="grid gap-3">
@@ -48,7 +48,7 @@ export function QuestionView({ question }: { question: BankQuestion }) {
           </div>
         </details>
       )}
-      {question.source && <p className="mt-2 text-sm text-slate">Source: {question.source}</p>}
+      {question.source && <p className="mt-2 text-sm text-muted">Source: {question.source}</p>}
     </div>
   )
 }

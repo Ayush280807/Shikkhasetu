@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { browserStore } from '@/lib/browserStore'
 import { Notice } from '@/components/ui/feedback'
 import { type OptionGroup, Select } from '@/components/ui/fields'
 import {
@@ -12,16 +13,16 @@ import {
   versionFor,
 } from '@/features/student/academics'
 
-const LAST = 'shikkhasetu-last-subject'
+const LAST = 'last-subject'
 
 /** The subject this person worked with last, so the next page can start with it. */
 export function useLastSubject() {
-  const [subject, setSubject] = useState(() => localStorage.getItem(LAST) ?? '')
+  const [subject, setSubject] = useState(() => browserStore.get(LAST) ?? '')
   return [
     subject,
     (id: string) => {
       setSubject(id)
-      if (id) localStorage.setItem(LAST, id)
+      if (id) browserStore.set(LAST, id)
     },
   ] as const
 }

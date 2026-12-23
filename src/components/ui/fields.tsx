@@ -1,8 +1,8 @@
-import { Eye, EyeOff } from 'lucide-react'
+import { ChevronDown, Eye, EyeOff } from 'lucide-react'
 import { type ComponentProps, type ReactNode, useId, useState } from 'react'
 
 const box =
-  'w-full rounded-lg border border-slate/40 bg-white px-3.5 text-ink placeholder:text-slate/80 focus-visible:outline-offset-0 disabled:bg-mist disabled:text-slate'
+  'w-full rounded-lg border border-edge bg-well px-3.5 text-heading transition-colors placeholder:text-muted hover:border-muted focus-visible:border-accent focus-visible:outline-offset-0 disabled:bg-raised disabled:text-muted'
 
 type Common = { label: string; hint?: ReactNode; className?: string }
 
@@ -15,12 +15,12 @@ function Labelled({
 }: Common & { id: string; children: ReactNode }) {
   return (
     <div className={className}>
-      <label htmlFor={id} className="mb-1.5 block font-semibold text-navy">
+      <label htmlFor={id} className="mb-1.5 block font-semibold text-heading">
         {label}
       </label>
       {children}
       {hint && (
-        <p id={`${id}-hint`} className="mt-1.5 text-sm text-slate">
+        <p id={`${id}-hint`} className="mt-1.5 text-sm text-muted">
           {hint}
         </p>
       )}
@@ -69,7 +69,7 @@ export function PasswordField({
           aria-label={shown ? 'Hide password' : 'Show password'}
           aria-controls={id}
           onClick={() => setShown(!shown)}
-          className="absolute inset-y-0 right-0 grid w-12 cursor-pointer place-items-center rounded-lg text-slate hover:text-navy"
+          className="absolute inset-y-0 right-0 grid w-12 cursor-pointer place-items-center rounded-lg text-muted transition-colors hover:text-heading"
         >
           <Icon aria-hidden="true" className="size-5" />
         </button>
@@ -111,22 +111,28 @@ export function Select({
   )
   return (
     <Labelled {...{ id, label, hint, className }}>
-      <select
-        id={id}
-        aria-describedby={hint ? `${id}-hint` : undefined}
-        className={`${box} h-12`}
-        {...select}
-      >
-        {options.map((item) =>
-          'group' in item ? (
-            <optgroup key={item.group} label={item.group}>
-              {item.options.map(show)}
-            </optgroup>
-          ) : (
-            show(item)
-          ),
-        )}
-      </select>
+      <div className="relative">
+        <select
+          id={id}
+          aria-describedby={hint ? `${id}-hint` : undefined}
+          className={`${box} h-12 cursor-pointer appearance-none truncate pr-10`}
+          {...select}
+        >
+          {options.map((item) =>
+            'group' in item ? (
+              <optgroup key={item.group} label={item.group}>
+                {item.options.map(show)}
+              </optgroup>
+            ) : (
+              show(item)
+            ),
+          )}
+        </select>
+        <ChevronDown
+          aria-hidden="true"
+          className="pointer-events-none absolute top-1/2 right-3 size-5 -translate-y-1/2 text-muted"
+        />
+      </div>
     </Labelled>
   )
 }
@@ -140,9 +146,9 @@ export function Choice({
 }: ComponentProps<'input'> & { type?: 'checkbox' | 'radio' }) {
   return (
     <label
-      className={`flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border border-line bg-white px-4 py-3 has-checked:border-teal has-checked:bg-teal-soft has-disabled:cursor-default ${className}`}
+      className={`flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border border-line bg-well px-4 py-3 transition-colors hover:border-edge has-checked:border-accent has-checked:bg-accent-soft has-checked:text-heading has-focus-visible:border-accent has-disabled:cursor-default ${className}`}
     >
-      <input type={type} className="mt-0.5 size-5 shrink-0 accent-teal-deep" {...input} />
+      <input type={type} className="mt-0.5 tick size-5 shrink-0 cursor-pointer" {...input} />
       <span className="min-w-0 flex-1">{children}</span>
     </label>
   )
@@ -160,9 +166,50 @@ export function ChoiceGroup({
 }) {
   return (
     <fieldset>
-      <legend className="mb-1.5 font-semibold text-navy">{legend}</legend>
-      {hint && <p className="mb-2 text-sm text-slate">{hint}</p>}
+      <legend className="mb-1.5 font-semibold text-heading">{legend}</legend>
+      {hint && <p className="mb-2 text-sm text-muted">{hint}</p>}
       {children}
+    </fieldset>
+  )
+}
+
+/** A few short options side by side, of which one is always chosen. */
+export function Segmented<T extends string>({
+  legend,
+  options,
+  value,
+  onChange,
+  disabled,
+  className = '',
+}: {
+  legend: string
+  options: readonly (readonly [value: T, text: string])[]
+  value: T
+  onChange: (value: T) => void
+  disabled?: boolean
+  className?: string
+}) {
+  const name = useId()
+  return (
+    <fieldset disabled={disabled} className={`min-w-0 ${className}`}>
+      <legend className="mb-1.5 font-semibold text-heading">{legend}</legend>
+      <div className="flex h-12 gap-1 rounded-lg border border-edge bg-well p-1">
+        {options.map(([key, text]) => (
+          <label
+            key={key}
+            className="relative flex flex-1 cursor-pointer items-center justify-center rounded-md px-2.5 font-semibold whitespace-nowrap text-muted transition-colors hover:text-heading has-checked:bg-raised has-checked:text-heading has-focus-visible:outline-3 has-focus-visible:outline-accent has-disabled:cursor-default sm:px-4"
+          >
+            <input
+              type="radio"
+              name={name}
+              checked={key === value}
+              onChange={() => onChange(key)}
+              className="absolute inset-0 cursor-pointer appearance-none rounded-md outline-none disabled:cursor-default"
+            />
+            {text}
+          </label>
+        ))}
+      </div>
     </fieldset>
   )
 }

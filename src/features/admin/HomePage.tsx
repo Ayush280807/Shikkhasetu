@@ -1,0 +1,373 @@
+import { useQuery } from '@tanstack/react-query'
+import { CircleAlert, CircleCheck } from 'lucide-react'
+import { type ReactNode, useState } from 'react'
+import { Link } from 'react-router'
+import { aiFeatures } from '@/components/AiNotice'
+import { type Point, RankedBars, TimeChart } from '@/components/ui/Charts'
+import { Empty, Loaded } from '@/components/ui/feedback'
+import { Segmented } from '@/components/ui/fields'
+import { Card, List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
+import { load } from '@/lib/data'
+import {
+  formatAgo,
+  formatBytes,
+  formatCount,
+  formatDate,
+  formatUsd,
+  percent,
+  plural,
+} from '@/lib/format'
+import { usePlatform } from '@/lib/platform'
+import { db } from '@/lib/supabase'
+import { AccountSwitches, AiSwitch, useAiKeys, useAiSettings } from './controls'
+
+type Overview = Record<
+  | 'users'
+  | 'new_users_7d'
+  | 'teachers'
+  | 'pending_teachers'
+  | 'documents_approved'
+  | 'documents_waiting'
+  | 'unverified_syllabi'
+  | 'unchecked_sets'
+  | 'open_reports'
+  | 'bank_questions'
+  | 'spent_usd'
+  | 'budget_usd',
+  number
+>
+type System = Record<
+  | 'database_bytes'
+  | 'file_bytes'
+  | 'files'
+  | 'accounts'
+  | 'unconfirmed'
+  | 'suspended'
+  | 'administrators'
+  | 'administrators_ready'
+  | 'answers_24h'
+  | 'failures_24h'
+  | 'documents_processing'
+  | 'documents_failed',
+  number
+> & { last_answer_at: string | null; last_failure: string | null }
+type Figures = {
+  active_people: number
+  by_day: { day: string; joined: number; active: number; asked: number }[]
+  streams: { name: string; students: number }[]
+  features: { name: string; requests: number }[]
+}
+const services: Record<string, string> = { openai: 'OpenAI', compatible: 'Groq' }
+
+/** AI services that a model uses although no key was saved for them. */
+function useMissingKeys() {
+  const settings = useAiSettings().data
+  const keys = useAiKeys().data
+  if (!settings || !keys) return []
+  const used = settings.models.filter((m) => m.is_enabled && m.provider !== 'builtin')
+  return [...new Set(used.map((m) => m.provider as keyof typeof keys))].filter((p) => !keys[p])
+}
+
+export function AdminHomePage() {
+  const overview = useQuery({
+    queryKey: ['admin-overview'],
+    queryFn: () => load<Overview>(db().rpc('admin_overview')),
+  })
+  const system = useQuery({
+    queryKey: ['admin-system'],
+    queryFn: () => load<System>(db().rpc('admin_system')),
+  })
+  return (
+    <Page title="Administration" wide>
+      <div className="grid grid-cols-1 items-start gap-9 xl:grid-cols-[minmax(0,1fr)_24rem] xl:gap-8">
+        <Section title="Needs your attention">
+          <Loaded query={overview}>
+            {(data) => <Tasks overview={data} system={system.data} />}
+          </Loaded>
+        </Section>
+        <Section title="Quick controls">
+          <Controls />
+        </Section>
+      </div>
+      <Loaded query={overview}>
+        {(o) => (
+          <Stats>
+            <Stat
+              label="Accounts"
+              value={formatCount(o.users)}
+              note={`${formatCount(o.new_users_7d)} new in 7 days`}
+            />
+            <Stat label="Teachers" value={formatCount(o.teachers)} />
+            <Stat label="Bank questions" value={formatCount(o.bank_questions)} />
+            <Stat label="Approved documents" value={formatCount(o.documents_approved)} />
+          </Stats>
+        )}
+      </Loaded>
+      <Activity />
+      <Section title="System">
+        <div className="grid grid-cols-1 gap-5">
+          <Loaded query={system}>{(data) => <SystemStatus system={data} />}</Loaded>
+          {overview.data && (
+            <Card>
+              <Meter
+                label="AI budget used this month"
+                value={
+                  overview.data.budget_usd > 0
+                    ? percent(overview.data.spent_usd, overview.data.budget_usd)
+                    : 100
+                }
+                note={`${formatUsd(overview.data.spent_usd)} of ${formatUsd(overview.data.budget_usd)}, calculated from token prices`}
+              />
+            </Card>
+          )}
+        </div>
+      </Section>
+    </Page>
+  )
+}
+
+function Tasks({ overview: o, system }: { overview: Overview; system?: System }) {
+  const missing = useMissingKeys()
+  const tasks: { label: string; to: string; count?: number; note?: string }[] = [
+    ...missing.map((service) => ({
+      label: `Save a key for ${services[service]}`,
+      to: '/admin/ai',
+      note: 'The AI tutor cannot answer before that.',
+    })),
+    ...[
+      { count: o.pending_teachers, label: 'Teacher applications to review', to: '/admin/teachers' },
+      { count: o.open_reports, label: 'Content reports to answer', to: '/admin/reports' },
+      {
+        count: system?.documents_failed ?? 0,
+        label: 'Documents that could not be processed',
+        to: '/admin/documents?status=failed',
+      },
+      {
+        count: o.documents_waiting,
+        label: 'Documents to review',
+        to: '/admin/documents?status=review',
+      },
+      {
+        count: o.unverified_syllabi,
+        label: 'Syllabus versions to verify',
+        to: '/admin/academic',
+      },
+      {
+        count: o.unchecked_sets,
+        label: 'Sets of important questions to check',
+        to: '/admin/important-questions?show=unverified',
+      },
+    ].filter((task) => task.count > 0),
+  ]
+  if (!tasks.length) return <Empty title="Everything is up to date" />
+  return (
+    <List>
+      {tasks.map((task) => (
+        <li key={task.label}>
+          <RowLink
+            to={task.to}
+            aside={
+              task.count !== undefined && (
+                <span className="font-semibold text-heading tabular-nums">
+                  {formatCount(task.count)}
+                </span>
+              )
+            }
+          >
+            <span className="font-semibold text-heading">{task.label}</span>
+            {task.note && <span className="block text-sm text-muted">{task.note}</span>}
+          </RowLink>
+        </li>
+      ))}
+    </List>
+  )
+}
+
+function Controls() {
+  const settings = useAiSettings()
+  const platform = usePlatform()
+  return (
+    <Card className="grid gap-4">
+      <Loaded query={settings}>{({ limits }) => <AiSwitch limits={limits} />}</Loaded>
+      <AccountSwitches />
+      <p className="border-t border-line pt-4 text-muted">
+        {platform.data?.notice
+          ? `Everyone sees this notice: “${platform.data.notice}” `
+          : 'No notice is shown on the website. '}
+        <Link to="/admin/settings" className="text-link">
+          {platform.data?.notice ? 'Change the notice' : 'Write a notice'}
+        </Link>
+      </p>
+    </Card>
+  )
+}
+
+const periods = [
+  ['7', '7 days'],
+  ['30', '30 days'],
+  ['90', '90 days'],
+] as const
+
+function Activity() {
+  const [days, setDays] = useState<(typeof periods)[number][0]>('30')
+  const figures = useQuery({
+    queryKey: ['admin-dashboard', days],
+    placeholderData: (previous) => previous,
+    queryFn: () => load<Figures>(db().rpc('admin_dashboard', { p_days: Number(days) })),
+  })
+  return (
+    <Section
+      title="Activity"
+      action={
+        <Segmented
+          legend="Period"
+          options={periods}
+          value={days}
+          onChange={setDays}
+          className="w-full sm:w-auto [&_legend]:sr-only"
+        />
+      }
+    >
+      <Loaded query={figures}>
+        {(data) => {
+          const points = (key: 'joined' | 'active' | 'asked'): Point[] =>
+            data.by_day.map((row) => ({ label: formatDate(row.day), value: row[key] }))
+          const sum = (key: 'joined' | 'asked') =>
+            data.by_day.reduce((total, row) => total + row[key], 0)
+          return (
+            <div className="grid grid-cols-1 gap-5">
+              <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+                <Figure title="New accounts" value={sum('joined')}>
+                  <TimeChart name="New accounts per day" points={points('joined')} />
+                </Figure>
+                <Figure title="Active people" value={data.active_people}>
+                  <TimeChart name="Active people per day" points={points('active')} />
+                </Figure>
+                <Figure title="AI requests" value={sum('asked')}>
+                  <TimeChart name="AI requests per day" points={points('asked')} />
+                </Figure>
+              </div>
+              <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+                <Card>
+                  <h3 className="mb-4 text-lg font-bold">Students in each stream</h3>
+                  {data.streams.length ? (
+                    <RankedBars
+                      rows={data.streams.map((row) => ({ label: row.name, value: row.students }))}
+                    />
+                  ) : (
+                    <p className="text-muted">Nobody has chosen a stream yet.</p>
+                  )}
+                </Card>
+                <Card>
+                  <h3 className="mb-4 text-lg font-bold">What the AI is used for</h3>
+                  {data.features.length ? (
+                    <RankedBars
+                      rows={data.features.map((row) => ({
+                        label: aiFeatures[row.name as keyof typeof aiFeatures] ?? row.name,
+                        value: row.requests,
+                      }))}
+                    />
+                  ) : (
+                    <p className="text-muted">Nobody asked the AI in this period.</p>
+                  )}
+                </Card>
+              </div>
+            </div>
+          )
+        }}
+      </Loaded>
+    </Section>
+  )
+}
+
+function Figure({ title, value, children }: { title: string; value: number; children: ReactNode }) {
+  return (
+    <Card>
+      <h3 className="text-muted">{title}</h3>
+      <p className="mt-0.5 mb-5 text-3xl font-semibold tracking-tight text-heading">
+        {formatCount(value)}
+      </p>
+      {children}
+    </Card>
+  )
+}
+
+function SystemStatus({ system: s }: { system: System }) {
+  const settings = useAiSettings()
+  const keys = useAiKeys()
+  const missing = useMissingKeys()
+  const people = (count: number, words: string, state: string) =>
+    count > 0 && (
+      <Link key={state} to={`/admin/users?state=${state}`} className="text-link">
+        {formatCount(count)} {words}
+      </Link>
+    )
+  const accounts = [
+    people(s.unconfirmed, 'without a confirmed email', 'unconfirmed'),
+    people(s.suspended, 'suspended', 'suspended'),
+  ].filter(Boolean)
+  return (
+    <dl className="grid grid-cols-1 gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+      <Status title="Backend" ok={!keys.error}>
+        {keys.isPending
+          ? 'Checking'
+          : keys.error
+            ? `The functions did not answer: ${keys.error.message}`
+            : 'The functions answer'}
+      </Status>
+      <Status
+        title="AI service"
+        ok={Boolean(settings.data?.limits.is_enabled) && !missing.length && !s.failures_24h}
+      >
+        {settings.data && !settings.data.limits.is_enabled
+          ? 'Switched off'
+          : missing.length
+            ? `No key for ${missing.map((name) => services[name]).join(' and ')}`
+            : s.failures_24h
+              ? `${plural(s.failures_24h, 'request')} failed in 24 hours, last: ${s.last_failure ?? 'unknown'}`
+              : `${plural(s.answers_24h, 'answer')} in 24 hours`}
+        {s.last_answer_at && (
+          <span className="block">Last answer {formatAgo(s.last_answer_at)}</span>
+        )}
+      </Status>
+      <Status title="Administrators" ok={s.administrators_ready === s.administrators}>
+        Two-step verification is on for {s.administrators_ready} of {s.administrators}
+      </Status>
+      <Status title="Accounts" ok={!s.unconfirmed}>
+        {accounts.length
+          ? accounts.map((link, i) => (
+              <span key={i} className="block">
+                {link}
+              </span>
+            ))
+          : 'Every email address is confirmed'}
+      </Status>
+      <Status title="Documents" ok={!s.documents_failed}>
+        {s.documents_processing || s.documents_failed
+          ? `${formatCount(s.documents_processing)} processing, ${formatCount(s.documents_failed)} failed`
+          : 'Nothing is waiting to be processed'}
+      </Status>
+      <Status title="Storage" ok>
+        {formatBytes(s.database_bytes)} in the database, {formatBytes(s.file_bytes)} in{' '}
+        {plural(s.files, 'file')}
+      </Status>
+    </dl>
+  )
+}
+
+/** One part of the system. The words carry the meaning, the icon only repeats it. */
+function Status({ title, ok, children }: { title: string; ok: boolean; children: ReactNode }) {
+  const Icon = ok ? CircleCheck : CircleAlert
+  return (
+    <div className="relative min-w-0 bg-surface p-5 pl-13">
+      <dt className="font-semibold text-heading">
+        <Icon
+          aria-hidden="true"
+          className={`absolute top-5.5 left-5 size-5 ${ok ? 'text-accent' : 'text-sun-ink'}`}
+        />
+        {title}
+      </dt>
+      <dd className="break-words text-muted">{children}</dd>
+    </div>
+  )
+}

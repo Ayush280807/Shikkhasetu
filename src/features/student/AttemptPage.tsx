@@ -6,8 +6,9 @@ import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, TextArea, TextField } from '@/components/ui/fields'
-import { Card, Page } from '@/components/ui/Page'
+import { Card, Meter, Page } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
+import { browserStore } from '@/lib/browserStore'
 import { backend, load, useAction } from '@/lib/data'
 import { formatDateTime, percent, plural, type QuestionKind, questionKinds } from '@/lib/format'
 import { db } from '@/lib/supabase'
@@ -37,6 +38,8 @@ type Question = {
 type Attempt = {
   id: string
   status: 'in_progress' | 'grading' | 'graded'
+  /** The server's clock when the quiz was loaded. The clock of a device can be wrong. */
+  now: string
   deadline: string | null
   submitted_at: string | null
   is_late: boolean
@@ -53,30 +56,37 @@ export function AttemptPage() {
   const { id } = useParams()
   const attempt = useQuery({
     queryKey: ['attempt', id],
-    queryFn: () => load<Attempt>(db().rpc('get_attempt', { p_attempt: id })),
+    queryFn: async () => {
+      const data = await load<Attempt>(db().rpc('get_attempt', { p_attempt: id }))
+      return { ...data, ahead: Date.parse(data.now) - Date.now() }
+    },
     // Reloading while someone is answering would gain nothing.
     refetchOnWindowFocus: false,
   })
   return (
     <Loaded query={attempt}>
       {(data) =>
-        data.status === 'in_progress' ? <Taking attempt={data} /> : <Results attempt={data} />
+        data.status === 'in_progress' ? (
+          <Taking attempt={data} ahead={data.ahead} />
+        ) : (
+          <Results attempt={data} />
+        )
       }
     </Loaded>
   )
 }
 
 /** Unsent answers are kept in this browser, so closing the page by accident loses nothing. */
-const draftKey = (id: string) => `shikkhasetu-answers-${id}`
+const draftKey = (id: string) => `answers-${id}`
 function readDraft(id: string): Answers {
   try {
-    return JSON.parse(localStorage.getItem(draftKey(id)) ?? '{}')
+    return JSON.parse(browserStore.get(draftKey(id)) ?? '{}')
   } catch {
     return {}
   }
 }
 
-function Taking({ attempt }: { attempt: Attempt }) {
+function Taking({ attempt, ahead }: { attempt: Attempt; ahead: number }) {
   const [answers, setAnswers] = useState(() => readDraft(attempt.id))
   const [checked, setChecked] = useState(false)
   const isPractice = attempt.quiz.kind === 'practice'
@@ -87,7 +97,7 @@ function Taking({ attempt }: { attempt: Attempt }) {
         p_answers: attempt.questions.map((q) => ({ question_id: q.id, ...answers[q.id] })),
       }),
     )
-    localStorage.removeItem(draftKey(attempt.id))
+    browserStore.remove(draftKey(attempt.id))
     // The answers are safely stored now. If marking fails, the results page offers a retry.
     if (status === 'grading') {
       await backend('assist', { action: 'grade_attempt', attempt_id: attempt.id }).catch(() => {})
@@ -101,11 +111,7 @@ function Taking({ attempt }: { attempt: Attempt }) {
     const next = { ...answers, [question]: value }
     setAnswers(next)
     setChecked(false)
-    try {
-      localStorage.setItem(draftKey(attempt.id), JSON.stringify(next))
-    } catch {
-      // Storage can be full or blocked. The answers on screen still work.
-    }
+    browserStore.set(draftKey(attempt.id), JSON.stringify(next))
   }
 
   return (
@@ -113,12 +119,32 @@ function Taking({ attempt }: { attempt: Attempt }) {
       title={attempt.quiz.title}
       intro={`${attempt.quiz.subject}. ${plural(attempt.questions.length, 'question')}.`}
     >
-      {attempt.deadline && (
-        <Timer
-          deadline={attempt.deadline}
-          onEnd={() => !submit.isPending && !submit.isSuccess && submit.mutate()}
-        />
-      )}
+      <div className="sticky top-18 z-10 -my-3 flex flex-wrap items-center gap-x-5 gap-y-2 rounded-xl border border-line bg-surface/95 px-4 py-3 shadow-float backdrop-blur-sm lg:top-3">
+        {attempt.deadline && (
+          <Timer
+            deadline={Date.parse(attempt.deadline) - ahead}
+            onEnd={() => !submit.isPending && !submit.isSuccess && submit.mutate()}
+          />
+        )}
+        <p className="text-muted">
+          {attempt.questions.length - unanswered} of {attempt.questions.length} answered
+        </p>
+        <nav aria-label="Questions" className="min-w-0 sm:ml-auto">
+          <ol className="flex flex-wrap gap-1.5">
+            {attempt.questions.map((q, i) => (
+              <li key={q.id}>
+                <a
+                  href={`#question-${i + 1}`}
+                  aria-label={`Question ${i + 1}, ${isAnswered(q) ? 'answered' : 'not answered'}`}
+                  className={`grid size-9 place-items-center rounded-md border font-semibold tabular-nums transition-colors hover:border-accent ${isAnswered(q) ? 'border-accent bg-accent-soft text-heading' : 'border-edge text-muted'}`}
+                >
+                  {i + 1}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      </div>
       <form
         className="grid gap-5"
         onSubmit={(event) => {
@@ -129,8 +155,10 @@ function Taking({ attempt }: { attempt: Attempt }) {
       >
         {attempt.questions.map((q, i) => (
           <Card key={q.id}>
+            {/* Leaves room for the bar that stays at the top of the screen. */}
+            <span id={`question-${i + 1}`} className="block scroll-mt-48 lg:scroll-mt-32" />
             <fieldset className="min-w-0" disabled={submit.isPending}>
-              <legend className="mb-2 flex flex-wrap items-center gap-2 font-semibold text-slate">
+              <legend className="mb-2 flex flex-wrap items-center gap-2 font-semibold text-muted">
                 Question {i + 1} of {attempt.questions.length}, {plural(q.points, 'point')}
                 {q.origin === 'ai' && !q.checked && <Badge tone="sun">AI-generated</Badge>}
               </legend>
@@ -162,10 +190,8 @@ function Taking({ attempt }: { attempt: Attempt }) {
               </div>
             </fieldset>
             {isPractice && q.hint && (
-              <details className="mt-3">
-                <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep">
-                  Show a hint
-                </summary>
+              <details className="mt-3 soft-open">
+                <summary className="w-fit py-2 font-semibold text-accent">Show a hint</summary>
                 <RichText>{q.hint}</RichText>
               </details>
             )}
@@ -186,10 +212,10 @@ function Taking({ attempt }: { attempt: Attempt }) {
   )
 }
 
-function Timer({ deadline, onEnd }: { deadline: string; onEnd: () => void }) {
-  const [left, setLeft] = useState(() => new Date(deadline).getTime() - Date.now())
+export function Timer({ deadline, onEnd }: { deadline: number; onEnd: () => void }) {
+  const [left, setLeft] = useState(() => deadline - Date.now())
   useEffect(() => {
-    const timer = setInterval(() => setLeft(new Date(deadline).getTime() - Date.now()), 1000)
+    const timer = setInterval(() => setLeft(deadline - Date.now()), 1000)
     return () => clearInterval(timer)
   }, [deadline])
   const over = left <= 0
@@ -202,7 +228,7 @@ function Timer({ deadline, onEnd }: { deadline: string; onEnd: () => void }) {
   return (
     <p
       role="timer"
-      className={`sticky top-18 z-10 w-fit rounded-lg px-4 py-2 font-semibold tabular-nums lg:top-3 ${seconds < 60 ? 'bg-danger-soft text-danger' : 'bg-navy text-white'}`}
+      className={`w-fit rounded-md px-3 py-1.5 font-semibold tabular-nums ${seconds < 60 ? 'bg-danger-soft text-danger' : 'bg-raised text-heading'}`}
     >
       {over
         ? 'Time is up. Handing in your answers.'
@@ -233,10 +259,12 @@ function Results({ attempt }: { attempt: Attempt }) {
       }
     >
       {attempt.status === 'graded' ? (
-        <p className="font-display text-4xl font-bold text-navy">
-          {attempt.score} out of {attempt.max_score}
-          <span className="ml-3 text-xl font-semibold text-slate">{result}%</span>
-        </p>
+        <Card className="grid gap-3">
+          <p className="text-4xl font-semibold tracking-tight text-heading">
+            {attempt.score} out of {attempt.max_score}
+          </p>
+          <Meter label="Your result" value={result} />
+        </Card>
       ) : (
         <Notice tone="warning">
           <p>Your answers are saved, but the written ones have not been marked yet.</p>
@@ -257,7 +285,7 @@ function Results({ attempt }: { attempt: Attempt }) {
         {attempt.questions.map((q, i) => (
           <li key={q.id}>
             <Card>
-              <div className="mb-2 flex flex-wrap items-center gap-2 font-semibold text-slate">
+              <div className="mb-2 flex flex-wrap items-center gap-2 font-semibold text-muted">
                 Question {i + 1}: {q.score ?? 'not marked'}
                 {q.score !== null && ` of ${q.points}`}
                 {q.graded_by === 'ai' && <Badge tone="sun">Marked by AI</Badge>}
@@ -272,7 +300,7 @@ function Results({ attempt }: { attempt: Attempt }) {
                     return (
                       <li
                         key={n}
-                        className={`rounded-lg border px-4 py-2.5 ${correct ? 'border-teal bg-teal-soft' : chosen ? 'border-danger/40 bg-danger-soft' : 'border-line'}`}
+                        className={`rounded-lg border px-4 py-2.5 ${correct ? 'border-accent bg-accent-soft' : chosen ? 'border-danger/40 bg-danger-soft' : 'border-line'}`}
                       >
                         <RichText>{option}</RichText>
                         {(correct || chosen) && (
@@ -286,7 +314,7 @@ function Results({ attempt }: { attempt: Attempt }) {
                     )
                   })}
                   {q.option == null && (
-                    <li className="text-slate">You did not answer this question.</li>
+                    <li className="text-muted">You did not answer this question.</li>
                   )}
                 </ul>
               ) : (
@@ -337,7 +365,7 @@ function Results({ attempt }: { attempt: Attempt }) {
 function Part({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div>
-      <p className="mb-1 font-semibold text-navy">{title}</p>
+      <p className="mb-1 font-semibold text-heading">{title}</p>
       {children}
     </div>
   )

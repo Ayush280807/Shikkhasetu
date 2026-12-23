@@ -12,6 +12,7 @@ export default defineConfig([
     extends: [tseslint.configs.recommended, reactHooks.configs.flat.recommended],
     languageOptions: { globals: globals.browser },
   },
+  { files: ['public/**/*.js'], languageOptions: { globals: globals.browser } },
   {
     files: ['scripts/**/*.mjs', '*.config.*', 'tests/**'],
     languageOptions: { globals: { ...globals.node, ...globals.browser } },

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Button } from '@/components/ui/Button'
 import { binarySearchSteps } from './binarySearch'
 import { lessonLanguages, lessonText, type LessonLanguage } from './lessonText'
 
@@ -43,19 +44,19 @@ export function SampleLesson() {
   return (
     <section
       aria-labelledby="sample-title"
-      className="rounded-2xl border border-line bg-white p-4 shadow-[0_18px_50px_-24px_rgb(18_59_99/0.35)] sm:p-6"
+      className="rounded-2xl border border-line bg-surface/90 p-4 shadow-float backdrop-blur-sm sm:p-7"
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="sample-title" className="text-xl font-bold">
           Try it: binary search
         </h2>
-        <fieldset className="flex rounded-lg bg-mist p-1">
+        <fieldset className="flex rounded-lg bg-canvas p-1">
           <legend className="sr-only">Lesson language</legend>
           {lessonLanguages.map((code) => (
             <label
               key={code}
               lang={code}
-              className="flex min-h-9 cursor-pointer items-center rounded-md px-3 text-sm font-semibold text-slate transition-colors has-checked:bg-white has-checked:text-navy has-checked:shadow-sm has-focus-visible:outline-3 has-focus-visible:outline-teal"
+              className="flex min-h-9 cursor-pointer items-center rounded-md px-3 font-[family-name:system-ui] text-sm font-semibold text-muted transition-colors hover:text-heading has-checked:bg-raised has-checked:text-heading has-focus-visible:outline-3 has-focus-visible:outline-accent"
             >
               <input
                 type="radio"
@@ -72,29 +73,30 @@ export function SampleLesson() {
       </div>
 
       <div lang={language}>
-        <p id="pick-label" className="mt-5 text-slate">
+        <p id="pick-label" className="mt-5 text-muted">
           {text.pick}
         </p>
         <div role="group" aria-labelledby="pick-label" className="mt-2 grid grid-cols-9 gap-1">
           {numbers.map((number, index) => {
             const inRange = index >= step.low && index <= step.high
             const isMid = index === step.mid
-            let look = 'bg-mist text-slate line-through'
-            if (inRange) look = 'bg-teal-soft text-navy'
-            if (isMid) look = found ? 'bg-navy text-white' : 'bg-sun text-ink'
+            let look = 'bg-canvas text-muted line-through'
+            if (inRange) look = 'bg-accent-soft text-heading'
+            // The number under the lamp.
+            if (isMid) look = 'bg-sun text-on-sun shadow-[0_0_26px_-2px_rgb(242_184_75/0.6)]'
             return (
               <button
                 key={number}
                 type="button"
                 aria-pressed={number === target}
                 onClick={() => restart(number)}
-                className={`relative h-12 cursor-pointer rounded-md font-display font-bold tabular-nums transition-colors duration-300 hover:ring-2 hover:ring-teal ${look}`}
+                className={`relative h-12 cursor-pointer rounded-md font-display font-bold tabular-nums transition duration-300 hover:ring-2 hover:ring-accent ${look}`}
               >
                 {number}
                 {number === target && (
                   <span
                     aria-hidden="true"
-                    className="absolute inset-x-1.5 -bottom-2 h-1 rounded-full bg-teal"
+                    className="absolute inset-x-1.5 -bottom-2.5 h-1 rounded-full bg-accent"
                   />
                 )}
               </button>
@@ -102,7 +104,10 @@ export function SampleLesson() {
           })}
         </div>
 
-        <div aria-live="polite" className="mt-6 min-h-24 border-l-4 border-sun pl-4 text-lg">
+        <div
+          aria-live="polite"
+          className="mt-7 min-h-24 border-l-3 border-sun pl-4 text-lg text-heading"
+        >
           <p key={message} className="animate-settle">
             {message}
           </p>
@@ -110,29 +115,25 @@ export function SampleLesson() {
 
         <div className="mt-4 flex min-h-12 gap-3">
           {found ? (
-            <button
-              type="button"
-              onClick={() => restart()}
-              className="min-h-12 flex-1 cursor-pointer rounded-lg bg-navy px-4 font-semibold text-white transition-colors hover:bg-navy-deep"
-            >
+            <Button onClick={() => restart()} className="flex-1">
               {text.restart}
-            </button>
+            </Button>
           ) : (
             (['go-left', 'go-right'] as const).map((half) => (
-              <button
+              <Button
                 key={half}
-                type="button"
+                variant="secondary"
                 onClick={() => choose(half)}
-                className="min-h-12 flex-1 cursor-pointer rounded-lg border border-navy/30 bg-white px-4 font-semibold text-navy transition-colors hover:border-navy hover:bg-mist"
+                className="flex-1"
               >
                 {half === 'go-left' ? text.left : text.right}
-              </button>
+              </Button>
             ))
           )}
         </div>
       </div>
 
-      <p className="mt-4 text-sm text-slate">
+      <p className="mt-4 text-sm text-muted">
         A pre-written sample of the teaching style. It is not a live AI answer.
       </p>
     </section>

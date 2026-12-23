@@ -1,12 +1,13 @@
-import { useQuery } from '@tanstack/react-query'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { type ReactNode, useState } from 'react'
+import { Link, useSearchParams } from 'react-router'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded } from '@/components/ui/feedback'
 import { Choice, TextArea, TextField } from '@/components/ui/fields'
 import { Card, List, Page, Section } from '@/components/ui/Page'
 import type { SyllabusVersion } from '@/features/student/academics'
-import { load, useAction } from '@/lib/data'
+import { load, loadChange, useAction } from '@/lib/data'
 import { db } from '@/lib/supabase'
 
 type Row = Record<string, string | number | boolean | null> & { id: string }
@@ -169,52 +170,77 @@ const colleges: Level = {
   fields: [{ name: 'name', label: 'Name' }],
 }
 
+const pathKey = (ids: string[]) => ['structure-path', ids.join('.')]
+
+/** The open university, programme and so on are in the address, so "back" goes one level up. */
 export function AcademicPage() {
-  const [path, setPath] = useState<Row[]>([])
-  const level = levels[path.length]!
-  const parent = path.at(-1)
-  const crumb = 'cursor-pointer font-semibold text-teal-deep underline underline-offset-4'
+  const queries = useQueryClient()
+  const [params] = useSearchParams()
+  const ids = (params.get('in') ?? '')
+    .split('.')
+    .filter(Boolean)
+    .slice(0, levels.length - 1)
+  const path = useQuery({
+    queryKey: pathKey(ids),
+    queryFn: () =>
+      Promise.all(
+        ids.map((id, i) =>
+          load<Row>(db().from(levels[i]!.table).select('*').eq('id', id).single()),
+        ),
+      ),
+  })
+  const rows = path.data ?? []
   return (
     <Page
       title="Academic structure"
       intro="Open an item to see what is inside it. Copy syllabus text only from the official document."
     >
-      {path.length > 0 && (
+      {ids.length > 0 && (
         <nav aria-label="Location">
           <ol className="flex flex-wrap gap-x-2 gap-y-1">
             <li>
-              <button type="button" className={crumb} onClick={() => setPath([])}>
+              <Link to="/admin/academic" className="text-link">
                 Universities
-              </button>
+              </Link>
             </li>
-            {path.map((row, i) => (
+            {rows.map((row, i) => (
               <li key={row.id} className="min-w-0">
                 <span aria-hidden="true">/ </span>
-                {i === path.length - 1 ? (
+                {i === rows.length - 1 ? (
                   <span aria-current="location">{levels[i]!.name(row)}</span>
                 ) : (
-                  <button
-                    type="button"
-                    className={`${crumb} text-left`}
-                    onClick={() => setPath(path.slice(0, i + 1))}
-                  >
+                  <Link to={`?in=${ids.slice(0, i + 1).join('.')}`} className="text-link">
                     {levels[i]!.name(row)}
-                  </button>
+                  </Link>
                 )}
               </li>
             ))}
           </ol>
         </nav>
       )}
-      <Records
-        key={`${level.table}${parent?.id}`}
-        level={level}
-        parent={parent}
-        onOpen={(row) => setPath([...path, row])}
-      />
-      {path.length === 1 && (
-        <Records key={`colleges${parent!.id}`} level={colleges} parent={parent} />
-      )}
+      <Loaded query={path}>
+        {(rows) => {
+          const level = levels[rows.length]!
+          const parent = rows.at(-1)
+          return (
+            <>
+              <Records
+                key={`${level.table}${parent?.id}`}
+                level={level}
+                parent={parent}
+                link={(row) => ({
+                  to: `?in=${[...ids, row.id].join('.')}`,
+                  // The next page already knows this row, so it opens without waiting.
+                  onClick: () => queries.setQueryData(pathKey([...ids, row.id]), [...rows, row]),
+                })}
+              />
+              {rows.length === 1 && (
+                <Records key={`colleges${parent!.id}`} level={colleges} parent={parent} />
+              )}
+            </>
+          )
+        }}
+      </Loaded>
     </Page>
   )
 }
@@ -222,11 +248,11 @@ export function AcademicPage() {
 function Records({
   level,
   parent,
-  onOpen,
+  link,
 }: {
   level: Level
   parent?: Row
-  onOpen?: (row: Row) => void
+  link?: (row: Row) => { to: string; onClick: () => void }
 }) {
   const [editing, setEditing] = useState<string | null>(null)
   const rows = useQuery({
@@ -238,7 +264,9 @@ function Records({
       )
     },
   })
-  const remove = useAction((id: string) => load(db().from(level.table).delete().eq('id', id)))
+  const remove = useAction((id: string) =>
+    loadChange(db().from(level.table).delete().eq('id', id).select('id')),
+  )
   return (
     <Section
       title={level.title}
@@ -271,20 +299,24 @@ function Records({
                     ) : (
                       <div className="flex flex-wrap items-center gap-3">
                         <div className="min-w-56 flex-1">
-                          {level.opens ? (
-                            <button
-                              type="button"
-                              onClick={() => onOpen?.(row)}
-                              className="cursor-pointer py-1 text-left font-semibold text-navy underline underline-offset-4"
+                          {level.opens && link ? (
+                            <Link
+                              {...link(row)}
+                              className="inline-block py-1 font-semibold text-heading underline decoration-edge underline-offset-4 transition-colors hover:decoration-accent"
                             >
                               {level.name(row)}
-                            </button>
+                            </Link>
                           ) : (
-                            <span className="font-semibold text-navy">{level.name(row)}</span>
+                            <span className="font-semibold text-heading">{level.name(row)}</span>
                           )}
-                          {row.is_active === false && <Badge tone="outline">Hidden</Badge>}
+                          {row.is_active === false && (
+                            <>
+                              {' '}
+                              <Badge tone="outline">Hidden</Badge>
+                            </>
+                          )}
                           {level.note && (
-                            <p className="line-clamp-2 text-sm text-slate">{level.note(row)}</p>
+                            <p className="line-clamp-2 text-sm text-muted">{level.note(row)}</p>
                           )}
                         </div>
                         {level.table === 'syllabus_versions' && (
@@ -352,7 +384,7 @@ function Verify({ version }: { version: SyllabusVersion }) {
             href={version.source_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-teal-deep underline"
+            className="font-semibold text-accent underline"
           >
             official source
           </a>{' '}
@@ -393,12 +425,13 @@ function RecordForm({
         return [name, name === 'slug' && !value ? null : value]
       }),
     )
-    return load(
+    const table = db().from(level.table)
+    return loadChange(
       row
-        ? db().from(level.table).update(values).eq('id', row.id)
-        : db()
-            .from(level.table)
-            .insert({ ...values, ...(level.parent && { [level.parent]: parent!.id }) }),
+        ? table.update(values).eq('id', row.id).select('id')
+        : table
+            .insert({ ...values, ...(level.parent && { [level.parent]: parent!.id }) })
+            .select('id'),
     )
   }, onClose)
   return (

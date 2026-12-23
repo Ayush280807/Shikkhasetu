@@ -2,18 +2,27 @@ import type { ComponentType } from 'react'
 import { Navigate, type RouteObject } from 'react-router'
 import { RequireUser } from '@/features/auth/RequireUser'
 import { LandingPage } from '@/features/landing/LandingPage'
+import { connect, isConfigured } from '@/lib/supabase'
 import { NotFoundPage } from './NotFoundPage'
 import { PageLoading } from './PageLoading'
 import { RootLayout } from './RootLayout'
 import { RouteError } from './RouteError'
 
 /** Downloads a page's code only when someone opens it. */
-function page<Name extends string>(
+function openPage<Name extends string>(
   path: string,
   load: () => Promise<Record<Name, ComponentType>>,
   name: Name,
 ): RouteObject {
   return { path, lazy: async () => ({ Component: (await load())[name] }) }
+}
+/** The same for a page that works with accounts, so the database client comes with it. */
+const page: typeof openPage = (path, load, name) => {
+  const withDatabase = async () => {
+    const [module] = await Promise.all([load(), isConfigured && connect()])
+    return module
+  }
+  return openPage(path, withDatabase, name)
 }
 const appLayout = async () => ({
   Component: (await import('@/components/layout/AppLayout')).AppLayout,
@@ -30,7 +39,6 @@ const quizPages = () => import('@/features/teacher/QuizPages')
 const people = () => import('@/features/admin/PeoplePages')
 const documents = () => import('@/features/admin/DocumentPages')
 const examSets = () => import('@/features/admin/QuestionSetPages')
-const operations = () => import('@/features/admin/OperationsPages')
 
 export const routes: RouteObject[] = [
   {
@@ -41,14 +49,14 @@ export const routes: RouteObject[] = [
         element: <RootLayout />,
         children: [
           { path: '/', element: <LandingPage /> },
-          page('/about', publicPages, 'AboutPage'),
-          page('/features', publicPages, 'FeaturesPage'),
-          page('/contact', publicPages, 'ContactPage'),
-          page('/privacy', legalPages, 'PrivacyPage'),
-          page('/terms', legalPages, 'TermsPage'),
-          page('/important-questions', examPages, 'StreamsPage'),
-          page('/important-questions/:stream', examPages, 'StreamPage'),
-          page('/important-questions/:stream/:year/:code', examPages, 'PaperPage'),
+          openPage('/about', publicPages, 'AboutPage'),
+          openPage('/features', publicPages, 'FeaturesPage'),
+          openPage('/contact', publicPages, 'ContactPage'),
+          openPage('/privacy', legalPages, 'PrivacyPage'),
+          openPage('/terms', legalPages, 'TermsPage'),
+          openPage('/important-questions', examPages, 'StreamsPage'),
+          openPage('/important-questions/:stream', examPages, 'StreamPage'),
+          openPage('/important-questions/:stream/:year/:code', examPages, 'PaperPage'),
           page('/login', authPages, 'LoginPage'),
           page('/register', authPages, 'RegisterPage'),
           page('/forgot-password', authPages, 'ForgotPasswordPage'),
@@ -125,9 +133,11 @@ export const routes: RouteObject[] = [
               {
                 element: <RequireUser role="admin" />,
                 children: [
-                  page('/admin', people, 'AdminHomePage'),
+                  page('/admin', () => import('@/features/admin/HomePage'), 'AdminHomePage'),
                   page('/admin/users', people, 'UsersPage'),
+                  page('/admin/users/:id', () => import('@/features/admin/UserPage'), 'UserPage'),
                   page('/admin/teachers', people, 'TeacherApplicationsPage'),
+                  page('/admin/classes', people, 'AllClassesPage'),
                   page(
                     '/admin/academic',
                     () => import('@/features/admin/AcademicPage'),
@@ -142,11 +152,23 @@ export const routes: RouteObject[] = [
                   ),
                   page('/admin/important-questions', examSets, 'QuestionSetsPage'),
                   page('/admin/important-questions/:id', examSets, 'QuestionSetPage'),
-                  page('/admin/ai', operations, 'AiSettingsPage'),
+                  page(
+                    '/admin/ai',
+                    () => import('@/features/admin/AiSettingsPage'),
+                    'AiSettingsPage',
+                  ),
                   page('/admin/usage', () => import('@/features/admin/UsagePage'), 'UsagePage'),
-                  page('/admin/reports', operations, 'ReportsPage'),
-                  page('/admin/logs', operations, 'LogsPage'),
-                  page('/admin/settings', operations, 'PlatformSettingsPage'),
+                  page(
+                    '/admin/reports',
+                    () => import('@/features/admin/ReportsPage'),
+                    'ReportsPage',
+                  ),
+                  page('/admin/logs', () => import('@/features/admin/LogsPage'), 'LogsPage'),
+                  page(
+                    '/admin/settings',
+                    () => import('@/features/admin/PlatformSettingsPage'),
+                    'PlatformSettingsPage',
+                  ),
                 ],
               },
             ],

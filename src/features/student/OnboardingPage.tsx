@@ -10,7 +10,7 @@ export function OnboardingPage() {
   const [teaches, setTeaches] = useState(false)
   return (
     <main id="main">
-      <div className="border-b border-line bg-white px-4 py-5 sm:px-8">
+      <div className="border-b border-line bg-surface px-4 py-5 sm:px-8">
         <Logo />
       </div>
       <Page

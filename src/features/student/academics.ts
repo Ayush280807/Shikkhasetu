@@ -1,6 +1,7 @@
-import { useQuery } from '@tanstack/react-query'
+import { queryOptions, useQuery } from '@tanstack/react-query'
 import { useMe } from '@/features/auth/auth'
 import { load } from '@/lib/data'
+import { openDb } from '@/lib/openDb'
 import { db } from '@/lib/supabase'
 
 export type Subject = {
@@ -60,30 +61,30 @@ const versionColumns =
 const RARELY_CHANGES = 10 * 60_000
 
 /** Every stream with its syllabus versions, oldest version first. */
-export const useStreams = () =>
-  useQuery({
-    queryKey: ['streams'],
-    staleTime: RARELY_CHANGES,
-    queryFn: async () => {
-      const [streams, versions] = await Promise.all([
-        load<Omit<Stream, 'versions'>[]>(
-          db()
-            .from('programmes')
-            .select('id, university_id, degree, branch, semesters, slug, short_name, area')
-            .eq('is_active', true)
-            .order('area')
-            .order('branch'),
-        ),
-        load<SyllabusVersion[]>(
-          db().from('syllabus_versions').select(versionColumns).order('from_year'),
-        ),
-      ])
-      return streams.map((stream): Stream => ({
-        ...stream,
-        versions: versions.filter((version) => version.programme_id === stream.id),
-      }))
-    },
-  })
+export const streamsQuery = queryOptions({
+  queryKey: ['streams'],
+  staleTime: RARELY_CHANGES,
+  queryFn: async () => {
+    const [streams, versions] = await Promise.all([
+      load<Omit<Stream, 'versions'>[]>(
+        openDb()
+          .from('programmes')
+          .select('id, university_id, degree, branch, semesters, slug, short_name, area')
+          .eq('is_active', true)
+          .order('area')
+          .order('branch'),
+      ),
+      load<SyllabusVersion[]>(
+        openDb().from('syllabus_versions').select(versionColumns).order('from_year'),
+      ),
+    ])
+    return streams.map((stream): Stream => ({
+      ...stream,
+      versions: versions.filter((version) => version.programme_id === stream.id),
+    }))
+  },
+})
+export const useStreams = () => useQuery(streamsQuery)
 
 export const streamName = (stream: Pick<Stream, 'short_name' | 'degree' | 'branch'>) =>
   stream.short_name
@@ -96,18 +97,26 @@ export const versionFor = (stream: Stream | undefined, year: number) =>
     .filter((v) => year >= v.from_year && (v.to_year === null || year <= v.to_year))
     .at(-1)
 
+/** The year in which the current first-year students were admitted. Classes start in July. */
+export const academicYear = (date = new Date()) =>
+  date.getMonth() < 6 ? date.getFullYear() - 1 : date.getFullYear()
+
+/** The syllabus to show first: most readers are in their second year or later. */
+export const usualVersion = (stream: Stream) =>
+  versionFor(stream, academicYear() - 1) ?? stream.versions.at(-1)
+
 export const admissionYears = ({ from_year, to_year }: SyllabusVersion) =>
   to_year === null ? `from ${from_year}` : `${from_year} to ${to_year}`
 
 /** The subjects of one syllabus version. There are too many subjects to load all of them. */
-export const useVersionSubjects = (version: string | undefined) =>
-  useQuery({
+export const versionSubjectsQuery = (version: string | undefined) =>
+  queryOptions({
     queryKey: ['version-subjects', version],
     enabled: Boolean(version),
     staleTime: RARELY_CHANGES,
     queryFn: () =>
       load<Subject[]>(
-        db()
+        openDb()
           .from('subjects')
           .select(subjectColumns)
           .eq('syllabus_version_id', version!)
@@ -116,6 +125,8 @@ export const useVersionSubjects = (version: string | undefined) =>
           .order('code'),
       ),
   })
+export const useVersionSubjects = (version: string | undefined) =>
+  useQuery(versionSubjectsQuery(version))
 
 export const useSubject = (id: string | null | undefined) =>
   useQuery({

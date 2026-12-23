@@ -140,8 +140,8 @@ function Form({
             )
           }
         >
-          <span className="font-semibold text-navy">{subject.name}</span>
-          <span className="block text-sm text-slate">
+          <span className="font-semibold text-heading">{subject.name}</span>
+          <span className="block text-sm text-muted">
             {subject.code}, semester {subject.semester}
             {subject.elective_group && ', elective'}
           </span>
@@ -254,7 +254,7 @@ function Form({
               )}
               {others.length > 0 && (
                 <details className="mt-3">
-                  <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep">
+                  <summary className="w-fit cursor-pointer py-2 font-semibold text-accent">
                     Papers of other semesters
                   </summary>
                   <div className="mt-2">{choices(others)}</div>
@@ -291,10 +291,10 @@ function Form({
       </div>
 
       <Choice name="memory" defaultChecked={me.memory}>
-        <span className="font-semibold text-navy">
+        <span className="font-semibold text-heading">
           Let the tutor remember my learning (optional)
         </span>
-        <span className="block text-sm text-slate">
+        <span className="block text-sm text-muted">
           It uses your weak topics and short notes from earlier conversations to adjust its
           teaching. You can view, delete or switch this off in Settings.
         </span>
@@ -319,19 +319,11 @@ export function Consent() {
   return (
     <Choice name="confirmed" required>
       I am 18 or over, and I accept the{' '}
-      <Link
-        to="/terms"
-        target="_blank"
-        className="font-semibold text-teal-deep underline underline-offset-4"
-      >
+      <Link to="/terms" target="_blank" className="text-link">
         terms
       </Link>{' '}
       and{' '}
-      <Link
-        to="/privacy"
-        target="_blank"
-        className="font-semibold text-teal-deep underline underline-offset-4"
-      >
+      <Link to="/privacy" target="_blank" className="text-link">
         privacy policy
       </Link>
       .

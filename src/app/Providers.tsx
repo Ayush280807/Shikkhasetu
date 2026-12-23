@@ -3,7 +3,7 @@ import { type ReactNode, useState } from 'react'
 import { AuthProvider } from '@/features/auth/AuthProvider'
 import { UserError } from '@/lib/data'
 
-const createQueries = () =>
+export const createQueries = () =>
   new QueryClient({
     defaultOptions: {
       queries: {
@@ -14,8 +14,8 @@ const createQueries = () =>
     },
   })
 
-export function Providers({ children }: { children: ReactNode }) {
-  const [queries] = useState(createQueries)
+export function Providers({ children, data }: { children: ReactNode; data?: QueryClient }) {
+  const [queries] = useState(() => data ?? createQueries())
   return (
     <QueryClientProvider client={queries}>
       <AuthProvider>{children}</AuthProvider>

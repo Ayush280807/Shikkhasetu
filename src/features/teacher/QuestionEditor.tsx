@@ -114,7 +114,7 @@ export function QuestionEditor({
                   aria-label={`Option ${i + 1} is correct`}
                   checked={correct === i}
                   onChange={() => setCorrect(i)}
-                  className="size-5 shrink-0 accent-teal-deep"
+                  className="tick size-5 shrink-0 cursor-pointer"
                 />
                 <input
                   aria-label={`Option ${i + 1}`}
@@ -124,7 +124,7 @@ export function QuestionEditor({
                   onChange={(event) =>
                     setOptions(options.map((o, n) => (n === i ? event.target.value : o)))
                   }
-                  className="h-12 w-full rounded-lg border border-slate/40 bg-white px-3.5"
+                  className="h-12 w-full rounded-lg border border-edge bg-surface px-3.5"
                 />
               </div>
             ))}
@@ -152,8 +152,8 @@ export function QuestionEditor({
       <TextField label="Hint" name="hint" maxLength={1000} defaultValue={question?.hint} />
       {canApprove && (
         <Choice name="in_bank" defaultChecked={question?.in_bank}>
-          <span className="font-semibold text-navy">Add to the question bank</span>
-          <span className="block text-sm text-slate">
+          <span className="font-semibold text-heading">Add to the question bank</span>
+          <span className="block text-sm text-muted">
             I checked the question and its answer. Every student can practise with it.
           </span>
         </Choice>

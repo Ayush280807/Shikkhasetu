@@ -5,6 +5,7 @@ import { TextArea, TextField } from '@/components/ui/fields'
 import { Card, Page, Section } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
 import { load, useAction } from '@/lib/data'
+import { usePlatform } from '@/lib/platform'
 import { db } from '@/lib/supabase'
 import { AcademicForm, Consent } from './AcademicForm'
 import { useEnrolment } from './academics'
@@ -54,6 +55,7 @@ export function TeacherForm() {
           .maybeSingle(),
       ),
   })
+  const platform = usePlatform()
   // Someone who only teaches gives their name and consent here instead of a study profile.
   const isSetup = !me.onboarded && !me.roles.includes('admin')
   const apply = useAction(async (form: Record<string, string>) => {
@@ -74,77 +76,85 @@ export function TeacherForm() {
   })
   return (
     <Loaded query={application}>
-      {(current) => (
-        <form
-          className="grid gap-4"
-          onSubmit={(event) => {
-            event.preventDefault()
-            apply.mutate(
-              Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>,
-            )
-          }}
-        >
-          {!current && (
-            <p className="text-slate">
-              Apply for a teacher account. An administrator checks every application before the
-              teacher tools open.
-            </p>
-          )}
-          {current?.status === 'pending' && (
-            <Notice>
-              Your application is waiting for an administrator. You can still edit it.
-            </Notice>
-          )}
-          {current?.status === 'rejected' && (
-            <Notice tone="warning">
-              Your application was not approved.
-              {current.review_note && ` Reason: ${current.review_note}`} You can correct it and send
-              it again.
-            </Notice>
-          )}
-          {isSetup && (
+      {(current) =>
+        platform.data?.teacher_applications_open === false && current?.status !== 'approved' ? (
+          <Notice tone="warning">
+            {current?.status === 'pending'
+              ? 'Your application is waiting for an administrator. It cannot be changed right now.'
+              : 'Teacher applications are closed right now. Please try again later.'}
+          </Notice>
+        ) : (
+          <form
+            className="grid gap-4"
+            onSubmit={(event) => {
+              event.preventDefault()
+              apply.mutate(
+                Object.fromEntries(new FormData(event.currentTarget)) as Record<string, string>,
+              )
+            }}
+          >
+            {!current && (
+              <p className="text-muted">
+                Apply for a teacher account. An administrator checks every application before the
+                teacher tools open.
+              </p>
+            )}
+            {current?.status === 'pending' && (
+              <Notice>
+                Your application is waiting for an administrator. You can still edit it.
+              </Notice>
+            )}
+            {current?.status === 'rejected' && (
+              <Notice tone="warning">
+                Your application was not approved.
+                {current.review_note && ` Reason: ${current.review_note}`} You can correct it and
+                send it again.
+              </Notice>
+            )}
+            {isSetup && (
+              <TextField
+                label="Name"
+                name="name"
+                autoComplete="name"
+                required
+                minLength={2}
+                maxLength={80}
+                defaultValue={me.name}
+              />
+            )}
             <TextField
-              label="Name"
-              name="name"
-              autoComplete="name"
+              label="Institution"
+              name="institution"
               required
               minLength={2}
-              maxLength={80}
-              defaultValue={me.name}
+              maxLength={160}
+              defaultValue={current?.institution_name}
             />
-          )}
-          <TextField
-            label="Institution"
-            name="institution"
-            required
-            minLength={2}
-            maxLength={160}
-            defaultValue={current?.institution_name}
-          />
-          <TextField
-            label="Subjects you teach"
-            name="expertise"
-            required
-            minLength={2}
-            maxLength={300}
-            defaultValue={current?.expertise}
-          />
-          <TextArea
-            label="How can we confirm that you teach there?"
-            name="message"
-            rows={3}
-            maxLength={1000}
-            defaultValue={current?.message}
-            hint="For example, a link to your page on the college website. Do not send identity documents."
-          />
-          {isSetup && <Consent />}
-          <ActionError error={apply.error} />
-          {apply.isSuccess && <Notice tone="success">Saved.</Notice>}
-          <Button type="submit" busy={apply.isPending} className="justify-self-start">
-            {current ? 'Save' : 'Apply as a teacher'}
-          </Button>
-        </form>
-      )}
+            <TextField
+              label="Subjects you teach"
+              name="expertise"
+              required
+              minLength={2}
+              maxLength={300}
+              defaultValue={current?.expertise}
+            />
+            <TextArea
+              label="How can we confirm that you teach there?"
+              name="message"
+              rows={3}
+              maxLength={1000}
+              defaultValue={current?.message}
+              hint="For example, a link to your page on the college website. Do not send identity documents."
+            />
+            {isSetup && <Consent />}
+            <ActionError error={apply.error} />
+            {apply.isSuccess && <Notice tone="success">Saved.</Notice>}
+            <Button type="submit" busy={apply.isPending} className="justify-self-start">
+              {current ? 'Save' : 'Apply as a teacher'}
+            </Button>
+          </form>
+        )
+      }
     </Loaded>
   )
 }

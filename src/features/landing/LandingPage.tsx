@@ -1,121 +1,173 @@
-import { Check, ChevronDown } from 'lucide-react'
-import { Link } from 'react-router'
+import { Check, ChevronDown, Search } from 'lucide-react'
+import { Link, useNavigate } from 'react-router'
+import { Head } from '@/components/Head'
 import { Badge } from '@/components/ui/Badge'
+import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Container } from '@/components/ui/Container'
+import { TextField } from '@/components/ui/fields'
+import { glide } from '@/lib/glide'
+import { SITE } from '@/lib/site'
 import { isConfigured } from '@/lib/supabase'
-import { usePageTitle } from '@/lib/usePageTitle'
-import { AcademicBackdrop } from './AcademicBackdrop'
-import { contentLabels, faqs, learningModes, streamAreas, teacherTools } from './content'
+import { Bridge } from './Bridge'
+import { contentLabels, faqs, streamAreas, teacherTools } from './content'
+import { NightDesk } from './NightDesk'
 import { SampleLesson } from './SampleLesson'
 
+const heading = 'text-3xl font-extrabold sm:text-[2.75rem]'
+
+const description =
+  'Learn B.Tech subjects step by step in Bengali, Hindi or English, with an AI tutor that gives a hint first, and free important questions for every MAKAUT stream.'
+const facts = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'ShikkhaSetu',
+    url: `${SITE}/`,
+    description,
+    inLanguage: 'en',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  },
+]
+
 export function LandingPage() {
-  usePageTitle('A teacher who never gives up')
   return (
     <>
+      <Head
+        title="AI tutor and important questions for MAKAUT"
+        description={description}
+        facts={facts}
+      />
       <Hero />
       {isConfigured && <Streams />}
       <HowItWorks />
       <Trust />
       <Teachers />
       <Faq />
+      {isConfigured && <Closing />}
     </>
   )
 }
 
 function Hero() {
   return (
-    <div className="relative overflow-hidden">
-      <AcademicBackdrop />
-      <Container className="relative grid items-center gap-10 py-12 sm:py-16 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:py-24">
-        <div>
-          <h1 className="text-[2.5rem] font-extrabold sm:text-5xl lg:text-6xl">
-            Every student deserves a teacher who never gives up.
-          </h1>
-          <p className="mt-6 max-w-xl text-lg text-slate sm:text-xl">
-            ShikkhaSetu teaches B.Tech subjects step by step, in Bengali, Hindi or English. It gives
-            you a hint first and waits while you think.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {isConfigured ? (
-              <ButtonLink to="/register">Start learning</ButtonLink>
-            ) : (
-              <ButtonLink to="/features">See the features</ButtonLink>
-            )}
+    <NightDesk>
+      <div>
+        <h1 className="text-[2.625rem] leading-[1.06] font-extrabold tracking-[-0.035em] sm:text-6xl lg:text-[4.1rem]">
+          Every student deserves a teacher who{' '}
+          <span className="relative inline-block whitespace-nowrap">
+            never gives up.
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 300 16"
+              preserveAspectRatio="none"
+              fill="none"
+              className="absolute inset-x-0 top-full mt-1 h-3 w-full"
+            >
+              <path
+                d="M3 13C80 1 220 1 297 13"
+                pathLength="1"
+                strokeDasharray="1"
+                strokeWidth="5"
+                strokeLinecap="round"
+                className="animate-[draw_900ms_var(--ease-out-soft)_250ms_backwards] stroke-sun"
+              />
+            </svg>
+          </span>
+        </h1>
+        <p className="mt-10 max-w-xl text-lg text-muted sm:text-xl">
+          ShikkhaSetu teaches B.Tech subjects step by step, in Bengali, Hindi or English. It gives
+          you a hint first and waits while you think.
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          {isConfigured ? (
+            <ButtonLink to="/register">Start learning</ButtonLink>
+          ) : (
+            <ButtonLink to="/features">See the features</ButtonLink>
+          )}
+          <span onClick={glide}>
             <ButtonLink to="/#how" variant="secondary">
               How it works
             </ButtonLink>
-          </div>
-          <p className="mt-5 text-slate">
-            {isConfigured
-              ? 'Free, for students aged 18 or over.'
-              : 'Accounts aren’t open yet. The sample lesson on this page works now.'}
-          </p>
+          </span>
         </div>
-        <SampleLesson />
-      </Container>
-    </div>
-  )
-}
-
-function HowItWorks() {
-  return (
-    <section id="how" aria-labelledby="how-title" className="bg-white py-16 sm:py-24">
-      <Container>
-        <h2 id="how-title" className="max-w-2xl text-3xl font-bold sm:text-4xl">
-          Four ways to work through a topic
-        </h2>
-        <p className="mt-4 max-w-2xl text-lg text-slate">
-          Ask the way you’d ask a friend. Here is a message you might send in each mode.
+        <p className="mt-5 text-muted">
+          {isConfigured
+            ? 'Free, for students aged 18 or over.'
+            : 'Accounts aren’t open yet. The sample lesson on this page works now.'}
         </p>
-        <ul className="mt-10 border-t border-line">
-          {learningModes.map((mode) => (
-            <li
-              key={mode.name}
-              className="grid gap-x-8 gap-y-3 border-b border-line py-6 md:grid-cols-[9rem_1fr_1fr] md:items-center"
-            >
-              <h3 className="text-2xl font-bold">{mode.name}</h3>
-              <p
-                lang={mode.ask.lang}
-                className="w-fit rounded-2xl rounded-bl-sm bg-teal-soft px-4 py-2.5 text-navy"
-              >
-                {mode.ask.text}
-              </p>
-              <p className="text-slate">{mode.does}</p>
-            </li>
-          ))}
-        </ul>
-      </Container>
-    </section>
+      </div>
+      <SampleLesson />
+    </NightDesk>
   )
 }
 
 function Streams() {
+  const navigate = useNavigate()
   return (
-    <section id="streams" aria-labelledby="streams-title" className="pb-16 sm:pb-24">
-      <Container className="grid gap-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
+    <section
+      id="streams"
+      aria-labelledby="streams-title"
+      className="border-t border-line bg-surface py-16 sm:py-24"
+    >
+      <Container className="grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
         <div>
-          <h2 id="streams-title" className="text-3xl font-bold sm:text-4xl">
+          <h2 id="streams-title" className={heading}>
             Important questions for every B.Tech stream
           </h2>
-          <p className="mt-4 text-lg text-slate">
+          <p className="mt-4 text-lg text-muted">
             Open your paper and revise the 1-mark, 5-mark and 15-mark questions, with the points a
             good answer needs. You do not need an account.
           </p>
-          <ButtonLink to="/important-questions" className="mt-6">
-            Find your paper
-          </ButtonLink>
+          <form
+            role="search"
+            action="/important-questions"
+            className="mt-7 flex items-end gap-2.5"
+            onSubmit={(event) => {
+              event.preventDefault()
+              const find = (new FormData(event.currentTarget).get('find') as string).trim()
+              void navigate(`/important-questions?${new URLSearchParams({ find })}`)
+            }}
+          >
+            <TextField
+              label="Find your paper"
+              name="find"
+              type="search"
+              required
+              minLength={2}
+              maxLength={100}
+              placeholder="Name or code"
+              className="min-w-0 flex-1"
+            />
+            <Button type="submit" aria-label="Search">
+              <Search aria-hidden="true" className="size-5" />
+            </Button>
+          </form>
+          <Link
+            to="/important-questions"
+            className="mt-2 inline-flex min-h-11 items-center text-link"
+          >
+            See all streams
+          </Link>
         </div>
-        <dl className="grid content-start gap-6">
+        <dl className="grid content-start gap-7">
           {streamAreas.map((area) => (
-            <div key={area.name}>
-              <dt className="mb-2.5 font-semibold text-navy">{area.name}</dt>
+            <div key={area.name} className="reveal">
+              <dt className="mb-3 font-semibold text-muted">{area.name}</dt>
               <dd className="flex flex-wrap gap-2.5">
                 {area.streams.map(([name, slug]) => (
                   <Link
                     key={slug}
                     to={`/important-questions/${slug}`}
-                    className="inline-flex min-h-11 items-center rounded-lg border border-line bg-white px-4 font-medium text-navy hover:border-teal"
+                    className="inline-flex min-h-12 items-center rounded-lg border border-edge/70 bg-well px-4.5 font-semibold text-heading lift"
                   >
                     {name}
                   </Link>
@@ -129,23 +181,41 @@ function Streams() {
   )
 }
 
+function HowItWorks() {
+  return (
+    <section id="how" aria-labelledby="how-title" className="py-16 sm:py-28">
+      <Container>
+        <h2 id="how-title" className={`max-w-2xl ${heading}`}>
+          Four ways to work through a topic
+        </h2>
+        <p className="mt-4 max-w-2xl text-lg text-muted">
+          Ask the way you’d ask a friend. Here is a message you might send in each mode.
+        </p>
+        <Bridge />
+      </Container>
+    </section>
+  )
+}
+
 function Trust() {
   return (
-    <section aria-labelledby="trust-title" className="bg-white py-16 sm:py-24">
-      <Container>
-        <h2 id="trust-title" className="max-w-2xl text-3xl font-bold sm:text-4xl">
-          You’ll always know where an answer came from
-        </h2>
-        <p className="mt-4 max-w-2xl text-lg text-slate">
-          Study material carries a label, so a guess never looks like the official syllabus.
-        </p>
-        <dl className="mt-10 grid gap-x-12 gap-y-7 md:grid-cols-2">
+    <section aria-labelledby="trust-title" className="pb-16 sm:pb-28">
+      <Container className="grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+        <div>
+          <h2 id="trust-title" className={heading}>
+            You’ll always know where an answer came from
+          </h2>
+          <p className="mt-4 text-lg text-muted">
+            Study material carries a label, so a guess never looks like the official syllabus.
+          </p>
+        </div>
+        <dl className="reveal divide-y divide-line panel px-6">
           {contentLabels.map((item) => (
-            <div key={item.label}>
+            <div key={item.label} className="grid gap-2.5 py-5 sm:grid-cols-[11rem_1fr] sm:gap-6">
               <dt>
                 <Badge tone={item.tone}>{item.label}</Badge>
               </dt>
-              <dd className="mt-2 max-w-md">{item.meaning}</dd>
+              <dd>{item.meaning}</dd>
             </div>
           ))}
         </dl>
@@ -159,22 +229,27 @@ function Teachers() {
     <section
       id="teachers"
       aria-labelledby="teachers-title"
-      className="bg-navy py-16 text-white sm:py-24"
+      className="border-y border-line bg-linear-to-br from-accent-soft to-surface to-60% py-16 sm:py-28"
     >
       <Container className="grid gap-10 lg:grid-cols-2 lg:gap-16">
         <div>
-          <h2 id="teachers-title" className="text-3xl font-bold text-white sm:text-4xl">
+          <h2 id="teachers-title" className={heading}>
             Teachers stay in charge
           </h2>
-          <p className="mt-4 max-w-lg text-lg text-white/85">
+          <p className="mt-4 max-w-lg text-lg text-ink">
             AI can write the first draft. Teachers review and edit every question before they put it
             in a quiz for their class.
           </p>
+          {isConfigured && (
+            <ButtonLink to="/register" variant="secondary" className="mt-7">
+              Apply as a teacher
+            </ButtonLink>
+          )}
         </div>
-        <ul className="grid content-center gap-5 text-lg">
+        <ul className="grid content-center gap-6 text-lg text-heading">
           {teacherTools.map((tool) => (
-            <li key={tool} className="flex gap-3">
-              <Check aria-hidden="true" className="mt-1 size-5 shrink-0 text-sun" />
+            <li key={tool} className="reveal flex gap-4">
+              <Check aria-hidden="true" className="mt-1 size-5.5 shrink-0 text-sun-ink" />
               {tool}
             </li>
           ))}
@@ -186,24 +261,41 @@ function Teachers() {
 
 function Faq() {
   return (
-    <section aria-labelledby="faq-title" className="py-16 sm:py-24">
+    <section aria-labelledby="faq-title" className="py-16 sm:py-28">
       <Container className="grid gap-8 lg:grid-cols-[1fr_1.8fr] lg:gap-16">
-        <h2 id="faq-title" className="text-3xl font-bold sm:text-4xl">
+        <h2 id="faq-title" className={heading}>
           Common questions
         </h2>
         <div className="border-t border-line">
           {faqs.map((faq) => (
-            <details key={faq.question} className="group border-b border-line">
-              <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 text-lg font-semibold text-navy [&::-webkit-details-marker]:hidden">
+            <details key={faq.question} className="group soft-open border-b border-line">
+              <summary className="flex min-h-18 list-none items-center justify-between gap-4 text-lg font-semibold text-heading transition-colors hover:text-accent [&::-webkit-details-marker]:hidden">
                 {faq.question}
                 <ChevronDown
                   aria-hidden="true"
-                  className="size-5 shrink-0 transition-transform group-open:rotate-180"
+                  className="size-5 shrink-0 text-muted transition-transform duration-300 group-open:rotate-180"
                 />
               </summary>
-              <p className="max-w-prose pb-6 text-slate">{faq.answer}</p>
+              <p className="max-w-prose pb-6 text-muted">{faq.answer}</p>
             </details>
           ))}
+        </div>
+      </Container>
+    </section>
+  )
+}
+
+function Closing() {
+  return (
+    <section aria-labelledby="closing-title" className="pb-20 sm:pb-28">
+      <Container>
+        <div className="reveal flex flex-col items-start justify-between gap-7 rounded-2xl border border-line bg-[radial-gradient(38rem_16rem_at_85%_0%,rgb(242_184_75/0.16),transparent)] bg-surface p-7 sm:flex-row sm:items-center sm:p-12">
+          <h2 id="closing-title" className="max-w-lg text-2xl font-extrabold sm:text-4xl">
+            Start with the question you are stuck on
+          </h2>
+          <ButtonLink to="/register" className="shrink-0">
+            Create your free account
+          </ButtonLink>
         </div>
       </Container>
     </section>

@@ -1,6 +1,20 @@
 import { UserError } from './data'
 import type { QuestionKind } from './format'
 
+/** Writes CSV text. Spreadsheets run cells that begin with these signs, so they become plain text. */
+export const toCsv = (rows: (string | number)[][]) =>
+  rows
+    .map((row) =>
+      row
+        .map((cell) => {
+          const text = String(cell)
+          const safe = typeof cell === 'string' && /^[=+\-@\t\r]/.test(text) ? `'${text}` : text
+          return /[",\n\r]/.test(safe) ? `"${safe.replaceAll('"', '""')}"` : safe
+        })
+        .join(','),
+    )
+    .join('\r\n')
+
 /** Reads CSV text, including quoted cells that contain commas, quotes or new lines. */
 export function parseCsv(text: string): string[][] {
   const rows: string[][] = [[]]

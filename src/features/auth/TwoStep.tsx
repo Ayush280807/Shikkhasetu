@@ -6,6 +6,7 @@ import { TextField } from '@/components/ui/fields'
 import { Card } from '@/components/ui/Page'
 import { UserError } from '@/lib/data'
 import { db } from '@/lib/supabase'
+import { signOut } from './session'
 import { useMe } from './auth'
 
 const messages: Record<string, string> = {
@@ -60,7 +61,7 @@ export function CodeForm() {
       <Button type="submit" busy={submit.isPending}>
         Continue
       </Button>
-      <Button variant="quiet" onClick={() => void db().auth.signOut({ scope: 'local' })}>
+      <Button variant="quiet" onClick={() => void signOut()}>
         Use another account
       </Button>
     </form>
@@ -135,7 +136,7 @@ export function TwoStepSettings() {
               <img
                 src={adding.totp.qr_code}
                 alt="QR code for your authenticator app"
-                className="size-44 rounded-lg border border-line bg-white p-2"
+                className="size-44 rounded-lg border border-line bg-surface p-2"
               />
               <div className="min-w-0">
                 <ol className="list-decimal space-y-1.5 pl-5">

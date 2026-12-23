@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { AiNotice } from '@/components/AiNotice'
 import { Button } from '@/components/ui/Button'
 import { ActionError } from '@/components/ui/feedback'
 import { Choice, ChoiceGroup, Select } from '@/components/ui/fields'
@@ -112,12 +113,12 @@ export function QuestionGenerator({
           ))}
         </div>
       </ChoiceGroup>
-      <ActionError error={generate.error} />
+      {generate.error ? <ActionError error={generate.error} /> : <AiNotice feature="questions" />}
       <div>
         <Button type="submit" busy={generate.isPending}>
           {generate.isPending ? 'Writing questions' : 'Write questions with AI'}
         </Button>
-        <p className="mt-2 text-sm text-slate">
+        <p className="mt-2 text-sm text-muted">
           This can take up to a minute and uses one AI request.
         </p>
       </div>

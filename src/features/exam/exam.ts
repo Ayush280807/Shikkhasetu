@@ -1,8 +1,10 @@
 import { useQuery } from '@tanstack/react-query'
 import { useLocation } from 'react-router'
+import { breadcrumbs, type HeadProps } from '@/components/Head'
 import type { Stream, Subject } from '@/features/student/academics'
 import { load } from '@/lib/data'
-import { db } from '@/lib/supabase'
+import { plural } from '@/lib/format'
+import { openDb } from '@/lib/openDb'
 
 export type Marks = 1 | 5 | 15
 export type ExamQuestion = {
@@ -23,6 +25,8 @@ export type Paper = {
   stream: string
   programme: string
   version: { label: string; source_url: string }
+  /** Streams share papers. This is the stream and year under which search engines list it. */
+  home?: string
   sets: { id: string; title: string; checked: boolean }[]
   questions: ExamQuestion[]
 }
@@ -44,9 +48,25 @@ export const usePaper = (stream: string, year: string, code: string) =>
     staleTime: 10 * 60_000,
     queryFn: () =>
       load<Paper | null>(
-        db().rpc('exam_paper', { p_stream: stream, p_year: Number(year) || 0, p_code: code }),
+        openDb().rpc('exam_paper', {
+          p_stream: stream,
+          p_year: Number(year) || 0,
+          p_code: code,
+        }),
       ),
   })
+
+/** What stands in the head of a paper's page. The build also needs it without the page. */
+export const paperHead = (paper: Paper, path: string): HeadProps => ({
+  title: `${paper.name} (${paper.code}): important questions for ${paper.stream}`,
+  description: `${plural(paper.questions.length, 'important question')} for ${paper.name} (${paper.code}), semester ${paper.semester} of ${paper.stream} at MAKAUT: 1, 5 and 15 marks, with answers.`,
+  home: paper.home && `/important-questions/${paper.home}/${encodeURIComponent(paper.code)}`,
+  facts: breadcrumbs([
+    { name: 'Important questions', path: '/important-questions' },
+    { name: paper.stream, path: path.split('/').slice(0, 3).join('/') },
+    { name: paper.name, path },
+  ]),
+})
 
 /** Where to find the questions of a subject, starting with the stream. */
 export function paperPath(

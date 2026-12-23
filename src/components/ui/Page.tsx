@@ -1,29 +1,54 @@
+import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react'
 import type { ReactNode } from 'react'
-import { usePageTitle } from '@/lib/usePageTitle'
+import { Link } from 'react-router'
+import { Head, type HeadProps } from '@/components/Head'
+import { useEntrance } from '@/lib/entrance'
+import { Button } from './Button'
 
 /** The heading and spacing shared by every page inside the app. */
 export function Page({
   title,
   intro,
   actions,
+  back,
+  wide = false,
+  head,
   children,
 }: {
   title: string
   intro?: ReactNode
   actions?: ReactNode
+  /** The page above this one, for pages that are not in the menu. */
+  back?: { to: string; label: string }
+  /** For pages with figures or tables that need more room. */
+  wide?: boolean
+  /** For pages that anyone can find with a search engine. */
+  head?: Partial<HeadProps>
   children: ReactNode
 }) {
-  usePageTitle(title)
+  const entrance = useEntrance()
   return (
-    <div className="mx-auto w-full max-w-5xl px-4 py-7 sm:px-8 sm:py-10">
+    <div
+      className={`mx-auto w-full ${entrance} px-4 pt-6 pb-12 sm:px-8 sm:pt-10 ${wide ? 'max-w-7xl' : 'max-w-(--page-width,64rem)'}`}
+    >
+      <Head title={title} {...head} />
+      {back && (
+        <Link
+          to={back.to}
+          className="mb-3 -ml-1.5 inline-flex min-h-11 items-center gap-1 rounded-md pr-2 font-semibold text-muted transition-colors hover:text-heading print:hidden"
+        >
+          <ChevronLeft aria-hidden="true" className="size-5" />
+          {back.label}
+        </Link>
+      )}
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="max-w-2xl min-w-0">
-          <h1 className="text-3xl font-bold break-words">{title}</h1>
-          {intro && <div className="mt-2 text-slate">{intro}</div>}
+          <h1 className="text-3xl font-extrabold break-words sm:text-[2.5rem]">{title}</h1>
+          {intro && <div className="mt-2.5 text-muted">{intro}</div>}
         </div>
-        {actions && <div className="flex flex-wrap gap-3">{actions}</div>}
+        {actions && <div className="flex flex-wrap gap-3 print:hidden">{actions}</div>}
       </div>
-      <div className="mt-7 grid grid-cols-1 gap-8">{children}</div>
+      <div className="mt-8 grid grid-cols-1 gap-9">{children}</div>
     </div>
   )
 }
@@ -39,7 +64,7 @@ export function Section({
 }) {
   return (
     <section className="min-w-0">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+      <div className="mb-3.5 flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-xl font-bold">{title}</h2>
         {action}
       </div>
@@ -49,35 +74,106 @@ export function Section({
 }
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return (
-    <div className={`min-w-0 rounded-xl border border-line bg-white p-5 ${className}`}>
-      {children}
-    </div>
-  )
+  return <div className={`min-w-0 panel p-5 sm:p-6 ${className}`}>{children}</div>
 }
 
 /** A plain list of rows, used wherever items are listed. */
 export function List({ children }: { children: ReactNode }) {
+  return <ul className="divide-y divide-line overflow-hidden panel">{children}</ul>
+}
+
+/** One row of a list that opens a page. The arrow moves a little under the pointer. */
+export function RowLink({
+  to,
+  children,
+  aside,
+}: {
+  to: string
+  children: ReactNode
+  aside?: ReactNode
+}) {
   return (
-    <ul className="divide-y divide-line overflow-hidden rounded-xl border border-line bg-white">
-      {children}
-    </ul>
+    <Link
+      to={to}
+      className="group flex items-center gap-4 px-5 py-4 transition-colors hover:bg-raised"
+    >
+      <span className="min-w-0 flex-1">{children}</span>
+      {aside && <span className="shrink-0 text-muted">{aside}</span>}
+      <ChevronRight
+        aria-hidden="true"
+        className="size-5 shrink-0 text-muted transition-transform group-hover:translate-x-1 group-hover:text-accent"
+      />
+    </Link>
+  )
+}
+
+/** One row of a list that unfolds. */
+export function Disclosure({
+  title,
+  aside,
+  children,
+}: {
+  title: ReactNode
+  aside?: ReactNode
+  children: ReactNode
+}) {
+  return (
+    <details className="group soft-open min-w-0 flex-1">
+      <summary className="flex min-h-14 list-none items-center gap-4 px-5 py-3 text-heading transition-colors hover:bg-raised [&::-webkit-details-marker]:hidden">
+        <span className="min-w-0 flex-1 font-semibold break-words">{title}</span>
+        {aside && <span className="shrink-0 text-muted">{aside}</span>}
+        <ChevronDown
+          aria-hidden="true"
+          className="size-5 shrink-0 text-muted transition-transform duration-300 group-open:rotate-180"
+        />
+      </summary>
+      <div className="px-5 pt-1 pb-5">{children}</div>
+    </details>
+  )
+}
+
+/** Parts of one page that have their own address. */
+export function TabLinks({
+  label,
+  tabs,
+  current,
+}: {
+  label: string
+  tabs: { key: string; to: string; label: string }[]
+  current: string
+}) {
+  return (
+    <nav aria-label={label} className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+      <ul className="flex w-max min-w-full gap-1 border-b border-line">
+        {tabs.map((tab) => (
+          <li key={tab.key}>
+            <Link
+              to={tab.to}
+              replace
+              preventScrollReset
+              aria-current={tab.key === current ? 'page' : undefined}
+              className="relative inline-flex min-h-12 items-center rounded-t-md px-4 font-semibold whitespace-nowrap text-muted transition-colors after:absolute after:inset-x-4 after:-bottom-px after:h-0.75 after:scale-x-0 after:rounded-t-full after:bg-sun after:transition-transform after:duration-300 hover:text-heading aria-[current=page]:text-heading aria-[current=page]:after:scale-x-100"
+            >
+              {tab.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
   )
 }
 
 export function Stat({ label, value, note }: { label: string; value: ReactNode; note?: string }) {
   return (
     <div className="min-w-0">
-      <dt className="text-slate">{label}</dt>
-      <dd className="font-display text-3xl font-bold text-navy">{value}</dd>
-      {note && <dd className="text-sm text-slate">{note}</dd>}
+      <dt className="text-muted">{label}</dt>
+      <dd className="mt-0.5 text-3xl font-semibold tracking-tight text-heading">{value}</dd>
+      {note && <dd className="text-sm text-muted">{note}</dd>}
     </div>
   )
 }
 export const Stats = ({ children }: { children: ReactNode }) => (
-  <dl className="grid grid-cols-2 gap-x-6 gap-y-5 rounded-xl border border-line bg-white p-5 sm:grid-cols-4">
-    {children}
-  </dl>
+  <dl className="grid grid-cols-2 gap-x-6 gap-y-6 panel p-5 sm:grid-cols-4 sm:p-6">{children}</dl>
 )
 
 /** A percentage with a bar. The number is always written out, so colour is never the only clue. */
@@ -91,18 +187,24 @@ export function Meter({
   note?: string
 }) {
   return (
-    <div>
-      <div className="flex items-baseline justify-between gap-3">
-        <span className="font-semibold text-navy">{label}</span>
-        <span className="shrink-0 text-slate">
+    <span className="block">
+      <span className="flex items-baseline justify-between gap-3">
+        <span className="font-semibold text-heading">{label}</span>
+        <span className="shrink-0 text-muted tabular-nums">
           {value === null ? 'No results yet' : `${value}%`}
         </span>
-      </div>
-      <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-line" aria-hidden="true">
-        <div className="h-full rounded-full bg-teal" style={{ width: `${value ?? 0}%` }} />
-      </div>
-      {note && <p className="mt-1 text-sm text-slate">{note}</p>}
-    </div>
+      </span>
+      <span
+        aria-hidden="true"
+        className="mt-2 block h-2 overflow-hidden rounded-full bg-accent-soft"
+      >
+        <span
+          className="block h-full animate-grow rounded-full bg-mark"
+          style={{ width: `${Math.min(value ?? 0, 100)}%` }}
+        />
+      </span>
+      {note && <span className="mt-1.5 block text-sm text-muted">{note}</span>}
+    </span>
   )
 }
 
@@ -119,29 +221,27 @@ export function Pager({
 }) {
   const last = Math.max(Math.ceil(total / size) - 1, 0)
   if (last === 0) return null
-  const button =
-    'min-h-11 cursor-pointer rounded-lg border border-navy/30 bg-white px-4 font-semibold text-navy disabled:cursor-not-allowed disabled:opacity-50'
   return (
     <nav aria-label="Pages" className="mt-4 flex items-center justify-between gap-3">
-      <button
-        type="button"
-        className={button}
+      <Button
+        variant="secondary"
+        size="small"
         disabled={page === 0}
         onClick={() => onChange(page - 1)}
       >
         Previous
-      </button>
-      <span className="text-slate">
+      </Button>
+      <span className="text-muted tabular-nums">
         Page {page + 1} of {last + 1}
       </span>
-      <button
-        type="button"
-        className={button}
+      <Button
+        variant="secondary"
+        size="small"
         disabled={page >= last}
         onClick={() => onChange(page + 1)}
       >
         Next
-      </button>
+      </Button>
     </nav>
   )
 }

@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { createMemoryRouter, RouterProvider } from 'react-router'
 import { afterEach, expect, it, vi } from 'vitest'
@@ -24,7 +24,7 @@ it('shows the landing page', async () => {
   expect(
     await screen.findByRole('heading', { level: 1, name: /teacher who never gives up/ }),
   ).toBeVisible()
-  expect(document.title).toBe('A teacher who never gives up | ShikkhaSetu')
+  expect(document.title).toBe('AI tutor and important questions for MAKAUT | ShikkhaSetu')
 })
 
 it.each([
@@ -89,7 +89,8 @@ it('opens the mobile menu, closes it with Escape, and closes it after navigating
   await screen.findByRole('heading', { level: 1, name: 'Features' })
   expect(router.state.location.pathname).toBe('/features')
   expect(toggle).toHaveAttribute('aria-expanded', 'false')
-  expect(screen.getByRole('main')).toHaveFocus()
+  // The focus moves just after the new page was drawn.
+  await waitFor(() => expect(screen.getByRole('main')).toHaveFocus())
 })
 
 it('shows a recovery page instead of a blank screen when a page crashes', async () => {

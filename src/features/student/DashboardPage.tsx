@@ -1,18 +1,14 @@
-import { Bot, Camera, ListChecks, PencilLine } from 'lucide-react'
-import { Link } from 'react-router'
+import { Camera, ListChecks, PencilLine } from 'lucide-react'
+import { Link, useNavigate } from 'react-router'
+import { AiNotice } from '@/components/AiNotice'
+import { Button } from '@/components/ui/Button'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
-import { Card, List, Meter, Page, Section, Stat, Stats } from '@/components/ui/Page'
+import { List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
 import { formatCount, formatDate, formatDateTime, modes, plural } from '@/lib/format'
 import { practiceLink, reviseLink, useDashboard, useEnrolment } from './academics'
 
 const actions = [
-  {
-    to: '/app/tutor',
-    label: 'Ask the tutor',
-    note: 'Explain, practise, test or revise',
-    icon: Bot,
-  },
   {
     to: '/app/snap',
     label: 'Snap & Learn',
@@ -27,7 +23,7 @@ const actions = [
     icon: ListChecks,
   },
 ]
-const link = 'font-semibold text-teal-deep underline underline-offset-4'
+const link = 'text-link'
 
 export function DashboardPage() {
   const me = useMe()
@@ -35,7 +31,7 @@ export function DashboardPage() {
   const enrolment = useEnrolment()
   return (
     <Page
-      title={`Welcome, ${me.name.split(' ')[0]}`}
+      title={me.name ? `Welcome, ${me.name.split(' ')[0]}` : 'Welcome'}
       intro={
         enrolment.data && (
           <>
@@ -69,20 +65,24 @@ export function DashboardPage() {
           )}
         </Notice>
       )}
-      <ul className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-        {actions.map(({ to, label, note, icon: Icon }) => (
-          <li key={to}>
-            <Link
-              to={to}
-              className="block h-full rounded-xl border border-line bg-white p-4 hover:border-teal sm:p-5"
-            >
-              <Icon aria-hidden="true" className="size-6 text-teal-deep" />
-              <span className="mt-3 block font-display text-lg font-bold text-navy">{label}</span>
-              <span className="mt-0.5 block text-sm text-slate">{note}</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
+      <div className="grid gap-4">
+        <AskBox />
+        <ul className="grid gap-3 sm:grid-cols-3 sm:gap-4">
+          {actions.map(({ to, label, note, icon: Icon }) => (
+            <li key={to}>
+              <Link to={to} className="flex h-full items-center gap-4 panel p-4 lift sm:p-5">
+                <Icon aria-hidden="true" className="size-6 shrink-0 text-accent" />
+                <span className="min-w-0">
+                  <span className="block font-display text-lg leading-snug font-bold text-heading">
+                    {label}
+                  </span>
+                  <span className="block text-sm text-muted">{note}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       <Loaded query={dashboard}>
         {(data) => (
@@ -92,16 +92,13 @@ export function DashboardPage() {
                 <List>
                   {data.assignments.map((item) => (
                     <li key={item.id}>
-                      <Link
-                        to={`/app/assignments/${item.id}`}
-                        className="block px-5 py-4 hover:bg-mist"
-                      >
-                        <span className="font-semibold text-navy">{item.title}</span>
-                        <span className="block text-sm text-slate">
+                      <RowLink to={`/app/assignments/${item.id}`}>
+                        <span className="font-semibold text-heading">{item.title}</span>
+                        <span className="block text-sm text-muted">
                           {item.class_name}
                           {item.due_at && `, due ${formatDateTime(item.due_at)}`}
                         </span>
-                      </Link>
+                      </RowLink>
                     </li>
                   ))}
                 </List>
@@ -114,19 +111,16 @@ export function DashboardPage() {
                   <List>
                     {data.sessions.map((session) => (
                       <li key={session.id}>
-                        <Link
-                          to={`/app/tutor/${session.id}`}
-                          className="block px-5 py-4 hover:bg-mist"
-                        >
-                          <span className="line-clamp-1 font-semibold text-navy">
+                        <RowLink to={`/app/tutor/${session.id}`}>
+                          <span className="line-clamp-1 font-semibold text-heading">
                             {session.title}
                           </span>
-                          <span className="block text-sm text-slate">
+                          <span className="block text-sm text-muted">
                             {modes[session.mode]}
                             {session.subject && `, ${session.subject}`}.{' '}
                             {formatDate(session.updated_at)}
                           </span>
-                        </Link>
+                        </RowLink>
                       </li>
                     ))}
                   </List>
@@ -144,8 +138,8 @@ export function DashboardPage() {
                   <List>
                     {data.weak_topics.map((topic) => (
                       <li key={topic.id} className="px-5 py-4">
-                        <p className="font-semibold text-navy">{topic.name}</p>
-                        <p className="text-sm text-slate">
+                        <p className="font-semibold text-heading">{topic.name}</p>
+                        <p className="text-sm text-muted">
                           {topic.percent}% so far.{' '}
                           <Link to={reviseLink(topic.subject_id, topic.name)} className={link}>
                             Revise
@@ -170,7 +164,11 @@ export function DashboardPage() {
             <Section title="Your subjects">
               <div className="grid gap-4 md:grid-cols-2">
                 {data.subjects.map((subject) => (
-                  <Card key={subject.id}>
+                  <Link
+                    key={subject.id}
+                    to={`/app/subjects/${subject.id}`}
+                    className="block panel p-5 lift sm:p-6"
+                  >
                     <Meter
                       label={subject.name}
                       value={subject.percent}
@@ -180,13 +178,7 @@ export function DashboardPage() {
                           : plural(subject.quizzes, 'marked quiz', 'marked quizzes')
                       }
                     />
-                    <Link
-                      to={`/app/subjects/${subject.id}`}
-                      className={`${link} mt-3 inline-block`}
-                    >
-                      Open subject
-                    </Link>
-                  </Card>
+                  </Link>
                 ))}
               </div>
             </Section>
@@ -200,5 +192,39 @@ export function DashboardPage() {
         )}
       </Loaded>
     </Page>
+  )
+}
+
+/** The question a student has right now, one step away from an answer. */
+function AskBox() {
+  const navigate = useNavigate()
+  return (
+    <form
+      className="grid gap-4 rounded-2xl border border-line bg-[radial-gradient(36rem_14rem_at_10%_0%,rgb(242_184_75/0.13),transparent)] bg-surface p-5 shadow-card sm:p-7"
+      onSubmit={(event) => {
+        event.preventDefault()
+        const send = (new FormData(event.currentTarget).get('question') as string).trim()
+        if (send) void navigate('/app/tutor', { state: { send } })
+      }}
+    >
+      <label htmlFor="ask" className="font-display text-2xl font-bold tracking-tight text-heading">
+        What are you stuck on?
+      </label>
+      <div className="flex flex-col gap-3 sm:flex-row">
+        <input
+          id="ask"
+          name="question"
+          required
+          maxLength={6000}
+          autoComplete="off"
+          placeholder="Ask in English, বাংলা or हिन्दी"
+          className="h-13 min-w-0 rounded-lg border border-edge bg-well px-4 text-lg sm:flex-1  text-heading transition-colors placeholder:text-muted hover:border-muted focus-visible:border-accent focus-visible:outline-offset-0"
+        />
+        <Button type="submit" className="min-h-13">
+          Ask the tutor
+        </Button>
+      </div>
+      <AiNotice feature="tutor" />
+    </form>
   )
 }

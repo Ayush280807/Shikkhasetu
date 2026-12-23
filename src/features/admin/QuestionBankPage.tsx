@@ -69,11 +69,11 @@ function DraftList({ onChoose }: { onChoose: (subject: string) => void }) {
                   <button
                     type="button"
                     onClick={() => onChoose(subject.id)}
-                    className="flex w-full cursor-pointer justify-between gap-3 px-5 py-4 text-left hover:bg-mist"
+                    className="flex w-full cursor-pointer justify-between gap-3 px-5 py-4 text-left hover:bg-raised"
                   >
                     <span>
-                      <span className="block font-semibold text-navy">{subject.name}</span>
-                      <span className="text-sm text-slate">{subject.code}</span>
+                      <span className="block font-semibold text-heading">{subject.name}</span>
+                      <span className="text-sm text-muted">{subject.code}</span>
                     </span>
                     {plural(subject.count, 'draft')}
                   </button>
@@ -170,12 +170,12 @@ function Import({ subject, onDone }: { subject: string; onDone: () => void }) {
         run.mutate(new FormData(event.currentTarget))
       }}
     >
-      <p className="text-slate">
+      <p className="text-muted">
         Import up to 500 questions from a CSV file. They arrive as drafts, and repeated questions
         are skipped.{' '}
         <button
           type="button"
-          className="cursor-pointer font-semibold text-teal-deep underline underline-offset-4"
+          className="cursor-pointer text-link"
           onClick={() => saveFile('question-template.csv', `${csvColumns}\n`, 'text/csv')}
         >
           Download the template

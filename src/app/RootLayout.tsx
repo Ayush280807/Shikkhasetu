@@ -17,15 +17,16 @@ export function RootLayout() {
   }, [pathname])
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-dvh flex-col [--page-width:72rem]">
       <a
         href="#main"
-        className="sr-only z-50 rounded-md bg-white px-4 py-2 font-semibold text-navy focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+        className="sr-only z-50 rounded-md bg-action px-4 py-2 font-semibold text-on-action focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
       >
         Skip to content
       </a>
       <Header />
-      <main id="main" ref={main} tabIndex={-1} className="flex-1">
+      {/* While something loads, the footer waits below the screen, so that nothing jumps. */}
+      <main id="main" ref={main} tabIndex={-1} className="flex-1 has-data-loading:min-h-dvh">
         <Outlet />
       </main>
       <Footer />

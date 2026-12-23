@@ -1,13 +1,14 @@
 import { useQuery } from '@tanstack/react-query'
-import { Link, useNavigate, useParams } from 'react-router'
+import { useNavigate, useParams } from 'react-router'
+import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { TextArea, TextField } from '@/components/ui/fields'
-import { Card, List, Page, Section } from '@/components/ui/Page'
+import { Card, Disclosure, List, Page, RowLink, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { useMe } from '@/features/auth/auth'
-import { load, useAction } from '@/lib/data'
+import { load, useAction, UserError } from '@/lib/data'
 import { formatDateTime } from '@/lib/format'
 import { db } from '@/lib/supabase'
 import { useOpenQuiz } from './PracticePage'
@@ -35,7 +36,11 @@ export function ClassesPage() {
     },
   })
   const join = useAction(
-    (code: string) => load<string>(db().rpc('join_class', { p_code: code })),
+    async (code: string) => {
+      const id = await load<string | null>(db().rpc('join_class', { p_code: code }))
+      if (!id) throw new UserError('No class uses that code. Check it with your teacher.')
+      return id
+    },
     (id) => navigate(`/app/classes/${id}`),
   )
   return (
@@ -60,7 +65,7 @@ export function ClassesPage() {
             Join class
           </Button>
         </form>
-        <p className="mt-2 text-sm text-slate">
+        <p className="mt-2 text-sm text-muted">
           Your teacher will see your name and your results for work set in this class. They cannot
           see your tutor conversations or your own practice.
         </p>
@@ -74,15 +79,12 @@ export function ClassesPage() {
             <List>
               {list.map((item) => (
                 <li key={item.id}>
-                  <Link
+                  <RowLink
                     to={`/app/classes/${item.id}`}
-                    className="block px-5 py-4 font-semibold text-navy hover:bg-mist"
+                    aside={item.is_archived && <Badge tone="outline">Archived</Badge>}
                   >
-                    {item.name}
-                    {item.is_archived && (
-                      <span className="font-normal text-slate"> (archived)</span>
-                    )}
-                  </Link>
+                    <span className="font-semibold text-heading">{item.name}</span>
+                  </RowLink>
                 </li>
               ))}
             </List>
@@ -181,6 +183,7 @@ export function ClassPage() {
         info ? (
           <Page
             title={info.name}
+            back={{ to: '/app/classes', label: 'My classes' }}
             actions={
               <ConfirmButton
                 label="Leave class"
@@ -201,7 +204,7 @@ export function ClassPage() {
                   {announcements.map((item) => (
                     <li key={item.id} className="px-5 py-4">
                       <p className="whitespace-pre-wrap">{item.body}</p>
-                      <p className="mt-1 text-sm text-slate">{formatDateTime(item.created_at)}</p>
+                      <p className="mt-1 text-sm text-muted">{formatDateTime(item.created_at)}</p>
                     </li>
                   ))}
                 </List>
@@ -212,20 +215,19 @@ export function ClassPage() {
                 <List>
                   {assignments.map((item) => (
                     <li key={item.id}>
-                      <Link
+                      <RowLink
                         to={`/app/assignments/${item.id}`}
-                        className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 hover:bg-mist"
+                        aside={
+                          <Badge tone={done.has(item.id) ? 'teal' : 'sun'}>
+                            {done.has(item.id) ? 'Submitted' : 'To do'}
+                          </Badge>
+                        }
                       >
-                        <span>
-                          <span className="block font-semibold text-navy">{item.title}</span>
-                          <span className="text-sm text-slate">
-                            {item.due_at ? `Due ${formatDateTime(item.due_at)}` : 'No due date'}
-                          </span>
+                        <span className="block font-semibold text-heading">{item.title}</span>
+                        <span className="text-sm text-muted">
+                          {item.due_at ? `Due ${formatDateTime(item.due_at)}` : 'No due date'}
                         </span>
-                        <span className="text-slate">
-                          {done.has(item.id) ? 'Submitted' : 'To do'}
-                        </span>
-                      </Link>
+                      </RowLink>
                     </li>
                   ))}
                 </List>
@@ -261,24 +263,23 @@ export function ResourceList({
   return (
     <List>
       {resources.map((item) => (
-        <li key={item.id} className="flex items-start gap-4 px-5 py-4">
-          <details className="min-w-0 flex-1">
-            <summary className="cursor-pointer font-semibold text-navy">{item.title}</summary>
-            <div className="mt-3 grid gap-3">
+        <li key={item.id} className="flex items-start">
+          <Disclosure title={item.title}>
+            <div className="grid gap-3">
               {item.body && <RichText>{item.body}</RichText>}
               {item.url && (
                 <a
                   href={item.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="break-all text-teal-deep underline"
+                  className="break-all text-link"
                 >
                   {item.url}
                 </a>
               )}
             </div>
-          </details>
-          {action?.(item)}
+          </Disclosure>
+          {action && <div className="py-2 pr-4">{action(item)}</div>}
         </li>
       ))}
     </List>
@@ -333,6 +334,7 @@ export function AssignmentPage() {
         return (
           <Page
             title={assignment.title}
+            back={{ to: `/app/classes/${assignment.class_id}`, label: 'Back to the class' }}
             intro={assignment.due_at ? `Due ${formatDateTime(assignment.due_at)}` : undefined}
           >
             {assignment.instructions && (
@@ -366,7 +368,7 @@ export function AssignmentPage() {
                 </ButtonLink>
               ) : (
                 <div>
-                  <p className="mb-3 text-slate">
+                  <p className="mb-3 text-muted">
                     You have one attempt. If it has a time limit, the clock starts when you open it.
                   </p>
                   <Button busy={start.isPending} onClick={() => start.mutate(assignment.quiz_id!)}>

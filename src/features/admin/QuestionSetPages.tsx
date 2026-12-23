@@ -1,17 +1,18 @@
 import { useQuery } from '@tanstack/react-query'
 import { Star } from 'lucide-react'
-import { useState } from 'react'
-import { Link, Navigate, useParams, useSearchParams } from 'react-router'
+import { useEffect, useState } from 'react'
+import { Navigate, useLocation, useParams } from 'react-router'
 import { SubjectPicker } from '@/components/SubjectPicker'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Choice, Select, TextArea, TextField } from '@/components/ui/fields'
-import { Card, List, Page, Pager, Section } from '@/components/ui/Page'
+import { Card, Disclosure, List, Page, Pager, RowLink, Section } from '@/components/ui/Page'
 import { RichText } from '@/components/ui/RichText'
 import { asList, type ExamQuestion, inParts } from '@/features/exam/exam'
 import { useStreams } from '@/features/student/academics'
-import { load, loadPage, useAction } from '@/lib/data'
+import { useAddress } from '@/lib/address'
+import { load, loadChange, loadPage, useAction } from '@/lib/data'
 import { type Language, languages, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
@@ -33,18 +34,17 @@ const status = (set: QuestionSet) =>
 
 /** Sets of important questions. One set can belong to papers of many streams. */
 export function QuestionSetsPage() {
-  const [params, setParams] = useSearchParams()
-  const question = params.get('question')
-  const find = params.get('find') ?? ''
-  const show = params.get('show') ?? ''
-  const [page, setPage] = useState(0)
+  const { get, set: filter, page, setPage } = useAddress()
+  const question = get('question')
+  const find = get('find')
+  const show = ['verified', 'unverified'].includes(get('show')) ? get('show') : ''
   // A report knows only the question, so find the set that it belongs to.
   const owner = useQuery({
     queryKey: ['question-owner', question],
     enabled: Boolean(question),
     queryFn: () =>
       load<{ set_id: string } | null>(
-        db().from('important_questions').select('set_id').eq('id', question!).maybeSingle(),
+        db().from('important_questions').select('set_id').eq('id', question).maybeSingle(),
       ),
   })
   const sets = useQuery({
@@ -57,10 +57,6 @@ export function QuestionSetsPage() {
       return loadPage<QuestionSet>(query.order('title').range(page * SIZE, page * SIZE + SIZE - 1))
     },
   })
-  const filter = (next: Record<string, string>) => {
-    setPage(0)
-    setParams(Object.fromEntries(Object.entries({ find, show, ...next }).filter(([, v]) => v)))
-  }
   if (owner.data) {
     return <Navigate to={`/admin/important-questions/${owner.data.set_id}#${question}`} replace />
   }
@@ -77,7 +73,14 @@ export function QuestionSetsPage() {
           filter({ find: (new FormData(event.currentTarget).get('find') as string).trim() })
         }}
       >
-        <TextField label="Topic" name="find" type="search" defaultValue={find} maxLength={100} />
+        <TextField
+          key={find}
+          label="Topic"
+          name="find"
+          type="search"
+          defaultValue={find}
+          maxLength={100}
+        />
         <Select
           label="Show"
           value={show}
@@ -99,13 +102,9 @@ export function QuestionSetsPage() {
               <List>
                 {rows.map((set) => (
                   <li key={set.id}>
-                    <Link
-                      to={`/admin/important-questions/${set.id}`}
-                      className="flex flex-wrap items-center justify-between gap-2 px-5 py-4 hover:bg-mist"
-                    >
-                      <span className="font-semibold text-navy">{set.title}</span>
-                      {status(set)}
-                    </Link>
+                    <RowLink to={`/admin/important-questions/${set.id}`} aside={status(set)}>
+                      <span className="font-semibold text-heading">{set.title}</span>
+                    </RowLink>
                   </li>
                 ))}
               </List>
@@ -158,17 +157,23 @@ export function QuestionSetPage() {
 
 function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
   const [editing, setEditing] = useState<string | null>(null)
+  // The address of a reported question ends with its id.
+  const reported = useLocation().hash.slice(1)
+  useEffect(() => {
+    if (reported) document.getElementById(reported)?.scrollIntoView({ block: 'center' })
+  }, [reported])
   const checked = set.verification === 'verified'
   const review = useAction((next: boolean) =>
     load(db().rpc('review_question_set', { p_set: set.id, p_checked: next })),
   )
   const remove = useAction((id: string) =>
-    load(db().from('important_questions').delete().eq('id', id)),
+    loadChange(db().from('important_questions').delete().eq('id', id).select('id')),
   )
   const last = Math.max(0, ...questions.map((q) => q.position))
   return (
     <Page
       title={set.title}
+      back={{ to: '/admin/important-questions', label: 'Important questions' }}
       intro={
         <span className="flex flex-wrap items-center gap-3">
           {status(set)}
@@ -213,27 +218,29 @@ function OneSet({ set, questions }: { set: QuestionSet; questions: Row[] }) {
             </Card>
           )}
           {questions.map((question) => (
-            <Card key={question.id}>
+            <Card
+              key={question.id}
+              className={question.id === reported ? 'ring-2 ring-sun-ink' : ''}
+            >
               {editing === question.id ? (
                 <QuestionForm set={set.id} question={question} onClose={() => setEditing(null)} />
               ) : (
-                // The address of a reported question ends with its id.
-                <div id={question.id} className="scroll-mt-24 target:bg-sun-soft">
-                  <p className="flex flex-wrap items-center gap-x-3 text-sm text-slate">
-                    <span className="font-semibold text-navy">
+                <div id={question.id}>
+                  <p className="flex flex-wrap items-center gap-x-3 text-sm text-muted">
+                    <span className="font-semibold text-heading">
                       {plural(question.marks, 'mark')}
                     </span>
                     {question.topic}
                     {question.is_core && (
                       <span className="inline-flex items-center gap-1 font-semibold text-ink">
-                        <Star aria-hidden="true" className="size-4 fill-sun text-sun" />
+                        <Star aria-hidden="true" className="size-4 fill-sun-ink text-sun-ink" />
                         Revise first
                       </span>
                     )}
                   </p>
                   <div className="mt-2 grid gap-3">
                     <RichText>{inParts(question.prompt)}</RichText>
-                    <div className="border-l-3 border-line pl-4">
+                    <div className="border-l-3 border-edge pl-4">
                       <RichText>
                         {question.marks === 1 ? question.answer : asList(question.answer)}
                       </RichText>
@@ -289,12 +296,11 @@ function QuestionForm({
       answer: text('answer').replace(/\s*\n\s*/g, '\n'),
       is_core: form.get('is_core') === 'on',
     }
-    return load(
+    const table = db().from('important_questions')
+    return loadChange(
       question
-        ? db().from('important_questions').update(values).eq('id', question.id)
-        : db()
-            .from('important_questions')
-            .insert({ ...values, set_id: set, position }),
+        ? table.update(values).eq('id', question.id).select('id')
+        : table.insert({ ...values, set_id: set, position }).select('id'),
     )
   }, onClose)
   return (
@@ -405,49 +411,48 @@ function Papers({ set }: { set: string }) {
   return (
     <Loaded query={papers}>
       {(list) => (
-        <details>
-          <summary className="w-fit cursor-pointer py-2 font-semibold text-teal-deep">
-            Used in {plural(list.length, 'paper')}
-          </summary>
-          <div className="mt-3 grid gap-4">
-            <ActionError error={add.error ?? remove.error} />
-            {list.length > 0 && (
-              <List>
-                {list.map((paper) => (
-                  <li key={paper.id} className="flex flex-wrap items-center gap-3 px-5 py-3">
-                    <span className="min-w-56 flex-1">
-                      <span className="block font-semibold text-navy">{paper.name}</span>
-                      <span className="text-sm text-slate">
-                        {paper.code}. {where(paper)}
+        <div className="overflow-hidden panel">
+          <Disclosure title={`Used in ${plural(list.length, 'paper')}`}>
+            <div className="grid gap-4">
+              <ActionError error={add.error ?? remove.error} />
+              {list.length > 0 && (
+                <List>
+                  {list.map((paper) => (
+                    <li key={paper.id} className="flex flex-wrap items-center gap-3 px-5 py-3">
+                      <span className="min-w-56 flex-1">
+                        <span className="block font-semibold text-heading">{paper.name}</span>
+                        <span className="text-sm text-muted">
+                          {paper.code}. {where(paper)}
+                        </span>
                       </span>
-                    </span>
-                    <Button
-                      variant="quiet"
-                      size="small"
-                      aria-label={`Remove from ${paper.name}, ${paper.code}`}
-                      busy={remove.isPending && remove.variables === paper.id}
-                      onClick={() => remove.mutate(paper.id)}
-                    >
-                      Remove
-                    </Button>
-                  </li>
-                ))}
-              </List>
-            )}
-            <Card className="grid gap-4">
-              <SubjectPicker value={subject} onChange={setSubject} optional />
-              <Button
-                variant="secondary"
-                className="justify-self-start"
-                disabled={!subject}
-                busy={add.isPending}
-                onClick={() => add.mutate(subject)}
-              >
-                Add to this paper
-              </Button>
-            </Card>
-          </div>
-        </details>
+                      <Button
+                        variant="quiet"
+                        size="small"
+                        aria-label={`Remove from ${paper.name}, ${paper.code}`}
+                        busy={remove.isPending && remove.variables === paper.id}
+                        onClick={() => remove.mutate(paper.id)}
+                      >
+                        Remove
+                      </Button>
+                    </li>
+                  ))}
+                </List>
+              )}
+              <Card className="grid gap-4">
+                <SubjectPicker value={subject} onChange={setSubject} optional />
+                <Button
+                  variant="secondary"
+                  className="justify-self-start"
+                  disabled={!subject}
+                  busy={add.isPending}
+                  onClick={() => add.mutate(subject)}
+                >
+                  Add to this paper
+                </Button>
+              </Card>
+            </div>
+          </Disclosure>
+        </div>
       )}
     </Loaded>
   )
@@ -489,8 +494,8 @@ function SavedAnswers({ questions }: { questions: Row[] }) {
         {saved.data.map((row) => (
           <li key={`${row.question_id}${row.language}`}>
             <Card>
-              <details>
-                <summary className="cursor-pointer font-semibold text-navy">
+              <details className="soft-open">
+                <summary className="font-semibold text-heading">
                   {languages[row.language]}:{' '}
                   {questions.find((q) => q.id === row.question_id)?.prompt.slice(0, 120)}
                 </summary>
