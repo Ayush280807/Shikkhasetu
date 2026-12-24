@@ -2,7 +2,7 @@
 
 State on 23 December 2026, before the first change. This is the comparison point for the final
 review. What was built afterwards is in [PROJECT_STATUS](PROJECT_STATUS.md) and
-[CHANGELOG](CHANGELOG.md).
+[CHANGELOG](../CHANGELOG.md).
 
 ## Architecture as found
 

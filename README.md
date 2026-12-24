@@ -2,11 +2,11 @@
 
 > Every student deserves a teacher who never gives up.
 
-A learning platform for B.Tech students and teachers: important questions for every MAKAUT stream, and step-by-step help in Bengali, Hindi and English.
+A learning platform for university students and teachers in West Bengal: important questions for every MAKAUT B.Tech stream, analysis of old question papers, university news, and step-by-step help in Bengali, Hindi and English.
 
 **Live site:** https://shikkhasetu-learn.vercel.app
 
-**Status:** the important questions are open to everyone, and log-in works. The AI tutor needs its key, and new students need an email sender, before the site can be opened to them. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+**Status:** the important questions are open to everyone, and log-in works. New AI answers need the owner's key, and new students need an email sender. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
 
 ## Run it
 
@@ -40,6 +40,14 @@ Open the address it prints, usually http://localhost:5173.
 | [Security audit](docs/SECURITY_AUDIT.md)                   | What was checked, found and fixed                         |
 | [Release report](docs/RELEASE_REPORT.md)                   | Everything that changed in version 0.11, and what is open |
 | [Testing report](docs/TESTING_REPORT.md)                   | What was tested, with real results                        |
-| [Load testing report](docs/LOAD_TESTING_REPORT.md)         | Not run yet, and how to run it                            |
+| [Coverage](docs/WEST_BENGAL_ACADEMIC_COVERAGE.md)          | Which universities have what                              |
+| [Syllabus for each batch](docs/CURRICULUM_VERSIONING.md)   | How a student's syllabus is chosen                        |
+| [Question papers](docs/PYQ_ANALYSIS_SYSTEM.md)             | How old papers are read and compared                      |
+| [University news](docs/UNIVERSITY_NEWS_SYSTEM.md)          | Sources, reviews, notifications                           |
+| [Voice](docs/VOICE_INTERACTION.md)                         | Speaking and listening                                    |
+| [Owner's guide](docs/OWNER_ADMIN_PANEL.md)                 | Running the platform                                      |
+| [Security review](docs/SECURITY_REVIEW.md)                 | Version 0.12                                              |
+| [Scalability plan](docs/SCALABILITY_PLAN.md)               | Limits and next steps                                     |
+| [Load testing](docs/LOAD_TESTING.md)                       | What was measured, and how to test a staging project      |
 
 This is an independent student project. It is not affiliated with MAKAUT.

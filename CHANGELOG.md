@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.12.0 - 2026-12-24
+
+For every university of West Bengal.
+
+- **Universities:** 62 universities with their colleges and courses from the official registers. Only MAKAUT has syllabi so far. Every record names its source and shows whether somebody has checked it.
+- **A syllabus for each batch:** it follows from the year in which the batch started. A newer syllabus never moves a student by itself. Students of other universities write down their own subjects.
+- **The tutor answers general questions too.** Several models stand behind each other. When none can answer, the student gets fitting entries from the question library, with an honest sentence about why.
+- **Question papers:** students add old papers, and the website counts what was repeated. Mock papers and practice from real questions. Private, and shared only on request.
+- **University news:** notices from approved official pages, reviewed by people, with notifications inside the website.
+- **Voice:** speaking a question and listening to an answer. Voice input is switched off until it has been tested with the real service.
+- **Owner:** one owner from the server's settings, the reviewer role, maintenance, switches for single parts, a security page, background work, and a log that nobody can change.
+- **Imports** of academic records with a trial and a way back, and exports.
+- **Security and speed:** limits for all requests of a person together, a search for secrets on every push, 53 new isolation tests, faster access rules, and a load test for a staging project. See the [security review](docs/SECURITY_REVIEW.md) and [load testing](docs/LOAD_TESTING.md).
+
 ## 0.11.0 - 2026-12-23
 
 Safer, faster, and with a new design. Details are in the [release report](docs/RELEASE_REPORT.md).

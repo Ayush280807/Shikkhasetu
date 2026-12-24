@@ -1,24 +1,21 @@
-# Testing report: version 0.11
+# Testing report: version 0.12
 
-Run on 23 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, Chrome). These are actual results. Everything ran locally. The live website was only read, never tested with load or changed.
+Run on 24 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, Chrome). These are actual results, and everything ran locally. The figures of version 0.11 are in the [release report](RELEASE_REPORT.md).
 
-| Check                           | Command                                                 | Result                                                                                                                                               |
-| ------------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Frontend tests                  | `npm test`                                              | 94 of 94 passed                                                                                                                                      |
-| Database and access-rule tests  | `npm test`                                              | 86 of 86 passed                                                                                                                                      |
-| AI and backend function tests   | `npm test`                                              | 74 of 74 passed                                                                                                                                      |
-| Whole product in a real browser | `npm run test:journeys`                                 | 23 of 23 journeys passed                                                                                                                             |
-| Public pages in a real browser  | `npm run test:browser`                                  | 18 page audits, 29 links and 9 finished pages passed. With the live papers too, except for one [expected message](RELEASE_REPORT.md#15-test-results) |
-| Types, lint and layout          | `npm run typecheck`, `npm run lint`                     | No errors                                                                                                                                            |
-| Production build                | `npm run build`                                         | Succeeded, 2,539 pages with the live content                                                                                                         |
-| Known vulnerabilities           | `npm audit`                                             | 0 found                                                                                                                                              |
-| Quality in Lighthouse           | Six pages, on a simulated phone                         | Accessibility, good practice and SEO: 100 each. Only registration has 96 for good practice, because of the same message                              |
-| Speed in Lighthouse             | Four pages, phone and computer                          | 93 to 100 points. See the [release report](RELEASE_REPORT.md#12-speed)                                                                               |
-| Upgrade                         | The published website with the new database and backend | 16 of 18 journeys passed. The test then stopped at an intended change, see the [release report](RELEASE_REPORT.md#17-publishing)                     |
+| Check                              | Command                 | Result                                                         |
+| ---------------------------------- | ----------------------- | -------------------------------------------------------------- |
+| Frontend tests                     | `npm test`              | 141 of 141 passed                                              |
+| Database and access-rule tests     | `npm test`              | 227 of 227 passed                                              |
+| AI and backend function tests      | `npm test`              | 277 of 277 passed                                              |
+| Whole product in a real browser    | `npm run test:journeys` | 39 of 39 journeys passed                                       |
+| Known vulnerabilities              | `npm audit`             | 0 found                                                        |
+| Load try with 12 invented students | `npm run test:load`     | 1,813 requests, no errors. See [load testing](LOAD_TESTING.md) |
+
+No real AI model, speech service, email or hosted project was part of these tests.
 
 ## Checked on the live site, with version 0.10
 
-These checks have to be repeated after publishing version 0.11.
+These checks belong to version 0.10.
 
 | What                                       | Result                                                                                                 |
 | ------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
@@ -29,7 +26,7 @@ These checks have to be repeated after publishing version 0.11.
 | Passwords                                  | Two temporary accounts with the same password had two different 60-character hashes. Both were deleted |
 | Supabase's own security check              | No errors. One warning, explained in the [security guide](SECURITY_GUIDE.md)                           |
 
-**Not checked live yet:** version 0.11, registering with a real email, and everything behind log-in, such as the tutor, marking, Snap & Learn and document search. They need the email sender and the AI key.
+**Not checked live yet:** registering with a real email, and everything behind log-in, such as the tutor, marking, Snap & Learn and document search. They need the email sender and the AI key.
 
 ## What was real, and what was replaced
 
@@ -37,7 +34,7 @@ These checks have to be repeated after publishing version 0.11.
 | ------------------------------------------------------------ | -------------------------------------------------- |
 | The website, in Chrome, with the production security headers | Supabase's hosting, by a small copy of its web API |
 | Postgres with pgvector, all migrations and access rules      | The AI company, by fixed text                      |
-| The four backend functions and the official Supabase client  | Email delivery and Google, not tested              |
+| The backend functions and the official Supabase client       | Email delivery and Google, not tested              |
 
 ## What the tests cover
 
@@ -72,5 +69,5 @@ The list for version 0.11 is in the [release report](RELEASE_REPORT.md#10-bugs-c
 
 - **Anything with a real AI model.** After connecting the key, ask at least: a simple and a hard question, one each in Bengali, Hindi, English and mixed, a photo, a question outside the syllabus, and one about official rules. Let a fluent teacher judge the answers.
 - Real emails and Google sign-in.
-- Load. See [LOAD_TESTING_REPORT](LOAD_TESTING_REPORT.md).
+- Load. See [load testing](LOAD_TESTING.md).
 - Firefox, Safari, physical phones and screen readers.

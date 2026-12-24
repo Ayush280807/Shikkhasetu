@@ -9,6 +9,9 @@ Run every command in a terminal opened in `C:\dev\shikkhasetu`. In VS Code: **Te
 | `npm test`              | Runs the frontend, database, access-rule and AI tests                                                                                                                   |
 | `npm run test:journeys` | Uses the whole product in a real browser as a student, teacher and administrator                                                                                        |
 | `npm run test:browser`  | Checks the public pages of the production build. Run `npm run build` first. `SITE_URL` checks a website, `SITE_FOLDER` another folder                                   |
+| `npm run test:secrets`  | Looks for keys in all files, the built website and the Git history                                                                                                      |
+| `npm run test:load`     | Lets invented students use the test server. See [load testing](LOAD_TESTING.md)                                                                                         |
+| `npm run test:pages`    | Measures the work of every page with 2,000 invented students. Takes about six minutes                                                                                   |
 | `npm run typecheck`     | Finds type mistakes                                                                                                                                                     |
 | `npm run lint`          | Finds risky code patterns                                                                                                                                               |
 | `npm run format`        | Tidies code layout                                                                                                                                                      |
@@ -50,12 +53,11 @@ Never put a password or API key in code, chat or a commit. This repository is pu
 
 ## Common problems
 
-| Problem                                           | Fix                                                                                |
-| ------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev`                               |
-| Port 5173 is in use                               | Vite picks another port. Use the address it prints                                 |
-| A browser test can't find a browser               | Install Chrome or Edge                                                             |
-| "Accounts are not open yet"                       | The two `VITE_` values are missing, or the site was not rebuilt after adding them  |
-| "The AI is not connected yet"                     | Add the key (deployment guide, step 4), then test the model in Admin > AI settings |
-| "The AI has reached its limit for now"            | The free plan's daily limit is used up. Wait, or change the service                |
-| Supabase does not answer                          | A free project pauses after a week. Open its dashboard and press Restore           |
+| Problem                                           | Fix                                                                                                              |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| `npm` is blocked by PowerShell's execution policy | Use `npm.cmd` instead, for example `npm.cmd run dev`                                                             |
+| Port 5173 is in use                               | Vite picks another port. Use the address it prints                                                               |
+| A browser test can't find a browser               | Install Chrome or Edge                                                                                           |
+| "Accounts are not open yet"                       | The two `VITE_` values are missing, or the site was not rebuilt after adding them                                |
+| The tutor gives only library answers              | The key is missing or the free limit is used up. Admin > AI settings shows the reason (deployment guide, step 4) |
+| Supabase does not answer                          | A free project pauses after a week. Open its dashboard and press Restore                                         |

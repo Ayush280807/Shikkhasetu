@@ -4,12 +4,12 @@ The administration is at `/admin`. Every right is checked in the database or in 
 
 ## Roles
 
-| Role          | What it can do                                                                                                       | Who gives it                   |
-| ------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
-| Student       | Learn, practise, add question papers, join classes                                                                   | Everyone who registers         |
-| Teacher       | Classes, own questions, quizzes, assignments. Sees only the work of the own classes                                  | An administrator approves them |
-| Reviewer      | Corrects questions, reviews question papers and notices, answers reports about content                               | The owner or an administrator  |
-| Administrator | Accounts, academic records, imports, documents, sources of news, background work, reports about people               | Only the owner                 |
+| Role          | What it can do                                                                                                        | Who gives it                   |
+| ------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------ |
+| Student       | Learn, practise, add question papers, join classes                                                                    | Everyone who registers         |
+| Teacher       | Classes, own questions, quizzes, assignments. Sees only the work of the own classes                                   | An administrator approves them |
+| Reviewer      | Corrects questions, reviews question papers and notices, answers reports about content                                | The owner or an administrator  |
+| Administrator | Accounts, academic records, imports, documents, sources of news, background work, reports about people                | Only the owner                 |
 | Owner         | Everything above, and the AI service, budgets, platform settings, the security page, the complete log, administrators | Only a secret of the server    |
 
 - Nobody can choose or change their own role. New accounts are always students.
@@ -36,38 +36,38 @@ Whoever controls the Supabase project therefore controls the platform. Protect t
 
 ## Pages
 
-| Page                                   | For           | What it does                                                                                               |
-| -------------------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------- |
-| Overview                               | Reviewer      | Work that waits, numbers counted from the records, use in 24 hours, 7 and 30 days, state of the system      |
-| Users and roles, Teacher applications  | Administrator | Search, filter, suspend, log out, roles, AI limit for one person, history of an account                    |
-| All classes                            | Administrator | Which classes exist and who teaches them                                                                   |
-| Academic structure                     | Administrator | Universities, colleges, courses, syllabus versions, subjects, topics, examination patterns, verification   |
-| Import and export                      | Administrator | CSV or JSON with a preview, undo, and downloads with the same columns                                      |
-| Documents, Question bank               | Administrator | Documents the tutor can cite, questions for practice, download as CSV                                      |
-| University news                        | Reviewer      | Compare collected notices with their originals, publish, archive. Official pages: administrators           |
-| Question papers, Important questions   | Reviewer      | Review shared papers, correct questions, find duplicates                                                   |
-| Reports                                | Reviewer      | Reports about answers and questions. Reports about people: only administrators                             |
-| AI settings and budget                 | Owner         | Models, limits, budgets, prices, switches for each feature, tests of the models                            |
-| AI usage                               | Administrator | Requests, tokens, estimated cost, failures by model and purpose                                            |
-| Platform settings                      | Owner         | See below                                                                                                  |
-| Security                               | Owner         | Looks at the real state of the database: access rules, private files, passwords, two-step verification     |
-| Background work                        | Administrator | What waits, what failed and why, another try                                                               |
-| Activity log                           | Reviewer      | The owner sees every entry, others only their own. Search, filters, download as CSV                        |
+| Page                                  | For           | What it does                                                                                             |
+| ------------------------------------- | ------------- | -------------------------------------------------------------------------------------------------------- |
+| Overview                              | Reviewer      | Work that waits, numbers counted from the records, use in 24 hours, 7 and 30 days, state of the system   |
+| Users and roles, Teacher applications | Administrator | Search, filter, suspend, log out, roles, AI limit for one person, history of an account                  |
+| All classes                           | Administrator | Which classes exist and who teaches them                                                                 |
+| Academic structure                    | Administrator | Universities, colleges, courses, syllabus versions, subjects, topics, examination patterns, verification |
+| Import and export                     | Administrator | CSV or JSON with a preview, undo, and downloads with the same columns                                    |
+| Documents, Question bank              | Administrator | Documents the tutor can cite, questions for practice, download as CSV                                    |
+| University news                       | Reviewer      | Compare collected notices with their originals, publish, archive. Official pages: administrators         |
+| Question papers, Important questions  | Reviewer      | Review shared papers, correct questions, find duplicates                                                 |
+| Reports                               | Reviewer      | Reports about answers and questions. Reports about people: only administrators                           |
+| AI settings and budget                | Owner         | Models, limits, budgets, prices, switches for each feature, tests of the models                          |
+| AI usage                              | Administrator | Requests, tokens, estimated cost, failures by model and purpose                                          |
+| Platform settings                     | Owner         | See below                                                                                                |
+| Security                              | Owner         | Looks at the real state of the database: access rules, private files, passwords, two-step verification   |
+| Background work                       | Administrator | What waits, what failed and why, another try                                                             |
+| Activity log                          | Reviewer      | The owner sees every entry, others only their own. Search, filters, download as CSV                      |
 
 ## Platform settings
 
-| Setting               | Effect                                                                                                       |
-| --------------------- | ------------------------------------------------------------------------------------------------------------ |
-| New accounts          | Off: nobody can register. Everyone else can log in                                                           |
-| Teacher applications  | Off: nobody new can apply                                                                                    |
-| Maintenance           | Closes the website for everyone except the team, at once, with a text from you                               |
-| Parts of the website  | PYQ analysis, practice and tests, classes and teacher tools, university news. Closed parts stay open for the team |
-| Limits for a student  | Question papers and pages a day, papers and pictures kept                                                    |
-| Languages of the AI   | Bengali and Hindi. English is always offered                                                                 |
-| Notifications         | Which kinds the platform sends at all. Each person chooses among them                                        |
-| Publishing news       | Reviewers and administrators, only administrators, or only the owner                                         |
-| Notice for everyone   | A line at the top of every signed-in page                                                                    |
-| Log everyone out      | Ends every login except the owner's                                                                          |
+| Setting              | Effect                                                                                                            |
+| -------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| New accounts         | Off: nobody can register. Everyone else can log in                                                                |
+| Teacher applications | Off: nobody new can apply                                                                                         |
+| Maintenance          | Closes the website for everyone except the team, at once, with a text from you                                    |
+| Parts of the website | PYQ analysis, practice and tests, classes and teacher tools, university news. Closed parts stay open for the team |
+| Limits for a student | Question papers and pages a day, papers and pictures kept                                                         |
+| Languages of the AI  | Bengali and Hindi. English is always offered                                                                      |
+| Notifications        | Which kinds the platform sends at all. Each person chooses among them                                             |
+| Publishing news      | Reviewers and administrators, only administrators, or only the owner                                              |
+| Notice for everyone  | A line at the top of every signed-in page                                                                         |
+| Log everyone out     | Ends every login except the owner's                                                                               |
 
 The database enforces these settings, so a changed or old page cannot avoid them.
 
@@ -78,13 +78,13 @@ What they do **not** do:
 
 ## In an emergency
 
-| Problem                         | What to do                                                                                                                          |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| The AI writes nonsense or costs too much | Overview > **AI features** off. Everything else keeps working, and the tutor helps with questions from the bank             |
-| One part has a problem          | Platform settings > switch that part off                                                                                            |
-| Something is badly wrong        | Overview > **Close the website**                                                                                                    |
-| A password was stolen           | Users > the account > **Suspend** or **Log out all devices**. For everyone: Platform settings > **Log everyone out**               |
-| The owner cannot log in during maintenance | Supabase > **SQL Editor**: `update public.platform_settings set maintenance = false;`                                    |
+| Problem                                    | What to do                                                                                                           |
+| ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| The AI writes nonsense or costs too much   | Overview > **AI features** off. Everything else keeps working, and the tutor helps with questions from the bank      |
+| One part has a problem                     | Platform settings > switch that part off                                                                             |
+| Something is badly wrong                   | Overview > **Close the website**                                                                                     |
+| A password was stolen                      | Users > the account > **Suspend** or **Log out all devices**. For everyone: Platform settings > **Log everyone out** |
+| The owner cannot log in during maintenance | Supabase > **SQL Editor**: `update public.platform_settings set maintenance = false;`                                |
 
 Login, access rules and the activity log cannot be switched off anywhere in the administration.
 

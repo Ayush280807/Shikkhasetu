@@ -70,7 +70,8 @@ The website shows the Google button only after it is switched on here. Email and
 
 1. Sign in at https://console.groq.com/keys and create a key used only by this project.
 2. In **Supabase > Edge Functions > Secrets**, add `AI_COMPATIBLE_API_KEY` with that key. A new project also needs `AI_COMPATIBLE_BASE_URL` = `https://api.groq.com/openai/v1` and `ALLOWED_ORIGINS` = `https://shikkhasetu-learn.vercel.app`. For this project both are already there.
-3. In **Admin > AI settings**, press the test button of each model. It shows the reason if something is wrong.
+3. Add `OWNER_ADMIN_EMAIL` in the same place, with the confirmed address of your own account. Only this account becomes the owner, the next time it opens `/admin` with two-step verification. This visit also starts the timer that looks for news.
+4. In **Admin > AI settings**, press the test button of each model. It shows the reason if something is wrong.
 
 The free plan is small. See [AI_ENGINE](AI_ENGINE.md). **To switch to OpenAI later (paid):** set a monthly spending limit at https://platform.openai.com, add its key as `OPENAI_API_KEY`, then press **Use OpenAI** in Admin > AI settings.
 

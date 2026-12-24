@@ -1,63 +1,46 @@
 # Project status
 
-**Updated:** 23 December 2026, version 0.11.0
+**Updated:** 24 December 2026, version 0.12.0. What changed is in the [changelog](../CHANGELOG.md).
 
-**Version 0.11 is finished and tested, but not published yet.** It waits for the owner's decision. The live site still shows version 0.10. What changed is in the [release report](RELEASE_REPORT.md).
+Website: https://shikkhasetu-learn.vercel.app
 
-The website is live at https://shikkhasetu-learn.vercel.app and connected to its database. **Anyone can read the important questions of all 36 MAKAUT B.Tech streams.** Log-in works. Two things still keep students out: the **email sender** (new students need a confirmation email) and the **AI key** (without it the tutor says that it is not connected). Both are free, and only the owner can add them.
+## Implemented and tested
 
-## Completed and tested
+"Tested" means with the project's test server and stand-ins for the AI and for foreign websites. See the [testing report](TESTING_REPORT.md).
 
-"Tested" means with the project's test server and a stand-in for the AI. What was also checked on the live site is in [TESTING_REPORT](TESTING_REPORT.md).
+- **Important questions:** 3,879 questions for 2,490 papers in 36 MAKAUT B.Tech streams
+- **Universities:** all 62 of West Bengal, and a syllabus that follows from the batch. See [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md)
+- **Tutor:** general and syllabus questions in three languages, several models, and answers from the question library when none is available
+- **Question papers:** upload, correction, analysis, mock papers, practice, sharing after a review
+- **News:** sources, reviews, notifications inside the website
+- **Students and teachers:** accounts, dashboard, practice, tests, classes, assignments, progress, history, settings, export, deletion
+- **Administration:** owner, administrators, reviewers, imports, AI budget, background work, security page, activity log
 
-- **Important questions:** 3,879 questions for 2,490 papers in 36 streams, by admission year and semester, with 1, 5 and 15 marks as in the end-semester paper. Search, print, points for a good answer, a full answer by the AI, and reports. Administrators can correct them and mark them as checked
-- **Public site:** landing page with sample lesson, About, Features, Contact, Privacy, Terms. All public pages are finished HTML with descriptions for search engines
-- **Accounts:** registration, log-in, two-step verification, password rules and leaked-password check, page guards, roles, separate setup for students and teachers, suspended accounts
-- **Student:** dashboard, tutor with four modes, Snap & Learn, practice, timed tests, results, progress, history, subjects, classes, assignments, reports, settings, data export, account deletion
-- **Teacher:** application, classes, join codes, assignments, questions with AI drafts, quizzes, printable worksheets, submissions, feedback, corrected marks, class performance, resources, announcements
-- **Administrator:** overview with figures and system state, switches for the AI, registration and teacher applications, a page for every person (roles, own AI limit, suspension, log-out everywhere, help with lost access, deletion), teacher approval, all classes, academic structure, documents, important questions, question bank with CSV import, AI service and models with a test button, limits and budget, usage, content reports, activity log with export, notice
-- **AI engine:** Groq or OpenAI, a backup model, limits, budget, streaming, document search with citations, three languages, optional memory
-- **Database:** Row Level Security on every table, and limits for ordinary actions
-- **Design:** dark and light theme, own layout for phones, search with Ctrl+K
+## Implemented, but not fully tested
 
-## Blocked: needs an account, key or decision
+| What                                             | Missing                                                      |
+| ------------------------------------------------ | ------------------------------------------------------------ |
+| Quality of AI answers, marking and reading scans | The AI key, and real questions in three languages            |
+| Voice input. Switched off until then             | The AI key, and a test with real speakers                    |
+| Daily look at the notice pages                   | Shown to work only when **Admin > News > Sources** has times |
+| Load of 500 to 2,000 students                    | A second Supabase project                                    |
 
-| #   | What                                   | Who and where                                                                                      | Cost   |
-| --- | -------------------------------------- | -------------------------------------------------------------------------------------------------- | ------ |
-| 1   | **Email sender**                       | Owner, in Supabase. Deployment guide, step 3                                                       | Free   |
-| 2   | **Groq key**                           | Owner, in Supabase. Step 4                                                                         | Free   |
-| 3   | **Two-step verification of the owner** | The account is administrator. The admin area opens after switching this on in Settings and privacy | -      |
-| 4   | **Checking the important questions**   | Teachers of each stream. Until then every paper shows that nobody has checked it                   | -      |
-| 5   | **Syllabus verification**              | A person compares each version with the official source                                            | -      |
-| 6   | **Google sign-in** (optional)          | Owner, in Google Cloud. Step 3                                                                     | Free   |
-| 7   | **Bengali and Hindi review**           | Fluent readers check the website's text and real answers                                           | -      |
-| 8   | **Legal review** of privacy and terms  | A qualified person                                                                                 | Varies |
-| 9   | **Staging project and load test**      | A second Supabase project                                                                          | Free   |
+## Only the owner can do this
 
-## Known issues and limits
+| #   | What                                                                          | Where                                            |
+| --- | ----------------------------------------------------------------------------- | ------------------------------------------------ |
+| 1   | **Groq key**, as `AI_COMPATIBLE_API_KEY`                                      | [Deployment guide](DEPLOYMENT_GUIDE.md), step 4  |
+| 2   | **`OWNER_ADMIN_EMAIL`**, then two-step verification and one visit to `/admin` | Step 4 and [owner's guide](OWNER_ADMIN_PANEL.md) |
+| 3   | **Email sender**. Until then new students get no confirmation                 | Step 3                                           |
+| 4   | Checking syllabi and questions with teachers                                  | Admin                                            |
+| 5   | Legal review of privacy and terms                                             | A qualified person                               |
 
-- **The important questions are not past papers**, and nobody can know the exam. They were written with AI help from the names of the papers in MAKAUT's course lists. About 650 calculated answers were worked out again by a script. All other facts still need a teacher.
-- **Real AI quality is unknown.** Speed, marking accuracy, reading handwriting, and Bengali and Hindi quality have never been measured with a real model.
-- **The free AI plan is small:** about 100 answers a day from each model, shared by everyone. See [AI_ENGINE](AI_ENGINE.md).
-- **The free document search understands English only.**
-- **Unit-by-unit syllabus text** exists for three CSE (AI & ML) subjects only. For other papers the tutor knows the name and the topics of the important questions.
-- **Students admitted in 2026** find only the papers of their first year, because the later years have not been added.
-- **Autonomous colleges** can have their own course structure. The lists follow MAKAUT's.
-- **Emails, password reset by email and Google sign-in** have not been tested from start to finish, because they need the steps above.
-- **No syllabus is verified.** Official pages write some codes and names differently. The differences are noted in the admin area.
-- **The 18 starting practice questions** are AI-written drafts. Students cannot see them until a person approves them, so practice from the bank starts empty. Practice written by the AI needs the key.
-- **No documents are loaded**, so the tutor cannot cite anything yet.
-- Menus are in English only.
-- Documents are processed only while an administrator keeps the page open.
-- Search engines see corrected papers only after the next deployment, because the finished pages are made during the build.
-- The free Supabase plan pauses after a week without use and has no backups.
-- Vercel's free Hobby plan is only for personal, non-commercial use.
+## Known limits
 
-## Next actions
-
-1. Turn on two-step verification, then open the admin area.
-2. Add the email sender and the Groq key, then test every model in the admin area.
-3. Ask real questions in three languages and adjust.
-4. Ask teachers to check the most used question sets, starting with your own stream.
-5. Add documents, create staging and run the load test.
-6. Invite a small group of students.
+- The important questions are not past papers. They were written with AI help from the names of the papers, and no teacher has checked them.
+- No syllabus is verified, and only MAKAUT has any. Unit-by-unit text exists for three papers.
+- The free AI plan answers about 200 to 300 questions a day for all students together.
+- The free document search understands English only, and no documents are loaded yet.
+- No email or push notifications. Menus are in English only.
+- Firefox, Safari, real phones and screen readers have not been tested.
+- The free Supabase plan pauses after a week without use and has no backups. Vercel's free plan is only for non-commercial use.
