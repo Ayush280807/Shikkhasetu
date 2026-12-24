@@ -19,6 +19,7 @@ type State = {
   public_buckets: string[]
   visitor_functions: string[]
   log_is_locked: boolean
+  requests_are_counted: boolean
   accounts: number
   passwords: number
   passwords_unsafe: number
@@ -36,7 +37,7 @@ type State = {
 }
 
 /** What visitors may ask the database. They return only public study material. */
-const forVisitors = ['academic_coverage', 'exam_paper', 'search_papers']
+const forVisitors = ['academic_coverage', 'count_request', 'exam_paper', 'search_papers']
 
 type Check = { title: string; isFine: boolean; text: ReactNode }
 
@@ -72,6 +73,13 @@ function checksOf(s: State): Check[] {
       text: s.log_is_locked
         ? 'Nobody can change or delete an entry.'
         : 'The protection against changes is switched off in the database.',
+    },
+    {
+      title: 'Floods of requests',
+      isFine: s.requests_are_counted,
+      text: s.requests_are_counted
+        ? 'In one minute nobody can change more than 300 things or ask the services of the backend more than 120 times.'
+        : 'The database does not count how often one person changes something.',
     },
     {
       title: 'Passwords',

@@ -79,6 +79,22 @@ returns boolean language sql security definer set search_path = '' as $$
 $$;
 grant execute on function public.allow_action(uuid, text, int, int) to service_role;
 
+-- The web API of the database calls this before every request. Requests that only read cannot be
+-- counted, because the database writes nothing for them. All others are counted for each person:
+-- nobody clicks five times a second for a whole minute.
+create function public.count_request() returns void
+language plpgsql security definer set search_path = '' as $$
+begin
+  if current_setting('transaction_read_only') = 'on' or (select auth.uid()) is null then return; end if;
+  perform private.require_limit('request', 300, interval '1 minute');
+end;
+$$;
+-- Visitors as well: without this permission every request of a visitor would fail.
+revoke execute on function public.count_request() from public;
+grant execute on function public.count_request() to anon, authenticated, service_role;
+alter role authenticator set pgrst.db_pre_request = 'public.count_request';
+notify pgrst, 'reload config';
+
 -- Tests in a class ------------------------------------------------------------
 
 -- Students get the questions of a class test only from get_attempt, which needs a started
@@ -227,8 +243,9 @@ begin
   end if;
   if p_message is not null then
     select content into text_copy from public.messages where id = p_message and user_id = (select auth.uid());
-  elsif p_question is not null and (private.can_see_question(p_question) or private.has_role('teacher')) then
-    select prompt into text_copy from public.questions where id = p_question;
+  elsif p_question is not null then
+    select prompt into text_copy from public.questions where id = p_question
+      and (private.can_see_question(id) or (in_bank and private.has_role('teacher')));
   elsif p_exam_question is not null then
     select prompt into text_copy from public.important_questions where id = p_exam_question;
   end if;

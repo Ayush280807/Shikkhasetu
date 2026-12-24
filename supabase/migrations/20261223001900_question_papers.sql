@@ -32,7 +32,7 @@ create table public.background_jobs (
   created_at timestamptz not null default now()
 );
 create unique index background_jobs_open_idx on public.background_jobs (kind, key) where status in ('waiting', 'running');
-create index background_jobs_next_idx on public.background_jobs (run_after) where status in ('waiting', 'running');
+create index background_jobs_next_idx on public.background_jobs (run_after, id) where status in ('waiting', 'running');
 create index background_jobs_user_idx on public.background_jobs (user_id);
 create index background_jobs_created_idx on public.background_jobs (created_at desc);
 

@@ -204,6 +204,10 @@ function guard(
           'ShikkhaSetu is closed for maintenance. Please try again later.',
         )
       }
+      if (state === 'busy') {
+        const message = 'That were very many requests in a short time. Please wait a minute.'
+        throw new AppError(429, 'minute', message, undefined, 60)
+      }
       if (state !== 'active' && state !== 'maintenance') {
         throw new AppError(403, 'account', 'Your account is not active.')
       }

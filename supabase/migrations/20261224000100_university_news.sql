@@ -373,31 +373,44 @@ create function public.my_news(p_view text default 'mine', p_category text defau
 returns jsonb language sql stable set search_path = '' as $$
   with me as (
     select university_id, institution_id, programme_id, admission_year from public.student_enrolments where user_id = (select auth.uid())
-  ), found as (
-    select i.id, i.title, i.description, i.url, i.document_url, i.category, i.published_on, i.retrieved_at, i.status, i.summary,
-      i.summary_by_ai, i.from_year, i.to_year, u.short_name as university, c.name as college,
-      p.degree || case when p.branch <> '' then ' in ' || p.branch else '' end as course,
-      coalesce(m.is_saved, false) as is_saved, coalesce(m.is_read, false) as is_read
-    from public.news_items i
+  ), followed as (
+    select university_id from public.university_follows where user_id = (select auth.uid())
+  ), mine as (
+    -- Starts from the universities or the marks of the student, because the list of all notices is long.
+    select i.id, i.category, i.title, i.description, i.published_on, i.retrieved_at from public.news_items i
+      where p_view <> 'saved' and i.status in ('verified', 'approved', 'collected') and (i.status <> 'collected' or i.is_open)
+        and i.university_id = any (array(select university_id from me union select university_id from followed))
+        and ((i.institution_id is null and i.programme_id is null and i.university_id in (select university_id from followed))
+          or exists (select 1 from me where me.university_id = i.university_id
+            and (i.institution_id is null or i.institution_id = me.institution_id)
+            and (i.programme_id is null or i.programme_id = me.programme_id)
+            and (i.from_year is null or me.admission_year >= i.from_year)
+            and (i.to_year is null or me.admission_year <= i.to_year)))
+    union all
+    select i.id, i.category, i.title, i.description, i.published_on, i.retrieved_at from public.news_marks m
+      join public.news_items i on i.id = m.item_id
+      where p_view = 'saved' and m.user_id = (select auth.uid()) and m.is_saved
+        and i.status <> 'rejected' and (i.status <> 'collected' or i.is_open)
+  ), found as materialized (
+    select id, coalesce(published_on, retrieved_at::date) as day, retrieved_at from mine
+      where (p_category = '' or category = p_category)
+        and (trim(p_query) = '' or strpos(lower(title || ' ' || description), lower(trim(p_query))) > 0)
+  ), page as (
+    select * from found order by day desc, retrieved_at desc, id
+      limit least(greatest(p_size, 1), 50) offset greatest(p_from, 0)
+  )
+  select jsonb_build_object('total', (select count(*) from found), 'rows', coalesce((
+    select jsonb_agg(jsonb_build_object('id', i.id, 'title', i.title, 'description', i.description, 'url', i.url,
+        'document_url', i.document_url, 'category', i.category, 'published_on', i.published_on, 'retrieved_at', i.retrieved_at,
+        'status', i.status, 'summary', i.summary, 'summary_by_ai', i.summary_by_ai, 'from_year', i.from_year, 'to_year', i.to_year,
+        'university', u.short_name, 'college', c.name, 'course', p.degree || case when p.branch <> '' then ' in ' || p.branch else '' end,
+        'is_saved', coalesce(m.is_saved, false), 'is_read', coalesce(m.is_read, false))
+      order by page.day desc, page.retrieved_at desc, page.id)
+    from page join public.news_items i on i.id = page.id
     join public.universities u on u.id = i.university_id
     left join public.institutions c on c.id = i.institution_id
     left join public.programmes p on p.id = i.programme_id
-    left join public.news_marks m on m.item_id = i.id and m.user_id = (select auth.uid())
-    where i.status <> 'rejected' and (i.status <> 'collected' or i.is_open)
-      and case when p_view = 'saved' then coalesce(m.is_saved, false) else i.status <> 'archived' and (
-        (i.institution_id is null and i.programme_id is null
-          and i.university_id in (select university_id from public.university_follows where user_id = (select auth.uid())))
-        or exists (select 1 from me where me.university_id = i.university_id
-          and (i.institution_id is null or i.institution_id = me.institution_id)
-          and (i.programme_id is null or i.programme_id = me.programme_id)
-          and (i.from_year is null or me.admission_year >= i.from_year)
-          and (i.to_year is null or me.admission_year <= i.to_year))) end
-      and (p_category = '' or i.category = p_category)
-      and (trim(p_query) = '' or strpos(lower(i.title || ' ' || i.description), lower(trim(p_query))) > 0)
-  )
-  select jsonb_build_object('total', (select count(*) from found), 'rows', coalesce((select jsonb_agg(to_jsonb(r)) from (
-    select * from found order by coalesce(published_on, retrieved_at::date) desc, retrieved_at desc, id
-    limit least(greatest(p_size, 1), 50) offset greatest(p_from, 0)) r), '[]'));
+    left join public.news_marks m on m.item_id = i.id and m.user_id = (select auth.uid())), '[]'));
 $$;
 
 create function public.mark_news(p_item uuid, p_saved boolean default null, p_read boolean default null) returns void

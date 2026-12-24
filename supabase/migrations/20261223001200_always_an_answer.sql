@@ -52,6 +52,42 @@ language sql immutable set search_path = '' as $$
   select coalesce(p_error ~ '^(no_key|network|timeout|stream_ended|provider_failed|http_(400|401|403|404|408|429|5[0-9]{2}))$', false);
 $$;
 
+-- What the AI has cost in each month. The budget is checked before a request that costs money, and
+-- adding up all requests of the month for that would become slower with every one of them.
+create table private.ai_spending (
+  month date primary key,
+  usd numeric not null
+);
+alter table private.ai_spending enable row level security;
+create function private.month_of(p_at timestamptz) returns date
+language sql stable set search_path = '' as $$
+  select date_trunc('month', p_at at time zone 'Asia/Kolkata')::date;
+$$;
+insert into private.ai_spending (month, usd)
+  select private.month_of(created_at), sum(cost_usd) from public.ai_requests group by 1;
+-- Once for each statement, so that many requests at once need only one change. Requests are never
+-- deleted: those of a deleted account stay without a name.
+create function private.count_spending() returns trigger
+language plpgsql security definer set search_path = '' as $$
+begin
+  if tg_op = 'INSERT' then
+    insert into private.ai_spending as s (month, usd)
+      select private.month_of(created_at), sum(cost_usd) from now_there where cost_usd <> 0 group by 1
+      on conflict (month) do update set usd = s.usd + excluded.usd;
+  else
+    insert into private.ai_spending as s (month, usd)
+      select private.month_of(n.created_at), sum(n.cost_usd - b.cost_usd) from now_there n join before b on b.id = n.id
+        where n.cost_usd <> b.cost_usd group by 1
+      on conflict (month) do update set usd = s.usd + excluded.usd;
+  end if;
+  return null;
+end;
+$$;
+create trigger count_new_spending after insert on public.ai_requests
+  referencing new table as now_there for each statement execute function private.count_spending();
+create trigger count_changed_spending after update on public.ai_requests
+  referencing old table as before new table as now_there for each statement execute function private.count_spending();
+
 drop function public.begin_ai_request(uuid, text, text, text, int);
 -- p_skip holds the slots that have already refused this request.
 create function public.begin_ai_request(p_user uuid, p_key text, p_purpose text, p_slot text, p_input int,
@@ -70,7 +106,8 @@ declare
   today timestamptz := date_trunc('day', now(), 'Asia/Kolkata');
   own_limit int;
 begin
-  perform pg_advisory_xact_lock(724001);
+  -- The requests of one person are counted one after the other.
+  perform pg_advisory_xact_lock(724001, hashtext(p_user::text));
   -- Staff need no study profile, for example to process documents.
   if not exists (select 1 from public.profiles p where p.id = p_user and p.status = 'active'
       and (p.onboarded_at is not null
@@ -155,9 +192,13 @@ begin
     + m.max_output_tokens * m.output_usd) / 1000000;
   -- For speech the input is its length in seconds, and the price is for an hour of it.
   if m.slot like 'speech%' then estimate := p_input * m.input_usd / 3600; end if;
-  select coalesce(sum(cost_usd), 0) into spent from public.ai_requests where created_at >= date_trunc('month', now(), 'Asia/Kolkata');
-  -- A free model may answer even when the money for this month has been used.
-  if estimate > 0 and spent + estimate > l.monthly_budget_usd then return jsonb_build_object('error', 'budget'); end if;
+  -- A free model may answer even when the money for this month has been used. Requests that cost
+  -- something wait for each other for a moment, so that together they cannot exceed the budget.
+  if estimate > 0 then
+    perform pg_advisory_xact_lock(724001);
+    select usd into spent from private.ai_spending where month = private.month_of(now());
+    if coalesce(spent, 0) + estimate > l.monthly_budget_usd then return jsonb_build_object('error', 'budget'); end if;
+  end if;
 
   insert into public.ai_requests (user_id, request_key, purpose, slot, provider, model, cost_usd)
   values (p_user, p_key, p_purpose, m.slot, m.provider, m.model, estimate) returning id into new_id;

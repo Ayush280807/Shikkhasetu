@@ -3,6 +3,10 @@
 
 -- Use of the platform -------------------------------------------------------------
 
+-- For looking at some days without reading everything that was ever written.
+create index messages_asked_idx on public.messages (created_at) include (user_id) where role = 'user';
+create index quiz_attempts_started_idx on public.quiz_attempts (started_at) include (user_id);
+
 -- Everything that counts as using the platform.
 create function private.seen_since(p_since timestamptz) returns table (user_id uuid, at timestamptz)
 language sql stable security definer set search_path = '' as $$
@@ -20,12 +24,15 @@ declare
 begin
   perform private.require_role('admin');
   return (
-    with seen as (select * from private.seen_since(since)),
-    active as (select (at at time zone 'Asia/Kolkata')::date as day, count(distinct user_id) as n from seen group by 1),
+    with seen as materialized (
+      select distinct user_id, (at at time zone 'Asia/Kolkata')::date as day from private.seen_since(since)),
+    active as (select day, count(*) as n from seen group by day),
     joined as (select (created_at at time zone 'Asia/Kolkata')::date as day, count(*) as n from public.profiles
       where created_at >= since group by 1),
-    asked as (select (created_at at time zone 'Asia/Kolkata')::date as day, count(*) as n from public.ai_requests
-      where is_counted and status <> 'failed' and created_at >= since group by 1)
+    requests as materialized (
+      select (created_at at time zone 'Asia/Kolkata')::date as day, purpose, count(*) as n from public.ai_requests
+      where is_counted and status <> 'failed' and created_at >= since group by 1, 2),
+    asked as (select day, sum(n) as n from requests group by day)
     select jsonb_build_object(
       'active_people', (select count(distinct user_id) from seen),
       'by_day', (select jsonb_agg(jsonb_build_object('day', d.day, 'joined', coalesce(j.n, 0), 'active', coalesce(a.n, 0),
@@ -36,9 +43,7 @@ begin
         select private.course_name(e.programme_id, e.programme_name, true) as name, count(*) as students
         from public.student_enrolments e group by 1 order by 2 desc, 1 limit 8) x),
       'features', (select coalesce(jsonb_agg(x), '[]') from (
-        select purpose as name, count(*) as requests from public.ai_requests
-        where is_counted and status <> 'failed' and purpose <> 'test' and created_at >= since
-        group by 1 order by 2 desc) x)));
+        select purpose as name, sum(n) as requests from requests where purpose <> 'test' group by 1 order by 2 desc) x)));
 end;
 $$;
 
@@ -65,13 +70,22 @@ begin
     'bank_questions', (select count(*) from public.questions where in_bank),
     'mock_tests', (select count(*) from public.quizzes where kind = 'test'),
     'practice_sets', (select count(*) from public.quizzes where kind = 'practice'),
-    'use', (select jsonb_agg(jsonb_build_object(
+    'use', (
+      -- The two largest tables are read once for all three periods.
+      with people as materialized (
+        select user_id, max(at) as at from private.seen_since(now() - interval '30 days') group by user_id),
+      requests as materialized (
+        select case when created_at > now() - interval '1 day' then 1 when created_at > now() - interval '7 days' then 7 else 30 end as days,
+          count(*) filter (where status in ('ok', 'incomplete') and purpose <> 'search') as answers,
+          count(*) filter (where status = 'failed') as failures, sum(cost_usd) as usd
+        from public.ai_requests where created_at > now() - interval '30 days' group by 1)
+      select jsonb_agg(jsonb_build_object(
         'days', d.days,
         'joined', (select count(*) from public.profiles where created_at > d.since),
-        'active', (select count(distinct user_id) from private.seen_since(d.since)),
-        'answers', (select count(*) from public.ai_requests where status in ('ok', 'incomplete') and purpose <> 'search' and created_at > d.since),
-        'failures', (select count(*) from public.ai_requests where status = 'failed' and created_at > d.since),
-        'usd', (select coalesce(sum(cost_usd), 0) from public.ai_requests where created_at > d.since),
+        'active', (select count(*) from people where at >= d.since),
+        'answers', (select coalesce(sum(answers), 0) from requests r where r.days <= d.days),
+        'failures', (select coalesce(sum(failures), 0) from requests r where r.days <= d.days),
+        'usd', (select coalesce(sum(usd), 0) from requests r where r.days <= d.days),
         'tests', (select count(*) from public.quiz_attempts where started_at > d.since),
         'papers', (select count(*) from public.past_papers where created_at > d.since)) order by d.days)
       from (select n as days, now() - make_interval(days => n) as since from unnest(array[1, 7, 30]) n) d));
@@ -93,7 +107,7 @@ begin
     'news_waiting', (select count(*) from public.news_items where status = 'collected'),
     'sources_failing', (select count(*) from public.news_sources where is_enabled and failures >= 3),
     'jobs_failed', (select count(*) from public.background_jobs where status = 'failed' and finished_at > now() - interval '7 days'),
-    'spent_usd', (select coalesce(sum(cost_usd), 0) from public.ai_requests where created_at >= date_trunc('month', now(), 'Asia/Kolkata')),
+    'spent_usd', coalesce((select usd from private.ai_spending where month = private.month_of(now())), 0),
     'budget_usd', (select monthly_budget_usd from public.ai_limits));
 end;
 $$;
@@ -181,6 +195,8 @@ begin
       where pronamespace = 'public'::regnamespace and has_function_privilege('anon', oid, 'execute')),
     'log_is_locked', (select count(*) = 2 from pg_catalog.pg_trigger
       where tgrelid = 'public.activity_logs'::regclass and tgname in ('keep', 'keep_all') and tgenabled <> 'D'),
+    'requests_are_counted', (select coalesce(bool_or('pgrst.db_pre_request=public.count_request' = any (rolconfig)), false)
+      from pg_catalog.pg_roles where rolname = 'authenticator'),
     'accounts', (select count(*) from auth.users),
     'passwords', (select count(*) from auth.users where encrypted_password <> ''),
     -- A hash of bcrypt has 60 characters, whatever the length of the password.

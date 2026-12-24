@@ -52,15 +52,23 @@ language sql stable security definer set search_path = '' as $$
   );
 $$;
 
--- For the backend, which works without the rules above.
+-- For the backend, which works without the rules above. It also counts, because nobody needs more
+-- than two requests in a second. The work that costs more has smaller limits of its own.
 create function public.caller_state(p_user uuid, p_two_step boolean) returns text
-language sql stable security definer set search_path = '' as $$
+language plpgsql security definer set search_path = '' as $$
+declare state text;
+begin
   select case
-    when p.status <> 'active' then 'suspended'
-    when (select maintenance from public.platform_settings) and not (p_two_step and exists (
-      select 1 from public.user_roles r where r.user_id = p.id and r.role in ('reviewer', 'admin', 'owner'))) then 'maintenance'
-    else 'active' end
-  from public.profiles p where p.id = p_user;
+      when p.status <> 'active' then 'suspended'
+      when (select maintenance from public.platform_settings) and not (p_two_step and exists (
+        select 1 from public.user_roles r where r.user_id = p.id and r.role in ('reviewer', 'admin', 'owner'))) then 'maintenance'
+      else 'active' end
+    into state from public.profiles p where p.id = p_user;
+  if state = 'active' then
+    if not private.within_limit(p_user, 'backend', 120, interval '1 minute') then return 'busy'; end if;
+  end if;
+  return state;
+end;
 $$;
 revoke execute on function public.caller_state(uuid, boolean) from public, anon, authenticated;
 grant execute on function public.caller_state(uuid, boolean) to service_role;

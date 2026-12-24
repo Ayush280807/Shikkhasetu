@@ -392,6 +392,27 @@ begin
 end;
 $$;
 
+-- A conversation, a quiz, a question or a class is about a subject of a syllabus, or about one that
+-- the same person added. The subjects that other students named for themselves are out of reach.
+create function private.check_subject() returns trigger
+language plpgsql security definer set search_path = '' as $$
+begin
+  if exists (select 1 from public.subjects where id = new.subject_id and owner_id is not null
+      and owner_id is distinct from (to_jsonb(new) ->> tg_argv[0])::uuid) then
+    raise exception 'Choose one of your subjects.' using errcode = '42501';
+  end if;
+  return new;
+end;
+$$;
+create trigger check_subject before insert or update of subject_id on public.learning_sessions
+  for each row execute function private.check_subject('user_id');
+create trigger check_subject before insert or update of subject_id on public.quizzes
+  for each row execute function private.check_subject('owner_id');
+create trigger check_subject before insert or update of subject_id on public.questions
+  for each row execute function private.check_subject('owner_id');
+create trigger check_subject before insert or update of subject_id on public.classes
+  for each row execute function private.check_subject('teacher_id');
+
 -- Review -------------------------------------------------------------------------------
 
 -- One action for every kind of academic record. Which source was compared is part of the record.
@@ -657,8 +678,11 @@ language sql stable security definer set search_path = '' as $$
     select s.code, s.name, v.from_year, v.institution_id, p.university_id
     from public.subjects s join public.syllabus_versions v on v.id = s.syllabus_version_id
     join public.programmes p on p.id = v.programme_id
-    where case when p_subject is not null then s.id = p_subject
-      else v.id = (select e.syllabus_version_id from public.student_enrolments e where e.user_id = p_user) end
+    -- One value, so that the database can look it up instead of reading all papers.
+    where v.id = (select case when p_subject is not null
+        then (select x.syllabus_version_id from public.subjects x where x.id = p_subject)
+        else (select e.syllabus_version_id from public.student_enrolments e where e.user_id = p_user) end)
+      and (p_subject is null or s.id = p_subject)
   )
   select distinct s.id from own o
   join public.subjects s on s.code = o.code and s.name = o.name
