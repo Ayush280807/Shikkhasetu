@@ -13,6 +13,18 @@ Run on 24 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, 
 
 No real AI model, speech service, email or hosted project was part of these tests.
 
+## Checked on the live site, with version 0.12
+
+| What                   | Result                                                                                   |
+| ---------------------- | ---------------------------------------------------------------------------------------- |
+| Database update        | All 16 migrations applied. The account, 2,490 papers and 3,879 questions are still there |
+| Public pages in Chrome | 18 page audits, 179 pages for search engines and 49 links passed                         |
+| Access rules           | Every table has Row Level Security. Five private tables refuse visitors                  |
+| Backend                | All seven functions refuse requests without a log-in                                     |
+| Timer                  | 28 runs in the first half hour, all successful                                           |
+
+The first check found that the finished pages of the universities had no heading for search engines. This was corrected the same day. Everything behind the log-in, the AI and the reading of news have not been tried on the live site.
+
 ## Checked on the live site, with version 0.10
 
 These checks belong to version 0.10.
