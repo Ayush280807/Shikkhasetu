@@ -1,0 +1,143 @@
+# Units and topics of the papers of ku-political-science. See ../README.md for the format.
+
+= Pol-M-T-1
+1 | What is Politics? |  |
+2 | Key concepts I |  | State; Nation; Sovereignty (Monistic and Pluralistic); Power and Authority types and linkages
+3 | Key concepts II |  | Liberty; Equality
+4 | Key concepts III |  | Rights; Justice (with special reference to Rawls); Freedom
+5 | Key concepts IV |  | Democracy (with special reference to David Held); Authoritarianism
+6 | Key concepts V |  | Citizenship
+
+= Pol-M-T-2
+1 | Approaches I |  | Normative; Legal-Institutional; Functionalism
+2 | Approaches II |  | Liberalism; Social Welfarism; Neo-Liberalism
+3 | Approaches III |  | Feminist
+4 | Marxian approach |  | Dialectical Materialism and Historical Materialism
+5 | Key ideas |  | State; Class and Class Struggle; Surplus Value
+6 | Party |  | Democratic Centralism; Lenin-Rosa Luxemburg debate; Revolution--- Lenin and Mao Hegemony and Civil Society; Gramsci
+
+= Pol-M-T-3
+1 | Ancient Indian Political ideas |  | Overview; Ideas on Brahmanic and Shramanic traditions
+2 | Shantiparva with special reference to Rajdharma |  |
+3 | Buddhist political thought |  | Kingship and the relations between politics and Ethics
+4 | Kautilya's Political Thought |  | Saptanga Theory of State; Mandala Theory and Diplomacy
+5 | Medieval Political Thought in India |  | Broad outline- Zia Barani; Good Sultan and Ideal Polity; Principle of Syncretism
+6 | Abul Fazl |  | Governance and Administration; Kabir; Syncretism
+
+= Pol-M-T-4
+1 | Rammohan Roy |  | Views on rule of law; Rights; Freedom of thought and social justice
+2 | Vivekananda |  | Views on Cultural nationalism; Society and Education
+3 | Syed Ahmed Khan and Iqbal |  | Views on colonialism and nationalism
+4 | Rabindranath Tagore |  | Critique of Nationalism and his views on Internationalism
+5 | M.N.Roy |  |
+6 | B.R |  | Ambedkar; Views on social justice and Constitutionalism
+7 | Pandita Ramabai |  | Her views on Gender & Social Justice
+8 | Pt. Nehru |  | Views on Socialism
+9 | Ram Manohar Lohia |  | Views on Socialism
+
+= Pol-M-T-5
+1 | International Relations |  | Outline of its evolution as academic discipline; What is International Relations Theory?
+2 | The Great Debates in the discipline of International Relations |  | First; Second and Third
+3 | Mainstream International Relations Theories |  | Classical Realism and Neo-Realism (b); Liberalism and Neo-Liberalism (c) Marxian
+4 | National Power |  | Elements and Limitation; Balance of Power- Devices of maintaining Balance of Power- Collective Security
+5 | Foreign Policy |  | Instruments of foreign policy- Diplomacy; Propaganda and Foreign Aid
+
+= Pol-M-T-6
+1 | Background of Western Political Thought |  | Brief Outline with special reference to Stoics and Sophists of ancient Greece
+2 | Plato |  | Philosophy and Politics- Theory of Forms; Justice; Philosopher King/Queen Communism- Women and Guardianship- Critique of Democracy; Censorship
+3 | Aristotle |  | Classification of Governments- Man as a Zoon Politikon- Justice Citizenship
+4 | Medieval Theological Thought |  | Basic Features; Conflict between Church and State; Contribution of St. Augustine; St. Thomas Aquinas and Marsiglio of Padua
+5 | Machiavelli |  | Virtue & Vice; Morality and Statecraft; Religion- Republicanism
+
+= Pol-M-T-7
+1 | Approaches to the study of Indian Politics and Nature of the State in India |  | Liberal; Marxist and Gandhian
+2 | Indian Constitution |  | Basic Features; Debates on Fundamental Rights and Directive Principles of State Policy
+3 | Union Executive |  | President and Vice-President; Election; Power and position; Prime Minister; Council of Ministers; Relationship of President and Prime Minister
+4 | Union Legislature |  | Rajya Sabha and Lok Sabha; Composition and functions; Speaker; Judiciary; Supreme Court and High Courts; Compositions and functions
+5 | Religion and Politics |  | Debates on secularism and communalism
+6 | Power Structure in India |  | Role of Caste; Class and patriarchy
+7 | Social Movements |  | Workers; Peasants; Environmental and Women's Movement
+
+= Pol-M-T-8
+1 | Public Administration |  | Nature and Scope; Difference between Private and Public Administration; Evolution of the Discipline of Public Administration
+2 | Classical Theories of Administration |  | Classical Theory; (Fayol, Urwick and Gulick) Scientific; Management Theory (F.W.Taylor) Bureaucratic Theory; (Max Weber) and Human Relations Theory (Mayo)
+3 | Neo-Classical Theories of Administration |  | Elton Mayo and Human Relations Theory; Decision making with special reference to H.Simon
+4 | Contemporary Theories of Administration |  | Ecological Approach of Fred Riggs; Innovation and Entrepreneurship of Peter Drucker
+5 | Public Policy |  | Concept and Relevance; Approaches to the Study of Public Policy; Public Policy Formulation; Implementation and Evaluation
+6 | Major Approaches in Public Administration |  | New Public Administration; New Public; Management; New Public Service Approach and Good Governance
+
+= Pol-M-T-9
+1 | The Nature and Scope of Comparative Government |  | Distinction between Comparative; Politics and Comparative Government- Going beyond Euro centrism
+2 | Major approaches to the study of comparative politics |  | New Institutionalism; Political Economy--- origin and key features
+3 | Colonialism and Decolonization |  | Meaning; Context; Forms; Anti-colonial struggles and process of decolonization
+4 | Socialism |  | Meaning; Growth and Development
+5 | Comparative study of the Constitutional Developments and Political Economy |  | Britain; Brazil; Nigeria and China
+
+= Pol-M-T-10
+1 | Contemporary Global Issues I |  | Proliferation of Nuclear Weapons- Arms race; Arms control and Disarmament Policy; PTBT; NPT and CTBT; Ecological Issues; Historical Overview of International Environmental Agreements; Climate Change- Global Commons Debate
+2 | Contemporary Global Issues II |  | Understanding Globalization and Its alternative Perspectives; Debates on Sovereignty and Territoriality; Cultural and Technological Dimensions of Globalization; Political Economy of International Relations
+3 | Contemporary Global Issues III |  | Terrorism & International System; Conceptual Framework; Challenges to Global Security; Post 9/11 Developments; Counter Terrorist Strategies and War on Terror; Human Rights; Politics of human rights promotion; UN and Human Rights- Human Security- Migration
+4 | Cold War and its evolution |  | Different Phases- Collapse of USSR and End of Cold War- Emergence of Third World; Pan Africanism; Post-Cold War Developments; Overview
+5 | Europe in transition |  | European Union; Brexit (overview)
+6 | Major regional organizations |  | ASEAN; OPEC; SAFTA; SAARC and BRICS
+
+= Pol-M-T-11
+1 | Definition, scope and subject matter-social bases of politics |  |
+2 | Social Stratification and Politics |  | Caste; Class and elite
+3 | Power, Influence, and Authority |  |
+4 | Political Culture |  | Meaning; Nature and types
+5 | Political Socialization |  | Meaning and agencies
+6 | Political Development and Political Modernization |  |
+
+= Pol-M-T-12
+1 | Thomas Hobbes |  | Materialism; Human Nature & Sovereignty- John Locke; Natural; Rights and Property- JJ Rousseau; Concept of General Will; Local or Direct Democracy; Origin of Inequality
+2 | Immanuel Kant –Enlightenment and Moral Freedom |  | Hegel; Dialectics; Civil; Society and State
+3 | J.S |  | Mill- Liberty; Suffrage; Subjection of Women; Right of minorities; Utility principles
+4 | Mary Wollstonecraft |  | Women and Paternalism- Critique on Rousseau's idea on educationlegal rights
+5 | Alexandra Kollontai |  | Winged and Wingless Eros; Proletarian women; Socialization of housework; Disagreement with Lenin
+
+= Pol-M-T-13
+1 | What is Research? |  | Definition of Research; Characteristics of Research; Types of Research; Major Paradigms of Research; Positivism; Interpretivism and Critical Theory; Research Methodology vs Methods
+2 | Literature Review |  | Importance of Review of Literature in Research; Procedure of Conducting a review of Literature; Writing up the literature reviewed
+3 | Formulating a Research Problem |  | What is a Research Problem? The importance of Formulating a Research Problem; Sources of Research Problems; Steps in Formulating a Research Problem; Establishing Operational Definitions
+4 | Identifying Variables |  | Definition of a Variable; Difference between Concept and Variable; Scope of Concept; Clarity of Concepts; Types of Variables; Types of Measuring Scales
+5 | Hypothesis |  | Definition of Hypothesis; Types of Hypothesis; Functions of Hypothesis Characteristics of Hypothesis; Constructing a Hypothesis; Testing a Hypothesis; T-test and ztest
+6 | Conceptualising a Research Design |  | Definition of Research Design; Functions of Research Design; Difference between Research Design and Study Design; Types of Study Design; Cross-Sectional Study Design; Retrospective Study Design; Experimental Study Design
+
+= Pol-M-T-14
+1 | South Asia as a region |  | Historical and Colonial Legacies; Geopolitical dimensions
+2 | Politics and Governance |  | Regime Types; Democracy; Authoritarianism; Monarchy b Emerging Constitutional practices; Federal experiments in Pakistan; Constitutional debate in Nepal and Bhutan; Devolution debate in Sri Lanka
+3 | Socio-Economic Issues |  | Identity politics and economic deprivation; Challenges and Impact (case studies of Pakistan, Bangladesh, Nepal, Sri Lanka)
+4 | Regional Issues and Challenges |  | SAARC; Problem and prospects; Terrorism; Migration
+
+= Pol-M-T-15
+1 | Public Policy |  | Meaning and Nature; Origin; Basic features; Importance; Different types
+2 | Models for Public Policy Analysis |  | Institutional Model; Elite Theory; Incremental; Model; Public choice Model; Systems Model and Rational Policy Making Model
+3 | Determinants of Public Policy |  | Political Parties; Interest Groups; Mass Media; Social; Movements and International Agencies
+4 | Values in Public Policy-Bridge between Politics and Policy |  |
+5 | Globalization and Policy Making |  | Capacity of the State
+6 | Public Policies in India with reference to Health, Education |  | Public Policies in India with reference to Health; Education; Food Security and Environment
+
+= Pol-M-T-16
+1 | Analysis of Data |  | Qualitative Research versus Quantitative Research- Main Features; Strategies and Techniques for managing Quantitative Data
+2 | Methods of Data collection |  | Concept of Sampling; Types of Sampling; Principles of Sampling; Sample size; Sampling Frame; Determining the sample size; Non-response and Sampling Error Concepts; Population; Parameter and Statistical population
+3 | Instruments of Data collection |  | Primary versus Secondary Data- Primary data collection Instruments; Observation; Interview
+4 | Reliability and validity of research Instrument |  | Concept of Validity; Types of Validity- Face and Content Validity; Concurrent and Predictive Validity; Construct Validity; Concept of Reliability; Factors affecting Reliability of a research instrument; External Consistency Procedures and Internal Consistency Procedures
+
+= Pol-M-T-18
+1 | Human Rights and Duties |  |
+2 | Human Rights and Working Class, Farmers, Migrant Workers and Refugees in India |  | Labour Problems in India; Bonded Labour; Violations of Rights of Refugees in India; World Trade Organization and Labour Rights in India; Impact of Liberalization and Privatisation on Human Rights of Laborers in India; Special Laws; Institutions and policies for protection of Working Class and Refugees in India
+3 | Human Rights and Women in Contemporary Indian Society |  | Patriarchy and oppressive social custom; Gender discrimination and offences against women like domestic violence; Female foeticide; Child Marriage; Sexual harassment in private and public domain; Prostitution; Special Laws; Institutions and policies for protection of women in India
+4 | Human Rights and Children in Contemporary Indian Society |  | Child Labour; Child dropout and illiteracy; Child abuse inside and outside home; Street children; Child trafficking; Juvenile delinquency; Special Laws; Institutions and policies for protection of children in India
+5 | Human Rights and Minority Groups in India |  | Caste and Discrimination; Untouchability; Dalit Rights; Rights of Indigenous People and Tribal's in India; Rights of ethnic and religious Minority groups; Human Rights Issues of the Sexually Minority Groups; Institutions and policies for protection of minority groups in India
+6 | Ecological and Environment Rights |  | Right to a healthy Environment & principle of Sustainable Development; Biodiversity; Forest rights; Animal rights in India; Environment vs Development debate; Special Laws and Policies for protection of Environment in India
+
+= Pol-M-T-19
+1 | A Few Important Central Ministries |  | Ministries of Home; Finance and External Affairs
+2 | Planning Process in India-The Planning Commission and its rise and decline-National |  | Development Council-Finance Commission
+3 | Bureaucracy in India |  | Generalist-Specialist (Technocrat) controversy
+4 | Personnel Administration in India-Role of UPSC |  |
+5 | Legislative Control over Administration-The Public Accounts Committee-The Estimates |  | Committee
+6 | Forms of Public Sector in India-Patterns of Management |  |
+7 | Judicial Control over Public Administration in India |  |
+8 | Local Self-Government in India-Urban and Rural-Structure and Function |  |

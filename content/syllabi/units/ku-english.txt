@@ -1,0 +1,85 @@
+# Units and topics of the papers of ku-english. See ../README.md for the format.
+
+= MAJ101
+1 | Literary Terms |  | Persona; Genre; Image; Symbol; Epic; Lyric; Novel; Comedy; Tragedy; Irony; Narrative and narratology; Point of view
+2 | Academic Writing |  | Writing process; Conventions of academic writing; Summarizing and paraphrasing; Critical thinking in writing; Argument in writing; Citing resources
+3 | Presentation Skills |  | The audience and the objective; Choice of medium of presentation; Techniques of effective presentation
+
+= MAJ201
+1 | History of English in India |  | Exploration phase (pre 1813); Transportation phase (1813-1835); Consolidation and dissemination; English and the struggle for Swadeshi and Independence; The Official Language Commission and Act; English and Indian languages; Globalization and English
+2 | Use of English |  | Language and its features; Phonetics and phonology; Syntax and semantics
+
+= MAJ301
+1 | Fiction |  | "The Tell-tale Heart" (Edgar Allan Poe); "A Journal of Forty-eight Hours of the Year 1945" (Kylash Chunder Dutt); "Bliss" (Katherine Mansfield); "An Englishman's Home" (Evelyn Waugh); "The White Stocking" (D. H. Lawrence)
+2 | Non-fiction |  | "Of Empire" (Francis Bacon); "The Great Fire" (Samuel Pepys); "Knowledge its own end" (John Henry Newman); "Letter to Lord Amherst" (Rammohun Roy); "The Gettysburg Address" (Abraham Lincoln); "I Have a Dream" (Martin Luther King Jr); "Two Cheers for Democracy" (E. M. Forster)
+
+= MAJ401
+1 | Eighteenth Century |  | Gulliver's Travels (Jonathan Swift); Robinson Crusoe (Daniel Defoe)
+2 | Nineteenth Century |  | Hard Times (Charles Dickens); Jane Eyre (Charlotte Brontë)
+3 | Post 1900 |  | The English Teacher (R. K. Narayan); Things Fall Apart (Chinua Achebe)
+
+= MAJ402
+1 | Classical Criticism |  | Poetics of Aristotle: chapters on action; "The Sentiments", Chapter VI of the Natyasastra
+2 | Neoclassical Criticism |  | The Defence of Poesy (Philip Sidney); An Essay of Dramatic Poesy (John Dryden)
+3 | Romantic Criticism |  | Preface to the Lyrical Ballads (William Wordsworth); "On Naive and Sentimental Poetry" (Friedrich Schiller)
+
+= MAJ501
+1 | History of Early English Language |  | Indo-European languages; Scandinavian influence; Celtic influence; Grimm's Law; Influence of the Norman Conquest; The Great Vowel Shift
+2 | History of Early English Literature |  | Old English: historical outline and socio-cultural history; Old English poetry and prose; Middle English: historical outline; The romance tradition; Middle English drama
+3 | Old and Middle English Texts |  | Hrothgar's speech to Beowulf; Bede's "The Story of Caedmon"; The Vision of Piers Plowman (selection); The Wife of Bath in the General Prologue (Geoffrey Chaucer); The Book of Margery Kempe (selection)
+
+= MAJ502
+1 | Sixteenth Century |  | "Forget not yet" (Thomas Wyatt); "Love, that doth reign" (Henry Howard); Amoretti, Sonnet 29 (Edmund Spenser); Psalm 52 (Mary Sidney Herbert)
+2 | Seventeenth Century |  | Sonnets 116 and 130 (William Shakespeare); "Easter Wings" (George Herbert); "The Retreat" (Henry Vaughan); "To His Coy Mistress" (Andrew Marvell); "On His Blindness" (John Milton); "The Prologue" (Anne Bradstreet)
+3 | Eighteenth Century |  | Mac Flecknoe (John Dryden); "Ode on Solitude" (Alexander Pope); "Robert Bruce's March to Bannockburn" (Robert Burns); "Elegy Written in a Country Churchyard" (Thomas Gray); "Autumn", from The Seasons (James Thomson)
+
+= MAJ601
+1 | Sixteenth Century |  | Dr Faustus (Christopher Marlowe); The Shoemaker's Holiday (Thomas Dekker)
+2 | Seventeenth Century |  | Macbeth (William Shakespeare); Volpone (Ben Jonson)
+3 | Eighteenth Century |  | The Conscious Lovers (Richard Steele); She Stoops to Conquer (Oliver Goldsmith)
+
+= MAJ602
+1 | Nineteenth Century |  | The Importance of Being Earnest (Oscar Wilde); Candida (George Bernard Shaw)
+2 | Before 1950 |  | Riders to the Sea (J. M. Synge); Death of a Salesman (Arthur Miller)
+3 | After 1950 |  | Look Back in Anger (John Osborne); Who's Afraid of Virginia Woolf? (Edward Albee)
+
+= MAJ603
+1 | Nineteenth Century |  | "Ulysses" (Alfred Tennyson); "London, 1802" (William Wordsworth); "Kubla Khan" (S. T. Coleridge); "God's Grandeur" (Gerard Manley Hopkins); "One word is too often profaned" (P. B. Shelley); "To Autumn" (John Keats)
+2 | Before 1950 |  | "The Wild Swans at Coole" (W. B. Yeats); "Neither Out Far nor In Deep" (Robert Frost); "The Negro Speaks of Rivers" (Langston Hughes); "The Hollow Men" (T. S. Eliot)
+3 | After 1950 |  | "The Bus" (Arun Kolatkar); "Crow's Fall" (Ted Hughes); "Revolving Days" (David Malouf); "The Whitsun Weddings" (Philip Larkin); "Dawn at Puri" (Jayanta Mahapatra)
+
+= MAJ701
+1 | Research |  | What research is; Defining a project; Finding useful sources; Engaging your sources; Constructing your argument; Planning a first draft
+2 | Research Writing |  | Drafting your paper; Revising your draft; Writing your final introduction and conclusion
+
+= MAJ702
+1 | Nineteenth Century |  | "The Function of Criticism at the Present Time" (Matthew Arnold); "The Poet" (Ralph Waldo Emerson)
+2 | Twentieth Century |  | "Tradition and the Individual Talent" (T. S. Eliot); "Svaraj in Ideas" (K. C. Bhattacharya)
+3 | Development of Literary Theory |  | Freudian psychoanalysis; Postcolonial criticism
+
+= MAJ703
+1 | Prose |  | "The Cat" (Bankim Chandra Chatterjee); "On Hindu Muslim Cooperation" (Gopal Krishna Gokhale); "The Shroud" (Premchand); "Toba Tek Singh" (Saadat Hasan Manto); "Birthday" (Vaikom Muhammad Basheer); "The Goat Thief" (Perumal Murugan)
+2 | Poetry |  | "What She Said" (Kapilar); "I Say unto Waris Shah" (Amrita Pritam); "Ascertainment of Caste" (Narayana Guru); Gitanjali no. 56 (Rabindranath Tagore); "After a Couple of Days" (Nilmani Phookan); "Banalata Sen" (Jibanananda Das); "Cruelty" (Namdeo Dhasal)
+3 | Novel and Drama |  | Alms in the Name of a Blind Horse (Gurdial Singh); Andha Yug (Dharamvir Bharati)
+
+= MAJ801
+1 | Up to 2000 |  | "On the Teaching of Modern Literature" (Lionel Trilling); "The Death of the Author" (Roland Barthes); "Indian Literature: Notes towards the Definition of a Category" (Aijaz Ahmad)
+2 | After 2000 |  | "How to Recognize a Poem When You See One" (Stanley Fish); "Towards the Formulation of a Common Poetic for Indian Literatures Today" (C. D. Narasimhaiah)
+3 | Schools |  | Marxist criticism; Stylistics
+
+= MAJ802
+1 | Fiction |  | The Leopard (Giuseppe Tomasi di Lampedusa); "Simon's Papa" (Guy de Maupassant); "The Lady with the Dog" (Anton Chekhov); "Samsa in Love" (Haruki Murakami)
+2 | Poetry |  | "Tereus, Procne and Philomela" (Ovid); "The Road to Shu is Hard" (Li Bai); "My tongue begs for the power of speech" (Mirza Ghalib); "To the Reader" (Charles Baudelaire); "Tonight I Can Write" (Pablo Neruda); "Autumn Day" (Rainer Maria Rilke); "Waiting for the Barbarians" (C. P. Cavafy); "A Cloud in Trousers: Prologue" (Vladimir Mayakovsky)
+3 | Play |  | Oedipus Rex (Sophocles); Six Characters in Search of an Author (Luigi Pirandello)
+
+= MAJ803
+1 | Prose: Theory and Fiction |  | A Vindication of the Rights of Woman, Chapter II (Mary Wollstonecraft); Fantomina (Eliza Haywood); "Shakespeare's Sister" (Virginia Woolf); "The Women's Swimming Pool" (Hanan al-Shaykh); "Draupadi" (Mahasweta Devi)
+2 | Poetry and Play |  | "No Coward Soul is Mine" (Emily Bronte); "An Essay on Woman" (Mary Leapor); "I cannot live with you" (Emily Dickinson); "An Introduction" (Kamala Das); A Doll's House (Henrik Ibsen)
+
+= MAJ804
+1 | Visual Arts and Film |  | Preface and Conclusion of Studies in the History of the Renaissance; "Barrenness of the Imaginative Faculty in the Productions of Modern Art" (Charles Lamb); Bhimayana; "The Adoration of the Kings" (William Carlos Williams); "Visual Pleasure and Narrative Cinema" (Laura Mulvey); Pygmalion and My Fair Lady
+2 | Text and Performance |  | "Text and Performance" (Partha Pratim Bandyopadhyay); "On the Knocking at the Gate in Macbeth" (Thomas De Quincey); "The Modern Theatre is the Epic Theatre" (Bertolt Brecht); "Semiotics of Theatrical Performance" (Umberto Eco)
+
+= MAJ805
+1 | Prose |  | "The Relation of the Individual to the Universe" (Rabindranath Tagore); "The Silence of Trees" (Sumana Roy); A Flowering Tree (A. K. Ramanujan); Oil on Water (Helon Habila)
+2 | Poetry and Play |  | "Spring" (William Blake); "To Daffodils" (Robert Herrick); "Digging" (Edward Thomas); "Autumn Birds" (John Clare); "From the Wave" (Thom Gunn); The Fire and the Rain (Girish Karnad)

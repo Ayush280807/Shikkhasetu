@@ -1,0 +1,138 @@
+# Units and topics of the papers of ku-geography. See ../README.md for the format.
+
+= GEOG-M-T-1
+1 | Geotectonics |  | Earth's tectonic and structural evolution with reference to geological time scale; Earth's crust and interior; Internal structure with reference to seismological evidences; Theories of Isostasy; Airy and Pratt; Continental drift theory; Evidences and criticism; Concept of Sea Floor Spreading and Palaeomagnetism; Plate Tectonics; Mechanism and resultant landforms
+2 | Geomorphology |  | Fundamental principles of Geomorphology; Degradation processes; Weathering; Mass wasting and resultant landforms; Theories of landscape evolution; Davis; Penck and Hack; Slope development; Theories of King and Wood; Development of river network and landforms on uniclinal and folded structures
+
+= GEOG-M-T-2
+1 | Population Geography |  | Development of Population Geography; Relation between Population Geography and Demography; Determinants of Population Dynamics; Fertility; Mortality and Migration; Population Composition (Age-Sex and Occupational Structure); Theories of population growth; Malthus and Marx; Demographic Transition Theory (Thompson and Notestein); Migration
+2 | Settlement Geography |  | Development of Settlement Geography; Rural settlement; Site; Situation; Types and pattern; Morphology of rural settlements; Layout-internal and external; Urban settlements; Census definition; Urban agglomeration
+
+= GEOG-M-T-3
+1 | Fundamentals of Remote Sensing |  | Definition and stages of remote sensing; EMR and its spectral ranges; Remote sensing platforms; Satellites and sensors; Sensor resolutions and their applications with reference to IRS and LANDSAT missions; Concept of FCC; Principles of image interpretation (visual and digital); Aerial Photographs; Geometry and photo interpretation keys
+2 | Fundamentals of GIS and GNSS |  | Components and applications of GIS; GIS data structures types; Spatial and non-spatial; Raster and vector; Principles of preparing attribute tables; Data manipulation and overlay analysis; Principles and significance of buffer preparation; Basic concept of GPS; Principles of GNSS positioning and waypoint collection
+
+= GEOG-M-T-4
+1 | Climatology |  | Temperature; Horizontal and vertical distribution; Heat budget of the atmosphere; Inversion of temperature; Types and causes; Circulation in the Atmosphere; Planetary winds; Jet stream; Air mass and front; Origin
+2 | Soil and Biogeography |  | Factors of soil formation; Concept of soil profile; Origin and profile characteristics of Laterite; Podzol and Chernozem soils; Physical and chemical properties of soil; Texture; Structure and moisture; Organic matter and NPK; Principles of soil classification; Genetic and USDA
+
+= GEOG-M-P-5
+1 | Construction of Scales |  | Linear; Comparative; Diagonal and Vernier
+2 | Representation of Data on Map by Proportional Circles, Dots and Spheres |  | Representation of Data on Map by Proportional Circles; Dots and Spheres; Isolpleth and Choropleth methods
+3 | Diagrammatic Representation of Data |  | Bar and Age-sex Pyramid Diagram; Pie Diagram
+4 | Preparation and Interpretation of Climograph, Taylor Hythergraph and Ergograph |  |
+5 | Measures of Concentration |  | Location Quotient
+6 | Proximity Analysis |  | Nearest Neighbour Analysis
+7 | Traversing by Prismatic Compass and Dumpy Level Surveying with One Change Point (profile drawing and contouring) |  |
+
+= GEOG-M-T-6
+1 | Hydrology |  | Scope and content of Hydrology; Global hydrological cycle; Concept and significance; Concept of water budget; Principles of groundwater; Storage; Movement and discharge; Aquifers; Types and issues related to overutilization; Concept of basin hydrology and run off cycle
+2 | Oceanography |  | Relief of oceans; Bottom reliefs of Atlantic; Pacific and Indian Oceans; Composition of ocean water; Temperature; Density and salinity; T-S Diagram; Ocean water movement; Warm and cold currents of Atlantic
+
+= GEOG-M-P-7
+1 | Map Projections |  | Classification; Properties and uses; Concept and significance of UTM projection
+2 | Construction of Projections |  | Simple Conical with One Standard Parallel Projection; Bonne's; Projection; Cyllindrical Equal Area Projection; Mercator's Projection and Polar Zenithal Stereographic Projection
+3 | Construction and Interpretation of Relief Profiles (Superimposed |  | Topographical Map (SOI, R.F. 1:50,000)
+4 | Preparation and Interpretation of Relative Relief Map and Average Slope Map (Wentworth's |  | Method on a Drainage Basin from Topographical Map SOI, R.F. 1:50,000
+5 | Preparation and Interpretation of Stream Order Maps |  | Basin from Topographical Map (SOI, R.F. 1:50,000)
+6 | Transect Chart |  |
+7 | Geological Map (Horizontal, Uniclinal, Folded and Faulted Structure) |  | Drawing Geological Section and Interpretation of the Map
+8 | Megascopic Identification of Rocks and Minerals |  | Rocks; Granite; Basalt; Dolerite; Shale; Sandstone; Limestone; Conglomerate; Laterite; Slate
+
+= GEOG-M-T-8
+1 | Economic Geography |  | Approaches and Fundamental Concepts of Economic Geography; New Economic Geography and the tenets of Political Economy; Locational Theories; Agriculture (Von Thunen) and Industry (Weber); Determination of market areas; Theories of Losch and Palander; Economic Activities; Primary; Intensive Subsistence Farming
+2 | Geography of India |  | Physical; Geology and Physiographic Divisions; Climate; Drainage; Soil and vegetation; Population; Distribution; Growth and policies; Settlement System; Rural Settlement
+
+= GEOG-M-T-9
+1 | Concept of space in Geography |  | Material space and social space; Spatial process and pattern; Spatial organisation; Spatial relationship; Spatial interaction and spatial integration
+2 | Contributions of Greek, Roman |  | Contributions of Greek; Roman
+3 | Contributions of Arab Scholars in the development of Geography during the medieval period |  |
+4 | Transition from Cosmography to Scientific Geography |  | Contributions of Bernard Varenius and Immanuel Kant
+5 | Dualism and Dichotomies |  | Physical and Human Geography; Regional and Systematic Geography; Determinism and Possibilism; Ideographic and Nomothetic
+6 | Contributions of Alexander von Humboldt and Carl Ritter to the foundation of Modern Geography |  |
+7 | Contributions of Friedrich Ratzel, Ferdinand von Richthofen |  | Contributions of Friedrich Ratzel; Ferdinand von Richthofen; Alfred Hettner to the foundation of Modern Geography
+8 | Schools of Geographical thought |  | French; British and American
+9 | Evolution of Geographical thought in India since 20 century |  |
+10 | Positivism and Quantitative Revolution in Geography |  |
+11 | Critical Revolution in Geography, Humanistic, Behavourial |  | Critical Revolution in Geography; Humanistic; Behavourial; Radical and Welfare approaches in Geography
+12 | Feminism and Feminist Geography, Postmodernism and Postmodern Geography |  |
+
+= GEOG-M-P-10
+1 | Nature and classification of data |  | Discrete and Continuous Data; Spatial and Non-spatial data; Population and Samples; Scales of Measurement; Nominal; Ordinal; Interval and Ratio; Sources of Data
+2 | Tabulation and Formation of Statistical Tables and Graphical Representation |  | Histogram; Frequency Polygon; Frequency Curve and Ogives
+3 | Measures of Central Tendency |  | Mean; Median and Mode
+4 | Measures of Dispersion |  | Mean Deviation; Standard Deviation and Coefficient of Variation
+5 | Concept of Probability and Normal Distribution, Skewness |  | Concept of Probability and Normal Distribution; Z-score
+6 | Sampling |  | Sampling plans for spatial and non-spatial data; Sampling distributions; Sampling estimates for large and small samples tests involving means and proportions
+7 | Correlation and Regression Analysis |  | Rank Correlation and Product Moment Correlation; Scatter; Diagram and Linear Regression using Least Square method; Residuals from Regression
+8 | Time Series Analysis |  | Time Series Components; Moving Mean method; Least Square method
+
+= GEOG-M-T-12
+1 | Nature, scope and content of Environmental Studies in Geography |  |
+2 | Concept of resource-population relationship |  |
+3 | Types and significance of worldwide contemporary major environmental issues |  |
+4 | Concept of ecological foot print; Concept of environmental migration |  |
+5 | Concept of sustainable development and Sustainable Development Goals |  |
+6 | Role of IUCN, UNDP, UNEP, IPCC and UNFCCC |  |
+7 | Concept of participatory management of forest |  | Agro forestry; Social forestry and JFM
+8 | Wildlife conservation and management |  | Sanctuaries; National Parks and Biosphere; Reserves w
+9 | Dams and development |  | Displacement and rehabilitation issues
+10 | Environmental implications of River Linking Project |  |
+11 | Tourism industry and environment |  | Issues and challenges
+12 | Environmental movements in India with special reference to Chipko |  | Silent Valley
+
+= GEOG-M-T-13
+1 | Social Geography |  | Nature; Scope and content; Social processes and spatial form; Conceptual framework; Elements of social structure; Caste; Class; Religion; Race; Concept of space
+2 | Cultural Geography |  | Scope and content of Cultural Geography; Development of cultural geography; Role of technology for the evolution of culture; Cultural hearth and realm; Cultural diffusion; Process and types; Popular cultures; Folk culture and its revival; Concept of cultural landscape and cultural ecology
+
+= GEOG-M-P-14
+1 | Visual Aerial Photograph interpretation |  | Identification and delineation of physical and cultural features with stereoscope
+2 | Visual image interpretation |  | Identification and delineation of physical and cultural features from satellite images
+3 | Georeferencing of maps and images |  | Features digitization from topographical sheets; Google Earth images and other maps
+4 | Radiometric correction of satellite data |  |
+5 | Image classification (un-supervised and supervised) |  |
+6 | Preparation and interpretation of hazard maps applying Geoinformatics |  | Flood; Cyclone and land slide
+7 | Mapping of spatial and temporal variations of land use and land cover applying Geoinformatics |  | Water bodies; Agriculture and settlement
+8 | Terrain analysis using Digital Elevation Model |  | Relief; Slope; Aspect; Contour
+
+= GEOG-M-T-15
+1 | Regional Planning |  | Concept of region; Type and delineation; Formal; Functional and planning regions; Types of planning; Principles and techniques of regional planning; Needs of regional planning; Multi level planning in India; Concept of metropolitan and urban agglomerations; Metropolitan planning
+2 | Regional Development |  | Development; Meaning; Growth versus development; Changing concept of development; Concept of underdevelopment; Theories and models for regional development; Growth pole model of Perroux; Cumulative causation (Myrdal); Core periphery (Hirschman, Rostow and Friedman); Concept and indicators of regional imbalances in India
+
+= GEOG-M-T-16
+1 | Research in Geography |  | Meaning; Types and significance
+2 | Approaches and perspectives of Geographical Research |  | Inductive and Deductive; Quantitative and Qualitative
+3 | Significance of literature review and identification of research gap |  |
+4 | Formulation of research design |  |
+5 | Defining research problem |  | Research materials and methods
+6 | Methods of Sampling; Sample Size and Sample Design |  |
+7 | Research Ethics with special reference to Plagiarism |  |
+8 | Structure of research report |  | Title; Acknowledgement; Abstract and Keywords; Introduction; Literature Survey; Methodology; Results and Discussion and Conclusion
+9 | Referencing style and preparation of Bibliography (APA style) |  |
+
+= GEOG-M-P-17
+1 | Differences between Spatial and Non-spatial data |  | Tabulation and formation of statistical tables
+2 | Sampling |  | Sampling plans for spatial and non-spatial data; Sampling distributions
+3 | Correlation and Regression Analysis |  | Rank correlation and Product Moment correlation
+4 | Regression |  | Residuals from regression; Exponential regression
+5 | Hypothesis testing |  | Null and Alternative hypotheses; Level of significance; Type-I and II errors
+6 | Test of Significance |  | Student's t-test and Chi-square test
+7 | Time Series Analysis |  | Time series components
+
+= GEOG-M-T-18
+1 | Political Geography |  | Nature; Scope and approaches of Political Geography; Boundaries; Frontiers and Buffer-Zones; Elements and types of States; Concept of Nation-State; Heartland and Rimland theories; Concept of State after Ratzel and Marx; Core-periphery concept; Colonialism
+2 | Contemporary Issues in Geopolitics |  | Concept of Geopolitics; Application of tools in Geopolitics (maps, propaganda, perception and strategy); Politico-economic Blocs; SAARC; NATO; OPEC and BRICS; Geopolitical significance of international water disputes; India and its neighbouring countries; Geopolitics of petroleum; Geopolitics of South Asia
+
+= GEOG-M-T-19
+1 | Welfare Geography and Social Well Being |  | Approaches and development
+2 | Geography of development and political economy |  |
+3 | Concept of deprivation and poverty |  | Measures and factors of spatial variation of poverty in India
+4 | Social deprivation |  | Education and health with reference to India
+5 | Marginalisation and differential participation in development in India |  | Gender perspectives
+6 | Dimension of food security |  | Food availability; Affordability and accessibility; Malnutrition and its measures; Nutritional security in India
+7 | Economic development and labour welfare in India |  |
+8 | Concept of Quality of Life |  | Indicators of Social Well-being after Knox and Smith
+9 | Social welfare schemes in India |  | Sarva Shiksha Abhiyan (SSA) and National Rural Health; Mission (NRHM)
+10 | Concept of HDI, GEM and their measures |  |
+11 | Global Hunger Index |  | Measures and spatial variations at global scale
+12 | Economic development and ecological crisis |  |

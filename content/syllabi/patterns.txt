@@ -1,0 +1,44 @@
+# How the written examination of the major papers is built, only where the document says it for all of them.
+# = course | full marks | minutes, if printed
+# name | marks of one question | questions in the paper | questions to answer
+
+= cu-philosophy | 75 |
+Short | 5 | 4 | 2
+Medium | 10 | 4 | 2
+Long | 15 | 5 | 3
+
+= cu-botany | 75 |
+Short answers | 2 | 9 | 6
+Short notes | 5 | 5 | 3
+Long answers | 12 | 6 | 4
+
+= cu-statistics | 75 |
+Objective | 2 | 8 | 5
+Short answers | 5 | 6 | 4
+Broad answers | 15 | 5 | 3
+
+= cu-sociology | 75 |
+Short answers | 5 | 8 | 6
+Long answers | 15 | 5 | 3
+
+= cu-bba-2026 | 75 |
+Group A, objective | 2 | 16 | 10
+Group B, short answers | 5 | 8 | 5
+Group C, long answers | 10 | 5 | 3
+
+= ku-sericulture | 40 |
+Short | 2 | 8 | 5
+Medium | 5 | 4 | 2
+Long | 10 | 4 | 2
+
+= wbsu-mathematics | 50 |
+Short answers | 2 | 8 | 5
+Broad questions | 8 | 8 | 5
+
+= wbsu-electronics | 50 |
+Group A | 2 | 8 | 5
+Group B | 8 | 8 | 5
+
+= wbsu-political-science | 50 |
+Short | 5 | 4 | 2
+Long | 10 | 8 | 4

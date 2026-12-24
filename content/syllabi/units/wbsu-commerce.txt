@@ -1,0 +1,147 @@
+# Units and topics of the papers of wbsu-commerce. See ../README.md for the format.
+
+= BCMDSC101T
+1 | Introduction [15 |  | Basic Accounting Equation; Accounting Cycle; Bases of Accounting; Cash Basis & Accrual Basis; Accounting Concepts & Conventions; Entity; Money Measurement Concept; Periodicity; Going Concern; Consistency
+2 | Final Accounts of Trading Concern | 15 | Preparation of Final Accounts of Profit Seeking Organisation (Advance Level)
+3 | Accounting for Special Sales Transaction | 15 | Consignment; Basic Features; Recording in the books of Consignor; At cost & at invoice price; Valuation of Unsold Stock; Ordinary Commission; Special Commission; Del Credere Commission (with or without Bad Debt); Valuation of normal loss and abnormal loss; Concept of Consignment Debtors
+4 | Sectional and Self balancing Ledger | 5 | Concept of Sectional balancing; Self balancing ledger; Recording process; Preparation of adjustment accounts
+5 | Insurance claim for Loss of Stock and for Loss of Profit | 10 | Loss of Stock; Concept of under insurance and average clause; Computation of claim; Consideration of unusual selling line; Price reduction; Loss of Profit; Insured and uninsured Standing charges; GP rate; Short sales and increased cost of working
+
+= BCMDSC202T
+1 | Basic Concepts and Definitions under IT Act | 10 | Concept of direct and indirect taxes; Definitions; Assessment year; Previous year; Person; Assessee; Income; Sources of income; Heads of income; Gross total income
+2 | Income under the Head 'Salaries' | 15 | Computation of income under the head 'Salaries' including treatment of retirement benefits
+3 | Income from House Property | 10 | Computation of income under the head 'Income from House Property'
+4 | Profits and Gains from Business or Profession | 15 |
+5 | Capital gains and Income from other sources | 10 | Computation of income under the head; Capital gains; Meaning and types of capital assets; Basic concept of transfer; Computation of STCG and LTCG; Exemption u/s 54; Income from other sources (excluding deemed dividend)
+6 | Computation of Total Income a) Set-off and carry forward of losses | 15 | Deductions from GTI; Basic concepts; Deductions under section 80C
+
+= BCMDSC303T
+1 | Material Accounting and control of purchases, storage | 10 | Costs and issue of materials; Techniques of inventory control various stock levels, Economic Ordering Quantity and ABC; Analysis; Physical verification; Overview of methods of pricing of materials issues; FIFO; LIFO and Weighted; Average price method; Valuation of materials as per CAS; Accounting treatment of losses— Wastage
+2 | Piece rate, time rate); Concept and treatment of idle time and overtime | 15 | Main Principles for a sound 26 system of wage incentive schemes; Methods
+
+= BCMDSE404T
+1 | Basic Mathematics for Finance | 20 | Functions and their types; Linear; Quadratic; Polynomial; Exponential; Logarithmic; Concepts of limit and continuity of a function; Concept of Differentiation; Rules of Differentiation; Simple Standard Forms
+2 | Matrices and Determinants | 10 | Definition of a Matrix; Types of Matrices; Equality; Addition; Subtraction; Multiplication; Transpose of a Matrix; Determinant of a Square Matrix; Values of determinants up to third order; Properties of Determinants
+3 | Set Theory and Probability | 5 | Definition of Set and it's presentation; Different types of Sets; Null Sets; Finite & Infinite Sets; Subjects; Universal Set; Power Set; Set Operations; Laws of Algebra of Sets; Venn Diagram
+4 | Basics of Statistics | 5 | Collection; Classification of Data; Primary & Secondary Data; Tabulation of Data; Graphs and Charts; Frequency Distribution; Diagrammatic Presentation of Frequency Distribution
+5 | Measure of Central Tendency & Dispersion | 15 | Measures of Central Tendency including arithmetic mean; Geometric mean and harmonic mean; Properties and applications; Mode and median; Measures of Variation; Absolute and relative; Range; Quartile deviation and mean deviation; Variance and Standard Deviation; Calculation and properties
+6 | Bivariate Analysis | 10 | Meaning; Measurement; Simple Linear Regression Analysis; Regression Equations and Estimation; Relationship between Correlation and Regression Coefficients
+7 | Time-based Data | 10 | Index Numbers and Time-Series Analysis; Meaning and uses of Index Numbers; Construction of Index Numbers; Aggregative and average of relatives; Simple and weighted; Components 0f time series; Additive and multiplicative models; Trend analysis
+
+= BCMDSE405T
+1 | E-Commerce 35 |  |
+2 | Introduction | 10 | E-Commerce; Meaning; Nature; Concepts; Merits and Demerits of E-commerce; Role of e-commerce; Importance; Elements
+3 | E-commerce business models | 10 | Business to Consumer (B to C); Business to Business (B to B); Business to Government (B to G); Consumer to Consumer (C to C); Consumer to Business (C to B)
+4 | Digital Payment | 15 |
+5 | New Trends in E-Commerce | 5 | Social Commerce; Features; Digital Marketing; Methods; Limitations
+6 | Business Communication |  |
+7 | Types of Communication | 5 | Formal and informal communication; Grapevine; Characteristics of corporate communication; Communication network
+8 | Tools of Communication | 5 | Emergence of Communication Technology; Modern Forms of communication; Email; Video Conferencing Oral Presentation- Importance; Characteristics; Presentation plan; Power Point Presentation; Visual Aids
+9 | Drafting | 15 | Notice; Circular; Resolution & Minutes; Report; CV writing; Business letter writing- Offer letter; Quotation; Status enquiry; Confirmation; Execution
+
+= BCMDSE406T
+1 | Partnership Accounts *] | 25 | Accounting for Dissolution of the Partnership Firm; Insolvency of one or more partners; Consideration of private estate and private liabilities; Piecemeal Distribution [Surplus Capital basis and Maximum Possible Loss basis]; Conversion of Partnership into Limited Company
+2 | Branch Accounting | 15 | Concept of Branch; Types of Branch; Synthetic Method; Preparation of Branch Account; Branch Trading and Profit & Loss Account (at cost and at invoice price); Normal and abnormal losses; Analytical Method; Preparation of Branch Stock Adjustment Account (at cost and at invoice price)
+3 | Hire Purchase and Instalment Payment System | 13 | Meaning; Difference with Instalment Payment System; Allocation of Interest; Partial and Complete Repossession; Concept of Operating and Financial Lease (Theory only)
+4 | Departmental Accounts | 10 | Apportionment of common cost; Preparation of Departmental Trading and Profit & Loss Account; Consolidated Trading and Profit & Loss Account; Inter-Departmental Transfer of goods at cost; Cost plus and at selling price and elimination of unrealized profit
+5 | Investment Accounts | 12 | Preparation of Investment Accounts; Treatment of Brokerage; Cum and ex-interest; Valuation of Investment under FIFO and Average method; Transfer of securities (simple problem)
+
+= BCMDSC407T
+1 | The Indian Contract Act, 1872 | 10 | Contract; Meaning; Characteristics and kinds; Essentials of a valid contract; Consideration (Definition, Types, Rules); Consent; Free consent; Coercion; Undue Influence; Fraud
+2 | The Sales of Goods Act, 1930 | 5 | Contract of sale; Meaning and difference between sale and agreement to sell; Conditions and warranties; Transfer of ownership in goods including sale by a non-owner; Unpaid seller; Meaning; Rights of an unpaid seller against the goods and the buyer
+3 | The Indian Partnership Act, 1932including the LLP Act 2008 | 15 | Partner; Partnership; Nature of Partnership; Types of Partners; Registration of a Partnership Firms and consequences of non-registration; Rights and Duties of Partners; Dissolution of firms; Meaning and grounds; Limited Liability Partnership Act
+4 | The Negotiable Instruments Act, 1881 | 5 | Features; Parties of Negotiable Instruments; Promissory Note; Bill of exchange; Cheque (Definition and Types); Endorsement; Types of Endorsement; Holder and Holder in Due Course
+5 | The Consumers' Protection Act, 1986 | 5 | Definitions; Complaint; Consumer; Consumer Dispute; District Forum; Person; Unfair trade practices; Jurisdiction of District forum; State Commission and National Commission
+6 | Introduction to Company | 5 | Meaning and Definition of Company; Features; Types of Companies (Definition only); One Person Company; Private Company; Public Company; Company limited by Guarantee; Company limited by Shares; Holding Company; Subsidiary Company
+7 | Formation of a Company | 5 | Steps in formation of a Company; Meaning of Promoter & Functions of Promoter (in brief); Incorporation Stage; Meaning; Contents; Forms of Memorandum of Association & Articles of Association and its alteration; Distinction between Memorandum of Association and Articles of Association; Certificate of Incorporation; Subscription Stage; Meaning & contents of Prospectus
+8 | Company Administration & Management | 10 | Director (Definition); Qualification; Disqualification; Appointment; Position; Rights; Duties; Power; Liabilities (In brief); Removal of director
+9 | Share Capital & Debentures | 5 | Share Capital; Meaning; Types of shares; Provisions relating to issue of new shares; Allotment; Forfeiture of shares; Provision for issue of ESOP; Bonus shares; Right shares; Sweat equity
+10 | Corporate Meetings | 10 | Shareholder and Board; Types of Meetings; Annual General Meeting Extraordinary General meeting; Meeting of BOD and other meetings under Section 118 (Definitions only); Requisite of Valid Meeting- Notice; Agenda; Chairman; Quorum; Proxy; Resolutions
+
+= BCMDSC508T
+1 | Computation of Tax Liability [15 |  | Rebate under section 87A; Computation of tax liability of individuals and firms
+2 | Tax Management-I | 5 | Concepts of Tax Evasion; Tax avoidance; Tax planning and Tax Management; Advance payment of tax for individuals; Due dates for advance payment of tax; Due dates of filing returns; Consequences for late filing of return
+3 | GST | 10 | Basic Concepts; Concept of goods and services tax; Preand post-GST indirect tax structure in India; GST council; GSTN; Aggregate turnover; Person; Taxable person
+4 | Customs Duty | 10 | Definition as per Customs Act; Territorial waters; Indian customs waters; Goods; Dutiable goods; Imported goods; Export goods; Taxable event; Different types of customs duties
+
+= BCMDSC509T
+1 | Introduction to Accounting Theory [15 |  | Definition and features of Theory; Classification of theory; Users of Accounting information; Nature of Accounting theory; Origin of Accounting Theory; Framework of Accounting Theory; Functions of Accounting Theory; Various approaches to formulation of Accounting theory; Characteristics of Accounting theory; Characteristics
+2 | Structure of Accounting Theory | 15 | Elements of Structure; Accounting postulates or concepts-Entity Concept; Going Concern Concept; Fund Concept; Monetary measurement concept; Accounting period concept; Financial transaction concept; Matching concept; Theoretical concepts of Accounting-The Proprietary theory; Entity theory
+3 | Assets, Liabilities, Capital and Income | 20 | Asset-Definition Characteristics; Recognition; Classification; Concepts relating to measurement of assets; Relation between asset and liability; Accounting concept of capital; Economic concept of capital; Characteristics and classification of capital; Relation between capital and income; Maintenance of capital
+4 | Fair value Accounting and Depreciation | 15 | Meaning of fair value accounting; Limitations of historic cost accounting; IND-AS 113; Nature and Causes of depreciation; Necessity of providing depreciation; Characteristics and measurement; Depreciation on replacement cost
+5 | Accounting Standards | 10 | GAAP; Financial Accounting Standards; Benefits; Differences between standard and theory; Procedure for issuing accounting standards in India; Need for a global standard; IFRS(concept only); Differences between AS and IND
+
+= BCMDSC510T
+1 | Company Final Accounts |  | Treatment of Transfer to Reserve
+2 | Introduction of Company and Accounting for Shares and Debentures |  | Maintenance of books of accounts 1 including Statutory Books and Annual Return; Forfeiture and Re-issue of Shares- Pro-Rata; Meaning of Debenture; Issue and Redemption of Debenture; Procedures
+3 | Buy back of Shares and Redemption of Preference Shares |  | Bonus Shares
+4 | Valuation of Goodwill and Shares |  | Meaning and Types; Valuation of Goodwill using different 3 methods; Need for valuation of Goodwill; Cum-dividend and Ex-dividend
+5 | Amalgamation, Absorption and Reconstruction of Company |  | Causes of Amalgamation; Business 10 Combination (IndAS-103); Accounting for Amalgamation in the nature of Merger and in the nature of Purchase; Absorption of Company with inter-company investment; Rules and 6; Accounting; Schemes for Internal Reconstruction
+6 | Accounting for Holding Company |  | Legal requirements; Relevant Accounting 2; Standard
+
+= BCMDSC511T
+1 | Introduction | 20 | Auditing; Meaning; Basic principles and techniques; Advantages and limitations; Classification of audit; Audit planning and procedures –relevant documents; Internal control-internal check and internal audit; Vouching and verification of Assets and liabilities (including relevant SAP's)
+2 | Audit of Companies | 25 | Company auditor; Qualifications and disqualifications; Rotation; Removal; Remuneration; Rights and Duties; Auditor's Report; Liabilities of Statutory Auditors under the Companies Act
+3 | Audit Report and Certificate | 15 | Audit Report- Definition; Features; Scope; Value of Auditors Report; Difference between Audit Report and Certificate; Types of Audit Report; Contents of Audit Report as per Companies Act; True and Fair View
+4 | Audit of different Institutions | 15 | Audit of Educational Institutions; Library; Hospital; Club; Hotel; Transport Company and cooperative societies; Audit of Local Govt; Gram Panchayat; Panchayat –Samity and Zilla-Parishad; Municipality and Municipal Corporation
+5 | Special Areas of Audit | 15 | Special features of Cost Audit; Management Audit; Tax Audit; Social Audit; Environmental Audit; Energy Audit
+
+= BCMDSC612T
+1 | Consumer Behaviour | 7 | Utility; Concept and measurements; Indifference curve approach; Budget line; Consumers equilibrium; Income consumption curve; Price consumption curve; Derivation of demand curve for a commodity (normal, inferior, giffen); Price effect; Income effect and substitution effect
+2 | Demand and Supply | 10 | Law of demand and supply; Determinants of demand and supply; Movements vs. shift in demand and supply curve; Exceptions to the law of demand; Market equilibrium; Elasticity of demand and supply; Point; Income & Cross price elasticity of demand; Classification of goods (normal, inferior, giffen)
+3 | Production and Cost | 6 | Production; Production function; Properties of Homogeneous production function; Law of variable proportion; Isoquant; Definition and Properties; Return to scale; Cost; Short run and long run cost curves; Isocost
+4 | Market | 15 | Perfect Competition; Assumptions; Demand and Revenue; Equilibrium of the firm in the short and long run; Supply curve; Monopoly; Short and long run equilibrium; Concept of supply curve under monopoly; Dead-weight loss in monopoly; Price discrimination (b) Imperfect Competition
+5 | National Income | 7 | National income accounting; Concepts of GDP; Real and Nominal National Income; Circular flow of income; WPI and CPI; Measurement of national income; National income and economic development
+6 | Money Inflation & Banking | 10 | Liquidity trap; Measures of money supply; High powered money; Concept of Inflation; Demandpull and cost push inflation; Monetary and fiscal policies to control inflation
+7 | Indian Agriculture | 10 | Problems of Indian agriculture; Land Reforms; Green Revolution and its impact
+8 | Indian Industry | 10 | Industrial Labour; Industrial Sickness; Small Scale and Cottage Industry (Definition only); Role of Public Sector in Industry
+
+= BCMDSC613T
+1 | Financial Management: An Overview |  | Functions of financial management; Profit maximization and wealth maximization; Time value of money; Compounding and discounting; Annuity and perpetuity; Risk-return relationship
+2 | Sources of Finance and Cost of Capital |  | Long-term and short-term sources; Cost of equity; Cost of retained earnings; Cost of debt; Cost of preference shares; Weighted average cost of capital; Marginal cost of capital
+3 | Leverage and Theories of Capital Structure |  | Business risk and financial risk; Operating, financial and combined leverage; EBIT-EPS analysis; Optimum capital structure; Capital structure theories
+4 | Working Capital Management |  | Types of working capital; Determinants of working capital; Operating cycle; Estimation of working capital needs; Financing working capital requirements
+
+= BCMDSC714T
+1 | Financial System | 8 | Meaning and significance; Role of finance in an economy; Components of Financial system; Role of Regulatory Bodies; Structure of Indian Financial System
+2 | Financial Institution | 25 | Commercial Banks; Importance and functions; Structure of Commercial banking system in India; Distinction between Commercial and Central bank; Reserve Bank of India; Functions; Main features of Monetary Policy since independence; Development Banks; Major Development banks and their functions (IFCI, EXIM Bank, SIDBI, SFCs, and NABARD); Other Financial Institutions
+3 | Financial Market | 25 | Overview of financial markets in India; Money Market; Structure of Indian Money Market; Acceptance Houses; Discount Houses; Call money market; Recent trends of Indian money markets; Treasury Bill Market; Commercial Paper (CP)
+4 | Investors' Protection | 10 | Role of The SEBI; Judiciary & Media
+5 | Financial Services | 7 | Merchant Banks; Functions & Roles; SEBI Regulations; Concept & types; Functions & limitations
+
+= BCMDSC716T
+1 | Activity Based Costing (ABC) |  | Meaning and application of ABC; Difference between ABC and traditional costing; Cost analysis under ABC
+2 | Budget and Budgetary Control System |  | Objectives, merits and limitations; Functional budgets; Fixed and flexible budgeting; Cash budget
+3 | Analysis of Variance | 20 | Standard costs and standard costing; Materials cost variance; Labour cost variance; Overhead cost variance; Sales and profit variances; Reconciliation of standard cost and actual cost
+4 | Cost Volume Profit Analysis and Marginal Costing | 15 | Break-even analysis; Profit-volume ratio; Margin of safety; Marginal cost; Marginal and absorption costing
+5 | Short Term Decision Making under Marginal Costing |  | Profitable product mix; Acceptance or rejection of special orders
+
+= BCMDSC717T
+1 | Introduction to Research Methodology, Research Process |  | Design Definition; Meaning; Features of good research studies; Types of Research Studies; Scientific & non scientific methods; Research Methods & Research Methodology; Selection of the problem; Techniques involved; Need
+2 | Sampling Design & Measurement Scales |  | Some Fundamental Definitions and Need for Sampling; Different types of sampling; Basic concepts of statistic; Parameter; Standard Error; Important Sampling Distributions; Meaning and definition of measurement and scaling; Types of data and measurement scalesnominal; Ordinal
+3 | Methods of Data Collection and Data Analysis |  | Concept of Primary data and secondary data; Methods of Collection of Primary Data; Data Presentation; Tabulation; Charts and Diagrams; Concept of outlier; Detection and Prevention; Reliability and Validity of Data; Data Analysis; Basic Concept
+4 | Tests of Hypotheses |  | Concept of Null hypothesis; Alternative hypothesis; Type-I error; Type-II error; Level of significance and power of a test; Parametric tests (considering univariate single/two /three population set up); Z-test; T-test; F-test; Nonparametric tests
+5 | Interpretation and Report Writing |  | Interpretation; Meaning; Techniques; Precaution; Significance of Report Writing; Steps in Writing Report; Layout and Types of the Research Report; Oral Presentation; Precautions; Procedure of writing Bibliography
+6 | Research and Publication Ethics |  | Principles of Research Ethics; Components of 53 Research Ethics; Plagiarism; Predatory Publications; Role of UGC CARE and other regulatory bodies; Publication Ethics; DOAJ
+
+= BCMDSC818T
+1 | Introduction to Financial Statements Analysis | 20 | Sources of financial information; Parties interested in financial information; Types and components of Financial Statements; Needs for financial statement analysis; Techniques of financial statement analysis; Comparative Statement; Common-size Statement and Trend Analysis; Limitations of these analyses
+2 | Ratios for Financial Statements Analysis | 15 | Classification of financial ratios; Merits and demerits of financial ratios; Computation; Analysis and interpretation of important ratios for measuring; Liquidity; Solvency; Capital structure; Profitability and managerial effectiveness
+3 | Fund Flow and Cash Flow Statements | 10 | Concept of fund; Uses of fund flow statement; Sources and applications; Advantages & limitations of fund flow statement; Difference with fund flow statement; Preparation and presentation of cash flow statement as per relevant Accounting Standard; Analysis and interpretation of the cash flow position
+4 | Valuation | 20 | Valuation of the firm; Discounting of free cash flow accruing to the firm; Constant growth model; Multi-stage growth model; Valuation of Debt; Discounting of free cash flow accruing to the debtholders Valuation of Equity Share; Value and price; Dividend Discount Model; Free cash flow to equity shareholders; Price-Earnings multiple
+5 | Corporate Distress Prediction | 10 | Causes and symptoms of corporate financial distress; Prediction of corporate distress using Altman's Z-score; Multiple discriminant analysis and decision-tree analysis
+
+= BCMDSC819T
+1 | Introduction | 10 | Financial Reporting-Its Importance; Accounting standard and Indian Accounting Standard; Indian Accounting standards and the Companies Act
+2 | Accounting and Reporting of Assets | 10 | Goodwill and other intangible assets; Inventory; Impairment of assets
+3 | Accounting of financial instruments | 20 | Share based payments and Fair value measurements; Recognition; Measurement and disclosure of financial instruments
+4 | Accounting for Business Combinations | 15 | Definition of terms; Recognition and measurement of consideration; Net assets acquisitions; Goodwill; Gains on bargain purchase; Special cases like reverse merger etc
+5 | Accounting for group of companies | 10 | Parent and subsidiary; Associate and joint venture; Consolidation 61 accounting; Equity method of accounting; Consolidation financial statement and separate financial statements
+6 | Conceptual framework for financial reporting and new developments in accounting |  |
+
+= BCMDSC820T
+1 | Introduction to Financial Statements Analysis | 20 | Sources of financial information; Parties interested in financial information; Types and components of Financial Statements; Needs for financial statement analysis; Techniques of financial statement analysis; Comparative Statement; Common-size Statement and Trend Analysis; Limitations of these analyses
+2 | Ratios for Financial Statements Analysis | 15 | Classification of financial ratios; Merits and demerits of financial ratios; Computation; Analysis and interpretation of important ratios for measuring; Liquidity; Solvency; Capital structure; Profitability and managerial effectiveness
+3 | Fund Flow and Cash Flow Statements | 10 | Concept of fund; Uses of fund flow statement; Sources and applications; Advantages & limitations of fund flow statement; Difference with fund flow statement; Preparation and presentation of cash flow statement as per relevant Accounting Standard; Analysis and interpretation of the cash flow position
+4 | Valuation | 20 | Valuation of the firm; Discounting of free cash flow accruing to the firm; Constant growth model; Multi-stage growth model; Valuation of Debt; Discounting of free cash flow accruing to the debtholders Valuation of Equity Share; Value and price; Dividend Discount Model; Free cash flow to equity shareholders; Price-Earnings multiple
+5 | Corporate Distress Prediction | 10 | Causes and symptoms of corporate financial distress; Prediction of corporate distress using Altman's Z-score; Multiple discriminant analysis and decision-tree analysis

@@ -1,0 +1,138 @@
+# Units and topics of the papers of cu-education. See ../README.md for the format.
+
+= DSCC-1
+1 | Concept of Education |  | Narrow and broader concept of education; Aims of modern education with special reference to Delor's Commission; Indian School of Philosophy; Vedic (Samkhya and Yoga) and Buddhism; Western School of Philosophy; Naturalism and Pragmatism
+2 | Factors of Education |  | Child / learner; Influence of heredity and environment on the learner; Teacher; Qualities and duties of a good teacher; Curriculum and co-curricular activities; Concept and types of curriculums; Co-curricular activities and its significance; Educational institutions; Informal (family); Formal (school) and non-formal (media)
+3 | Child Centricism and Play-way in Education |  | Concept of child centricism in education; Definition and Principles; Characteristics and significance of child centricism in education; Concept of play and work; Characteristics of play-way in Education; Kindergarten; Montessori; Project method; Based on above 3 units; EDC/H/IDC (Semester – 1 / 2 / 3)
+4 | Inclusive Education |  | Overview; Meaning of Inclusion and Inclusive Education; Exclusion and Inclusion; Conceptual overview; Obstacles/barriers in Inclusive Education; Elements necessary for creating an inclusive school
+5 | Differently Abled and Disadvantaged Children |  | Differently abled children- Visual; Auditory; Learning Disability; Disadvantaged children; OBC and EWS; Problems of differently abled and socially disadvantaged children; Specific Educational Measures and role of school and society; Based on above 2 units; EDC/H/SEC/1/1 (Semester – 1); Communication Skill
+6 | Introduction to Communication |  | Meaning; Nature and types of communication; Principles of communication; Process of communication; Sender; Encoding; Recipient; Decoding and feedback; Barriers of effective communication
+7 | Listening Skills |  | Principles of listening skills; Types of listeners; Barriers to listening
+8 | Speaking Skills |  | Verbal and non-verbal communication; Public speaking; Extempore; Based on above 3 units
+
+= DSCC-2
+1 | Relation between Psychology and Education |  | Meaning and definition of Education and Psychology and their relationship; Learning; Concept and characteristics; Memorization and Forgetting; Process of memorization; Causes of forgetting and economical ways of improving memorization; Personality; Personality traits (concept and characteristics)
+2 | Stages and types of human development and their educational significance |  | Piaget's cognitive development theory; Erikson's psycho-social development theory; Kohlberg's moral development theory; Vygotsky's social development theory
+3 | Intelligence |  | Concept of intelligence; Definition and Nature; Theories of Intelligence by Spearman; Guilford and Gardener; Types and uses of intelligence tests; Concept of Emotional Intelligence and E.Q; Based on above 3 units; EDC/H/SEC/2/2 (Semester – 2); Aspect of Democratic Citizenship; Have an idea about their duties as citizens
+4 | Rights and duties as citizen |  | Democratic rights; Types (Mention names only); Fundamental Rights; Meaning and Features; Duties of citizenship; Meaning and Principles
+5 | Protection of Children |  | Child protection; Concept and need; Child Rights; Classification and need; Legal actions –POCSO
+6 | Domestic Harmony |  | Domestic violence; Definition and types; Protection of Women from Domestic Violence Act; Basic features; Protection of males in DVA 2005; Based on above 3 units; INTERNSHIP; Time; Summer Recess 2; Duration
+
+= DSCC-3
+1 | Guidance |  | Meaning; Functions; Need; Definitions and Functions; Individual and Group Guidance; Advantages and disadvantages; Need for guidance in secondary schools and requisites of a good school guidance programme; Educational; Vocational; Personal
+2 | Counselling |  | Meaning; Techniques; Importance and Scope; Techniques of Counselling- Directive; Non-Directive; Eclectic; Individual and Group Counselling –Meaning; Importance; Based on above 3 units
+
+= DSCC-4
+1 | Introductory Concept of Sociology of Education |  | Meaning and definition of Sociology of Education; Relation between Sociology and Education; Nature and scope of Sociology of Education
+2 | Social Groups |  | Meaning and definition and types of Social groups; Primary; Secondary and Tertiary; Socialization Process; Role of the family and school in Socialization process
+3 | Social Change and Communication in Education |  | Social Change; Concept and inter-relation with education; Social stratification; Social Mobility and Social Interaction; Social Communication; Concept and Informal agencies; Based on above 3 units; EDC/H/SEC (Semester – 3); Computer Application; Ability to familiarise with basics of computer
+4 | Computer basics |  | Introduction to Computer; Evolution of Computer and Generation of Computers; Classification of Computers; Components of computer system; Memory; Storage devices; Input & Output devices
+5 | Office tools |  | Concept of file and folder; File Access Method; Difference between file and folder; Presentation of tool; Understand the concept of slide shows; Basic elements of a slide; Computer software; Hardware and use of computer in education
+6 | Cyber Safety |  | Safety browsing the web and using social networks; Identity; Protection and proper use; Cyber stalking and cyber-crimes and cyber ethics; Malware; Viruses and adware
+
+= DSCC-5
+1 | Organization |  | Concept of organization; Definition and Principles; Nature and Characteristics of organization; Concept of institutional organization; Differences between Institution & organization
+2 | Organization in educational field |  | Meaning and elements of institutional plant; Features of library and time-table; Features of institutional medical services; Workshop and laboratory
+3 | Educational Planning |  | Meaning; Steps of educational planning; Types and significance of educational planning; Based on above 3 units
+
+= DSCC-6
+1 | Education in India during ancient and medieval period |  | Salient features of Vedic education; Salient features of Brahmanic education; Salient features of Buddhistic education; Salient features of Islamic education
+2 | Education in India before independence |  | Sreerampore trio and their contribution in the field of education; Charter Act; Oriental-occidental controversy; Macaulay Minute and Bentinck's resolution; Adam's report; Woods Despatch; Curzon policy; Basic education; Education Commission (Hunter and Sadler)
+3 | Education in India after independence |  | NEP (only highlights); Based on above 3 units
+
+= DSCC-7
+1 | Introductory concept |  | Concept of Technology; Definition and Importance of technology in education; Need and scope of educational technology; System approachconcept and need; Classification and components of system approach
+2 | Instructional techniques |  | Mass instructional technique; Characteristics and types Learning Management System and Virtual Classroom; Personalised instructional techniques; Characteristics and types (Adaptive Learning System and Intelligent Tutoring System); Difference in teaching and instruction; Models of teachingconcept; Components and significance
+3 | ICT & e-learning |  | Meaning and concept of ICT; E-learning; Nature and characteristics of e-learning; ICT integration in teaching-learning; Massive open online course (MOOC); Different approaches- Project based learning; Co-operative learning and collaborative learning; Based on above 3 units
+
+= DSCC-8
+1 | Western Educators |  | Rousseau; Dewey; Ivan Illich
+2 | Indian Educators |  | Vivekananda; Rabindranath; Begam Rokeya st
+3 | Educators of 21 century |  | P J Abdul Kalam; Nel Nodding; Amartya Sen; Based on above 3 units
+
+= DSCC-9
+1 | Introduction to Inclusive Education |  | Concept and meaning of inclusion; Principles of inclusive education; Importance of inclusive education in today's society
+2 | Strategies of Inclusive Learning for Differently Abled and Disadvantaged Children |  | Differently abled children- Visual; Auditory; Learning Disability; Disadvantaged children; OBC and EWS; Use of teaching-learning materials and Classroom management for diverse learners
+3 | Building Inclusive School Environment and Challenges in Inclusive Education |  | Characteristics of an inclusive school; Role of teachers; Students and parents; Barriers to inclusive education (Social, Infrastructural, Attitudinal) Tutorial; Based on above 3 units
+
+= DSCC-10
+1 | Curriculum development |  | Functions and types of curriculums (knowledge, experience & activity based); Bases of curriculum; Philosophical; Psychological and sociological; Major approaches to curriculum; Behavioural; Managerial; Humanistic
+2 | Content selection |  | Determinants of content selection; Perspectives of knowledge; Culture & need; Curriculum and institution; Revised Bloom's taxonomy; Bruner's theory of instruction
+3 | Evaluation & reform of curriculum |  | Concept & significance of curriculum evaluation; Approaches to curriculum evaluation; Formative & summative; Models of evaluation; Stufflebeam & Taylor; Curriculum reform; Factors & obstacles; NCF -2005; Based on above 3 units
+
+= DSCC-11
+1 | Test, Measurement and Evaluation in Education |  | Test; Need and scope; Measurement and Evaluation; Relation between Test
+2 | Scales of Measurement |  | Scale; Advantage and disadvantage; Types of scale; Nominal; Ordinal; Interval and Ratio; Uses of scales in the field of education
+3 | Evaluation Process |  | Formative and Summative; Types and steps of evaluation; Norm-Referenced Test (NRT) and Criterion Referenced Test (CRT); Based on above 3 units
+
+= DSCC-12
+1 | Concept of Statistics and Descriptive Statistics |  | Concept of Statistics; Uses of Statistics in Education; Organization and presentation of data; Tabulation; Graphical representation Frequency Polygon, Histogram, Ogive – determination of PP & PR; Meaning & measures of Central Tendency- Arithmetic Mean; Median and Mode-their Properties; Calculation and Application; Meaning & measures of Variability- Range; Standard Deviation and Quartile Deviation
+2 | Normal Distribution, Derived Score and Measure of Relationship |  | Concept and uses of Normal Distribution; Divergence from Normality; Skewness and Kurtosis (Concept and Calculation); Derived Scores- Z-Score; T Score and Standard Score (Concept, Calculation and Uses)
+3 | Measure of Relationship |  | Concept and types of linear correlation; Concept of co-efficient of correlation; Computation of Co-efficient of Correlation (Rank Difference and Product Moment method); Interpretation of Co-efficient of Correlation; Uses of Correlation Statistics (Practical); Students are expected to collect relevant data (Bi-variate educational data) from their
+
+= DSCC-13
+1 | Understanding Teaching |  | Concept and nature of Teaching; Characteristic factors affecting teaching; Relation between teaching and training; Phases of teaching; Pre-active; Inter-active; Post-active
+2 | Types of Teaching (Concept and Characteristics) and teaching skill |  | Micro-teaching and Micro lesson; Simulated teaching; Integrated teaching; Developing teaching skills; Introducing a lesson; Use of teaching aids; Illustration and Reinforcement
+3 | Learning Design (LD) |  | Concept and scope of learning design in teaching; Importance of learning design in teaching; Steps of learning design; Qualities of good learning design; Based on above 3 units
+
+= DSCC-14
+1 | Management in Education |  | Educational Management; Scope; Principles of educational management; Characteristics of good management; Difference between organization and management
+2 | Managerial Process and Its Importance |  | Managerial Process; Meaning and functions of management; Elements of management process; Planning; Organizing; Staffing; Directing; Coordinating; Controlling; Motivating
+3 | Leadership |  | Meaning and scope; Types of leadership; Leadership theories; Trait and Behaviour theory; Based on above 3 units
+
+= DSCC-15
+1 | Tools and Techniques of Evaluation |  | Concept of Tools and Techniques; Testing tools i Educational; Psychological; Personality Test- Rorschach Ink Blot Test; Intelligence Test; Stanford; Revision of Binet Scale (1937); Non testing tools; Cumulative Record Card; Anecdotal Record Card
+2 | Criteria of a Good Test and its Construction |  | Concept of Test; Characteristics of a good test (i) Objectivity- Concept (ii) Reliability- Concept; Steps for construction & standardization of Achievement test
+3 | Integrated Approach of Evaluation |  | Curriculum Evaluation; Programme Evaluation; Integrating rational; Formative and summative evaluation; Based on above 3 units
+
+= DSCC-16
+1 | Adjustment, Maladjustment and Problem Behaviour |  | Concept of adjustment and adaptability; Psychodynamic Concept of adjustment; Criteria of good adjustment; Concept of maladjustment; Causes of maladjustment; Aggressiveness; Delinquency; Substance abuse
+2 | Multi-axial Classification of Mental Disorders |  | Concept and symptoms of Schizophrenia; Anxiety disorder; Depressive disorder and personality disorder; Psychoanalysis; Cognitive therapy (Concept only)
+3 | Coping Strategies for stressful situations |  | Stress and Stressors; Definition and Differences; Coping strategies; Need and Types; Healthy way to handle Life Stressors
+
+= DSCC-17
+1 | Peace Education |  | Scope and Aims of Peace Education; Role of Teachers in Promoting Peace education; NCFTE 2009 on Peace Education
+2 | Peace and Non-Violence |  | Factors of Violence; Role of Peace for Non-Violence; Role of Educational Institution in Promoting Peace education
+3 | Value Education |  | Concept of Value Education; Classification and Sources of Values st; Need For Value education in the 21 Century; Fostering Values; Role of Home; Institution and Society; Based on above 3 units
+
+= DSCC-18
+1 | Historical Perspectives of Women Education |  | Contribution of Missionaries; Role of British Govt; Role of Rammohan and Vidyasagar
+2 | Policy Perspective, Committee and Commission on Women Education |  | Radhakrishnan; Mudaliar and Kothari Commission; Durgabai Deshmukh Committee; Hansraj Mehta Committee and Bhaktabatsalam Committee
+3 | Major Constraints of Women Education and Women Empowerment |  | Social; Psychological; Political; Economical; Role of women empowerment in modern society (in brief.); Based on above 3 units
+
+= DSCC-19
+1 | Concept of Life Skills |  | Meaning and concept of life skills; Development of the concept of life skills; Origin of life skill in education
+2 | Classification of life skills |  | Generic Life skillsa Survival skills; Definition and Features b Negotiating skills; Definition and Features c Coping skills; Definition and Features; Problem specific skills; Skills for area specific development
+3 | Training and Techniques |  | Concept of training and techniques for life skill education; Types of training; Stages of life skill education; Based on above 3 units
+
+= DSCC-20
+1 | Concept of Population Education |  | Factors influencing Population -- Sociological; Economic and Psychological; Concepts Related to Population Education- Birth Rate; Death Rate; Morbidity and Migration
+2 | Population Growth and its Impact |  | Growth of Population and Environment; Population Education programmes in India; Problems of Population Education and its Suggestive Measures
+3 | Population Education |  | Scope of population education in the institution; Teacher role in creating awareness of population problems; Role of Mass media; (Newspaper, Radio and T.V) and youth in Population Education Tutorial; Based on above 3 units
+
+= DSCC-21
+1 | Concept of Research and Research Problem |  | Meaning of research and research problem; Types and characteristics of research; Selection and criteria of good research problem
+2 | Review of Related Literature |  | Meaning of literature review; Importance of literature review
+3 | Population and Sampling |  | Population; Sampling; Types of sampling
+4 | Collection, Processing and Analysis of Data |  | Meaning; Characteristics and sources of data; Methods of data collection (Mention the name only) and processing of data; Analysis of data; Meaning and types
+
+= DSCC-22
+1 | Research Design |  | Meaning and need of research design; Features of good research design; Types of Research Design
+2 | Writing the Research Report |  | Meaning and characteristics of Research report; Importance of report writing; Steps in writing the research report
+3 | Research Ethics |  | Meaning and concept of research ethics; Principles of research ethics; Importance of research ethics
+4 | Citation of Research |  | Meaning and types of citation; Key elements of citation; Citation styles (special reference on APA); EDC/H/ 8 (For Honours with Research); Research Internship; Evaluation; Report writing + Viva Voce; Book Review; Curriculum Analysis; Construction of Good Test (under tool development)
+
+= DSC-1
+1 | Basic Concept of Human Rights |  | Nature and concept of Human Rights; Human Values; Dignity; Liberty; Equality; Justice; Unity in diversity; Meaning and significance of Human Rights Education
+2 | United Nations and Human rights |  | Brief history of human rights; National and International perspectives; Universal Declaration of human rights in brief; Duties and limitations
+3 | Human Rights |  | Enforcement Mechanism in India; Human Rights Act; Human Rights Commission; Judicial organs; Role of Supreme court and High court in brief Tutorial; Based on above 3 units
+
+= DSC-2
+1 | Basic concept of teacher education |  | Concept and scope of teacher education; Teacher training Vs Teacher education; Role of NCTE in teacher education
+2 | Development of teacher education in India |  | Historical perspective of development of teacher education in India; Recommendations of Kothari Commission and NPE regarding teacher education; Present System of teacher education in India
+3 | Some Courses for preparation of teacher |  | Pre service and In-service teacher education; Definition and Differences; Orientation and Refresher courses; Definition and Features; Importance of internship in teacher education; Based on above 3 units
+
+= DSC-3
+1 | Concept of open and distance education |  | Meaning and definition of open and distance education; Merits and demerits of open and distance education
+2 | Strategies of open and distance education |  | Mode and strategies of open and distance education; Relationship among non-formal; Correspondence; Distance and open education; Measures for strengthening open and distance education in India
+3 | Status and role of multi-media in open and distance education |  | Present status of open and distance education in India; Role of multi-media in open and distance education; Problems of multi-media in open and distance education; Based on above 3 units; Under-graduate Course Structure (MDC - EDUCATION); Based on NEP; There will be 6 Semesters; Curriculum consists of 8 Core Courses; TH stands for Theory; TU for Tutorial and P for Practical

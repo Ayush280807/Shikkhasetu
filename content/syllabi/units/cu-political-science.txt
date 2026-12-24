@@ -1,0 +1,215 @@
+# Units and topics of the papers of cu-political-science. See ../README.md for the format.
+
+= PLSM-DSCC-1
+1 | Conceptualising the Political; Power and Authority |  |
+2 | State; Nation; Sovereignty |  |
+3 | Law; Liberty; Equality (interrelationships) |  |
+4 | Rights; Justice (main focus on Rawls); Freedom |  |
+5 | Democracy (including classifications of David Held); Authoritarianism |  |
+6 | Political Obligation; Citizenship |  |
+
+= PLSM-DSCC-2
+1 | Evolution of the Indian Constitution |  | Role of Constituent Assembly--- debates (overview); Preamble
+2 | Citizenship |  | Fundamental Rights and Duties; Directive Principles
+3 | Nature of Indian Federalism |  | Union-State Relations
+4 | Union Executive |  | President; Vice-President; Election; Position; Functions (focus on Emergency Powers); Prime Minister; Council of Ministers; Relationship of Prime Minister and President
+5 | Union Legislature |  | Rajya Sabha; Lok Sabha; Organisation; Functions; Lawmaking procedure; Parliamentary procedure; Privileges; Committee System; Speaker
+6 | Government in states |  | Governor; Chief Minister and Council of Ministers; Position and functions; State Legislature Composition and Functions
+7 | Judiciary |  | Supreme Court and the High Courts; Composition and functions; Judicial activism
+8 | Constitutional Amendment |  |
+
+= PLSM-DSCC-3
+1 | Normative; Legal-Institutional; Empirical-Behavioural---Systems Analysis |  | Normative; Legal-Institutional; Structural Functionalism
+2 | Liberalism; Social Welfarism; Neo-Liberalism |  |
+3 | Postcolonial; Feminist |  |
+4 | Marxian approach |  | Dialectical Materialism and Historical Materialism
+5 | Key ideas |  | State (with Relative Autonomy); Class and Class Struggle; Surplus Value; Alienation
+6 | Party |  | Democratic Centralism; Lenin-Rosa Luxemburg debate; Revolution--- Lenin and Mao; Hegemony and Civil Society; Gramsci
+
+= PLSM-DSCC-4
+1 | Politics in India |  | Nature and trends
+2 | Party system |  | Features and trends; Major national political parties in India; Ideologies and programmes; Rise of state centric political parties; Overview; Major political parties in West Bengal
+3 | Interest groups |  | Role of business groups; Working class; Peasants
+4 | Election Commission |  | Composition; Functions; Role; Electoral reforms
+5 | Federal institutions |  | Inter-governmental forums--- Interstate Council; Zonal Councils; Composition; Function; Role Finance Commission
+6 | Civil Service |  | Evolution; Role; Generalist versus Specialist debate; Neutrality issue
+
+= PLSM-DSCC-5
+1 | Role of Religion, Language |  |
+2 | Role of Caste, Tribe, Ethnicity |  |
+3 | Regionalism and sub-regionalism |  |
+4 | Agricultural movements; Industrial working-class movements |  |
+5 | Dalit movements; Women's movements and Gender-based struggles |  |
+6 | Environmental movements; Civil rights movements |  |
+
+= PLSM-DSCC-6
+1 | International Relations as an academic discipline |  | Outline of evolution
+2 | International State System |  | Westphalia and post-Westphalia (overview)
+3 | Cold War and Post-Cold War |  | Emergence and transition
+4 | Intervening Concepts (overview) |  | Development; Third World/Global South c Pan Africanism; Gender; Environment f Terrorism; Migration
+5 | Major Theories I |  | Classical Realism and Neo Realism; Liberalism and Neoliberalism
+6 | Major Theories II |  | Marxist; Dependency; World Systems c Feminist
+7 | Making of Foreign Policy and Diplomacy |  | Stages; Determinants (theoretical orientation)
+8 | Globalization of world politics (theoretical overview) |  | Culture and economy
+
+= PLSM-DSCC-7
+1 | Ancient Indian Political Ideas |  |
+2 | Kautilya |  | Saptanga theory; Dandaniti; Diplomacy
+3 | Medieval Political Thought in India |  |
+4 | Principle of Syncretism |  |
+5 | Modern Indian Thought: Rammohun Roy |  | Pioneer of Indian liberalism; Social justice
+6 | Bankim Chandra, Vivekananda and Rabindranath Tagore |  |
+7 | M. K. Gandhi |  | State; Swaraj; Satyagraha
+
+= PLSM-DSCC-8
+1 | Meaning, Nature, Scope and Evolution |  | Private and Public Administration; Socialist Management principles
+2 | New Public Administration, Comparative Public Administration |  | New Public Administration; Comparative Public Administration; Development Administration; New Public; Management
+3 | Major concepts of administration |  | Hierarchy (b) Unity of Command (c) Span of Control (d) Authority (e) Centralization; Decentralization and Delegation (f) Line and Staff
+4 | Impact of globalization, liberalization and privatization |  | 'Governance'; Evolution since 1990s; Basic attributes
+5 | Views on bureaucracy |  | Marx; Weber
+6 | Ecological approach |  | Riggsian Model
+7 | Administrative Processes |  | Decision making (b) Communication and Control (c) Leadership (d) Coordination; Accountability
+8 | Public Policy |  | Institutions; Actors; Theories and models of policy making; Policy implementation
+
+= PLSM-DSCC-9
+1 | Manabendra Nath Roy |  | Radical Humanism
+2 | Narendra Deva, Ram Manohar Lohia, Jayaprakash Narayan |  | Socialist ideas
+3 | Syed Ahmed Khan and Muhammad Iqbal |  | Views on Colonialism and Nationalism
+4 | Jawaharlal Nehru |  | Views on Socialism and Democracy; Subhas Chandra Bose; Views on Socialism and Fascism
+5 | V. D |  | Savarkar; Muhammad Ali Jinnah; Contested notions of 'nation'
+6 | Jyotiba Phule and Bhim Rao Ambedkar |  | Caste system and Untouchability; Pandita Ramabai; Views on Social Justice
+
+= PLSM-DSCC-10
+1 | Cold War and its evolution |  | Outline; Emergence of Third World; Pan Africanism; Post-Cold War world Overview; Globalization; Conceptions and perspectives
+2 | Europe in transition |  | European Union; Brexit (overview)
+3 | Major institutions of global governance |  | World Bank; WTO--- Overview; Major regional organizations; ASEAN; OPEC; SAFTA; SAARC; BRICS
+4 | India and her neighbours I |  | Pakistan; Bangladesh
+5 | India and her neighbours II |  | Nepal; Bhutan; Sri Lanka
+6 | UNO |  | Background; Major organs--- General Assembly; Security Council and Secretariat (with focus on Secretary General); Role of UNO in peace-keeping; Human rights; Development (Millennium Development Goals and Sustainable Development Goals)
+
+= PLSM-DSCC-11
+1 | Social bases of politics |  | Emergence of Political Sociology
+2 | Political culture and Political socialization |  | Nature; Types and Agencies
+3 | Political participation |  | Concept and Types
+4 | Political development and social change |  |
+5 | Political communication |  | Structures; Functions
+6 | Social stratification and politics I |  | Caste; Tribe
+7 | Social stratification and politics II |  | Class; Elite
+8 | Gender and politics |  | Basic issues
+9 | Religion and politics |  | Varying perspectives
+10 | Electorate and electoral behavior |  | Electorate and electoral behavior (with special reference to the Indian context)
+
+= PLSM-DSCC-12
+1 | Greek Political Thought |  | Main features; Plato; Justice; Communism; Aristotle; State; Classifications of Constitutions
+2 | Roman Political Thought |  | Theories of Law and Citizenship; Contributions of Roman thought
+3 | Medieval Political Thought in Europe |  | Major features
+4 | Contribution of Machiavelli |  | Significance of Renaissance; Political thought of Reformation
+5 | J. Bodin |  | Idea of Sovereignty
+6 | T. Hobbes |  | Founder of science of materialist politics; Human nature; State of Nature; State and sovereignty
+7 | J. Locke |  | Founder of Liberalism; Views on natural rights; Property; Consent
+8 | J. J |  | Rousseau; Views on General Will; Freedom; Democracy; Sovereignty
+
+= PLSM-DSCC-13
+1 | Utilitarianism, Liberty and Republicanism |  | J. Bentham: Utilitarianism; John Stuart Mill: liberty and representative government; Mary Wollstonecraft: republicanism and legal rights
+2 | T. H. Hegel |  | Civil society; State
+3 | T. H. Green and Isaiah Berlin |  | Freedom and obligation; Idea of freedom
+4 | Utopian Socialism and Scientific Socialism |  | Basic characteristics
+5 | Varieties of Non-Marxist Socialism |  | Fabianism; Syndicalism; Guild Socialism
+6 | Anarchism |  |
+7 | Cultural Marxism and Post-Marxism |  | Frankfurt School; Emergence and basic contentions of Post-Marxism
+
+= PLSM-DSCC-14
+1 | Historical backdrop |  | Kautilya's Administrative Thought; Mughal Administration; Colonial legacy; India's Administrative Culture
+2 | Organisation of Union government (PMO |  | District Administration -- Role of District Magistrate
+3 | Major Issues I |  | Ethics and Values in Public Service; Digitalisation of Administration; Role of ICTs
+4 | Major Issues II |  | Citizen-Administration Interface; Gender Equality; Local Self Government; Panchayat; Municipalities; Municipal Corporations; Structure and Functions rd th
+
+= PLSM-DSCC-15
+1 | Evolution of Comparative Politics |  | Scope; Nature and methods of comparisons; Distinctions between comparative government and comparative politics
+2 | Major approaches |  | Features and limitations; New Institutionalism; Political Economy; Origin and Key features; Cultural Approach; Features
+3 | Comparing Regimes |  | Authoritarianism; Meaning and Features; Democracy; Critical Perspective (focus on S P Huntington)
+4 | Forms of Government |  | Unitary system; Features (focus on UK, France); Federal system; Features(focus on USA, Russia)
+5 | Executive in UK, USA, France and PRC |  | Comparative study of the powers and position of the President of USA; France and China; Comparative study of British and French Parliaments
+6 | Legislature in U.K., USA, France and PRC |  | Composition and Functions of legislative chambers; Committee; System in UK and USA
+
+= PLSM-DSCC-16
+1 | India's trajectory of governance |  | Post-independence era to the present; State; Market and Citizens; Impact on public policy--- key issues of equity and access
+2 | Urbanization |  | Key issues--- urban growth and urban development; Challenges--- poverty; Transport and housing National Commission on Urbanization; Jawaharlal Nehru National Urban Renewal Mission
+3 | Rural development |  | Evolution; Nature; Strategies and Scope; Causes of rural backwardness and rural poverty; Rural Livelihood Mission
+4 | Public Health Policy |  | Impact of privatisation; National Health Policies (especially of 2017)
+5 | Higher Education Policy |  | Impact of privatisation; Case study; National Education Policy
+6 | Digital Governance Policy |  | Governance online; Major goals; Public service delivery; Transparency; Citizen participation Challenges; Digital Divide; Surveillance and privacy; National E-Governance Plan (2006); [For major policies, focus on major goals, main features, and brief evaluation]
+
+= PLSM-DSCC-17
+1 | Classification of political systems |  | Nature of liberal and socialist political systems; Distinguishing features conventions; Rule of law (UK); Separation of powers; Checks and balances; Judicial review (USA); Democratic centralism (PRC); Referendum and initiative (Switzerland); Social Democracy; Features
+2 | Political Parties |  | Typology; Features and roles (UK, USA, PRC, Bangladesh)
+3 | Interest groups |  | Role (focus on UK and USA)
+4 | Judiciary in UK, USA, France, and PRC (with focus on the Procuratorate) |  | Comparative study
+5 | Rights and Duties of citizen (UK, USA, France, PRC) |  |
+6 | Bureaucracy |  | Role; Military and Politics; Conditions and modes of intervention
+
+= PLSM-DSCC-18
+1 | Nationalism and the Idea of India |  |
+2 | Secularism |  | Uniform Civil Code vs. Personal Laws
+3 | Linguistic Reorganization and Federalism |  |
+4 | Caste, Reservation, and Social Justice |  |
+5 | Minority Rights and Citizenship |  |
+6 | Nehruvian Development Model and its Critics |  |
+7 | Green Revolution |  | Success; Exclusion; Ecological Costs
+8 | Economic Liberalization (1990s onwards) |  |
+9 | State and Welfare |  |
+10 | Debates on Environmental Justice and Development Displacement |  |
+
+= PLSM-DSCC-19
+1 | Patriarchy |  | Sex-Gender debates b; Public and Private dichotomy c; Power
+2 | Family, community and social reproduction |  |
+3 | Key debates |  | Identity; Diversity and intersectionality; Participation and Representation; State; Citizenship and public policy; Movements and Issues
+4 | History of the Women's Movement in India |  | Overview
+5 | Violence against women |  |
+6 | Work and Labour |  | Visible and Invisible work b; Reproductive and care work c; Sex work
+
+= PLSM-DSCC-20
+1 | Understanding Human Rights |  | Three generations of rights; History of human rights movements; Overview
+2 | Institutionalization |  | Universal Declaration of Human Rights; Provisions and significance; International Covenants; UN and human rights; Charters; UN Human Rights Commission; Vienna Declaration and Programme of Action; Global human rights organizations; Role
+3 | Major global issues (country-based examples may be selected) |  | Structural violence; Race; Gender-based violence; Surveillance and censorship; Torture and custodial violence; Refugees and minorities
+4 | Indian Constitution and the foundation of rights |  |
+5 | Legal enforcement mechanism |  | Protection of Human Rights Act (1993); National and State Human Rights Commissions; Structure and functions; Human Rights Courts
+6 | Major issues |  | Child rights; Rights of the persons with disabilities; Rights of the marginalized groups; Dalits; Women indigenous communities; Civil rights and Anti-terror laws; Role of the NGOs and human rights associations
+
+= PLSM-DSCC-21
+1 | Ethical Reasoning |  | Rationality and objectivity; Consequentialist, deontological and virtue ethics theories; Organizational values; Ethics in decision-making; Codes of conduct and ethical standards
+2 | Public Ethics |  | Public ethics and private morality; Corruption in public and private life; Free speech; Whistleblowing and accountability; Transparency, responsibility and ethical leadership
+
+= PLSM-DSCC-22
+1 | Idea of South Asia |  | Historical dimensions
+2 | Political Development in South Asia |  | State formation; State consolidation; State failure
+3 | Security Challenges in South Asia |  | Traditional aspects; Non-traditional aspects
+4 | Globalization and South Asian States |  |
+5 | Politics of Regional Cooperation |  | Role of SAARC
+6 | Democratic Transition and its Challenges |  | Bangladesh; Bhutan; Maldives; Nepal; Sri Lanka
+7 | Civil-Military Relations |  | Pakistan; Afghanistan
+8 | Religious Fundamentalism and its Challenges in South Asia |  |
+
+= PLSM-DSCC-23
+1 | Political Economy; definitions; evolution (overview) |  | Key debate; State-Market relations
+2 | Classical thinkers |  | Adam Smith; David Ricardo; Karl Marx on value; Production and distribution
+3 | Neoclassical and Keynesian Approaches |  | Marginalism; Equilibrium; Welfare; Macro policy
+4 | Institutionalist Perspectives |  | Historical and new institutional economics; Political institutions and economic performance
+5 | Power and Distribution |  | Political power and resource allocation; Public Choice and rent-seeking; Crony capitalism
+6 | Case Studies |  | India's Market reforms; East Asian Developmental States; Latin American populism and Neo-Liberalism
+7 | Crisis and Reforms |  | Financial crises; Structural adjustment; Austerity
+8 | Critiques and Alternatives |  | Feminist and Environmental perspectives
+
+= PLSM-DSCC-24
+1 | Historical evolution of Provinces/ States in post-Independent India |  | Reorganization of States in India after 1956
+2 | Politics of Recent demands for smaller States |  |
+3 | Ethnic Identity based Politics in States |  | Caste; Religion and Language
+4 | Agrarian Politics in the States |  | Green Revolution; Farmers' Movements
+5 | Regionalization of Politics |  | Evolution of Regional Parties and Electoral Politics
+6 | Sub-national Movements in Indian states |  |
+7 | Politics of Economic Reforms in the States in India |  |
+8 | Local Governance and its impact on state politics |  | Decentralization factor
+
+= PLSM-DSCC-25
+1 | Academic Writing |  | Distinction between academic and non-academic writing; Key features; Choosing a topic
+2 | Structure |  | Title/theme framing; Introduction; Body text; Paragraph coherence; Conclusion; Analysing evidence and scholarly sources; Distinguishing main and supporting points; Constructing logical arguments; Addressing counter-arguments; Literature review

@@ -1,0 +1,148 @@
+# Units and topics of the papers of wbsu-computer-science. See ../README.md for the format.
+
+= CMSDSC101T/P
+1 | Overview of C | 5 | History; Basic Structure; Algorithms; Structured programming constructs; Character sets; Tokens; Keywords; Variables; Data Types
+2 | Operators, Expressions and Preprocessor | 8 | Arithmetic; Relational; Logical and Assignment; Increment and Decrement and Conditional; Bitwise; Special operator; Operator Precedence and Associativity; Arithmetic Expressions; Evaluation of expression; Type casting
+3 | Decision and Loop Control Structure | 7 | If-else statements; Nested if-else; Switch; Conditional operator; While; Do-While; Break statements; Continue statements; Goto statements
+4 | Functions and Arrays | 7 | Utility of functions; Call by Value; Call by Reference; Functions returning value; Void functions; Inline Functions; Return data type of functions; Functions parameters; Differentiating between Declaration and Definition of Functions; Command Line Arguments/Parameters in Functions
+5 | User defined Data types and Memory Allocation | 6 | Enumerated data types; Structures; Structure arrays; Pointers to Functions and Structures; Unions; Differentiating between static and dynamic memory allocation; Use of malloc; Calloc and free functions; Use of new and delete operators; Storage of variables in static and dynamic memory allocation
+6 | Pointers & File Access | 12 | Definition and initialization; Pointer arithmetic; Pointers and arrays; String functions and manipulation; Dynamic storage allocation; Opening and closing a file (use of fstream header file, ifstream, ofstream); Reading and writing Text Files; Get(); Read() and write() functions; Random access in files
+
+= CMSDSC202T/P
+1 | Introduction | 5 | Data Object; Abstract Data Type; Data Structures and Data Types; Types of Data Structures; Linear and non-linear Data Structures; Single and Multi-dimensional Arrays; Address Calculations; Sparse Matrices (Array Representation)
+2 | Linked Lists | 7 | Singly; Doubly and Circular Lists (Array and Linked representation); Operations on Lists; Sparse Matrices (Linked Representation)
+3 | Stacks and Queues | 9 | Implementing single / multiple stack/s in an Array; Prefix; Infix and Postfix expressions; Utility and conversion of these expressions from one to another; Applications of stack; Limitations of Array representation of stack; Array and Linked representation of Queue; De-queue; Priority Queues
+4 | Recursion | 5 | Developing Recursive Definition of Simple Problems and their implementation; Advantages and Limitations of Recursion; Understanding what goes behind Recursion (Internal Stack Implementation)
+5 | Binary Trees | 10 | Introduction; Properties; Binary Trees Traversals (Recursive and Non-Recursive); Binary Search Trees (Insertion, Deletion); Recursive and Iterative Traversals in Binary Search Trees; Threaded Binary Trees (Concept only); Height-Balanced Trees (Concept only)
+6 | Searching, Sorting and Hashing | 9 | Linear Search; Binary Search; Comparison of Linear and Binary Search; Selection Sort; Insertion Sort; Bubble Sort; Comparison of Sorting Techniques; Introduction to Hashing; Resolving collusion by Open Addressing; Coalesced Hashing
+
+= CMSDSC303T/P
+1 | Elementary Physics of semiconductors | 6 | Intrinsic and Extrinsic semiconductors; P & N type; Diode & its applications; P-N Junction diodes; Biasing of a junction diode; Depletion region & its effect; Diode as a rectifier; Types of diodes; Elementary concepts of FET; CMOS
+2 | Principle of junction transistors | 7 | Current components of a transistor; Modes of a transistor (CB, CE and CC) and their properties; I/O characteristics of a transistor in CE mode; Relation between parameters of Transistor; Biasing of a transistor; Q point; Load line; Self-bias; Fixed bias & collector to base bias; Amplifiers
+3 | Combinational Circuits | 8 | Realization of AND and OR Gates using diodes and NOT Gate using transistors; Standard Gate Assemblies; IC chips packaging nomenclature; Half and Full Adder; Multi-bit adders; Ripple carry and Carry Look Ahead Adder; Adder/Subtractor; BCD-Adder
+4 | Data selectors/multiplexers | 8 | Expansions; Reductions; Function realization; Universal function realization; Multi-function realization; Decoders; Demultiplexer and function realization; Encoder; Priority Encoder; Parity bit Generator/checker
+5 | Sequential Circuits | 12 | Model of Sequential computing; Difference between Combinational and Sequential circuit; RS Latch; RS Latch as a Static RAM Cell; Problems of Basic Latch circuits; Digital Clock; Duty Cycle; Rising time; Falling time; Clocked Flip Flops
+
+= CMSDSC404T/P
+1 | Object-Oriented Programming Overview | 4 | Principles of Object-Oriented Programming; Data Abstraction and Information Hiding; Defining & Using Classes; Controlling Access to Class Members; Class Constructors; Method Overloading; Class Variables & Methods; Objects as parameters; Final classes; Object class
+2 | Introduction to Java | 4 | Java Architecture and Features; Understanding the semantic and syntax differences between C++ and Java; Compiling and Executing a Java Program; Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting
+3 | Arrays, Strings and I/O | 8 | Creating & Using Arrays (One Dimensional and Multi-dimensional); Referencing Arrays Dynamically; Java Strings; Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System
+
+= CMSDSC405T/P
+1 | Introduction | 7 | Basic OS functions; Resource abstraction; Batch systems; Time sharing systems; Process control and real time systems
+2 | Operating System Organization | 6 | Processor and user modes; Kernels; System calls and system programs
+3 | Process Management | 16 | Process abstraction; Threads; Process scheduling algorithms; Critical section and semaphores; Inter-process communication; Deadlocks
+4 | Memory Management | 8 | Physical and virtual address space; Fixed and variable partitions; Paging; Segmentation; Virtual memory
+5 | File and I/O Management | 8 | Directory structure; File operations; File allocation methods; Device management
+
+= CMSDSC406T
+1 | Introduction | 15 | Sets; Finite and Infinite sets; Unaccountably Infinite Sets; Functions; Relations; Properties of Binary Relations; Closure; Partial Ordering Relations; Counting; Pigeonhole Principle
+2 | Growth of Functions | 4 | Asymptotic Notations; Summation formulas and properties; Bounding Summations; Approximation by Integrals Asymptotic Notations (Big O, Big Ω, Big Θ)
+3 | Recurrence Relations | 10 | Generating Functions; Formulation of Recurrence Relations; Linear Recurrence Relations with constant coefficients and their solutions; Substitution method; Characteristic Equation method; Generating Functions method; Recurrence Trees
+4 | Graph Theory | 12 | Basic Terminology; Models and Types; Multigraphs and weighted graphs; Graph Representation; Graph Isomorphism; Connectivity; Euler and Hamiltonian Paths and Circuits; Planar Graphs; Graph Coloring
+5 | Probability and Statistics | 15 | Random experiments; Event space; Random variables; Probability; Conditional probability; Independent events; Probability distribution; Binomial; Poisson; Normal
+6 | Propositional Logic | 4 | Logical Connectives; Well-formed Formulas; Tautologies; Equivalences; Elements of Discrete Mathematics; K. Rosen; Discrete Mathematics and Its Applications
+
+= CMSDSC407T
+1 | Introduction to Computer Architecture | 4 | Basic Component of Computer Architecture; Von-Neumann Architecture; Flynn's Classification of Computers
+2 | Data Representation and Basic Computer Arithmetic | 12 | Fixed and floating point representation; Character representation; Addition; Subtraction; Magnitude comparison; Multiplication; Shift and Add; Booth Multiplier; Carry Save Multiplier; Division
+3 | Basic Computer Organization and Design | 10 | Computer registers; Bus system; Instruction set; Timing and control; Instruction cycle; Memory reference; Input -output and interrupt; Interconnection Structures; Bus Interconnection design of basic computer
+4 | Central Processing Unit | 12 | Register organization; Arithmetic and logical micro-operations; Stack organization; Micro programmed control; Instruction formats; Addressing modes; Instruction codes; Machine language; Assembly language; Input output programming
+5 | Memory Organization | 12 | Hierarchical memory organization; Cache memory; Associative memory; Mapping; Virtual Memory and Machine; Performance Metrics (like Latency, throughput)
+6 | Input-Output Organization | 10 | Input / Output; External Devices; I/O modules; Programmed I/O; Interrupt-Driven I/O; Direct Memory Access; I/O Chanel; Computer System Architecture; M. Mano; Digital Circuits
+
+= CMSDSC508T/P
+1 | Introduction & Analysis Technique | 8 | Characteristics; Correctness of Algorithm; Recursive and Non-recursive algorithms; Space and Time Complexity; Efficiency of an algorithm; Growth of Functions; Polynomial and Exponential Complexity; Asymptotic Notations; Big O Notation
+2 | Sara Basse & A.V |  | Gelder Computer Algorithm; Introduction to Design and Analysis
+
+= CMSDSC509T/P
+1 | Introduction | 4 | Characteristics of database approach; Data models; Database system architecture and data independence
+2 | Entity Relationship(ER) Modeling | 5 | Entity types; Relationships; Constraints
+3 | Relation data model | 15 | Relational model concepts; Relational constraints; Relational algebra; SQL queries
+4 | Database design | 12 | Mapping ER/EER model to relational database; Functional dependencies; Lossless decomposition; Normal forms (up to BCNF)
+5 | Transaction Processing | 3 | ACID properties; Concurrency control
+6 | File Structure and Indexing | 6 | Operations on files; File of Unordered and ordered records; Overview of File organizations; Indexing structures for files( Primary index, secondary index, clustering index); Multilevel indexing using B and B+ trees; R. Elmasri; S.B. Navathe; R. Ramakrishanan; J. Gehrke
+
+= CMSDSC510T/P
+1 | Introduction | 6 | Evolving Role of Software; Software Characteristics; Changing Nature of Software; Software Engineering as a Layered Technology; Software Process Framework; Framework and Umbrella Activities; Process Models; Capability Maturity Model Integration (CMMI)
+2 | Requirement Analysis | 8 | Software Requirement Analysis; Initiating Requirement Engineering Process; Requirement Analysis and Modeling Techniques; Flow Oriented Modeling; Need for SRS; Characteristics and Components of SRS
+3 | Software Project & Risk Management | 12 | Estimation in Project Planning Process; Project Scheduling Software Risks; Risk Identification; Risk Projection and Risk Refinement; RMMM Plan
+4 | Quality Management | 6 | Quality Concepts; Software Quality Assurance; Software Reviews; Metrics for Process and Projects
+5 | Design Engineering | 7 | Design Concepts; Architectural Design Elements; Software Architectural Level and Component Level; Mapping of Data Flow into Software Architecture; Modeling Component Level Design
+6 | Testing Strategies & Tactics | 6 | Software Testing Fundamentals; Strategic Approach to Software Testing; Test Strategies for Conventional Software; Validation Testing; System testing; Black-Box Testing; White-Box Testing and their type; Basis Path Testing; R.S. Pressman; Software Engineering
+
+= CMSDSC511T
+1 | Introduction to Computer Networks | 8 | Network definition; Network topologies; Network classifications; Network protocol; Layered network architecture; Overview of OSI reference model; Overview of TCP/IP protocol suite
+2 | Data Communication Fundamentals and Techniques | 10 | Analog and digital signal; Data-rate limits; Digital to digital line encoding schemes; Pulse code modulation; Parallel and serial transmission; Digital to analog modulation; Multiplexing techniques- FDM; Transmission media
+3 | Networks Switching Techniques and Access mechanisms | 10 | Circuit switching; Packet switchingconnectionless datagram switching; Connection-oriented virtual circuit switching; Dial-up modems; Digital subscriber line; Cable TV for data transfer
+4 | Data Link Layer Functions and Protocol | 10 | Error detection and error correction techniques; Data-link controlframing and flow control; Error recovery protocolsstop and wait ARQ; Go-back-n ARQ; Point to Point Protocol on Internet
+5 | Multiple Access Protocol and Networks | 5 | CSMA/CD protocols; Ethernet LANS; Connecting LAN and back-bone networksrepeaters; Hubs; Switches; Bridges; Router and gateways
+6 | Networks Layer Functions and Protocols | 6 | Routing; Routing algorithms; Network layer protocol of Internet- IP protocol; Internet control protocols
+7 | Transport Layer Functions and Protocols | 6 | Transport serviceserror and flow control; Connection establishment and releasethree way handshake
+8 | Overview of Application layer protocol | 5 | Overview of DNS protocol; Overview of WWW &HTTP protocol; Forouzan; Data Communications and Networking; S. Tanenbaum; Computer Networks
+
+= CMSDSC612T/P
+1 | Introduction | 4 | Basic elements of Computer graphics; Applications of Computer Graphics
+2 | Graphics Hardware | 4 | Architecture of Raster and Random scan display devices; Input/output devices
+3 | Fundamental Techniques in Graphics | 15 | Raster scan line; Circle and ellipse drawing; Thick primitives; Polygon filling; Line and polygon clipping algorithms; Vanishing points
+4 | Geometric Modeling | 5 | Representing curves & Surfaces
+5 | Visible Surface determination & Surface rendering | 9 | Hidden surface elimination; Illumination and shading models; Basic color models and Computer Animation
+6 | Multimedia system design & multimedia file handling | 8 | J.D.Foley; Van Dan; Feiner; Hughes Computer Graphics Principles & Practice; Hearn; Baker; Computer Graphics
+
+= CMSDSC613T/P
+1 | Introduction | 6 | Introduction to artificial intelligence; Background and applications; Turing test and rational agent approaches to AI; Agents & environment; Nature of environment; Structure of agents; Goal-based agents; Intelligent agent; Learning agents
+2 | Problem Solving by Searching | 8 | Problems; Defining the problem as state space search; Production system; Problem characteristics; Issues in the design of search programs; Solving problems by searching; Problem solving agents; Searching for solutions; Uninform search strategies; Breadth first search
+3 | Heuristic Search Strategies | 6 | Greedy best first search; A* algorithm; Memory bounded heuristic search; Local search algorithms & optimization problems; Hill climbing and its variations; Constraint satisfaction problem; Means-End analysis
+4 | Adversarial Search | 5 | Introduction to game playing; Optimal decisions and strategies in games; Min-Max and Alpha-Beta pruning algorithms
+5 | Knowledge Representation | 20 | Introduction to First Order predicate logic; Resolution principle; Unification; Semantic nets; Conceptual dependencies; Frames; Scripts; Production rules; Conceptual graphs; Programming in Logic (PROLOG) 1
+
+= CMSDSC614T/P
+1 | Microprocessor architecture (8085) | 12 | Internal architecture; System bus architecture; Memory and I/O interface; Evolution of Microprocessor its advantages and disadvantages; Basic Architecture of Microprocessor 8085 and explanation of each block; Register sets; Microprocessor 8085 pin out and signals; Instruction Formats; Instruction Cycle; Address lines calculations
+2 | Microprocessor programming (8085) | 8 | Register Organization; Instruction formats; Assembly language programming; Instruction Set of 8085; Different Programming Techniques; Stack and Subroutines; Counter and Time Delays; Code Conversion; BCD Arithmetic and 16 bit Data Operation
+3 | Interfacing (8085) | 8 | Memory address decoding; Cache memory and cache controllers; I/O interface; Keyboard; Display; Timer; Interrupt controller; DMA controller; Video controllers; Communication interfaces
+4 | Interrupts (8085) | 4 | Interrupt; RST instructions; Software and Hardware interrupt; Multiple Interrupts and Priorities; Restart as Software Instructions; Interfacing Digital to Analog Converters; Analog to Digital Interfacing; Keyboard interfacing; Interfacing 8255 (Mode - 0, BSR); Support IC chips- 8237/8257
+5 | Microprocessor 8086 | 3 | Instruction set; Addressing modes
+6 | Introduction to VLSI Design | 10 | Introduction; Switching circuits; Gradual development of transistor technology; VLSI; MOSFET; Basic science; Synthesis rule; Ncomplex; Pcomplex; CMOS Structure
+
+= CMSDSC615T
+1 | Languages | 8 | Alphabets; String; Language; Basic Operations on language; Concatenation; Kleene Star
+2 | Finite Automata and Regular Languages | 20 | Deterministic (DFA) and Non-deterministic finite automata (NDFA); NFA to DFA Conversion; Regular languages and their relationship with finite automata; Regular Expressions and their relationship with finite automata; Pumping lemma and closure properties of regular languages
+3 | Context free languages | 16 | Context free grammars; Parse trees; Ambiguities in grammars and languages; Pushdown automata (Deterministic and Non-deterministic); Acceptance; Relationship of it with CFG and conversions; Properties of context free languages (concept only) and Normal forms
+4 | Turing Machines and Models of Computations | 16 | Turing Machine as a model of computation; Instantaneous Description (ID); Moves between ID's; Acceptance of a language by a TM; Universal Turing Machine; Language acceptability; Decidability; Halting problem; Recursively enumerable and recursive languages 1
+
+= CMSDSC716T
+1 | Introduction | 4 | Light; Brightness adaption and discrimination; Pixels; Coordinate conventions; Imaging Geometry; Perspective Projection; Spatial Domain Filtering; Sampling and quantization
+2 | Spatial Domain Filtering | 8 | Intensity transformations; Contrast stretching; Histogram equalization; Correlation and convolution; Smoothing filters; Sharpening filters; Gradient and Laplacian
+3 | Filtering in the Frequency domain | 8 | Hotelling Transform; Fourier Transforms and properties; FFT (Decimation in Frequency and Decimation in Time Techniques); Convolution; Correlation; Discrete Cosine Transform; Frequency domain filtering
+4 | Image Restoration | 8 | Basic Framework; Interactive Restoration; Image deformation and geometric transformations; Image morphing; Restoration techniques; Noise characterization; Noise restoration filters; Adaptive filters; Linear; Position invariant degradations
+5 | Image Compression & Segmentation | 10 | Encoder-Decoder model; Types of redundancies; Lossy and Lossless compression; Entropy of an information source; Shannon's 1st Theorem; Huffman Coding; Arithmetic Coding; Run length coding; JPEG; Boundary detection based techniques
+6 | Image Description | 5 | Introduction to Computer Vision; Comparison of Image Processing; Computer Vision and Computer Graphics; What is Computer Vision; Low-level; Mid-level; High-level processing; Overview of Diverse Computer Vision Applications; Document Image Analysis; Biometrics
+
+= CMSDSC717T
+1 | Introduction to Compilers | 12 | Introduction; Translators; Compilation and Interpretation; Language processors; Phases of Compiler; Lexical Analysis; Role of Lexical Analyzer; Input Buffering; Specification of Tokens; Recognition of Tokens
+2 | Syntax Analysis | 12 | Ambiguity; Associativity; Precedence; Role of Parser; Top down Parsing; Recursive-descent parsing; Predictive parsing; Bottom up Parsing; LL Parser-Shift Reduce Parser; Operator precedence grammar
+3 | Intermediate Code Generation | 12 | Syntax Directed Definitions; Evaluation Orders for Syntax Directed Definitions; Intermediate Languages; Syntax Tree; Three Address Code; Types and Declarations; Translation of Expressions; Type Checking
+4 | Run-Time Environment and Code Generation | 12 |
+
+= CMSDSC818T/P
+1 | Introduction to Machine Learning | 8 | Motivation and role of machine learning in computer science and problem solving; Data and Features representation; Cross Validation; Two-Class Evaluation Measures; ROC Curve; Minimum Description Length & Exploratory Analysis
+2 | Supervised Learning | 12 | Notion of Training; Validation and Testing; Connect to generalization and overfitting; Linear Regression; Multivariate Regression; Logistic Regression; Decision trees; Naive Bayes; Bayesian Networks; Support Vector Machine (SVM)
+3 | Unsupervised Learning | 8 | Partitional Clustering- K-means; Hierarchical Clustering- Agglomerative and Divisive; Density Based Clustering; DBSCAN; Expectation Maximization; Frequent itemset generation; Association rule mining (Apriori Algorithm)
+4 | Graphical Models | 6 | Potential Functions; Hidden Markov Models; Variable Elimination
+5 | Combining Multiple Learners | 6 | Generating diverse learners; Model combination schemes; Voting; Error-correcting output codes; Random forest; Bagging; Boosting; Bootstrapping; Mixture of experts revisited; Stacked generalization
+6 | Introduction to Deep Learning | 5 | Convolution neural network (CNN); Layers in CNN; CNN architectures; Brief introduction to other deep learning models
+
+= CMSDSC819T
+1 | Introduction to Cyber Security | 8 | Cyber Security definition and Concepts; OSI Security Architecture; Security Attacksactive and Passive attack; Security Services; Security Mechanisms; Fundamental Security Design Principles; Cyber Security model
+2 | Cryptography and Digital signature | 12 | Classical Encryption Techniques-Symmetric Cipher Model; Substitution Techniques; Transposition Techniques and Steganography; Public-Key Cryptography and RSA algorithm; Digital Signatures Requirements; Properties and mechanism
+3 | Malicious Software | 8 | Introduction to Malicious Software (Malware); Types of Malware- Viruses; Worms; Spam E-mail; Trojans; Keyloggers; Phishing and Spyware; Propagation of Viruses; Worms and Trojans; Countermeasures
+4 | Firewalls and Intrusion Detection System | 12 | Intruders; Intrusion Detection; Password Management; Need for Firewalls; Firewall Characteristics and Access Policy; Types of Firewalls; Firewall Basing; Firewall Location and Configurations
+5 | Legal and Ethical Aspects | 8 | Cybercrime and Computer Crime; Intellectual Property; Privacy and Ethical Issues
+6 | Internet of Things (IoT) | 12 | Overview and evolution of Internet of Things; Components of IoT-Enabled Things; Tamper Resistance and Detection Gateway Security; IoT Security Environment; Cryptography and Network Security-Principles and Practice; William Stallings; Introduction to Cryptography and Network Security; Behrouz A. Forouzan
+
+= CMSDSC820T
+1 | Understanding Big Data | 10 | What is big data; Why big data; Data!; Data Storage and Analysis; Comparison with Other Systems; Relational Database Management System; Grid Computing; Volunteer Computing; Convergence of key trends; Unstructured data
+2 | Nosql Data Management | 20 | Introduction to NoSQL; Aggregate data models; Aggregates; Key-value and document data models; Relationships; Graph databases; Schema less databases; Materialized views –distribution models; Shading –– version; Map reduce
+3 | Basics of Hadoop | 18 | Data format; Analyzing data with Hadoop; Scaling out; Hadoop streaming; Hadoop pipes –design of Hadoop distributed file system (HDFS); HDFS concepts; Java interface; Data flow; Hadoop I/O; Data integrity
+4 | Mapreduce Applications | 15 | MapReduce workflows; Test data and local tests; Anatomy of MapReduce job run; Classic Map-reduce; YARN; Failures in classic Map-reduce and YARN; Job scheduling; Shuffle and sort; Task execution; MapReduce types
+5 | Hadoop Related Tools | 12 | Hbase; Data model and implementations; Hbase clients; Hbase examples –praxis; Cassandra Cassandra data model; Cassandra examples; Cassandra clients –Hadoop integration; Pig –Grunt; Pig data model; Pig Latin

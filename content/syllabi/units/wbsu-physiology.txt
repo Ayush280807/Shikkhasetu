@@ -1,0 +1,118 @@
+# Units and topics of the papers of wbsu-physiology. See ../README.md for the format.
+
+= PHYDSC101T/P
+1 | Functional morphology of cell |  | Structure of plasma membrane; Bio-chemical components; Arrangement; Membrane asymmetry and fluidity; Transmembrane proteins and hydropathy plot; Membrane lipids; Membrane dynamics; Fluidity of bilayer; Lipid rafts; Fluid Mosaic Model
+2 | Endoplasmic reticulum |  | EM structure of smooth and rough ER and functions
+3 | Microsomes |  | Basic functional aspects; Golgi complex; Structure; Storage and processing functions (Molecular basis); Lysosomes and its functions; EM structure and functions of nucleus
+4 | Peroxisomes and its function |  | Mitochondria; EM structure and its functions; EM structure of nucleus-structure of nuclear membrane and nucleolus; Ribosomes; Structure and functions
+5 | Microtubules and their role in cellular movements and secretions |  | Cytoskeleton; Microtubule; Intermediate filaments and Microfilament; Intercellular Junctions; Cell adhesion molecules (CAMs)-Types; Mechanism of Adhesions; Intercellular connections; Tight junctions; Desmosomes and Gap junctions (structure and functions)
+6 | Transport Through Cell Membrane |  | Passive Transport-Simple diffusion Protein; Channelsaquaporins; Gated Channels-Voltage gated; Ligand gated Channels & mechano-gated channels and Facilitated diffusion -Mechanism; Types of Carrier Protein system (Uniport, + + Symport and Antiport); Active Transport-Types of active transport (Primary- Na -K -pump and Secondary); Ionophores; Artificial membrane; Liposome and its functions; Erythrocyte ghost
+7 | Cell signaling |  | G-proteins; G-protein coupled receptors; Calcium; IP3 & DAG; CAMP; CGMP as second messengers; JAK-STAT pathway; RAS pathway; MAP kinase pathway; PI3 kinase pathway
+
+= PHYDSC202T/P
+1 | Colloids |  | Classification; Properties; Optical; Electrical; Electrokinetic; Biological importance of colloids; Ultrafiltration; Ultracentrifugation; Definition and physiological importance of Dialysis; Adsorption
+2 | Thermodynamics |  | Type of surroundings and systems; First Law– Internal energy; Enthalpy; Second Law; Entropy; Free energy change; Endergonic and Exergonic reactions; Reversible and Irreversible processes; Equilibrium constant; Physiological steady-state
+
+= PHYDSC303T/P
+1 | Chemistry of carbohydrates |  | Definition and classification; Structure; Stereoisomerism; Optical isomerism; Optical activity; Epimerism; Cyclic structures- Pyranose and furanose forms; Anomerism; Mutarotation and its mechanism; Chemical reactions of monosaccharides (Glucose & Fructose)
+2 | Chemistry of proteins |  |
+3 | Amino acids |  | Structure; Classification and Nomenclature and Optical properties; Protonic equilibria of amino acids; Zwitterions; Isoelectric point; Titration curve of amino acids; Reactions with ninhydrin and formaldehyde
+4 | Proteins |  | Different levels of protein structure; Primary and secondary (α-helix and β- pleated sheet) structure; Structure and properties of peptide bonds; Phi and Psi angles; Tertiary and Quaternary structure; Forces stabilizing the structures; Denaturation and Renaturation
+5 | Chemistry of lipids |  | Definition and classification; Fatty acids; Classification; Systemic nomenclature and structure; Triacylglycerols; Properties of Fat and Fatty acids; Hydrolysis; Saponification; Saponification number; Iodine number
+6 | Chemistry of nucleotides and nucleic acids |  | Nucleotide structure; Nucleic acid structure; Polynucleotides; DNA double helix; Primary; Secondary and Tertiary structure; A-DNA; B-DNA and Z-DNA; Supercoiled DNA
+
+= PHYDSC404T/P
+1 | White blood cells |  | Introduction; Classification; Leukopoiesis; Arneth count; Functions of WBC; Platelets; Histology; Functions; Purpura
+2 | Blood Coagulation |  | Clotting factors; Mechanism; Intravascular clotting; Factors hastening coagulation; Anticoagulants; Procoagulants; Bleeding time; Clotting time; Prothrombin time
+3 | Blood group |  | ABO groups; Rh factors; Erythroblastosis foetalis; Blood transfusion and its hazards; Lymph; Composition; Formation; Circulation; Functions; Structure & functions of lymph gland
+4 | Regional Circulation |  | Cerebral Circulation; Anatomic Considerations; Cerebral Blood; Flow; Regulation of Cerebral Circulation; Coronary Circulation; Hepatic Circulation; Pulmonary Circulation; Splanchnic Circulation; Circulation through Skeletal muscle
+
+= PHYDSC405T/P
+1 | Nutritional & Pharmacologic aids in sports |  | Phosphate loading; Anti-Cortisol producing compounds; Creatine; Chromium; Ginseng & Ephedrine; Amino acid supplements; Coenzyme Q- Doping; Mechanism of doping and its adverse effects; Blood doping
+2 | Methods to assess body size & composition |  | Bioelectrical Impedance analyses (BIA); Body mass index (BMI)
+3 | Sports Injuries |  | Meaning; Definition and Types; Management of Sprain; Strain; Wound; Facture and Dislocation
+
+= PHYDSC406T/P
+1 | Structure of the Alimentary Canal and its Glands |  | Salivary glands, pancreas and liver; Nerve supply of the alimentary canal
+2 | Digestive Juices and Hormones |  | Saliva, gastric, pancreatic and intestinal juices and bile; Mechanism of gastric HCl secretion; Bile acids and enterohepatic circulation; Gastrointestinal hormones
+3 | Movements of the Alimentary Canal and Disorders |  | Peptic ulcer; Jaundice and gall-stones; Pancreatitis; Liver function tests
+4 | Digestion and Absorption |  | Digestion of carbohydrates, proteins, lipids and nucleic acids; Absorption; Enterohepatic circulation; Lactose intolerance; Hartnup disease
+
+= PHYDSC407T/P
+1 | Metabolism of Protein |  | Amino acid pool; Nitrogen balance; Deamination; Transamination; Transdeamination and decarboxylation; Oxidative amination; Ammonia toxicity; Urea Synthesis; Reactions; Energy expenditure
+2 | Metabolism of nucleic acis |  | Purines and Pyrimidines; Biosynthesis; De novo and salvage pathways; Catabolism Purines and Pyrimidines
+3 | Metabolism of Lipid |  | Beta-oxidation; Activation of fatty acids; Carnitine shuttle; Reactions; Energetics; Ketogenesis; Formation & significance; Oxidation of unsaturated fatty acids; Alpha & Omega oxidation; Synthesis of saturated fatty acid
+
+= PHYDSC508T/P
+1 | Air Pollution |  | Sources; Air pollutants; Effects of air pollution on human health; Concept of the ozone hole; Greenhouse effects; Global warming
+2 | Water Pollution |  | Health hazards; Water pollutants; Biochemical oxygen demand (BOD); Thermal pollution; Concept of safe drinking water standards; Arsenic Pollution; Sources; Sources of arsenic in groundwater
+
+= PHYDSC510T/P
+1 | Receptors, Synapse and Reflex Action |  | Receptors; Reflex action; Hemisection of the spinal cord; Brown-Sequard syndrome; Cerebrospinal fluid; Blood-brain barrier
+2 | Tracts, Posture and Muscle Tone |  | Ascending and descending tracts; Lower and upper motor neuron; Vestibular apparatus; Postural reflexes; Muscle spindle and muscle tone; Decerebrate and decorticate rigidity
+3 | Brain |  | Cerebellum; Thalamus and hypothalamus; Cerebral cortex; Limbic system; EEG and sleep; Memory, conditioning and learning; Pain
+4 | Autonomic Nervous System |  | Sympathetic and parasympathetic outflow; Chemical transmission; Cholinergic and adrenergic receptors; Glutamate, GABA, serotonin and dopamine receptors
+
+= PHYDSC511T/P
+1 | Chemical Senses |  | Olfaction and Gustation; Structure and functions of the receptor organs; Nerve pathways; Centers; Properties of olfactory and gustatory sensation and their transduction & coding; Electro-olfactogram; Abnormalities of olfactory and taste sensation
+2 | Sense of Hearing |  | Sound waves; Decibel; Structure; Functional significance of auditory apparatus; External; Middle; Internal ears; Structure of organ of Corti; Auditory transduction; Auditory pathways and centers
+3 | Sense of Vision |  | Anatomy and structures of the eyeball; Structures of the lens; Errors of refraction and their corrections; Contact Lens; Pupillary reflexes; Light reflex; Accommodation; Argyll Robertson pupil; Histological details of the retina; Photopic and Scotopic vision
+
+= PHYDSC612T/P
+1 | Kidney and Formation of Urine |  | Cortical and juxtamedullary nephron; Renal circulation; Juxtaglomerular apparatus; Glomerular filtration; Tubular transport; Counter-current mechanism
+2 | Regulation, Tests and Micturition |  | Acid-base balance; Renal function tests; Urinary bladder; Cystometrogram and micturition reflexes; Dialysis and diuretics; Abnormal constituents of urine; Renal stone formation
+3 | Skin |  | Structure of skin; Sweat gland and sweat secretion; Sebum; Triple response
+
+= PHYDSC613T/P
+1 | Primary & secondary sex characters |  | Puberty; Introduction; Control of onset of puberty; Precocious & delayed puberty; Male reproductive system; Structure of testis; Structure of sperm; Composition of semen; Endocrine functions of testes; Blood-testis barrier
+2 | Spermatogenesis |  | Stages; Factors controlling (including hormonal control)
+3 | Female Reproductive Physiology |  | Menarche; Histology of ovary; Oogenesis; Process & hormonal control; Corpus luteum; Formation & functions; Menstrual cycle; Introduction; Phases; Uterine & ovarian changes
+4 | Corpus luteum |  | Formation & functions; Placenta
+5 | Pregnancy |  | Response of mother's body to pregnancy; Hormonal control
+6 | Parturition |  | Mechanics; Stages and factors controlling
+7 | Estrous cycle |  | Stages; Difference between estrous and menstrual cycle; Physiological concept of a planned family
+8 | Course II |  | Paper Code; Kymographic recording of the effect of oxytocin on uterine contraction of Rat; Kymographic recording of the effect of adrenaline on uterine contraction of Rat; Staining and identification of Testis; Uterus and ovary; Study of estrous cycle
+
+= PHYDSC614T/P
+1 | Control of microbial growth |  | Physical and Chemical methods used in sterilization; Disinfection; Pasteurization
+2 | Bacteriology |  | Bacterial structure; Cell wall; LPS layer; Pili; Flagella; Chromosome; Plasmid spores; Cysts; Culture of bacteria; Nutritional requirement
+3 | Bacterial metabolism |  | Fermentation; Glyoxalate cycle; Entner-Doudoroff Pathway
+4 | Bacterial genetics |  | Molecular mechanism of transformation
+5 | Virology |  | Viral structure; Virion; Prion; Bacteriophages; Classification of viruses based on nucleic acid composition and host system; Replication of bacteriophages; Molecular mechanism of lytic and lysogenic cycles; Peculiarities of RNA viruses (example of HIV and SARS CoV2 is to be read thoroughly)
+6 | Chemotherapeutic Agents |  | Characteristics of chemotherapeutic agents; Synthetic agents; Antibiotics; Bactericidal and bacteriostatic and their mechanism of action; Antifungal agents; Antiviral agents; Microbial resistance; Treatment and complications; Immunology; Historical background of immunology
+7 | Humoral immunity |  | Immunoglobulin structure; Classes of immunoglobulin; Biological properties of immunoglobulin; Triggering of the immune response; Adaptive immunity; Antigen-antibody reactions; Kinetics of antibody responses; Primary & secondary; Antigen-antibody interactions; Primary interaction
+8 | MHC molecules |  | Structure of class I and II molecules; Brief idea of peptide binding by MHC molecules; Cellular distribution; Antigen processing and presentation; T-cell receptor; Tcell maturation and differentiation; Thymic selection in brief; B-cell activation &amplification; Differentiation; Thymus-dependent and independent antibodies
+9 | Complement |  | Activation components; Classical; Alternative; Lectin pathways; Biological consequence of complement activation
+10 | Cell-mediated effector responses |  | CTLS; NK cells; K cells; Immune responses in allergy; Brief idea of autoimmunity and AIDS; Vaccination; Passive and active immunization; Types and uses of vaccine; Toxins and toxoids; Basic concepts of tissue grafting
+
+= PHYDSC615T/P
+1 | Brief history and components of ergonomics |  | Brief history of the development of Ergonomics; Role of the subject in community development; Definition of Ergonomics; Role of the subject in industry and agriculture; Characteristics of man-machine-environment system; Fitting the man to the task and fitting the task to the man; Human factor application in system design; Man-machine interaction; Interaction of man and machine through control and display; Different types of controls and displaysvisual
+2 | Management of systems |  | Work; Time and motion study; Ergonomics & safety; Application of Ergonomics for development of safety; Analysis of accident; Unsafe conditions; Occupation Health and safety norms; Anthropometry; Static; Dynamic
+
+= PHYDSC716T/P
+1 | Anatomical Approach to Development |  | Gametogenesis; Spermatogenesis & Oogenesis
+2 | Ultrastructure |  | Sperm and ovum in mammals; Egg Membranes; Gametes Interaction during fertilization; Determination of germ cells in different groups of animals Embryology; Fertilization; Cleavage plane; Role of yolk in cleavage; Cleavage process in mammals; Morula
+
+= PHYDSC717T/P
+1 | Basic Concepts and Presentation of Data |  | Variable, parameter and statistics; Sampling; Frequency distribution; Bar diagram and pie diagram
+2 | Central Tendency and Dispersion |  | Mean, median and mode; Mean deviation; Variance; Standard deviation; Quartile deviation
+3 | Probability and Tests of Significance |  | Sampling error and standard error; Normal distribution; Skewness and kurtosis; Null hypothesis; T-test; Chi-square test; F and z test; Linear regression; Analysis of variance
+4 | Basics of Computers |  | File operations; Statistical software
+
+= PHYDSC818T/P
+1 | Construction of recombinant DNA |  | Joining of cohesive ends and blunt ends; C-DNA synthesis and cloning; Transformation of E. coli host by Calcium chloride method and electroporation; Gene therapy; Transgenic animal; Polymerase chain reaction (PCR); Basic concepts; RT-PCR; Real-Time PCR and their applications; Concept of oncogenes and properties of cancer cells
+
+= PHYDSC819T/P
+1 | Sedative |  | Hypnotics; Barbituratesactions on organ systems and mechanism of action; Narcotic analgesics; Pharmacological properties and mechanism of action
+2 | Antihistamine |  | Pharmacological properties; Diuretics; Effects on renal functions and mechanism of action of benzothiadiazides
+3 | History of Toxicology |  | Classification and ramifications in toxicology; Toxicants; Exposure; Exposure characterization; Routes of exposure; Organism environment interaction; Animal and plant toxins; Absorption and distribution of toxicants; Human health risk assessment; Hazard identification
+
+= PHYDSC820T/P
+1 | Community health |  | Basic ideas; Categories & importance
+2 | Community health education |  | Basic idea; & strategies; Aim and concept of epidemiology; Uses of epidemiology
+3 | Basic measurement of epidemiology |  | Tools of measurement
+4 | Mortality, morbidity, incidence, prevalence |  | Mortality rates & ratios; Crude death rate; Specific death rate; Case fatality rate; Proportional mortality rate; Survival rate; Standardized rate
+5 | Epidemiologic methods |  | Cross-sectional; Case-control & cohort studies; Basic ideas of Infectious disease epidemiology
+6 | Dynamics of disease transmission |  | Mode of transmission; Susceptible host; Host defences; Immunizing agents; Disease prevention & control
+7 | Disinfection |  | Types & agents
+8 | Epidemiology of communicable diseases |  | Etiology; Pathogenesis; Prevention and control of malaria; Cholera; Tuberculosis; Diarrhoea; Viral hepatitis; Measles; Dengue; Rabies

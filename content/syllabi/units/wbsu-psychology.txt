@@ -1,0 +1,125 @@
+# Units and topics of the papers of wbsu-psychology. See ../README.md for the format.
+
+= PSYDSC101T/P
+1 | Introduction to Psychology | 10 | Nature; Definition and Scope of Psychology; Methods of psychology (Observation, Introspection, Experiment, Field Study); Brief Concepts of the different Schools of Psychology; Structuralism and Functionalism; Behavioural; Gestalt; Psychodynamic; Cognitive
+2 | Sensation, Attention & Perception | 15 | Sensation; Nature and Attributes b; Attention; Nature; Determinants & Types of Attention; Shift; Fluctuation and Oscillation c; Perception; Concepts of Absolute and difference thresholds Concepts of Psychophysics- RL; Weber-Fechner Law
+3 | Principles of Learning | 10 | Principles and applications of Classical conditioning; Operant conditioning; Observational learning; Learning strategies; Learning in a digital world; Self-regulated learning
+4 | Memory | 10 | Models of memory; Atkinson & Shiffrin; Baddeley & Hitch; Levels of processing- Craik and Lockhart; Forgetting; Improving memory
+
+= PSYDSC202T/P
+1 | Introduction | 5 | Concepts and principles of Human Development b; Nature and Nurture with Special reference to cultures
+2 | Domains of Human Development I (Lifespan Approach) | 15 | Prenatal development b; Physical development c; Cognitive development d; Language development
+3 | Domains of Human Development II (Lifespan Approach) | 15 | Development of attachment and Emotional development b; Moral development c; Social development
+4 | Socio-Cultural Contexts for Human Development | 10 | Family & Parenting Style b; Peers &Schooling
+
+= PSYDSC303T/P
+1 | Emotion and Motivation | 10 | Emotion; Definition and Theories; James Lange; CannonBard; Schachter Singer; Lazarus b; Motivation; Definition and Types (Intrinsic and Extrinsic); Theories- Drive Reduction Theory; Maslow
+2 | Intelligence | 15 | Definition and Concept of Intelligence; Theories- Spearman; Cattell; Guilford; Sternberg and Gardner; Definition and Concept of Emotional Intelligence; Models of Emotional Intelligence; Concepts of EQ
+3 | Personality | 15 | Nature and Definition of personality; Theories on personality; Freud (Topographical theory, Structural theory, Psychosexualstages) Rogers'; Eysenck's; Costa and McCrae
+4 | Indian approaches to self | 5 |
+
+= PSYDSC404T/P
+1 | Introduction | 10 | Psychological Research & Statistics; Descriptive and Inferential Statistics; Variables and Constants; Measurement Scales
+2 | Measures of Central Tendency | 10 | Mean; Median; Mode; Properties and Relative Advantages and Disadvantages of the Mean; Median and the Mode
+3 | Measures of Variability and Standard (z) Scores | 15 | Range; Interquartile and the Semi-Interquartile Range; Average Deviation; Variance; Standard Deviation; Calculation of Standard Deviation from Raw Scores and Grouped Scores; Properties and Comparison of Measures of Variability
+4 | Correlation | 10 | Properties and types of correlation; Coefficient of correlation; Factors affecting coefficient of correlation; Concepts; Assumptions; Computations and interpretations of product moment; Rank difference
+
+= PSYDSC405T/P
+1 | Basics of Research in Psychology | 15 | Psychological Research; Concepts; Goals; Ethics of Psychological Research; Understanding Qualitative and Quantitative Research Paradigms; Formulating a Research Problem and Hypothesis
+2 | Conducting Experiments | 10 | Experimental Method; Introduction to Experimental and Quasi-experimental Methods; Concept and types of sampling—probability and non-probability sampling methods
+3 | Non-Experimental Methods | 10 | Case Study; Observation; Surveys; Focus Group Discussion; Interviews; Psychological testing
+4 | Standardization of psychological tests | 10 | Concepts and types of reliability; Validity; Norms of a psychological test; Applications
+
+= PSYDSC406T/P
+1 | Understanding Psyche | 5 | Debates and Issues; Free will and determinism b; Empiricism and rationality c; Issues of Consciousness and the Mind-Body Relationship
+2 | Positivist Orientation | 15 | Journey from Behaviourism to cognition; Key contributions of Watson; Skinner; Ellis; Beck; Cognitive Revolution
+3 | Psychoanalytic Orientation | 15 | Key contributions of Freud (basic concepts of dream theory and defense mechanisms); Adler; Erikson
+4 | Contemporary Developments | 10 | Basic concepts of feminism and social constructionism
+
+= PSYDSC407T/P
+1 | Introduction to Social Psychology | 10 | Nature; Concepts and approaches to social psychology; Relationship with sociology and anthropology; Areas of application; Health; Workplace
+2 | Self and Society | 10 | Self and its processes; Self-concept; Self-esteem; Social identity; Social Cognition; Socialperceptionand Attitudes; Theories; Change
+3 | Social interaction and Influence | 10 | Interpersonal attraction; Pro-SocialBehaviour; Aggression; Social influence
+4 | Group Dynamics and inter-group relations | 15 | Prejudice; Inter-groupconflict
+
+= PSYDSC508T/P
+1 | Inferential Statistics | 10 | Concepts of inference; Steps and Concepts of Standard Error; Computation of z scores
+2 | Significance of Mean Difference | 10 |
+3 | Other Types of Correlation | 15 | Biserial; Pointbiserial; Tetrachoric; Contingency coefficient of correlation
+4 | Non parametric statistical tests | 10 | Chi-square and Mann-Whitney U tests; Wilcoxon signed-rank test
+
+= PSYDSC509T/P
+1 | Introduction to Biopsychology | 5 | Nature; Scope & Methods in Biopsychology
+2 | Neurons and Neurotransmitters | 10 | Structures and functions of neuron; Neural conduction and synaptic transmission; Neurotransmitters; Types and functions
+3 | Central and Peripheral Nervous System | 20 | Structures and functions of the central nervous system and peripheral nervous system; Hemispheric specialization
+4 | Endocrine System | 10 | Structure; Functions and abnormalities of major glands; Thyroid; Adrenal; Gonads; Pituitary
+
+= PSYDSC510T
+1 | Understanding Psychopathology | 10 | Definition and Criteria; Classification (DSMV&ICD11); Signs and Symptoms; [DSM to primarily follow and overview and broad classification of ICD to be given]
+2 | Anxiety Disorders and Obsessive-Compulsive and Related Disorders | 15 | Clinical Picture and Aetiology
+3 | Somatic Symptoms and Related Disorders | 10 | Clinical Picture and Aetiology
+4 | Substance Related and Addictive Disorders | 10 | Alcohol abuse and Drug Abuse- Clinical Picture and Aetiology; Tutorial Class
+
+= PSYDSC511T/P
+1 | Industrial and Organizational Psychology | 10 | Historical Background of Industrial Psychology; Defining Organizational Behaviour (OB); OB Model; Organizational Structure; Common Organizational Designs; New Design Options
+2 | Individual Behavior, Job Satisfaction and Work Motivation | 10 | Organizational Commitment; Organizational Citizenship Behaviour; POB Work Motivation Theories-Content Theories (Herzberg and Alderfer); Process Theories (Vroom and Adams); Job Analysis; Recruitment and Selection-Principles and Techniques; Psychological Testing and Interview Selection; Principles and techniques; Job Satisfaction
+3 | Human Resource Practices | 15 | Performance Appraisal- Relevance of Performance Appraisal; Error and Biases; Feedback of performance appraisal information to employees; Concept and Model (Organization Level, Process Level, and Individual Level); Methods and Techniques of Training
+4 | Leadership | 10 | Concept of leadership; Theories of leadership; Trait; Behavioral and Contingency
+
+= PSYDSC612T
+1 | Depressive Disorders, Bipolar and Related Disorders | 15 | Clinical Picture and Etiology of the disorders under Depressive Disorders; Bipolar and Related Disorders
+2 | Personality Disorders | 10 | Overview of Personality Disorders and Clusters
+3 | Schizophrenia Spectrum Disorders | 15 | Clinical Picture and etiology of the disorders under Schizophrenia spectrum disorder
+4 | Reaching a diagnosis | 5 | How to reach diagnosis; Differential diagnosis; Tutorial Class
+
+= PSYDSC613T/P
+1 | Media and User | 15 | Understanding mass media; Issues in Media psychology; Construction of reality; Media and culture; Media and ethics; Regulation
+2 | Media and Society | 15 | Developmental issues; Fantasy Vs reality; Socialization; Stereotyping
+3 | Impact of Media and Addiction | 15 | Audio-Visual media (TV and movies) and Print media; Nature and their impact; Violence; Cyber crime; Virtual social media; Interactive media; Gaming; Issues of internet addiction
+
+= PSYDSC614T/P
+1 | Introduction |  | Introduction to Health Psychology; Components of health; Social; Emotional; Cognitive and physical aspects; Mind-body relationship; Goals of health psychology; Bio-psychosocial model of health; Lifestyles and disease patterns
+2 | Stress & health Behaviour |  | Nature and sources of stress; Effect of stress on physical and mental health; Coping and stress management; Characteristics of health behaviour; Barriers to health behaviour; Theories of health behaviour and their implications
+3 | Positive Psychology |  | Perspectives on Positive Psychology; Happiness (PERMA MODEL) and Subjective Well Being; Meaning of Life; Emotional Intelligence (Daniel Goleman); Resilience; Self Efficacy; Optimism; Mindfulness; Character strengths and virtues; Wisdom
+
+= PSYDSC615T
+1 | Introduction | 15 | Meaning and goals b; Counselling as a profession; Training; Skills and ethics c; Effective counsellor; Personality and self of the counsellor d; Counselling process and relationship
+2 | Skills of Counselling | 15 | Similarities and difference between counselling and psychotherapy; Counselling Skills; Microand Macroskills in counselling
+3 | Contemporary Trends | 15 | Indian approaches; Yoga and meditation b; Expressive techniques; Music; Dance
+4 | Counseling Applications | 15 | Child Counselling b; Family Counselling c; Career Counselling; Tutorial Class
+
+= PSYDSC716T/P
+1 | Introduction to scientific research in psychology |  | Psychological research; Exploratory; Descriptive and explanatory; Process of research; Models; Theoretical Constructs; Ethics in psychological research; Biases in psychological research
+2 | Research designs |  | Experimental control; Types of controlling techniques b; Sampling techniques c; Basic principles of experimental and quasi-experimental research; Correlational; Randomized Group; Factorial; Randomized Block; Matched Group; Quasi- Experimental
+3 | Analysis of data |  | Correlation and Regression; Partial and Multiple; Regression Analysis; Statistics for Hypothesis Testing; Student's 't; ' F Test; Factorial Design; Factor Analysis; Assumptions; Methods
+4 | Introduction to qualitative research |  | Qualitative Research; Concepts; Difference between qualitative and quantitative research b; Approaches—Postmodern Approach; Grounded theory; Narrative Approach; Ethnography and Discourse Analysis; Criticism; Application of qualitative research
+
+= PSYDSC717T/P
+1 | Overview of cognitive neuroscience and its emerging trends |  | Neuroimaging methods (EEG, fMRI, rTMS, tDCS) and Lobe Functions in cognitive neuroscience; Overview of Music Perception; Embodied and Situated Cognition; Sensory-motor loops and interoception (bodily signals like heartbeat and gut signals); Expanding relevance for AI and robotics ("embodied intelligence")
+2 | Neural Correlates of Attention & Working memory |  | Attention; Types of Attention; Selective; Sustained; Divided; Alternating; Theories of Attention; Filter theories (Broadbent, Treisman); Feature Integration Theory (Treisman & Gelade); Role of thalamus and superior colliculus
+3 | Biological basis of emotion |  | Limbic system; Amygdala; Hippocampus; Hypothalamus; Cingulate cortex; Prefrontal cortex; Role in regulation; Decision-making; Emotional control; Role of neurotransmitters
+4 | Sleep, Neural Oscillations and Brain Rhythms |  | Consciousness and sleep; Stages of sleep; Brain mechanisms of sleep and dreaming; Physiological mechanisms of sleep and waking; Disorders of sleep; Neural Oscillations and Brain Rhythms (theta, alpha, beta, gamma); Microstate and metastability research; Cross-frequency coupling
+
+= PSYDSC818T/P
+1 | Introduction to Personality Theories |  | Psychology and the study of personality; Concept of personality ii Concept of Personality in Indian Psychology; Concept of Self; Concept of Brahman; Samkhya Yoga conception of Selff—Purus & Prakrti; Three Temperaments—Trigunas Tridoshas; Buddhist Perspective
+2 | Psychodynamic Theories |  | Carl Gustav Jung; Karen Horney
+3 | Existential & Trait Theories |  | Frankl; Rollo May; Allport; Cattell
+
+= PSYDSC819T/P
+1 | Introduction to Psychology of happiness and well being |  | Paradigmatic challenges; Broaden; Build Theory; Indian concepts of happiness and well-being -Sukha; Ananda; Panchakosas
+2 | Positive emotions and its influences |  | Resilience; Flow; Gratitude and forgiveness
+3 | Peace and nonviolence |  | Perspective from Gautama Buddha and Gandhi
+4 | Psychology of Specific Conflicts and Peace efforts |  | War ethics and Geneva Convention; Role of organizations in promoting Peace; Accounts and challenges
+
+= PSYDSC820T/P
+1 | Classification System in Psychopathology |  | Introduction to W.H.O. Classificatory systems
+2 | Anxiety, Trauma and Mood Disorders |  | Symptoms and Aetiological perspectives of Anxiety Disorders; Phobia; Social Anxiety; OCD and related Disorders; Panic Disorder; Disorders of Trauma & Stress; Symptoms of Acute & Post traumatic stress Disorder; Dissociative Disorders; Dissociative Amnesia; Dissociative Identity Disorder & Depersonalization & Derealization Disorders
+3 | Schizophrenia and Related Disorders |  | Symptoms and Aetiological perspectives of Schizophrenia and Subtypes; Brief Psychotic Disorders; Schizophreniform disorder; Schizo-affective disorders; Delusional Disorders
+4 | Organic Brain Syndromes |  | Delirium; Dementia; Amnestic Disorders and Epilepsyan overview (Identification and markers)
+5 | Neuro-Developmental Disorders |  | Intellectual disability; Attention-deficit hyperactivity disorder (ADHD); Autism spectrum disorders
+
+= PSYDSC821T/P
+1 | Organizational culture and development |  | Definition and function of organizational culture; Concept and necessity of organizational development; Techniques of organizational development; Entrepreneurship development
+2 | Communication and conflict |  | Types and barriers of communication; Remedy of organisational communication problem; Conflict- Definition; Causes and types; Techniques of conflict management
+3 | Management and administration |  | Evolution of management thought; Management philosophy; Modern and post-modern management; Indian management ethos
+4 | Modern techniques of management |  | KAIZEN; SWOT analysis; Talent management

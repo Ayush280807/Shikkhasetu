@@ -1,0 +1,112 @@
+# Units and topics of the papers of ku-education. See ../README.md for the format.
+
+= EDU-M-T-1
+1 | Education and Educational Philosophy a) Meaning, nature | 15 | Education and Educational Philosophy a Meaning; Nature; Scope and aims of education; Education as process and product; Individualistic and socialistic aim (meaning, characteristics and difference); Report of Delor's Commission UNESCO, 1996 b Educational Philosophy; Meaning; Scope and relation between education and philosophy
+2 | Factors of Education | 20 | Child; Meaning; Characteristics and importance of child centric education b; Teacher; Qualities and duties of a good teacher; Teacher as a motivator; Mentor; Facilitator and problem solver c; Curriculum; Nature and importance d
+3 | Philosophical bases of Education | 18 | Philosophy; Concept and branches b; Concepts and nature of Metaphysics; Epistemology and Axiology c; Differences among Metaphysics; Epistemology and Axiology d; Role of Metaphysics; Epistemology and Axiology in Education
+4 | Schools of Philosophy | 25 | Indian schools of Philosophy; Meaning; Nature and classifications in Indian schools of Philosophy; Atheistic schools of Indian Philosophy; Buddhism; Jainism and Charvaka in terms of knowledge; Reality and value and educational implications b Western schools of Philosophy; Meaning and Nature; Idealism; Naturalism
+
+= EDU-M-T-2
+1 | Educational Psychology and Developmental aspects of human life | 20 | Nature and Scope; Distinction between Psychology and Educational Psychology; Growth and Development; Stages and aspects of development in human life; Physical; Social; Emotional; Cognitive (Piaget's view) and Language development of Infancy; Childhood and Adolescence period and respective educational programmes
+2 | Learning | 25 | Definition and characteristics of Learning; Factors influencing learning b; Theories of learning and their implications; Classical and Operant conditioning; Trial and Error; Insightful Learning c; Transfer of Learning; Types and Strategies for promoting transfer d; Motivation
+3 | Intelligence & Creativity | 20 | Intelligence; Theories of Intelligence and their implications- Spearman; Thurstone; Guilford and Gardner; Measurement of Intelligenceverbal; Non-verbal; Performance test; Creativity; Meaning
+4 | Personality and Individual differences | 25 | Heredity & Environment as determinants of Personality; Type theories (Sheldon, Kretchmer) and Trait theories (Allport, Cattell); Psychoanalytical theory c; Measurement of Personalityprojective test and non-projective test d; Individual differences –meaning; Nature; Implications 1; S. K. Mangal; Woolfolk -Educational Psychology-Peasrson Education 6
+
+= EDU-M-T-3
+1 | Sociology and Educational Sociology | 14 | Sociology; Meaning; Emergence; Nature and scope h; Educational sociology; Nature; Scope and importance i; Relation between Education and Sociology j; Differences between Sociology and Educational Sociology
+2 | Social Factors, Issues and Education c) Culture | 20 | Nature and elements; Relation between individual and culture; Relation between culture and society; Role of education in culture e; Cultural lag; Characteristics; Causes; Education and cultural lag f; Values
+3 | Social Groups and Education | 24 | Social groups; Meaning; Nature; Primary Group; Characteristics and role; Secondary Group; Tertiary Group; Comparison between primary group; Secondary group and tertiary group h
+4 | Social Change and Education | 20 | Social change; Characteristics; Factors; Constraints and education as an instrument of social change b; Social change in India; Privatization; Concept and relationship with education; Liberalization; Globalization
+
+= EDU-M-T-4
+1 | Education in 19th Century in India | 12 | Charter Act of1813 and its Educational Significance b; Introduction of Oriental –Occidental Controversy c; Contribution of Macaulay's Minute ( 1835) in Education d; Wood's Despatch (1854); Majors Recommendations and its Educational Significance; Indian Education Commission or Hunter Commission (1882)
+2 | Bengal Renaissance and Its Influence on Education | 13 | Concept Bengal Renaissance b; Causes of Bengal Renaissance c; Characteristics of Bengal Renaissance d; Contribution of Raja Ram Mohan Roy; Derozio and Vidyasagar in Education; Impact of Bengal Renaissance on Education
+3 | Educational policy of Lord Curzon & National Education Movement | 25 | Shimla Conference 1901 b; Indian Universities Act1904 d; Govt; Contribution of Curzon contribution in Indian Education f; National Education Movement; Concept and Characteristics of National Education Movement; Impact of National Education Movement; Phases of National Education Movement; Causes of Failure of the Movement; Influence of National Education Movement on Future Development of Indian Education
+4 | Education in between 1st and 2nd world war | 25 | Calcutta University Commission/ Sadler Commission (1917-1919); Majors Recommendations and its influence on future Development of Education b; Basic Education( 1937); Concepts; Characteristics; Merits &Demerits c; Abbott- Wood Report( 1937); Majors Recommendations and its influence of future development of Education in India d; Post; War plan of educational development/ Sargent Plan Report(1944)
+
+= EDU-M-T-5
+1 | Inclusive Education | 20 | Nature and Need b; Historical perspective; Special education; Concept Only; Integrated education- Concept Only; Mainstreaming education- Concept Only; Principles of Inclusive education; Differences between Special Education and Inclusive Education c; Government policies (Major provisions only)
+2 | Competencies development for Inclusive Education | 20 | Barriers of Inclusive Education b; Development of Qualities; Attitude; Needs; Role of teacher; Positive Behavior; Social Skill for Inclusion; Role of teacher c; Measures needed for putting inclusion in practice
+3 | Inclusive Education and its Practices | 20 | Differentiated Instruction (Meaning, nature, needs); Peer Tutoring; Co-operative learning; Collaborative learning b; Inclusive Instructional Strategies at school level(Meaning, nature, needs); Remedial teaching; Team Teaching; Circles of Friends
+4 | Inclusive School Environment | 12 | Infrastructural facilities for an ideal Inclusive School; Teachers Role in Inclusive Classroom c; Inclusiveness in classroom d; Role of technology in inclusive classroom-aids and appliances e; Problems faced by teachers in making truly inclusive school; Gaya Jit Singh; Jaswant Kaur Virk-Inclusive Education Paperback; Twenty First Century Publication; S. K Mangal; Shubhra Mangal-Creating an Inclusive School Paperback –PHI
+
+= EDU-M-T-6
+1 | Educational Technology | 22 | Meaning; Nature; Communication Technology & ICT and their roles in education
+2 | Classroom Communication and Media used | 18 | Meaning; Nature; Components; Needs of Communication; Communication cycle; Audio (Radio); Visual (Projector); Audio-visual (TV)- merits and demerits
+3 | Instructional Technology | 17 | Mass Instructional Technology- Seminar; Panel Discussion; Team Teaching b Personalized Instructional Techniques- Programmed Instructionmeaning; Principles; Merits and demerits c Computer and its role in educational instruction CAI & CML
+4 | Phases, Levels, and Models of Teaching | 23 | Phases of Teaching; Pre-active; Inter-active & Post-active; Levels of Teaching; Memory; Understanding; Reflective; Models of Teaching; Components
+
+= EDU-M-T-7
+1 | Measurement, Assessment and Evaluation in Education | 10 | Measurement- Concept; Scope and Need b; Evaluation; Scope and Need c; Relation among Evaluation; Assessment and Measurement; Scales of Measurement- Nominal; Ordinal; Interval and Ratio
+2 | Evaluation Process | 20 | Formative; Characteristics; Advantages; Limitations; Summative; Comparison between Formative & Summative evaluation; Norm-Referenced Test and Criterion Referenced Test- Concept; Uses; Comparison
+3 | Tools and Techniques of Evaluation | 25 | Techniques; (Concept, Merits & Demerits); Observation; Self reporting technique; Projective technique b; Tools; Interview; Merits & Demerits; Short answer type and Oral type
+4 | Educational Statistics | 20 | Scope and Need b; Organization and Tabulation of Data- Raw score; Frequency distribution table; Variable; Types (Continuous & Discrete) d; Central Tendency (Mean, Median & Mode); Uses and estimation e; Test
+
+= EDU-M-T-8
+1 | Concept of Educational Management | 22 | Educational Management; Meaning; Nature; Scope; Function and importance; Types of Educational Management; Centralization; Decentralization; Autocratic; Democratic and laissezfair
+2 | Educational Administration and Supervision & Inspection | 20 | Educational Administration; Meaning and function b; Supervision and Inspection; Meaning; Purpose; Difference between Supervision and Inspection; Ministry of Human Resource Development
+3 | Educational Planning | 22 | Meaning; Needs and significance; Types of Educational Planning; Strategies and steps in Educational Planning; Brief outline of the last Five Year Plan in Primary and Secondary Education; Resource management in education al institutions; Concept and aspects of resource management
+4 | Functions of Various Administrative Bodies | 11 | NAAC; NCERT; NCTE 1; J. C. Aggarwal- Educational Administration; Management and Supervision; J. Mohanty- Educational Administration; Supervision and School Management; S. Sindhu- Educational Administration and Management; Sushil Mukherjee & Arindam Banerjee- Principles of Management O Business Communication; Kundu Grandsons (Bengali Version)
+
+= EDU-M-T-9
+1 | Introduction of Curriculum a) Meaning, Nature | 20 | Introduction of Curriculum a Meaning; Nature; Scope and functions of Curriculum; Determinants of Curriculum c Relationship between Curriculum and Syllabus; Different Types of Curriculum e Bases of Curriculum; Philosophical; Sociological & Psychological
+2 | Concept of Curriculum Framework a) Curriculum Framework | 15 | NCF-2005 b Principles of Curriculum Construction
+3 | Curriculum Model and Evaluation | 25 | Definition and types of Curriculum Model; One Technical & Non-Technical Model b Meaning & importance of Curriculum Evaluation; Formative and Summative Evaluation; Concept & difference between them; CIPP Model of Curriculum Evaluation
+4 | Curriculum Change | 15 | Meaning and types of curriculum change; Factors affecting curriculum change; Role of students; Teachers and educational administrators in curriculum change and improvement; N. Bhalla- Curriculum Development 2; M. Talla- Curriculum Development; Perspectives; Principles 3
+
+= EDU-M-T-10
+1 | Conceptual Framework and Historical Perspectives of Teacher Education in India | 20 | Teacher Education-Concept; Need and Significance of Teacher Education in 21st Century c; Types of Teacher Education-Pre-service and In-service d; Development of Teacher Education in India e; Shifting focus from Teacher Training to Teacher Education
+2 | Organizations of Teacher Education | 15 | (Structure & Functions Only); Basic Training Centre (BTC) b; District Institute for Education and Training (DIET) c; State Council for Educational Research and Training (SCERT) d; National Council for Teacher Education (NCTE) e; National Institute of Educational Planning and Administration (NIEPA) f; Regional Institute of Education (RIE)
+3 | Status of Teacher Education in India | 20 | Trends; Issues and Challenges; Flanders Interaction Analysis; Micro Teaching b; National Curriculum Framework for Teacher Education (NCFTE) 2009 c; Present problems of Teacher Education in India and their solution d; Quality Assurance in Teacher Education and its challenges
+4 | Quality, Responsibility and Professional Ethics of Teachers | 15 | Qualities and responsibilities of a Teacher b; Teacher as a Facilitator; Counselor and Researcher st c; Role expectations of Teachers in 21 Century d; Professional Ethics and accountability of Teachers; Aggarwal; Teacher and Education in a Developing Society; Bhargava; M. & Saikia; L.Rasul (2012)
+
+= EDU-M-T-11
+1 | Research-meaning and nature | 10 | Meaning and nature of Research and scientific inquiry b; Research worthy problemmeaning and characteristics c; Sources of knowledge (Authority, Tradition, Personal Experience, Deduction, Induction.) d; Importance of Research
+2 | Educational Research | 25 | Meaning; Nature and types; Nature & scope of Educational Research b; Types of Research; O Basic; Applied & Action Research; O Longitudinal and Cross Sectional Research; O Historicalmeaning; Nature and steps o Descriptivemeaning; Importance of Educational Research
+3 | Basic Ideas of Research | 25 | Review of Related Literature; Concept and purpose b; Variable; Meaning and types (Dependent, Independent, and Intervening) c; Research Hypothesis; Meaning; Nature and types d; Population and Sample; O Concepts of Population; Sample and Sampling
+4 | Research Data | 15 | Qualitative and Quantitative datameaning; Nature and uses b; Merits and demerits of portfolio and rating scale c; Descriptive statistics (Central tendencies, Dispersionmeaning, uses, and estimation) d; Graphical representationsused in Research (Histogram, Frequency Polygon, Pie chart) e; Inferential Statistics-meaning; Types- Parametric and non-Parametric (concept and nature only); L. Koul; Methodology of Educational Research; S. K. Mangal- Statistics in Education and Psychology
+
+= EDU-M-T-12
+1 | Concept of Guidance | 20 | Meaning; Nature; Scope; Importance of Guidance; Different Types of Guidance; Educational guidance in schools; Characteristics; Importance; Purpose & functions; Vocational guidance
+2 | Concept of Counselling | 20 | Meaning; Nature; Scope; Importance of Counselling b Types of Counsellinga; Directive; Characteristics; Steps; Purpose & functions; Non-directive; Eclectic
+3 | Tools and Techniques of Guidance and Counselling | 25 | Basic data necessary for Educational Guidance- Pupils abilities; Aptitudes; Interests and Attitudes; Educational Attainments and Personality Traits; Difference between Guidance; Counselling and Teaching
+4 | Guidance and Counseling for Diverse Learners | 15 | Identification of Gifted; Slow learners; Learner with learning disabilities; Need of Guidance and Counselling for diverse learners c Guidance for CWSN; School Guidance Clinic
+
+= EDU-M-T-13
+1 | Concept and Methods of Comparative Education | 20 | Meaning; Nature; Scope and importance of Comparative Education; Methods of Comparative Education
+2 | Factors of Comparative Education | 15 | Natural Factors; Historical; Racial; Linguistic and Social Factors; Spiritual Factors; Religious and Philosophical Factors; Secular Factors; Factor of Humanism; Socialism; Nationalism and Democracy
+3 | Universalization of Elementary Education in UK & USA | 20 | Curriculum; Methodology
+4 | Universalization of Secondary Education in UK & USA | 20 | Curriculum; Methodology; Comparative Education; R. N. Sharma- Comparative Education; Y. K. Sharma- Comparative Education; Nikholas Hanse
+
+= EDU-M-T-14
+1 | Universalization of Elementary and Secondary Education | 16 | Universalization of Elementary and Secondary Educationmeaning; Constitutional Provision with special reference to RTE Act; Importance; Role of DPEP; SSA-SSM; RMSA and problems
+2 | Higher Education and RUSA | 17 | Role of Higher Education b; National Knowledge Commission & Higher Education c; Role of RUSA and problems d; Problems of Higher Education in India
+3 | Social Inequality in Education and Constitutional Safeguards | 17 | Concept of Social Inequality; Equality and equity; Constitutional Provision for ensuring equality in Education b; Gender disparity and rural-urban disparity in Education c; Education of Socially Disadvantaged Section; STs and Minorities; Problems of Education of disadvantage section d; Education for Backward Children; Child Labour and Slum Dwellers
+4 | Contemporary Issues and Systems of Indian Education | 25 | Assessment ant Accreditation of Educational Institutions-NAAC- IQAC; Criteria Based Assessment and its impact on HEIs; MOOC; Concept and importance; SWAYAM; Open Book Examination (OBE); Importance; Merits and demerits; Education-Industry Link
+
+= EDU-M-T-15
+1 | Variables and Hypothesis |  | Meaning of Concepts; Constructs and Variables; Types of Variables (Independent, Dependent, Extraneous, Intervening and Moderator); Hypotheses; Sources; Types (Research, Directional, Non-directional, Null); Formulating Hypothesis; Characteristics of a good hypothesis; Concept of Null hypothesis
+2 | Inferential Statistics-I |  | Sampling distribution of Statistics; Parameter; Statistics; Sampling distributions; Sampling error and standard error of statistics; Degrees of freedom; Confidence limits and confidence intervals; Parametric and non parametric techniques (concept); Chi-square tests; CR-test
+3 | Inferential Statistics-II |  | Regression and Prediction; Concepts; Multiple Regression (concept and uses)
+4 | Qualitative data analysis |  | Data Reduction and Classification; Analytical Induction and Constant Comparison; Concept of Triangulation
+5 | Qualitative research design |  |
+6 | Mixed research design |  | Characteristics; Types of MM designs (Triangulation, explanatory and exploratory designs); Steps in conducting a MM designs; Strengths and weakness of MM research
+7 | Standardization of research tool and Statistical application of psychological, educational testing |  | Item Analysis; Reliability; Validity; Objectivity; Normsconcept; Methods of estimation
+8 | Research Proposal and Research Report |  | Importance of research reporting b; Guidelines of writing a Research Proposal; Major components and chapterization of research reporting d; Writing reference; Citation in research report as per style format e; Evaluating a research report
+9 | Matter Related to Paper Publication |  | Paper writing; Impact factor; Peer reviewed & Referred journal b; ISSN; Scopus indexing; Plaigarisim; Cloned journal; Conflict of research c; Sources of fund; End notes
+
+= EDU-M-T-16
+1 | Pedagogy, Pedagogical Analysis |  | Concept and Stages; Critical Pedagogy- Meaning; Need and its implications in Teacher Education; Organizing Teaching; Memory Level (Herbartian Model); Understanding Level (Morrison teaching Model); Reflective Level (Bigge and Hunt teaching Model); Concept of Andragogy in Education; Meaning; Principles
+2 | Assessment |  | Meaning; Nature; Perspectives (assessment for Learning, assessment of learning and Assessment of Learning); Assessment of Cognitive (Anderson and Krathwohl); Affective (Krathwohl) and psychomotor domains (R.H. Dave) of learning
+3 | Assessment in Pedagogy of Education |  | Feedback Devices; Meaning; Criteria; Guidance as a Feedback Devices; Assessment of Portfolios; Reflective Journal; Field Engagement using Rubrics; Competency Based Evaluation; Assessment of Teacher Prepared ICT Resources
+4 | Assessment in Andragogy of Education |  | Interaction Analysis; Flanders' Interaction analysis
+
+= EDU-M-T-17
+1 | Concept and Historical Development of Artificial Intelligence |  | Meaning; Types andimportance of Artificial Intelligence b; Difference between Human Intelligence and Artificial Intelligence c; Historical development of Artificial Intelligence d; Domains of Artificial Intelligence
+2 | Relating Artificial Intelligence into different fields |  | Use of Artificial Intelligence in various Apps c; Artificial Intelligence in achieving Sustainable Development Goals
+3 | Ethics of Artificial Intelligence |  | Concept and importance of AI ethics b; Advantages and Disadvantages of Artificial Intelligence c; Possibilities and career opportunities in Artificial Intelligence Suggested Reads 1; Holmes; Persson; Chounta; Wasson; &Dimitrova; Critical view through the lensof human rights; Democracyand the rule of law
+
+= EDU-M-T-18
+1 | Introduction to Computer System |  | Types and generations of computers; Number system; ASCII and EBCDIC code; Control unit and ALU; Input and output devices; Main memory and auxiliary memory; Computer languages
+2 | Introduction to Various Categories of Software |  | System software; Application software; Utility software; Viruses and anti-virus
+3 | Internet |  | Objectives of computer networks; Social networking

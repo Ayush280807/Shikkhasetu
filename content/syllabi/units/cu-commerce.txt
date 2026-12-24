@@ -1,0 +1,195 @@
+# Units and topics of the papers of cu-commerce. See ../README.md for the format.
+
+= Paper-1
+1 | Introduction |  | Nature of accounting; Users of accounting information; Qualitative characteristics of accounting information; Double entry book keeping system; Basic accounting equation; Meaning of assets; Liabilities; Equity; Revenue and expenses; Accounting Cycle
+2 | Concepts for Determination of Business Income |  | Full disclosures; Concept of revenue recognition and recognition of expenses; Inventories; Meaning; Significance of inventory valuation; Lower of cost or market rule; Inventory ascertainment and reconciliation; Nature of depreciation; Accounting concept of depreciation; Factors in the measurement of depreciation
+3 | Final Accounts of Trading Concern |  |
+4 | Financial Statements of Not for Profit Organisations and from Incomplete Records |  |
+5 | Sectional and Self-balancing Ledger |  |
+
+= Paper-2
+1 | Introduction |  | Installing a Cost Accounting System; Essentials of a good Cost Accounting System; Terms and classification of costs; Cost; Cost object; Cost units and Cost Centres; Types of costs; Classification of costs- Direct-Indirect; Elementwise; Functionwise
+2 | Material Costs |  | Organisation; Purchase procedure; Documentation; Determination of material purchase costs; Need for storage; Location and types; Functions of a storekeeper; Requisition; Receipt; Issue and transfer of materials
+3 | Employee Cost and Incentive Systems |  | Recordinglabour cost; Idle time (causes and treatment in Cost Accounting); Overtime (its effect and treatment in Cost Accounting); Labour turnover (Causes, impact and methods of calculating labour turnover); Labour utilisation; System of Wage Payment and Incentives(Halsey, Halsey-weir, Rowan and Efficiency based); Component of wages cost for costing purpose
+4 | Accounting for Overhead |  | Classification of Overhead- Functional and Behavioural; Allocation and apportionment of Overhead; Absorption of Overhead; Blanket and Departmental rate; Various methods of absorption and their applications; Under absorption/over absorption of overheads and their treatment
+5 | Cost Statement |  | Single product and Multi-product; Estimation and price quotation
+
+= Paper-3
+1 | Cost Book-keeping |  | Cost Book-keeping Non-Integrated System; Meaning & Features; Ledgers Maintained; Accounts prepared; General/Cost Ledger Adjustment Account; Meaning of Closing Balance in Various Accounts; Disadvantages; Reconciliation; Need for reconciliation; Items causing differences between Cost and Financial Profits and their reconciliation
+2 | Activity Based Costing |  | Problems of traditional costing; Meaning of Activity Based Costing; Cost analysis under ABC; Application of ABC (Simple problems)
+3 | Costing Methods-I |  | Batch Costing; Contract Costing; Progress payments; Retention money; Escalation clause; Contract profit; Valuation of work-in-progress; Service Costing
+4 | Costing Methods-II |  | Process Costing; Meaning; Features; Process vs Job Costing; Principles of cost ascertainment for Materials; Labour& Overhead; Normal loss; Abnormal loss and gain and preparation of process accounts; Inter-process profit
+5 | Joint Product and By-product |  | Meaning; Treatment and apportionment of cost; Valuation of stock and decision relating to further processing
+
+= Paper-4
+1 | Basic Concepts and Residential Status | 8 | Previous year and assessment year; Heads of income; Gross total income and total income; Tax evasion, tax avoidance and tax planning; Residential status of an individual; Incidence of tax
+2 | Exempt Income and Agricultural Income | 5 | Incomes which do not form part of total income; Agricultural and non-agricultural income; Partial integration of agricultural income
+3 | Income from Salaries | 15 | Net salary; Allowances; Perquisites; Profits in lieu of salary; Provident fund; Gratuity; Pension; Leave salary; Deductions under section 16
+4 | Income from House Property | 12 | Annual value; Deductions under section 24; Arrears of rent; Let out house property; Self occupied house property
+5 | Income from Business, Capital Gains and Other Sources | 20 | Profits and gains of business or profession; Types of capital assets and capital gains; Cost of acquisition and improvement; Indexation; Exemptions on capital gains; Short term and long term capital gains; Income from other sources
+
+= Paper-5
+1 | Consignment |  | Basic features; Difference with sales; Recording in the books of Consignor; At cost & at invoice price; Valuation of unsold stock; Treatment and valuation of abnormal & normal loss; Ordinary commission; Special commission; Del credere commission (with and without bad debt); Use of Consignment Debtors Account
+2 | Branch Accounting |  | Concept of Branch; Different types of Branches; Synthetic method– preparation of Branch account (at Cost & at Invoice Price); Normal and abnormal losses; Analytical method; Preparation of Branch Stock; Branch Adjustment Account; Branch Debtors Account; (at Cost & at Invoice Price); Preparation of Branch Trading and P/L account
+3 | Hire Purchase and Instalment Payment System |  | Concept of wholesale and retail profit by Head Office and Branch; Meaning; Difference of Hire Purchase with Instalment payment system; Recording of transactions in the books of buyer; Allocation of interest; Use of Interest Suspense a/c; Partial and complete repossession
+4 | Departmental Accounts |  | Apportionment of common cost; Preparation of Departmental Trading and P/L account; Consolidated Trading and P/L account; Inter departmental transfer of goods at cost; Cost plus and at selling price and elimination of unrealized profit
+5 | Insurance Claim |  | Loss of stock; Concept of under-insurance and average clause; Computation of claim; Consideration of unusual selling line; Price reduction; Loss of profit; Insured & uninsured standing charges; GP rate; Short sales and increased cost of working
+6 | Partnership |  | Retirement-cum-Admission of Partner; Accounting for dissolution of firm; Insolvency of one or more partner; Consideration of private estate and private liabilities; Piecemeal distribution; Surplus capital basis; Maximum possible loss basis
+
+= Paper-6
+1 | Income of Other Persons, Set Off and Carry Forward of Losses | 5 | Remuneration of spouse; Income from assets transferred to spouse; Income of minor; Inter source and inter head set off; Carry forward and set off of losses
+2 | Deductions from Gross Total Income and Rebate | 7 | Basic concepts on deductions; Deductions under sections 80C to 80U; Rebate under section 87A
+3 | Computation of Total Income and Tax Payable | 12 | Rates of tax; Taxability of short term and long term capital gains; Section 115BAC; Total income and tax liability of an individual; Total income and tax liability of a firm
+4 | Tax Management-I | 11 | Due dates and forms of return; Different types of returns; PAN and TAN; Self assessment; Summary assessment; Scrutiny assessment; Best judgement assessment; Advance tax
+5 | Tax Management-II | 10 | Interest and fees; Tax deducted at source; TDS from salaries; Refund of excess payment
+
+= Paper-7
+1 | E-Commerce |  |
+2 | Introduction |  | E-Commerce; Meaning; Scope; Major players; Components; Merits; Demerits and Importance; Basic concept and features of ECRM; E-governance and Mobile Commerce
+3 | E-commerce Business Models |  | Concept and features; Business to Consumer (B to C); Business to Business (B to B); Business to Government (B to G); Consumer to Consumer (C to C); Consumer to Business (C to B)
+4 | E Payment System |  | Digital signature and wallet [basic concept and features]; Online banking; Meaning; Concepts; Importance; Electronic fund transfer; Risks involved in e-payments
+5 | New Trends in E-Commerce |  | Social Commerce; Features; Digital Marketing; Methods; Limitations
+6 | Business Communication |  |
+7 | Types of Communication |  | Concept and Features; Formal; Informal; Grapevine; Corporate; Upward; Downward; Horizontal; Oral; Written communication
+8 | Tools of Communication |  | Emergence of Communication Technology; Modern Forms of communication; Email; VideoConferencing; WhatsApp and Oral Presentation [Concept, Importance and features]
+9 | Drafting |  | Notice; Circular; Minutes; CV writing; Business letter writing; Offer letter; Quotation; Confirmation; Execution; Refusal and Cancellation of order
+
+= Paper-8
+1 | Introduction to Business law | 5 | Jurisprudence; Purpose and function of law types of law; Natural; Conventional; Physical; Civil; Constitutional etc.
+2 | The Indian Contract Act, 1872 | 20 | General principles of contract; Contract; Meaning; Characteristics and types; Essentials of a valid contractoffer and acceptance; Consideration; Capacity of parties; Consent; Legality of object; Void and Voidable agreements -definition
+3 | The Sale of Goods Act, 1930 | 10 | Contract of sale; Meaning and difference between sale and agreement to sell; Conditions and warranties; Transfer of ownership in goods including sale by a non-owner; Performance of contract of sale; Caveat Emptor (concept only); Unpaid seller; Meaning; Rights of an unpaid seller against the goods and the buyer
+4 | A. The Partnership Act, 1932 | 15 | Partnerdefinition; Rights and types; Partnership -definition; Features and types; Registrationconcept and procedure; Dissolution of firmconcept and procedure B.The Limited Liability Partnership Act; Meaning and Features of LLP; Advantages and Disadvantages of LLP; Procedure to Form LLP
+5 | Consumer Protection Act, 2019 | 10 | Complainant; Complaint; Consumer; Consumer dispute; Goods and services; Unfair trade practices; Consumer protection councilscomposition
+
+= Paper-9
+1 | Introduction and Basic Concepts |  | Profit maximisation and value maximisation; Compounding and discounting; Annuity and perpetuity; Risk-return relationship
+2 | Sources of Finance and Cost of Capital |  | Long term and short term sources; Relevance of cost of capital; Implicit and explicit cost; Specific costs and overall cost of capital
+3 | Financing Decision: Leverage and Capital Structure |  | EBIT-EPS analysis; Financial break even; Point of indifference; Operating and financial leverage; Trading on equity; Capital structure theories
+4 | Working Capital Management |  | Operating cycle; Conservative, aggressive and balanced policies; Sources of financing current assets
+5 | Capital Expenditure Decisions |  | Accounting Rate of Return; Payback Period; Discounted Payback Period; Net Present Value; Profitability Index
+6 | Dividend Decisions |  | Dividend and retention; Pay-out ratio; Retention ratio and growth; Walter's Model; Gordon's Model; M-M Model
+
+= Paper-10
+1 | Company: Introduction and Accounting for Shares and Debentures |  | Meaning of Company; Maintenance of Books of Accounts; Statutory Books; Annual Return; Issue of Shares; Issue; Forfeiture; Reissue; Issue other than in cash consideration and issue to the promoters; Pro-rata issue of shares
+2 | Buy Back and Redemption |  | Employee Stock Option Plan; Meaning; Rules; Vesting Period; Exercise Period; Accounting for ESOP; Meaning and Accounting of ESPS; Buy Back of Securities; Rules and Accounting; Redemption of Preference Shares
+3 | Company Final Accounts |  | Introduction to Schedule III; Treatment of Tax; Transfer to reserve; Dividend (out of current profit, out of past reserve)
+4 | Valuation of Goodwill and Shares |  | Average Profit; Super Profit; Capitalisation and Annuity; Asset approach; Earnings approach
+5 | Investment Accounts |  | Maintenance of Investment Ledger; Preparation of Investment Account (transaction with brokerage, STT, cum & ex-interest); Valuation of Investment under FIFO and Average method; Investment Account for Shares (with Right Shares, Bonus Shares and Sale of Right); Relevant Accounting Standard; Total ASs issued by the Institute of Chartered Accountants of India are
+
+= Paper-11
+1 | Introduction to Company |  | Company [Meaning and Features] Body Corporate; Kinds of Companies(Definition and Features)– One Person Company; Private Company; Public Company; Holding Company; Subsidiary Company; Government Company; Associate Company; Small Company; Dormant company
+2 | Formation of a Company |  | Steps in formation of a Company; Promotion Stage-Promoter [Meaning& Functions]; Incorporation Stage; Meaning; Contents; Forms of Memorandum of Association & Articles of Association and its alteration; Distinction between Memorandum of Association and Articles of Association; Doctrines of constructive notice and Indoor management; Certificate of Incorporation; Subscription Stage –Prospectus
+3 | Company Administration |  | Director (Concept and Definition); DINQualification; Disqualification; Appointment; Rights; Duties; Liabilities; Removal and Resignation of director; Key Managerial Personnel (Definition)– Managing Director; Whole time Directors
+
+= Paper-12
+1 | Basic Concept of Indirect tax and Goods & Services Tax (GST) |  | Concept of indirect tax; Difference between direct and indirect tax; Pre GST indirect tax structure in India; Major defects in the structure of indirect tax prior to GST; Rationale for GST; Post GST indirect tax structure in India; Structure and Types of GST; Taxes subsumed into GST; Application of IGST
+2 | Taxable Event and Supply |  | Taxable event in GST; Commodities kept outside GST; Supply as per CGST Act; Types of supply; Inward supply; Outward supply; Taxable supply; Non taxable supply; Exempt supply; Zero rated supply
+3 | Levy of GST and Exemption from GST |  | Basis of charge of GST; Forward and Reverse charge (basic concept excluding specific goods & services); Rate of GST; Basic concept of exemption from GST
+4 | Time of Supply of Goods |  | Determination of time of supply under Forward and Reverse charge; Time of supply in case of excess payment
+5 | Place and Value of Supply |  | Determination of nature of supply of goods and import; Computation of value of supply of goods under Transaction value; Inclusions and exclusion of items for computation of value of supply of goods; Value inclusive of tax
+6 | Tax invoice |  | Bill of supply (concept only); Meaning of ITC; Eligibility for availing ITC; Conditions to be satisfied and time limit for availing ITC; Utilisation of ITC for payment of tax; Computation of GST liability
+7 | Registration |  | Need for registration; Persons liable for registration; Persons not liable for registration
+
+= Paper-13
+1 | Concept, Need and Purpose of Audit | 8 | Audit; Difference between Audit and Assurance; Nature; Limitation of audit; Difference between Audit and Investigation; Audit Principles; Basic Principles governing an audit; Independence of auditor; Statutory provisions to protect auditor's independence
+2 | Audit Strategy, Procedures and Techniques |  | Audit Strategy; Audit Engagement; Audit Planning; Audit Programme; Audit Documentation; Audit Working Paper; Ownership and custody of Working Papers; Audit file (Permanent and Current); Audit Note Book and Audit Memorandum; Audit Evidence
+3 | Risk Assesment and Internal Control System | 8 | Audit Risk; Concept & Types only; Internal Control; Characteristics; Types of Internal control; Internal check; Internal Audit
+4 | Vouching, Verification, Valuation and Audit of Some |  | ITEMS OF INCOME STATEMENT AND BALANCE; SHEET; Vouching; Meaning; Difference with Routing Checking; Factors to be considered while vouching; Verification; Importance; Difference with Vouching
+5 | Audit of Limited Companies | 12 | Company Auditor; Qualification; Disqualification; Appointment and Rotation; Removal and Resignation; Remuneration; Rights; Duties & Liabilities; Restriction to render services other than audit; Branch Audit
+6 | Audit Report and Certificate | 6 | Meaning & Importance; Distinction between Report and Certificate; Different types of Audit Report; Contents of Audit Report; True and Fair View; Concept and Guiding Factors
+7 | Other Thrust Areas | 6 | Cost Audit; Concepts; Management Audit; Tax Audit; Legal Provisions; Social Audit; Propriety Audit; Performance Audit; Environment Audit (Concepts only); Professional Ethics
+
+= Paper-14
+1 | Matrices |  | Definition of a matrix; Types of matrices; Algebra of matrices; Calculation of values of determinants up to third order; Adjoint of a matrix; Finding inverse of a matrix through ad joint; Applications of matrices to solution of simple business and economic problems
+2 | Differential Calculus |  | Mathematical functions and their types; Linear; Quadratic; Polynomial; Concepts of limit and continuity of a function; Concept of differentiation; Rules of differentiation; Simple standard forms; Applications of differentiation; Revenue and profit
+3 | Basic Mathematics of Finance |  | Simple and compound interest Rates of interest; Nominal; Effective and continuous; Interrelationships; Compounding and discounting of a sum using different types of rates
+4 | Permutations & Combinations |  | Meaning and problems on Permutations and Combinations; Basic identities and restricted Combinations; Part; Business Statistics
+5 | Uni-variate Analysis |  | Presentation of data; Measures of Central Tendency including arithmetic mean; Geometric mean and harmonic mean; Properties and applications; Mode and median; Partition values; Quartiles; Deciles; Percentiles; Measures of Variation
+6 | Bi-variate Analysis |  | Simple Linear Correlation Analysis; Meaning; Measurement; Simple Linear Regression Analysis; Regression equations and estimation; Relationship between correlation and regression coefficients
+7 | Time-based Data |  | Index Numbers and Time-Series Analysis Meaning and uses of index numbers; Construction of index numbers; Aggregative and average of relatives; Simple and weighted; Tests of adequacy of index numbers; Construction of consumer price indices; Components of time series; Additive and multiplicative models; Trend analysis
+
+= Paper-15
+1 | An Overview of the Indian Financial System | 4 | Introduction to Indian Financial System; Concept & meaning; Significance; Functions; Financial System and Economic Development in India
+2 | Indian Financial Market | 4 | Concept and meaning; Features; Functions; Structure and role of regulators; Organized and unorganized financial market; Types of financial markets; Money Market and Capital Market and their differences; Shortcomings; Regulator; Structure of Indian Money Market
+3 | Banking and Other Financial Institutions | 14 | Brief Concept of Origin of Banking of India; Financial Sector reforms in India; Narasimham Committee Recommendations (I & II); Types of Banks and Financial Institutions (FIs); Commercial Banks; Functions; Central Bank/Reserve Bank of India (RBI); Control and Monetary Policy; Other Financial Institutions (An overview only); Development
+4 | Financial Services | 8 | Concept and meaning; Functions; Types of Financial Services; Fund-based and Fee-based; Merchant Banking; Importance and functions; Pre and Post Issue Management; Importance; MOODY'S
+5 | Investors' Protection | 8 | Concept and importance; SEBI Guidelines regarding Rights and Responsibilities of Investors; Investors' Grievances regarding Stock Market Trading; Concept of Grievance Redressal Mechanism; Role of SEBI; Company Law Board; Court/Judiciary and Media in the Protection of Investors
+
+= Paper-16
+1 | Introduction to Accounting Theory |  |
+2 | Introduction to Accounting Standards |  |
+3 | Key Accounting Standards (Based on Assets) |  | AS 2: Valuation of Inventories; AS 13: Accounting for Investments; AS 16: Borrowing Costs
+4 | Key Accounting Standards (Based on Financial Statements) |  | AS 3: Cash Flow Statements
+5 | Key Accounting Standards (Based on Revenue and Others) |  |
+
+= Paper-17
+1 | Acquisition of Business and Conversion of Partnership |  |
+2 | Company Merger and Reconstruction |  |
+3 | Liquidation of Company |  |
+4 | Holding Company |  |
+5 | Financial Reporting and Relevance of Ind |  |
+
+= Paper-18
+1 | Introduction to Management Accounting |  |
+2 | Marginal Costing and CVP Analysis |  |
+3 | Short-term Decision Making |  |
+4 | Budget and Budgetary Control |  |
+5 | Standard Costing and Variance Analysis |  |
+6 | Responsibility Accounting and Divisional Performance Measurement |  |
+
+= Paper-19
+1 | Development of Indian Banking System |  |
+2 | Regulations in Indian Banking System |  |
+3 | Products and Services Offered by Commercial Banks |  |
+4 | Emerging Areas in Banking |  |
+5 | Introduction to Insurance and Fundamental Principles |  |
+6 | Types of Insurance and Intermediaries |  |
+7 | Basics of Risk Management |  |
+8 | Regulatory and Institutional Framework of Insurance in India |  |
+
+= Paper-20
+1 | Introduction to Financial Statements and Its Analysis |  |
+2 | Tools and Techniques of Financial Statement Analysis |  |
+3 | Accounting Ratios for Financial Statement Analysis |  |
+4 | Cash Flow Statement |  |
+
+= Paper-21
+1 | Introduction to Research Methodology |  |
+2 | Literature Review and Problem Formulation |  |
+3 | Hypotheses Formulation and Research Design |  |
+4 | Scaling Techniques and Questionnaire Design |  |
+5 | Research Proposal Writing |  |
+6 | Qualitative Research Methods |  |
+7 | Research Report Preparation |  |
+8 | Ethical Issues in Research |  |
+
+= Paper-22
+1 | Overview of Descriptive Analysis |  |
+2 | Probability Theory |  |
+3 | Random Variable and Theoretical Probability Distributions |  |
+4 | Sampling Techniques |  |
+5 | Estimation Theory |  |
+6 | Test of Hypotheses |  |
+7 | Multiple Regression Analysis |  |
+8 | Business Forecasting Models |  |
+
+= Paper-23
+1 | Introduction to Business Ethics |  |
+2 | Conceptualizing Business Ethics |  |
+3 | Contextualizing Business Ethics |  |
+4 | Evaluating Business Ethics |  |
+5 | Managing Business Ethics |  |
+6 | Conceptual Framework of Corporate Governance |  |
+7 | Theories in Corporate Governance |  |
+8 | Mechanism, Issues and Global Reforms in Corporate Governance |  |
+9 | Regulatory Framework of Corporate Governance in India |  |
+
+= Paper-24
+1 | Introduction to International Business |  |
+2 | Historical Development of International Business |  |
+3 | Foreign Exchange Market (FEM) |  |
+4 | Balance of Payment (BOP) |  |
+5 | Global Strategic Management and Theories |  |
+6 | Strategies and Structure of International Business |  |
+7 | Entry Strategies |  |
+8 | Global Business Operations |  |

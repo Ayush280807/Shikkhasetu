@@ -1,0 +1,124 @@
+# Units and topics of the papers of wbsu-philosophy. See ../README.md for the format.
+
+= PHIDSC101T
+1 | Plato and Aristotle | 10 |
+2 | Plato's Theory of knowledge (Episteme) and Opinion | 10 | Form and Matter 2; Medieval Philosophy
+3 | Reason | 40 | Faith (In brief); God---Augustine; Aquinas 3; Descartes; Spinoza; Leibnitz
+
+= PHIDSC202T
+1 | Nāstika Schools | 10 | Cārvāka
+2 | Epistemology | 10 | Perception as the only source of knowledge; Rejection of Inference and Testimony as sources of knowledge Metaphysics; Causality- Ākasmikatāvāda; Būtachaitanyavāda; Bauddha
+3 | Four noble truths | 10 | Pratītyasamutpādavāda; Kṣaṇabhaṅgavāda; Nairātmyavāda; Basic tenets of four Bauddha schools (in brief) iii; Jaina
+4 | Concepts of jīva | 15 | Ajīva; Dravya; Paryāya; Anekāntavāda; Syādvāda 2; Āstika Schools; Nyāya
+5 | Pramāṇa | 15 | Definition & Classification Pratyakṣa; Classification; Nirvikalpaka; Savikalpaka; Pratyavijñā; Laukika &alaukika Anumāna; Pakṣa; Sādhya; Hetu
+
+= PHIDSC303T
+1 | Basic concepts---Propositions | 5 | Propositional form; Argument and Argument form; Truth functional connectives; Truth and Validity
+2 | An overview of the Three Traditional Laws of Thought | 10 | Existential Import of proposition; Boolean interpretation of Categorical Propositions and consequences; Syllogism; Venn Diagram
+3 | Propositional Logic | 45 |
+
+= PHIDSC404T
+1 | The Rule of Conditional Proof | 10 |
+2 | Quantification | 30 |
+3 | Need for Quantification Theory | 8 | Singular Propositions; Quantifiers; Predicate and Predicate functions; Individual Constant and Individual Variable; Quantification Rules and Proving Validity; Proving Invalidity for Arguments Involving Quantifiers; Mill's Method and Copi's Criticism
+4 | Criteria of Scientific Hypothesis | 2 |
+5 | Probability | 10 | Alternative Conceptions of Probability; Probability Calculus; Joint Occurrences and Alternative Occurrences
+
+= PHIDSC405T
+1 | Ethics and morality | 5 | Meaning and Distinction; Moral actions; Non-moral actions and immoral actions; Object of moral judgement
+2 | Basic Concepts | 5 | Normative Ethics; Meta-ethics and Applied-ethics
+3 | Teleologism-Hedonism | 20 | Utilitarianism and its different types (with special reference to Mill and Bentham) ---Act; Rule (basic concepts only)
+4 | Deontologism (with special reference to Kant) | 20 | Good-will; Relation between good-will and duty; Categorical Imperative; Duty for Duty's sake; Kingdom of Ends
+5 | Theories of Punishment | 10 |
+
+= PHIDSC406T
+1 | Basic concept | 20 | Social Philosophy and Political Philosophy Society; Community; Association; Institution; Caste; Class and Social groups
+2 | Social Change | 5 | Marxist view and the Gandhian view
+3 | Family | 10 |
+4 | Patriarchy and the Feminist interpretation of Family 4 | 10 | Democracy and is different forms (Direct, Indirect, Parliamentary and Presidential)
+5 | Socialism and its varieties | 10 |
+6 | Utopian | 5 | Democratic; Scientific 6; Separation of Power; Three wings of the Government-Legislature; Executive and Judiciary (with special reference to Montesquieu)
+
+= PHIDSC407T
+1 | Psychology | 12 | Nature and Scope; Psychology as science; Methods of Psychology; Introspection; Extrospection and Experimental
+2 | Sensation and Perception | 10 |
+3 | Sensation Attributes of Sensation Perception | 10 | Relation between Sensation and Perception The Gestalt Theory of Perception; Theories of Learning; Thorndike's Trial and Error Theory; Pavlov's Conditioned Response Theory; Gestalt Theory; Memory and Forgetfulness; Memory; Factors of Memory; Laws of Association; Forgetfulness and its Causes
+4 | Intelligence | 3 | Measurement of Intelligence; Binet-Simon Test
+5 | Consciousness | 3 | Conscious; Subconscious; Unconscious; Evidences; Super Ego; Freud's Dream Theory; Personality; Impact of Heredity and Environment upon Personality
+6 | Suggested Texts J | 2 | Margolis; King and others; Introduction to Psychology; Paresnath Bhattacharya; Monovidya Pritibhusan Chattopadhyaya; Monovidya Nihar Ranjan Sarkar; Monovijnan o Jibon (Jnankosh Prakasani, Dhaka); Ira Sengupta; Manovidya; Madhabendranath Mitra & Pushpa Misra
+7 | Karma | 4 | Nitya; Naimittik; Kāmya; Sakāma; Niṣkāma
+8 | Cārvāka Ethics | 4 |
+9 | Buddhist Ethics | 5 | Four Noble Truths and the Eight-fold Path; Pañcaśīla
+10 | Jaina Ethics | 4 | Anuvrata; Mahavrata
+11 | Standards of Morality | 20 | Teleological Ethics- Hedonism-Psychological & Ethical; Ethical-Egoism and Utilitarianism [Bentham & Mill]
+12 | Ii. Deontological Ethics -Kant ii | 15 | Deontological Ethics -Kant
+13 | Good will | 6 | Categorical Imperative; Duty for Duty's sake; Theories of Punishment
+
+= PHIDSC508T
+1 | Empiricism | 40 | Locke—Ideas and their classifications; Refutation of Innate Ideas; Substance; Locke's representative Realism; Primary and Secondary Qualities; Berkeley—Rejection of Abstract Ideas; Rejection of the distinction between Primary and Secondary Qualities; Esse est percipi; Subjective Idealism; Hume—Impression and Ideas
+2 | Critical Theory | 20 | Kant; Conception of Critical Philosophy; Possibility of Metaphysics; Copernican Revolution; Distinction between a priori and a posteriori; Distinction between Analytic and Synthetic Judgement; Possibility of Synthetic a priori Judgement; Space and Time; Transcendental Idealism; Noumena and Phenomena
+
+= PHIDSC509T
+1 | Saṅkhya | 15 |
+2 | Duḥkhatraya | 15 | Satkāryavāda as opposed to Asatkāryavāda; Arguments in favour of SaṅkhyaSatkāryavāda; Prakṛti- Its Constituents and Evolutes; Arguments for the existence of Prakṛti; Puruṣa-Arguments for its existence; Plurality of Puruṣa; Liberation; Yoga
+3 | Citta | 5 | Cittabhūmi; Cittavṛtti; Cittavṛtti -nirodha; Aṣṭāṅgayoga; Concept of Isvara 3; Mīmāmsā
+4 | Pramāṇas in brief and Arthāpatti and Anupalabdhiin detail.(Prābhākara and Bhāṭṭaview) | 15 | Vedānta; Kevalādvaitavāda
+5 | Sattvātraividhyavāda | 10 | Vivartavāda; Brahman; Relation of Brahman with Jīva and Jagat; Doctrine of Māyā ii Visiṣṭādvaitavāda
+
+= PHIDSC510T
+1 | Human Rights | 5 | Discrimination and its different types [with special reference to Caste /varna]
+2 | Killing | 15 | Killing of animals; Suicide; Euthanasia
+3 | War | 5 | Violence and Terrorism
+4 | Concept of Environmental Ethics | 10 |
+5 | Feminist Ethics---Justice based Ethics vs | 25 | Care based Ethics and Ethics based on Empathy; Female foeticide and abortion
+
+= PHIDSC511T
+1 | Introduction | 5 |
+2 | Relation between Philosophy of Religion and Theology 2 | 10 | Difference
+3 | Sacred and Profane i | 5 | Magic and Religion 3; Problem of evil [Hick]
+4 | Proofs for the existence of God | 15 | Ontological; Cosmological; Teleological & Moral arguments
+5 | Grounds for disbelief in God | 15 | Sociological theory and Freudian theory; Some Major Religions; Hinduism; Buddhism; Christianity; Islam
+
+= PHIDSC612T
+1 | Tarkasaṁgraha with Dīpikā |  | Text: Annaṁbhaṭṭa's Tarkasaṁgraha with Dīpikā
+
+= PHIDSC613T
+1 | Indian Philosophy of Language | 30 | Text
+2 | Western Philosophy of Language | 30 | Hospers—Word; Meaning; Ambiguity; Vagueness A.J.Ayer—Language; Truth and Logic (Chapter 3: The Nature of Philosophical Analysis)
+
+= PHIDSC614T
+1 | An Enquiry Concerning Human Understanding | 60 | Text: David Hume, chapters 1 and 4 to 12
+
+= PHIDSC615T
+1 | Knowledge—Definition | 15 | Components; Types of knowledge; Knowing that; Knowing how; Knowledge by acquaintance; Knowledge by description
+2 | Theories of Truth—Correspondence theory | 15 | Coherence theory; Pragmatic theory
+3 | The problem of Induction | 5 |
+4 | Realism | 15 | Idealism; Phenomenalism
+5 | The Causal Principle | 10 | Entailment Theory of Causation; Regularity Theory of Causation
+
+= PHIDSC716T
+1 | Vivekananda—Practical Vedanta | 20 | Karma-yoga; Unification of Religions
+2 | Gandhi—Sarvodaya | 20 | Non-Violence and Trusteeship; Caste
+3 | Ambedkar—Caste | 20 | Equality and Fraternity
+
+= PHIDSC717T
+1 | Introduction | 4 | Special features of Indian Ethics as opposed to Western Ethics
+2 | Basic Concepts with social significance in Bhagavat Gītā | 15 | Karmayoga; Sthitaprajña; Yogaksema andLokasamgraha
+3 | Puruṣārtha---Concept of the four Puruṣārthas and their interrelation | 5 |
+4 | Sukhavāda---Cārvāka | 2 |
+5 | Dharma | 14 | Sādhāraṇadharma; Viśeṣadharma; Varṇadharma; Ᾱśramadharma; Svadharma
+6 | Karma | 10 | Nitya; Naimittika; Kamya; Niṣkāma; Sancita; Sanciyaman and Prarabdha
+7 | Concepts of Pañcaśīla | 10 | Brahmavihāra; Anuvrata; Mahāvrata; Ahiṁsā
+
+= PHIDSC818T
+1 | Appearance and Reality |  |
+2 | Knowledge by Acquaintance and Knowledge by Description |  |
+3 | On induction |  |
+4 | The Value of Philosophy |  | Text; Russell; Problems of Philosophy
+
+= PHIDSC819T
+1 | Introduction to Philosophy of Mind | 5 | Scope & Signification
+2 | Relation between Philosophy of Mind and Psychology | 5 |
+3 | Dualism | 20 |
+4 | The Relation between Mind and body | 10 | Parallelism; Interactionism; Bundle theory; Double Aspect theory; Occassionalism; Emergentism; Epiphenomenalism 4
+5 | Philosophy of Cognitive Science | 20 |

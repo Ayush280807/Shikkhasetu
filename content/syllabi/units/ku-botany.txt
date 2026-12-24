@@ -1,0 +1,192 @@
+# Units and topics of the papers of ku-botany. See ../README.md for the format.
+
+= BOT-MJ-CC-T-01
+1 | Origin of Life |  | What is life? Theories of origin of life; Role of water in life process; Origin of land plants
+2 | Microbes |  | Viruses- Discovery; General structure; Economic importance; Bacteria- Discovery; General characteristics and Cell structure
+3 | Algae |  | General characteristics; Salient features of Cyanophyceae; Chlorophyceae; Charophyceae; Phaeophyceae; Rhodophyceae and Bacillariophyceae; Ecology and Distribution of algae; Economic importance of algae
+4 | Fungi |  | Introduction; General characteristics; Salient features of Myxomycota; Mastigomycotina; Zygomycotina; Ascomycotina; Basidiomycotina; Deuteromycotina; Nutrition and Reproduction; Ecology and significance
+5 | Introduction to Archegoniate |  | Unifying features of archegoniates; Transition to land habit; Alternation of generations
+6 | Bryophytes |  | General characteristics; Salient features of Hepaticopsida; Anthocerotopsida and Bryopsida; Adaptation to land habitat; Ecological and Economic importance of Bryophytes
+7 | Pteridophytes |  | General characteristics; Salient features of Psilophyta; Lycophyta; Sphenophyta and Filicophyta; Ecological and Economical importance
+8 | Gymnosperms |  | General characteristics; Salient features of Cycadophyta; Coniferophyta and Gnetophyta; Ecological and Economic importance
+9 | Angiosperms |  | Floral characteristics; Affinity with Gymnosperms; Herbarium; Botanical Garden
+
+= BOT-MJ-CC-T-02
+1 | Biomolecules |  | Types and significance of chemical bonds; Structure and properties of water; PH and buffers; Carbohydrates; Nomenclature and classification; Monosaccharides; Disaccharides; Oligosaccharides and Polysaccharides; Lipids; Definition and major classes of storage and structural lipids
+2 | Bioenergetics |  | Laws of thermodynamics; Concept of free energy; Endergonic and exergonic reactions; Coupled reactions; Redox reactions; Structure; Role as an energy currency molecule
+3 | Enzymes |  | Structure of enzyme; Holoenzyme; Apoenzyme; Cofactors; Coenzymes and prosthetic group; Classification of enzymes; Features of active site; Substrate specificity; Mechanism of action (activation energy, lock and key hypothesis, induced-fit theory); Michaelis
+4 | The cell |  | Cell as an unit of structure and function; Characteristics of prokaryotic and eukaryotic cells; Origin of eukaryotic cell (Endosymbiotic Theory)
+5 | Cell wall and plasma membrane |  | Chemistry; Structure and function of plant cell wall; Overview of membrane function; Fluid Mosaic Model; Chemical composition of membranes; Membrane transport; Passive; Active and Facilitated transport; Endocytosis and Exocytosis
+6 | Cell organelles |  | Nucleus; Structure-nuclear envelope; Nuclear pore complex; Nuclear lamina; Molecular organization of chromatin; Nucleolus; Cytoskeleton; Role and structure of microtubules; Microfilaments and intermediary filament; Chloroplast
+7 | Cell division |  | Phases of eukaryotic cell cycle; Mitosis and Meiosis; Regulation of cell cyclecheckpoints; Role of protein kinases
+
+= BOT-MJ-CC-T-03
+1 | Relevance of studying algae |  | Diversity and Distribution; Range of thallus organization; Ecology; Criteria for classification (cell wall, pigment system, reserve food, flagella); Reproduction and Life cycle patterns; Classification up to groups (Lee, 2008); Algal bloom and Toxin; Evolution of sex
+2 | Cyanophyceae (Blue-Green Algae) |  | Occurrence; Cell structure; Heterocyst (structure and function); Morphology; Reproduction; Life-cycle and Symbiotic relationships of Nostoc and Anabaena; Economic importance of Cyanophyceae
+3 | Chlorophyceae (Green Algae) |  | Occurrence; Cell structure; Morphology; Reproduction and Life-cycle of Chlamydomonas; Volvox; Chlorella; Ulva; Oedogonium; Coleochaete; Chara
+4 | Xanthophyceae (Yellow-Green Algae) |  | Occurrence; Morphology; Reproduction; Life-cycle of Vaucheria; Economic importance of Xanthophyceae
+5 | Bacillariophyceae |  | Diatoms and Dinophyceae (Dinoflagellates); Occurrence; Morphology; Unique features; Economic importance of Diatoms
+6 | Phaeophyceae (Brown Algae) |  | Occurrence; Morphology; Reproduction; Life-cycle of Ectocarpus; Sargassum; Economic importance of Phaeophyceae
+7 | Rhodophyceae (Red Algae) |  | Occurrence; Morphology; Reproduction; Life-cycle of Gracilaria; Polysiphonia; Economic importance of Rhodophyceae
+8 | Algal Biotechnology |  | Cultivation of microalgae-Spirulina and Dunaliella; Algal products- Food and Nutraceuticals; Feed stocks; Food colorants; Fertilizers; Aquaculture feed; Therapeutics and cosmetics; Medicines; Dietary fibres; Role of algae in climate change
+9 | Lichen |  | Occurrence; General characteristics; Growth forms and range of thallus organisation; Nature of symbiosis; Reproduction; Role in environment and ecology; Economic importance
+
+= BOT-MJ-CC-T-04
+1 | Classification of Bryophytes |  |
+2 | Type Studies of Bryophyte |  | Range of thallus organisation; Systematic position; Morphology; Anatomy and reproduction of Riccia; Marchantia; Pellia; Anthoceros; Sphagnum and Funaria
+3 | Origin and Evolution of Bryophytes |  | Origin of bryophytes; Origin of alternation of generation (Homologous and Antithetic theories); Evolution of sporophyte (Progressive and Regressive concepts); Evolutionary trends in Riccia; Marchantia; Anthoceros and Funaria
+4 | Basic concepts of Pteridophytes |  | Life cycle patterns of homosporous and heterosporous pteridophytes; Apospory and Apogamy; Habitat diversity
+5 | Classification of Pteridophytes |  | Classification of pteridophytes by Smith et; (2006) with diagnostic features and example
+6 | Type Studies of Pteridophytes |  | Systematic position; Morphology; Anatomy and reproduction of Psilotum; Lycopodium; Selaginella; Equisetum; Ophioglossum; Pteris and Marsilea
+7 | Origin and Evolution |  | Origin of pteridophytes; Telome concept in land plant evolution; Structural features; Geological and Geographical distributions; Evolutionary trends in early land plants Cooksonia; Rhynia; Lepidodendron and Calamites; BOT-MJ—CC-P-04
+
+= BOT-MJ-CC-T-05
+1 | Progymnosperms |  | Development of Progymnosperm concept; Diagnostic features of Progymnospermophyta
+2 | Classification of Gymnosperms |  |
+3 | Type Studies of Gymnosperms |  | Systematic position; Vegetative and reproductive morphology of sporophyte; Wood anatomy; Development of gametophyte; Embryogeny of Cycas; Pinus; Ginkgo; Ephedra; Gnetum; Indian distribution of each taxa
+4 | Origin and Evolution of Gymnosperms |  | Origin and evolution of seed habit; Structural features; Geological and geographical distribution; Evolutionary trends in reconstructed genera Lyginopteris; Williamsonia; Cordaites
+5 | Introduction to Palaeobotany |  | Definition of Palaeobotany and Fossil; Uses of fossils
+6 | Plant fossil & their age determination |  | Rocks containing plant fossils; Environments for fossilization; Modes of preservation (after James M. Schopf, 1975); Perfection of preservation; Geological ages in time scale
+7 | Evolutionary theories |  | Patterns of evolutionary change in the plant fossil records; Definition of mass extinction and five big mass extinction events in Earth's history; Causes of no mass extinction in the plant fossil records
+8 | Gondwana land and plant fossil (Glossopteris) |  | Concept of Gondwana land and their geological and geographical distributions
+
+= BOT-MJ-CC-T-06
+1 | Significance of plant systematics |  | Introduction to systematics; Plant identification; Classification (Artificial, Natural, Phylogenetic and Modern systems); Nomenclature; Taxonomy and its phases; Alphaand omega-taxonomy; Evidences from palynology; Cytology; Phytochemistry and molecular data; Field inventory
+2 | Taxonomic hierarchy |  | Concept of taxa (family, genus, species); Categories and taxonomic hierarchy; Species concept (taxonomic, biological, evolutionary)
+3 | Botanical nomenclature |  | Principles and rules (ICN); Ranks and names; Typification; Author Citation; Effective & Valid publication; Rejection of names; Principle of priority and its limitations
+4 | Systems of classification |  | Outline of classification systems of Bentham and Hooker (1862-1883) (up to series); Outline of Classification System of Angiosperm Phylogeny Group (APG IV); Merits and demerits of both the systems
+5 | Biometrics, numerical taxonomy and cladistics |  | Characters; Variations; OTUs; Cluster analysis; Phenograms; Cladograms (definitions and differences)
+6 | Phylogeny of Angiosperms |  |
+7 | Diagnostic features, Systematic position (Bentham and Hooker, |  | Cronquist; Poaceae; Arecaceae; Zingiberaceae; Orchidaceae; Dicotyledons; Ranunculaceae; Magnoliaceae; Leguminosae (subfamilies); Euphorbiaceae
+8 | Inflorescence |  |
+9 | Morphology of flower |  | Calyx and its modification; Types of flowers; Aestivation; Floral formula and floral diagram; Adhesion and cohesion of floral parts; Placentation types
+10 | Morphology of fruits |  | Definition and Types of fruits
+11 | Tissue |  | Classification of tissues; Simple and complex tissues; Cytodifferentiation of tracheary elements and sieve elements; Pits and Plasmodesmata; Ergastic substances; Hydathodes; Cavities; Lithocytes and Laticifers
+12 | Apical Meristem |  | Organization of shoot apex (Tunica corpus theory, Cytohistological zonations); Organization of root apex (Korper-Kappe theory); Quiscent centre; Root cap
+13 | Primary plant body |  | Primary structure of plant body; Leaf-trace and leaf-gap; Stelar types and evolution
+14 | Secondary plant body |  | Structure and function of Cambium; Secondary growth in root and stem; Anomalous secondary growth (Bignonia, Dracaena, Boerhaavia, and Tinospora); Sapwood and Heartwood; Ring and Diffuse porous wood; Early and Late wood; Tyloses; Periderm; Rhytidome and Lenticels
+
+= BOT-MJ-CC-T-07
+1 | Reproductive development |  | Induction of flowering; Flower as a modified determinate shoot; Flower development; Genetic and molecular aspects (ABC model)
+2 | Anther and pollen biology |  | Anther wall; Structure and functions; Microsporogenesis; Callose deposition and its significance; Microgametogenesis; Male germ unit (MGU) structure; Characteristics of pollen grains; Polarity; Symmetry; Shape
+3 | Ovule |  | Structure; Special structures–endothelium; Obturator; Aril; Caruncle and hypostase; Female gametophyte; Organization and Ultrastructure of mature embryo sac
+4 | Pollination and fertilization |  | Pollination types and significance; Adaptations; Structure of Stigma and Style; Path of pollen tube in pistil; Double Fertilization
+5 | Self Incompatibility |  | Basic concepts (interspecific, intraspecific, homomorphic, heteromorphic, GSI and SSI); Methods to overcome selfincompatibility; Mixed pollination; Bud pollination; Stub pollination; Intra-ovarian and in vitro pollination; Modification of stigma surface; Parasexual hybridization; Cybrids
+6 | Embryo, Endosperm and Seed |  | Structure and types; General pattern of development of dicot and monocot embryo and endosperm; Suspensor; Structure and functions; Embryo-endosperm relationship; Nutrition of embryo; Unusual features; Embryo development in Paeonia; Seed; Structure
+7 | Polyembryony and Apomixis |  | Introduction; Classification; Causes and applications
+
+= BOT-MJ-CC-T-08
+1 | Plant water relationship |  | Chemical structure of water; Importance of water to plants; Soil water types; Water Potential and its components; Water absorption by roots; Aquaporins; Pathway of water movement; Symplast; Apoplast; Transmembrane pathways
+2 | Translocation in the phloem |  | Experimental evidence in support of phloem as the site of sugar translocation; Short and longdistance transport; Pressure Flow Model; Phloem loading and unloading; Source sink relationship; Pprotein
+3 | Mineral nutrition and Transport |  | Soil as a nutrient reservoir; Essential and beneficial elements; Macro and micronutrients; Criteria for essentiality; Mineral deficiency symptoms; Roles of essential elements; Chelating agents; Transport of ions across cell membrane; Passive absorption; Electrochemical gradient
+4 | Plant growth regulators |  | Chemical nature (basic structure); Bioassay; Physiological roles and mechanism of action of Auxin; Gibberellins and Cytokinin; Physiological roles of Abscisic acid; Ethylene; Brassinosteroids; Jasmonic acid and polyamines; Synthetic Growth Regulators; Classification
+5 | Physiology of flowering |  | Photoperiodism and plant types; ABC model of flowering; Flowering stimulus; Florigen concept; Vernalization; Phytochromechemical nature; Role of phytochrome in photomorphogenesis; Low energy responses (LER) and high irradiance responses (HIR); Mode of action; Role of Cryptochrome and Phototropins in photomorphogenesis
+6 | Plant Movements and Stress Physiology |  | Tropic and nastic movements; General account on stress physiology; Temperature stress; Cold stress; Salinity stress; Methods adopted by plants to overcome the stress
+7 | Seed dormancy |  | Causes and methods of breaking dormancy
+8 | Carbohydrates |  | Synthesis of glycosidic bonds; Enzymatic hydrolysis of glycosidic bonds; Amylases and invertases
+9 | Amino acids |  | Classification based on polarity; Structure; Amphoteric property of Amino acids; Peptide formation; Amino acid metabolismreductive amination and transamination
+10 | Proteins |  | Isoelectric point; Protein denaturation and biological roles of proteins; Role of bonds in stabilizing protein structure; Hydrolysis of proteins
+11 | Lipids |  | Classification; Simple lipidsfats & oils; Waxes; Compound lipidsphospholipids; Sphingolipids and glycolipids; Derived lipids- Cholesterol and terpenes; Synthesis of ester bonds
+12 | Secondary Plant Products |  | Introduction; Classification and function [General account]; Phytochemicals- Alkaloids; Terpenoids; Phenolics; Flavonoids
+
+= BOT-MJ-CC-T-09
+1 | Concept of metabolism |  | Introduction; Anabolic and catabolic pathways; Regulation of metabolism; Role of regulatory enzymes (allosteric, covalent modulation and Isozymes)
+2 | Carbon assimilation |  | Photosynthetic pigments; Action and absorption spectrum; Role of photosynthetic pigments (chlorophylls and accessory pigments); Antenna molecules and reaction centres; Photochemical reactions; Photosynthetic electron transport; PSII; Water splitting mechanism; Q cycle; CO2 reduction
+3 | Carbon Oxidation |  | Glycolysis (sucrose as starting material); Fate of pyruvate; Regulation of glycolysis; Oxidative pentose phosphate pathway and its significance; Oxidative decarboxylation of pyruvate; TCA cycle; Amphibolic role; Anaplerotic reactions; Regulation of the cycle; Oxidative phosphorylation
+4 | Lipid metabolism |  | Synthesis and breakdown of triglycerides; Β-oxidation; Glyoxylate cycle; Gluconeogenesis; Role in mobilisation of lipids during seed germination; Α oxidation and omega oxidation
+5 | Nitrogen metabolism |  | Nitrate assimilation; Biological nitrogen fixation (examples of legumes and non-legumes); Genetic interactions between legumes and Rhizobia for nodule formation; Nitrogenase enzymestructure and biochemistry of nitrogen fixation; Ammonia assimilation and transamination reactions
+6 | Signal transduction |  | Mechanisms; Receptor-ligand interactions; Second messenger concept; Calcium calmodulin; G protein; MAP kinase cascade; Phospholipids; CGMP
+
+= BOT-MJ-CC-T-10
+1 | Mendelian Genetics and Its Extension |  | Mendelism; Principles of inheritance; Chromosome theory of inheritance; Autosomes and Sex chromosomes; Incomplete Dominance and Codominance; Multiple alleles; Lethal alleles; Epistasis; Pleiotropy; Recessive and Dominant traits
+2 | Extrachromosomal Inheritance |  | Chloroplast mutation; Variegation in Four o'clock plant (Mirabilis jalapa)
+3 | Linkage, Crossing Over and Chromosome Mapping |  |
+
+= BOT-MJ-CC-T-11
+1 | Introduction to Microbial World |  |
+2 | Viruses |  | Discovery; Physiochemical and biological characteristics; Classification (Baltimore, 1971); General structure with special reference to viroids; Virusoids and prions; Replication (general accounts); DNA Virus (T4 phage); Lytic and lysogenic cycle; RNA virus (TMV); Transmission of plant viruses
+3 | Archaea |  | General characteristics; Cell structure
+4 | Bacteria |  | Cell structure; Cell wall; Extra-cellular materials; Flagella and Pili (structure and function); Nutritional types; Bacterial growth; Reproduction; Vegetative; Asexual and recombination (conjugation, transformation and transduction); Endospore (structure, formation and resistance)
+5 | Industrial Importance |  | Organic acid (citric acid, glutamic acid); Alcohol (ethanol) and antibiotic (penicillin, streptomycin); Producing organisms and uses of cheese; Vinegar; Yoghurt; Bread; Idli
+6 | Agricultural Importance |  | Biofertilizer and Biopesticide; Definition and uses
+7 | Environmental Microbiology |  | Microbes in air; Water and soil
+8 | Food Microbiology |  | Food borne pathogen; Food spoilage and food preservation
+9 | Harmful Activities |  | Plant; Animal and human diseases caused by viruses and bacteria
+10 | Fundamentals of Immunology |  | Innate and Acquired immunity; T cell; B cell; Cytokines; Antigentypes and characteristics; Structure and function of immunoglobulins; Cell mediated and Humoral Immunity; Ag-Ab reactions and Immunological techniques
+
+= BOT-MJ-CC-T-12
+1 | Introduction |  | Distinctive features of Fungi to form a Separate Kingdom; Cell wall composition; Structure of rRNA gene and its used in fungal phylogeny; Classification (Alexopoulos, Mims and Blackwell, 1996) with salient features of each phyla
+2 | Fungal Spores |  | Ultra-structure; Dispersal mechanism
+3 | Fungal Fruit Body |  | Fruiting structure; Ascocarp; Development; Basidiocarp (parts, external and internal structures) and conidial fructification
+4 | Allied Fungi |  | Fungi allies; Oomycota and Slime molds; Basic difference from true fungi; General characteristics; Important plant pathogens
+5 | Fungal Genetics |  | Somatic recombination and Parasexuality
+6 | Fungi as Saprotrophs |  | Role of fungi as saprotrophs; Wood decay; White rot fungi and Brown rot fungi
+7 | Applied Mycology |  | Secondary metabolites (myco-medicine, antibiotics, anticancer drug); Agriculture (Biofertilizer and Biological control agent); Mycoremediation; Neurospora as a model organism
+8 | Deleterious Effects of Fungi |  | Harmful effect; Mycotoxin; Human pathogens; Allergens
+9 | Introduction to Plant Pathology |  | Plant Pathology; Scope; Disease; Components of disease development; Epidemiology; General symptoms; Etiology; Koch's postulates
+10 | Principles of Plant Pathology |  | Plant-Pathogen interaction; Pathogenesis; Role of cell-wall degrading enzymes; Toxins; Plant growth regulators; Host defense mechanisms; Hypersensitive response; Phytoalexin; Pathogenesis-related protein; Systemic acquired resistance
+11 | Plant Disease Management |  | Crop protection; Physical; Chemical; Biological methods of plant disease control; Quarantine
+12 | Disease Diagnosis |  | Molecular methods for plant disease diagnosis
+13 | Selected Plant Diseases |  | Symptoms; Etiology; Disease cycle and management Fungal diseases; Black stem rust of wheat; Loose smut of wheat; Brown spot of rice Oomycete disease; Late blight of potato; Protozoal disease; Club root of crucifers; Bacterial diseases
+
+= BOT-MJ-CC-T-13
+1 | Recombinant DNA Technology |  | Restriction Endonucleases (History, Types I-IV, biological role and application); Restriction Mapping (Linear and Circular); Cloning Vectors; Prokaryotic (pBR322, Ti plasmid, BAC); Lambda phage; M13 phagemid; Cosmid; Shuttle vector; Eukaryotic Vectors (YAC)
+2 | Gene Cloning |  | Recombinant DNA; Techniques of Transformation and selection of recombinant clones; PCR mediated gene cloning; Gene Construct; Construction of genomic and cDNA libraries; Screening DNA libraries to obtain gene of interest by genetic selection; Complementation; Colony hybridization
+3 | Methods of Gene Transfer |  | Agrobacterium-mediated; Direct gene transfer by Electroporation; Microinjection; Microprojectile bombardment; Selection of transgenics– selectable marker and reporter genes (Luciferase, GFP)
+4 | Blotting Techniques |  | Southern; Northern and Western Blots; DNA fingerprinting; Basic idea of genomics and proteomics
+5 | DNA Sequencing |  | Manual and automated methods
+6 | Plant Tissue Culture |  | Composition of media; Nutrient and hormone requirements (role of vitamins and hormones); Totipotency; Organogenesis; Embryogenesis (somatic and zygotic); Protoplast isolation; Culture and fusion; Tissue culture applications; Micropropagation; Genetic Assessment by Molecular Marker (RAPD and ISSR markers)
+7 | Applications of Biotechnology |  | Pest resistant (Bt-cotton); Herbicide resistant plants (Roundup Ready soybean); Transgenic crops with improved quality traits (Flavr Savr tomato, Golden rice); Improved horticultural varieties (Moondust carnations); Role of transgenics in bioremediation (Superbug); Edible vaccines
+8 | Immobilization of microbial enzymes |  |
+
+= BOT-MJ-CC-T-14
+1 | Introduction to plant ecology |  | Importance and scope of plant ecology
+2 | Ecological factors |  | Soil; Origin; Formation; Composition; Soil profile; Water; States of water in the environment; Precipitation types; Light and temperature; Adaptation of hydrophytes
+3 | Plant communities |  | Characters; Ecotone and Edge Effect; Succession; Processes and Types
+4 | Ecosystem |  | Structure; Energy flow; Trophic organization; Food chains and Food webs; Ecological pyramids; Production and productivity; Biogeochemical cycling; Cycling of Carbon; Nitrogen and Phosphorous
+5 | Introduction to Climatology |  | Atmospheric variables; Remote Sensing and Climate Diagrams
+6 | Population Ecology |  | Characteristics of population; Population growth curves; Population regulation; Life history strategies (r and k selection); Metapopulation; Habitat fragmentation; Demes; Source-sink model; Population interactions (competition, parasitism, mutualism)
+7 | Phytogeography |  | Botanical zones in India (D. Chatterjee, 1962); Present status; Endemism
+8 | Biodiversity |  | Kinds/levels; Importance; Methods of study; Protection from depletion; Mega-diversity; Hotspot and Hottest spot
+9 | Threats to Biodiversity |  | Causes of threats; Concept of rare; Vulnerable; Endangered and threatened plants (IUCN categories)
+10 | Conservation |  | Types of conservation; Biosphere reserve; Wildlife Sanctuaries; National Parks; World Heritage Sites; Concept and Types of Protected Area Networks; Ex-situ conservation; Principles; Methods
+11 | Legal aspects of biodiversity and conservation |  | International Conventions; Important National legal instruments- Acts; Rules and Policies
+
+= BOT-MJ-CC-T-15
+1 | Origin of Cultivated Plants |  | Concept of centre of origin; Importance with reference to Vavilov's work; Examples of major plant introductions; Crop domestication and loss of genetic diversity
+2 | Cereals |  | Rice and Wheat (origin, morphology, processing and uses); Brief account of Millets
+3 | Legumes |  | Origin; Morphology and uses of Chick pea; Pigeon pea and fodder legumes; Importance to man and ecosystem
+4 | Sources of sugars and starches |  | Morphology and processing of Sugarcane; Products and by-products of Sugarcane industry; Potato; Morphology; Propagation and uses
+5 | Spices and Condiments |  | General description of important spices; Families; Part used and economic importance with special reference to Coriander; Cumin; Fennel; Saffron; Cardamom; Clove and Black Pepper
+6 | Beverages |  | Coffee and Cacao (morphology, processing & uses)
+7 | Sources of oils and fats |  | General Description; Classification; Extraction; Uses and health implications Safflower; Linseed; Soybean; Mustard and Coconut (botanical name, family and uses); Essential Oils; General account; Extraction methods
+8 | Rubber |  | Natural Rubber; Para-rubber; Tapping; Processing and Uses
+9 | Timber plants |  | General account with special reference to Teak/ Sissoo and Pine
+10 | Fibers |  | Classification based on the origin of fibers; Cotton; Coir and Jute (morphology, extraction and uses)
+11 | Pharmacognosy |  | Introduction; Drug; Crude and commercial; Preparation of drugs; Organoleptic study of drugs; Physical and chemical evaluation of drugs; Classification of drug plants; Individual drugs; Drug adulteration
+12 | Swertia chirata |  | Andrographis paniculata; Justicia adhatoda; Aloe barbedensis; Centella asiatica; Ephedra gerardiana; Zingiber officinale; Curcuma longa; Rauvolfia serpentina; Alstonia scholaris
+
+= BOT-MJ-CC-T-16
+1 | Imaging and related techniques |  | Principles of microscopy; Light microscopy; Fluorescence microscopy; Confocal microscopy; Use of fluorochromes; Flow cytometry (FACS); Applications of fluorescence microscopy; Chromosome banding; FISH; Chromosome painting
+2 | Cell fractionation |  | Centrifugation; Differential and density gradient centrifugation; Sucrose density gradient; CsCl2 gradient; Analytical centrifugation; Ultracentrifugation; Marker enzymes
+3 | Radioisotopes |  | Use in biological research; Auto-radiography; Pulse chase experiment
+4 | Spectrophotometry |  | Principle and its application in biological research
+5 | Chromatography |  | Principle; Paper chromatography; Column chromatography; Thin Layer Chromatography (TLC); Gas Liquid Chromatography (GLC); High Performance Liquid Chromatography (HPLC); Ionexchange chromatography; Molecular sieve chromatography; Affinity chromatography
+6 | Characterization of proteins and nucleic acids |  | Mass spectrometry; X-ray diffraction; X-ray crystallography; Electrophoresis; Agarose Gel Electrophoresis; Polyacrylamide Gel Electrophoresis (PAGE); Sodium Dodecyl Sulfate Polyacrylamide Gel Electrophoresis (SDS PAGE)
+7 | Bioinformatics |  | DNA and protein sequence analysis through BLAST; Determination of protein molecular weight; Iso-electric point and molecular co-efficient
+
+= BOT-MJ-CC-T-17
+1 | Marketing management |  | Brief idea about planning; Organising; Directing; Controlling; Goal of marketing management; Cost benefit ratio
+2 | Food adulteration |  | Introduction of food adulteration; Types of adulterants in food; Food legislation in India; Food additives; Classification; Nature; Raising agents; Types and their role in food processing; Artificial colours and artificial flavours
+3 | Production and marketing of mushrooms |  | Introduction; History; Nutritional and medicinal value of edible mushrooms; Poisonous mushrooms; Cultivation technique of oyster mushroom; Storage; Short-term storage Refrigeration – up to Long term Storage canning, pickles, papads; Drying; Storage in salt solutions
+4 | Synthetic and herbal abir (gulal/holi powder) |  | Health hazard of chemical gulal; Hazardous chemicals; Respiratory issues; Eye irritation and damage; Skin irritation and dermatitis; Methemoglobinemia and environmental impact; Organic pigments present in different coloured flowers; Fruits and vegetables; Antioxidant effect of anthocyanin pigments
+5 | Dry flower technique |  | Definition and importance of dry flower; Methods of flower drying; Air drying; Embedded drying; Freeze drying; Water drying; Glycerine drying; Microwave drying; Silica gel drying
+6 | Nursery techniques |  | Nursery tools and implements
+
+= BOT-MJ-CC-T-18
+1 | Defining plant stress |  | Plant stress; Plant responses to abiotic and biotic stressesacclimatization and adaptation; Secondary metabolites and plant defense
+2 | Stress factors |  | Drought; Flooding; Salinity; Temperature; Heavy metals stress and potential biotic stress; Hypersensitive reaction; Pathogenesis– related (PR) proteins; Systemic acquired resistance
+3 | Stress sensing and signaling pathways in plants |  | Role of Ca2+ and mitogen-activated protein kinase (MAPK) in stress sensing and signaling; Heat shock proteins (HSPs)
+4 | Reactive oxygen species–Production and scavenging mechanisms |  | Free radicals chemistry; Oxidative stress; Mitochondria as a source for reactive oxygen species; Oxidative damages to lipids; Proteins and DNA
+5 | Developmental & physiological mechanisms to confer environmental stresses |  | Adaptation in plants; Changes in root; Shoot ratio; Flooding stress and aerenchyma development; Osmotic adjustment; Compatible solute production
+6 | Phytoremediation |  | Bioavailability and accumulation of heavy metals; Naturally occurring plants for Phytoremediation; Brief idea about different mechanisms of Phytoremediation; Transgenic approach of Phytoremediation

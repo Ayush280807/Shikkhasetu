@@ -1,0 +1,124 @@
+# Units and topics of the papers of wbsu-education. See ../README.md for the format.
+
+= EDUDSC101T
+1 | [Concept & Scope of Education] |  | Concept of modern Education with reference to the Delor's Commission; Scope of Education; Child Centricism in Education; Concept of Life-Centric Education; Formal; Informal; Non-formal & Open and Distance Learning ODL c Functions of Education; Individual & Social Development; Human Resource Development
+2 | [Philosophical Bases of Education] |  | Philosophyconcept & nature; Philosophical influence on Education with reference to Aims; Knowledge; Curriculum; Methods of Teaching; Role of Teacher & Discipline; Western Philosophical thoughts & their influence on Education; Idealism; Naturalism; Pragmatism & Existentialism
+3 | [National Values & Role of Education] |  | Values as Enshrined in Indian Constitution; Democracy; Secularism; Equality & Justice b Educational Provisions under the Constitution of India
+4 | [Great Educators & Education] (w.r.t Aims, Curriculum |  | Swami Vivekananda c John Dewey d Bertrand Russell; Define Education and understand the modern concept of Education; Compare and contrast individualistic and socialistic aims of education; Analyze the educational implications of specific Indian & Western philosophical schools; Understand the contribution of great educators & their philosophies of education
+
+= EDUDSC202T
+1 | [Introduction to Educational Psychology] |  | Concept of Psychology; Nature and Scope of Educational Psychology; Concept of Synaptic transmission & endocrinal Gland d Concept of Sensation & Perception
+2 | [Psychology of Human Development & Education] a) Human development |  | Principles; Types (Jung, Adler); Personality development by Freud
+3 | [Intelligence & Creativity] a) Intelligence |  | Concept & scope b Theories of Intelligence; Guildford; Gardner; Sternberg c Creativity; Scope & characteristics of a creative person; Inter-relationship among intelligence; Creativity and education
+4 | [Psychology of Learning] |  | Learningconcept & scope b Factors influencing learning; Attention; Maturation; Motivation &emotion concept only c Theories of learning; Pavlov; Skinner; Bandura & Vygotsky
+
+= EDUDSC303T
+1 | Introduction to Pedagogy |  | Pedagogy; Scope; Relationship between learning & teaching b; Bases of Pedagogy- Philosophical; Sociological & Psychological; Pedagogy Vs Andragogy
+2 | Pedagogy as a science of teaching |  | Teachingconcept; Scope; Principles & function b; Teaching as a process- Input; Process & Output; Levels of Teachingautonomous; Memory; Understanding & reflective
+3 | Pedagogy of Teaching |  | Learning; Models of Pedagogy; Associative (Merrill) & Situative (Mwanza) b; Teachinglearning of Creativity & Discovery c; Teachinglearning of Psychomotor Skills
+4 | Application of Pedagogy in Classroom |  | Teachinglearning of Principles & Concepts b; Teachinglearning of Problem solving c; Teachinglearning of Knowledge construction; Concept Pedagogy as a Discipline; Concept of Pedagogy & its different perspectives; Philosophical; Sociological & Psychological bases of Pedagogy; Relationship between teaching & learning
+
+= EDUDSC404T
+1 | Introduction to Educational Sociology |  | Educational Sociology; Scope b; Relationship between Education and Sociology; Educational Sociology & Sociology of Education; Education as a Social process; Social System; Socialization; Social Groups (Primary, Secondary, Tertiary); Social Mobility
+2 | Culture and Education |  | Culture; Interrelationship between Education and Culture; Importance of Folk Culture in Education; Concept of 'Unity in Diversity'; Cultural Lag; Cultural Conflict; Acculturation; National Integration; International Understanding
+3 | Education and Social Development |  | Social Development in India; Sanskritisation; Modernization; Globalization; Education for Sustainable Development; Need; Report of the Brundtland Commission
+4 | Social Issues and Education |  | Education for Poverty Eradication
+
+= EDUDSC405T
+1 | Educational Management |  | Nature; Need and scope b; Types of educational management; Centralized; Decentralized; Authoritarian; Democratic; Dynamic and laissez faire c; Supervision and inspection
+2 | Leadership and management |  | Leadership in management; Scope; Significance; Characteristics of an effective leader in education b; Total Quality Management in Education (TQP)- Concept & Importance
+3 | Agencies of educational management |  | Ministry of Education (Formerly MHRD)- concept & functions b; Agencies of Education (Centre and State); NAAC; NCERT; SCERT; WBSCHE
+4 | Planning and Management |  | Planning; Need & Strategies in Educational Planning; Resource management in educational institutions; Concept and aspects of resource management c; Management Information System (MIS)- concept & need; Explain the concept; Nature; Scope; Types of educational management and its need in our life
+
+= EDUDSC406T
+1 | Preliminary concepts on research methodology | 20 | Research; Nature; Need for educational research b; Types of research; Fundamental; Applied; Action; Historical; Descriptive
+2 | Sampling and hypothesis | 15 | Sampling; Meaning; Nature b; Types of sampling; Research hypothesis; Nature; Types [Simple, null, alternative]
+3 | Evaluation and Measurement | 15 | Evaluation; Scope; Principles and importance b; Measurement; Nature; Characteristics; Difference between evaluation and measurement c; Scales of measurement [Nominal, Ordinal, Ratio, Interval]
+4 | Standardization of a test | 20 | Test; Educational and psychological (concept, classification); Criteria of a good test b; Reliability; Characteristics; Causes of low reliability; Determination of reliability (various types) c; Validity; Causes of low validity
+
+= EDUDSC407M
+1 | Statistics |  | Basic Concept; Statistics- Concept; Scope; Uses of statistics in Education & Psychology; Graphical representation of data- Frequency Polygon; Histogram; Pie chart; Ogive (drawing & uses)
+2 | Descriptive Statistics |  | Measures of Central tendencyconcept; Properties; Uses; Calculation; Measures of Variability; Calculation of SD & QD; Normal Probability Curve; Characteristics
+3 | Inferential Statistics |  | Calculation; Uses; Correlationconcept; Significance; Rank difference & Product moment (calculation); Develop the basic concept of Statistics; Organize and tabulate data; Learn about descriptive statistics
+
+= EDUDSC508T
+1 | Guidance |  | Basic concept; Scope; Need / Importance b; Different types of guidance; Educational; Vocational and personal ( meaning, characteristics, purpose and functions)
+2 | Counseling |  | Basic concept; Meaning; Nature; Scope; Importance & types (directive, nondirective, eclectic, individual and group counseling); Characteristics; Purpose & functions; Brief introduction to approaches of counseling; Directive; Authoritarian
+3 | Adjustment and Maladjustment |  | Concept of adjustment; Scope; Need for adjustment; Criteria of good adjustment; Concept of maladjustment; Problem behavior in adolescent stage; Mental disorder -schizophrenia and paranoia(Probable Causes, Symptoms & Treatment)
+4 | Testing and Diagnosis |  | Primary data necessary for guidance b; Psychological testing; Personality (TAT); Intelligence (Stanford Binet scale, 1937); Creativity (Torrance); Will develop the basic concept of Guidance and Counselling; Will understand the concepts of adjustment and maladjustment; Will understand the types of mal-adjustive behavior in adolescents; Will have an idea about mental disorder; Will have an idea about the need of data and testing in guidance and counseling
+
+= EDUDSC509T
+1 | Development of Education in Ancient and Medieval India |  | Salient features of Brahmanic; Buddhistic and Islamic Education w; Aims of Education; Curriculum and Method of Teaching; Centres of Learning; Nabadwip; Nalanda; Agra
+2 | Development of Education under East India Company |  | Charter Act of 1813; Macauley Minute; Bengal Renaissance; Nature; Characteristics; Contribution of Rammohan; Derozio; Vidyasagar
+3 | Development of Education under British Rule |  | Wood's Despatch (1854) b; Hunter Commission (1882-83) c; Curzon's Policy (1902)
+4 | Development of Education from 1917-1947 |  | Calcutta University Commission (1917-1919) b; Basic Education Policy; Scenario of education in Ancient and Medieval India; Position of Education under East India Company; Development of Education under British Rule; Concept of Education from 1917-1947; Major DS-10
+
+= EDUDSC510T
+1 | Development of Education from 1947-1953 |  | University Education Commission (1948-49) b; Secondary Education Commission (1952-53)
+2 | Development of Education from 1964-1968) |  | Indian Education Commission (1964-66) b; National Policy on Education
+3 | Development of Education from 1986-1992 |  | National Policy on Education; Programme of Action
+4 | Development of Education from 1993 onwards |  | Sarva Shiksha Mission b; Right to Education Act 2009; Development of Education from 1947-1953; Concept of Education from 1964-1968; System and Position of Education from 1986-1992; Major DS-11
+
+= EDUDSC511T
+1 | Traditional Issues |  | Language Issues b; Vocational &Technical Education
+2 | Social Issues |  | Education of Disadvantaged sections; Adult and Non-formal Education
+3 | Educational Issues |  | Equality of Educational Opportunities; National Curriculum Framework for School Education 2023; Traditional Issues; Social Issues and Educational Issues of Indian Educational System
+
+= EDUDSC612T
+1 | Introduction to Women Education |  | Women Education—meaning; Nature and scope b; Necessities of women Education
+2 | Historical Development of Women Education in India |  | Development of Women Education in ancient; Mediaeval and British period (from 1600 to 1947) b; Development of Women Education in post –independence period; Recommendations of various Commission and Committee for the development of Women Education
+3 | Problems of Women Education in India |  | Probable Remedial measures to solve the problems of Women Education
+4 | Women Rights in India |  | Constitutional Rights; Article 15; Legal Rights; Domestic Violence Act (2005); National Commission for Women Act (1990); Sexual Harassment of Women at Workplace Act (2013)
+
+= EDUDSC613T
+1 | An Introduction to Teacher Education |  | Teacher Education-meaning; Nature and scope b; Secondary and Higher Secondary levels
+2 | Teacher and Teaching |  | Functions of teacher; Characteristics of an ideal teacher; Role of teacher at present context; Definition and characteristics of teaching; Teaching as a profession; Ethics of a teacher
+3 | Historical Development of Teacher Education in India |  | Development of Teacher Education in pre independent India; Wood's Despatch to Wood-Abbot Report; Development of Teacher Education in post –independence period
+4 | Trends in methodology of teaching Methods of teaching |  | Teaching models; Advance Organizer Model; Concept Attainment Model b; Micro teaching; Simulated teaching
+
+= EDUDSC614T
+1 | An Introduction to Life Skills and Education |  | Life Skills; Characteristics; Types (personal, inter personal, writing, numeracy); Life Skill Education—Meaning; Nature; Types & scope; Necessities of Life-skill Education at present context
+2 | Role of the Agencies of Education in Life Skill Education |  | Role of educational institutes; Parents; Teachers and the Governments (central and State); Secondary and higher education
+3 | Issues in Life Skill Education |  | Problems related to life skills education- Domestic violence; Juvenile delinquency in Primary and Secondary levels; Preparation of life skill curriculum in school and colleges
+4 | Acts related to Life Skill Education |  | POCSO (2012) b; Domestic Violence Act (2005)
+
+= EDUDSC615M
+1 | Educational Technology |  | Nature; Scope & limitations of Educational Technology; Approaches to Educational Technology H Educational Technology; Hardware; Software; Systems approach
+2 | Communication |  | Components; Classification & Barriers of communication; One basic classroom orientation model i; E Linear Model & its significance in education
+3 | Instructional Technology |  | Mass instructional techniques- Seminar; Symposium; Workshop and Panel Discussion; Personalized Instructional Techniques- Programmed Learning (Linear); Micro teaching; Mastery Leaning; Computer Assisted Instruction; Nature; Scope
+
+= EDUDSC716T
+1 | Introduction to Curriculum |  | Meaning; Nature & scope of Curriculum b; Relationship among Curriculum; Syllabus & Content; Types of Curriculum- Written & Hidden Curriculum; Bases of curriculum; Philosophical; Socio-Cultural; Psychological
+2 | Needs b |  | Bloom's Taxonomy (cognitive Domain)
+3 | Development of Curriculum |  | Factors of Curriculum development b; Principles of curriculum construction
+4 | Evaluation of Curriculum |  | Meaning & purpose of curriculum Evaluation; Approaches to curriculum evaluation; Formative & Summative; Nature & scope of curriculum; Relationship among Syllabus; Content & Curriculum; Brief introduction about different types of curriculum; Basic sources of Curriculum construction; Factors of Curriculum Development
+
+= EDUDSC717T
+1 | Introduction to Special Education |  | Special Education- Concept; Nature; Inclusive Educationconcept
+2 | Development & Organization of special education in India |  | Development of special education in India (Pre & Post Independence) b; Organization & administration of special education in India (Pre & Post Independence)
+3 | Gifted & Slow Learners |  | Gifted children; Classification; Identification; Needs; Problems & educationalsupport for them; Slow Learners
+4 | Types of exceptionality |  | Characteristics; Classification; Causes; Preventive & Remedial measures; Visual Impairment b; Auditory Impairment c; Mental Retardation; Basic concept of special education; History & development of Special education in India
+
+= EDUDSC818T
+1 | Inclusive Education |  | Basic Concept a Inclusive Education—meaning
+2 | Adult and Social Education | 20 | Meaning; Nature; Importance of Adult & Social Education; Relationship between adult and social education b National Adult Education Programme NAEP; National Literacy Mission (NLM)
+3 | Special Education | 20 | Meaning; Nature and importance b RCI; NIOH; NIMH; NIVH; Brief history
+4 | Issues in Inclusive Education |  | Barriers and facilitators in Inclusive Education- Psychological; Social and Ethical; Role of technology in inclusive classroom-aids; Appliances and remedial teaching
+
+= EDUDSC819T
+1 | Introduction to Environmental Education |  | Environmental Educationmeaning; Characteristics; Components and scope; Necessities to study Environmental Education
+2 | Introduction to Eco system & Bio Diversity |  | Eco system-Concept; Components; Inter relations of components; Energy flow in Eco system; Role of Education in Eco-system; Bio Diversityconcept; Threats Habitual loss, poaching of wild life, man-wildlife conflict
+3 | Environmental Pollution Page |  | Environmental Pollution; Types (air, water, soil & noise pollution) b; Role of Education to combat various environmental pollution; Functions of CPCB (CentralPollution Control Board); Solid waste Managementconcept & techniques
+4 | Environmental Awareness |  | Concept and need for environmental awareness; Role of the agencies of education in promoting environmental awareness; Some environmental movements; Narmada Bachao Andolan (NBA); Chipko Movement; Silent Valley Movement
+
+= EDUDSC820T
+1 | An introduction to Values |  | Value; Meaning; Nature and importance; Classification of value -Indian and Western context
+2 | Values from different perspectives |  | Philosophy; History; Environment; Literature; Religion and Education (concept, nature, importance); Democratic and Universal Human Values; Nature and importance
+3 | Value Crises |  | Nature and characteristics; Causes of Value crises with respect to Social; Economic and Political life; Preventive measures of value crises
+4 | Value Education |  | Meaning; Nature; Approaches; Learning experiences in value education through imitation; Indoctrination; Inculcation and internalization; Role of parents; Teachers; Mass-media in inculcating values
+
+= EDUDSC821T
+1 | An introduction to Peace Education |  | Peace; Meaning; Characteristics; Scope and importance b; Peace Education; Nature and importance
+2 | Barriers of Peace Education |  | Psychological; Socio-cultural; Political Barriers b; Preventive measures to overcome the barriers of Peace Education; Functions and role of UNESCO
+3 | Factors Responsible for Disturbing individual Peace |  | Psychological; Social & Cultural b; Violence in home and educational institutions
+4 | Role of Peace Education present context |  | Role of education to maintain peace; Approaches promoting peace among individuals; Learning experiences in peace education through imitation; Indoctrination; Inculcation and internalization; Develop an idea about peace and peace education; Understand the barriers of peace education; Familiarize with the factors responsible for disturbing peace in an individual; Understand the need for peace education in the present situation

@@ -1,0 +1,256 @@
+# West Bengal State University: major papers of the four-year courses under NEP 2020.
+#
+# Source: https://wbsu.ac.in/web/ug-syllabus/ (read on 24 December 2026). See README.md for the format.
+
+university U-0590 | WBSU | https://wbsu.ac.in/web/ug-syllabus/ | NEP 2020 curriculum | Curriculum and Credit Framework under the National Education Policy 2020
+new wbsu-physiology
+
+= wbsu-computer-science | B.Sc. (Honours) | Computer Science | Computer Science | Science | 2023 | wb-cs
+1 CMSDSC101T/P Computer Fundamentals and Programming with C
+2 CMSDSC202T/P Data Structures using C++
+3 CMSDSC303T/P Basic Electronics with Digital Logic
+4 CMSDSC404T/P Object Oriented Programming; CMSDSC405T/P Operating Systems; CMSDSC406T Computational Mathematics; CMSDSC407T Computer System Architecture
+5 CMSDSC508T/P Analysis of Algorithms; CMSDSC509T/P Database Management Systems; CMSDSC510T/P Software Engineering; CMSDSC511T Networking
+6 CMSDSC612T/P Graphics and Multimedia; CMSDSC613T/P Artificial Intelligence; CMSDSC614T/P Microprocessor and VLSI Design; CMSDSC615T Theory of Computation
+7 CMSDSC716T Image Processing and Computer Vision; CMSDSC717T Compiler Design
+8 CMSDSC818T/P Machine Learning; CMSDSC819T Cyber Security and IoT; CMSDSC820T Big Data
+
+= wbsu-computer-application | B.C.A.+B.Sc. | +Computer Applications | Computer Application | Science | 2023 | wb-ca
+1 CMADSC101T/P Computer Fundamentals
+2 CMADSC202T/P Programming with C
+3 CMADSC303T/P Data Structure
+4 CMADSC404T/P Object Oriented Programming; CMADSC405T/P Operating System; CMADSC406T Computational Mathematics; CMADSC407T Computer System Architecture
+5 CMADSC508T/P Analysis of Algorithms; CMADSC509T/P Database Management System; CMADSC510T/P Software Engineering; CMADSC511T Networking
+6 CMADSC612T/P Graphics and Multimedia; CMADSC613T/P Artificial Intelligence; CMADSC614T Internet of Things; CMADSC615T Theory of Computation
+7 CMADSC716T/P Image Processing; CMADSC717T/P Data Science
+8 CMADSC818T Big Data; CMADSC819T Cyber Security and Cyber Laws; CMADSC820T Mobile Computing
+
+= wbsu-mathematics | B.Sc. (Honours) | Mathematics | Mathematics | Science | 2023 | wb-math
+1 MTMDSC101T Algebra
+2 MTMDSC202T Calculus
+3 MTMDSC303T Analytical Geometry and Vector Analysis
+4 MTMDSC404T Ordinary Differential Equations-I and Mechanics-I; MTMDSC405T Real Analysis-I; MTMDSC406T Group Theory-I and Number Theory; MTMDSC407T Partial Differential Equations and Integral Transforms
+5 MTMDSC508T Real Analysis-II; MTMDSC509T Ring Theory and Linear Algebra-I; MTMDSC510M Numerical Analysis; MTMDSC511T Multivariate Calculus and Metric Spaces
+6 MTMDSC612T Operations Research and Game Theory; MTMDSC613T Group Theory-II and Ordinary Differential Equations-II; MTMDSC614T Probability and Statistics; MTMDSC615T Complex Analysis
+7 MTMDSC716T Topology; MTMDSC717T Field Extension and Linear Algebra-II
+8 MTMDSC818T Functional Analysis; MTMDSC819T Mechanics-II; MTMDSC820T Discrete Mathematics and Differential Geometry; MTMDSC821M Data Science
+
+= wbsu-physics | B.Sc. (Honours) | Physics | Physics | Science | 2023 | wb-physics
+1 PHSDSC101T/P Mathematical Methods I
+2 PHSDSC202T/P Mechanics I
+3 PHSDSC303T/P Waves and Optics
+4 PHSDSC404T/P Electricity and Magnetism I; PHSDSC405T/P Mathematical Methods II; PHSDSC406T/P Thermal Physics; PHSDSC407T Mechanics II
+5 PHSDSC508T/P Mathematical Methods III; PHSDSC509T/P Modern Physics I; PHSDSC510T/P Analog Electronics; PHSDSC511T/P Electricity and Magnetism II
+6 PHSDSC612T/P Quantum Mechanics I; PHSDSC613T/P Statistical Mechanics; PHSDSC614T Electricity and Magnetism III; PHSDSC615T/P Digital Electronics
+7 PHSDSC716T/P Solid State Physics; PHSDSC717T/P Mathematical Methods IV
+8 PHSDSC818T Applications of Quantum Mechanics; PHSDSC819T Nuclear and Particle Physics; PHSDSC820T Mechanics III; PHSDSC821T/P Communication Electronics
+
+= wbsu-chemistry | B.Sc. (Honours) | Chemistry | Chemistry | Science | 2023 | wb-chemistry
+1 CEMDSC101T/P Fundamentals of Chemistry 1
+2 CEMDSC202T/P Fundamentals of Chemistry 2
+3 CEMDSC303T/P Chemical Reaction: Properties and Dynamics
+4 CEMDSC404T/P Inorganic Chemistry 1; CEMDSC405T/P Organic Chemistry 1; CEMDSC406T/P Physical Chemistry 1; CEMDSC407T Molecular Spectroscopy
+5 CEMDSC508T/P Inorganic Chemistry 2; CEMDSC509T/P Organic Chemistry 2; CEMDSC510T/P Physical Chemistry 2; CEMDSC511T Analytical Techniques in Chemistry
+6 CEMDSC612T/P Inorganic Chemistry 3; CEMDSC613T/P Organic Chemistry 3; CEMDSC614T/P Physical Chemistry 3; CEMDSC615T Green and Application Oriented Chemistry
+7 CEMDSC716T/P Advanced Inorganic Chemistry 1; CEMDSC717T/P Advanced Organic Chemistry 1
+8 CEMDSC818T/P Advanced Physical Chemistry 1; CEMDSC819T/P Advanced Inorganic Chemistry 2; CEMDSC820T/P Advanced Organic Chemistry 2; CEMDSC821T/P Advanced Physical Chemistry 2
+
+= wbsu-economics | B.Sc. (Honours)+B.A. (Honours) | Economics | Economics | Social science | 2023 | wb-economics
+1 ECODSC101T Introductory Microeconomics
+2 ECODSC202T Introductory Macroeconomics
+3 ECODSC303T Mathematical Methods for Economics-I
+4 ECODSC404T Intermediate Microeconomics-I; ECODSC405T Intermediate Macroeconomics-I; ECODSC406T Statistical Methods for Economics-I; ECODSC407T Development Economics
+5 ECODSC508T Intermediate Microeconomics-II; ECODSC509T Intermediate Macroeconomics-II; ECODSC510T Mathematical Methods for Economics-II; ECODSC511T Indian Economy-I
+6 ECODSC612T International Economics-I; ECODSC613T Statistical Methods for Economics-II; ECODSC614T Introductory Econometrics; ECODSC615T Public Finance
+7 ECODSC716T Contemporary Development Economics; ECODSC717T Research Methodology with Application
+8 ECODSC818T International Economics-II; ECODSC819T Resource Economics; ECODSC820T Indian Economy-II; ECODSC821T History of Economic Thought
+
+= wbsu-statistics | B.Sc. (Honours) | Statistics | Statistics | Science | 2023 | wb-statistics
+1 STSDSC101T/P Descriptive Statistics-I and Probability Theory-I
+2 STSDSC202T/P Descriptive Statistics-II and Probability Theory-II
+3 STSDSC303T Mathematical Analysis I
+4 STSDSC404T/P Vector and Matrix Algebra; STSDSC405T/P Sampling Distribution and Statistical Inference I; STSDSC406T/P Probability Theory III; STSDSC407T/P Survey Sampling
+5 STSDSC508T/P Statistical Inference-II; STSDSC509T/P Linear Models; STSDSC510T Mathematical Analysis II and Linear Algebra II; STSDSC511T/P Statistical Quality Control
+6 STSDSC612T/P Stochastic Processes and Time Series Analysis; STSDSC613T/P Large Sample Theory; STSDSC614T/P Demography; STSDSC615T/P Multivariate Analysis and Nonparametric Inference
+7 STSDSC716T/P Design of Experiments; STSDSC717T/P Numerical Analysis and Statistical Computing
+8 {STSDSC818T/P Economic Statistics and Official Statistics|STSDSC819T/P Discrete Data Analysis|STSDSC820T/P Financial Time Series Analysis|STSDSC821T/P Introduction to Bayesian Inference|STSDSC822T/P Econometrics|STSDSC823T/P Survival Analysis and Clinical Trials}
+
+= wbsu-english | B.A. (Honours) | English | English | Arts | 2023 | wb-english
+1 ENGDSC101T History of English Literature
+2 ENGDSC202T History of English Language and Literary Terms
+3 ENGDSC303T British Literature (14th to Early 17th Century)
+4 ENGDSC404T British Poetry and Drama (17th-18th Century), Rhetoric and Prosody; ENGDSC405T 18th Century British Literature, Substance and Critical Appreciation; ENGDSC406T British Romantic Literature (Mid 18th to Early 19th Century); ENGDSC407T Indian Writing in English
+5 ENGDSC508T 19th Century British Literature; ENGDSC509T 20th Century British Literature; ENGDSC510T American Literature; ENGDSC511T Literary Types and Essay Writing
+6 ENGDSC612T Literary Theory; ENGDSC613T European Drama and Theatre; ENGDSC614T Indian Classical Literature; ENGDSC615T Popular Literature
+7 ENGDSC716T Postcolonial Literatures; ENGDSC717T Partition Literature
+8 ENGDSC818T Research Methodology; ENGDSC819T Gender and Literature; ENGDSC820T Literature, Science and Ecology; ENGDSC821T Indian Dalit Literature in English Translation
+
+= wbsu-philosophy | B.A. (Honours) | Philosophy | Philosophy | Arts | 2023 | wb-philosophy
+1 PHIDSC101T History of Western Philosophy-I
+2 PHIDSC202T History of Indian Philosophy-I
+3 PHIDSC303T Western Logic-I
+4 PHIDSC404T Western Logic-II; PHIDSC405T Western Ethics; PHIDSC406T Social and Political Philosophy: Western; PHIDSC407T Psychology
+5 PHIDSC508T History of Western Philosophy-II; PHIDSC509T History of Indian Philosophy-II; PHIDSC510T Practical Ethics; PHIDSC511T Philosophy of Religion
+6 PHIDSC612T Classical Indian Text; PHIDSC613T Philosophy of Language: Indian and Western; PHIDSC614T Hume: An Enquiry Concerning Human Understanding; PHIDSC615T Western Epistemology and Metaphysics
+7 PHIDSC716T Some Modern Indian Thinkers; PHIDSC717T Ethical and Social Philosophy of India
+8 PHIDSC818T Problems of Philosophy, Russell; PHIDSC819T Philosophy of Mind
+
+= wbsu-political-science | B.A. (Honours) | Political Science | Political Science | Social science | 2023 | wb-polsc
+1 PLSDSC101T Political Theory: Concepts
+2 PLSDSC202T Indian Constitution and Government
+3 PLSDSC303T Political Theory: Approaches
+4 PLSDSC404T Politics in India: Structures and Processes; PLSDSC405T Comparative Government and Politics; PLSDSC406T International Relations: Theory and Approaches; PLSDSC407T Public Administration: Theory and Concepts
+5 PLSDSC508T Public Administration and Public Policies in India; PLSDSC509T International Relations: Indian Foreign Policy; PLSDSC510T Western Political Thought 1; PLSDSC511T Indian Political Thought 1
+6 PLSDSC612T Political Sociology; PLSDSC613T Gender and Politics; PLSDSC614T Western Political Thought 2; PLSDSC615T Indian Political Thought 2
+7 PLSDSC716T Research Methodology in Social Science; PLSDSC717T Contemporary Debates in Politics
+8 PLSDSC818T International Relations: Global Politics; PLSDSC819T Understanding Governance; PLSDSC820T Human Rights and Politics; PLSDSC821T Environment and Politics
+
+= wbsu-sociology | B.A. (Honours) | Sociology | Sociology | Social science | 2023 | wb-sociology
+1 SOCDSC101T An Introduction to Sociology
+2 SOCDSC202T Introducing Indian Society-I
+3 SOCDSC303T Introducing Sociological Theory
+4 SOCDSC404T Introducing Indian Society-II; SOCDSC405T Politics and Society; SOCDSC406T Gender and Society; SOCDSC407T Indian Sociological Thought-I
+5 SOCDSC508T Social Stratification; SOCDSC509T Sociology of Religion; SOCDSC510T Sociology of Kinship; SOCDSC511T Social Research Methods-I
+6 SOCDSC612T Indian Sociological Thought-II; SOCDSC613T Social Research Methods-II; SOCDSC614T Sociological Thinkers-I; SOCDSC615T Writing Academic Papers/Research Proposals
+7 SOCDSC716T Economic Sociology; SOCDSC717T Social Problems
+8 SOCDSC818T Sociological Thinkers-II; SOCDSC819T Sociology of Social Movements; SOCDSC820T Population Studies; SOCDSC821T Sociology of Environment
+
+= wbsu-education | B.A. (Honours) | Education | Education | Social science | 2023 | wb-education
+1 EDUDSC101T Educational Philosophy
+2 EDUDSC202T Educational Psychology
+3 EDUDSC303T Pedagogy
+4 EDUDSC404T Educational Sociology; EDUDSC405T Educational Management; EDUDSC406T Basics of Educational Research and Evaluation; EDUDSC407M Statistics in Education and Statistics Practical
+5 EDUDSC508T Guidance and Counselling; EDUDSC509T Education in Pre-Independence India; EDUDSC510T Education in Post-Independence India; EDUDSC511T Contemporary Issues
+6 EDUDSC612T Women Education; EDUDSC613T Teacher Education; EDUDSC614T Life Skill Education; EDUDSC615M Educational Technology and Basic ICT
+7 EDUDSC716T Curriculum Studies; EDUDSC717T Special Education
+8 EDUDSC818T Inclusive Education; EDUDSC819T Environmental Education; EDUDSC820T Value Education; EDUDSC821T Peace Education
+
+= wbsu-botany | B.Sc. (Honours) | Botany | Botany | Life science | 2023-2024 | wb-botany23
+1 BOTDSC101T/P Microbiology and Phycology
+2 BOTDSC202T/P Mycology and Phytopathology
+3 BOTDSC303T/P Archegoniatae I (Bryophytes and Pteridophytes)
+4 BOTDSC404T/P Archegoniatae II (Gymnosperms, Paleobotany, Palynology); BOTDSC405T/P Economic Botany, Ethnobotany and Pharmacognosy; BOTDSC406T/P Plant Anatomy and Embryology; BOTDSC407T/P Morphology and Plant Systematics
+5 BOTDSC508T/P Plant Ecology and Phytogeography; BOTDSC509T/P Cell Biology and Genetics; BOTDSC510T/P Plant Physiology; BOTDSC511T/P Plant Breeding and Biostatistics
+6 BOTDSC612T/P Molecular Biology; BOTDSC613T/P Plant Biochemistry and Metabolism; BOTDSC614T/P Biotechnology and Plant Tissue Culture; BOTDSC615T/P Analytical Techniques in Plant Sciences
+7 BOTDSC716T/P Research Principles and Techniques in Plant Biology; BOTDSC717T/P Integrated Biology
+8 BOTDSC818T/P Industrial and Environmental Microbiology; BOTDSC819T/P Bioinformatics; BOTDSC820T/P Plant Morpho-evo-devo Biology and Molecular Systematics; BOTDSC821T/P Advanced and Translational Plant Biology
+
+= wbsu-botany-2025 | B.Sc. (Honours) | Botany | Botany | Life science | 2025 | wb-botany
+1 BOTDSCN101T/P Microbiology and Phycology
+2 BOTDSCN202T/P Mycology and Phytopathology
+3 BOTDSCN303T/P Archegoniatae I (Bryophytes and Pteridophytes)
+4 BOTDSCN404T/P Archegoniatae II (Gymnosperms, Paleobotany, Palynology); BOTDSCN405T/P Economic Botany, Ethnobotany and Pharmacognosy; BOTDSCN406T/P Plant Anatomy and Embryology; BOTDSCN407T/P Morphology and Plant Systematics
+5 BOTDSCN508T/P Plant Ecology and Phytogeography; BOTDSCN509T/P Cell Biology and Genetics; BOTDSCN510T/P Plant Physiology; BOTDSCN511T/P Plant Breeding and Biostatistics
+6 BOTDSCN612T/P Molecular Biology; BOTDSCN613T/P Plant Biochemistry and Metabolism; BOTDSCN614T/P Biotechnology and Plant Tissue Culture; BOTDSCN615T/P Analytical Techniques in Plant Sciences
+7 BOTDSCN716T/P Research Principles and Techniques in Plant Biology; BOTDSCN717T/P Integrated Biology
+8 BOTDSCN818T/P Industrial and Environmental Microbiology; BOTDSCN819T/P Bioinformatics; BOTDSCN820T/P Plant Morpho-evo-devo Biology and Molecular Systematics; BOTDSCN821T/P Advanced and Translational Plant Biology
+
+= wbsu-zoology-2023 | B.Sc. (Honours) | Zoology | Zoology | Life science | 2023-2023 | wb-zoology23
+1 ZOODSC101T/P Non-Chordates I
+2 ZOODSC202T/P Non-Chordates II
+3 ZOODSC303T/P Chordates
+4 ZOODSC404T/P Comparative Anatomy and Physiology; ZOODSC405T/P Ecology; ZOODSC406T/P Cell Biology; ZOODSC407T/P Biochemistry
+5 ZOODSC508T/P Molecular Biology; ZOODSC509T/P Genetics; ZOODSC510T/P Animal Behaviour and Chronobiology; ZOODSC511T/P Endocrinology, Histology and Histochemistry
+6 ZOODSC612T/P Biostatistics and Taxonomy; ZOODSC613T/P Developmental Biology; ZOODSC614T/P Evolutionary Biology; ZOODSC615T/P Immunology
+7 ZOODSC716T/P Entomology and Vector Biology; ZOODSC717T/P Biodiversity and Conservation
+8 ZOODSC818T/P Research Methodology and Scientific Writing; ZOODSC819T/P Toxicology and Cancer Biology; ZOODSC820T/P Fisheries Sciences; ZOODSC821T/P Parasitology
+
+= wbsu-zoology | B.Sc. (Honours) | Zoology | Zoology | Life science | 2024 | wb-zoology
+1 ZOODSC101T/P Animal Diversity I
+2 ZOODSC202T/P Animal Diversity II
+3 ZOODSC303T/P Advanced Non-chordates and Chordates
+4 ZOODSC404T/P Comparative Anatomy and Physiology; ZOODSC405T/P Ecology; ZOODSC406T/P Cell Biology; ZOODSC407T/P Biochemistry
+5 ZOODSC508T/P Molecular Biology; ZOODSC509T/P Genetics; ZOODSC510T/P Animal Behaviour and Chronobiology; ZOODSC511T/P Endocrinology, Histology and Histochemistry
+6 ZOODSC612T/P Biostatistics and Taxonomy; ZOODSC613T/P Developmental Biology; ZOODSC614T/P Evolutionary Biology; ZOODSC615T/P Immunology
+7 ZOODSC716T/P Entomology and Vector Biology; ZOODSC717T/P Biodiversity and Conservation
+8 ZOODSC818T/P Research Methodology and Scientific Writing; ZOODSC819T/P Toxicology and Cancer Biology; ZOODSC820T/P Fisheries Sciences; ZOODSC821T/P Parasitology
+
+= wbsu-electronics | B.Sc. (Honours) | Electronics | Electronics | Science | 2023 | wb-electronics
+1 ELSDSC101T/P Electronics Foundation-I
+2 ELSDSC202T/P Electronics Foundation-II
+3 ELSDSC303T/P Semiconductor Devices
+4 ELSDSC404T/P Analog and Digital Electronics-I; ELSDSC405T/P Analog and Digital Electronics-II; ELSDSC406T/P Mathematical Methods for Electronics; ELSDSC407T/P Linear Integrated Circuits
+5 ELSDSC508T/P Signals and Systems; ELSDSC509T/P Electromagnetics; ELSDSC510T/P Microprocessor and Microcontroller; ELSDSC511T/P Control System
+6 ELSDSC612T/P Electronic Communication; ELSDSC613T/P Instrumentation and Power Electronic Devices; ELSDSC614T/P Photonics; ELSDSC615T/P Digital Signal and Bio-Medical Image Processing
+7 ELSDSC716T/P Computer Networks and Mobile Communication; ELSDSC717T/P Basics of VLSI and Nanotechnology
+8 ELSDSC818T/P AIOT; ELSDSC819T/P Microwave Electronics; ELSDSC820T/P Advanced Communication; ELSDSC821T/P VLSI Circuit Design
+
+= wbsu-nutrition | B.Sc. | Nutrition | Nutrition | Life science | 2023 | wb-nutrition
+1 FNTDSC101T/P Basics of Food and Nutrition
+2 FNTDSC202T/P Chemistry of Nutrients
+3 FNTDSC303T/P Nutrition through Life Span
+4 FNTDSC404T/P Foundation of Human Health-1; FNTDSC405T/P Metabolism of Nutrients; FNTDSC406T/P Community Nutrition; FNTDSC407T/P Foundation of Dietetics-1
+5 FNTDSC508T/P Food and Microbes; FNTDSC509T/P Foundation of Human Health-2; FNTDSC510T/P Foundation of Dietetics-2; FNTDSC511T/P Vitamins in Nutrition
+6 FNTDSC612T/P Fundamentals of Cell and Molecular Biology, Genetics, Immunology for Nutrition; FNTDSC613T/P Food Borne Diseases; FNTDSC614T/P Public Health and Nutrition; FNTDSC615T/P Minerals and Water in Nutrition
+7 FNTDSC716T/P Foundation of Food Service Management; FNTDSC717T/P Foundation of Statistics for Food and Nutrition
+8 FNTDSC818T/P Research Methodology; FNTDSC819T/P Nutritional Counselling; FNTDSC820T/P Advanced Dietetics; FNTDSC821T/P Entrepreneurship in Food and Nutrition
+
+= wbsu-geography | B.Sc. (Honours)+B.A. (Honours) | Geography | Geography | Social science | 2023 | wb-geography
+1 GEODSC101T/P Physical Geography
+2 GEODSC202T/P Human Geography
+3 GEODSC303T/P Geotectonics and Geomorphology
+4 GEODSC404T/P Climatology; GEODSC405T Economic Geography; GEODSC406T Geography of India and West Bengal; GEODSC407T/P Cartographic Techniques and Thematic Mapping
+5 GEODSC508T Population Geography; GEODSC509T/P Environmental Geography; GEODSC510T Soil and Biogeography; GEODSC511T/P Remote Sensing, GIS, and GNSS
+6 GEODSC612T Evolution of Geographical Thought; GEODSC613T/P Hazard Management; GEODSC614T Social Geography; GEODSC615P Surveying Techniques and Fieldwork
+7 GEODSC716T Hydrology and Oceanography; GEODSC717T/P Statistical Methods in Geography
+8 GEODSC818T Research Methodology; GEODSC819T/P Applied Geomorphology and Climatology; GEODSC820T Rural and Urban Geography; GEODSC821T Regional Development and Planning
+
+= wbsu-commerce | B.Com. (Honours) |  | B.Com. Honours | Commerce and management | 2023 | wb-com23
+1 BCMDSC101T Financial Accounting-I
+2 BCMDSC202T Taxation-I
+3 BCMDSC303T Cost Accounting
+4 BCMDSE404T Business Mathematics and Statistics; BCMDSE405T E-Commerce and Business Communication; BCMDSE406T Financial Accounting-II; BCMDSC407T Business Regulatory Framework
+5 BCMDSC508T Taxation-II; BCMDSC509T Accounting Theory and Regulations; BCMDSC510T Corporate Accounting; BCMDSC511T Auditing and Assurance
+6 BCMDSC612T Business Economics and Business Environment; BCMDSC613T Financial Management; BCMDSC714T Indian Financial System; BCMDSC815T Entrepreneurship Development
+7 BCMDSC716T Management Accounting; BCMDSC717T Introduction to Business Research
+8 BCMDSC818T Financial Statement Analysis; BCMDSC819T Corporate Financial Accounting and Reporting; BCMDSC820T Security Analysis and Portfolio Management; BCMDSC821T Project Work
+
+= wbsu-sanskrit | B.A. (Honours) | Sanskrit | Sanskrit | Arts | 2023 | wb-sanskrit
+1 SANDSC101T Functional Sanskrit and Metre
+2 SANDSC202T History of Sanskrit Literature
+3 SANDSC303T Sahitya: Poetics
+4 SANDSC404T Sahitya: Drama and Poetry; SANDSC405T Sahitya: Drama and Prose; SANDSC406T Sahitya: Prose and Poetry; SANDSC407T Dharma-Shastra
+5 SANDSC508T Paninian Grammar: Vaiyakaranasiddhantakaumudi; SANDSC509T Vedic Studies; SANDSC510T Philosophy of Grammar and Linguistics; SANDSC511T Paninian Grammar: Formation of Subantas, Tinantas and Krityapratyayantas
+6 SANDSC612T Paninian Grammar: Karaka and Samasa; SANDSC613T Veda: Nirukta and Upanisadas; SANDSC614T Indian Philosophy: Vedanta and Nyaya-Vaishesika; SANDSC615T Sahitya: Alamkarashastras
+7 SANDSC716T Veda: Vedic Hymns and Bhashyabhumika; SANDSC717T Indian Epigraphy, Paleography and Chronology
+8 SANDSC818T Sahitya: Poetics and Mahakavya; SANDSC819T Indian Philosophy; SANDSC820T Veda: Chandas, Shrautasutra and Pratishakhya; SANDSC821T Paninian Grammar: Application and Philosophy
+
+= wbsu-microbiology | B.Sc. (Honours) | Microbiology | Microbiology | Life science | 2023 | wb-microbiology
+1 DS-01T/P Introduction to Microbiology
+2 DS-02T/P Bacteriology and Microbial Diversity
+3 DS-03T/P Biochemistry
+4 DS-04T/P Microbial Physiology and Metabolism; DS-05T/P Environmental Microbiology; DS-06T/P Food and Dairy Microbiology; DS-07T/P Medical Microbiology
+5 DS-08T/P Microbial Genetics; DS-09T/P Virology and Cancer Biology; DS-10T/P Cell Biology; DS-11T/P Molecular Biology
+6 DS-12T/P Industrial Microbiology; DS-13T/P Immunology; DS-14T/P Recombinant DNA Technology; DS-15T/P Microbes in Sustainable Agriculture and Development
+7 DS-16T/P Eukaryotic Genetics; DS-17T/P Biophysical Technique in Research
+8 DS-18T/P Biomathematics and Biostatistics; DS-19T/P Biosafety and Intellectual Property Rights; DS-20T/P Genome Biology; DS-21T/P Bioinformatics
+
+= wbsu-history | B.A. (Honours) | History | History | Social science | 2023 | wb-history
+1 DS-1 History of India-I (From Earliest Times to c. 300 BCE)
+2 DS-2 Aspects of the History of the Ancient World
+3 DS-3 History of India-II (c. 300 BCE to 750 CE)
+4 DS-4 Aspects of the History of the Medieval World; DS-5 History of India-III (750 CE-1206 CE); DS-6 Rise of Modern West-I (15th-16th Centuries); DS-7 History of India-IV (1206 CE-1526 CE)
+5 DS-8 Rise of Modern West-II (17th-18th Centuries); DS-9 History of India-V (1526 CE-1757 CE); DS-10 History of India-VI (1757 CE-1857 CE); DS-11 History of Modern Europe (1789 CE-1919 CE)
+6 DS-12 History of India-VII (1858 CE-1947 CE); DS-13 History of India-VIII (India Since 1947 CE); DS-14 Trends in World Politics (1919 CE-2001 CE); DS-15 History of Modern East Asia-I: China (1839 CE-1949 CE)
+7 DS-16 History of Modern East Asia-II: Japan (1854-1945); DS-17 Historiography: Meaning and Scope of History, Approaches to History
+8 DS-18 Historical Methodology: Historical Evidence and Interpretation; DS-19 Modern Bengal (1757-1905); DS-20 Modern Bengal (1905-1947); DS-21 West Bengal in Transition (1947 CE-1977 CE)
+
+= wbsu-psychology | B.Sc. (Honours)+B.A. | Psychology | Psychology | Social science | 2023 | wb-psychology
+1 PSYDSC101T/P Introduction to Psychology
+2 PSYDSC202T/P Developmental Psychology
+3 PSYDSC303T/P Psychology of Individual Differences
+4 PSYDSC404T/P Statistical Methods for Psychological Research-I; PSYDSC405T/P Research Methodology; PSYDSC406T/P Perspectives of Psychological Thought; PSYDSC407T/P Social Psychology
+5 PSYDSC508T/P Statistical Methods for Psychological Research-II; PSYDSC509T/P Biopsychology; PSYDSC510T Understanding Psychological Disorders-I; PSYDSC511T/P Organizational Behaviour
+6 PSYDSC612T Understanding Psychological Disorders-II; PSYDSC613T/P Psychology and Media; PSYDSC614T/P Health and Wellbeing; PSYDSC615T Counseling Psychology
+7 PSYDSC716T/P Advanced Research Methodology; PSYDSC717T/P Neurocognition
+8 PSYDSC818T/P Personality Theories; PSYDSC819T/P Happiness, Peace and Indian Knowledge System; PSYDSC820T/P Clinical Psychology; PSYDSC821T/P Human Resource Management
+
+= wbsu-physiology | B.Sc. (Honours) | Physiology | Physiology | Life science | 2023 | wb-physiology
+1 PHYDSC101T/P Fundamentals of Anatomy and Physiology
+2 PHYDSC202T/P Biophysical Principles and Enzymes
+3 PHYDSC303T/P Chemistry of Biomolecules
+4 PHYDSC404T/P Circulating Body Fluids and Cardiovascular System; PHYDSC405T/P Respiration and Sports Physiology; PHYDSC406T/P Gastrointestinal Physiology; PHYDSC407T/P Energy Balance, Metabolism and Nutrition
+5 PHYDSC508T/P Physiology of Environment and Altered Environment; PHYDSC509T/P Nerve Muscle Skeletal Physiology; PHYDSC510T/P Nervous System; PHYDSC511T/P Special Senses
+6 PHYDSC612T/P Excretory Physiology; PHYDSC613T/P Endocrinology and Reproductive Physiology; PHYDSC614T/P Microbiology and Immunology; PHYDSC615T/P Ergonomics
+7 PHYDSC716T/P Developmental Biology and Embryology; PHYDSC717T/P Biostatistics
+8 PHYDSC818T/P Molecular Biology and Genetics; PHYDSC819T/P Pharmacology and Toxicology; PHYDSC820T/P Community Health and Epidemiology; PHYDSC821P Review Work

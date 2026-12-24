@@ -1,0 +1,122 @@
+# Units and topics of the papers of ku-sericulture. See ../README.md for the format.
+
+= SER-MJ-T-101
+1 | Introductory Sericulture |  | Sericulture; Origin; History and spread; Types of silks; Life cycle of silkworm; Silk route and sericultural map of India and the World; Production statistics; Silk and its trade; Employment generation potential; Women empowerment and tool for rural development through sericulture
+2 | Characteristics of the Sericulture Industry |  | Land and agro-based industry; Textile fibers; Natural and Synthetic fibres; Advantage of silk fibre over other fibers; International and domestic demand of silk; Function of Central Silk Board; Role of State Departments; Role of universities and NGOs in sericulture development; Prospects and problems of the sericulture industry in India
+3 | Taxonomy, Distribution, and Biology of Mulberry |  | Distribution and Systematics of the genus Morus L. 2; Salient features of the family Moraceae; Morphology of mulberry plant; Anatomy of leaf and root; Floral biology; Structure of male and female flowers; Catkins; Evolved and high-yielding cultivars of mulberry; Overview of propagation techniques of mulberry
+
+= SER-MJ-T-201
+1 | Biosystematics (taxonomy) of Silkworm and life-cycle |  | Distribution of sericigenous insects; Salient features of orders belonging to sericigenous insects; Biology (life cycle) of silkworms and growth stages; Overview of Non-Mulberry (Vanya) silkworms
+2 | Races and classification of silkworm, Bombyx mori |  | Geographical races; Classification based on Moultinism and Voltinism; Indigenous races 2; Exotic breeds; Evolved breeds; High-yielding cross breeds
+3 | Morphology and Anatomy |  | Morphology of the egg; Larva; Pupa; Adult; Digestive system; Nervous system; Respiratory system of Larva 3; Reproductive system of moth; Silk gland; Structure and function
+4 | Overview of Non-mulberry (Vanya) silk |  | Distribution of Non-mulberry (Vanya) silkworms in India; Primary and secondary food plants of eri; Muga; Tasarsilkworms; Life cycle of Eri; Salient features of cocoon characters of eri
+
+= SER-MJ-T-301
+1 | Introduction to Soil Science |  | Soil; Formation; Components of Soil; Types of soil and their distribution in India; Physical and Chemical properties of soil; Soil organic matter; Plant nutrients; Classification and source; Importance of humus layer; Soil conservation
+2 | Mulberry Cultivation (Production) |  | Selection of land for mulberry cultivation; Preparation of Land; Application of manures; Introduction of different types of Manures and chemical fertilizers and biofertilizers; Propagation of Mulberry; Seedling; Sampling; Grafting; Layering; Sourcing of planting material
+
+= SER-MJ-T-401
+1 | Model Rearing House |  | Low-cost Rearing House with locally 4 4 55 available materials; Orientation of Rearing House
+2 | Rearing Appliances |  | Appliances made from locally available materials; Requirement of appliances fora unit to rear 100 dfls'
+3 | Disinfection of Rearing House |  | Appliances; Disinfectants; Personal; Hygiene
+4 | Rearing Season; Selection of Breeds/Hybrids |  |
+5 | Disinfection of rearing house, different methods of disinfection |  |
+6 | Incubation; Methods and Devices; Black Boxing |  |
+7 | Transportation of eggs |  |
+8 | Brushing |  | Methods; Care during brushing
+9 | Chawki Rearing |  | Characteristics of Chawki Worms; Methods of Chawki rearing; Advantages; Disadvantages; Feeding and selection of leaves; Frequency and Quantum of feed; Spacing and Bed Cleaning; Required environmental conditions
+10 | Late age Rearing |  | Characteristics of late age worms; Methods of late age rearing; Merits and demerits; Frequency and Quantum of Feed; Environmental conditions required for Late age rearing
+11 | Spin ning |  | Identification of mature larva; Mounting Density; Types of montages; Environmental condition during spin ning
+12 | Harvesting |  | Time of harvesting; Sorting of co co ons; Storage; Transportation of Co co ons
+13 | Package of practices for silkworm rearing, crop schedule |  |
+14 | Maintenances of Records |  | Leaf cocoon ratio; Maintenance of records of input/output
+
+= SER-MJ-T-402
+1 | Mulberry Crop Protection |  | Classification of mulberry diseases; Mulberry diseases; Fungi; Bacterial origin; Symptoms; Causal organism; Management; Root-Knot Disease; Causal organism and management; Overview of pests of mulberry
+2 | Co co on Crop Protection |  | Overview of Silkworm disease and Pests; Classification of Silkworm Diseases; Micro sporidian Disease; Symptoms; Life Cycle of Micro sporidia; Disease Cycle; Transmission mode; Prevention; Management; Bacterial Diseases
+
+= SER-MJ-T-501
+1 | Basic concept of Genetics and Breeding |  | Structure of Chromosome; Concept of genetic material; DNA as a genetic material; Mendelian laws of Inheritance; Linkage groups; Alleles; Breeding; Selection of breeding material
+2 | Mulberry Genetics and Breeding |  | Genetic variability of Mulberry; Germplasm resources; Cytological features of Mulberry; Mulberry breeding; Techniques in brief; Breeding techniques for stress tolerance; Disease and pest resistance
+3 | Silkworm Genetics and Breeding |  | Genetic variability of Silkworm; Geographical; Indigenous races; Genetic mechanism of Silkworm and sex determination; Maternal inheritance in Silkworm B. mori; Inheritance of voltinism and moultinism; Breeding of Silkworm; Selection of Breeding Material; Study of Heterosis over mid and better parent values 6; Sex-limited breeds of B. mori and their exploitation
+
+= SER-MJ-T-502
+1 | Overview of silkwormseed production; capacity, present production |  | Overview of silkwormseed production; Capacity; Present production; Production level of Govt; / Private sector
+2 | Seed organizational setup |  | Parent stock maintenance and multiplication norms; Seed Legislation Act
+3 | Monitoring and raising of P1 seed crops |  |
+4 | Seed cocoon Market |  | Certification seed co co ons; Price fixation
+5 | Establishment of commercial Grainge |  | Site selection; Model
+
+= SER-MJ-T-601
+1 | Textile fiber |  | Natural and Man-made fibers; Physical and Chemical 4 4 55 properties of silk
+2 | Physical and commercial character of co co ons on raw silk quality |  |
+3 | Sorting of co co ons; effect of defective co co ons on reeling and silk |  |
+4 | Cocoon testing and grading |  |
+5 | Stifling of the cocoon |  | Different methods; Storage and preservation of cocoon
+6 | Cocoon cooking and brushing |  |
+7 | Reeling and re-reeling |  |
+8 | Twisting and weaving of silk in brief |  |
+9 | Testing and grading of silk |  |
+
+= SER-MJ-T-602
+1 | Economics |  | Production and cost; Basic concepts of different types of costs; Marginal; Average; Fixed cost; Total variable cost; Average variable cost marginal cost; Gross and Net return; Tools for farm management analysis; Farm management
+2 | Basic Statistics |  | Introduction to Statistics; Basic Concepts; Attributes and variables; Parameters; Types and sources of data; Survey; Production/sample survey; Steps of sample survey; Sampling techniques; Concepts of Sampling Errors and Non-sampling Errors 3
+
+= SER-MJ-T-603
+1 | Types of Van ya silk |  | Distribution and comparative productivity
+2 | Organizational set up for Research and Training for Vanya Silk |  | Employment potential and exploitation of forest resources
+3 | Tasarsilk |  | Tropical and temperate Tasar; Host plants; Primary and secondary; Morphology of different stages of the life cycle; Rearing practices; Requirement ecological conditions
+4 | Mugasilk |  | Host plants; Primary and secondary food plans; Morphology of different stages of the life cycle; Required ecological condition for the rearing; Rearing cycle; Seed and commercial crops
+5 | Erisilk |  | Host plants; Primary and secondary Racial variation; Morphology of different stages of the life cycle; Indoor rearing; Environmental conditions; Rearing cycle
+6 | Reeling of Vanyasilkcocoons, Basic differences of reeling methods |  | Traditional methods of reeling/ spin ning of Vanyasilkcocoons
+7 | Pest and predators of Vanyasilkworm |  |
+
+= SER-MJ-T-701
+1 | General Marketing Management |  | Marketingdefinition; Marketing Process; Need for marketing; Role of marketing; Marketing functions; Classification of markets; Marketing channels; Price spread; Marketing Efficiency; Integration
+2 | Sericultural markets and their kinds |  | Marketing problems inthe silk industry
+3 | Law of demand and supply, price determination, problems of cocoon market |  | Law of demand and supply; Price determination; Problems of cocoon market; Price stabilization
+4 | Marketing of co co ons and by-products |  | Regulated and Non-regulated cocoon market
+5 | Seed cocoon market |  |
+6 | Role of Silk Exchange in Sericulture Marketing |  |
+7 | Cocoon and Silk Marketing System in Karnataka and West Bengal |  |
+
+= SER-MJ-T-702
+1 | Extension Management |  | Meaning; Extension systems in India; Various extension/ sericulture development programmes of Central Silk Board/ State Deptt; Universities and NGO's; Monitoring and evaluation; Concept and definition; Monitoring and evaluation of extension programmes; Role of extension personnel and farmers in extension programme; Transfer of Technology; Concept and models
+2 | Computer Application |  | Computer fundamentals; Definition and Characteristics of computers; Organization of computers; Computer Generations; Classifications of Computers; Data representation in Computer; Word and character representation; Hardware and software; Operating system; Computer memory
+
+= SER-MJ-T-703
+1 | Introduction, scope, and importance of plant biotechnology |  | Plant cell 4 4 55 and tissue culture techniques; Laboratory equipments; Totipotency and Morpho genes is; Application of cell and tissue culture in mulberry
+2 | Insect trans genes is |  | Silkworm trans genes is; Application of silkworm trans genes is; Silkworm cell culture; Establishment of primary and secondary cell lines; Composition and preparation of media for cell culture
+3 | Principle of Polymerase Chain Reaction (PCR) |  | Application in silkworm and mulberry genetic studies
+4 | Recombinant DNA Technology |  | Cloning vectors for recombinant; Cloning and expression of vector; Transgenic plants and their role in crop improvement; Molecular farming and regulating gene expression
+5 | Application of biotechnology in silk fibre improvement and marker assisted breeding of bothsilkworm and mulberry |  |
+
+= SER-MJ-T-801
+1 | Entrepreneurship Development |  | Entrepreneurmeaning; Characteristics; Functions; Entrepreneurship; Meaning; Obstacles; Factors stimulating entrepreneurship; Role of entrepreneurship in economic development; Entrepreneurship development programmes (EDP) meaning
+2 | Human Resources Development (HRD) |  | Human resource development (HRD)- Meaning; Need; Scope; Individual; Organizational; Social; National; Characteristics of HRD; Principles and Scope 3; Problems of HRD in India
+
+= SER-MJ-T-802
+1 | Techniques for Cell Study |  | Basic Concepts of Microscopy; Magnification; Resolution; Types of micro scopies; Bright Field Microscopy; Dark Field Microscopy; Phase Contrast Microscopy and Differential Interference Contrast Microscopy; Fluorescent Micro scopes; Confocal microscopy; Electronic Imaging Systems- Electron Microscopy
+2 | Basic Concepts of Cell Fractionation Methods |  | Ultra centrifugation ii; Gradient Centrifugation
+3 | Basic Concepts of Separation of Cell Constituents |  | Chromatography ion exchange; Gel filtration and HPLC; Electrophoresis-PAGE
+
+= SER-MJ-T-803
+1 | Introduction to Research Methodology |  | Research; Importance; Characteristics; Types of Research; Importance of Survey of Literature; Formulation of hypothesis; Types of hypothesis; Research process; Research design
+2 | Types of data |  | Sources of data; Methods of collecting data; Sampling methods
+3 | Qualitative Research Methods |  | Various qualitative research methods; Ethnography; Narrative; Phenomenological; Grounded theory
+4 | Quantitative research methods |  | Frequency distribution; Presentation of data; Descriptive statistics; Correlation analysis
+5 | Ethical Aspects of Undertaking Research |  | Research Philosophy; Approaches to Theory Development in Research; Ethical Judgements in Research
+6 | Managing Scientific Conduct |  | Concept of Academic Integrity; Integrity Concepts; Academic integrity; Scientific Misconduct and Research Fraud (Falsification, Fabrication and Plagiarism)
+7 | Publication Ethics |  | Concept of Publication Ethics; Research Ethics; Ethics Committee
+8 | Scientific Writing |  | Structure and components of Scientific Reports; Preparation of Project Proposal; Preparation of manuscript for Seminar Presentation and Publication of Research paper
+9 | Data Science & Statistical Tools |  | Statistical packages (R, SPSS)
+
+= SER-MJ-T-804
+1 | Ecology |  | Concept and scope of study; Stability and management of the ecosystem; Population ecology; Food chain and ecological pyramid; Principles of thermodynamics; Energy flow in the ecosystem; Concept of niche and food chain; Structure of biotic community
+2 | Biodiversity with Special Reference to Sericigenous Insects and Conservation |  | Biodiversity; Types of biodiversity; Biodiversity loss and its impact on the environment; Biodiversity hotspots; Biosphere reserve; Biodiversity of sericigenous insects and their utilization 4; Conservation; Scope of study; Protection and restoration techniques
+
+= SER-MJ-T-805
+1 | Apiculture |  | Introduction; Conservation of important Bee Flora for Forage; Types of honey bees; Organization of bee Colony; Life history and behaviour of Bees; Diseases of Honey bees; Beekeeping Methods; Equipment and tools; Apiary Management; Controlling Swarming
+2 | Lac culture |  | Introduction; Lac Insect and its Life History; Host Plant Management; Strains of Lac Insects; Propagation of Lac Insects; Lac Crop Management; Natural Enemies of Lac Insects and their Management; Lac extraction
+3 | Biological Control |  | Introduction; Parasites; Parasitoids; Predators; Methods for using biocontrol agents; Classical biological control; Ug ment ation; Innundative release techniques; Conservation of biological control agents; Behavioural control
+4 | Forest Entomology with special reference to host plants of sericigenous insects |  | Indian forest types; Distribution; Importance; Forest insects (pests)

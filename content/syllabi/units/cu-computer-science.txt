@@ -1,0 +1,129 @@
+# Units and topics of the papers of cu-computer-science. See ../README.md for the format.
+
+= DSCC-1
+1 | Single bit error detection and correcting codes |  | Hamming Code; Fixed and floating point Arithmetic; Boolean Algebra; Fundamentals of Boolean Expression; Definition of Switching Algebra; Basic properties of Switching Algebra; Huntington's Postulates; Basic logic gates (AND, OR, NOT); Morgan's Theorem; Universal Logic gates (NAND & NOR)
+2 | Adder & Subtractor |  | Half adders; Half Subtractor; Full Adder; Full Subtractor realization using logic gates; Carry Look Ahead adders; BCD adder
+3 | Data Selector/Multiplexer |  | Realization of multiplexers using logical gates; Expansion (Cascading); Realization; NOT using multiplexers; Realization of different Boolean expressions (SOP) using multiplexers
+4 | Data Distributor |  | De-multiplexer; Cascading; Realization of various functions
+5 | Encoders |  | Realization of simple and priority encoders using basic and universal logic gates
+6 | Chip Selector/Minterm Generator |  | Realization of decoders using logic gates; Function realization; BCD Decoders; Seven Segment display and decoders; Cascading
+7 | Parity bit, Code Converters and magnitude comparators |  | Parity bit generator/checker; Gray to binary code; Binary to Gray code and Gray to Excess 3 code converter; Sequential Circuits
+8 | Latch & Flip-Flops |  | Basic Set/Reset (SR) Latch using NAND and NOR gates; Gated S-R latches; Gated D; Latch; Gated J-K Latch; Race around condition; Master-Slave J-K flip flop; Negative and positive clock edge detector circuits; Edge triggered SR; T flip flop
+9 | Registers |  | Serial Input Serial Output (SISO); Serial Input Parallel Output (SIPO); Parallel input Serial Output (PISO); Parallel Input Parallel Output (PIPO); Universal Shift Registers
+10 | Counters | 4 | Asynchronous Counter; UP/DOWN Counters; N Counters; BCD Counter (Counter Construction using J-K and T Flip Flops)
+11 | Synchronous Counter |  | UP/DOWN Counters; Mod-N Counters; Ring & Johnson Counters
+12 | Integrated Circuits (Qualitative Study) |  | Concepts of Fan in & out; TTL NAND & NOR; NMOS; PMOS; CMOS; IC fabrication (Concepts only); VLSI; ULSI
+13 | Core Course/DSE, CMSA |  | Computer Fundamentals and Digital Logic Lab; Combinational Circuits 1; Study and prove De-Morgan's Theorem; Realization of Universal functions using NAND and NOR gates; Implementation different functions (SOP, POS) using digital logic gates; Cascading of Multiplexers; Design 2 to 4 decoder using basic or universal logic gates; Study 74138 or 74139 and implement half and full Adder/Subtractor and other functions; Design a parity generator and checker using basic logic gates; Sequential Circuits 1
+14 | Note |  | Assignments listed below are illustrative examples and not an exhaustive list; They serve as a starting point to cover various aspects of the course
+
+= DSCC-9
+1 | Introduction to Algorithms |  | Characteristics; Recursive and Non-recursive algorithms
+2 | Asymptotic Complexity Analysis of Algorithms |  | Space and Time Complexity; Efficiency of an algorithm; Growth of Functions; Polynomial and Exponential Complexity; Asymptotic Notations; Big O Notation
+3 | Small o notation, Big Ω and Small ω, Big Θ and Small ϕ Notations, Properties |  | Best case/worst case/average case analysis of well-known algorithms
+4 | Algorithm Design Techniques |  |
+5 | Concepts and simple case studies of Greedy algorithms |  | Divide and conquer; Basic concepts; Case study of selected searching and sorting problems using divide and conquer techniques; Dynamic programming; General issues in Dynamic Programming
+6 | Graph Representation and Algorithm |  |
+7 | Graph traversal algorithms |  | Minimal spanning trees; Prim's Algorithm; Kruskal's Algorithm; Shortest path algorithms; Floyd's Algorithm; Floyd-Warshall Algorithm; Dijkstra's Algorithm; Graph Colouring Algorithms
+8 | Classification of Problems | 2 | Concept of P; Text/References Books 1; Introduction to Algorithms; Cormen; Leiserson; Rivest and Stein; Design and Analysis of Algorithms; Hopcroft and Ullman; Art of Computer Programming; Knuth
+
+= DSCC-10
+1 | Introduction |  | Data communications Components; Data representation; Direction of data flow (simplex, half duplex, full duplex)
+2 | Network Hardware | 3 | Physical structure (type of connection, topology); Categories of network (LAN, MAN, WAN)
+3 | Internet |  | Brief history; Protocols and standards; Reference models; OSI reference model; Properties of all the layers; TCP/IP reference model; Comparative study; Physical Layer; Data & Signals; Analog & Digital Data and Signals
+4 | Transmission Impairments |  | Attenuation; Distortion and Noise
+5 | Data Rate Limits |  | Noiseless Channel; Nyquist Data rate; Noisy Channel; Shannon's; Capacity; Calculation of data rate using both limits; Digital Transmission; Digital to Digital Conversion; Line coding; Schemes (RZ, NRZ, Manchester, Differential Manchester)
+6 | Analog to Digital Conversion |  | Sampling; Nyquist rate of sampling; Pulse code modulation (PCM); Delta Modulation (DM); Adaptive Delta Modulation (ADM); Parallel and serial transmission; Analog Transmission; Digital to Analog conversion; Amplitude shift keying (ASK); Frequency Shift Keying (FSK)
+7 | Analog to Analog Conversion (qualitative) |  | Amplitude Modulation (AM); Frequency; Modulation (FM); Phase Modulation; Bandwidth Utilization Techniques; Multiplexing; Synchronous & Statistical TDM; Transmission Media; Guided media; Twisted pair
+8 | Unguided |  | Radio waves; Microwaves; Infrared; Antenna; Communication satellites (qualitative study only); Switching and Telephone network; Circuit switched networks; Packet Switched networks; Virtual Circuit switch; Major components of telephone network
+9 | Protocols |  | Stop & wait ARQ; Go-Back- N ARQ; Selective repeat ARQ; HDLC (qualitative study only)
+10 | Physical addressing |  | MAC address and its format; Medium Access sub layer; Point to Point Protocol; Token Ring; Reservation; Polling
+11 | Multiple access protocols |  | Pure & Slotted ALOHA; CSMA; CSMA/CD; CSMA/CA
+12 | Channelization |  | FDMA; TDMA; CDMA (Qualitative study only)
+13 | Wired and Wireless LAN |  | Standards; Fast Ethernet; Protocol 802; Bluetooth; Network layer; Internetworking & devices; Repeaters; Hubs; Bridges; Switches
+14 | Addressing |  | IP addressing; Subnetting; Routing techniques; Static vs. dynamic routing; Protocols; RARP; ICMP; Transport layer
+
+= DSCC-11
+1 | Finite Automata |  | Definition of a Finite Automaton; Model; Representation; Classification; Deterministic and Non-Deterministic Machine; Conversion algorithms Mealy to Moore and Moore to Mealy; Finite and Infinite state machines; Finite Automaton; Deterministic and Non-Deterministic Finite automaton
+2 | Formal Languages and Grammar |  | Introduction to Formal Grammar and Language; Chomsky's Classification of Grammar; Type-0; Type-1 or Context Sensitive; Type-2 or Context Free and Type-3 or Regular Grammar; Illustration of each of these classes with example; Sentential form; Sentences; Languages or strings; Derivations
+3 | Regular Expression |  | Basic Idea and Definition; Regular Expression basic Identities; Arden's Theorem; Statement (without Proof) and application for reduction of equivalent regular expressions; Regular expression to Finite Automata conversion; FA to Regular Grammar and Regular Grammar to FA conversion algorithms and applications
+4 | Turing Machine |  | Concepts of Turing Machine; Formal Definitions; Classifications; Deterministic and Non-Deterministic Turing Machines; Simple Design of Turing Machines; Odd / even count and concepts of Universal Turing Machines; Difference and Similarities between Turing Machine and a General-Purpose Computer; Definition and significant of Halting Problem in Turing Machine
+
+= DSCC-12
+1 | Introduction |  | Drawbacks of Legacy System; Advantages of DBMS; Layered Architecture of Database; Data Independence; Data Models; Schemas and Instances; Database Languages; Database Users; Data Dictionary
+2 | Entity Relationship (ER) Modelling |  | Entity; Attributes and Relationship; Structural Constraints; Keys; ER Diagram of Some Example Database; Weak and strong Entity Set; Specialization and Generalization; Constraints of Specialization and Generalization; Aggregation
+3 | Relational Model |  | Basic Concepts of Relational Model; Relational Algebra; Tuple Relational Calculus
+4 | Domain Relational Calculus |  |
+5 | Integrity Constraints |  | Domain Constraints; Referential Integrity; View
+6 | Relational Database Design |  | Problems of Un-Normalized Database; Functional Dependencies (FD); Derivation Rules; Closure of FD Set; Canonical Cover; Normalization; Decomposition to 1NF; Lossless Join Decomposition Algorithm; Dependency preservation
+7 | SQL |  | Basic Structure; Data Definition; Constraints and Schema Changes; Basic SQL Queries (Selection, Insertion, Deletion, Update); Order by Clause; Complex Queries; Aggregate Function and Group by Clause; Nested Sub Queries; Views; Joined Relations
+8 | Record Storage and File Organization (Concepts only) |  | Fixed Length and Variable Length Records; Spanned and Un-Spanned Organization of Records; Primary File Organizations and Access Structures Concepts; Unordered; Sequential; Hashed; Concepts of Primary and Secondary Index; Dense and Sparse Index; Index Sequential Files; Multilevel Indices
+
+= DSCC-13
+1 | Introduction |  | Defining system; Open and closed system; Modelling of system through computer hardware; Communication systems; External agents and software systems; Importance of Engineering Methodology towards computerization of a system
+2 | Software Life Cycle |  | Classical and Iterative Waterfall Model; Spiral Model; Prototype Model
+3 | Comparative Studies |  |
+4 | Software Requirement and Specification Analysis |  | Requirements Principles and its analysis principles; Specification Principles and its Representations Software Design Analysis; Different level of DFD Design; Physical and Logical DFD; Use and Conversions between them; Decision Tables and Trees; Structured analysis; Coupling and Cohesion of different modules Software Cost Estimation Modelling –COCOMO
+5 | Software Testing |  | Software Verification and Validation; Testing Principles; Testability; Error and Faults; White Box and Blank Box Testing; Test Case Design; Test Vector; Test Stub
+6 | Software Quality Assurances |  | Concepts of Quality; Quality Control; Quality Assurance; IEEE Standard for Statistical
+7 | Software Quality Assurances (SSQA) criterions |  |
+
+= DSCC-14
+1 | Introduction |  | Introducing Python; Features of Python; Paradigms; Chronology and uses; Setting up Python on Windows and other Operating systems; Introducing IDLE; Installation of Anaconda and miniconda
+2 | Parts of Python Programming Language |  | Identifiers; Keywords; Statements and Expressions; Variables; Operators; Precedence and Associativity; Data Types; Indentation; Comments; Reading Inputs
+3 | Control Flow Statements |  | Else; Elif; Else decision control statement; Nested if statement; While loop; Continue and break; Catching exceptions using try and except
+4 | Functions |  | Built in functions; Commonly used modules; Function Definition and Calling the Function; Return and void function; Scope and life time of variables; Default parameters; Keyword arguments; Args and **kwargs; Command line arguments
+5 | String |  | Creating and storing strings; Basic string operation; Accessing Characters in string by index; String slicing and joining; String methods; Formatting strings
+6 | Lists |  | Creating lists; Basic list operations; Indexing and slicing in lists; Built-in functions used on lists; List methods; Del statements; Dictionaries; Creating Dictionary; Accessing and modifying key value; Built-in functions used on dictionaries
+7 | Tuples and Sets |  | Creating tuples; Basic tuple operations; Indexing and slicing in Tuples; Built-in functions on tuples; Relation between tuples and lists; Relation between tuples and dictionaries; Tuple methods; Zip() function; Sets; Sets methods
+8 | Files |  | Types of files; Creating and reading text data; File method to read and write data; Reading and writing binary; Pickle module; Reading and writing CSV files; Python os and os; Path modules; Regular expression; Regular expression methods
+9 | Object Oriented Programming |  | Classes and objects; Creating classes in python; Creating objects in python; Constructor method; Classes with multiple objects; Class versus data attributes; Encapsulation; Inheritance; Polymorphism
+10 | Introduction to Data Science |  | Functional programming; JSON and XML in Python; Numpy with Python; Pandas; Altair
+
+= DSCC-15
+1 | Applications in computer graphics and machine learning |  | Principal Component Analysis (PCA); Singular Value Decomposition (SVD) for dimensionality reduction and data analysis; Statistical methods; Descriptive Statistics & Probability basics; Data representation and summarization; Types of data (quantitative, qualitative); Measurement scales (nominal, ordinal, interval, ratio); Frequency distributions; Graphical representation (histograms, frequency polygons); Stem and leaf plots
+2 | Measures of central tendency mean, median, mode |  |
+3 | Measures of dispersion |  | Range; Variance; Standard deviation
+4 | Moments, skewness, and kurtosis |  | Characteristics of data distribution; Moment-generating functions of random variables; Probability distributions
+5 | Common distributions |  | Binomial; Poisson; Normal; Uniform; Exponential; Sampling distributions of mean and variance; Statistical inference; Point and interval estimation; Estimating population parameters from sample data; Hypothesis testing
+
+= DSCC-16
+1 | Introduction |  | Phases of compilation and overview
+2 | Lexical Analysis (scanner) |  | Regular language; Finite automata; Regular expression; Scanner generator (lex, flex)
+3 | Syntax Analysis (Parser) |  | Context-free language and grammar; Push-down automata; LL grammar and top-down parsing; Operator grammar; LALR grammars and bottom-up parsing; Ambiguity and LR parsing; LALR parser generator (yacc, bison)
+4 | Semantic Analysis | 4 | Attribute grammar; Syntax directed definition; Evaluation and flow of attribute in a syntax tree
+5 | Symbol Table |  | Structure; Symbol attributes and management
+6 | Run-time environment | 4 | Procedure activation; Parameter passing; Value return; Memory allocation; Scope
+7 | Intermediate Code Generation | 4 | Translation of different language features; Different types of intermediate forms
+8 | Code Improvement (optimization) |  | Analysis; Control-flow; Data-flow dependence etc; Code improvement local optimization; Global optimization; Loop optimization; Peep-hole optimization etc. Architecture dependent code improvement; Instruction scheduling (for pipeline); Loop optimization (for cache memory) etc; Register allocation and target code generation
+9 | Advanced topics |  | Type systems; Data abstraction; Compilation of object oriented features and non-imperative programming languages
+10 | Dscc-16-Tu |  |
+
+= DSCC-17
+1 | Learning; types of Machine Learning supervised learning |  | Learning; Types of Machine Learning supervised learning; Unsupervised learning; Semi; Supervised learning and reinforcement learning; Data collection and representation; Data cleaning; Handling missing values; Encoding categorical data; Feature scaling and normalization
+2 | DSCC-17-P, Practical |  | AI & Machine Learning Lab using Python
+
+= DSCC-18
+1 | Introduction |  | Monochrome and colour monitors; Pixel and its properties; Raster scan and vector scan
+2 | 2D and 3D Transformations | 12 | Translation; Rotation; Scaling; Reflection; Shearing; Homogeneous coordinates; Composite transformations
+3 | Basic Geometrical Shapes Formation Algorithms |  | DDA algorithm; Bresenham's algorithm; Midpoint scan conversion algorithm; Line, circle and ellipse
+4 | Two-dimensional Clipping | 10 | Point clipping; Cohen-Sutherland line clipping; Sutherland-Hodgeman polygon clipping
+5 | Video Games and Animation | 8 | Fundamentals of video game graphics; Computer animation principles
+
+= DSCC-19
+1 | ARM based Architecture,Memory Architecture, Input/Output Processing |  | GPIO; Real time event handling; NVIC; Real-Time Operating Systems (RTOS)
+2 | RTOS essentials |  | Concepts of determinism; Hard vs. soft real-time system constraints; Multitasking execution; Context switching over a single core; Kernel foundations; Ask creation; Task states (Running, Ready, Blocked, Suspended); Static/dynamic priorities; Scheduling policies (Rate Monotonic, Earliest Deadline First); Inter-Task Communication
+3 | Signal conditioning |  | Operational Amplifiers (Op-Amps)
+4 | Digital Sensor Modules |  | Data collection and timing requirements for DHT11/DHT22; HC-SR04 (Ultrasonic distance); MPU6050 (I2C-based Accelerometer/Gyroscope)
+5 | Display |  | LED Matrix; LCD and OLED display
+6 | Actuation & Data Conversion |  | Driving high-voltage loads using electromagnetic Relays; Controlling DC; Servo; Stepper motors via Pulse Width Modulation (PWM); Principles of Analog-to-Digital Converters (ADC) and Digital-to-Analog Converters (DAC); IoT Networking Layers; Local wireless topologies; BLE Mesh; Long-range wide-area networking; LoRa
+7 | WAN, NB-IoT, Internet application layers |  | CoAP; HTTP/REST; Modern smart-home interoperability standards (Matter over Thread); IoT Hardware Platforms; Arduino; Raspberry Pi; NodeMCU; ESP8266; Interfacing with sensors; Hands-on programming basics
+8 | IoT Security Issues, Encryption Basics, Privacy Concerns, Case Studies |  | Smart; Homes; Healthcare; Agriculture; Smart Cities
+9 | Dscc-19-P |  | Project; Hardware Platforms / Components required for projects; LED Blinking using Embedded System; Design a simple embedded system to blink an LED at regular intervals; Explain the working process and timing control used in the program; Automatic Fan Controller; Explain the role of sensor and controller; Calculator using Microcontroller; Describe input and output processing; Smart Traffic Light Controller using Embedded System
+
+= DSCC-20
+1 | Advanced Relational Database Design and Normalization |  | Functional dependency; Closure and minimal cover; Lossless-join decomposition; Boyce-Codd Normal Form; Fourth Normal Form; Fifth Normal Form
+2 | Query Processing and Optimization |  | Parsing and translation of queries; Relational expressions and equivalence rules; Cost estimation; Join algorithms; Evaluation plans
+3 | Transaction Management, Concurrency Control and Recovery |  | ACID properties; Serializability; Two-phase locking; Timestamp-based protocols; Deadlock handling; Log-based recovery
+4 | Database System Architecture and Distributed Databases |  | Client-server systems; Data fragmentation; Replication and allocation; Distributed database design
+5 | Distributed Query and Transaction Management |  | Query decomposition; Data localization; Two-phase commit protocol; Distributed concurrency control; Distributed deadlock
+6 | Data Warehousing and Emerging Database Systems |  |

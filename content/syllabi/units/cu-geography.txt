@@ -1,0 +1,153 @@
+# Units and topics of the papers of cu-geography. See ../README.md for the format.
+
+= GEOM-DSCC-1
+1 | Cartography |  | Concept and applications of scales and projections; Components and classification of maps
+2 | Geotectonics |  | Seismic waves and internal structure of the earth
+3 | Geomorphology |  | Classification of weathering and agents of erosion; Fluvial processes and landforms
+4 | Climatology |  | Nature; Composition; Layering of the atmosphere; Circulation in the atmosphere; Planetary winds; Jet streams; Index cycle
+5 | Soil Geography |  | Factors of soil formation; Evolution of an ideal soil profile
+6 | Biogeography |  | Plant adaptation and distribution in relation to water availability
+7 | Geography of Hazards |  | Nature and classification of hazards and disasters in Indian context
+
+= GEOM-DSCC-2
+1 | Scope and Approaches |  | Elements of human geography; Nature; Scope; Recent trends; Human geography schools of thought; Resource; Locational; Landscape; Environment
+2 | Social Geography |  | Evolution of human societies; Hunting and food gathering; Pastoral nomadism; Subsistence farming; Industrial society; Human adaptation to the environment; Chenchu; Toda; Gond; Evolution and characteristics of post-industrial urban societies
+3 | Population Geography |  | Demographic transition; Significance of demographic dividend; Distribution; Density; Growth of population in India
+4 | Settlement Geography |  | Characteristics of settlements; Urban and rural; Site; Situation; Patterns of rural settlements
+5 | Urban Geography |  | Size-class classification of urban settlements after Census of India
+
+= GEOM-DSCC-3
+1 | Relative and absolute dating of rocks |  |
+2 | The geological time scale with special reference to the events of the Pleistocene |  |
+3 | Formation and structural differentiation of the earth |  |
+4 | Isostasy |  | Models of Airy; Pratt; Applicability
+5 | Plate Tectonics as a unified theory of global tectonics |  | Processes and landforms at plate margins and hotspots
+6 | Genetic classification of mountains |  | Types of volcanic eruptions
+7 | Major relief features of the ocean floor |  | Characteristics and origin according to Plate; Tectonics
+8 | Folds |  | Formation and classification
+9 | Faults |  | Formation and classification
+10 | Morphometric indices of tectonic activity |  | Basin asymmetry factor; Transverse topographic symmetry factor; Mountain front sinuosity
+
+= GEOM-DSCC-4
+1 | Concepts |  | Economic Geography; Scope and approaches; Concepts in economic geography; Goods and services; Production; Exchange and consumption; Concept of economic man
+2 | Economic Activities |  | Classification of economic activities; Primary; Secondary; Tertiary; Quaternary; Quinary; Location of economic activities; Agriculture (after von Thünen) and industry (after Weber); Primary activities; Agriculture
+
+= GEOM-DSCC-5
+1 | Time and space in geomorphology |  | Schumm and Lichty's model; Landform ordering; Scale of Tricart and Haggett
+2 | Degradational processes |  | Classification of mass wasting; Resultant landforms
+3 | Processes of entrainment, transportation |  | Processes of entrainment; Transportation; Deposition by different geomorphic agents
+4 | Development of river network and landforms on uniclinal and folded structures |  | Surface expression of faults
+5 | Development of river network and landforms on granites, basalts |  | Development of river network and landforms on granites; Basalts; Limestones
+6 | Coastal processes and landforms |  |
+7 | Glacial and glacio-fluvial processes and landforms |  |
+8 | Aeolian and fluvio-aeolian processes and landforms |  |
+9 | Models on landscape evolution |  | Views of Davis; Penck; King; Hack; Significance of systems approach
+10 | Role of humans in landform development |  |
+
+= GEOM-DSCC-6
+1 | Elements of the Atmosphere |  | Insolation; Controlling factors; Heat budget of the atmosphere; Temperature; Horizontal and vertical distribution; Inversion of temperature; Causes and consequences; Overview of climate change; Causes
+2 | Atmospheric Phenomena and Climatic Classification |  | Condensation; Process and forms; Mechanism of precipitation; Bergeron-Findeisen theory; Collision & coalescence theory; Forms of precipitation; Air mass; Typology; Origin; Characteristics
+
+= GEOM-DSCC-7
+1 | Concepts |  | Nature; Scope; Content of Social Geography; Social structure; Caste and class; Social process; Urbanisation; Industrialisation; Migration; Social differentiation and region formation
+2 | Social Issues |  | Social indicators of development; Education and health; Concepts of social justice and social security with examples from India; Contemporary social issues; Gender related problems; Social problems in urban areas; Poverty and crime; Social problems in rural areas; Marginalisation and deprivation; Social welfare schemes for tribes
+
+= GEOM-DSCC-8
+1 | Coordinate systems |  | Polar and rectangular
+2 | Grids |  | Angular and linear systems of measurement
+3 | Bearing |  | Magnetic and true; Whole-circle and reduced
+4 | Concept of geoid and spheroid with special reference to Everest and WGS-84 |  | Conversion of angular distance to linear distance
+5 | Map projections |  | Classification; Properties and uses
+6 | Properties, uses and limitations of projections |  | Polar Zenithal Stereographic; Conic with one standard parallel; Bonne's; Cylindrical Equal Area; Mercator's
+7 | Concept and significance of UTM projection |  |
+8 | Representation of data using dots, spheres, and divided proportional circles |  |
+9 | Representation of data using isopleth, choropleth, and chorochromatic maps |  |
+10 | Survey of India topographical maps |  | Reference scheme of old and open series; Information on the margin of maps
+
+= GEOM-DSCC-9
+1 | Hydrology |  | Systems approach in hydrology; Global hydrological cycle; Physical and biological role; Run off; Controlling factors; Infiltration and evapotranspiration; Run off cycle; Drainage basin as a hydrological unit; Principles of water harvesting and watershed management; Groundwater
+2 | Oceanography |  | Physical and chemical properties of ocean water; Ocean temperature and salinity; Distribution and determinants; Water mass; T–S diagram; Ocean circulation; Wave; Tide; Sea level change
+
+= GEOM-DSCC-10
+1 | Cultural Geography |  | Scope; Content of cultural geography; Components and structure of culture; Cultural hearths and realms; Distribution and characteristics; Cultural diffusion; Types of cultural diffusion; Innovation diffusion; Hagerstrand's model
+2 | Settlement Geography |  | Rural settlements; Evolution and morphology; Rural house types with reference to India; Social segregation in rural areas; Urban settlements; Evolution; Concepts of metropolis; Megalopolis; Conurbation; Agglomeration
+
+= GEOM-DSCC-11
+1 | Concepts |  | Approaches to hazard study; Risk perception and vulnerability assessment; Hazard paradigms and continuum; Responses to hazards; Preparedness; Trauma; Aftermath; Resilience; Capacity building; Hazard mapping
+2 | Hazard-specific Study with Focus on West Bengal and India |  | Earthquake; Factors; Vulnerability; Consequences; Management; Landslide; Land subsidence; Tropical cyclone
+
+= GEOM-DSCC-12
+1 | Concepts of rounding and scientific notation |  | Logarithm and anti-logarithm; Natural and log scales
+2 | Preparation and interpretation of geological maps |  |
+3 | Preparation and interpretation land use land cover maps |  |
+4 | Preparation and interpretation of socio-economic maps |  |
+5 | Principal national agencies producing thematic maps in India |  | NATMO; NBSSLUP; NRSC / Bhuvan
+6 | Basic concepts of surveying and survey equipment |  | Prismatic compass; Dumpy level; Theodolite; Abney level; Total Station & Echosounder
+
+= GEOM-DSCC-13
+1 | Soil Geography |  | Definition and significance of soil properties; Texture; Structure; Moisture; Organic matter; NPK; Origin and profile characteristics of lateritic; Podsol; Chernozem soils; Principles of soil classification
+2 | Biogeography |  | Concepts of biosphere; Ecosystem; Biome; Ecotone; Community; Ecology; Concepts of trophic structure; Food chain and food web; Energy flow in ecosystems; Classification of world biomes (after Whittaker)
+
+= GEOM-DSCC-14
+1 | India |  | Physiographic divisions with reference to tectonic provinces; Climate; Soil; Vegetation regions; Green revolution (Phases I and II); White revolution; Impacts; Industrial development; Automobile and information technology sectors; Regionalisation of India
+2 | West Bengal |  | Physiographic divisions; Tectonic and geomorphic evolution; Drainage system; Water resources and related issues; Changing pattern of industrialisation in West Bengal; Development of SEZs; Population; Growth; Distribution; Migration
+
+= GEOM-DSCC-15
+1 | Remote Sensing |  | Types of remote sensing platforms; Satellites; Sensors; Sensor resolutions and their applications with reference to IRS and Landsat missions; Principles of image interpretation; Preparation of inventories of land use land cover (LULC) features from standard FCCs
+2 | Geographical Information Systems and Global Navigation Satellite System |  | GIS data structures types; Spatial and non-spatial; Raster and vector; Principles of preparing attribute tables; Data manipulation; Query; Principles and significance of buffer preparation; Principles and significance of overlay analysis
+3 | Global Navigation Satellite System (GNSS) |  | Principles of GNSS positioning and waypoint collection
+
+= GEOM-DSCC-16
+1 | Nature of Geography |  | Development of Ancient Geography; Contributions of Greek; Roman; Indian geographers; Development of Medieval Geography; Arab geographers; Contributions of Varenius and Kant; Contributions of Humboldt and Ritter; Contributions of Richthofen; Ratzel
+2 | Geography in the 20th Century |  | Trends of geography in the post-World War-II period; Positivism; Hartshorne-Schaefer debate; Quantitative revolution; Philosophical basis of radicalism; Historical and dialectical materialism; Structuralism; Behavioural; Humanistic; Critical approaches in Geography
+
+= GEOM-DSCC-17
+1 | Resource and Development |  | Natural resources; Significance; Classification; Approaches to resource utilization; Utilitarian; Conservational; Community based; Adaptive; Crisis of resource availability
+2 | Resource Conflict and Management |  | Agricultural resource conflicts; Distribution; Utilisation; Problems; Management of metallic mineral resources; Iron ore; Bauxite; Copper; Management of non-metallic mineral resources; Limestone
+
+= GEOM-DSCC-18
+1 | Geographers' approach to environmental studies |  |
+2 | Concept of holistic environment and systems approach |  |
+3 | Ecosystems and their relationship with habitats |  |
+4 | Wetland ecosystem with special reference to East Kolkata Wetlands |  |
+5 | Rural environmental issues with special reference to sanitation and public health |  |
+6 | Urban environmental issues with special reference to waste management |  |
+7 | Ocean environmental issues with special reference to plastic pollution |  |
+8 | Environmental policies |  | Club of Rome; Earth summits special reference to Stockholm; Johannesburg; National Action Plan on Climate Change
+9 | Conference of the Parties |  | Global initiatives for environmental management special
+
+= GEOM-DSCC-19
+1 | Frequency Distribution and Sampling |  | Discrete and continuous data; Population and samples; Scales of measurement (nominal, ordinal, interval and ratio); Collection of data and preparation of statistical tables; Sampling; Need; Significance; Methods of random sampling; Theoretical distribution
+2 | Numerical Data Analysis |  | Central tendency; Mean; Median; Mode; Partition values; Measures of dispersion range; Mean deviation; Standard deviation; Coefficient of variation; Association and correlation
+
+= GEOM-DSCC-20
+1 | Research Methodology |  | Research in geography; Meaning; Significance; Literature review and formulation of research design; Hypothesis; Research materials and methods; Techniques of writing scientific reports; Preparing notes; References
+2 | Fieldwork |  | Fieldwork in Geographical studies; Role and significance; Pre-field academic preparations; Ethics of fieldwork; Field techniques and tools; Observation (participant, non-participant); Interview; Landscape survey using transects and quadrants; Records through sketches; Photo and videos
+
+= GEOM-DSCC-21
+1 | Watershed Management |  | Concept and demarcation of watersheds; Utility as units of hydrological; Environmental; Landuse planning and management; Water conservation; Micro-catchment water harvesting; Evaporation suppression and seepage reduction; Supplemental irrigation; Groundwater recharge; Afforestation
+2 | Coastal Planning and Management |  | Concept of coastal zone in the perspective of physical and human systems; Processes involved in a tropical coast; Coastal management issues; Resource exploitation; Infrastructure; Tourism and recreation; Pollution; Loss of biodiversity; Shoreline retreat; Concepts of coastal planning and management
+
+= GEOM-DSCC-22
+1 | Historical Geography |  | Nature; Scope; Content; Approaches of historical geography; Source materials and travel accounts; Huen Tsang; Ibn-Batuta; Bernier; Phases of development; Agricultural (medieval and modern India) and industrial (colonial and independent India)
+2 | Political Geography |  | Nature; Scope and approaches of political geography; Concept of core–periphery; Wallerstein's World Systems Theory; Concept of nation; Nation-state; Borders; Boundaries; Frontiers; Buffer-zones
+
+= GEOM-DSCC-23
+1 | Interdisciplinary nature of population geography |  | Relationship between demography and population studies
+2 | Factors influencing spatial distribution and density of population |  |
+3 | Population growth |  | Global trends; Patterns; Projections
+4 | Theories of population growth |  | Malthus and Marx
+5 | Population structure and composition |  | Ageand sex-specific; Occupational and ethnic
+6 | Determinants and measures of fertility, morbidity, and mortality |  |
+7 | Migration |  | Causes; Impacts
+8 | Population policies |  | Sweden; China
+9 | Welfare issues |  | Child labour; Unemployment; Human trafficking
+10 | Ageing population |  | Issues and challenges
+
+= GEOM-DSCC-24
+1 | Rural Geography |  | Paradigms of rural development; Modernisation paradigm; Holistic development paradigm; Gandhian approach to rural development; Approaches to Rural Development; Area-based (DPAP) and Target based (NFFWP); Rural Employment policies and programmes in India; PMGSY; SJSY; MNREGA
+2 | Urban Geography |  | Approaches and recent trends in urban geography; Origin of urban places in ancient; Medieval; Modern; Post-modern periods; Factors; Stages; Characteristics; Patterns of urbanisation in developed and developing countries; Patterns and trends of urbanisation in India
+
+= GEOM-DSCC-25
+1 | Regional Development |  | Regions; Delineation; Concepts of growth and development; Indicators of development; Economic; Demographic; Environmental; Theories and models for regional development
+2 | Regional Planning |  | Principles; Approaches; Types of planning; Temporal; Sectoral; Spatial; Non-spatial; Centralised and decentralised planning; Multi-level planning in India; Planning issues in hill area (as formal region) and city region (as functional region)

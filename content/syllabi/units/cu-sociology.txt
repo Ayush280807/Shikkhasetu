@@ -1,0 +1,129 @@
+# Units and topics of the papers of cu-sociology. See ../README.md for the format.
+
+= SOCM-DSCC-1
+1 | Sociology |  | Discipline and Perspective; Emergence of Sociology; Sociology as a science; Sociology and Common Sense; Association; Community; Groups and its Forms; Status and Role; Norms and Values
+2 | Sociology and Other Social Sciences |  |
+3 | Individual and Society |  | Concept and Agencies; Meaning; Characteristics and types of culture; Popular; Elitist; Folk; Consumer cultures
+4 | Human Society |  |
+
+= SOCM-DSCC-2
+1 | India |  | Object of Knowledge; Colonial Discourse; Nationalist Discourse
+2 | Concepts and Institutions |  | Features; Functions; Types and Changing Patterns; Marriage; Kinship; Principles and Patterns
+
+= SOCM-DSCC-3
+1 | Functionalism |  |
+2 | Interpretive Sociology |  | General arguments; Contributions of Weber 3; Conflict Perspective 4; Contributions of Dahrendorf and Coser; Critical overview
+3 | Structuralism |  | General arguments; Contributions of Levi-Strauss; Kinship; Myth
+4 | Feminist Perspective |  | General arguments; Stages of development of feminism; Varieties of feminist sociology; Sociology Syllabus/ CCF / CU Page 15 of 137
+
+= SOCM-DSCC-4
+1 | Origin & development of sociology as a distinct discipline |  | Role of European Enlightenment; French; American & Industrial Revolutions; Auguste Comte; Positivism; Law of Three Stages; Statics and Dynamics; Herbert Spencer; Evolutionism
+2 | Karl Marx |  | Materialist Conception of History; Dialectical Materialism; Class and Class Struggle; Capitalist Mode of Production
+3 | Vilfredo Pareto |  | Types of action; Circulation of elites
+4 | Emile Durkheim |  | Social Fact; Suicide; Individual & Society; Division of Labour; Max Weber; Social Action & Ideal Types; Religion & Economy; Sociology Syllabus/ CCF / CU Page 18 of 137
+
+= SOCM-DSCC-5
+1 | The Logic of Social Research |  | Meaning of Social Research; Relationship between theory and research; Objectivity and Reflexivity
+2 | Basic Concept |  | Variable; Proposition; Data; Primary and Secondary data; Conceptualization and Operationalization; Hypothesis; Meaning and Formulation
+3 | Ethics in Research |  | Concept of Research Ethics and its uses; Concept of Plagiarism and how to avoid it; Sociology Syllabus/ CCF / CU Page 21 of 137
+
+= SOCM-DSCC-6
+1 | Frankfurt school and Critical Tradition |  |
+2 | Interactionism |  |
+3 | Beck and Giddens |  | Reflexive Modernity
+4 | Peter L. Berger and Thomas Luckmann |  | Social Construction of Reality; Overview 4; Institutionalization 4; Society as Subjective Reality; Socialization; Sociology Syllabus/ CCF / CU Page 24 of 137
+
+= SOCM-DSCC-7
+1 | Foundational Perspectives |  | Meaning and Nature
+2 | G S Ghurye |  | Caste and Race; D P Mukerji
+3 | Verrier Elwin |  | Tribes in India; M.N. Srinivas; Caste and mobility
+4 | Leela Dube |  | Yogendra Singh; Social Change; Sociology Syllabus/ CCF / CU Page 26 of 137
+
+= SOCM-DSCC-8
+1 | Introducing Population Studies |  | Nature and Scope; Demography and Sociology; Malthusian perspective; Marxist perspective; Demographic Transition theory
+2 | Population |  | Social Structure and Processes; Fertility; Meaning and Factors affecting fertility; Mortality; Meaning and Determinants; Concept of Morbidity; Migration; Meaning
+3 | Population Dynamics |  | Relation between Population and Culture; Society and New Reproductive Technologies
+4 | Population Developmental Programs |  | Population explosion and its consequences; National Population Policy India; Sociology Syllabus/ CCF / CU Page 29 of 137
+
+= SOCM-DSCC-9
+1 | Envisioning Environmental Sociology |  | Environmental Sociology; Origin and development 1; Development; Displacement and Rehabilitation; Major Issues
+2 | Approaches |  |
+3 | Environmental Movements in India |  |
+4 | Global Issues |  | Meaning and Major Issues; Global vs National Interest; Environmental Justice and Equity 4; Major Issues; Food and Water Security; Social and Economic Impacts; Sociology Syllabus/ CCF / CU Page 33 of 137
+
+= SOCM-DSCC-10
+1 | Agrarian Societies and Agrarian Studies in India |  | Origin; Significance and Development in India; Features and Types; S.C. Dube; Andre Beteille
+2 | Themes in Agrarian Sociology of India |  | Concept and Features; Conditions and Problems of the Agricultural Labourers; Impact of Globalization on Indian Agriculture
+3 | Key Issues in Agrarian Sociology in India |  | Agrarian Crisis and Challenges; Health issues; Sanitation; Housing and Literacy; Rural development in India; (MGNREGA/VB-G RAM G, Sarvo Shikha Abijhan,); Rural Society in Transition; Green Revolution and its Impact; Digitization and Transition in Rural India; (PMG Disha)
+
+= SOCM-DSCC-11
+1 | Methodological Perspective |  | Positivist Method 1; Interpretative Method
+2 | Sampling |  | Probability and Non-Probability Sampling
+3 | Basic Concepts of Social Statistics |  | Population; Parameter; Statistic; Descriptive and Inferential Statistics
+4 | Statistical Methods |  | Levels of Measurement; Nominal; Ordinal; Interval; Ratio; Continuous and Discrete variables; Proportion and Percentages; Grouping of data; Cumulative frequency and percentage distribution; Bar diagram
+
+= SOCM-DSCC-12
+1 | Social History of Bengal |  | Lifestyle in Ancient Bengal; Religious Syncretism in Middle Ages Bengal; Impact of East India Company on the society of Bengal
+2 | Bengal and Freedom Movement |  | Role of Bengali Revolutionaries in Indian Freedom Movement; Movement against Partition of Bengal (1905); Partition of Bengal (1947); Problems of Refugees
+3 | Culture of Bengal |  | Bengal Renaissance and Social Change; Status of Bengali Language; Post Independent Era
+4 | Vision of Social Change in Bengal |  | Rammohan Roy; Brahmo Samaj Movement; Abolition of Suttee; Iswar Ch; Vidyasagar; Widow Remarriage; Women's Education; Rabindranath Tagore; Rural Reconstruction; Swadeshi Samaj
+
+= SOCM-DSCC-13
+1 | Introducing Urban Sociology |  | Emergence; Development and Importance of Urban Sociology; Overview; Urbanism and Urbanity
+2 | Perspectives in Urban Sociology |  | Ecological; Political Economy; Network
+3 | Movements and Settlements with reference to India |  | Meaning; Causes; Problems/Issues of Migrant Labour; City and its types; Smart Cities and its features; JNNURM; AMRUT; Swachha Bharat
+4 | Urban Space |  | Problems with reference to India; Sociology Syllabus/ CCF / CU Page 44 of 137
+5 | Money, Time, Space and the City |  | Lewis; Wirth 1938 "Urbanism as a way of Life" in American Journal of Sociology; Vol; July; J & Christopher Mele; Urban Sociology Reader; Mann; Approach to Urban Sociology; Taylor & Francis; Manuel
+
+= SOCM-DSCC-14
+1 | Gender and Society |  | Meaning and Definition; Origin; Growth and Types of Feminism
+2 | Gender as a Social Construct |  | Gender; Sex and Sexuality; Role and Identity; Stereotyping and Socialization; Gender stratification and inequality; Gender discrimination; Production of Masculinity and Femininity
+3 | Gender |  | Differences and Inequalities; Class; Caste; Family; Work; Third Gender and Discrimination; Sexual violence; Power and Resistance; Power and Subordination
+
+= SOCM-DSCC-16
+1 | Introduction to Political Sociology |  | Emergence of Political Sociology; Nature and Scope of Political Sociology
+2 | Concept in Political Sociology |  | Power and Authority; Meaning and Forms; Theories of Power; Marx; Weber; Pareto; Mosca and Michels; Political Power and Social Stratification; Class; Caste and Gender
+3 | Political Culture |  | Meaning; Components; Typology
+4 | Political Socialization |  | Meaning; Agents; Sociology Syllabus/ CCF / CU Page 51 of 137
+
+= SOCM-DSCC-17
+1 | Religion as a Sociological Concept |  | Sociology and Religion; Durkheim; Scared and Profane; Marx; Religion as Ideological weapon; Weber; Religious Ethics and Economy
+2 | Elements of Religion |  | Ritual; Role of rituals in religious life; Meaning and function; Importance of symbols in communicating religious ideas and belief
+3 | Religion and Society |  | Contemporary Direction; Modernization and Religious Change; Impact of Globalization on Indian religion; Relation between Religion and Caste; Class and Gender; New Religious movements; Overview
+4 | Religion and Everyday life |  | Berger; Sociology Syllabus/ CCF / CU Page 54 of 137
+
+= SOCM-DSCC-18
+1 | Social Problem |  | Basic Concepts; Meaning; Nature and Types; Social Problem versus Sociological Problem; Importance of the Study of Social Problems; Difference between Social Problem and Social Disorganization
+2 | Theoretical Approaches to Social Problems |  | Personal Deviation Approach; Anomie Approach
+3 | Contemporary Issues |  | Causes; Consequences and Remedies; Substance Abuse; Sociology Syllabus/ CCF / CU Page 57 of 137
+
+= SOCM-DSCC-19
+1 | Idea of India |  | Rabindranath Tagore; Gandhi; Ambedkar; Critical Debate
+2 | Resistance and Mobilization |  | Dalit Politics; Women's Movement; Peasant Movements
+3 | Challenges to State and Society |  | Communalism; Factors and Control measures; Secularism; Significance and Challenges
+4 | Globalization and Society |  | Implications of Globalization; Significance; Factors and Challenges; Cultural Consumptions; Food and Leisure; Global and the Local; Sociology Syllabus/ CCF / CU Page 59 of 137
+
+= SOCM-DSCC-20
+1 | Introducing Social Stratification |  | Meaning; Characteristics and Consequences
+2 | Theories of Social Stratification |  | Functionalism; Parsons; Davis and Moore; Unequal Economic Capacities; Class; Status; Power
+3 | Identities and Inequalities |  | Caste
+4 | Social Mobility and Social Reproduction of Inequality |  | Meaning; Forms and Nature; Cultural Reproduction (Pierre Bourdieu); Social Reproduction (Feminist/Marxist); Sociology Syllabus/ CCF / CU Page 63 of 137
+5 | Social Stratification |  | Class; Status and Power; Sociology Syllabus/ CCF / CU Page 64 of 137
+
+= SOCM-DSCC-22
+1 | Introduction to the Sociology of Health and Medicine |  | Origin and development; Conceptualizing Health; Disease; Illness; Social and Cultural dimensions of illness and medicine; Medicine as an Institution; Medical Ethics
+2 | Theoretical Orientation in Health and Illness |  | Social Approaches; Cultural Approaches; Discourse and Power; Feminist Approach
+3 | Negotiating Health and Illness |  | Medical Practices; Health Care System
+4 | Policies and Awareness |  | Public Health; Prevention and Awareness of Health Problems; National Health Policy-2017; Sociology Syllabus/ CCF / CU Page 69 of 137
+
+= SOCM-DSCC-23
+1 | Introduction |  |
+2 | Visual Environments and Representations |  |
+3 | Sociology of Media |  | Innis; Habermas; Baudrillard 3; Old & New
+4 | Media and Globalization |  | Impact of Media on Human Behaviour; Sociology Syllabus/ CCF / CU Page 72 of 137
+
+= SOCM-DSCC-24
+1 | Perspectives in Economic Sociology |  |
+2 | Forms of Exchange |  |
+3 | Systems of Production and Consumption |  | Indian scenario; Land revenue systems; Land reforms 3
+4 | Some Contemporary Issues in Economic Sociology |  | Sociology Syllabus/ CCF / CU Page 76 of 137

@@ -1,0 +1,255 @@
+# University of Calcutta: major papers of the four-year courses under the Curriculum and Credit Framework, 2022.
+#
+# Source: the documents under https://www.caluniv.ac.in/ccf-ug/ (read on 24 December 2026). See README.md for the format.
+
+university U-0570 | CU | https://www.caluniv.ac.in/ccf-ug/ | CCF 2022 curriculum | Curriculum and Credit Framework 2022, under the National Education Policy 2020
+new cu-physiology
+
+= cu-chemistry | B.Sc. (Honours) | Chemistry | Chemistry | Science | 2023 | cu-chemistry
+1 DSCC-1 Fundamentals of Chemistry-I
+2 DSCC-2 Fundamentals of Chemistry-II
+3 DSCC-3 Physical Chemistry-I; DSCC-4 Organic Chemistry-I
+4 DSCC-5 Inorganic Chemistry-I; DSCC-6 Organic Chemistry-II; DSCC-7 Physical Chemistry-II; DSCC-8 Inorganic Chemistry-II
+5 DSCC-9 Organic Chemistry-III; DSCC-10 Inorganic Chemistry-III; DSCC-11 Physical Chemistry-III; DSCC-12 Organic Chemistry-IV
+6 DSCC-13 Physical Chemistry-IV; DSCC-14 Fundamentals of Chemistry-III; DSCC-15 Inorganic Chemistry-IV
+7 DSCC-16 Inorganic Chemistry-V; DSCC-17 Organic Chemistry-V; DSCC-18 Physical Chemistry-V; DSCC-19 Inorganic Chemistry-Practical; DSCC-20 Physical Chemistry-Practical
+8 DSCC-21 Inorganic Chemistry-VI; DSCC-22 Organic Chemistry-VI; DSCC-23 Physical Chemistry-VI; DSCC-24 Organic Chemistry-Practical; DSCC-25 Physical and Inorganic Chemistry-Practical
+
+= cu-physics | B.Sc. (Honours) | Physics | Physics | Science | 2023 | cu-physics
+1 PHS-DSCC-1-1 Basic Physics-I
+2 PHS-DSCC-2-1 Basic Physics-II
+3 PHS-DSCC-3-1 Waves and Optics; PHS-DSCC-3-2 Mathematical Physics I
+4 PHS-DSCC-4-1 Modern Physics; PHS-DSCC-4-2 Electromagnetism; PHS-DSCC-4-3 Mathematical Physics II; PHS-DSCC-4-4 Classical Mechanics and Special Theory of Relativity
+5 PHS-DSCC-5-1 Electronics I; PHS-DSCC-5-2 Nuclear and Particle Physics; PHS-DSCC-5-3 Quantum Mechanics; PHS-DSCC-5-4 Thermal Physics and Statistical Mechanics
+6 PHS-DSCC-6-1 Electronics II; PHS-DSCC-6-2 Solid State Physics; PHS-DSCC-6-3 Atomic, Molecular, and Laser Physics
+
+= cu-mathematics | B.Sc. (Honours) | Mathematics | Mathematics | Science | 2023 | cu-math
+1 MTHM-DSCC-1 Calculus, Geometry and Vector Analysis
+2 MTHM-DSCC-2 Basic Algebra
+3 MTHM-DSCC-3 Real Analysis; MTHM-DSCC-4 Ordinary Differential Equations-I and Group Theory-I
+4 MTHM-DSCC-5 Theory of Real Functions; MTHM-DSCC-6 Mechanics-I; MTHM-DSCC-7 Multivariate Calculus-I and Partial Differential Equation-I; MTHM-DSCC-8 Group Theory-II and Ring Theory-I
+5 MTHM-DSCC-9 Probability and Statistics; MTHM-DSCC-10 Ring Theory-II and Linear Algebra-I; MTHM-DSCC-11 Riemann Integration and Series of Functions; MTHM-DSCC-12 Mechanics-II
+6 MTHM-DSCC-13 Metric Space and Complex Analysis-I; MTHM-DSCC-14 Multivariate Calculus-II and Applications of Calculus; MTHM-DSCC-15 Numerical Analysis
+7 MTHM-DSCC-16 Group Theory-III and Linear Algebra-II; MTHM-DSCC-17 Complex Analysis-II and Measure Theory-I; MTHM-DSCC-18 Generalised Functions, Integral Transforms and Integral Equations; MTHM-DSCC-19 Topology-I; MTHM-DSCC-20 Functional Analysis-I
+8 MTHM-DSCC-21 Ordinary Differential Equation-II and Partial Differential Equation-II; MTHM-DSCC-22 Graph Theory; {MTHM-DSCC-23.1 Mechanics-III|MTHM-DSCC-23.2 Measure Theory-II}; {MTHM-DSCC-24.1 Operations Research and Stochastic Process|MTHM-DSCC-24.2 Differential Geometry}; {MTHM-DSCC-25.1 Fluid Mechanics and Computational Mathematics|MTHM-DSCC-25.2 Functional Analysis-II and Topology-II}
+
+= cu-statistics | B.Sc. (Honours) | Statistics | Statistics | Science | 2023 | cu-statistics
+1 STAT-H-CC1-1 Descriptive Statistics I and Probability I
+2 STAT-H-CC2-2 Descriptive Statistics II and Probability II
+3 STAT-H-CC3-3 Real Analysis I; STAT-H-CC4-3 Statistical Inference I
+4 STAT-H-CC5-4 Linear Algebra; STAT-H-CC6-4 Probability III; STAT-H-CC7-4 Sampling Distributions and Statistical Inference II; STAT-H-CC8-4 Design of Experiments I and Sample Survey I
+5 STAT-H-CC9-5 Multivariate Analysis I; STAT-H-CC10-5 Statistical Inference III; STAT-H-CC11-5 Linear Models; STAT-H-CC12-5 Demography
+6 STAT-H-CC13-6 Applied Multivariate Analysis; STAT-H-CC14-6 Index Numbers and Psychometry; STAT-H-CC15-6 Time Series Analysis
+7 STAT-H-CC16-7 Real Analysis II; STAT-H-CC17-7 Statistical Inference IV; STAT-H-CC18-7 Design of Experiments II; STAT-H-CC19-7 Sample Survey II
+8 STAT-H-CC21-8 Multivariate Analysis II; STAT-H-CC22-8 Regression Analysis; STAT-H-CC23-8 Statistical Quality Control
+
+= cu-computer-science | B.Sc. (Honours) | Computer Science | Computer Science | Science | 2023 | cu-cs0
+1 DSCC-1 Computer Fundamentals and Digital Logic
+2 DSCC-2 Problem Solving using C
+
+= cu-computer-science | | | | | | cu-cs4
+5 DSCC-9 Design and Analysis of Algorithms; DSCC-10 Data Communication and Networking; DSCC-11 Theory of Computation; DSCC-12 Database Management System
+6 DSCC-13 Software Engineering; DSCC-14 Programming in Python; DSCC-15 Linear Algebra and Statistical Methods
+
+= cu-computer-science | | | | | | cu-cs
+7 DSCC-16 Compiler Design; DSCC-17 AI and Machine Learning; DSCC-18 Computer Graphics; DSCC-19 Embedded Systems; DSCC-20 Advanced DBMS
+
+= cu-computer-application | B.C.A.+B.Sc. | +Computer Applications | Computer Application | Science | 2023 | cu-ca
+1 DSCC-1 Computer Fundamentals and Digital Logic
+2 DSCC-2 Problem Solving using C
+3 DSCC-3 Data Structure; DSCC-4 Python Programming
+4 DSCC-5 Multimedia and its Application; DSCC-6 Computer Architecture and Organization; DSCC-7 Database Management System; DSCC-8 Object Oriented Programming
+5 DSCC-9 Data Communication and Networking; DSCC-10 Introduction to Algorithms; DSCC-11 Operating System; DSCC-12 Mathematical Methods
+6 DSCC-13 Introduction to Machine Learning; DSCC-14 Embedded Systems; DSCC-15 Software Engineering
+
+= cu-electronics | B.Sc. (Honours) | Electronics | Electronics | Science | 2023 | cu-electronics
+1 ELT-H-CC-1-1 Fundamentals of Circuit Theory and Electronic Devices
+2 ELT-H-CC-2-2 Operational Amplifier and Digital Systems
+3 ELT-H-CC-3-3 Microprocessor and Microcontroller; ELT-H-CC-4-3 Mathematical Foundation, Numerical Analysis and Scilab
+4 ELT-H-CC-5-4 Electronic Communication; ELT-H-CC-6-4 Signals and Systems; ELT-H-CC-7-4 Applied Physics; ELT-H-CC-8-4 Electromagnetism
+5 ELT-H-CC-9-5 Electronic Devices and Circuits; ELT-H-CC-10-5 Linear Integrated and Digital Circuits Design; ELT-H-CC-11-5 Power and Opto Electronic Devices; ELT-H-CC-12-5 C Programming and Data Structures
+6 ELT-H-CC-13-6 Transmission Lines, Antenna and Microwave Devices; ELT-H-CC-14-6 Electronic Instrumentation and Control Systems; ELT-H-CC-15-6 VLSI Basics and VHDL
+
+= cu-environmental-science | B.Sc. (Honours) | Environmental Science | Environmental Science | Life science | 2023 | cu-envs
+1 DSCC-1 Fundamentals of Environmental Science
+2 DSCC-2 Principles of Ecology
+3 DSCC-3 Environmental Chemistry; DSCC-4 Environmental Physics
+4 DSCC-5 Environmental Geosciences; DSCC-6 Environmental Pollution; DSCC-7 Biodiversity and Conservation; DSCC-8 Environmental Microbiology and Biotechnology
+5 DSCC-9 Hydrology and Pedology; DSCC-10 Energy and Environment; DSCC-11 Environmental Legislation and Policy; DSCC-12 Environmental Impact Assessment
+6 DSCC-13 Remote Sensing and GIS; DSCC-14 Environmental Management; DSCC-15 Waste Management
+
+= cu-botany | B.Sc. (Honours) | Botany | Botany | Life science | 2023 | cu-botany
+1 BOT-H-CC1-1 Plant Diversity
+2 BOT-H-CC2-2 Plant Systematics
+3 BOT-H-CC3-3 Economic Botany; BOT-H-CC4-3 Plant Anatomy and Embryology
+4 BOT-H-CC5-4 Phycology; BOT-H-CC6-4 Archegoniates; BOT-H-CC7-4 Palaeobotany; BOT-H-CC8-4 Pharmacognosy and Ethnobotany
+5 BOT-H-CC9-5 Mycology; BOT-H-CC10-5 Microbiology; BOT-H-CC11-5 Biochemistry; BOT-H-CC12-5 Cell and Molecular Biology
+6 BOT-H-CC13-6 Phytopathology; BOT-H-CC14-6 Plant Physiology; BOT-H-CC15-6 Genetics
+7 BOT-H-CC16-7 Plant Geography, Ecology and Evolution; BOT-H-CC17-7 Biostatistics; BOT-H-CC18-7 Plant Biotechnology; BOT-H-CC19-7 Plant Metabolism; BOT-H-CC20-7 Natural Resource Management
+8 BOT-H-CC21-8 Research Methodology-1; BOT-H-CC22-8 Research Methodology-2; BOT-H-CC23-8 Plant Breeding; BOT-H-CC24-8 Stress Biology; BOT-H-CC25-8 Industrial Microbiology
+
+= cu-zoology | B.Sc. (Honours) | Zoology | Zoology | Life science | 2023 | cu-zoology
+1 DSCC-1 Cell Biology
+2 DSCC-2 Biochemistry
+3 DSCC-3 Genetics; DSCC-4 Cells and Tissue Structure
+4 DSCC-5 Non-Chordate Structure and Function; DSCC-6 Parasitology; DSCC-7 Molecular Biology; DSCC-8 Ecology
+5 DSCC-9 Chordate Structure and Function; DSCC-10 Endocrinology and Reproductive Biology; DSCC-11 Animal Physiology; DSCC-12 Biodiversity and Conservation Biology
+6 DSCC-13 Developmental Biology; DSCC-14 Taxonomy, Evolution and Adaptation; DSCC-15 Animal Behaviour
+7 DSCC-16 Biotechnology and its Application; DSCC-17 Neurobiology; DSCC-18 Toxicology; DSCC-19 Immunology; DSCC-20 Animal Models in Research
+8 DSCC-21 Research Methodology-1; DSCC-22 Research Methodology-2; DSCC-23 Biophysics and Laboratory Techniques; DSCC-24 Disease Biology and Public Health
+
+= cu-microbiology | B.Sc. (Honours) | Microbiology | Microbiology | Life science | 2023 | cu-microbiology
+1 MCB-H-CC-1-1 Introduction to Microbiology and Microbial Diversity
+2 MCB-H-CC-2-2 Bacteriology
+3 MCB-H-CC-3-3 Biomolecules and Bioenergetics; MCB-H-CC-4-3 Microbial Physiology and Metabolism
+4 MCB-H-CC-5-4 Molecular Biology; MCB-H-CC-6-4 Microbiological Analysis of Air and Water; MCB-H-CC-7-4 Environmental Microbiology; MCB-H-CC-8-4 Food and Dairy Microbiology
+5 MCB-H-CC-9-5 Virology; MCB-H-CC-10-5 Microbial Genetics; MCB-H-CC-11-5 Industrial Microbiology; MCB-H-CC-12-5 Recombinant DNA Technology
+6 MCB-H-CC-13-6 Microbial Biotechnology and Enzymology; MCB-H-CC-14-6 Bacterial Pathogenesis; MCB-H-CC-15-6 Cell Biology
+7 MCB-H-CC-16-7 Fungal, Protozoal and Viral Pathogenesis; MCB-H-CC-17-7 Immunology; MCB-H-CC-18-7 Genetics and Genomics; MCB-H-CC-19-7 Plant Pathology; MCB-H-CC-20-7 Ecology and Biodiversity
+8 MCB-H-DSC-1-8 Microbes in Sustainable Agriculture and Development; MCB-H-DSC-2-8 Advances in Microbiology; MCB-H-DSC-3-8 Medical Biotechnology
+
+= cu-physiology | B.Sc. (Honours) | Physiology | Physiology | Life science | 2023-2024 | cu-physiology
+1 PHYM-DSCC-1 History of Physiology, Cellular Physiology and Biochemistry
+2 PHYM-DSCC-2 Cell Signalling, Biophysics, Enzymes, Basic Genetics, and Haematology-I
+3 PHYM-DSCC-3 Cardio-Respiratory Physiology, Alimentation, Haematology-II and Biostatistics-I; PHYM-DSCC-4 Nerve-Muscle Physiology-I, Nervous System-I and Special Sense
+4 PHYM-DSCC-5 Metabolism and Nutrition; PHYM-DSCC-6 Nerve-Muscle Physiology-II, Nervous System-II and Molecular Neurobiology; PHYM-DSCC-7 Physiology of Excretion, Altered Environment and Biostatistics-II; PHYM-DSCC-8 Molecular Biology, Cancer Biology, Instrumentation and Methodology
+5 PHYM-DSCC-9 Endocrinology; PHYM-DSCC-10 Reproductive Physiology, Developmental Biology, and Human Evolution; PHYM-DSCC-11 Chronobiology, Stress Physiology and Occupational Health; PHYM-DSCC-12 Microbiology and Immunology
+6 PHYM-DSCC-13 Epidemiology, Dietetics and Therapeutic Nutrition; PHYM-DSCC-14 Biotechnology and Bioinformatics; PHYM-DSCC-15 Physiology of Yoga, Aging, Space Biology and Forensic Biology
+
+= cu-economics | B.Sc. (Honours)+B.A. (Honours) | Economics | Economics | Social science | 2023 | cu-economics
+1 ECOM-H-CC1-1 Microeconomics (I)
+2 ECOM-H-CC2-2 Macroeconomics (I)
+3 ECOM-H-CC3-3 Microeconomics (II); ECOM-H-CC4-3 Development Economics
+4 ECOM-H-CC5-4 Mathematical Economics (I); ECOM-H-CC6-4 Macroeconomics (II); ECOM-H-CC7-4 Statistics for Economics; ECOM-H-CC8-4 Indian Economics
+5 ECOM-H-CC9-5 Microeconomics (III); ECOM-H-CC10-5 Macroeconomics (III); ECOM-H-CC11-5 Mathematical Economics (II); ECOM-H-CC12-5 Econometrics
+6 ECOM-H-CC13-6 International Economics; ECOM-H-CC14-6 Environmental and Resource Economics; ECOM-H-CC15-6 Public Economics
+7 ECOM-H-CC16-7 Advanced Microeconomics; ECOM-H-CC17-7 Advanced Macroeconomics; ECOM-H-CC18-7 Financial Economics; ECOM-H-CC19-7 Economic Thought; ECOM-H-CC20-7 Economic History of India
+8 ECOM-H-CC21-8 Research Methodology (I); ECOM-H-CC22-8 Research Methodology (II); ECOM-H-CC23-8 Advanced Indian Economics; ECOM-H-CC24-8 Development Studies
+
+= cu-geography | B.Sc. (Honours)+B.A. (Honours) | Geography | Geography | Social science | 2023 | cu-geography0
+1 GEOM-DSCC-1 Physical Geography
+2 GEOM-DSCC-2 Human Geography
+3 GEOM-DSCC-3 Geotectonics; GEOM-DSCC-4 Economic Geography
+4 GEOM-DSCC-5 Geomorphology; GEOM-DSCC-6 Climatology; GEOM-DSCC-7 Social Geography; GEOM-DSCC-8 Cartographic Techniques
+5 GEOM-DSCC-9 Hydrology and Oceanography; GEOM-DSCC-10 Cultural and Settlement Geography; GEOM-DSCC-11 Hazard Management; GEOM-DSCC-12 Thematic Mapping and Surveying
+6 GEOM-DSCC-13 Soil and Biogeography; GEOM-DSCC-14 India and West Bengal; GEOM-DSCC-15 Remote Sensing, GIS, and GNSS
+7 GEOM-DSCC-16 Philosophy of Geography; GEOM-DSCC-17 Resource Geography; GEOM-DSCC-18 Environmental Issues in Geography; GEOM-DSCC-19 Statistical Methods in Geography; GEOM-DSCC-20 Research Methodology and Fieldwork
+8 GEOM-DSCC-21 Watershed and Coastal Management; GEOM-DSCC-22 Historical and Political Geography; GEOM-DSCC-23 Population and Welfare Geography; GEOM-DSCC-24 Rural and Urban Geography; GEOM-DSCC-25 Regional Development and Planning
+
+= cu-english | B.A. (Honours) | English | English | Arts | 2023 | cu-english
+1 DSCC-1 Introduction to English Literature (Poetry)
+2 DSCC-2 Introduction to English Literature (Prose)
+3 DSCC-3 Introduction to English Literature (Drama); DSCC-4 American Literature-I
+4 DSCC-5 Popular Literature; DSCC-6 Introduction to Indian Writing in English; DSCC-7 English Poetry: from Spenser to Pre-Romantics; DSCC-8 English Drama
+5 DSCC-9 English Prose: Romantic and Victorian; DSCC-10 English Poetry: from Romantic to Modern; DSCC-11 English Prose from Victorian to Modern; DSCC-12 Fundamentals of Western Literary Theories
+6 DSCC-13 Indian Writing in English; DSCC-14 Modern European Drama; DSCC-15 American Literature-II
+7 DSCC-16 Indian Writing in English-II (Translation); DSCC-17 Western Literary Criticism; DSCC-18 European Classical Literature; DSCC-19 Women's Writing; DSCC-20 Post-Colonial Literatures
+8 DSCC-21 Research Methodology-I; DSCC-22 Research Methodology-II; DSCC-23 Rhetoric, Prosody and Literary Types; DSCC-24 Partition Literature; DSCC-25 English Language Teaching
+
+= cu-history | B.A. (Honours) | History | History | Social science | 2023 | cu-history
+1 HISM-DSCC-1 History of India from the Earliest Times to C 300 BCE
+2 HISM-DSCC-2 Social Formations and Cultural Patterns of the Ancient World other than India
+3 HISM-DSCC-3 History of India (C.300 BCE-C.750 CE); HISM-DSCC-4 Social Formations and Cultural Patterns of the Medieval World other than India
+4 HISM-DSCC-5 History of India (750-1206); HISM-DSCC-6 History of Europe (1453-1650); HISM-DSCC-7 History of India (1206-1526); HISM-DSCC-8 History of Europe (1650-1780)
+5 HISM-DSCC-9 History of India (1526-1605); HISM-DSCC-10 History of India (1605-1750); HISM-DSCC-11 History of Modern Europe (1780-1939); HISM-DSCC-12 History of India (1750-1857)
+6 HISM-DSCC-13 History of India (1857-1964); HISM-DSCC-14 History of World Politics (1945-1994); HISM-DSCC-15 History of Modern East Asia: China (1840-1949)
+7 HISM-DSCC-16 History of Modern East Asia: Japan (1853-1945); HISM-DSCC-17 History of Bengal (1757-1905); HISM-DSCC-18 History of Bengal (1905-1947); HISM-DSCC-19 History of Women in India (1800-1947); HISM-DSCC-20 Historical Tourism in India
+8 HISM-DSCC-21 Major Debates in History; HISM-DSCC-22 Themes in Contemporary History of India (1947-1991); HISM-DSCC-23 History of Science and Technology in Modern India; HISM-DSCC-24 Historiography and Tools of Historical Research; HISM-DSCC-25 Political and Social Movements in the 20th Century World
+
+= cu-political-science | B.A. (Honours) | Political Science | Political Science | Social science | 2023 | cu-polsc
+1 PLSM-DSCC-1 Political Theory: Foundational Concepts
+2 PLSM-DSCC-2 Constitutional Government in India
+3 PLSM-DSCC-3 Political Theory: Approaches and Debates; PLSM-DSCC-4 Politics in India I: Structures
+4 PLSM-DSCC-5 Politics in India II: Processes; PLSM-DSCC-6 International Relations: Concepts, Theories; PLSM-DSCC-7 Indian Political Thought I; PLSM-DSCC-8 Public Administration: Concepts, Theories
+5 PLSM-DSCC-9 Indian Political Thought II; PLSM-DSCC-10 World Politics Since 1945; PLSM-DSCC-11 Political Sociology; PLSM-DSCC-12 Western Political Thought I
+6 PLSM-DSCC-13 Western Political Thought II; PLSM-DSCC-14 Public Administration: Indian Context; PLSM-DSCC-15 Comparative Government and Politics I
+7 PLSM-DSCC-16 Governance and Public Policy in India; PLSM-DSCC-17 Comparative Government and Politics II; PLSM-DSCC-18 Major Debates in Post Independence India; PLSM-DSCC-19 Gender and Politics; PLSM-DSCC-20 Human Rights: Global and Indian Contexts
+8 PLSM-DSCC-21 Ethics, Values and Governance; PLSM-DSCC-22 Government and Politics in South Asia; PLSM-DSCC-23 Understanding Political Economy; PLSM-DSCC-24 State Politics in India; PLSM-DSCC-25 Academic Writing
+
+= cu-philosophy | B.A. (Honours) | Philosophy | Philosophy | Arts | 2023 | cu-philosophy
+1 PHIM-DSCC-1 Fundamentals of Philosophy
+2 PHIM-DSCC-2 Outlines of Indian Philosophy
+3 PHIM-DSCC-3 Indian Philosophy-I; PHIM-DSCC-4 Western Logic-I
+4 PHIM-DSCC-5 History of Western Philosophy-I; PHIM-DSCC-6 Indian Philosophy-II; PHIM-DSCC-7 Western Logic-II; PHIM-DSCC-8 Social and Political Philosophy
+5 PHIM-DSCC-9 Nyaya Logic and Epistemology-I; PHIM-DSCC-10 History of Western Philosophy-II; PHIM-DSCC-11 Psychology and Philosophy of Mind; PHIM-DSCC-12 Philosophy of Religion
+6 PHIM-DSCC-13 Nyaya Logic and Epistemology-II; PHIM-DSCC-14 Epistemology and Metaphysics: Western; PHIM-DSCC-15 Ethics: Indian and Western
+7 PHIM-DSCC-16 Western Logic III; PHIM-DSCC-17 Normative and Metaethics; PHIM-DSCC-18 Philosophy of Language (Indian); PHIM-DSCC-19 Philosophy of Language (Western); PHIM-DSCC-20 Śrīmadbhagavadgītā (Selections)
+8 PHIM-DSCC-21 Contemporary Indian Thinkers; PHIM-DSCC-22 Applied Ethics; PHIM-DSCC-23 Tarkasaṁgraha (Prameya Part); PHIM-DSCC-24 The Problems of Philosophy: Bertrand Russell (Selections); PHIM-DSCC-25 Western Logic IV
+
+= cu-sociology | B.A. (Honours) | Sociology | Sociology | Social science | 2023 | cu-sociology
+1 SOCM-DSCC-1 Introductory Sociology
+2 SOCM-DSCC-2 Sociology of India
+3 SOCM-DSCC-3 Sociological Perspectives; SOCM-DSCC-4 Classical Sociological Traditions
+4 SOCM-DSCC-5 Methods of Sociological Enquiry; SOCM-DSCC-6 Sociological Thinkers; SOCM-DSCC-7 Indian Sociological Traditions; SOCM-DSCC-8 Population and Society
+5 SOCM-DSCC-9 Environmental Sociology; SOCM-DSCC-10 Agrarian Sociology; SOCM-DSCC-11 Research Methods and Statistics; SOCM-DSCC-12 Sociology of Society in Bengal
+6 SOCM-DSCC-13 Urban Sociology; SOCM-DSCC-14 Sociology of Gender; SOCM-DSCC-15 Fieldwork and Report Writing
+7 SOCM-DSCC-16 Political Sociology; SOCM-DSCC-17 Sociology of Religion; SOCM-DSCC-18 Indian Social Problems; SOCM-DSCC-19 India: Ideas, Resistance and Challenges; SOCM-DSCC-20 Social Stratification
+8 SOCM-DSCC-21 Social Institution; SOCM-DSCC-22 Sociology of Health; SOCM-DSCC-23 Sociology of Visual Culture and Media; SOCM-DSCC-24 Economic Sociology; SOCM-DSCC-25 Science, Technology and Society
+
+= cu-education | B.A. (Honours) | Education | Education | Social science | 2023 | cu-education4
+1 DSCC-1 Introduction and Philosophical Foundation of Education
+2 DSCC-2 Psychological Foundation of Education
+3 DSCC-3 Guidance and Counselling; DSCC-4 Sociological Foundation of Education
+4 DSCC-5 Educational Organization and Planning; DSCC-6 History of Education; DSCC-7 Technology in Education; DSCC-8 Great Educators
+5 DSCC-9 Inclusion in Education; DSCC-10 Curriculum Studies; DSCC-11 Measurement and Evaluation in Education-1; DSCC-12 Statistics in Education
+6 DSCC-13 Aspect of Teaching; DSCC-14 Management in Education; DSCC-15 Measurement and Evaluation in Education-2
+7 DSCC-16 Psychology of Adjustment; DSCC-17 Peace and Value Education; DSCC-18 Women Education; DSCC-19 Life Skill Education; DSCC-20 Population Education
+8 DSCC-21 Research Methodology-1; DSCC-22 Research Methodology-2; DSC-1 Human Rights Education; DSC-2 Teacher Education; DSC-3 Open and Distance Education
+
+= cu-journalism | B.A. (Honours) | Journalism and Mass Communication | Journalism and Mass Communication | Social science | 2023 | cu-journalism
+1 DSCC-1 Basics of Journalism and Mass Communication
+2 DSCC-2 Broadcasting Principles
+3 DSCC-3 Reporting and Editing Practices for Print Media; DSCC-4 Communication Media and Society
+4 DSCC-5 History of Indian Journalism; DSCC-6 Media Management and Press Law; DSCC-7 Advertising Principles and Practice; DSCC-8 Public Relations
+5 DSCC-9 Introduction to New and Digital Media; DSCC-10 Development Communication; DSCC-11 Advanced Media and Cultural Theories; DSCC-12 Film Studies
+6 DSCC-13 Communication Research; DSCC-14 Forms of Communication: Classical and Critical; DSCC-15 Documentary Film Making
+
+= cu-psychology | B.Sc. (Honours)+B.A. (Honours) | Psychology | Psychology | Social science | 2023 | cu-psychology
+1 S1-1 Introduction to Psychology
+2 S2-1 Basic Psychological Processes
+3 S3-1 Biopsychology; S3-2 Basics of Developmental and Educational Psychology
+4 S4-1 Basics of Social and Industrial/Organizational Psychology; S4-2 Advanced Social Psychology; S4-3 Statistical Methods for Psychological Research-I; S4-4 Research Methodology-I
+5 S5-1 Psychology of Individual Differences; S5-2 Developmental Psychology; S5-3 Statistical Methods for Psychological Research-II; S5-4 Research Methodology-II
+6 S6-1 Basics of Adjustment and Abnormal Behaviour; S6-2 Psychopathology; S6-3 Organizational Behaviour
+7 S7-1 Applied Social Psychology; S7-2 Community Psychology; S7-3 Health Psychology; S7-4 Qualitative Research Methods; S7-5 Counselling Psychology
+8 S8-1 Theory Construction and Research Design; S8-2 Research Process: From Question to Conclusion; S8-3 Positive Psychology; S8-4 Personality Psychology; S8-5 Indian Psychology
+
+= cu-sanskrit | B.A. (Honours) | Sanskrit | Sanskrit | Arts | 2023 | cu-sanskrit
+1 DSCC-1 General Grammar and Metre
+2 DSCC-2 History of Sanskrit Literature
+3 DSCC-3 Classical Sanskrit Literature: Poetry and Prose; DSCC-4 Kāvya-śāstra and its History
+4 DSCC-5 Sanskrit Drama; DSCC-6 Śrīmadbhagavadgītā; DSCC-7 Grammatical Study; DSCC-8 Smṛti Literature: Ancient Indian Science of Polity and Administration
+5 DSCC-9 Pāṇinian Grammar: Vaiyākaraṇa-siddhāntakaumudī of Bhaṭṭojī Dīkṣita; DSCC-10 General Introduction to Indian Philosophy and Special Acquaintance with Nyāya-Vaiśeṣika; DSCC-11 Vedic Literature: Saṃhitās and Brāhmaṇas; DSCC-12 Indian Epigraphy
+6 DSCC-13 Advanced Studies in Pāṇinian Grammar; DSCC-14 Indian Philosophy: Sāṃkhya-Yoga and Pūrvamīmāṃsā; DSCC-15 Advaita Vedānta: Introduction and Acquaintance
+7 DSCC-16 Indian Logic: Buddhist and Nyāya-Vaiśeṣika System; DSCC-17 Advanced Studies in Vedic Literature; DSCC-18 Vedic Literature and Exegesis; DSCC-19 Sanskrit Dramaturgy; DSCC-20 Grammar and Linguistics
+8 DSCC-21 Ancient Indian Āyurvedic Literature; DSCC-22 Value Education and Women's Studies; DSCC-23 Modern Sanskrit Literature; DSCC-24 Indian Philosophy through Authoritative Treatises; DSCC-25 Sanskrit Poetics
+
+= cu-commerce | B.Com. (Honours) |  | B.Com. Honours | Commerce and management | 2023 | cu-com6
+1 Paper-1 Financial Accounting I
+2 Paper-2 Cost Accounting I
+3 Paper-3 Cost Accounting II; Paper-4 Direct Tax I
+4 Paper-5 Financial Accounting II; Paper-6 Direct Tax II and e-Filing of Tax Return; Paper-7 E-Commerce and Business Communications; Paper-8 Business Regulatory Framework
+5 Paper-9 Financial Management; Paper-10 Corporate Accounting; Paper-11 Company Law
+6 Paper-12 Indirect Tax; Paper-13 Auditing and Assurance; Paper-14 Business Mathematics and Statistics; Paper-15 Indian Financial System
+7 Paper-16 Accounting Theory and Regulations; Paper-17 Advanced Corporate Accounting and Reporting; Paper-18 Management Accounting; Paper-19 Banking and Insurance; Paper-20 Financial Statement Analysis
+8 Paper-21 Research Methodology-I; Paper-22 Research Methodology-II; Paper-23 Business Ethics and Corporate Governance; Paper-24 International Business; Paper-25 Project Work
+
+= cu-bba | B.B.A. (Honours) |  | B.B.A. Honours | Commerce and management | 2024-2025 | cu-bba10
+1 BBAA101CC1 Principles of Management and Organizational Behaviour
+2 BBAA201CC2 Statistics for Business Decisions
+3 BBAA301CC3 Fundamentals of Financial Accounting; BBAA302CC4 Cost Accounting
+4 BBAA401CC5 Financial Management; BBAA402CC6 Human Resource Management; BBAA403CC7 Production and Operations Management; BBAA404CC8 Marketing Management
+5 BBAA501CC9 Quantitative Techniques in Management; BBAA502CC10 Macro Economics; BBAA503CC11 Corporate Accounting; BBAA504CC12 Audit and Assurance
+6 BBAA601CC13 Legal Aspects of Business; BBAA602CC14 Management Accounting; BBAA603CC15 Tax Planning
+7 BBAA701CC16 International Trade Policy and Strategy; BBAA702CC17 Corporate Social Responsibility and Practices; BBAA703CC18 Managerial Economics; BBAA705CC19 Customer Relationship Management
+8 BBAA801CC20 Data Base Management Concept, Theory and Practices; BBAA802CC21 Public Relations: Concept and Practices; BBAA803CC22 Financial Analysis and Reporting
+
+= cu-bba-2026 | B.B.A. (Honours) |  | B.B.A. Honours | Commerce and management | 2026 | cu-bba
+1 BBAA101CC1 Principles of Management and Organizational Behaviour
+2 BBAA201CC2 Statistics for Business Decisions
+3 BBAA301CC3 Fundamentals of Financial Accounting; BBAA302CC4 Cost Accounting
+4 BBAA401CC5 Financial Management; BBAA402CC6 Human Resource Management; BBAA403CC7 Production and Operations Management; BBAA404CC8 Marketing Management
+5 BBAA501CC9 Quantitative Techniques in Management; BBAA502CC10 Macro Economics
+6 BBAA601CC13 Legal Environment of Business
+7 BBAA701CC16 Business Policy and Strategy; BBAA702CC17 Corporate Governance and Non-Government Organization; BBAA703CC18 Financial Analysis and Sustainability Reporting; BBAA704CC19 Diversity, Equity and Inclusion (DEI) in Management; BBAA705CC20 Research Methodology-II
+8 BBAA801CC21 Database Management System; BBAA802CC22 International Business

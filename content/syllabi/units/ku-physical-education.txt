@@ -1,0 +1,110 @@
+# Units and topics of the papers of ku-physical-education. See ../README.md for the format.
+
+= PED-M-T-1
+1 | Introduction | 12 |
+2 | History of Physical Education in Greece | 20 | Women at Sparta; Education in Sparta; Physical Education in Sparta; Education; Palaestra; Higher Education; Ephebos; Gymnasium; Greek Teachers; Pythian Games
+3 | History of Physical Education in Rome | 12 | Public Games; Circus Maximus; Colosseum; Gladitorial Combats; Thermae
+4 | History of Physical Education in India | 16 | Medieval Period; Pre- Independence and Post-Independence Period; Common wealth Games and SAF Games; Major Dhyan Chand; Khel Ratna Award; Dronacharya Award and Dhyanchand Award
+5 | Field Practical | 60 | Marching; Dumbbell activities Calisthenics; Attention; Preparation; Four and Eight count exercises involving different body parts done to command/music; Standing Exercise; Jumping Exercise; Moving Exercise and Combination of above all; Stand at ease; Stand Easy
+
+= PED-M-T-2
+1 | Introduction | 12 |
+2 | Growth and Development | 14 |
+3 | Age and Sex Differences in Physical Education | 12 | Anatomical age; Physiological age and Mental age
+4 | Somatotype | 22 | Meaning and Definition; Viola's Method; Kretschmer's Method; Sheldon's Method; Parnell's Method; Heath-Carter Method; Importance of Good Posture; Causes of Poor Posture; Postural Deformities and Remedial Measures
+5 | Field Practical | 60 | Ardhachandrasana; Brikshasana; Padahastasana; Ardhakurmasana; Paschimottanasana; Gomukhasana; Setubandhasana; Halasana; Matsyasana; Bhujangasana
+
+= PED-M-T-3
+1 | Sociology of Sport | 16 | Introduction and definition; Connection with important ideas and meanings in life; Connection to major spheres of social life; Sport and politics; Sport and religion; Sport and education; Socio-emotional function; Socialization function; Integrative function; Political function
+2 | Sport and Socialization | 14 | Learning individual to participate in sport; Social learning model of sport and exercise; Role of transition within sport and exercise; Origin of organized youth sport; Social change and the growth of organized youth sport; Major trends in youth sport; Adult controlled vs player controlled sport; Recommendations for improving youth sport; Participation and equity issues; Ideology and culture
+3 | Introduction to Sports Psychology | 14 | Meaning and definition; Meaning; Achievement motivation
+4 | Psychological Traits | 16 | Meaning; Definition and types; Physical Education and Sport for emotional development; Types and Causes; Relaxation procedures; Autogenic training; Progressive relaxation; Meditation; Biofeedback
+5 | Field Practical | 60 | Grip and Attention with Light apparatus; Stand–at–ease with the dumbbell; Exercise with verbal command; Drum; Whistle; Music; Two counts; Four counts; Eight counts and Sixteen counts; Standing Exercise
+
+= PED-M-T-4
+1 | Introduction to Yoga and Yogic Practices | 15 | Classification of yoga; Kriyas; Yama; Niyama; Asana; Pranayama; Mudra & Dhyana as per yogic texts and research-based principles of yoga
+2 | Ancient systems of Indian Philosophy and Yoga System | 10 | Buddhism; Ajnana; Ajivika; Charvaka and Lokayata
+3 | Historical Aspect of Yoga | 10 | Ancient Period/Indus Valley Civilization; Vedic Period; Pre-classical Era; Classical Era; Post-classical Period; Modern Period
+4 | Introduction to Yogic Texts | 15 | Ashtanga Yoga and Kriya Yoga in Sadhana Pada; Hatha Yoga Pradipika; Gheranda Samhita; Shiva Samhita
+5 | Yoga and Health | 10 | Medical and yogic perspectives
+6 | Field Practical | 60 | Natarajasana; Uttana Kurmasana; Ruchikasana; Mayurasana; Sirsasana; Kukkutasana; Baddha Padmasana; Hanumanasana; Mulabandhasana; Yoga Nidrasana
+
+= PED-M-T-5
+1 | Introduction | 12 | Physiology and Exercise Physiology; Physiology and Exercise Physiology in Physical Education; Basic concept of cell structure; Mitochondria; Endoplasmic reticulum; Lysosome; Elementary concept
+2 | Musculo-skeletal System | 18 | Classification and location of bones and joints; Location; Structure and function of skeletal muscle
+3 | Circulatory System | 18 | Heartstructure and functions; Process of blood circulation through the heart; Pulmonary and Systemic Circulationelementary concept; Cardiac cycle; Blood Pressure; Athletic Heart; Effect of exercise and training on circulatory system
+4 | Respiratory System | 12 | Mechanism of Respiration; O2 and CO2 transport in blood; Vital capacity; O2 debt; EPOC and Second wind; Effect of exercise and training on respiratory system
+5 | Lab Practical | 60 | Blood pressure; Respiratory rate; Peak flow expiratory rate in resting and post exercise
+
+= PED-M-T-6
+1 | Organization of Competition | 18 | Meaning; Definition and importance; Knock-out; League; Combination; Challenge
+2 | Management of Facilities and Time Table | 18 | Gymnasium; Pavilion; Swimming pool; Indoor and outdoor stadium; Swimming pool and gymnasium; Care and maintenance of sport equipments; Meaning; Importance and factors affecting physical education time table
+3 | Financial and Marketing Management in Sport | 12 | Concept and definition; Identify sport marketing opportunities; Develop sport marketing strategy; Plan sport marketing mix; Implement and control sport marketing strategy
+4 | Leadership | 12 |
+5 | Field Work and Court Marking | 60 | Cum discussion; Power point presentations; Assignments; Kabaddi; Kho-Kho; Football; Volleyball; Handball; Badminton; Cricket
+
+= PED-M-T-7
+1 | Introduction | 18 | Definition and dimension of Health; Health Instruction; Health Supervision
+2 | Epidemiology and Nutrition | 18 | Dengue; Chicken Pox; Hepatitis; HIV and Diarrhea; Asthma; Obesity; Hypertension; Heart disease; Cancer; Nutritional requirements for daily living
+3 | Physical Fitness and Wellness | 12 | Definition and Importance of Physical Fitness; Relationship between Physical activities and Wellness
+4 | First-aid Management | 12 | Importance and golden rules of First-aid; Strain; Wound; Facture and Dislocation and their management; Wound/injury; Shock; Suffocation; Asthma; Chest discomfort
+
+= PED-M-T-8
+1 | Introduction | 12 | Biomechanics and Sports Biomechanics
+2 | Musculo-Skeletal Aspect of Human Motion | 18 | All or None Law; Reciprocal Innovation; Types and factors affecting equilibrium; Meaning; Types and importance; Causes and correction of postural deformities
+3 | Mechanical Concept | 12 | Meaning; Classification; Distance and displacement; Speed and velocity; Acceleration
+4 | Newton's Laws of Motion | 12 | Meaning; Classification; Definition and classification
+
+= PED-M-T-9
+1 | Introduction to Officiating | 12 | Players and spectators
+2 | Aspects of officiating | 12 | During and post-game
+3 | Officiating I | 18 | Rules; Signals; Mechanics of officiating
+4 | Officiating II | 18 | Rules; Signals; Mechanics of officiating
+
+= PED-M-T-10
+1 | Unit | 14 | Introduction; Measurement & Evaluation; Measurement and Evaluation in Physical Education and Sport; Measurement of Body Composition and Somatotype Assessment; Sport Skill Test
+
+= PED-M-T-11
+1 | Introduction | 12 |
+2 | Game/sport specific exercises | 18 | Jogging; Loosening; Striding; Stretching; Sprinting
+3 | Skills of game/sport | 18 | Fundamental skills and their variations related to the sport; Standing Start and Crouch Start (using block); Finishing technique; Jump techniques; Throwing techniques; Short service; Long service; Under arm shot; Over head shot; Drop shot
+4 | Rules and Officiating | 12 |
+
+= PED-M-T-12
+1 | Introduction to Sports Medicine | 18 | Concept and classification; Concept of rehabilitation; Shoulder; Elbow; Wrist; Waist; Knee; Ankle; Symptoms; Diagnosis
+2 | Massage and Thermotherapy | 14 | Historical development; Definition and classification of massage techniques; Physiological effects; Indications; Contraindications; Paraffin Wax Bath; Steam Bath; Sauna Bath; Moist Heat Pack
+3 | Hydrotherapy and Cryotherapy | 14 | History & introduction; Raising temperature baths; Aromatic baths; Mineral baths; Physical baths; Whirl pool bath; Steam shower; Physiological effects; Rehabilitative phase; Preventive phase of athletic injury
+4 | Electrotherapy | 14 | Principles of application; Indications and contraindications; TENS; Pulsed Galvanic Stimulation
+
+= PED-M-T-13
+1 | Introduction | 10 | Meaning; Definition and Scope
+2 | Methods of Training and Conditioning in Sport | 18 | Meaning; Definition and Methods; Definition and Principles; Principles and Characteristics of Circuit Training; Interval Training and Weight Training; Aim and Contents of Different Periods
+3 | Load and Adaptation | 14 | Meaning; Types and Factors; Volume; Intensity; Repetition and Duration; Causes; Symptoms and Overcoming Over-load; Meaning and Conditions of Adaptation
+4 | Training Techniques | 18 | Means and Methods Development
+
+= PED-M-T-14
+1 | ICT in Physical Education | 10 | Teaching learning process; Publication; Evaluation; Research; Administration; Organization of competitions; Meaning; Audio-visual aid and equipment in classroom
+2 | Introduction to computer and internet | 18 | Definition and structure; Input devices; Key board; Mouse; Scanner; Microphone; Camera; Monitor; Printer; Speaker
+3 | MS Office | 18 | Features and application in Physical Education
+4 | Web Based Learning & E-Facilities | 14 | (Online); Plagiarism; Spell check utilities and printing a document
+
+= PED-M-T-15
+1 | Introduction | 12 |
+2 | Nanotechnology in sport materials | 18 |
+3 | Surfaces of playfields and measuring gadgets | 18 | Turf and cemented; Synthetic (polyurethane and poly grass) and wooden; Clothing; Shoe; Protective equipment; Ball; Stick; Racket; Pole; Pedometer
+4 | Machines and Illumination | 12 | Bowling machine; Mechanism and advantage; Ball feeder; Serving machine; Methos of erecting and luminous in indoor and outdoor stadium; Method of measuring luminous
+
+= PED-M-T-16
+1 | Introduction to Profession | 18 | Self-Assessment; Career Exploration
+2 | Developing Professionalism | 18 |
+3 | Career options in Physical Education | 12 |
+4 | Institutions of Physical Education and Sport | 12 | /Private Universities/Colleges; MRF Pace Foundation; ASI Pune; IIS bellary; Usha School of Athletics Kozhikode; ABGSF Bengaluru; SSA Jhajjar and the like
+
+= PED-M-T-17
+1 | Introduction | 12 | Need and importance of research
+2 | Research Protocol | 18 | Formulation and location of the problem; Library sources
+3 | Descriptive Research | 18 | Interviews etc. 3; Importance; Characteristics; Data collection; Brief discussion on methodology and tools; Scope in Physical Education; Historical data; Historical criticism
+4 | Experimental Research | 12 |
+
+= PED-M-T-18
+1 | Unit | 18 | Statistics and Data; Meaning; Need; Graphical presentation of data; Normal Distribution; Correlation Behavior of Test Items

@@ -1,0 +1,57 @@
+# Units and topics of the papers of cu-statistics. See ../README.md for the format.
+
+= STAT-H-CC1-1
+1 | Statistics |  | Definition and scope; Concepts of statistical population and sample
+2 | Data |  | Quantitative and qualitative; Cross-sectional and time-series; Discrete and continuous
+3 | Scales of measurement |  | Nominal; Ordinal; Interval and ratio
+4 | Presentation of data |  | Tabular and graphical; Frequency distributions; Cumulative frequency distributions and their graphical representations; Stem and leaf displays
+5 | Measures of Central Tendency |  | Mean; Median; Mode
+6 | Measures of Dispersion |  | Range; Mean deviation; Standard deviation; Coefficient of variation; Ginis Coefficient; Lorenz Curve; Moments; Skewness and kurtosis; Quantiles and measures based on them; Box Plot
+7 | Probability |  | Introduction; Random experiments; Sample space; Events and algebra of events
+8 | Definitions of Probability |  | Classical; Statistical; Axiomatic; Conditional Probability; Laws of addition and multiplication; Independent events; Theorem of total probability; Bayes' theorem and its applications
+
+= STAT-H-CC2-2
+1 | Bivariate data |  | Scatter diagram; Simple correlation; Linear regression; Principle of least squares; Fitting of polynomial and exponential curves; Correlation ratio; Correlation index; Intraclass correlation
+2 | Rank correlation |  | Spearman's and Kendall's measures
+3 | Analysis of Categorical Data |  | Contingency table; Independence & association of attributes
+4 | Random Variables |  | Definition of discrete and continuous random variables; Cumulative distribution function (c.d.f.) and its properties (without proof); Expectation and Variance
+5 | Standard probability distributions |  | Discrete Uniform; Binomial; Poisson; Normal
+
+= STAT-H-CC3-3
+1 | Axiomatic definition of the real number system |  | Field Axioms; Order Axioms; Archimedean property; Intuition; Bounded and unbounded sets; Supremum; Infimum; Axiom of LUB; Rational and Irrational Numbers; Absolute value function
+2 | Neighbourhoods |  | Ε-Neighbourhood; Open Neighbourhood; Sequences and Series; Definition of sequences; Limits and Convergence; Uniqueness of Limits; Algebra of Limits; Squeeze
+3 | Theorem |  | Monotone sequences and Monotone Convergence Theorem (MCT); Subsequences
+4 | Properties, Cauchy sequences |  | Bolzano-Weierstrass theorem; Series of real numbers; Cauchy criterion; Convergence tests; Comparison Test; Ratio Test; Root Test; Alternating Series Test (Leibniz's Test) (statements); Absolute and conditional convergence; Functions
+
+= STAT-H-CC4-3
+1 | Basic concepts of Statistical Inference population & sample |  | Parameter & statistic; Population; Distribution and sampling distribution; Point estimation; Interval estimation and testing of hypothesis
+2 | Three useful distributions for statistical Inference |  | T and F (derivations excluded)
+3 | Point Estimation |  | Concepts of estimation; Requirements of a good estimator; Notions of mean square error; Unbiasedness; Bias-variance trade off; Best linear unbiasedness and minimum variance unbiasedness; Properties of uniformly minimum variance unbiased estimators (UMVUE)
+4 | Comparison of Estimators, Efficiency |  | Methods of Estimation; Method of moments; Method of maximum likelihood estimation and statements of their small sample properties; Point estimators of the parameters of Binomial; Poisson; Univariate Normal distributions
+5 | Elements of hypothesis testing |  | Null and alternative hypotheses; Simple & composite hypotheses; Critical region; Type I and type II errors; Level of significance; Size; Power; P-value; Exact tests and confidence intervals; Classical and p-value approaches
+6 | Interval Estimation |  | Confidence Interval and Confidence Coefficient
+
+= STAT-H-CC5-4
+1 | Vector Algebra |  | 𝑛 Vectors as points in Euclidean spaces; Subspaces of 𝑅; Linear combinations and span; Generators of subspaces; Linear dependence and independence (of finite sets of vectors); Intersections; Sums and direct sums of subspaces; Complements and projections; Basis; Characterizations of bases
+2 | Matrix Algebra |  | Linear transformations and matrices (w.r.t. standard bases); Properties; Transposes; Compositions; Elementary operations; Diagonal; Triangular; Symmetric and skew-symmetric matrices; Echelon matrix
+3 | Systems of simultaneous linear equations consistency |  | Solution spaces of homogeneous and non; Homogeneous systems; Existence and uniqueness of solutions; Methods of solution; Eigenvalues and eigenvectors of square matrices; Multiplicities; Properties; Characteristic polynomial; Similarity; Spectral decomposition of symmetric matrices
+
+= STAT-H-CC6-4
+1 | Discrete probability distributions |  | Uniform; Geometric; Negative binomial; Hypergeometric; Limiting/approximation cases; Truncated distributions
+2 | Continuous probability distributions uniform, exponential, Cauchy, beta |  | Continuous probability distributions uniform; Exponential; Cauchy; Beta; Gamma; Lognormal; Logistic; Double exponential; Pareto and Weibull distributions along with their properties; Truncated distributions
+3 | Two dimensional random variables |  | Joint; Marginal and conditional distributions; Properties of c; Independence of variables; Theorems on sum and product of expectations of random variables; Conditional Expectation; Correlation and Regression; Trinomial distribution and its properties; Bivariate Normal Distribution and its properties
+
+= STAT-H-CC7-4
+1 | Order Statistics |  | Introduction; Distribution of the r-th order statistic; Smallest and largest order statistics; Joint distribution of order statistics; Distribution of sample median
+2 | Derivation of some standard sampling distributions |  | T and F; Sample mean and variance of a random sample from a univariate normal population; Distributions of sample means
+3 | Point Estimation |  | Sufficiency; Factorization theorem (proof for discrete case only); Fisher's information (for single parameter only); Cramer-Rao inequality and minimum variance bound (MVB) estimators; Rao-Blackwell theorem and its applications
+4 | Theory of hypothesis testing |  | Test function; Randomized and non-randomized tests; Most powerful (MP) test; Uniformly most powerful (UMP) test; Neyman; Uniformly most powerful unbiased (UMPU) tests (definition only); Likelihood ratio test; Properties of likelihood ratio test (without proof)
+5 | Interval Estimation |  | Confidence intervals; Concepts of Uniformly Most Accurate (UMA) confidence sets; Relationship with tests of hypotheses
+
+= STAT-H-CC8-4
+1 | Design of Experiments I |  |
+2 | Analysis of Variance |  | Factors; Types and effects; Fixed; Random and mixed effects models
+3 | Experimental designs |  | Treatments; Experimental units & Blocks; Experimental error; Basic principles of Design of Experiments (Fisher)
+4 | Basic designs |  | Completely Randomized Design (CRD); Randomized Block Design (RBD); Latin Square Design (LSD); Layout; Model; Applications of the techniques of ANOVA to the analysis of the above designs; Missing plot techniques in RBD and LSD; Uniformity trial experiments and comparison of designs
+5 | Sample Survey I |  | Concept of population and sample; Complete enumeration versus sampling; Sampling and nonsampling errors; Types of sampling; Non-probability and probability sampling; Basic principle of sample survey; Simple random sampling with and without replacement; Random numbers; Procedure of selecting a sample; Estimates of population mean
+6 | Stratified random sampling |  | Technique; Estimates of population mean and total; Variances of these estimates; Proportional and optimum allocations and their comparison with SRS; Unbiased estimation of population mean and total; Ideas of snowball sampling; Purposive sampling

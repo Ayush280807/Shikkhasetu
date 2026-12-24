@@ -1,0 +1,114 @@
+# Units and topics of the papers of wbsu-geography. See ../README.md for the format.
+
+= GEODSC101T/P
+1 | Geotectonics and Geomorphology |  | Internal Structure of Earth based on Seismic Evidence; Influence of lithology on landforms; Granite and Basaltic landforms; Factors controlling landform development; Endogenetic and exogenetic forces; Evolution of landforms under fluvial process; Nature and classification of hazards in Indian context
+2 | Climatology, Soil and Biogeography |  | Nature; Composition and layering of the atmosphere; Distribution of pressure belts and planetary wind system; Jet streams; Index cycle; Factors of soil formation; Evolution of an ideal soil profile; Concept of ecosystem; Basic ecological principles; Ecotone
+
+= GEODSC202T/P
+1 | Scope and Approaches |  | Elements of Human Geography; Nature; Scope and recent trends; Approaches to Human Geography; Resource; Locational; Landscape; Environmental
+2 | Social and Population Geography |  | Evolution of human societies; Hunting and food gathering; Pastoral nomadism; Subsistence farming; Industrial society and post-industrial urban society; Human adaptation to environment; Eskimo; Masai and Maori; Population distribution; Density and growth of world population
+3 | Economic and Settlement Geography |  | Sectors of the economy; Primary; Secondary; Tertiary and quaternary; Quinary; Types of agriculture; Intensive subsistence rice farming; Plantation agriculture (Tea); Site; Situation
+
+= GEODSC303T/P
+1 | Geotectonics |  | Earth's tectonic and structural evolution with reference to geological time scale; Isostasy; Models of Airy and Pratt; Applicability; Plate Tectonics as a unified theory of global tectonics; Processes and landforms at plate margins and hotspots; Folds and Faults—Formation and classification
+2 | Geomorphology |  | Degradational processes; Weathering; Mass wasting and resultant landforms; Development of river network and landforms on uniclinal and folded structures; Surface expression of faults; Coastal processes and landforms; Glacial and glacio-fluvial processes and landforms; Aeolian and fluvio-aeolian processes and landforms; Models on landscape evolution; Views of Davis
+
+= GEODSC404T/P
+1 | Elements of the Atmosphere |  | Insolation; Controlling factors; Heat budget of the atmosphere; Temperature; Horizontal and vertical distribution; Inversion of temperature; Causes and consequences; Greenhouse effect and formation; Depletion
+2 | Atmospheric Phenomena and Climatic Classification |  | Condensation; Process and forms; Mechanism of precipitation; Bergeron-Findeisen theory; Collision and coalescence; Forms of precipitation; Air mass; Typology; Origin; Characteristics and modification
+
+= GEODSC405T
+1 | Concepts and Theories |  | Meaning and approaches to Economic Geography; Concepts in Economic Geography; Goods and services; Production; Exchange and consumption; Concept of economic man; Theories of choices; Economic distance and transport costs; Industry (Weber)
+2 | Economic Activities |  | Primary activities; Agriculture; Forestry; Fishing and mining; Secondary activities; Manufacturing (cotton textile, iron and steel); Concept of manufacturing regions; Special economic zones and technology parks; Tertiary activities; Transport
+
+= GEODSC406T
+1 | Geography of India |  | Tectonic and stratigraphic provinces; Physiographic divisions; Climate; Soil and vegetation regions; Tribes of India with special reference to Gaddi; Toda; Santal and Jarwa; Agricultural regions; Green revolution (Phase I and II) and their impacts; Mineral and power resources distribution and utilisation of iron ore
+2 | Geography of West Bengal |  | Physical perspectives; Physiographic divisions; Forest and water resources; Resources; Agriculture; Mining; Industry; Population; Growth; Distribution and human development
+
+= GEODSC407T/P
+1 | Scientific notation, concepts of rounding, logarithm and anti-logarithm |  | Scientific notation; Concepts of rounding; Logarithm and anti-logarithm; Natural and log scales
+2 | Maps |  | Classification and types; Components of a map
+3 | Concept and application of scales |  | Comparative; Diagonal and vernier
+4 | Coordinate systems |  | Polar and rectangular
+5 | Concept of generating globe and UTM projection |  |
+6 | Map projections |  | Classification; Properties and uses
+7 | Representation of data |  | Line; Isopleths
+8 | Representation of area data |  | Dots and spheres; Proportional circles and Choropleth
+9 | Preparation and interpretation of land use land cover maps |  |
+10 | Preparation and interpretation of socio-economic maps |  |
+
+= GEODSC508T
+1 | Population Dynamics |  | Development of Population Geography as a field of specialization; Relation between population geography and demography; Sources of population data; Level of reliability and problems of mapping; Population distribution; Density and growth; Classical and modern theories in population distribution and growth; Demographic transition model; World patterns determinants of population distribution and growth; Concept of optimum population
+2 | Population and Development |  | Concepts of Age-Sex Composition; Rural and Urban Composition; Literacy and education 6; Measurements of fertility and mortality; Concept of cohort and life table 7; Population composition of India; Urbanisation and Occupational structure; Causes and types of national and international migration with reference to India; Problem of declining sex-ratio; Concept of human development index and its components
+
+= GEODSC509T/P
+1 | Geographers' approach to environmental studies |  |
+2 | Concept of holistic environment and systems approach |  |
+3 | Ecosystem |  | Structure and functions
+4 | Ecosystem Services |  |
+5 | Wetland ecosystem with special reference to East Kolkata Wetlands |  | Environmental problems and policies
+6 | Rural environmental issues with special reference to sanitation and public health |  |
+7 | Urban environmental issues with special reference to waste management |  |
+8 | Ocean environmental issues with special reference to plastic pollution |  |
+9 | Environmental policies |  | National Environmental Policy; Earth Summits (Stockholm, Rio, Johannesburg) National Action Plan on Climate Change
+10 | Global initiatives for environmental management |  |
+
+= GEODSC510T
+1 | Soil Geography |  | Definition and significance of soil properties; Texture; Structure; Moisture; Organic matter; NPK; Soil profile; Origin and profile characteristics of lateritic; Podsol and chernozem soils; Soil erosion and degradation
+2 | Biogeography |  | Concepts of biosphere; Ecosystem; Biome; Ecotone; Community; Niche; Succession and ecology; Concepts of trophic structure; Food chain and food web; Energy flow in ecosystems
+
+= GEODSC511T/P
+1 | Remote Sensing |  | Principles of Remote Sensing (RS); Types of RS satellites and sensors; Sensor resolutions and their applications with reference to IRS and Landsat missions; Preparation of False Colour Composites from IRS LISS-3 and Landsat TM / OLI data; Principles of image interpretation; Preparation of inventories of land use land cover (LULC) features from satellite images; Acquisition and utilisation of free Digital Elevation Model data; CartoDEM; SRTM and ALOS
+2 | Geographical Information Systems and Global Navigation Satellite System |  | Concept of GIS and its applicability; GIS data structures types; Spatial and non-spatial; Raster and vector; Principles of preparing attribute tables; Data manipulation; Overlay analysis; Principles and significance of buffer preparation; Principles of GNSS positioning and waypoint collection; Principles of transferring of GNSS waypoints to GIS
+
+= GEODSC612T
+1 | Nature of Pre Modern Geography |  | Development of Geography; Contributions of Greek and Chinese geographers; Impact of 'Dark Age' in Geography and Arab contributions
+2 | Foundations of Modern Geography and Recent Trends |  | Evolution of Geographical thoughts in Germany; France; Britain and United States of America; Contributions of Humboldt and Ritter; Contributions of Richthofen; Hettner; Ratzel and Vidal deLaBlaché 8; Trends of geography in the post-World War-II period; Quantitative Revolution; Systems approach
+
+= GEODSC613T/P
+1 | Concepts |  | Classification of hazards and disasters; Approaches to hazard study; Risk perception and vulnerability assessment; Hazard paradigms; Responses to hazards; Preparedness; Trauma and aftermath; Resilience and capacity building; Hazards mapping; Data and geospatial techniques (for hazards enlisted in Unit II and DS14P)
+2 | Hazard-specific Study with focus on India |  | Earthquake; Factors; Vulnerability; Consequences and management; Landslide; Tropical Cyclone; Flood; Consequences
+
+= GEODSC614T
+1 | Society, Identity and Crisis |  | Social Geography; Origin; Nature and Scope; Concept of Space; Social differentiation and stratification; Social processes; Social Categories; Caste; Class
+2 | Social Wellbeing and Planning |  | Concept of Social Well-being; Quality of Life; Gender and Social Well-being; Measures of Social Well-being; Healthcare; Education; Housing; Gender Disparity; Social Geographies of Inclusion and Exclusion; Slums
+
+= GEODSC615P
+1 | Surveying |  | Open and closed traverse survey using Prismatic Compass; Bowditch correction for closing error adjustment; Profile line survey and Radial Contouring using a Dumpy Level; Plotting radial contouring data; Profile survey using Abney level; Viva voce based on laboratory notebook
+2 | Fieldwork |  | Fieldwork should be completed within seven days; Report should be handwritten in English on A4 size paper in candidate's own words within; Photographs; Maps; Diagrams; References and appendices; Maps and diagrams should not exceed 15 pages; All sections of the report should contain relevant maps; Diagrams and photographs using primary and secondary data; Clearly citing sources
+
+= GEODSC716T
+1 | Components of Hydrology |  | Principles of hydrologic budget calculation; Hydrological measurements and data sources; Water vapour; Precipitation and its variability; Interception; Throughfall and depression storage; Controlling factors and estimation; Evaporation; Transpiration and evapotranspiration
+2 | Surface and Groundwater Hydrology and Related Applications |  | Generation of direct runoff; Streamflow and baseflow; Zone of aeration and saturation; Water-bearing properties of rocks; Groundwater flow; Darcy's law; Models; Techniques and feasibility; Techniques and approaches
+3 | Morphology of Ocean Basins |  | Characteristics of continental margins; Ridges; Guyots; Trenches; Canyons; Fracture zones; Island arcs and their tectonic settings; Classification; Origin; Composition and distribution
+4 | Ocean Circulation and Marine Resources |  | Feedback mechanisms; Ocean mixed layer dynamics; Fluxes in the boundary layer; Gas exchange; ENSO and its impact; Sea surface currents; Deep ocean circulation; Generation of wind-waves and tide; Types and causes; Nature and types
+
+= GEODSC717T/P
+1 | Geographical Data, Sampling and Descriptive Statistics |  | Descriptive and Inferential; Meaning and description; Geographical data; Spatial and temporal data; Discrete and continuous data; Grouped and ungrouped data nominal; Ordinal; Interval and ratio scales of measurements; Frequency distribution; Mean
+2 | Theory of Probability |  | Empirical definition; Axioms; Probabilities of compound events; Properties of normal distribution 2; Properties of Binomial and Poisson distribution
+3 | Sampling and Hypothesis Testing |  | Application of random numbers; Sampling error and its estimation; Formulation; Acceptance and rejection; Significance level and type of errors; Students t Test (Parametric test) and Chi Square Test (Non-parametric test)
+4 | Bivariate Analysis |  | Correlation and Regression 4; Bi-variate analysis and curve fitting; Linear; Exponential; Power relationship; Residuals and mapping of residuals; Properties; Trends and periodicity; Curve fitting by moving average and least square method
+
+= GEODSC818T
+1 | Methodology of Geographical Research |  | Selection of research problem; Selection of study area; Formulation of research hypothesis; Knowing when the literature review is complete; Identification of research gap
+2 | Methodology in human and physical geography |  | Likert Scale in perception surveys; Analysis of text; Narrative analysis; Statement analysis; Focussed group discussion; Principles and techniques; Instrument-based survey; Soil sample collection; Preparing soil samples for textural analysis; Ground truth verification
+3 | Report writing and presentation |  | Thesis; Writing of abstract; Sectioning; Page arrangement and set-up; Preparation of glossary and bibliography
+4 | Mapping spatial pattern and inequality |  | Functional classification of urban places by Ternary diagram
+
+= GEODSC819T/P
+1 | Geomorphology in Assessment of Hazards and Engineering Projects |  | Aspects and purpose of applied geomorphology; Mechanisms; Vulnerability and management of landslides; Floods; Riverbank erosion and GLOF; Construction of roads; Dams; Tunnels; Bridges
+2 | Geomorphology of Land Utilization and Resource Management |  | Urban drainage; Badland reclamation; Application of remote sensing and GIS techniques in terrain evaluation
+3 | Climate and the Bio-Physical Environments |  | History of applied meteorology; Climate as a resource; Data sources; Ancient and indigenous knowledge of climate prediction; Human thermal comfort indices (PET, UTCI); Climate-sensitive diseases (vector-borne epidemics); Crop-weather relationships; Growing Degree Days (GDD); Drought classification (meteorological, hydrological, agricultural); Drought monitoring through Standardised Precipitation Index (SPI)
+4 | The Changing Climatic Environments |  | Mechanics of the Urban Heat Island (UHI) effect; Urban microclimates; Climateresponsive building design and wind ventilation corridors
+
+= GEODSC820T
+1 | Rural Development and Geographical Perspective |  | Modernisation paradigm; Holistic development paradigm; Gandhian approach; Rural-urban continuum; Restructuring of rural spaces in a globalised world; Genesis; Spatial distribution patterns and types of rural dwellings; Rural service centres; Hierarchy of nodal settlement of market centres and growth centres; Area-based (DPAP) and Target based (NFFWP)
+2 | Rural Economy, Social Dynamics and Rural Governance |  | Green Revolution impacts; Commercialisation of agriculture; Contract farming; Emerging industry and trade in rural areas with special reference to Rural Service Centre; Rural diversification; Periodic markets; Rural tourism; Rural-urban migration; Intersection of caste; Class
+3 | Urbanisation and Urban Systems |  | Approaches and recent trends; Concepts of urban; Urbanism and urbanisation; Megacities; Hyper-urbanization; Counter-urbanization; Production of urban space; Law of the Primate City; Megalopolis; Satellite Towns
+4 | Urban Vulnerabilities, Infrastructure and Urban Governance |  | Water scarcity; Transit-oriented development (TOD); Smart city infrastructures; Digital divide; MSWM Rules 2016 4; Proliferation of slums; Gentrification; Eviction; Informal settlement and housing; Affordable Housing schemes in India
+
+= GEODSC821T
+1 | Regional Development |  | Delineation; Indicators of development; Economic; Demographic; Environmental; Harrod Domar Growth Model; Coastal Penetration Model; Kuznets Growth Model
+2 | Regional Disparities and Development in India |  | Economic and social; Identification of backward areas and policy issues; Five Year Plans; NITI Aayog's strategies and Rurban Mission; Special reference to West Bengal; National Capital Region; Kolkata and Tribal Area Development
+3 | Regional Planning Concept and Principles |  | Principles; Temporal; Sectoral; Spatial; Non-spatial; Centralized and decentralized planning; Multi-level planning; Top -Down and Bottom-up approach; Participatory planning and governance; Growth Foci
+4 | Regional Planning in India |  | Demographic; Social and economic disparities in India; Tribal; Coastal; Drought prone area; Flood prone area

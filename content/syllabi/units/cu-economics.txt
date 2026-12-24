@@ -1,0 +1,98 @@
+# Units and topics of the papers of cu-economics. See ../README.md for the format.
+
+= ECOM-H-CC1-1
+1 | Exploring the subject matter of Economics |  |  Scope and Method of Economics; Wants; Scarcity; Competing Ends and Choice; Defining Economics; Thinking like an economist; Households and firms; Demand and Supply; Basic concepts of Utility; Basic concepts of production- Production function
+2 | Utility Theory | 20 |  Cardinal and Ordinal Approach;  Utility in Cardinal Approach- Utility and choice; Total Utility and Marginal Utility; Utility and choice-maximization; Marginal utility; Assumptions on preference ordering; Indifference curve (IC); Marginal rate of substitution and convexity of IC; Budget constraint; Consumers ëequilibrium-interior and corner
+3 | Demand and Supply | 8 | How Markets Work  Elementary theory of Demand; Factors influencing household demand and market demand; Demand curve; Movement along and shift of the demand curve  Elementary theory of Supply; Factors influencing supply; Supply curve; Movement along and shift of the supply curve  The Elementary theory of market price; Determination of equilibrium price in a competitive market; Economics Syllabus/ CCF/ CU Page
+4 | Market and Adjustments | 4 |  The Evolution of Market Economies; Price System and the Invisible Hand  The Decision-takers; Households; Firms and central authorities  The Concepts of Marketsindividual market; Separation of individual markets; Interlinking of individual markets; Difference among marketscompetitiveness; Goods and factor markets; Free and controlled markets; Market and non-market sectors
+5 | Market Sensitivity and Elasticity | 8 |  Importance of Elasticity in Choice-Decisions  Method of Calculation- Arc Elasticity; Demand Elasticity and Revenue; Case studies; OPEC and Oil Price; Texts/ References; Mankiw; Economics; Principles and Applications; Cengage Learning 2; R.G. Lipsey
+
+= ECOM-H-CC2-2
+1 | National Income Accounting |  | Circular flow (three sector);  Concepts of GNP; NDP at market price and at factor cost- Real and Nominal; Implicit deflator;  The measurement of National Income; Problem of double counting;  The role of Government; Concepts of Corporate Income; Corporate Savings
+2 | Income Determination in the Short Run (Part-I) |  | Simple Keynesian Model in a Closed Economy  Consumption Function; Keynesian Saving Function; Stability of equilibrium; Simple Keynesian Multiplier; Paradox of thrift; SKM in a Closed Economy with Government; Government expenditure and Tax  Balanced Budget Multiplier
+3 | Basic theory of Investment |  | Determinants of investment
+4 | The Classical system |  | Say ës Law and Quantity Theory of Money  Loanable fund theory; Economics Syllabus/ CCF/ CU Page; Neutrality of Money  Classical Dichotomy (Basic Concept)
+5 | Inflation |  | Inflationary Gap; Demand pull vs. Cost push inflation; Dornbusch; Fischer and Startz; Macroeconomics; N. Gregory Mankiw; Principles of Macroeconomics; Indian Imprint of South Western by Cengage India; Ghosh Chandana and Ghosh Ambar
+
+= ECOM-H-CC3-3
+1 | Theories of Consumer Behaviour and Applications | 14 |  Derivation of Demand Curves from ICs; Composite good convention; Application; Cash subsidy versus subsidy in kind  Price consumption curve; Income consumption curve and Engel curve; Price effect; Income and Substitution effect (Hicks and Slutsky); Inferior goods and Giffen goods; Idea; Recovering Preferences
+2 | Production and Costs | 13 |  Technology; General concept of Production Function; Production with one and two variable inputs; Total average and marginal products; Short run and long run; Returns to factor and returns to scale; Isoquants; Marginal rate of technical substitution; Isocost line and firm's equilibrium; Output maximization and Cost Minimization
+3 | The Firm and Perfect Market Structure |  |  Organization; Firms and Profit Maximization  Relationship among Total Revenue; Average Revenue; Marginal Revenue and Price elasticity of demand  Marginal Revenue; Marginal Cost and Profit Maximization; Economics Syllabus/ CCF/ CU Page; Short run supply curve of firm and industry; Output choice and competitive equilibrium in long run; Economic rent and profit; Long-run industry supplyconstant
+4 | Input Market in Perfect Competition | 8 |  Basic conceptsderived demand; Productivity of an input; Marginal product of an input; Competitive labor markets  Land markets and rent; Ricardian Theory and Modern theory; Texts/ References; Pindyck; Rubinfeld and Mehta; Microeconomics; S.Maddala and E. Miller
+
+= ECOM-H-CC4-3
+1 | Introduction to Development Economics | 9 |  Definition and Scope of Development Economics; Historical Perspective of Development Theories (Brief Idea Only)  Growth Vs; Development; Goals and Indicators of Economic Development; HDI (concepts only)  Income Approach and Capability Approach  International Comparisons; Challenges and Opportunities in Developing Economies
+2 | Poverty, Inequality, And Development | 12 |  Causes and Consequences of Poverty in Developing Economies  Measurement 0f Poverty; Poverty Line; Poverty Indices; Human Poverty Index (HPI); Multidimensional Poverty Index (MPI); Vicious Circle of Poverty Hypothesis  Income Inequality and Wealth Distribution; Gender Inequality Index (GII)
+3 | Dual Economy and Development Strategies | 12 |  Concept of Dual Economy; Comparison  Choice of Techniques; Labour-intensive vs. capital-intensive techniques; Factor endowments and relative prices; Employment vs. productivity trade-off; Appropriate technology debate  Big Push Theory; Coordination failure and indivisibilities; Role of government and planning  Contemporary Relevance and Synthesis; Structural transformation in modern economies; Informal sector dynamics
+4 | Financial Inclusion and Development | 12 | World Bank; Text/ References; ÌEconomic Developmentî by Todaro and Smith; ÌDevelopment Economicsî by Debraj Ray; ÌAnalytical Development Economicsî by Kaushik Basu; OUP 4; "Economics of Development" by Dwight H. Perkins; Steven Radelet; David L. Lindauer; Steven A. Block 6
+
+= ECOM-H-CC5-4
+1 | Preliminaries | 20 |  Sets and their operations; Cartesian Products of sets; Open and Closed sets; Convex sets  Matrices; Elementary Operations; Rank of a Matrix; Determinant and Inverse of a square matrix; Solution of a system of linear equations using Cramer's rule; Eigen values and Eigen vectors  Functions of One Real Variable; Geometric properties of functions
+2 | Single Variable Optimization | 10 |  Concepts of Local and Global Maximum/Minimum; Profit maximization with respect to output for a competitive firm
+3 | Optimization of Several Variable Functions | 15 | Conditions for maximization / minimization; Stationary point / extreme values; Hessian determinant and the concepts of positive definite and negative definite; Applications in economics; Lagrange method and Bordered Hessian determinant; Value Function and Envelope theorem; Utility maximization problem; Derivation of demand curves; Income consumption curve; Indirect utility function
+
+= ECOM-H-CC6-4
+1 | Income Determination in the Short-run (Part-II) |  | Equilibrium; Stability and comparative statics-Crowding out -Effects of fiscal and monetary policies
+2 | Aggregate Demand and Aggregate Supply |  | Complete Keynesian; Model  Derivation of aggregate demand curve;  Derivation of aggregate supply curves both in the presence and absence of wage rigidity;  Equilibrium; Stability; Comparative statics-effects of monetary and fiscal policies; Effects of wage cut;  Unemployment equilibrium and its causespossible solutions including real balance effect
+3 | Keynes vs | 7 | Classics  Keynesian vs. classical system;  Hybrid models under Classical/Keynesian framework;  Friedman's restatement of classical ideas
+4 | Money Supply, Monetary Policy and Government Budgetary Opera tions |  |  Deposit multiplier; Currency multiplier; Reserve multiplier; Economics Syllabus/ CCF/ CU Page; Open Market Operations; Statutory Liquidity Ratio; Bank rate; Variable reserve ratio; Repo rate;  Government Budget Deficit
+5 | Inflation-Unemployment Trade-off and Expectations | 8 |  Inflation and unemployment trade-off;  Four models of aggregate supply; Sticky-Wage Model; Worker-misperception Model; Imperfect Information Model; Sticky-Price Model;  Deriving the Phillips Curve from Aggregate Supply Curve;  Short run and longrun Phillips curve; Role of adaptive expectations and rational expectations;  Disinflation
+
+= ECOM-H-CC7-4
+1 | Elementary Probability Theory | 8 | Pairwise and Mutual independence  Theorem of total probability; Theorem of compound probability
+2 | Probability Distributions | 15 |  Random variable (discrete and continuous); Probability distribution; Probability mass function (pmf); Probability density function (pdf); Distribution function  Expected values of random variables; Mean; Variance; Raw moment; Central moment; Binomial
+3 | Sampling Theory and Distribution | 7 |  Concepts of Complete enumeration survey and sample survey; Sampling and nonsampling errors; Population; Sample; Statistic; Parameter; Sample size; Population size; Random sampling; Sampling distribution and standard error of a statistic  Some Methods of Random Sampling
+4 | Statistical inference | 15 |  Basic ideas of Estimation and Testing; Point Estimation and Interval Estimation  Point Estimation; Criteria of a good estimator; Unbiasedness; Minimum variance; Mean square error; Consistency and Sufficiency; Basic principles of Ordinary Least Square; Maximum Likelihood Method; Method of Moments
+
+= ECOM-H-CC9-5
+1 | Imperfect Market Structure | 20 |  Monopoly and barriers to entryoutput determination and price rule; Measure and sources of monopoly power; Social costs of monopoly power-Deadweight loss  Pricing with market powerfirst; Secondand third-degree price discrimination; Excess capacity  Oligopoly- Oligopoly equilibrium as Nash equilibrium; Cournot; Sweezyës kinked demand curve model and non-collusive equilibrium; Competition versus collusionthe PrisonersëDilemma; Collusive Oligopoly; Cartels and Price Leadership
+2 | Input market under Imperfect Competition |  |  Monopsony; Bilateral monopoly in labour market; Monopolistic and monopsonistic exploitation
+3 | General Equilibrium, Efficiency and Welfare | 20 |  General Equilibrium and Economic Efficiency- Exchange; Production and welfare; Pareto Optimality; Edgeworth box and contract curve; Pareto efficiency and perfect competition  Reasons for Market failure; Pareto efficiency and market failure (externalities and public goods); Property right and Coase Theorem  Markets with asymmetric information-adverse selection; Moral hazards; Agency problems (concepts only); Texts/ References
+
+= ECOM-H-CC10-5
+1 | Basic Tenets of New Classical and New Keynesian Theories | 10 |
+2 | Macroeconomic Foundations | 15 |  Consumption; Keynesian consumption function; Fisher's theory of optimal inter-temporal choice; Life-cycle and permanent income hypotheses; Dusenberry's relative income hypothesis;  Demand for money; Regressive Expectations and Tobin's portfolio choice models; Baumolës inventory theoretic money demand
+3 | Economic Growth | 20 |  Harrod and Domar models of economic growth;  Solow one sector growth model-steady state-golden rule- -dynamic efficiency;  Technological progress  Elements of endogenous growth theory-basic ideas-the AK model
+
+= ECOM-H-CC11-5
+1 | Game Theory | 10 |  Concept of a game; Pure Strategy and Mixed Strategy; Constant-sum and Non-constantsum game; Constant-sum game as a zero-sum game  Static Games; Pure Strategy Solution Methods; Maximin; Minimax technique; Dominant strategy equilibrium; Iterated dominant strategy equilibrium; Nash equilibrium and Mixed Strategy Solution Method  Some Common Games
+2 | Integration of Functions | 5 | Finding total functions from marginal functions
+3 | Difference Equations | 10 | Qualitative-Graphic Approach  Applications in Economics; Cobweb model; Model with lagged adjustment; Economics Syllabus/ CCF/ CU Page
+4 | Differential Equations | 20 | Price dynamics in a single market; Multi-market equilibrium and stability; Model with inflation-unemployment interaction; Solow model
+
+= ECOM-H-CC12-5
+1 | Nature and Scope of Econometrics | 3 |  Distinction between Economic Model and Econometric model;  Concept of stochastic relation; Role of random disturbance in econometric model;  Application of Econometrics in different branches of social science
+2 | Classical Linear Regression Model |  | Concepts of population regression function and sample regression function; SLRM and MLRM;  Properties of the Least Squares Estimators in SLRM- Gauss-Markov theorem;  Testing of hypotheses in SLRM and MLRM; Single Test and Joint Test  Goodness of fit (in terms of R2, adjusted R2 and F statistic); Analysis of Variance (ANOVA);  Economic Interpretation of Regression results; Statistical significance and economic importance;  Simple correlation
+3 | Qualitative (Dummy) Independent Variables |  |  Intercept dummy and Slope dummy (only interpretation of the model);  Forecasting; Ex-post forecast and Ex-ante forecast; Forecast error (only for two variable model); Economics Syllabus/ CCF/ CU Page
+4 | Violations of Classical Assumptions |  |  Multicollinearity; Consequences; Detection (Variance Inflationary Factor) and Remedies;  Heteroscedasticity; Detection (Lagrange Multiplier test) and Remedies;  Autocorrelation; Detection (Durbin-Watson test) and Remedies
+
+= ECOM-H-CC13-6
+1 | Absolute and Comparative Advantages of Trade | 7 |  Adam Smithës theory of Absolute Advantage;  David Ricardoës theory of Comparative Advantage;  Arbitrage as the basis and direction of trade; Externalities; Regulation and perverse comparative advantage  One factor economy; Production possibility frontier; Relative demand and relative supply; Terms of trade; Trade in the Ricardian world; Determination of intermediate TOT
+2 | The Building Blocks of Trade Theory |  |  The concept of community indifference curve-Justification and properties;  The need for trade indifference curves; Derivation of trade indifference curves; Properties of trade indifference map; Offer curves and its properties; Three important elasticitiesthe elasticity of offer curves; Elasticity of demand for imports; Elasticity of supply of exports; International equilibrium and offer curves; Terms of trade (TOT) and stability
+3 | Factor Endowment and Trade (Heckscher-Ohlin-Samuelson Model) |  |  Factor intensity ranking; Economics Syllabus/ CCF/ CU Page
+4 | Trade Policy |  |  Partial Equilibrium Analysis of Tariff; Cost; Benefit; Quota; Quota- Tariff equivalence & non-equivalence; Monopoly effects of quota; Subsidy and voluntary export restraint;  General Equilibrium Analysisdistinction between large and small economy; Welfare effects of a tariff on small country and large country; Tariff ridden offer curve
+5 | Balance of Payments | 3 |  Balance of Payments accounts; Autonomous and accommodating transactions; Basic concepts of Fixed and Flexible exchange rate; Texts 1; R. Caves; J. Frankel and R.W. Jones; World Trades & Payments; Rajat Acharyya- International Economics
+
+= ECOM-H-CC14-6
+1 | Environment, Ecology, and Economy |  |  What is environmental economics  Interlinkages between the Economy and Environment; Circular Economy  Elements of Environmental Degradation
+2 | Efficiency and Market Failure | 8 |  Externalities; Public Goods/ Bads; Market Failure  Property Rights and the Coase Theorem
+3 | Environmental Regulations and the Economics of Environmental Poli cies | 12 |  History; Design  Monitoring and Enforcement  Pigouvian Fees; Single Polluter; Multiple Polluters; Fees vs. Subsidies  Regulating Pollution; Command and Control; Economic Incentives  Tradable Pollution Permits (Basic Concepts only)
+4 | Measuring the values of Environmental Costs and Benefits |  |  Concept of Total Economic Value; User Value & Non-User Value  Actual Market based Valuation; Future Use Value; Bequest Value; Revealed Preference based Valuation; Travel Cost Method (TCM) & Hedonic Price Theory (HPT)  Stated Preference Method; Constructed Market; Contingent Valuation Method (CVM)
+
+= ECOM-H-CC15-6
+1 | Government in a Market Economy | 6 |  Revisiting the concept of Market failure and externalities; Public and merit goods; Mixed good; Club good; Partial Public good  Government intervention-allocation; Distribution; Stabilization and Regulatory functions
+2 | Choice and Public Economics | 12 |  Characteristics of Pure Public Good; Distinction between Pure Public Good and Private Good;  Market Failure in case of Pure Public Good; Optimal provision of Public Goods; Public Provision of Public Goods;  Samuelson Model and Lindahl Equilibrium
+3 | The Revenue and Expenditure of the Government |  |  Classification of Taxes; Canons of Taxation;  Principles of Taxation; Benefit Principle; Ability to Pay Principle; Equal Sacrifice Principle;  Incidence and Burden of Taxation;  Effects of taxation on work efforts; Risk-bearing and on savings;  The Laffer curve
+4 | Public Finance | 12 |  Meaning and Classification of Public Expenditure; Government budget and its types; Primary deficit; Fiscal deficit; Revenue deficit and budget deficit  Meaning of Public Debt; Domar's model of public debt; Ricardian Equivalence; Sources of Public Borrowings; Internal and external borrowing; Effects of Public Debt
+
+= ECOM-H-CC17-7
+1 | Open Economy Macroeconomy |  |
+2 | Rational Expectation |  |
+3 | Investment |  |  Neoclassical theory of Investment  Shadow price theory of investment  Tobin's q
+4 | Economic Growth |  | Text / References 1; Romar D; Advanced macroeconomics; D'souza E; Macroeconomics; Economics Syllabus/ CCF/ CU Page; Sheffrin S M; Rational Expectations; Minford P; Peel D
+
+= ECOM-H-CC18-7
+1 | Financial institutions and Markets | 2 |  Financial institutions and marketsnature; Features and role  Money and capital markets; Organization; Role of financial derivatives and other innova
+2 | Investment Theory and Portfolio Analysis | 22 |  Deterministic cash-flow streams; Basic theory of interest; Discounting and present value; Internal rate of return; Evaluation criteria; Fixed-income securities; Bond prices and yields; Interest rate sensitivity and duration; Immunization; Term structure of interest rates
+3 | Options, Future and other Derivative Instruments | 16 |  Option markets; Option contract; Values of options at expiration; Option strategies; Put-call parity relationship; Option valuation; Binomial option pricing;  Futures Markets; Future contracts; Trading mechanics
+4 | Corporate Finance |  |  Capital structure and the cost of capital; Corporate debt and dividend policy Text / References 1; Bodie Z; Kane; Marcus A.J; Mohanty P; Investments; Mishkin F S; Eakins S G; Financial Markets and Institutions

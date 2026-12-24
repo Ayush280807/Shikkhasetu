@@ -1,0 +1,114 @@
+# Units and topics of the papers of ku-molecular-biology. See ../README.md for the format.
+
+= MBBT-M-T-1
+1 | Water, buffer, and acid-base chemistry | 10 | Physical and chemical properties of water; Weak interactions in aqueous systems; Basis of acidity and basicity; Ionization of water; Weak acids and weak bases; Equilibrium constant; Dissociation constant and the pH scale; Ionic product of water; Buffers; Systems that resist pH changes
+2 | Structure | 20 | Classification and properties of Amino acids; Peptide bond; Conformation of peptide bonds; Backbone torsion angles; Ramachandran plot; Forces stabilizing protein structure; Different Level of structural organization of proteins; Alpha helix; Beta sheet
+3 | Lipids | 10 | Structure and functions –Classification; Nomenclature; Properties of fatty acids essential fatty acids; Triglycerides; Membrane lipids; Phospholipids; Sphingolipids; Glycolipids; Cerebrosides; Gangliosides
+4 | Carbohydrates Metabolism (Reactions and regulations) | 20 | Glycolysis; Fate of pyruvate under aerobic and anaerobic conditions; TCA cycle; Electron transport chain; Oxidative phosphorylation; Gluconeogenesis; Glycogenolysis; Glycogen synthesis; Pentose phosphate pathway; Fatty acid metabolism (Reactions and regulations)
+
+= MBBT-M-T-2
+1 | Cell | 10 | Introduction and classification of organisms by cell structure; Cytosol compartmentalization of eukaryotic cells; Cell fractionation; Visualisation of cells Cell Membrane and Permeability; Chemical components of biological membranes; Organization and Fluid Mosaic Model; Membrane as a dynamic entity; Cell recognition and membrane transport
+2 | Membrane Vacuolar system, cytoskeleton, and cell motility | 15 | Structure and function of microtubules; Microfilaments; Intermediate filaments; Endoplasmic reticulum; Structure; Function including role in protein segregation; Golgi complex; Biogenesis and functions including role in protein secretion; Lysosomes; Vacuoles and micro bodies
+3 | Ribosomes | 20 | Structures and function including role in protein synthesis; Mitochondria Structure and function; Genomes; Biogenesis; Chloroplasts; Structure and function; Biogenesis Nucleus; Chromosomes; Structure; Extracellular Matrix
+4 | Cell Signaling | 15 | Principles of cell signaling; Signaling through G protein coupled receptor and enzyme coupled receptors; Signaling routes in regulation of gene expression Cell Cycle; Overview of the cell cycle; Cell cycle control system; Control of cell division and cell growth; Cancer; Carcinogenesis; Agents promoting carcinogenesis; Characteristics
+
+= MBBT-M-T-3
+1 | Introduction | 10 | Historical developments in the field of genetics; Organisms suitable for genetic experimentation and their significance; Cell Cycle; Mitosis and Meiosis; Control points in cell-cycle progression in yeast; Role of meiosis in life cycles of organisms; Mendelian genetics; Mendel's experimental design; Monohybrid; Di-hybrid and tri hybrid crosses
+2 | Non allelic interactions | 15 | Interaction producing new phenotype complementary genes epistasis (dominant & recessive); Duplicate genes and inhibitory genes; Chromosome and genomic organization; Eukaryotic nuclear genome nucleotide sequence composition –unique & repetitive DNA; Satellite DNA; Centromere and telomere DNA sequences; Middle repetitive sequences- VNTRs & dinucleotide repeats; Repetitive transposed sequences- SINEs & LINEs; Middle repetitive multiple copy genes; Noncoding DNA
+3 | Chromosome and gene mutations | 15 | Definition and types of mutations; Causes of mutations molecular basis; Phenotypic effects; Ames test for mutagenic agents; Screening procedures for isolation of mutants; Variation in chromosome number and structure; Ploidyeuploid; Aneuploid; Monoploid; Diploid
+4 | Genetic linkage, crossing over and chromosome mapping | 10 | Linkage and Recombination of genes in a chromosome crossing over; Cytological basis of crossing over; Molecular mechanism of crossing over; Crossing over at four strand stage; Multiple crossing overs Genetic mapping
+5 | Analysis of single gene inheritance in pedigrees | 10 | Symbols used in pedigree charts autosomal; X-linked; Mitochondrial; Pseudoautosomal inheritance patterns; Hemophilia; Colour blindness; Fragile-Xsyndrome; LHON; Mosaicism; Unstable repeat expansions
+
+= MBBT-M-T-4
+1 | History and Evolution of Microbiology | 10 | Classification of microorganisms; Microbial taxonomy; Criteria used including molecular approaches; Microbial phylogeny and current classification of bacteria; Distribution and characterization Prokaryotic and Eukaryotic cells; Morphology and cell structure of major groups of microorganisms eg; Bacteria; Algae; Fungi
+2 | Cultivation and Maintenance of microorganisms | 10 | Nutritional categories of micro organisms; Methods of isolation; Purification and preservation
+3 | Microbial growth | 20 | Growth curve; Generation time; Synchronous batch and continuous culture; Measurement of growth and factors affecting growth of bacteria; Metabolic pathways; Amphi-catabolic and biosynthetic pathways Bacterial Reproduction; Transformation; Transduction and Conjugation; Endospores and sporulation in bacteria
+4 | Control of Microorganisms | 20 | Chemical and chemotherapeutic Agents; Water Microbiology; Bacterial pollutants of water; Coliforms and non-coliforms; Sewage composition and its disposal; Important microorganism in food Microbiology; Moulds; Yeasts; Bacteria; Major food born infections and intoxications
+
+= MBBT-M-T-5
+1 | Atomic structure and bonding | 10 | Intermolecular attractions; Hydrogen bonding vanderwaals force; Hydrophobic and hydrophilic bond; Polar bond; Properties of water; Reaction kinetics and energy transduction; Isolated; Closed; Open systems; First and second laws of thermodynamics and their biological significance
+2 | Isotopes and radioactivity | 20 | Radioactivity; Decay law; Radioactive labeling; Detection and measurement of radioactive dose by GM counter; Scintillation counter; Autoradiography; Surface tension; Diffusion; Osmosis; Sedimentation at molecular level
+3 | X-Ray Crystallography | 20 | X-ray diffraction; Bragg equation; Reciprocal lattice; Miller indices & Unit cell; Concept of different crystal structure; Determination of crystal structure [concept of rotating crystal method, powder method]; Properties of light; Molecular mechanism of the absorption of light by molecules; Beer-Lambert law; Factors affecting the absorption properties of a Chromophore
+4 | Spectroscopy | 10 | Raman Spectroscopy; Raman Effect; Quantum mechanical reason of Raman effect; NMR Spectroscopy; Basic principle of NMR spectroscopy; Experimental technique & instrumentation; Chemical shift; Hyperfine splitting; Relaxation process; Title of the Paper
+
+= MBBT-M-T-6
+1 | DNA structure and replication | 10 | DNA as genetic material; Structure of DNA; Types of DNA; Replication of DNA in prokaryotes and eukaryotes; Semiconservative nature of DNA replication; Bi-directional replication; DNA polymerases; Replication complex; Pre-primming proteins; Primosome
+2 | DNA damage, repair, and homologous recombination | 10 | DNA damage and repair; Causes and types of DNA damage; Mechanism of DNA repair; Photoreactivation; Base excision repair; Nucleotide excision repair; Mismatch repair; Translesion synthesis; Recombinational repair; Nonhomologous end joining
+3 | Transcription and RNA processing | 15 | RNA structure and types of RNA; Transcription in prokaryotes; Prokaryotic RNA polymerase; Role of sigma factor; Promoter; Initiation; Elongation; Termination of RNA chains Transcription in eukaryotes; Eukaryotic RNA polymerases; Transcription factors
+4 | Regulation of gene expression and translation | 18 | Regulation of gene expression in prokaryotes; Operon concept (inducible and repressible system); Genetic code and its characteristics; Prokaryotic and eukaryotic translation; Ribosome structure and assembly; Charging of tRNA; Aminoacyl tRNA synthetases; Mechanism of initiation; Differences between prokaryotic and eukaryotic translation initiation; Elongation and role of peptidyl transferase
+5 | Transposable genetic elements | 7 | Transposons; Transposition; Types of transposons; Mechanism; P elements of Drosophila; Ac/Ds element in maize; Hybrid dysgenesis; Regulation of kernel colour in maize Title of the Paper; MOLECULAR BIOLOGY; Code
+
+= MBBT-M-T-7
+1 | Immune Response | 20 | Overview; Components of mammalian immune system; Molecular structure of Immuno-globulins or Antibodies; Humoral & Cellular immune responses; Tlymphocytes & immune response (cytotoxic T-cell, helper T-cell, suppressor T-cells); T-cell receptors; Genome rearrangements during B-lymphocyte differentiation; Antibody affinity maturation class switching; Assembly of T-cell receptor genes by somatic recombination
+2 | Regulation of immunoglobulin gene expression | 15 | Clonal selection theory; Allotypes idiotypes; Allelic exclusion; Immunologic memory; Heavy chain gene transcription; Genetic basis of antibody diversity; Hypotheses (germ line & somatic mutation); Antibody diversity
+3 | Major Histocompatibility complexes | 13 | Class I & class II MHC antigens; Antigen processing; Immunity to infection; Immunity to different organisms; Pathogen defense strategies; Avoidance of recognition; Autoimmune diseases; Immunodeficiency-AIDS
+4 | Vaccines & Vaccination | 12 | Adjuvants; Cytokines; DNA vaccines; Recombinant vaccines; Vaccines against SARS nCOV2 (Covid19); Bacterial vaccines; Viral vaccines; Vaccines to other infectious agents; Passive & active immunization; Introduction to immunodiagnostics
+
+= MBBT-M-T-8
+1 | Notion of Homology | 10 | Sequence Information Sources; EMBL; GENBANK; Entrez; Unigene; Indian Biological Data Centre (IBDC); Understanding the structure of each source and using it on the web
+2 | SWISSPROT | 20 | TREMBL; Understanding the structure of each source and using it on the web; Chromatograms; Blots; Microarrays; Mass Spectrometry
+3 | Detecting Open Reading Frames | 20 | Outline of sequence Assembly; Mutation/Substitution Matrices; Pairwise Alignments; Introduction to BLAST; Interpreting results; Multiple Sequence Alignment; Phylogenetic Analysis
+4 | Searching Databases | 10 | Entrez; Sequence Similarity Searches-BLAST; FASTA; Data Submission; Pattern and repeat finding; Gene identification tools; Title of the Paper; BIOINFORMATICS; Code; MBBT
+
+= MBBT-M-T-9
+1 | Cutting and Joining of DNA Fragments | 10 | Different types of restriction enzymes and their characteristic features; Restriction mapping of linear and circular DNA fragments; Calf intestinal alkaline phosphatase; T4 and E. coli DNA Ligase; Klenow DNA polymerase; T4 Polynucleotide kinase; Terminal transferase; Reverse transcriptase; T4 RNA Ligase; Principle of gel electrophoresis
+2 | Vectors | 15 | Use of selective markers; Cosmid vectors; Yeast artificial chromosomes (YACs); Bacterial artificial chromosomes (BACs); Ti plasmid
+3 | Strategies of Finding Genes | 10 | Applications of PCR; Site-directed mutagenesis in plasmid; Techniques of gene deletion
+4 | Strategies to understand the functions of genes | 10 | Northern blot; Semi-quantitative RT PCR; Quantitative RT PCR and Western blot; DNA Foot printing; Gel mobility shift assay; Chromatin Immunoprecipitation (ChIP)
+5 | Genetic engineering in plants | 10 | Ti plasmids; Strategies for gene transfer to plant cells; Direct DNA transfer to plants; Gene targeting in plants; Use of plant viruses as episomal expression vectors
+6 | Applications | 5 | Applications of Recombinant DNA Technology in different fields; DNA fingerprinting; Recombinant vaccines against SARS-Cov-2; Title of the Paper; RECOMBINANT DNA TECHNOLOGY; Code; MBBT; Course Category; MAJOR (Practical)
+
+= MBBT-M-T-10
+1 | Conventional fuels and their environmental impact | 10 | Firewood; Plant; Animal; Water; Coal and Gas; Modern fuels and their environmental impact; Methanogenic bacteria; Biogas; Microbial hydrogen Production; Conversion of sugar to alcohol Gasohol
+2 | Heavy metals and detergents | 20 | Degradation of lignin and cellulose using microbes; Phyto-remediation
+3 | Treatment of municipal waste and Industrial effluents | 20 | Algal and fungal biofertilizers (VAM)
+4 | Enrichment of ores by microorganisms (Gold, Copper, and Uranium) 4 | 10 | Plants and animals; Title of the Paper; ENVIRONMENTAL BIOTECHNOLOGY; Code; MBBT; Course Category; MAJOR (Pract)
+
+= MBBT-M-T-11
+1 | Introduction to bioprocess technology. Range of bioprocess technology | 10 | Chronological development; Principle components of fermentation technology; Types of microbial culture and its growth kinetics– Batch; Fedbatch and Continuous culture
+2 | Design of bioprocess vessels- Significance of Impeller | 20 | Baffles; Sparger; Types of culture/production vessels- Airlift; Cyclone Column; Packed Tower and their application in production processes; Principles of upstream processing; Media preparation; Inocula development and sterilization
+3 | Introduction to oxygen requirement in bioprocess | 15 | Mass transfer coefficient; Factors affecting KLa
+4 | Introduction to downstream processing | 15 | Product recovery and purification; Effluent treatment; Microbial production of ethanol; Amylase; Lactic acid; Single Cell Proteins; Title of the Paper; BIOPROCESS TECHNOLOGY; Code
+
+= MBBT-M-T-12
+1 | Simple microscopy | 10 | Phase contrast microscopy; Fluorescence; Electron microscopy (TEM and SEM); PH meter; Absorption; Emission spectroscopy
+2 | Principle and law of absorption fluorimetry | 15 | Colorimetry; Spectrophotometry (visible, UV, infrared); Centrifugation; Cell fractionation techniques; Isolation of sub-cellular organelles and particles
+3 | Introduction to the principle of chromatography. Partition chromatography (Paper | 15 | Chromatography; Thin layer chromatography; Size exclusion chromatography; Ionexchange chromatography and affinity chromatography; Gas chromatography; HPLC
+4 | Introduction to electrophoresis | 20 | Starch-gel; Polyacrylamide gel (native and SDS-PAGE); Agarosegel electrophoresis; Pulse field gel electrophoresis; Immunoelectrophoresis; Isoelectric focusing; Western blotting; Title of the Paper; BIOANALYTICAL TOOLS
+
+= MBBT-M-T-13
+1 | Introduction to Genomics, DNA sequencing methods | 15 | Manual & automated; Maxam; Gilbert and Sanger's method; Chain termination chemistry vs sequencing by synthesis and reversible termination; Next generation sequencing (NGS); Massively Parallel sequencing technologies; Concept of emulsion PCR and clonal bridge amplification; Pyrosequencing; Genome Sequencing; Shotgun & Hierarchical (clone contig) methods
+2 | Management and Distribution of Genome Data | 10 | Web based servers and softwares for genome analysis; ENSEMBL; VISTA; UCSC Genome Browser; NCBI genome; Selected Model Organisms' Genomes and Databases
+3 | Introduction to protein structure | 20 | Chemical properties of proteins; Physical interactions that determine the property of proteins; Short-range interactions; Electrostatic forces; Van der waal interactions; Hydrogen bonds; Hydrophobic interactions; Determination of sizes (Sedimentation analysis, gel filtration, SDS-PAGE); Native PAGE
+4 | Introduction to Proteomics | 15 | Analysis of proteomes; Mass spectrometry-based methods for protein identification; De novo sequencing using mass spectrometric data; Title of the Paper; GENOMICS AND PROTEOMICS; Code; MBBT; Course Category; MAJOR (Practical)
+
+= MBBT-M-T-14
+1 | Collection representation of data | 10 | Primary & secondary data; Classification and Graphical data; Statistical skewness and measures of central tendency and Dispersion; Measures of Kurtosis
+2 | Theorems on total and compound probability | 10 | Elementary ideas of Binomial; Poisson and Normal distributions
+3 | Confidence level | 15 | Critical region; Testing of hypothesis and standard error; Large sample test and small sample test; Problems on test of significance; T-test; Chi-square test for goodness of fit and analysis of variance (ANOVA)
+4 | Correlation and Regression. Emphasis on examples from Biological Sciences | 10 | Title of the Paper; BIOSTATISTICS; Code; MBBT; Course Category; MAJOR (Practical)
+
+= MBBT-M-T-15
+1 | Gene transfer methods in Animals | 10 | Microinjection; Embryonic Stem cell; Gene transfer; Retrovirus & Gene transfer
+2 | Introduction to transgenesis. Transgenic Animals | 10 | Mice; Sheep; Goat; Bird; Insect; Animal diseases need help of Biotechnology; Foot-and mouth disease; Coccidiosis; Trypanosomiasis; Theileriosis
+3 | Animal propagation | 15 | Artificial insemination; Animal Clones; Conservation Biology; Embryo transfer techniques; Introduction to Stem Cell Technology and its applications
+4 | Genetic modification in Medicine | 10 | Gene therapy; Types of gene therapy; Vectors in gene therapy; Molecular engineering; Human genetic engineering; Problems & ethics; Title of the Paper; ANIMAL BIOTECHNOLOGY; Code; MBBT
+
+= MBBT-M-T-16
+1 | Energy and electron sources | 10 | Metabolite Transport; Diffusion; Passive and facilitated; Primary active and secondary active transport; Symport; Antiport and uniport; Electrogenic and electro neutral transport; Transport of Iron
+2 | Definition of growth | 10 | Balanced and unbalanced growth; Growth curve; Mathematics of growth-generation time; Specific growth rate; Batch and continuous culture; Synchronous growth; Diauxic growth curve; Measurement of microbial growth; Measurement of cell numbers
+3 | Effect of the environment on microbial growth | 10 | Temperaturetemperature ranges for microbial growth; Classification based on temperature ranges and adaptations; PH-classification based on pH ranges and adaptations; Solutes and water activity; Oxygen concentration; Radiation; Pressure; Chemolithotrophic metabolism; Physiological groups of aerobic and anaerobic chemolithotrophs; Hydrogen-oxidizing bacteria and methanogens
+4 | Historical account of photosynthesis | 15 | Diversity of phototrophic bacteria; Anoxygenic and oxygenic photosynthesis; Photosynthetic pigments; Action and absorption spectrum; Structure and location; Physiology of bacterial photosynthesis; Light reactions; Cyclic and noncyclic photophosphorylation
+
+= MBBT-M-T-17
+1 | Concept on differentiation | 15 | Dedifferentiation and redifferentiation; Types of culture; Seed; Embryo; Callus; Organs; Cell; Protoplast culture; Micropropagation Axillary bud proliferation
+2 | In vitro haploid production Androgenic methods | 20 | Anther culture; Microspore culture andogenesis; Significance and use of haploids; Ploidy level and chromosome doubling; Diplodization; Gynogenic haploids; Factors effecting gynogenesis; Chromosome elimination techniques for production of haploids in cereals
+3 | Protoplast development | 15 | Somatic hybridization; Identification and selection of hybrid cells; Cybrids; Potential of somatic hybridization limitations; Methods; Applications basis and disadvantages
+4 | Plant Growth Promoting bacteria | 10 | Nitrogen fixation; Nitrogenase; Hydrogenase; Nodulation; Biocontrol of pathogens; Growth promotion by free-living bacteria; Title of the Paper; PLANT BIOTECHNOLOGY; Code; MBBT
+
+= MBBT-M-T-18
+1 | Industry | 10 | Protein engineering; Enzyme and polysaccharide synthesis; Activity and secretion; Alcohol; Antibiotic formation
+2 | Agriculture | 10 | N2 fixation; Transfer of pest resistance genes to plants; Interaction between plants and microbes; Qualitative improvement of livestock
+3 | Environments | 15 | Stress management; Development of biodegradable polymers such as PHB
+4 | Forensic science | 12 | Solving violent crimes such as murder and rape; Solving claims of paternity and theft etc. using various methods of DNA finger printing
+5 | Health | 13 | Development of nontoxic therapeutic agents; Recombinant live vaccines gene therapy; Diagnostics; Monoclonal in E.coli; Human genome project; Title of the Paper; BIOTECHNOLOGY & HUMAN WELFARE; Code; MBBT; Course Category

@@ -1,0 +1,141 @@
+# Units and topics of the papers of ku-environmental-science. See ../README.md for the format.
+
+= ENVS-M-1
+1 | Life and Environment |  | Origin of Earth; Gaia hypothesis and life-environment interactions
+2 | Environmental Systems and Subsystems |  | Basic concepts of atmosphere; Hydrosphere; Lithosphere biosphere; Anthro(po)sphere; Circulation systems; Catchment basin system; Weathering system; Slope system; Fluvial system; Glacial system
+3 | Ecology of Individuals |  | Ecological amplitude; Limiting factors; Liebig's law of the minimum Shelford's law of tolerance; Phenotypic plasticity; Ecotypes; Ecoclines; Thermoregulation; Strategies of adaptation in plants and animals
+4 | Population Ecology |  | Concept of population and meta-population; R-and K-selection; Population growth; Geometric; Exponential; Logistic; Density-dependent; Limits of population growth; Deterministic and stochastic models of population dynamics; Ruderal
+5 | Community Ecology |  | Discrete versus continuum community view; Community structure and organization; Physiognomy; Sociability; Species associations; Periodicity; Biomass; Stability; Keystone species; Ecotone and edge effect
+6 | Ecosystem Ecology |  | Ecosystem structure and functions; Abiotic and biotic components of ecosystem; Ecosystem metabolism; Primary production; Secondary production and trophic efficiency; Ecosystem connections; Food chain; Food web; Models of energy flow; Ecological efficiencies
+7 | Biogeochemical cycles and nutrient cycling |  | Concepts of pools; Flux; Turnover time; Types of biogeochemical cycles; Carbon cycle; Nitrogen cycle; Phosphorus cycle; Sulphur cycle; Hydrological cycle; Impact of anthropogenic activities on the nutrient cycles
+
+= ENVS-M-2
+1 | Introduction |  | Definition of pollution; Pollutants; Classification of pollutants
+2 | Air pollution |  | Ambient air quality; National air quality index; Smog (case study); Indoor air pollution; Sources; Effects on human health and remedial strategies; Acid Rain; Ozone layer depletion; Vehicular pollution and control strategies
+3 | Climate change and global environmental issues |  | Weather patterns; Sea level rise; Water resources; Biological responses; Agriculture; Human health; Climate Change Mitigation and Adaptation; Carbon capture
+
+= ENVS-M-3
+1 | Introduction to Land and Water resource |  | Concepts ofresource values; Soil and water health degradation; Conservation and restoration
+2 | Fundamentals of Soil Science |  | Formation; Classification; Soil profile; Soil texture; Physico-chemical and biological properties; Water holding capacity; Soil acidity and alkalinity; Soil salinity and sodicity; Soil organic matter; Macroand micronutrients
+3 | Land and Soil Degradation and Management |  | Nature and Types; Biological and physical phenomena in land degradation; Indicators; Strategies for controlling land degradation and soil conservation; Sustainable land use planning and management
+4 | Introduction of Water resource |  | Hydrological cycle; Formation and properties of aquifers; Water table; Physical (temperature, colour, odour, total dissolved solids & total suspended solids)
+5 | Water Resource Issues and Management |  | Surface and ground water pollution; Depletion causes and consequences; Threats to wetlands and marine ecosystems; Strategies for management of water resources; Ground water recharge; Watershed management; Rain water harvesting in urban settings; Marine ecosystem and resource management; Integrated coastal zone management (ICZM); Wetland conservation and management
+6 | Wastewater Management |  | Sources and generation of wastewater; Physicochemical and biological properties; Treatment (primary, secondary and tertiary); Standards for wastewater discharge; Reuse and recycling
+
+= ENVS-M-4
+1 | Fundamentals of Environmental Chemistry |  | Atomic structure; Electronic configuration; Types of chemical bonds (ionic, covalent, coordinate and hydrogen bonds); Mole concept; Molarity and normality; Quantitative volumetric analysis; Thermodynamic system; Types of chemical & reactions products; Solutes and solvents; Redox reactions
+2 | Chemistry of Environmental Pollutants |  | Solubility of pollutants (hydrophilic and lipophilic pollutants); Transfer of pollutants within different mediums; Role of chelating agents in transferring pollutants; Concept of biotransformation and bioaccumulation; Concept of radioactivity; Radioactive decay and half-life of pollutants; Organometallic compounds; Acid mine drainage
+3 | Atmospheric Chemistry |  | Composition of atmosphere; Photochemical reactions in atmosphere; Smog formation; Types of smog (sulphur smog and photochemical smog); Aerosols; Chemistry of acid rain; Case studies; Reactions of NO2 and SO2; Free radicals and ozone layer depletion; Role of CFCs in ozone depletion
+4 | Water Chemistry |  | Properties of water; Physical; Chemical and biological; Chemicals in water (elemental, ionic and compound forms); Concept of water quality & water quality monitoring
+5 | Soil Chemistry |  | Properties of soil; Soil composition; Soil quality; Relation between organic carbon and organic matter; Inorganic and organic components in soil; Soil humus; Cation and anion exchange reactions in soil; Nitrogen; Phosphorus and potassium in soil; Phenolic compounds in soil
+6 | Fundamentals of Environmental Physics |  | Basic concepts of light and matter; Quantum mechanics (relation between energy, wavelength and frequency); Black body radiation; Kirchhoff's law; Boltzmann equation; Spectroscopic concepts; Introduction to the concept of absorption and transmission of light; Beer– Lambert law; Photovoltaic and solar cells; Scattering of light
+7 | Movement of Pollutants in Environment |  | Diffusion and dispersion; Point and area source pollutants pollutant dispersal; Gaussian plume model; Mixing heights; Hydraulic potential; Darcy's equation; Types of flow; Turbulence
+
+= ENVS-M-5
+1 | Introduction to Environmental Toxicology |  | Concepts of toxicants and xenobiotics; Dose response relationship; LC50 and LD50; Bioavailability; Bioaccumulation and biomagnifications; Types of toxicants and their effects in living systems; Biomonitoring of chemical and biological factors influencing toxicity
+2 | Toxicity of Heavy Metals and Metalloids |  | Sources; Distribution; Antidotal measures; Case studies
+3 | Pesticide Toxicity |  | Pesticide classification; Nature; Exposure routes; Modes of action; Biological health effect; Concept of pesticide resistance
+4 | Emerging Contaminants |  | Types and modes of action; Environmental threats and health hazards; Micro-plastics; Nanoparticles; Endocrine disrupting substances; Environmental carcinogens
+5 | Environmental Epidemiology |  | Sources and impact on human life; Present pollution and impact status in West Bengal; Remedial measures; Epidemiological studies with respect to arsenicosis; Fluorosis and vector borne diseases
+6 | Environmental Health |  | Basic concepts
+7 | Evaluation of injuries |  | Medical services in industrial establishment; Function; Action programs for work related diseases at the national level; Personal Protective Equipment; Introduction; Requirements and assessment of PPE; Types of PPE; Non-respiratory personal protective devices; Head; Face and eye protection
+8 | Environmental Safety |  | Safety awareness; Annual toll of industrial accidents in India; Need for safety legal; Humanitarian factors impending safety; Safety audit; Health concern for workers of textile; Bidi making and brick kiln factory/industry
+9 | Definition of accidents |  | Injury; Types of accidents; Causes and remedial measures; Injury records prevention; Modes of prevention; Physiological factors
+10 | Assessment of training needs, design and developments of training program |  |
+
+= ENVS-M-6
+1 | Genesis of the Earth |  | Formation and composition of core; Mantle; Crust; Atmosphere and hydrosphere; Chemical composition of earth; Geological time scale and major changes on earth's surface; Holocene and the emergence of humans and anthropogenic; Changes
+2 | Earth System Processes |  | Movement of lithosphere plates; Mantle convection; Major plates and boundaries; Plate tectonics earthquakes; Volcanic activities; Orogeny; Continental drift
+3 | Rocks and Minerals |  | Minerals and important rock forming minerals; Rock cycle; Lithification and metamorphism; Rock laws; Rock structure; Types (igneous, sedimentary and metamorphic); Weathering; Physical; Biogeochemical processes; Erosion
+4 | Earth Surface Processes |  | Evolution of earth's atmosphere; Physical and optical properties circulation; Interfacial (atmosphere–ocean, atmosphere–land and ocean–land) processes; Fluvial and glacial processes; Glacier dynamics; Erosional and depositional processes; Coastal processes
+5 | Mountain Systems and Geomorphological Importance |  | Formation of Peninsular- Western and Eastern Ghats; Vindhyas; Aravallis; Formation of the Himalaya; Development of glaciers; Perennial river systems and evolution of monsoon in Indian subcontinent; Formation of Indo-Gangetic Plains
+
+= ENVS-M-7
+1 | Levels of Organization in the Living World |  | From genes to ecosystem; Organic evolution; Speciation
+2 | Introduction to Biodiversity |  | Alpha, beta and gamma diversity; Biodiversity values; Ecosystem services; Megadiverse countries
+3 | Biodiversity Estimation |  | Qualitative and quantitative methods; Density, frequency and abundance; Evenness and diversity
+4 | Threats to Biodiversity |  | Biodiversity loss and extinction; Man-wildlife conflicts; Consequences of biodiversity loss
+5 | Biodiversity Conservation |  | In-situ and ex-situ conservation; Biosphere reserves and national parks; Gene banks and seed banks; Role of local communities; Red Data book; Ecological restoration
+6 | Biodiversity in India |  | India as a mega diversity nation; Protected areas and biosphere reserves; Biological Diversity Act (2002) and rules (2004)
+
+= ENVS-M-8
+1 | Introduction to Energy Resources |  | Energyforms and importance; Global energy resources; Types renewable and non-renewable resources; Conventional and non-conventional energy resources; Distribution and availability of energy resources; Sources and sinks of energy
+2 | Global Energy Demand |  | Historical and current perspective; Energy generation and utilization in rural and urban environments; Changes in demand in major world economies; Energy security; Energy subsidies; Environmental costs
+3 | Energy, Environment and Society |  | Energy production as driver of environmental change; Nature scope and analysis of local and global impacts of energy use on the environment; Energy over-consumption and its impact on the environment; Economy; Global change; Social inequalities related to energy production; Distribution; Energy conservation
+4 | Energy Use and Conservation, Current Scenario and Future Trends |  | Current and future energy use patterns in the world and in India; Evolution of energy use over time; Alternative sources as energy; Wind energy; Geothermal energy; Tidal energy; OTEC; Nuclear energy; Energy from biomass; Biofuels
+
+= ENVS-M-9
+1 | Data collection and sampling |  | Variables; Population and sample; Sampling methods; Measurement of central tendency; Parameters and statistics; Sampling error
+2 | Presentation and location of data |  | Frequency distribution; Pie diagram; Bar diagram; Polygon; Histogram; Stem and leaf plot; Venn diagram; Measures of dispersion; Deviation; Variance
+3 | Probability Distribution |  | Normal distribution; Skewness; Kurtosis; Recognition of normal distribution 't' distribution
+4 | Testing of Hypothesis |  | Null hypothesis; Level of significance; Alternative hypothesis; One-tail and two-tail tests
+5 | Non-parametric Statistics |  | Chi square test; Wilcoxon signed rank test; U test
+6 | Correlation and regression |  | Product moment correlation; Spearman's rank correlation; Simple regression analysis
+7 | Mathematical Ecology |  | Classification of mathematical modelling; Process of modeling; Population growth model; Population interactions; Lotka and Voltera prey predator system; Leslie's matrix model; Energy flow in ecosystems
+
+= ENVS-M-10
+1 | Introduction |  | Constitution of India; Fundamental rights; Fundamental duties; Union of India; Union list; State list; Concurrent list; Legislature; State assemblies; Judiciary
+2 | History of environmental legislation and policy |  | Ancient period; Worship of water; Trees; Mauryan period; Kautilya's Arthashastra; Yajnavalkya smriti and Charaksamhita; Medieval period; Forests as woodland and hunting resources during Mughal reign; British India; Indian Penal Code 1860
+3 | Environmental legislation |  | Article 51 A related to fundamental duties
+4 | Legislative instruments |  | Indian Forest Act; Wildlife (Protection) Act; Water (Prevention and Control of Pollution) Act; Forests (Conservation) Act; Air (Prevention and Control of Pollution) Act; Environment (Protection) Act; Public Liability Insurance Act 1991; Noise Pollution (Regulation and Control) Rules; Biological Diversity Act; Schedule Tribes and other Traditional Dwellers (Recognition of Forests Rights) Act
+5 | Government institutions |  | Role of Ministry of Environment; Forests & Climate Change in environmental law and policy making; Role of central and state pollution control boards in environmental law and policy making
+6 | Legal case studies |  | National Green Tribunal; Aditya N. Prasad vs. Union of India & Others; Ganga Tanneries Case; M.C. Mehta vs. Union of India 1988; Environmental education case; M.C. Mehta vs. Union of India
+7 | International laws and policy |  | Ramsar Convention; Stockholm Conference; United; Nations Conference on Environment and Development; Rio Declaration (Agenda 21); Montreal Protocol; Kyoto Protocol; Copenhagen and Paris summits
+
+= ENVS-M-11
+1 | The structure and function of DNA, RNA and protein |  | Genetic materials of prokaryotes; Viruses eukaryotes and organelles; Mobile DNA; Chromosomal organization; Central dogma; Structural forms and their characteristics (B, A, C, D, T, Z); Physical properties; UV-absorption spectra; Denaturation and renaturation kinetics; Biological significance of different forms
+2 | Recombinant DNA technology |  | Concept of genetic engineering; Recombinant DNA; Origin and current status; Steps of preparation; Toolkit of enzymes for manipulation of DNA; Restriction enzymes; Polymerases (DNA/RNA polymerases, transferase, reverse transcriptase); Other DNA modifying enzymes (nucleases, ligase, phosphatases, polynucleotide kinase); Genomic and cDNA libraries; Construction
+3 | Bioremediation |  | Factors; Applications; Advantages and constraints; Biodegradation of xenobiotics in environment; Hydrocarbons; Substituted hydrocarbons; Pesticides; Heavy metals degradative pathways
+4 | Wastewater treatment and ecorestoration |  | Anaerobic; Aerobic process; Methanogenesis; Bioreactors constructed wetlands; Remediation of degraded ecosystems; Advantages and disadvantages
+5 | Ecologically safe products and processes |  | PGPR bacteria; Biofertilizers; Microbial pesticides; Bio control of plant pathogens; Integrated pest management; Development of stress tolerant plants; Biofuel; Bimining and metal biotechnology; Microbial transformation; Metal leaching and recovery
+
+= ENVS-M-12
+1 | Introduction |  | Concepts of green technology; Green chemistry; Green energy; Green infrastructure green transport; Green economy; Sustainable consumption of resources
+2 | Green technologies |  | Green technologies in historical and contemporary perspectives; Successful green technologies; Wind turbines; Solar panels; Paradigm shift from 'cradle to grave' to 'cradle to cradle'
+3 | Applications of green technologies |  | Increase in energy efficiency; Cogeneration; Motor system optimization; Compact fluorescent lights (CFLs); Programmable thermostats; Green House Gas (GHG) emissions reduction; Carbon capture and storage (CCS) technologies; Cap and trade concept; REDD+ initiative
+4 | Green chemistry |  | Introduction to green chemistry; Principles and recognition of green criteria in chemistry; Bio-degradable and bio-accumulative products in environment; Green nanotechnology; Reagents; Photodegradable plastic bags
+5 | Green infrastructure, planning and economy |  | Green building; Need and relevance of green buildings over conventional buildings; Costs and benefits; LEED certification; Importance and implementation; Green planning; Role of governmental bodies; Land use planning; Green cities
+6 | Green future |  | Agenda of green development; Reduction of ecological footprint; Role of green technologies towards a sustainable future; Major challenges and their resolution for implementation of green technologies
+
+= ENVS-M-13
+1 | Environmental impact assessment (EIA) |  | Definition and concepts; Rationale and historical development of EIA; Scope and methodologies; Role of project proponents; Project developers and consultants; Terms of Reference; Impact identification and prediction; Baseline data collection; Environmental Impact Statement (EIS); Environmental Management Plan (EMP)
+2 | Rapid EIA; Strategic Environmental Assessment; Social Impact Assessment |  | Rapid EIA; Strategic Environmental Assessment; Social Impact Assessment; Cost-Benefit analysis; (CBA); Life cycle assessment (LCA); Environmental appraisal; Environmental management; Principles; Problems and strategies
+3 | EIA regulations in India; status of EIA in India; current issues in EIA |  | EIA regulations in India; Status of EIA in India; Current issues in EIA; Case studies of hydropower projects; Thermal projects; Environmental audit
+4 | Life cycle assessment (LCA) |  | Cradle to grave approach; Lifecycle inventory of solid waste role of LCA in waste management; Advantages and limitations of LCA; Case studies
+5 | Risk assessment |  | Introduction and scope; Project planning; Exposure assessment; Toxicity assessment; Hazard identification and assessment; Risk characterization; Risk communication; Environmental monitoring; Community involvement; Legal and regulatory framework
+
+= ENVS-M-14
+1 | Introduction to Wastes |  | Sources; Characteristics; Impacts on environment and health; Concept of waste management
+2 | Solid Waste Management |  | Types and sources of solid wastes; Waste to wealth concept; Legislations on management and handling of municipal solid wastes
+3 | Wastewater Management |  | Sources of wastewaters; Primary; Secondary and tertiary treatment; Resource recovery and valorization; Legislations on management and handling of wastewater
+4 | Gaseous Waste Management |  | Sources of gaseous wastes; Legislations on management and handling of municipal solid wastes
+5 | Hazardous Waste Management |  | Types and Sources of hazardous wastes; Biomedical wastes; Radioactive wastes; Electronic wastes; Plastic wastes; Legislations on management and handling of municipal solid wastes
+6 | Waste Management Methods and Technologies |  | Biological and chemical conversion technologies; Thermal conversion technologies; Waste to energy; Composting; Solidification and stabilization of hazardous wastes; Waste minimization; Waste audit; Disposal in landfills; Land fill bioreactors; Leachate and landfill gas management
+
+= ENVS-M-15
+1 | Remote Sensing |  | Definition and principles; Electromagnetic (EME) spectrum; Interaction of EMR with Earth's surface; Spectral signature; Satellites and sensors; Aerial photography and image interpretation
+2 | Geographical Information System (GIS) |  | Definition and components; Spatial and non-spatial data raster and vector data; Database generation; Database management system; Land use/ land cover mapping; Overview of GIS software packages; GPS survey; Data import; Processing; Mapping
+3 | Applications and Case Studies |  | Applications of remote sensing and GIS in geosciences; Water resource management; Landuse planning; Forest resources; Agriculture; Marine and atmospheric studies
+
+= ENVS-M-16
+1 | Introduction |  | Definition of hazard; Natural; Technological; Context hazards; Concept of risk and vulnerability; Causes of vulnerability; Population growth; Urban expansion; Environmental pollution; Epidemics
+2 | Natural Hazards |  | Hydrological; Atmospheric & geological hazards definition; Nature; Causes and consequences of earthquake; Volcanism; Flood; Drought; Landslides; Famine
+3 | Anthropogenic Hazards |  | Impacts of anthropogenic activities; Rapid urbanization; Injudicious ground water extraction; Sand mining; Deforestation; Mangroves destruction; Construction along river banks; Disturbing flood plains; Deforestation and landslide hazards; Large scale developmental projects (dams and nuclear reactors in hazard prone zones)
+4 | Risk and Vulnerability Assessment |  | Likelihood and consequences; Qualitative likelihood measurement index; Application of geoinformatics in hazard
+5 | Mitigation and Preparedness |  | Concept of mitigation; Types of mitigation; Structural and non structural mitigation; Mitigation technologies (barrier, deflection and retention systems); Concept of preparedness; Importance of planning; Exercise; Training in preparedness; Role of public; Education and media in hazard preparedness
+6 | Disaster Management in India |  | Lessons from the past considering the examples of Bhuj earthquake; Tsunami disaster; Bhopal tragedy; National Disaster Management Framework; National response mechanism; Role of government bodies (NDMC and IMD); Role of armed forces and media in disaster management; Role of space technology in disaster management; Relevant case studies (e.g. Phailin)
+
+= ENVS-M-17
+1 | Introduction to Wildlife and Forest |  | Values of wildlife and forest; Ecological economic; Socio-cultural; Aesthetic; Scientific; Recreational and medicinal; Forest types in India
+2 | Biogeography |  | Ecology of dispersal and faunal exchange; Barriers; Mode of dispersal; Island biogeography theory; Dispersal and vicariance biogeography; Applied Biogeography; Biogeographical realms; Provinces and ecoregions; India's biogeographic classification and Protected Area network; Terrestrial Biomes
+3 | Habitat Ecology |  | Historical; Ecological & evolutionary perspectives; Inventory; Evaluation and monitoring of wildlife habitat; Measuring wildlife habitat; Availability; Quality; Feral population
+4 | Wildlife Population Estimation |  | Sampling designs for population estimation; Population estimation methods; Distance-based sampling methods; Indices and estimation of demographic parameters; Monitoring population and other demographic parameters; Predatorprey dynamics; Capture and handling techniques; Identification and marking techniques; Camera trap; Scat analysis
+5 | Wildlife Conservation |  | Prehistoric association between wildlife and humans in India; Concept of modern conservation; Conservation verses preservation; Protected Area Network including Marine Protected Areas; Stakeholders in wildlife conservation; International conservation bodies; IUCN; UNDP; Legal provisions for wildlife conservation practices in India; Species conservation projects in India (Tiger, Rhino, Elephant, Crocodile)
+6 | Wildlife and Forest Management |  | Principles of forest and wildlife management; Practices of wildlife management; Course and fine filter approaches; Wildlife management plans; Concept of eco-development; Community participation; Wildlife adoption; Human-wildlife conflict and management (elephant, tiger, leopard); Concept of wildlife forensics
+
+= ENVS-M-18
+1 | Fundamentals of Sustainable Development |  | Principles of sustainable development; Brundtland Commission Report; Need for sustainable development
+2 | Sustainability Science |  | Concepts of sustainability; Deep and shallow ecology; Weak and strong sustainability; Carrying capacity; Ecological footprints; Sustainability index
+3 | Global Efforts for Sustainable development |  | Rio Summit and sustainable development; Role of UNDP; UNFAO; UNHCR; ICC in promotion of sustainable development; Evolution through decades; Millennium Ecosystem Assessment (MEA); Millennium Development Goals (MDGs); Sustainable Development Goals (SDGs)
+4 | Sustainable Urban Development |  | Problems of urban areas (urban sprawls, slums, urban heat islands); Sustainable urban planning; Urban resource management; Urban waste disposal and ways of recycling
+5 | Sustainable Agriculture |  | Concept of sustainable agriculture; Green revolution and its environmental impacts; Concept of green farming; Precision agriculture; Drip irrigation; No tillage agriculture; Integrated pest management (IPM)

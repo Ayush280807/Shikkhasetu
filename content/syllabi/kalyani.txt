@@ -1,0 +1,166 @@
+# University of Kalyani: major papers of the four-year courses under NEP 2020.
+#
+# Source: https://klyuniv.ac.in/affiliated-colleges/syllabi/ (read on 24 December 2026). See README.md for the format.
+
+university U-0576 | KU | https://klyuniv.ac.in/affiliated-colleges/syllabi/ | NEP 2020 curriculum | Curriculum and Credit Framework under the National Education Policy 2020
+new ku-computer-application; ku-molecular-biology; ku-sericulture; ku-physical-education
+
+= ku-computer-science | B.Sc. (Honours) | Computer Science | Computer Science | Science | 2023 | ku-cs
+1 CS-MJ-T-1 Computer Fundamentals and Programming using C
+2 CS-MJ-T-2 Digital System Design
+3 CS-MJ-T-3 Computer Organization and Architecture
+4 CS-MJ-T-4 Data Structures; CS-MJ-T-5 Discrete Mathematics
+5 CS-MJ-T-7 Design and Analysis of Algorithms; {CS-MJ-T-6 Database Management Systems|CS-MJ-T-8 Microprocessor and its Applications}
+6 CS-MJ-T-9 Data Communication and Computer Networks; CS-MJ-T-10 Operating Systems; CS-MJ-T-11 Object Oriented Programming using JAVA/C++
+7 CS-MJ-T-12 Advanced Mathematics; CS-MJ-T-13 Artificial Intelligence; {CS-MJ-T-14 Theory of Computation|CS-MJ-T-15 Software Engineering}
+8 CS-MJ-T-16 Machine Learning; CS-MJ-T-17 Soft Computing; CS-MJ-T-18 Data Warehouse and Data Mining; CS-MJ-T-19 Computer Graphics
+
+= ku-computer-application | B.Sc. (Honours) | Computer Application | Computer Application | Science | 2023 | ku-ca
+1 CA-MJ-T-1 Computer Fundamentals and Programming using C
+2 CA-MJ-T-2 Digital System Design
+3 CA-MJ-T-3 Computer Organization and Architecture
+4 {CA-MJ-T-4 Object Oriented Programming|CA-MJ-T-4-Networking Computer Networking}
+5 CA-MJ-T-5 Algorithm and Data Structure; CA-MJ-T-6 Database Management System
+6 CA-MJ-T-7 Graphics and Multimedia; CA-MJ-T-8 Object Oriented Programming Java with Web Application; CA-MJ-T-9 Software Engineering
+7 CA-MJ-T-10 Java with Web Application; CA-MJ-T-11 Computer Networking; CA-MJ-T-12 Unix and Shell Programming
+8 CA-MJ-T-13 Data Mining and Data Warehousing; CA-MJ-T-14 Cloud Computing; CA-MJ-T-15 Research Methodology
+
+= ku-physics | B.Sc. (Honours) | Physics | Physics | Science | 2023 | ku-physics
+1 PHY-M-T-1 Mathematical Physics I
+2 PHY-M-T-2 Mechanics
+3 PHY-M-T-3 Electricity and Magnetism
+4 PHY-M-T-4 Wave Optics and Electromagnetic Theory; PHY-M-T-5 Thermal Physics
+5 PHY-M-T-6 Classical and Statistical Mechanics; PHY-M-T-7 Quantum Mechanics
+6 PHY-M-T-8 Electronics; PHY-M-T-9 Solid State Physics; PHY-M-T-10 Mathematical Physics-II
+7 PHY-M-T-11 Classical and Statistical Mechanics-II; PHY-M-T-12 Quantum Mechanics-II; PHY-M-T-13 Electronics-II
+8 PHY-M-T-14 Electrodynamics and Plasma; PHY-M-T-15 Nuclear and Particle Physics; PHY-M-WR-T-1 Advanced Mathematical Methods; PHY-M-WR-T-2 Advanced Quantum Mechanics-II
+
+= ku-chemistry | B.Sc. (Honours) | Chemistry | Chemistry | Science | 2023 | ku-chemistry
+1 CHEM-MAT-1 Inorganic-1A and Physical-1A
+2 CHEM-MAT-2 Organic-1
+3 CHEM-MAT-3 Inorganic-1B and Physical-1B
+4 CHEM-MAT-4 Organic-2; CHEM-MAT-5 Physical-2
+5 CHEM-MAT-6 Inorganic-2; CHEM-MAT-7 Organic-3
+6 CHEM-MAT-8 Physical-3; CHEM-MAT-9 Inorganic-3; CHEM-MAT-10 Organic-4
+7 CHEM-MAT-11 Inorganic-4; CHEM-MAT-12 Physical-4; CHEM-MAT-13 Organic-5
+8 CHEM-MAT-14 Inorganic-5; CHEM-MAT-15 Physical-5 (Advanced Physical Chemistry)
+
+= ku-statistics | B.Sc. (Honours) | Statistics | Statistics | Science | 2023 | ku-statistics
+1 ST-M-1-T Descriptive Statistics
+2 ST-M-2-T Probability and Probability Distributions
+3 ST-M-3-T Linear Algebra and Numerical Analysis
+4 ST-M-4.1-T Inference I and Sampling Distribution; ST-M-4.2-T SQC and Demography
+5 ST-M-5.1-T Inference II and Large Sample Theory; ST-M-5.2-T Survey Sampling and Official Statistics
+6 ST-M-6.1-T Multivariate Analysis and Nonparametric Techniques; ST-M-6.2-T Linear Models and Design of Experiments; ST-M-6.3-T Economic Statistics
+7 ST-M-7.1-T Real Analysis; ST-M-7.2-T Measure Theory and Probability; ST-M-7.3-P R Programming
+8 ST-M-8.1-T Stochastic Process; ST-M-8.2-T Machine Learning; ST-M-8.3-T Econometrics and Time Series; ST-M-8.4-T Operations Research; ST-M-8.5-T Survival Analysis
+
+= ku-environmental-science | B.Sc. (Honours) | Environmental Science | Environmental Science | Life science | 2023 | ku-envs
+1 ENVS-M-1 Fundamentals of Environment and Ecology
+2 ENVS-M-2 Environmental Pollution and Mitigation
+3 ENVS-M-3 Land and Water Resource Management
+4 ENVS-M-4 Environmental Chemistry and Environmental Physics; ENVS-M-5 Environmental Toxicology and Health
+5 ENVS-M-6 Environmental Geoscience; ENVS-M-7 Biodiversity Management
+6 ENVS-M-8 Energy and Environment; ENVS-M-9 Environmental Statistics and Modelling; ENVS-M-10 Environmental Legislation and Policy
+7 ENVS-M-11 Environmental Microbiology and Biotechnology; ENVS-M-12 Green Chemistry and Green Technology; ENVS-M-13 Environmental Impact and Risk Assessment
+8 ENVS-M-14 Waste Management; ENVS-M-15 Remote Sensing, Geographic Information System (GIS) and Applications; ENVS-M-16 Natural Hazards and Disaster Management; ENVS-M-17 Forest and Wildlife Management; ENVS-M-18 Sustainable Development
+
+= ku-microbiology | B.Sc. (Honours) | Microbiology | Microbiology | Life science | 2023 | ku-microbiology
+1 MB-M-L-01 Introduction to the World of Microbes
+2 MB-M-T-02 Microbial Society: Diversity and Systematics
+3 MB-M-T-03 Microbes and Environment
+4 MB-M-T-04 Microbiology in Daily Life: Food and Industry; MB-M-T-05 Microbial Ecology and Agricultural Microbiology
+5 MB-M-T-06 Fundamental of Life Process: Water and Biomolecules; MB-M-T-07 Microbial Genetics
+6 MB-M-T-08 Immunology: Host Defense versus Pathogen; MB-M-T-09 Public Health and Medical Microbiology; MB-M-T-10 Molecular Biology
+7 MB-M-T-11 Recombinant DNA Technology; MB-M-T-12 Bioenergetics and Microbial Metabolism; MB-M-T-13 Instrumentation and Biotechniques
+8 MB-M-T-14 Fundamentals of Cell Biology; MB-M-T-15 Biostatistics; MB-M-T-17 Virology; MB-M-T-18 Microbial Biotechnology
+
+= ku-molecular-biology | B.Sc. (Honours) | Molecular Biology and Biotechnology | Molecular Biology and Biotechnology | Life science | 2023 | ku-mbbt
+1 MBBT-M-T-1 Biochemistry and Metabolism
+2 MBBT-M-T-2 Cell Biology
+3 MBBT-M-T-3 Genetics
+4 MBBT-M-T-4 General Microbiology; MBBT-M-T-5 Biophysics
+5 MBBT-M-T-6 Molecular Biology; MBBT-M-T-7 Immunology
+6 MBBT-M-T-8 Bioinformatics; MBBT-M-T-9 Recombinant DNA Technology; MBBT-M-T-10 Environmental Biotechnology
+7 MBBT-M-T-11 Bioprocess Technology; MBBT-M-T-12 Bioanalytical Tools; MBBT-M-T-13 Genomics and Proteomics
+8 MBBT-M-T-14 Biostatistics; MBBT-M-T-15 Animal Biotechnology; MBBT-M-T-16 Microbial Physiology; MBBT-M-T-17 Plant Biotechnology; MBBT-M-T-18 Biotechnology and Human Welfare
+
+= ku-botany | B.Sc. (Honours) | Botany | Botany | Life science | 2023 | ku-botany
+1 BOT-MJ-CC-T-01 Origin, Life Processes and Diversity of Plant Groups
+2 BOT-MJ-CC-T-02 Biomolecules and Cell Biology
+3 BOT-MJ-CC-T-03 Phycology and Lichens
+4 BOT-MJ-CC-T-04 Bryophytes and Pteridophytes; BOT-MJ-CC-T-05 Gymnosperm and Palaeobotany
+5 BOT-MJ-CC-T-06 Plant Systematics, Morphology and Anatomy; BOT-MJ-CC-T-07 Reproductive Biology of Plants
+6 BOT-MJ-CC-T-08 Plant Physiology and Biochemistry; BOT-MJ-CC-T-09 Plant Metabolism; BOT-MJ-CC-T-10 Genetics, Biometry and Plant Breeding
+7 BOT-MJ-CC-T-11 Microbiology and Immunology; BOT-MJ-CC-T-12 Fungi and Plant Pathology; BOT-MJ-CC-T-13 Plant Molecular Biology and Biotechnology
+8 BOT-MJ-CC-T-14 Plant Ecology, Biodiversity and Conservation; BOT-MJ-CC-T-15 Economic Botany and Pharmacognosy; BOT-MJ-CC-T-16 Analytical Techniques in Plant Science; BOT-MJ-CC-T-17 Entrepreneurial Botany; BOT-MJ-CC-T-18 Stress Biology
+
+= ku-sericulture | B.Sc. (Honours) | Sericulture | Sericulture | Life science | 2023 | ku-sericulture
+1 SER-MJ-T-101 Introductory Sericulture: Taxonomy, Distribution and Biology of Mulberry
+2 SER-MJ-T-201 Taxonomy, Distribution and Biology of the Silkworm, Non-mulberry (Vanya) Silk
+3 SER-MJ-T-301 Principles of Soil Science and Mulberry Production
+4 SER-MJ-T-401 Silkworm Rearing Technology (Cocoon Production); SER-MJ-T-402 Crop Protection
+5 SER-MJ-T-501 Genetics and Breeding of Mulberry and Silkworm; SER-MJ-T-502 Silkworm Seed Technology
+6 SER-MJ-T-601 Silk Technology; SER-MJ-T-602 Sericulture Economics and Basic Statistics; SER-MJ-T-603 Vanya Silk
+7 SER-MJ-T-701 Seri Marketing; SER-MJ-T-702 Sericulture Extension Management and Basic Computer Application; SER-MJ-T-703 Application of Biotechnological Tools and Techniques in Sericulture
+8 SER-MJ-T-801 Entrepreneurship and Human Resource Development; SER-MJ-T-802 Tools and Technique, and Bio-informatics in Sericulture; SER-MJ-T-803 Research Methodology; SER-MJ-T-804 Ecology, Biodiversity with Special Reference to Sericulture; SER-MJ-T-805 Applied Entomology
+
+= ku-geography | B.A. (Honours)+B.Sc. (Honours) | Geography | Geography | Social science | 2023 | ku-geography
+1 GEOG-M-T-1 Geotectonics and Geomorphology
+2 GEOG-M-T-2 Population and Settlement Geography
+3 GEOG-M-T-3 Fundamentals of Remote Sensing, GIS and GNSS
+4 GEOG-M-T-4 Climatology, Soil and Biogeography; GEOG-M-P-5 Cartographic Techniques and Surveying
+5 GEOG-M-T-6 Hydrology and Oceanography; GEOG-M-P-7 Map Projection, Map Interpretation and Identification of Rocks and Minerals
+6 GEOG-M-T-8 Economic Geography and Geography of India; GEOG-M-T-9 Geographical Thought; GEOG-M-P-10 Quantitative Techniques in Geography
+7 GEOG-M-T-12 Geography of Environmental Issues; GEOG-M-T-13 Social and Cultural Geography; GEOG-M-P-14 Advanced Remote Sensing and GIS
+8 GEOG-M-T-15 Regional Planning and Development; GEOG-M-T-16 Research Methodology; GEOG-M-P-17 Statistical Techniques using Software; GEOG-M-T-18 Political Geography and Contemporary Issues in India; GEOG-M-T-19 Welfare Geography
+
+= ku-english | B.A. (Honours) | English | English | Arts | 2023 | ku-english
+1 MAJ101 Reading, Writing and Presentation
+2 MAJ201 Uses of English in India
+3 MAJ301 English Essay and Short Story
+4 MAJ401 English Novel; MAJ402 Literary Criticism up to 1800
+5 MAJ501 Old and Middle English Language and Literature; MAJ502 English Poetry: Sixteenth to Eighteenth Century
+6 MAJ601 English Drama: Sixteenth to Eighteenth Century; MAJ602 English Drama from 1800 to the Present; MAJ603 English Poetry from 1800 to the Present
+7 MAJ701 Tools and Methods of Literary Research; MAJ702 Literary Theory from 1801 to 1950; MAJ703 Indian Literature in Translation
+8 MAJ801 Literary Theory after 1950; MAJ802 World Literature in Translation; MAJ803 Women's Writing; MAJ804 Literature and Other Arts; MAJ805 Literature and Environment
+
+= ku-history | B.A. (Honours) | History | History | Social science | 2023 | ku-history
+1 Major-1.1 History of Early India from the Remote Past to the Late Vedic Period
+2 Major-2.1 Social Formation and Cultural Pattern of the Ancient and Early Medieval World Beyond India
+3 Major-3.1 Ancient India from the Post-Vedic to the Late Gupta Period
+4 Major-4.1 India from the Early Medieval Period to the Fall of the Sultanate and Rise of the Mughals; Major-4.2 Europe in Transition
+5 Major-5.1 History of Mughal India; Major-5.2 Rise of Modern Europe: before and after the French Revolution
+6 Major-6.1 Pre-Colonial India: the European Challenge; Major-6.2 Colonial India till the Great Revolt: Exploitation and Resistance; Major-6.3 Modern Europe: Nationalism to Socialism
+7 Major-7.1 Renascent India: the Struggle for Independence; Major-7.2 Non-European World Beyond India: Move to Modernity; Major-7.3 Europe in War: World Wars to Cold War
+8 Major-8.1 Social and Cultural History of Bengal: Fourteenth to Twentieth Century; Major-8.2 Making of Contemporary India; Major-8.3 Historical Study of the Indian Knowledge System; Major-8.4 Environmental History of India; Major-8.5 History of Women in India
+
+= ku-political-science | B.A. (Honours) | Political Science | Political Science | Social science | 2023 | ku-polsc
+1 Pol-M-T-1 Understanding Political Theory: Concepts
+2 Pol-M-T-2 Understanding Political Theory: Approaches and Debates
+3 Pol-M-T-3 Indian Political Thought (Ancient and Medieval)
+4 Pol-M-T-4 Indian Political Thought (Modern); Pol-M-T-5 Understanding International Relation: Theories and Concepts
+5 Pol-M-T-6 Western Political Thought (Ancient and Medieval); Pol-M-T-7 Government and Politics in India
+6 Pol-M-T-8 Public Administration (Theories and Concepts); Pol-M-T-9 Comparative Government and Politics; Pol-M-T-10 Global Politics and Issues since 1945
+7 Pol-M-T-11 Introducing Political Sociology; Pol-M-T-12 Western Political Thought (Modern); Pol-M-T-13 Foundations of Research Methodology
+8 Pol-M-T-14 Understanding South Asia; Pol-M-T-15 Public Policy; Pol-M-T-16 Methods and Instruments of Data Collection in Social Science Research; Pol-M-T-18 Human Rights in India: Issues and Challenges; Pol-M-T-19 Indian Administration
+
+= ku-education | B.A. (Honours) | Education | Education | Social science | 2023 | ku-education
+1 EDU-M-T-1 Philosophical Foundation of Education
+2 EDU-M-T-2 Psychological Foundation of Education
+3 EDU-M-T-3 Sociological Foundation of Education
+4 EDU-M-T-4 History of Education in Colonial India; EDU-M-T-5 Inclusive Education
+5 EDU-M-T-6 Educational Technology; EDU-M-T-7 Educational Evaluation and Statistics
+6 EDU-M-T-8 Educational Management; EDU-M-T-9 Curriculum Studies; EDU-M-T-10 Teacher Education
+7 EDU-M-T-11 Introduction to Educational Research; EDU-M-T-12 Guidance and Counseling; EDU-M-T-13 Comparative Education
+8 EDU-M-T-14 Contemporary Issues in Education; EDU-M-T-15 Advance Educational Research; EDU-M-T-16 Pedagogy, Andragogy and Assessment; EDU-M-T-17 Artificial Intelligence; EDU-M-T-18 Computer Application in Education
+
+= ku-physical-education | B.A. (Honours) | Physical Education | Physical Education | Social science | 2023 | ku-physed
+1 PED-M-T-1 Introduction and History of Physical Education and Sport
+2 PED-M-T-2 Biological Basis of Physical Education and Sport
+3 PED-M-T-3 Sociological and Psychological Basis of Physical Education and Sport
+4 PED-M-T-4 Yoga Education; PED-M-T-5 Anatomy, Physiology and Exercise Physiology
+5 PED-M-T-6 Management in Sport; PED-M-T-7 Health Education, Fitness and Wellness
+6 PED-M-T-8 Kinesiology and Biomechanics in Physical Education and Sport; PED-M-T-9 Officiating in Physical Education and Sport; PED-M-T-10 Test, Measurement and Evaluation
+7 PED-M-T-11 Theory of Games and Sport; PED-M-T-12 Sports Medicine; PED-M-T-13 Sports Training
+8 PED-M-T-14 ICT in Physical Education and Sport; PED-M-T-15 Instrumentation in Physical Education and Sport; PED-M-T-16 Career Opportunities in Physical Education and Sport; PED-M-T-17 Research Methodology; PED-M-T-18 Statistics in Physical Education

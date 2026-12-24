@@ -1,0 +1,153 @@
+# Units and topics of the papers of wbsu-nutrition. See ../README.md for the format.
+
+= FNTDSC101T/P
+1 | Introduction to Food and Nutrition |  | Foods; Energy giving; Body building and protective; Nutrients; Macro and micro nutrients; Diet and balanced diet; Menu; Health and nutritional status; Malnutrition; Functional food
+2 | Foods, Nutrients and Cooking of food |  | Foods and their nutrient contents; Nutrients present in cereals and millets; Pulses; Nuts and oil seeds; Fruits and vegetables; Milk and milk products; Flesh food; Eggs; Condiment and spices; Salt
+3 | Food energy and energy requirements |  | Energy value of foods; Physical and physiological calories; Bomb calorimeter Energy requirement of an individual; Basal metabolic rate (BMR) BMR; Measurement (direct and indirect); Factors affecting BMR; SDA of foods; Nutritional requirements and Recommended dietary allowances (RDA); Factors affecting RDA; Application of RDA
+4 | Food adjuncts |  | Spices; Condiments; Herbs
+5 | Food Adulteration and colorants |  | Definition and types
+
+= FNTDSC202T/P
+1 | Chemistry of Carbohydrates |  | Carbohydrates; Classification-mono; Di and polysaccharides; Stereoisomerism in carbohydrates; Physical and chemical properties of mono
+2 | Chemistry of Lipids |  | Lipids; Classification; Fatty acids; Triglycerides; Phospholipids; Glycolipids sterols and steroids; Eiconoids; Edible fats and oils; Physical and chemical properties; Hydrogenation and importance of fats in the diet
+3 | Chemistry of Amino Acids and Proteins |  | Proteins; Classification; Protein structure and organization; Primary; Secondary; Tertiary and quaternary structure; Biological value of proteins (BV); Net protein utilization (NPU) and Protein efficiency ratio (PER)
+4 | Dietary Fibers |  | Composition; Health benefits
+5 | Water |  | Water in foods; Water activity; Phase transition of food containing water; Water activity and its influence on quality and stability of foods; Methods for stabilization of food systems by control of water activity
+6 | Select Food groups |  | Cereals; Millets and Pulses; Structure; Composition; Important properties including toxic constituents; Health benefits; Dairy Products –types; Properties and health benefits Flesh foods; Composition and health benefits
+
+= FNTDSC303T/P
+1 | Basics of Meal Planning |  | Principles of meal planning; Food groups and Food exchange list; Factors affecting meal planning and food related behavior
+2 | Nutrition in Adults and Elderly |  | Physiological changes in elderly; RDA and nutritional guidelines dietary management; Nutritional concerns and healthy food choices; Adult men and women; Elderly
+3 | Nutrition during Pregnancy |  | Importance of adequate weight gain during pregnancy; Antenatal care and its schedule; Deficiency of nutrients; Especially energy; Iron; Folic acid; Protein; Calcium; Iodine; Common challenges of pregnancy and their managements
+4 | Nutrition during Lactation |  | Basic idea about physiological aspects of lactation; Nutritional requirements during lactation; Dietary management; Food supplements; Galactagogues; Preparation for lactation
+5 | Nutrition during Infancy |  | Infant physiology relevant to feeding and care; Colostrum; Composition and importance; Breastfeeding; Principles; Procedure; Advantages; Initiations; Exclusive breastfeeding; Weaning
+6 | Nutrition for Children and Adolescents |  | Growth and development in children; Nutritional guidelines; Nutritional concerns and healthy food choices; Preschool children; School children; Adolescents
+
+= FNTDSC404T/P
+1 | GI system |  | Structure and function of different segments of GI tract and associated glands
+2 | Blood and Body Fluids |  | Blood and its composition; Morphology; Formation and functions of formed elements; Blood groups and its importance in transfusion; Hazards of mismatch blood transfusion; Mechanism of blood coagulation; Hemoglobin-structure and function; Extra cellular fluid; Lymph
+3 | Cardiovascular System |  | Structure of heart; Artery; Vein and capillary; Properties of cardiac muscle; Cardiac cycle; Cardiac output; Heart rate; Heart sounds; ECGnormal and abnormal; Systemic and pulmonary circulation
+4 | Respiratory System |  | Structure of lungs; Alveoli and airways; Respiratory volumes and capacities Mechanics of breathing; Oxygen and carbon dioxide transport; Neural and chemical control of breathing
+5 | Renal Physiology, Skin and Body Temperature |  | Anatomy of renal system; Kidney; Ureter; Urethra and urinary bladder; Nephron; Structure; Juxtaglomerular apparatus; GFR and GFI; Tubular functions; Urine formation
+
+= FNTDSC405T/P
+1 | Enzymes |  | Definition and structure; Enzyme substrate interaction; Enzyme kinetics; Michaelis Menten constant (Km); Enzyme inhibition; Factors regulating enzyme activities; Isoenzymes; Proenzymes; Ribozymes; Abzymes
+2 | Carbohydrate Metabolism |  | Glycolysis; Glycogen metabolism; Metabolism of pyruvate; Outline of pentose phosphate pathway; Anaplerotic reactions; Gluconeogenesis and its importance
+3 | Lipid Metabolism |  | Fatty acid synthesis and de novo biosynthesis of fatty acid; Regulation and mechanism of chain elongation; Metabolism of cholesterol; Control and pathophysiological importance; Β-oxidation of fatty acids
+4 | Amino acid Metabolism |  | Essential amino acids; Transamination; Deamination; Trans methylation; Decarboxylation; Glucogenic and ketogenic amino acids; Outline of urea cycle
+5 | Biological oxidation |  | Mitochondrial electron transport chain; High energy phosphate bond; Formation of ATP
+
+= FNTDSC406T/P
+1 | Introduction to Community |  | Factors affecting health of the Community
+2 | Assessment methods |  | Nutritional assessment of human; Clinical findings; Nutritional anthropometry biochemical tests; Biophysical methods
+3 | Nutritional anthropometry |  | Need and importance; Standard for reference; Techniques of measuring height; Weight; Head; Chest and arm circumference; Interpretation of these measurements; Growth & Development; Factors affecting growth and development; Use of growth charts
+4 | Diet survey |  | Concept and importance; Methods of dietary survey; Interpretation; Concept of consumption unit; Individual and total distribution of food in family; Adequacy of diet in respect to RDA; Concept of family food security
+5 | Clinical Signs |  | Need and importance; Identifying signs of PEM; Vitamin A deficiency and iodine deficiency; Interpretation of descriptive list of clinical signs; Nutritional anaemia; Nutritional Monitoring and Surveillance; Procedure; Importance
+6 | Agencies and Programmes |  | International; National; Regional agencies and organizations; National nutritional intervention programmes to combat malnutrition; ICDS; Midday meal; Special nutrition program; National programs for prevention of anemia; Vitamin A deficiency and Iodine deficiency disorders
+
+= FNTDSC407T/P
+1 | Food groups |  |
+2 | Dietary guidelines |  | Nutritive values as a basis for classification of food; Recommended Daily Allowances (RDA); Dietary guidelines for Indians and food pyramids
+3 | Menu Planning |  | Rationale for menu planning; Factors affecting food choice; Nutritional factors other factors; Exchange list and food composition tables for menu planning; Steps in the development of exchange list; Factors to be considered when planning the regular balanced diet; Adequacy; Balance caloric control; Moderation; Variety and aesthetics
+4 | Basics of diet therapy |  | Basic concepts of diet therapy; Nutrient modifications
+5 | Diet for healthcare |  | Team approach to healthcare; Assessment of Patients' needs; Intersectoral coordination
+6 | Routine Hospital Diet |  | Routine Hospital Diets; Regular; Light; Soft; Fluid; Parenteral and enteral feeding
+
+= FNTDSC508T/P
+1 | Microorganisms and food materials |  |
+2 | Factors affecting growth of Microorganisms |  |
+3 | Spoilage |  | Factors responsible; Chemical changes taking place
+4 | Microbiology of Primary Food commodities |  | Milk; Meat; Fish; Plant products
+5 | Fermented and Microbial Foods |  | Fermented milk; Yoghurt; Cheese; Vinegar; Fermented vegetablessauerkraut and kimchi; Mould fermentations-tempeh; Soy sauce
+
+= FNTDSC509T/P
+1 | Physiology of excitable cells |  | Muscle energetic; Isometric and isotonic muscle contraction; Structure of nerves; Nerve impulse and its conduction; Synapse and Neuromuscular junctions; Synaptic transmission; Neutrotrophins
+2 | Nervous System |  | Brief anatomy of Brain and spinal cord; Central and Peripheral nervous system Reflexaction and Reflex arc; Outline of functions of cerebrum; Cerebellum; Hypothalamus; Autonomic nervous system; Sympathetic and parasympathetic nervous system; Sensory physiology; Sensory Receptors as biotransducers; Brief outline of the special senses
+3 | Reproductive system |  | Structure of ovary; Fallopian tubule and uterus; Oogenesis and ovulation; Changes during menstrual cycle; Placenta; Hormonal control of pregnancy; Parturition; Lactation; Structure of testis; Prostrate and seminal vesicle
+4 | Endocrine system |  | Structure; Hormones and functions of pituitary; Thyroid; Parathyroid; Adrenal gland and pancreas; Hypothalamus as an endocrine gland; Gastrointestinal hormones; Growth factors; Diabetes Mellitus Definition; Etiology
+
+= FNTDSC510T/P
+1 | Life style disorder |  | Introduction; Etiology; Management
+2 | Diabetes Mellitus |  | Role of artificial sweeteners; Overview of special conditions; Diabetes in Childhood; Pregnancy; Role of Nutrition Education; Role of Nutrition in Prevention
+3 | Cardiovascular diseases Prevalence, incidence |  | Cardiovascular diseases Prevalence; Incidence; Mortality with special reference to Indian situation; Patho-physiology and Management of Atherosclerosis; Endothelial dysfunction; Thrombosis; Angina Pectoris; Congestive cardiac failure; Stroke; Hyper-lipidemia classification
+4 | Obesity and Overweight |  | Body weight components; Classification of obesity
+5 | Nutritional management of metabolic disease |  | Gout; Role of proteins and purine; Etiology; Symptoms and complications; Dietary management
+6 | Nutrition and respiratory health |  | Physiology and functions of the respiratory system; Nutritional management of Asthma
+7 | Nutritional management in cancer (Oral and colon) |  | Cancer; Pathogenesis and progression of cancer; Symptoms; Diagnosis; Cancer therapies; Nutritional implications; Dietary management
+8 | Arthritis and Osteoporosis |  | Etiology dietary treatment in arthritis and osteoporosis
+
+= FNTDSC511T/P
+1 | Chemistry |  |
+2 | Properties |  | Food sources of plant and animal origins; Daily requirements in humans including variations with sex; Special conditions; Absorption(factors affecting and bioavailability); Functions (including mechanism of actions) in human system; Deficiency symptoms
+
+= FNTDSC612T/P
+1 | Basics of Cell Biology Structure and basic functions of animal cell organelles, Structure |  | Functions of plasma membrane; Role of membrane in transport and communications; Importance of cell junctiontight; Gap and desmosome; Types of human tissue-location; Structure and functions; Structure of muscles; Bones; Teeth and joints
+2 | Basics of Molecular Biology |  | Nucleotides and Nucleic Acids; Genes and Chromosomes; Metabolism of DNA and RNA (basics only)
+3 | Genetics including Nutrigenomics |  | Inborn errors of metabolism; MSUD; Glycogen storage disorders; Galactosemia
+4 | Basics of Immunology |  | Immune system Cells and Organs of the immune system; Innate and Acquired Primary and secondary immune response; Active and Passive; Antigen; Antibody; Haptens; Adjuvants
+5 | Antibody production -processing and presentation of antigen, MHC |  | Antibody production -processing and presentation of antigen; Humoral immune response; Cell mediated immunity; Formation; Maturation and activation of B and T cells; Immune effectors systemcytokines complement system; K cells and NK cells; Cell mediated effectors response; Interferons; Immuno pathology
+6 | Immunization |  | Host defences and immunity; Immunizing agents; National immunization schedule; Importance; Immunization in adults and travellers
+
+= FNTDSC613T/P
+1 | Food borne diseases |  |
+2 | Food Hazards and Significance of Food borne diseases |  |
+3 | Bacterial Agents of Food borne Illness |  | Bacillus cereus; Clostridium botulinum; Clostridium perfringens; Listeria monocytogenes; E coli; Salmonella; Shigella; Yersinia enterocolitica
+4 | Non bacterial agents of food borne diseases |  | Helminths; Nematodes; Protozoa; Toxigenic algae and fungi
+5 | Food borne disease due to naturally occurring toxicants |  | Lathyrism; Dropsy
+6 | Food borne viruses |  | Hepatitis A and E
+
+= FNTDSC614T/P
+1 | Public health |  | Definition of public health; Current challenges; Concepts of Epidemic; Pandemic; Endemic Dimensions of health
+2 | Community health care |  | Health care of the community; Health care delivery; Health care system; Primary health care in India; Indian public health standards for subcenters; PHCs; Community health centers
+3 | Sanitation and Hygiene |  | Hygiene and sanitation; Contamination; Control methods using physical and chemical agents; Use of preservatives; Pest control management; Personal hygiene
+4 | Community water management |  | Importance of water to the community; Sources of water; Concept of water pollution; Purification of water in small land largescale; Drinking water handling and safe drinking water; Potable water
+5 | Community waste management |  | Types and methods of disposal of wastes; Sewage disposal and treatment; Management of hazardous including bio medical waste
+6 | Air pollution |  | Source of air pollution; Factors of air pollution; Indoor air pollution; Monitoring of air pollution; Effects; Prevention and control of air pollution
+7 | Basics of Epidemiology |  | Aims of epidemiology; Diseases; Prevention and Control
+
+= FNTDSC615T/P
+1 | Chemistry |  | Food sources of plant and animal origins; Daily requirements in humans including variations with sex; Special conditions; Absorption; Functions (including mechanism of actions) in human system; Deficiency symptoms; Conditions arising out of excess or inadequate consumption for iron; Calcium; Phosphorous; Sodium
+2 | Planning and formulation of cost effective nutritious/supplementary recipe for patients with challenges |  |
+3 | Planning and formulation of cost effective nutritious/supplementary recipe for patients suffering from dehydration |  |
+
+= FNTDSC716T/P
+1 | Introduction to Food Service Management |  | Introduction to food service industry in India; Different types of food service establishments; Characteristics and function; Factors contributing to the growth of food service industry; Sectors of food service industry; Food service operations; Environmental factors influencing food service operations; Styles of food service
+2 | Planning a Food Service Unit; layout design, planning of different work areas |  |
+3 | Food Production and Menu Planning |  | Food production methods; Food production process; Cooking methods Menu planning; Importance of menu; Factors affecting menu planning; Menu planning for different kinds of food service units; Food Purchase and Storage; Quantity Food production; Standardization of recipes; Quantity food preparation
+4 | Resources of food service establishments |  | Food and beverage staff; Organization structure; Food service staff characteristics; Food service equipment; Food and beverage pricing; Revenue management
+5 | Management of Human Resources in Food Service Establishments |  | Recruitment; Selection; Induction; Employee facilities and benefits; Training; Safety at work
+6 | Management of mobile food units; cloud kitchen |  |
+
+= FNTDSC717T/P
+1 | Introduction to Statistics |  | Application of statistics in Food and Nutrition; Population; Sample parameters; Variables
+2 | Data Representation |  | Textual; Tabular and graphical representation; Frequency distribution; Frequency polygon; Histogram; Column and pie diagram
+3 | Measures of Central tendency |  | Means; Median; Mode
+4 | Measures of Dispersion |  | Range; Standard deviation; Standard errors
+5 | Distributions |  | Probability and nonprobability distributions; Skewness; Kurtosis; Confidence interval
+6 | Testing of hypothesis |  | Null hypothesis; Alternative hypothesis; Level of significance; One tail and two tail tests; Type I and type II error; T tests i for significance of difference between means; Chisquare tests
+7 | Management of epidemiological data of different sources |  | Vital statistics
+
+= FNTDSC818T/P
+1 | Introduction to Research |  | Research process; Steps in Research; Criteria of good research; Research Methodology; Meaning; Types of research; Research approaches and scientific methods
+2 | Research problem |  | Definition and identification of a research problem; Selection of research problem
+3 | Study design |  | Meaning and needs of design; Important concepts relating to research design; Variables experimental and control groups; (Use examples from epidemiology and clinical trials); Different research designsexploratory; Descriptive; Analytical and diagnostic (epidemiology and clinical trials); Pilot studies; Qualitative vs quantitative research
+4 | Preparation of report |  | Graphical and diagrammatic presentation; Interpretation of data; Precaution in interpretation; Report writing; Significance of report writing; Steps in writing report; Types of reports
+5 | Basics of Research and Publication Ethics |  |
+
+= FNTDSC819T/P
+1 | Basics of Diet Counselling |  | Meaning and significance of diet counselling; Individual, group and family counselling; Counselling process; Communication process; 24-hour dietary recall; Dietician as part of the medical team
+2 | Foundation of Counselling |  | Attention; Motivation and emotion; Personality; Ethical principles of counselling; Special areas of counselling
+3 | Counselling Skills |  | Psychoanalytic approach; Behaviouristic approach; Rapport building skills; Attending and listening skills; Empathy; Brainstorming
+4 | Diet Counselling at Hospital and Community Level |  | Role of counselling in hospital and community; Health camps and patient feedback; Counselling for obese people; Counselling for diabetics; Counselling for mother and child care; Patient follow up
+
+= FNTDSC820T/P
+1 | Diseases of Esophagus and stomach |  | Esophagitis (GERD); Dyspepsia; Peptic ulcer; Gastritis; Gastrectomy; Dumping syndrome; Intestinal diseases; Flatulence; Diarrhea; Constipation
+2 | Malabsorption syndrome |  | Celiac disease (Tropical sprue); Steatorrhoea; Intestinal Brush border diseases; Protein losing enteropathy
+3 | Diseases of Gall bladder and pancreas |  | Pathophysiologic changes
+4 | Liver diseases |  | Pathophysiology; Progression of liver disease; Role of specific nutrients and alcohol in liver diseases; Viral hepatitis; Cirrhosis of Liver; Hepatic encephalopathy; Wilsons disease; O Nutrition Management of Renal Disease; Etiology and pathogenesis; Clinical and metabolic manifestations Diagnostic tests
+
+= FNTDSC821T/P
+1 | Introduction to Entrepreneurship |  | Types of Entrepreneurship in Food and Nutrition
+2 | Entrepreneurial Development |  | Case studies of successful entrepreneurs; Exercises on ways of sensing opportunities sources of idea; Creating efforts; Entrepreneurial skill assessment test; Techniques of development of entrepreneurial skills; Positive self image and locus of control
+3 | Food Business Management |  | Case studies of Food Processing Business and its aspects; Business opportunity Identification and Assessment techniques; Business Idea Generation and evaluation exercise; Market Assessment study Analysis of competitive situation; SWOT Analysis for business and for competitors; Preparation of business plan; Preparation of project report; Methods of Arrangement of inputs; Finance and material; Tax planning
+4 | Personality development and communication skills |  | Communication skills and Personality Development; Intra personal communication and Body Language; Inter personal Communication and Relationships; Leadership Skills; Team Building and public speaking; Corporate Grooming; Dressing Etiquette; Preparing for Interview; Emotional Quotient

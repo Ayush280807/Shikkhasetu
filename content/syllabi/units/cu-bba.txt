@@ -1,0 +1,83 @@
+# Units and topics of the papers of cu-bba. See ../README.md for the format.
+
+= BBAA101CC1
+1 | Basic forms of Business Ownership; Special forms of ownership |  | Franchising; Licensing; Leasing; Choosing a form of Business ownership; Corporate Expansion; Mergers and a cquisitions; Diversification; Forward and backward integration; Joint ventures; Strategic alliance
+2 | Overview of Planning |  | Types of Plans & The planning process; Decision making; Process; Types Control; Function; Process and types of Control; Principles of organizing; Common organizational structures; Delegation & Decentralization; Factors affecting the extent of decentralization
+3 | Importance of organizational Behaviour. Perception and Attribution |  | Nature; Process; Personality; Trait Theory Learning; Motivation; Concepts and their applicatio n; Need; Content & Process theories; Contemporary Leadership issues
+
+= BBAA201CC2
+1 | Definition of Statistics |  | Importance and scope of Mathematics and Statistics; Business decisions; Limitations; Primary and Secondary data; Methods of data collection; Tabulat ion of data; Graphs and charts; Frequency distributions; Diagrammatic presentation of frequency distributions
+2 | Measures of Central Value |  | Characteristics of an ideal measure; Measures of Central Tende ncy-mean; Median; Mode; Harmonic mean and geometric mean; Merits; Limitations and Suitability of averages; Relationship between averages; Measures of Dispersion; Meaning and Significance
+3 | Correlation Analysis |  | Meaning and significance; Correlation and Causation; Types of correlation; Methods of studying simple correlation; Scatter diagram; Spearman's Rank correlation coefficient; Regression vs. Correlation; Linear Regression; Regression lines (Xon Y, YonX)
+4 | Analysis of Time Series |  | Meaning and significance; Utility; Components of time series; Models (Additive and Multiplicative); Measurement of trend; Method of least squares; Parabolic trend and logarithmic trend
+
+= BBAA301CC3
+1 | Introduction to Financial Accounting |  | Accounting as an Information System; Importance; Scope; Limitations; Users of Accounting Informatio n; Generally Accepted Accounting Principles; Accounting Equation; Recording Transactions in General Journal; Overview of Subsidiary
+2 | Preparation of -Trading Account |  | Profit & Loss Account and -Balance Sheet; Accounting cycle from journal to balance sheet and its continuity over the years
+3 | Depreciation Accounting |  | Revenue Recognition; Methods of charging Depreciation; Straight-line Method; Written-down-value Method; Inventory valuation (LIFO, weighted Avg. Cost) Revenue recognition
+4 | Introduction to International Financial Reporting Standards |  | Introduction to International Financial Reporting Standards (IFRS) and Ind; IFRS; Concept and need; Ind; Convergence; Benefits and applicability to different class of entities; Conceptual Framework (theoretical part only)
+
+= BBAA302CC4
+1 | Introduction |  | Definition of Costing; Installing a Cost Accounting System; Essentials of a good Cost Accounting System; Cost concepts; Terms and classification of costs; Cost; Cost object; Cost units and Cost Centres; Types of costs; Classification of costs- Direct-Indirect
+2 | Material Costs Purchase of materials |  | Purchase procedure; Documentation; Determination of material purchase costs; Storage of materials; Need for storage; Location and types; Functions of a storekeeper; Requisition; Receipt; Issue and transfer of materials
+3 | Labour cost |  | Idle time (causes and treatment in Cost Accounting); Overtime (its effect and treatment in Cost Accounting); Labour turnover (Causes, impact and methods of calculating labour turnover); Main Principles for sound system of wage incentive schemes; Labour utilisation; System of Wage Payment and Incentives (Halsey, Halsey-weir, Rowan and Efficiency based); System of Incentive Schemes for Indirect Workers; Component of wages cost for costing purpose
+4 | Overhead |  | Classification of Overhead- Functional and Behavioural; Manufacturing Overheads; Allocation and apportionment of Overhead; Absorption of Overhead; Blanket and Departmental rate; Various methods of absorption and their applications; Under absorption/over absorption of overheads and their treatment; Administration and Selling & Distribution Overheads and their charging
+
+= BBAA401CC5
+1 | Nature of Financial Management |  | Finance and related disciplines; Scope of Financial Management; Profit Maximization; Wealth Maximization; Traditional and Modern Approach; Functions of finance; Finance Decision; Investment Decision; Dividend Decision; Organisation of finance function
+2 | Long -term investment decisions |  | Capital Budgeting; Principles and Techniques; Nature and meaning of capital budgeting; Estimation of relevant cash flows and terminal value; Evaluation techniques; Accounting Rate of Return; Net Present Value; Internal Rate of Return & MIRR; Net Terminal Value; Profitably Index Method
+3 | Capital Structures |  | Approaches to Capital Structure Theories; Net Income approach; Net Operating Income approach; Modigliani- Miller (MM) approach; Traditional approach; Capital Structure and Financial Distress; Trade-Off Theory; Dividend Policy Decision; Dividend and Capital; Irrelevance of dividends
+4 | Working Capital Management |  | Management of Cash; Preparation of Cash Budgets (Receipts and Payment Method only); Cash management technique; Receivables Management; Cash Discount; Debtors Out standing and Ageing Analysis; Costs; Collection Cost; Capital Cost; Default Cost
+
+= BBAA402CC6
+1 | Human Resource Management |  | Functions; Roles; Knowledge; Skill; Ability & competencies; HRD-definition; Goals and challenges; Changing environment of HRM –globalization; Cultural environment
+2 | Human Resource Planning |  | Process; Forecasting demand & supply; Human Resource In formationS ystem (HRIS) succession planning; Job analysis– Uses; Methods; Job description & Job specifications; HR accounting and Human Resource Development (HRD) audit concept; Recruitment; Selection & Orientation; Internal & external sources
+3 | Training |  | Needs; Systematic approach to training; Methods of training; Management development; Concept & Methods; Performance management system; Uses of performance appraisal; Performance management methods; Factors that distort appraisal
+4 | Industrial Relations |  | Introduction to Industrial Relations; Trade unions role; Types functions; Problems; Industrial disputeconcept; Causes & machinery for settlement of disputesgrievance; Concepts; Causes & grievance redressal machinery; Discipline-concept; Aspect of discipline & disciplinary procedure
+
+= BBAA403CC7
+1 | Introduction to Production & Operations Management |  | Need; Responsibilities; Key decision so fOM; Goods vs. services; Operations as a key functional area in an organisation; Operation Strategies- Definition; Relevance; Strategy formulation process; Order qualifying and order winning attribute Maintenance Management
+2 | Forecasting-Definition |  | Forecast error; Scheduling; Operation scheduling; Goals of short term scheduling; Job sequencing (FCFS, SPT, EDD, LPT, CR)& Johnson'sruleontwo machines; Ganttcharts
+3 | Process Selection |  | Characteristics that influence the choice of alternative processes (volume and variety); Type of processesjobshop; Batch; Mass and continuous; Product-process design Matrix and Services design matrix; Technology issues in process design; Flexible manufacturing systems (FMS); Computer integrated manufacturing (CIM); Layout Decision
+4 | Aggregate Planning |  | Nature; Strategies of aggregate planning; Statistical Quality control; Variations in process (common & assignable causes); Control charts; Variable measures mean
+
+= BBAA404CC8
+1 | Introduction |  | Nature; Scope and Importance of Marketing; Evolution of Marketing; Core marketing concepts; Company orientation; Production concept; Product concept; Selling concept; Marketing concept; Holistic marketing concept
+2 | Segmentation, Targeting and Positioning |  | Levels of Market Segmentation; Basis for Segmenting Consumer; Markets; Difference between Segmentation; Targeting and Positioning
+3 | Product & Pricing Decisions |  | Concept of Product Life Cycle (PLC); PLC marketing strategies; Product Classification; Product Line Decision; Product Mix Decision; Branding Decisions; Packaging & Labelling; New Product Development; Pricing Decisions; Determinants of Price
+4 | Promotion Mix |  | Factors determining promotion mix; Promotion al Tools; Basics of Advertisement; Sales Promotion; Public Relations & Publicity and Personal Selling; Place (Marketing Channels); Channel functions; Channel Levels; Types of Intermediaries; Types of Retailers
+
+= BBAA501CC9
+1 | Elementary Transportation |  | Formulation of Transport Problem; Solution by N.W. Corner Rule; Least Cost method; Vogel's Approximation Method (VAM); Modified Distribution Method; Hungarian Method
+2 | Network Analysis |  | Construction of the Network diagram; Critical Path-float and slack analysis (Total float, free float, independent float); PERT; Project Time Crashing
+3 | Decision Theory |  | Payoff Table; Opportunity Loss Table; Expected Monetary Value; Expected Opportunity Loss; Expected Value of Perfect Information and Sample Information Markov Chains; Predicting Future Market Shares; Chapman Kolmogrov equation; Introduction to Game Theory; Pay off Matrix- Two person Zero Sum game; Pure strategy
+
+= BBAA502CC10
+1 | Measurement of macroeconomic variables |  | National Income Accounts; Gross Domestic Product; National Income; Personal and Personal dispos able income; Classical theory of income and employment; Quantity Theory of Money; Cambridge version; Classical aggregate demand curve; Classical theory of interest rate; Effect of fiscal and monetary policy
+2 | Keynesian theory of Income and employment |  | Simple Keynesian model components of aggregate demand; Equilibrium income; Changes in equilibrium; Multiplier ( investment, Government expenditure, lump sum tax, foreign trade); Effect of fiscal and monetary policy; Crowding out; Composition of output; Policy mix; Policy mix in action; ISLM model
+3 | Money |  | Functions of money; Quantity theory of money; Determination of money supply and demand; H theory of money multiplier; Indicators and instruments of monetary control; Inflation; Meaning; Demand and supply side factors; Consequences of inflation; Antiinflationary policies
+4 | Open Economy |  | Brief introduction to BoP account; Market for foreign exchange and exchange rate; Monetary and fiscal pol icy in open economy; Systems of exchange rates fixed adjusted pegflexible; Role of monetary authority in these cases
+
+= BBAA503CC11
+1 | Accounting for Shares & debenture Issue of Shares |  | Issue; Forfeiture reissue; Issue other than in cash consideration and issue to the promoters; Pro-rata issue of shares; Issue of debentures; Sweat equity; Right and Bonus Share; Rules; Accounting; Underwriting of shares and debentures
+2 | Buy back and Redemption |  | Buy Back of Securities; Meaning; Rules and Accounting; Redemption of Preference Shares–Rules and Accounting (with and without Bonus Shares); Redemption of Debenture; Important Provisions; Accounting for Redemption; Bylot; Held as Investment and Use of Sinking Fund
+3 | Company Final Accounts Introduction to Schedule III; Treatment of Tax |  | Transfer to reserve; Dividend (out of current profit, out of past reserve); Preparation of Statement of Profit & Loss and Balance Sheet; (tax on net profit without recognizing deferred tax)
+4 | Valuation Goodwill |  | Valuation using different methods; Average; Profit; Super Profit; Capitalisation and Annuity; Shares–Valuation using different methods; Asset approach; Earnings approach; Dividend Yield; Earnings-Price
+
+= BBAA601CC13
+1 | The Indian Contract Act, 1872 | 20 | General principles of contract 18 Contract; Meaning; Characteristics and types; Essentials of a valid contractoffer and acceptance; Consideration; Capacity of parties; Consent; Legality of object; Void and Voidable agreements -definition; Types/elements and rules
+2 | The Sale of Goods Act, 1930 |  | Meaning and difference between sale and agreement to sell; Conditions and warranties; Transfer of ownership in goods including sale by a non-owner; Performance of contract of sale; Caveat Emptor (concept only); Unpaid seller; Meaning; Rights of an unpaid seller against the goods and the buyer
+3 | A. The Partnership Act, 1932 |  | Rights and types; Partnership -definition; Features and types; Registrationconcept and procedure; Dissolution of firmconcept and procedure B. The Limited Liability Partnership Act; Advantages and Disadvantages of LLP; Procedure to Form LLP
+4 | Consumer Protection Act, 2 | 19 | Complainant; Complaint; Consumer; Consumer dispute; Goods and services; Unfair trade practices; Consumer protection councilscomposition
+
+= BBAA602CC14
+1 | Introduction to Management Accounting |  | Meaning, nature and scope; Comparison with cost accounting; Comparison with financial accounting
+2 | Cost-Volume-Profit Analysis and Decision Making |  | Contribution; Profit-volume ratio; Margin of safety; Break-even point; Key factor; Relevant costs; Pricing; Make or buy
+3 | Budgetary Control and Responsibility Accounting |  | Types of budgets; Fixed and flexible budgeting; Cash budget; Responsibility centers; Divisional performance; Transfer pricing
+4 | Standard Costing and Variance Analysis |  | Meaning and limitations of standard costing; Material variance; Labour variance; Target costing; Life cycle costing; Quality costing; Activity based costing
+
+= BBAA603CC15
+1 | Income tax concepts |  | Previous Year; Assessment Year; Person; Assessee; Income (including agricultural income); Residential Status and their incidence of tax; Gross Total Income; Total Income; Income which do not form part of total income; Tax Evasion
+2 | Computation of Income for House Property |  | Income under the head Salary; Profits and gains from Business or Profession; Capital gains and Income from other sources
+3 | Clubbing of Income |  | Set-off and carry-forward of losses; Computation of total income and tax liability of an individual and Business Units; Procedure for assessment; E-filing of return; Introduction to the concept of Goods and Services Tax
+4 | Meaning of Tax Planning and Management |  | Nature; Scope and justification of corporate tax planning; Computation of taxable income and tax liability of companies; Minimum Alternative Tax; Introduction to tax planning with reference to financial decisions

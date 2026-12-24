@@ -1,0 +1,143 @@
+# Units and topics of the papers of wbsu-economics. See ../README.md for the format.
+
+= ECODSC101T
+1 | Exploring the subject matter of Economics | 6 | Why study economics? Scope and method of economics; Economic problem; Scarcity and choice; Distinction between Microeconomics and Macroeconomics; How to produce and how to distribute output; Basic competitive model; Prices; Property rights and profits; Incentives and information; Rationing
+2 | Supply and Demand | 16 | How Markets work; Markets and Welfare; Markets and Competition; Determinants of individual demand/supply; Demand/supply-schedule and demand/supply curve; Market versus individual demand/supply; Shifts in the demand/supply curve; Demand and supply together; How prices allocate resources; Elasticity and its application
+3 | The Households | 18 | Consumption decision; Budget constraint; Consumption and income/price changes; Demand for all other goods and price changes; Properties of indifference curves; Consumer's optimum choice; Income and substitution effects (Hicks & Slutsky); Ordinary and Compensated demand curves; Inferior goods and Giffen goods; Price consumption and Income consumption curves
+4 | Production and Cost | 12 | Production function; Total; Average and Marginal products; Isoquants and economic regions of production; Cost minimization and expansion path; Elasticity of substitution; Economies of scale; Cobb Douglas; Fixed coefficient and CES functions; Short run and long run costs
+5 | Market Structure | 8 | Different types of market structures- Perfect competition; Monopoly; Monopolistic Competition and Oligopoly (concepts only)
+
+= ECODSC202T
+1 | Introduction to Macroeconomics and National Income Accounting | 16 | Basic issues studied in macroeconomics; Measurement of gross domestic product; Different methods of calculating National Income; NI- Where it comes from and where it goes–The circular flow of income; Measurement of cost of living–CPI; GDP deflator; Measuring joblessness– Unemployment rate; Unemployment and GDP– Okun's Law; National income accounting for an open economy; Balance of payments
+2 | Money | 12 | Functions of money; Quantity theory of money; Determination of money supply and demand; Tools of monetary policy; Seigniorage -The revenue from printing money
+3 | Inflation | 8 | Inflation and its social costs; Demand Pull andCost Push inflation; Hyperinflation; Anti-inflationary policies; Inflation and Interest Rates- Fisher Effect
+4 | The Closed Economy in the Short Run | 24 | Classical and Keynesian systems (difference in concepts); Simple Keynesian model of income determination; Multipliers; Fiscal and Monetary Multipliers
+
+= ECODSC303T
+1 | Preliminaries | 10 | Sets and set operations; Relations; Functions and their properties; Number systems; Set Theory; Definition of a set and discussion of related concepts; Set types; Operations on sets; Nested sets
+2 | Simultaneous Linear Systems and Related Applications of Matrix Algebra | 10 | Vector spaces; Algebraic and geometric properties; Scalar products; Norms; Orthogonality; Linear transformations; Properties; Matrix representations and elementary operations; Systems of linear equations and their solution sets; Determinants
+3 | Single-variable optimization | 12 | Geometric properties of functions; Convex functions; Distinction between concave and convex functions; Characterizations and applications; Local and global optima (maxima and minima); Applications; Equilibrium under cardinal utility theory; Maximization of Revenue and Profit; Minimization of cost of production in short run
+4 | Multi-variable optimization | 12 | Free and constrained optimization; Static optimization problems; Applications Applications; Equilibrium under cardinal and ordinal utility theory; Maximization of Profit in perfect market form; Minimization of cost of production in long run
+
+= ECODSC404T
+1 | Consumer Theory Revisited | 20 | i Application of indifference curve approach; Describing Risk; Preferences towards risk; Reducing risk
+2 | Market Structure | 12 | Perfect Competition; Features; Short run and long run equilibrium of the firm; Short run supply function; Industry equilibrium; Long run industry supply with or without external economies or diseconomies
+3 | Imperfect Market Structure | 20 | Monopoly i Monopoly and anti-trust policy; Government policies towards competition; Sources of monopoly power; Index of monopoly power; Equilibrium with single plant; Multiple plants; Constrained revenue maximisation; Natural monopoly; Dead-weight loss of Monopoly iii Price discrimination; Peak-load pricing
+
+= ECODSC405T
+1 | The classical system | 12 | Classical view of macroeconomics in respect of the determination of employment; Output and prices; Say's law and Walras' law–The dichotomy between the real sector and monetary sector; Neutrality of money
+2 | The Complete Keynesian model | 16 | Determination of equilibrium– wage rigidity; Money illusion; Comparison with the Classical system–price flexibility–Real balance effect
+3 | Inflation, Unemployment and Expectations | 16 | i Phillips curve; Adaptive and rational expectations; Policy ineffectiveness debate ii Aggregate supply and Phillips curve; Inflation; Unemployment and Phillips curve Shift of Phillips curve; Phillips curve; Expectations and Inflation Inertia; Disinflation and sacrifice ratio; Rational expectations and Painless Disinflation; Natural Rate Hypothesis
+4 | Open Economy Models | 16 | Short-run open economy models; Mundell-Fleming model; Exchange rate determination; Purchasing power parity; Asset market approach; Dornbusch's overshooting model; Monetary approach to balance of payments; International financial markets
+
+= ECODSC406T
+1 | Basic concepts | 4 | Population and sample; Parameter and statistic; Data Collection; Primary and secondary data; Methods of collection of primary data; Presentation of Data; Univariate frequency distribution; Cumulative frequency; Graphic and diagrammatic representation of data
+2 | Measures of Central tendency | 12 | Mean; Median; Mode and other quartile measures; Geometric mean; Harmonic mean; Relative merits and demerits
+3 | Measures of Dispersion | 8 | Absolute and relativerange; Mean deviation; Standard deviation; Coefficient of variation; Quartile deviation; Merits and demerits
+4 | Measures of Skewness and Kurtosis; Interpolation | 8 | Moments- Central moments & Non-central moments- Skewness & kurtosis
+5 | Bivariate frequency distribution | 12 | Simple Correlation; Scatter diagram; Simple correlation coefficient; Probable error of correlation coefficient; Spearman's rank correlation coefficient; Partial and multiple correlation; Regression Analysis; Properties of linear regression; Explained and unexplained variation regression in bivariate frequency distribution
+6 | Time series | 8 | Meaning; Components of time series and their measurement; Measurement of trend and statistical fluctuations; Two variable linear curve fitting analysis
+7 | Index Numbers | 8 | Meaning; Methods of construction (Price and quantity Index Numbers); Problems in the Construction of Index Numbers; Tests for index Numbers; Chain based Index; Cost of Living Index Number; Wholesale Price Index
+
+= ECODSC407T
+1 | Basic concepts of development | 12 | Different concepts of development –Sustainable development; Participatory development; Inclusive development; Human development; Construction and interpretation of HDI; Gender Development Index–Gender Empowerment Measure
+2 | Persistence of Underdevelopment and Strategies of Development | 24 | Hirschman model; Choice of technique and investment criteria; Harris-Todaro model
+3 | Poverty and Inequality | 20 | Meaning of inequality; Inequality measures; Lorenz Curve; Range; Coefficient of variation; Gini-coefficient; Poverty; Relative and absolute deprivation with respect to income; Poverty line; Poverty measures –Head count ratio
+4 | Globalization | 4 | Globalization in historical perspective-Brettonwoods and its aftermath; Economics and politics of multilateral agreements
+
+= ECODSC508T
+1 | Market Structure | 20 | Oligopoly and Strategic Behaviour of Firms; Conjectural Variation & Reaction functions; Analysis of Cournot & Stackelberg; Collusive Oligopoly & Prisoners' dilemma in cartel stability; Nash equilibrium of game
+2 | Market Failure | 12 | Externalizes
+3 | Input Markets | 16 | Firm demand & industry demand; Adding up problem; Collective bargaining & exploitation; Rent & Quasi-rent
+4 | General Equilibrium, Efficiency and Welfare | 12 | Equilibrium and efficiency under pure exchange and production; Conditions of Pareto optimality; Overall efficiency and welfare economics
+
+= ECODSC509T
+1 | Economic Growth | 20 | Harrod-Domar model; Solow model; Golden rule; Technological progress and elements of endogenous growth
+2 | Microeconomic Foundations | 32 | Consumption; Keynesian consumption function; Fisher's theory of optimal intertemporal choice; Life-cycle; Duesenberry's relative income hypothesis and permanent income hypotheses; Rational expectations and random-walk of consumption expenditure; Investment; Determinants of business fixed investment; Residential investment and inventory investment; Tobin's q
+3 | Schools of Macroeconomic Thoughts (concept only) | 8 | Mercantilism; Physiocracy; Classicals; Keynesians; New-Classicals and New- Keynesians
+
+= ECODSC510T
+1 | Multi-variable function | 10 | Some concept; Convex sets; Properties and applications; Quasi convex functions and applications; Implicit function; Homogeneous and homothetic functions; Characterizations and application to comparative statics problems; Envelope theorem and applications
+2 | Classical Optimization | 10 | First Order condition for optimum; Second Order Condition and sufficiency requirement; Local and Global Optima and Local-Global Theorem; Constraint qualification and Kuhn Tucker condition; Lagrangean Technique for optimization and its interpretation
+3 | Linear Programming and Duality | 8 | Basic concepts and solution methods (graphical and simplex); Duality theorem; Applications; Duality in Consumer Theory; Producer's Theory
+4 | Simultaneous Equation Systems | 12 | Systems of linear equations; Properties of their solution sets; Eigen Values; Eigenvectors; Applications; Two good general equilibrium systems; Existence of equilibrium; Comparative statics
+5 | Dynamical Methods | 12 | Algebraic and geometric exposition; Single Equation linear Difference and Differential equations systems; Monotonic and oscillatory convergence; Divergence and stability; Applications; Cobweb models
+6 | Game Theory and its Applications | 9 | Constant and non-constant sum game; Two-person zero sum game; Concept of pure strategy and mixed strategy; Nash equilibrium method and method of dominance; Application; Cournot model; Problem of prisoner's dilemma
+
+= ECODSC511T
+1 | Structure of Indian Economy | 12 | Introduction (a brief overview of Indian Economics History 1857-1947); Major features of the economy at independence; Structural constraints; Changes in the pattern of intersectoral distribution of National Income since Independence; Changes in the pattern of occupational structure; Brief overview of Indian Planning; Achievements and failures; Niti Aayog; Background of Indian Economic Reforms; New Economic Policy
+2 | Population and Human Development Size | 8 | Growth rate of population in India; Changes in sex composition since inception of planning; Population policy and population projections for India; Demographic Dividend; Trends in poverty; Inequality and unemployment; Different estimates of poverty nature and types of unemployment in India; Policies undertaken for poverty eradication and employment generation
+3 | Agriculture | 8 | Causes for low productivity in Indian agriculture; Green revolution and its appraisal; Land reforms and its appraisal; Targeted public distribution system; Impact of Globalisation on Indian Agriculture; Post-reform Agricultural performance and its crisis
+4 | Industry | 8 | Review of Industrial growth under planning regime; Industrial sickness in India; Role of small scale industries; Government schemes for small scale industries; SMEs; MSMEs and Entrepreneurship development schemes; Role of trade union and social security measures in India; Post reform Industrial policy; Disinvestment policy and Privatisation
+5 | Financial Sector | 8 | Overview of the Indian Financial System; Reserve Bank of India; Role of RBI and Monetary Policy; Role of commercial banks in India; Bank Nationalisation and associated problems; Profitability of commercial banks in India; Role of Development Banks in India
+6 | External Sector |  | Volume; Composition and trends in India's foreign trade in the pre and post- Liberalisation period; Issues related to Foreign Exchange market; Balance of Payment; Rupee Convertibility; Foreign Direct investment; Export-Import policies
+
+= ECODSC612T
+1 | International Trade–concepts and ideas i) Meaning and scope of international economics | 12 | Equilibrium in international tradeconcept of PPF; Concept of the internal equilibrium; Equilibrium with trade; Derivation of offer curve; Concept of TIC and derivation of offer curve using TIC and equilibrium ToT; Elasticity of the offer curve; ToT and the real income; Gains from tradedecomposition of GFT; Gains from exchange and gains from production specialization and gains from exchange; Substitution possibilities and magnitude of GFT
+2 | Theories of International Trade | 20 | Technology and trade; Ricardian Theory of comparative advantage; Limitation of Ricardian Theorem; Factor Endowment and Trade; Hecksher –Ohlin Theorem of Trade using price and physical definition; Effect of international trade on income distribution Stolper; Samuelson theory; Relation between factor price and commodity price ratio; Factor price equalization; Factor intensity reversal
+3 | Trade policy-effects of implementation of instruments of trade policy | 15 | i Effect of tariff; Stolper Samuelson theory on income redistribution after tariff; Metzlers Paradox; Effective rate of tariff; Optimum rate of tariff; Quota-quota tariff equivalence
+4 | Balance of payment and exchange rate | 12 | i Balance of payment accounts; Determination of national income in an open economy; Foreign trade multiplier with and without repercussion effect; Fixed and flexible exchange rate; Effects of devaluation; Pegged exchange rate and BoP
+
+= ECODSC613T
+1 | Vital Statistics | 8 | Elementary concepts of vital statistics
+2 | Elementary Probability Theory | 12 | Random variable; Sample spaces and events; Probability axioms and properties; Counting techniques; Permutations and Combinations; Conditional probability and Bayes' rule
+3 | Random Variables and Probability Distributions | 12 | Defining random variables; Probability distributions; Properties of discrete and continuous distributions; Expected values of random variables; (Chi-Square, t and F distributions)
+4 | Random Sampling and Jointly Distributed Random Variables | 8 | Properties of distribution functions; Mass functions and density functions for jointly distributed random variables; Computation of expected values; Covariance and correlation coefficients; Concept of independence
+5 | Sampling | 8 | Principal steps in a sample survey; Methods of sampling; Role of sampling theory; Distributions of sample mean and sample variance; Properties of random samples
+6 | Introduction to statistical Inference | 12 | Point and Interval Estimation; Properties of estimators; Confidence intervals for population parameters
+
+= ECODSC614T
+1 | Classical Statistical Inference | 12 | Non-parametric tests
+2 | ANOVA Tables (concepts only) | 4 |
+3 | Linear Regression | 12 |
+4 | Problems in OLS Method | 15 | Analysis of Residuals and consequences of applying OLS under autocorrelation; Heteroscedasticity; Test of autocorrelation and heteroscedasticity; Multicollinearity problem; Consequences and testing
+5 | Multiple Regression with qualitative information | 12 | Describing qualitative information; Single and multiple dummy independent variable; Interaction of dummy independent variables; Binary Dependent variable; Linear probability model
+6 | Specification Analysis | 4 | Omission of a relevant variable; Inclusion of irrelevant variable; Tests of specification errors
+
+= ECODSC615T
+1 | Nature and Scope of Public Economics | 12 | Definition and Scope of Public Economics; Externalities; Market Failure and Government Intervention; Coase Theorem; Fiscal functions; Overview
+2 | Theory of Public Good | 16 | Definition of Public Good; Characteristics of Pure Public Good; Distinction between Pure Public Good; Impure public good and Private Good; Free riding problem; Market Failure in case of Pure Public Good; Optimal provision of Public Goods; Private Provision and Public Provision of Public Goods; Lindahl Equilibrium
+3 | Taxation | 16 | Classification of Taxes; Canons of Taxation; Benefit Principle; Equal Sacrifice Principle; Ability to Pay Principle; Incidence and Burden of Taxes; Effects of taxation on income distribution; Work efforts; Dead weight loss and distortion; Efficiency and equity considerations
+4 | Public Expenditure and Public Debt | 16 | Meaning and Classification of Public Expenditure; Government budget and its types; Government expenditure and tax multipliers; Balanced budget multiplier; Fiscal Federalism in India; Sources of income and heads of expenditure of union and state governments; Meaning of Public Debt; Sources of Public Borrowings; Internal and external borrowing; Effects of Public Debt
+
+= ECODSC716T
+1 | Meaning of Economic Development | 8 | Income Approach and Capability Approach; Construction and interpretation of HDI; International variations in development measures; Comparing development trajectories across nations and within them; Poverty traps & path dependence of growth processes
+2 | Poverty and Inequality | 8 | Inequality axioms; Comparison of commonly used inequality measures; Gender Inequality; Connections between inequality and development; Poverty measurement; Poverty traps and path dependence of growth processes
+3 | Political Institutions and the State | 8 | Definition of institutions; Evolution of Political and Economic Institutions; Determinants of democracy; Alternative institutional trajectories and their relationship with economic performance; Within-country differences in the functioning of state institutions; State ownership and regulation; Government failures and corruption
+4 | Individual behaviour in social environments | 8 | Multiple social equilibria; Governance in organizations and in communities; Individual responses to organizational inefficiency
+5 | Environment and Sustainable Development | 12 | Defining sustainability for renewable resources; Brief history of environmental change; Common-pool resources; Environmental externalities and state regulation of the environment; Economic activity and climate change
+6 | Globalization | 12 | i Development as historical processes; Dependency Approach (Baran and Frank); Unequal exchange (Emanuel); Washington consensus; North-South Divide; Formation of IMF; UNCTAD; GATT and the Dunkel Draft controversy-World Trade Organization (WTO); Foreign Finance; Investment and Development
+
+= ECODSC717T
+1 | Total number of lectures | 75 |
+2 | No. of Practical | 45 | Data collection; Statistical analysis; Use of econometric software; Explain research methods; Design; Data collection techniques; Apply sampling methods and survey techniques; Analyze data using statistical and econometric tools; Apply software (Excel/SPSS/R) for empirical analysis; Design and conduct independent research studies
+3 | Research in Economics | 12 | Meaning of research in economics; Types of research; Methods and techniques; Differences among them; Logical framework of investigation; Nature of problem and appropriate methodology; Macro-level vs. micro level research; Problems in aggregation; Methodology leading to methods and then techniques; Analysis of historical records
+4 | Identifying Research Problem | 8 | Formulation of research problem-identification and operationalization of the problem; Survey of literature; Development of working hypotheses; Preparation of research design; Investigation in availability of information; Sampling design; Error minimization; Evaluation of time and cost; Collection of information; Processing of collected information
+5 | Applications in empirical research | 5 | Use of econometric models in empirical research; Some basic concepts The basic commands in EViews/SPSS/Stata / R; Application of Regression Analysis; Cross section analysis; Time series analysis –Meaning; Components of time series and their measurement (by using NAS with EViews/SPSS/Stata / R)
+
+= ECODSC818T
+1 | Introduction | 20 | Ricardo; Mill; Marx; Rosenstein Rodan; Nurkse; Hircsmann; Myrdal
+2 | Trade and growth | 20 | Bhagawati Johnson; Brecher and Alejandro
+3 | GATT, WTO and the less developed countries | 20 | Background of GATT from GATT to WTO; Financial globalization and financial crisis
+
+= ECODSC819T
+1 | Basic Concepts of Natural Resource | 8 | Natural resource economics; Subject matter and scope; Malthusian and Ricardian scarcity; Physical measures and economic measures; Resource scarcity mitigation; Recycling and substitution; Regulation under Imperfect Market and Transaction Cost; Issues of allocation efficiency; Optimal Depletion Problem
+2 | Economics of Non-Renewable Resource | 12 | Basic concepts; Hotelling rule; Concept of backstop; Optimum extraction of exhaustible resources; General model; Imperfect competition iv Exploration and externality; Non-convexity; Efficiency and equilibrium in exhaustible resource depletion
+3 | Economics of Renewable Resource i) Static Model of Open Access | 16 | Dynamic Model of Open Access iii Market structure iv Comparative Dynamics; Volume function and the mean annual increment; Optimal single rotation; Rotation; Timber supply in the short run and in long run; Comparative static effects; Growth function; Logistic model; Sustained yield function; Schaefer model
+4 | Environmental Valuation | 12 | Pollution and Impact Assessment i Environmental Valuation and Cost-benefit Analysis; Stated Preference Approach (Contingent Valuation Method); Stock Pollutants; Fund Pollutants; Water Pollution; Air pollution; Environmental Impact Assessment; Case Studies in Indian Context
+5 | Economics of Climate Change and Sustainability | 12 | Climate Change; Scientific Evidences; Likely Impact on Economy; Adaptation & Mitigation ii Economics of Climate Change; Why policies differ; Requiem for Sustainable Development?
+
+= ECODSC820T
+1 | Economics of Social Sector | 12 | Health; Inequalities in health; Class and gender perspectives; Uncertainly and Health Insurance; Market failure and rationale for public intervention; Financing of healthcare and resource constraints; National level health policies and National Family Health Surveys; Education; Investment in human capital; Rate of return to education
+2 | Rural Development | 12 | Understanding Rural communities; Structure; Culture and Polity; Decentralised Planning and Participatory approach to Rural Development; Role of Government and NGOs; Micro-finance; SHG-Bank linkage; Role of NABARD; Rural Development Programmes since Independence; IRDP
+3 | Issues in Urbanisation | 12 | Trends and Patterns of Urbanisation in India; Urban poverty; Slum development; House-less population and infrastructure delivery; National Urban Livelihood Mission; Jawaharlal Nehru National Urban Renewal Mission; Urban sustainability; Environment and pollution control
+4 | Employment, Underemployment and Labour Migration | 12 | Types of Employment; Unemployment and Underemployment in India; Concepts used by MoSPI; Rural-Urban Migration; Changes in volume over time; Within-state and Inter-state informal sector migration in India over time; Problems faced by migrant labourers and policies to address the issues; One Nation One Ration Card; Ayushman Bharat
+
+= ECODSC821T
+1 | Introduction | 6 | Pre classical economic thought a Mercantilism b Physiocracy
+2 | Classical Political Economics | 15 | Smith; Ricardo; Marx and Malthus a The Division of labour and the extent of market; Smith b Theory of Value; Mill c Determinants of Economic Growth; Malthus; Ricardo d Theories of Income Distribution; Mill e Marx; Labor Theory of Value; Distribution and Capital accumulation
+3 | Classical Economics | 6 | a Say's Law and Business Cycles b Monetary Theory and Public Finance
+4 | Marginalists and Neoclassical Economics a) Marginalist and Walrasian General Equilibrium Analyses | 13 | Business Cycles; Schumpeter; Fischer and Kalecki c Welfare economics and Coase theorem d Growth theories; Schumpeterian growth theory; Innovation
+5 | Macroeconomics | 6 | Keynes and the Classics; a The Great Depression; Keynes Versus Say's Law and Classical Economics b Keynes; Money; Speculation and Business Cycles
+6 | Neoclassical Synthesis and Monetarist Challenge a) IS-LM Transformation and Phillips Curve Debates | 6 | Milton Friedman; Monetarism and Critique
+7 | Recent developments | 8 | Concepts only a Experimental and behavioral economics; Institutional economics; Information economics

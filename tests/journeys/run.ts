@@ -250,6 +250,7 @@ const teacher = await person('Arun Sen')
 const admin = await person('Admin')
 const reviewer = await person('Mita')
 const guest = await person('Sumana')
+const chemist = await person('Mou')
 
 const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = [
   [
@@ -257,7 +258,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     visitor,
     async (p) => {
       await p.go('/')
-      await p.heading('Important questions for every B.Tech stream')
+      await p.heading('Your syllabus and important questions')
       const known = (await d.setup<{ slug: string }>('select slug from public.programmes')).map(
         (row) => `/important-questions/${row.slug}`,
       )
@@ -286,7 +287,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       const map = await finished('/sitemap.xml')
       check(map.includes('/important-questions/ee</loc>'), 'the sitemap misses the streams')
       check(map.split('<loc>').length > 1000, 'the sitemap misses the papers')
-      await p.link('See all streams')
+      await p.link('See all courses')
       await p.heading('Important questions')
       await p.heading('Electronics and electrical')
       await p.audit('streams')
@@ -347,6 +348,50 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     },
   ],
   [
+    'visitor finds the syllabus and questions of another university',
+    visitor,
+    async (p) => {
+      await p.go('/important-questions')
+      await p.page.getByRole('navigation', { name: 'Universities' }).waitFor()
+      await p.link('University of Calcutta')
+      await p.audit('streams-calcutta')
+      await p.page.locator('a[href="/important-questions/cu-geography-ba"]').click()
+      await p.heading('Geography: syllabus and questions')
+      await p.see('B.A. (Honours) in Geography, University of Calcutta')
+      await p.see(/Only the major papers are listed/)
+      await p.go('/important-questions/cu-philosophy')
+      await p.audit('course-calcutta')
+      await p.page.getByRole('link', { name: /Fundamentals of Philosophy/ }).click()
+      await p.heading('Fundamentals of Philosophy')
+      await p.heading('Syllabus')
+      await p.page.locator('summary', { hasText: 'Epistemology' }).click()
+      await p.see('Conditions of propositional knowledge')
+      await p.see(/has not been compared with the original by an administrator yet/)
+      await p.heading('The written examination')
+      await p.see('75 marks')
+      await p.heading('Long questions')
+      check(!(await p.page.getByText('Group C').count()), 'the marks of MAKAUT are shown')
+      await p.audit('paper-calcutta')
+      // A code with a slash, and a paper that the official document only names.
+      const [slash] = await d.setup<{ slug: string; code: string; name: string }>(
+        `select p.slug, s.code, s.name from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
+         join programmes p on p.id = v.programme_id where s.code like '%T/P' and v.from_year = 2023 order by 1, 2 limit 1`,
+      )
+      await p.go(`/important-questions/${slash!.slug}/2023/${slash!.code.replace('/', '-')}`)
+      await p.heading(slash!.name)
+      await p.see(new RegExp(slash!.code))
+      const [bare] = await d.setup<{ slug: string; code: string; year: number }>(
+        `select p.slug, s.code, v.from_year as year from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
+         join programmes p on p.id = v.programme_id where not exists (select 1 from units where subject_id = s.id)
+           and not exists (select 1 from subject_question_sets where subject_id = s.id) order by 1, 2 limit 1`,
+      )
+      await p.go(`/important-questions/${bare!.slug}/${bare!.year}/${bare!.code}`)
+      await p.see('No questions yet')
+      await p.see(/The units of this paper have not been added/)
+      await p.audit('paper-bare')
+    },
+  ],
+  [
     'papers are finished pages for slow phones and search engines',
     visitor,
     async (p) => {
@@ -357,8 +402,14 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
         .map(([, path]) => path!)
         .filter((path) => path.split('/').length === 5)
       const ready: { path: string; html: string }[] = []
-      for (const path of homes.slice(0, 150)) ready.push({ path, html: await text(path) })
-      let same = 0
+      // Some from the whole list, so that every university is part of it.
+      const some = homes.filter((_, i) => i % Math.floor(homes.length / 150) === 0).slice(0, 150)
+      for (const path of some) ready.push({ path, html: await text(path) })
+      check(
+        ['cu-', 'ku-', 'wbsu-'].every((start) => some.some((path) => path.includes(`/${start}`))),
+        'a university has no finished papers',
+      )
+      const wrong: string[] = []
       for (const { path, html } of ready) {
         const saved = /id="page-data">(.*?)<\/script>/s.exec(html)?.[1] ?? '{}'
         const known = JSON.parse(saved).queries?.[0]
@@ -368,10 +419,11 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
           'select exam_paper($1, $2, $3) as paper',
           [stream, Number(year), decodeURIComponent(code!)],
         )
-        if (known && isDeepStrictEqual(known.state.data, now!.paper) && canonical(html) === path)
-          same++
+        const isSame = known && isDeepStrictEqual(known.state.data, now!.paper)
+        if (!isSame || canonical(html) !== path) wrong.push(path)
       }
-      check(same === 150, `only ${same} of 150 finished papers are what the database holds`)
+      check(ready.length === 150, `there are ${ready.length} papers to compare`)
+      check(!wrong.length, `these papers are not what the database holds: ${wrong.join(' ')}`)
 
       // The same paper under another stream has its own title, and names its home address.
       const other = await text('/important-questions/ee/2018/PC-EE503')
@@ -507,6 +559,25 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Save changes')
       await p.see('You were admitted in 2025, and this syllabus is for students admitted')
       await p.audit('profile')
+    },
+  ],
+  [
+    'student of Calcutta University gets the syllabus of their own batch',
+    chemist,
+    async (p) => {
+      await register(p, 'mou@example.test')
+      await p.find('University', 'calcutta', 'University of Calcutta')
+      await p.find('College', 'asutosh', 'Asutosh College')
+      await p.find('Course', 'chemistry honours', 'B.Sc. (Honours) in Chemistry')
+      await p.pick('Admission year', '2024')
+      await p.see(/students admitted/)
+      await p.audit('onboarding-calcutta')
+      await p.tick(/I am 18 or over/)
+      await p.click('Start learning')
+      await p.heading('Welcome, Mou')
+      await p.go('/app/important-questions')
+      await p.heading('Your papers')
+      await p.audit('papers-calcutta')
     },
   ],
   [

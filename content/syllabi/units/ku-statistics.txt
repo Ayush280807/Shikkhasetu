@@ -1,0 +1,102 @@
+# Units and topics of the papers of ku-statistics. See ../README.md for the format.
+
+= ST-M-1-T
+1 | Statistics |  | Definition and scope; Concepts of statistical population and sample; Data; Quantitative and qualitative; Scales of measurement; Nominal; Ordinal; Interval and ratio; Frequency distribution; Presentation
+2 | Measures of Central Tendency |  | Mean; Median; Mode; Measures of Dispersion; Range; Mean deviation; Standard deviation; Coefficient of variation; Gini's Coefficient; Lorenz Curve
+3 | Bivariate data |  | Scatter diagram; Simple correlation; Linear regression; Principle of least squares; Intra-class correlation; Correlation index and correlation ratio
+4 | Analysis of Categorical Data | 10 | Contingency table; Association of attributes; Odds ratio; Goodman- Kruskal's γ; Binary response and logistic regression; Spearman's and Kendall's Rank correlation; Paper; ST-M-1-P Descriptive Statistics (Practical) Course Type; Graphical representation of data; Problems based on measures of central tendency
+
+= ST-M-2-T
+1 | Probability | 10 | Introduction; Random experiments; Sample space; Events and algebra of events; Definitions of Probability; Classical; Statistical; Axiomatic; Related problems; Geometric Probability
+2 | Conditional Probability |  | Laws of addition and multiplication; Independent events; Theorem of total probability; Bayes' theorem and its applications
+3 | Random variables |  | Discrete and continuous random variables; F statement of properties of c; Illustrations and properties of random variables; Mathematical Expectation (discrete and continuous); Probability generating function; Moments; Moment generating function; Probability Inequalities; Markov & Chebyshev
+4 | Standard probability distributions |  | Binomial; Poisson; Geometric; Negative binomial hypergeometric; Uniform; Normal; Beta and gamma
+5 | Two dimensional random variables |  | Discrete type; Joint; Marginal and conditional p; F andc; Statement of properties of c; Independence of variables; Correlation coefficient; Conditional expectation and variance; Trinomial distribution; Paper
+
+= ST-M-3-T
+1 | Vector |  | Vector space with a field of real numbers; Addition and scalar multiplication of vectors; Linear combination and linear independence; Basis; Dimension; Subspace; Inner-product; Orthogonality and Gram-Schmidt orthogonalization process
+2 | Matrix |  | Various types of matrices; Matrix operations; Elementary matrices; Rank of a matrix and related results; Inverse of a matrix; Determinants; Cofactors; Properties of determinants; Laplace expansion
+3 | Approximation of numbers and functions |  | Absolute and relative errors; Δ and E operators; Separation of symbols using Δ and E operators; Difference table; Interpolation by Newton's forward and backward formula with error terms; Lagrange's formula; Divided difference table; Newton's divided difference formula; Stirling's and Bessel's central difference interpolation formula
+4 | Numerical differentiation and its applications |  | Numerical integration; Quadrature formula; Trapezoidal; Simpson's ⅓ rd and ⅜ th rules; Numerical solution of equations; Bisection; Iterative and Newton-Raphson methods in one unknown; Conditions of convergence; Stirling's approximation to n!; Paper
+
+= ST-M-4.1-T
+1 | Estimation |  | Concepts of estimation; Unbiasedness; Sufficiency; Consistency and efficiency; Factorization theorem; Complete statistic; Minimum variance unbiased estimator (MVUE); Rao-Blackwell and Lehmann-Scheffe theorems and their applications; Cramer-Rao inequality and MVB estimators (statement and applications)
+2 | Methods of Estimation |  | Method of moments; Method of maximum likelihood estimation; Method of minimum Chi-square; Basic idea of Bayes estimators
+3 | Definitions of random sample |  | Parameter and statistic; Sampling distribution of a statistic; Sampling distribution of sample mean; Standard errors of sample mean; Sample variance and sample proportion; Null and alternative hypotheses; Level of significance; Type I and Type II errors; Probabilities and critical region
+4 | Exact sampling distribution |  | Definition and derivation of p; Nature of p; Curve for different degrees of freedom; Mean; Variance; Cumulant generating function; Mode; Additive property and limiting form of χ2 distribution; Exact sampling distributions; Student's and Fishers t-distribution
+
+= ST-M-4.2-T
+1 | Quality | 4 | Dimensions of quality; Historical perspective of quality control and improvements starting from World War II; Quality system and standards; Introduction to ISO quality standards; Quality registration
+2 | Statistical Process Control |  | Chance and assignable causes of quality variation; Statistical Control Charts; Construction and Statistical basis of 3σ Control charts; Rational Sub-grouping; Control charts for variables; X-bar & R-chart; X-bar & s-chart; Control charts for attributes; Np-chart; Pchart
+3 | Demographic Methods |  | Introduction; Measurement of population; Rates and ratios of vital events Measurement of mortality; SDR (w.r.t. age and sex); Standardized death rates
+4 | Life (mortality) tables |  | Definition of its main functions and uses; Measurement of fertility and reproduction; Measurement of population growth; Graduation of mortality rates by Gompertz and Makeham's laws; Logistic curve and its fitting by Rhodes' method for population forecasting; Paper; Construction and interpretation of statistical control charts; X-bar & R-chart; X-bar & s-chart; Np-chart
+
+= ST-M-5.1-T
+1 | Principles of hypothesis testing |  | Null and alternative hypotheses (simple and composite); Type-I and Type-II errors; Critical region; Level of significance; Size and power; Best critical region; Most powerful test; Uniformly most powerful test; Unbiased test; Definition of UMPU test
+2 | Sequential Analysis |  | Determination of A and B in practice; Examples based on normal; Poisson and binomial distributions
+3 | Notion of convergence in probability and in law |  | Statement of Slutsky's theorem; Chebyshev's WLLN; Central Limit Theorem (CLT); Use of CLT for deriving large sample tests for binomial proportions; Difference of two binomial proportions; Mean of a population and difference of means of two independent populations; Related confidence intervals
+
+= ST-M-5.2-T
+1 | Concept of population and sample |  | Complete enumeration versus sampling; Sampling and non-sampling errors; Types of sampling; Non-probability and probability sampling; Basic principle of sample survey; Simple random sampling with and without replacement; Definition and procedure of selecting a sample; Estimates; Population mean
+2 | Stratified random sampling |  | Technique; Estimates of population mean and total; Variances of these estimates; Proportional and optimum allocations and their comparison with SRS; Estimation of gain in precision; Post stratification and its performance; Systematic Sampling
+3 | Introduction to Ratio and regression methods of estimation |  | First approximation to the population mean and total (for SRS of large size); Variances of these estimates and estimates of these variances; Cluster sampling (equal clusters only) estimation of population mean and its variance; Comparison (with and without randomly formed clusters); Relative efficiency of cluster sampling with SRS in terms of intra class correlation; Concept of subsampling
+4 | Present official statistical system in India |  | Methods of collection of official statistics; Reliability and limitations; Role of Ministry of Statistics & Program Implementation (MoSPI); Central Statistical Office (CSO); National Sample Survey Office (NSSO); National Statistical Commission; Industry and finance; Paper
+
+= ST-M-6.1-T
+1 | Bivariate Normal (BVN) distribution |  | Properties of BVN; Marginal and conditional p; F of BVN distribution; Multivariate Data; Random Vector; Probability mass/density functions; Distribution function; Mean vector & Dispersion matrix; Marginal & Conditional distributions
+2 | Multivariate Normal distribution and its properties |  | Sampling distribution for mean vector and variancecovariance matrix; Multiple and partial correlation coefficient and their properties
+3 | Applications of Multivariate Analysis | 10 | Discriminant Analysis; Principal Components Analysis and Factor Analysis
+4 | Nonparametric Tests |  | Introduction and Concept; Test for randomness based on total number of runs Empirical distribution function; Kolmogrov Smirnov test for one sample; Sign testsone sample and two samples; Wilcoxon-Mann-Whitney test; Kruskal-Wallis test; Paper
+
+= ST-M-6.2-T
+1 | Gauss-Markov set-up |  | Estimability of linear parametric functions; Method of least squares; Gauss-Markov theorem; Estimation of error variance; Regression analysis; Simple regression analysis; Estimation and hypothesis testing in case of simple and multiple regression models; Concept of model matrix and its use in estimation
+2 | Analysis of variance |  | Definitions of fixed; Random and mixed effect models; Analysis of variance and covariance in one-way classified data for fixed effects models; Model checking; Prediction from a fitted model; Violation of usual assumptions concerning normality; Homoscedasticity and collinearity; Diagnostics using quantile-quantile plots; Design of Experiments
+3 | Experimental designs |  | Role; Historical perspective; Terminology; Experimental error; Basic principles uniformity trials; Fertility contour maps; Choice of size and shape of plots and blocks; Basic designs; Completely Randomized Design (CRD); Randomized Block Design (RBD)
+4 | Incomplete Block Designs | 8 | Balanced Incomplete Block Design (BIBD); Parameters; Relationships among its parameters; Incidence matrix and its properties; Symmetric BIBD; Resolvable BIBD
+5 | 2 3 n 2 |  | Factorial experiments; Advantages; Notations and concepts; Design n 2 and analysis; Total and partial confounding for 2 and 3 factorial experiments in a single replicate; Paper
+
+= ST-M-6.3-T
+1 | Index numbers |  | Fixed-base and chain-base index numbers; Tests for index numbers; Time and factor reversal tests; Circular test; Some important indices; Consumer price index; Wholesale price index; Methods of construction and uses
+2 | Introduction |  | Examples of time series from various fields; Components of a times series; Additive and multiplicative models; Trend and seasonal components; Detrending; Estimation of seasonal component by ratio-to-moving-average method; Ratio to trend method; Deseasonalization
+3 | Stationary Time series |  | Weak stationarity; Autocorrelation function and correlogram; Some special Processes; Moving-average (MA) process and autoregressive (AR) process of orders one and two; Estimation of the parameters of AR and AR; Yule-Walker equations; Exponential smoothing; Method of forecasting
+4 | Theory and analysis of consumer demand |  | Law of demand; Price elasticity of demand; Engel curve; Different forms and properties; Income elasticity of demand; Estimation of Engel curves from family budget data by weighted least squares method; Paper
+
+= ST-M-7.1-T
+1 | Introduction to real number |  | Cluster points of sets; Closed and open sets; Compact sets; Bolzano- Weierstrass theorem; Heine-Borel theorem
+2 | Real valued functions |  | Limit; Continuity and uniform continuity; Differentiability of univariate and multivariate functions; Mean value Theorems; Extrema of functions
+3 | Riemann Integral. Improper integrals. Riemann |  | Stieltjes integral; Sequence and series of functions uniform convergence; Power series
+4 | Convex functions and related properties | 5 |
+
+= ST-M-7.2-T
+1 | Classes of sets |  | Fields; Sigma fields; Minimum Sigma field; Borel Sigma field in R; Sequence of sets; Limsup and liminf of a sequence of sets; Measure; Probability Measure; Properties of a measure
+2 | Measurable functions |  | Integration of a measurable function with respect to a measure; Monotone convergence theorem; Fatou's lemma; Dominated Convergence Theorem
+3 | Random variables |  | Decomposition of D.F; Statement of correspondence theorem; Generating function and Characteristic function; Inversion theorem; Continuity theorem; (statement only)
+4 | Sequence of random variables |  | Almost sure convergence; Borel-Cantelli lemma; Independence; Hajek-Reyni inequality; Kolmogorov inequality; Strong law of large numbers; Central Limit Theorem for iid random variables; CLT for a sequence of independent Random variables; Statements of Lindeberg-Feller & Liapounoff's theorem
+
+= ST-M-8.1-T
+1 | Introduction to Stochastic processes |  | Classification of Stochastic processes according to state space and time domain; Markov chain with finite and countable state space; N-step transition probability and its limit; Chapman; Kolmogorov equation; Stationary distribution; Classification of states; Random Walk and gambler's ruin problem
+2 | Discrete state space continuous time Markov chain |  | Poisson process; Birth and death process; Renewal Theory; Elementary renewal theory; Statement and uses of key renewal theorem; Branching process; Galton; Watson branching process; Probability of ultimate extinction; Continuous process
+
+= ST-M-8.2-T
+1 | Introduction to Machine Learning |  | Definition and types of machine learning; Overview of machine learning workflow; Introduction to popular machine learning libraries and tools
+2 | Supervised Learning |  | Linear regression; Logistic regression; Decision trees; Random Forests; Support Vector Machines; Unsupervised Learning; K-means clustering; Hierarchical clustering; Principal component analysis (PCA)
+3 | Neural Networks | 12 | Introduction to neural networks; Multilayer perceptrons; Convolutional neural networks (CNNs)
+4 | Model Evaluation and Selection | 12 | Metrics for evaluating machine learning models; Cross-validation; Model selection; Paper
+
+= ST-M-8.3-T
+1 | Nature of Econometrics. Classical General Linear Regression Model (CLRM) |  | Specification; Estimation; Testing; Interval Estimation; Small and Large Sample Properties of OLS estimators; Problem of multi-collinearity (MC); Effect of exact and near-exact MC estimation and testing of regression parameters; Dummy variable regression and its use in determination of seasonality; Regression Diagnostics; Simultaneous equation models
+2 | CLRM with non-spherical disturbance |  | GLS technique; Aitkin's theorem; Heteroscaedastic disturbance; Consequence on OLS estimation; Tests for heteroscaedasticity; Estimation and testing in CLRM with heteroscaedastic disturbance
+3 | Smoothing of time series using filters |  | Representation of time series as a stochastic process; Weakly and strongly stationary processes and their examples; Autocorrelation and partial autocorrelation functions and their properties
+4 | ARMA models and their properties |  | Identification; Estimation and diagnostic checking of ARMA models; Forecasting; Paper; OLS estimation; Testing regression parameters; Simultaneous equation models; Tests for heteroscaedasticity; Autocorrelated models
+
+= ST-M-8.4-T
+1 | Definition and scope | 4 | Phases
+2 | Review of Linear Programming Problem |  | Methods of solution; Duality in LPP; Transportation and assignment problem with proofs of relevant results; Traveling salesman problem
+3 | Inventory models |  | Costs and distributions; EOQ model including the case with price breakups; Queuing models
+4 | Elements of game theory two |  | Person games; Pure and mixed strategies; Existence of solution and uniqueness of value in zero –sum games; Finding solutions in 2x2; Introduction to networks; Determination of floats and critical paths; CPM & PERT; Paper
+
+= ST-M-8.5-T
+1 | Survival Analysis |  | Functions of survival times; Survival distributions and their applications; Exponential; Gamma; Weibull; Rayleigh; Lognormal; Death density function for a distribution having bath-tub shaped hazard function
+2 | Censoring Schemes |  | Type I; Type II and progressive or random censoring with biological examples; Non-parametric methods; Kaplan-Meier method for estimating survival function and variance of the estimator
+3 | Competing Risk Theory |  |
+4 | Stochastic Epidemic Models |  | Simple epidemic models; General epidemic model definitionand concept (without derivation); Duration of an epidemic; Paper

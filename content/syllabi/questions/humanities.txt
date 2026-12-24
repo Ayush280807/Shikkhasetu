@@ -1,0 +1,286 @@
+# Literature, history, philosophy, psychology, journalism and Sanskrit. Written for ShikkhaSetu; not past papers.
+
+## poetry-literary-terms | Poetry, Rhetoric and Literary Terms
+a* Sonnet | How are the lines of a Shakespearean sonnet divided? | Three quatrains and a couplet, rhyming abab cdcd efef gg.
+a* Figures | What is the difference between a simile and a metaphor? | A simile compares openly with "like" or "as", a metaphor says one thing is another.
+a Metre | Describe an iambic pentameter line. | Five feet, each with an unstressed syllable followed by a stressed one.
+a Terms | What is dramatic irony? | The audience knows something that a character on the stage does not know.
+b* Sonnet | Compare the Petrarchan and the Shakespearean sonnet. | Octave and sestet against three quatrains and a couplet; rhyme abbaabba cdecde or cdcdcd against abab cdcd efef gg; turn after line 8 against turn often at line 13; problem and answer against development with a sharp close; name a poet for each
+b* Epic | What are the features of an epic? | Long narrative poem; hero of national or cosmic importance; wide setting; great deeds and divine forces; invocation, beginning in the middle of the action, epic similes; elevated style; oral and literary epic with examples
+b Terms | Write short notes on persona, imagery and symbol. | Persona: speaker who is not the poet, as in a dramatic monologue; imagery: words that appeal to the senses; symbol: an object that stands for more than itself; a symbol grows from repetition and context; give one example from a poem you study
+c* Reading a poem | How do you write a critical appreciation of a poem you have not seen before? | Read twice for sense; speaker, situation and theme; structure and form; diction, imagery, figures of speech; sound: metre, rhyme, alliteration; tone and mood; how form supports meaning; personal judgement with evidence; quote short phrases; plan before writing
+c Tragedy and comedy | Discuss tragedy and comedy as dramatic forms, with reference to plays from your syllabus. | Aristotle: imitation of a serious action, catharsis; hero, error of judgement, reversal, recognition; revenge and domestic tragedy; comedy: ordinary people, confusion, happy end; romantic comedy, comedy of manners, satire; tragicomedy; modern plays mix both
+
+## english-literary-history | History of English Literature and Language
+a* Old English | Which epic poem is the best-known work of Old English literature? | Beowulf.
+a* Chaucer | In which work do pilgrims tell stories on their way to a shrine? | The Canterbury Tales by Geoffrey Chaucer.
+a Language | What was the Great Vowel Shift? | A change in the pronunciation of the long vowels of English, roughly between 1400 and 1700.
+a Printing | Who brought the printing press to England in the 1470s? | William Caxton.
+b* Norman Conquest | How did the Norman Conquest of 1066 influence English? | French as language of court, law and administration; many loan words: government, food, art; English kept by common people; loss of inflections went faster; new spelling habits; pairs such as ox and beef
+b* Renaissance | What were the main features of the English Renaissance in literature? | Revival of classical learning, humanism; interest in the individual and the world; sonnet from Italy; drama of the theatres; Bible translation; exploration; Marlowe, Spenser, Shakespeare, Bacon
+b Restoration | What is a comedy of manners? | Restoration period after 1660; satire on fashionable society; wit and repartee; stock characters: fop, rake, jealous husband; love and money; Congreve, Wycherley; later Goldsmith and Sheridan
+c* Novel | Trace the rise of the English novel in the eighteenth century. | Growth of the middle class and of reading; journalism, travel writing; Defoe: realism; Richardson: letters; Fielding: comic epic in prose; Sterne: play with form; women writers and readers; circulating libraries; Gothic novel; path to Jane Austen
+c Periods | Give an outline of the periods of English literature from the Romantics to the modern age. | Romantic: nature, imagination, individual (Wordsworth, Coleridge, Keats); Victorian: industry, doubt, social novel, dramatic monologue (Dickens, Tennyson, Browning); modernism: war, city, stream of consciousness (Eliot, Joyce, Woolf); after 1945: absurd drama, angry young men, postcolonial writing; one work for each
+
+## shakespeare-early-drama | Shakespeare and Drama up to the Eighteenth Century
+a* Marlowe | For how many years of power does Dr Faustus sell his soul? | Twenty-four years.
+a* Macbeth | Who are the first characters to appear in Macbeth? | The three witches.
+a Theatre | What was the Globe? | The open-air playhouse in London used by Shakespeare's company.
+a Terms | What is a soliloquy? | A speech in which a character, alone on the stage, speaks his thoughts aloud.
+b* Macbeth | What is the role of the supernatural in Macbeth? | Witches, dagger, Banquo's ghost, apparitions; tempt but do not force; mirror of Macbeth's mind; equivocation and false safety; atmosphere of evil; question of fate and free will
+b* Faustus | Is Dr Faustus a Renaissance hero? | Hunger for knowledge, power and beauty; rejects old learning; tragic flaw: pride; morality play elements: good and bad angels, seven sins; waste of his power on tricks; final speech; conflict of Renaissance and medieval values
+b Shylock | Discuss Shylock as villain and as victim in The Merchant of Venice. | Bond and wish for revenge; insults of Antonio; speech on common humanity; loss of his daughter; trial, forced conversion; comic villain of older stage tradition against modern sympathetic reading
+c* Tragic hero | Discuss Macbeth as a tragic hero. | Noble soldier at the beginning; ambition as fatal flaw; influence of the witches and Lady Macbeth; conscience before and after the murder; growing tyranny; isolation, "tomorrow" speech; courage at the end; compare with Aristotle's idea; pity in spite of guilt
+c She Stoops to Conquer | How does Goldsmith use mistakes and disguise for comedy in She Stoops to Conquer? | Laughing comedy against sentimental comedy; house taken for an inn; Marlow's shyness with ladies and freedom with maids; Kate's disguise; Tony Lumpkin's tricks; town and country; class and marriage; good-natured ending; lasting stage success
+
+## romantic-victorian | Romantic and Victorian Literature
+a* Romantics | Which book of 1798 is often taken as the beginning of English Romantic poetry? | Lyrical Ballads by Wordsworth and Coleridge.
+a* Wordsworth | How does Wordsworth describe the origin of poetry in the Preface? | From emotion recollected in tranquillity.
+a Browning | What is a dramatic monologue? | A poem spoken by one character to a silent listener, revealing the speaker's nature.
+a Hopkins | What is sprung rhythm? | Hopkins's metre that counts only stressed syllables, with any number of unstressed ones.
+b* Nature | Compare the treatment of nature in Wordsworth and Shelley. | Wordsworth: teacher, moral guide, calm, memory; Shelley: energy, change, ideal beauty, force of revolution; examples; imagination joins mind and nature in both
+b* Keats | Discuss Keats's use of the senses in his odes. | Images of sight, sound, touch, taste; synaesthesia; beauty and passing time; art against life; "To Autumn": ripeness, work, music; negative capability; no open moral
+b Dickens | How does Hard Times criticise industrial society? | Coketown and facts; Gradgrind's education, Bounderby; workers as hands; circus as imagination; divorce law and Stephen Blackpool; utilitarianism; symbols and caricature
+c* Romanticism | Discuss the main characteristics of English Romantic poetry with reference to poems you have read. | Reaction to neoclassical rules and industry; imagination; nature; common people and simple language; the individual and the child; past, exotic and supernatural; French Revolution; forms: ode, ballad, lyric; two generations; illustrate each point from the poems
+c Jane Eyre | Discuss Jane Eyre as a novel about the growth of an independent woman. | First-person story in five places: Gateshead, Lowood, Thornfield, Moor House, Ferndean; orphan, class and governess; equality in love; refusal to be a mistress or a missionary's wife; Bertha Mason: double, colonial question; Gothic elements; inheritance and marriage; modern feminist and postcolonial readings
+
+## modern-literature | Modern English and American Literature
+a* Eliot | What is the "objective correlative"? | Eliot's term for objects, situations or events that serve as the formula of a particular emotion.
+a* Yeats | What does the "gyre" stand for in "The Second Coming"? | A spiral of history in which one age breaks up and its opposite begins.
+a Drama | What does Brecht want to reach with the alienation effect? | That the audience thinks critically instead of losing itself in feeling.
+a American literature | What is the American Dream? | The belief that anyone can reach success and happiness in America through work.
+b* Modernism | State the main features of modernist literature. | Break with tradition after the First World War; fragmentation; stream of consciousness; myth and allusion; city and loneliness; free verse; unreliable narrator; works of 1922: The Waste Land and Ulysses
+b* Ibsen | Why does Nora leave at the end of A Doll's House? | Learns that her husband cares for reputation; has been treated as a doll by father and husband; duty to herself; marriage without equality; door slam as a sign; reaction of the public in 1879; open ending
+b Frost | How does Robert Frost use simple rural scenes for deeper meanings? | Everyday work, woods, walls; conversational tone in regular metre; choice, isolation, death; ambiguity; surface calm and dark side; one poem as example
+c* Death of a Salesman | Discuss Willy Loman as a modern tragic hero. | Common man, not a king; Miller's essay on tragedy; false dream of being well liked; past and present mixed on the stage; relation with Biff; capitalism uses him up; suicide for the insurance; pity and criticism; compare with classical tragedy
+c Arms and the Man | How does Shaw attack romantic ideas of war and love in Arms and the Man? | Comedy of ideas; Bluntschli carries chocolates, practical soldier; Sergius's cavalry charge; Raina's poses; higher love and real attraction; Louka and class; anti-romantic, witty dialogue, paradox; stage directions; message without a sermon
+
+## indian-writing-english | Indian Writing in English and in Translation
+a* Beginnings | Who wrote "To India – My Native Land", an early Indian poem in English? | Henry Louis Vivian Derozio.
+a* Narayan | What is the name of R. K. Narayan's fictional town? | Malgudi.
+a Tagore | For which work did Rabindranath Tagore receive the Nobel Prize in 1913? | Gitanjali (Song Offerings).
+a Karnad | From which kinds of sources did Girish Karnad often take his plots? | From myth, folk tale and history.
+b* Kamala Das | How does Kamala Das deal with identity and language in "An Introduction"? | Three languages, right to choose; growing up as a woman and social roles; confessional "I"; revolt against categories; free verse and direct style; personal becomes common
+b* Manto | How does "Toba Tek Singh" show the madness of Partition? | Exchange of lunatics after 1947; confusion about where the town is; Bishan Singh and his nonsense words; no man's land and death; satire: the world outside is mad; loss of home
+b Ezekiel | Discuss Nissim Ezekiel's use of irony and Indian English. | City life of Bombay; outsider and insider; "Night of the Scorpion": superstition, science and mother's love; "Goodbye Party": continuous tenses, comic but not only mocking; controlled form
+c* Dalit literature | What is Dalit literature? Discuss its aims and forms. | Writing by Dalits about oppression and resistance; Ambedkar's thought, Dalit Panthers 1972; Marathi beginnings, then other languages; autobiography, poetry, stories; own aesthetics: experience, anger, rough language against classical beauty; translation into English; question of who may speak; examples from your texts
+c Development | Trace the growth of Indian writing in English. | Early nineteenth century: Derozio, Michael Madhusudan Dutt, Bankim's Rajmohan's Wife; Toru Dutt, Sarojini Naidu; 1930s: Anand, Narayan, Raja Rao; poetry after 1947: Ezekiel, Ramanujan, Das, Mahapatra; Rushdie's Midnight's Children 1981; Ghosh, Roy, Desai; themes: nation, myth, Partition, diaspora; debate on language
+
+## literary-criticism-theory | Literary Criticism and Theory
+a* Aristotle | How does Aristotle define tragedy in short? | As the imitation of a serious and complete action of some size, which through pity and fear brings about catharsis.
+a* Barthes | What does "the death of the author" mean? | The meaning of a text is made by the reader and language, not fixed by the author's intention.
+a Structuralism | Which two parts does a sign have according to Saussure? | Signifier and signified.
+a Gender | What does Virginia Woolf say a woman needs to write fiction? | Money and a room of her own.
+b* Aristotle | Explain hamartia, peripeteia and anagnorisis. | Error of judgement of the hero; reversal of fortune; recognition, change from ignorance to knowledge; best when reversal and recognition come together, as in Oedipus Rex; effect: pity and fear
+b* Eliot | What are the main ideas of "Tradition and the Individual Talent"? | Historical sense; the present changes the past order; tradition must be earned; impersonality: escape from emotion; catalyst comparison; focus on the poem, not on the poet; influence on New Criticism
+b Feminism | Explain the main concerns of feminist criticism. | Images of women written by men; recovery of women writers; gender as construction; patriarchy in language and canon; phases: feminine, feminist, female (Showalter); intersection with class, race and caste
+c* Postcolonial theory | Explain the main ideas of postcolonial criticism with one text as example. | Effects of colonial rule on culture; Said's Orientalism: the East as the Other; Spivak: can the subaltern speak; Bhabha: hybridity and mimicry; language question; writing back to the canon; read Things Fall Apart, or another text you know, with these ideas; limits of the term
+c Marxist criticism | How does Marxist criticism read literature? Compare it with psychoanalytic criticism. | Base and superstructure, ideology, class, conditions of production; hegemony; reading Hard Times; psychoanalysis: unconscious, repression, Oedipus complex, dreams, symbols; author, character or reader; both look for what the text does not say openly; strengths and danger of reduction
+
+## postcolonial-world-literature | Postcolonial and World Literature
+a* Achebe | From which poem does Achebe take the title Things Fall Apart? | From W. B. Yeats's "The Second Coming".
+a* Sophocles | What does Oedipus do when he learns the truth? | He blinds himself and asks to be sent into exile.
+a Kafka or Marquez | What is magic realism? | A style in which magical events are told as a normal part of a realistic world.
+b* Achebe | Why does Okonkwo fail? | Fear of being thought weak like his father; pride and violence; killing of Ikemefuna; exile; the coming of missionaries and district commissioner divides the clan; cannot change; suicide against custom; personal and historical tragedy
+b* Oedipus | Is Oedipus a victim of fate or of his own character? | Oracle and attempts to escape it; anger at the crossroads; search for truth as virtue and danger; dramatic irony; chorus; Aristotle's view; both work together
+b Popular fiction | What makes detective fiction popular? | Puzzle and clues; order restored; detective with special mind; closed circle of suspects; red herrings; Christie's narrator trick in The Murder of Roger Ackroyd; formula against high literature
+c* Colonial encounter | Discuss how Things Fall Apart answers European pictures of Africa. | Full society with law, religion, poetry, sport; proverbs in English; no idealisation: twins, violence, position of women; arrival of church, court and trade; last paragraph: the District Commissioner's book; reply to Conrad; language question: Achebe and Ngugi; form of tragedy
+c Literature and nature | What is ecocriticism? Apply it to a poem or story from your course. | Study of literature and the physical environment; nature not only as background; pastoral and its criticism; human-centred against earth-centred view; first and second wave; environmental justice; Indian context: forest, river, displacement; reading of the chosen text with quotations
+
+## ancient-india | History of Ancient India
+a* Harappa | Which feature is best known in Harappan town planning? | Streets in a grid and a covered drainage system.
+a* Ashoka | Who first read the Brahmi script of Ashoka's inscriptions, in 1837? | James Prinsep.
+a Mahajanapadas | Which kingdom became the strongest of the sixteen mahajanapadas? | Magadha.
+a Gupta | Which inscription describes the conquests of Samudragupta? | The Allahabad pillar inscription (Prayaga Prashasti) composed by Harishena.
+b* Sources | How are archaeological and literary sources used to reconstruct ancient Indian history? | Archaeology: sites, tools, coins, inscriptions, monuments; literature: Vedic, Buddhist and Jaina texts, Sangam poems, foreign accounts; dates and authors uncertain; compare both; new methods: carbon dating, study of plants and bones
+b* Harappan decline | Discuss the theories on the decline of the Harappan civilisation. | Aryan invasion theory, now largely rejected; floods; change of rivers and drying of the Ghaggar-Hakra; climate change; decline of trade; overuse of land; no sudden end: de-urbanisation and late Harappan cultures
+b Vedic society | How did society change from the early to the later Vedic period? | Cattle to agriculture; tribe to territory; growing power of the king and of rituals; varna order becomes rigid; position of women falls; use of iron; move to the Ganga plain
+c* Ashoka | Discuss Ashoka's dhamma and its part in the fall of the Mauryan empire. | Kalinga war; edicts on rocks and pillars; content: respect, tolerance, non-violence, welfare; dhamma mahamattas; difference from Buddhism; political purpose: unity (Romila Thapar); decline: H. P. Shastri's view of a Brahmin reaction, Raychaudhuri on pacifism, economic pressure, weak successors, large size; balanced judgement
+c Gupta age | Was the Gupta period a "golden age"? | Political unity in the north, land grants; art: Ajanta, temples, Sarnath; literature: Kalidasa; science: Aryabhata; trade decline and fewer coins of common use; feudal tendencies; position of women and lower castes, untouchability noted by Fa-Hien; term reflects nationalist writing; conclusion
+
+## early-medieval-sultanate | Medieval India: Early Medieval Period and Delhi Sultanate
+a* Tripartite struggle | Which three powers fought for Kanauj? | The Palas, the Gurjara-Pratiharas and the Rashtrakutas.
+a* Sultanate | Who introduced market control and price regulation in Delhi? | Alauddin Khalji.
+a Iqta | What was an iqta? | An assignment of the revenue of a territory to an officer in place of salary.
+a Chola | For which local institution are the Uttaramerur inscriptions known? | For the village assembly (sabha) and its election rules.
+b* Feudalism | What is the debate on Indian feudalism? | R. S. Sharma: land grants, decline of trade and towns, tied peasants; criticism by Harbans Mukhia: free peasant production; Chattopadhyaya: integration and growth of regional states; coins and trade evidence differ by region
+b* Muhammad bin Tughluq | Why did the projects of Muhammad bin Tughluq fail? | Move of the capital to Daulatabad; token currency and forgery; tax rise in the Doab during famine; Khurasan and Qarachil expeditions; good ideas, poor timing and execution; Barani's bias
+b Bhakti | Explain the main features of the Bhakti movement. | Personal devotion; equality before God; criticism of ritual and caste; languages of the people; saguna and nirguna; Kabir, Nanak, Mirabai, Chaitanya; growth of regional literature; limits in social change
+c* Alauddin Khalji | Examine the market regulations of Alauddin Khalji. | Need of a large army with low pay against the Mongols; fixed prices for grain, cloth, horses; granaries; control by shahna and spies; heavy punishment; revenue in kind, half of the produce; success in Delhi; burden on peasants; ended with his death; views of Barani and modern historians
+c Bengal and Sufism | Discuss the role of the Sufis in medieval Indian society. | Origins and orders: Chishti, Suhrawardi; khanqah, pir and murid; love of God, music; poverty and distance from the state in the Chishti order; contact with Bhakti and yogis; local languages, folk culture; conversion debate; Eaton on Bengal: frontier and agriculture; lasting shared shrines
+
+## mughal-india | Mughal India and the Eighteenth Century
+a* Panipat | Between whom was the First Battle of Panipat fought in 1526? | Between Babur and Ibrahim Lodi.
+a* Mansabdari | What did zat and sawar show in the mansabdari system? | Zat: personal rank and pay; sawar: the number of horsemen to be kept.
+a Akbar | What does sulh-i kul mean? | Peace with all; Akbar's policy of tolerance towards all religions.
+a Maratha | What was chauth? | A levy of one-fourth of the revenue demanded by the Marathas from other territories.
+b* Sher Shah | Assess the administrative reforms of Sher Shah. | Measurement of land and share of the crop; patta and qabuliyat; roads and sarais; silver rupee; local responsibility for crime; model for Akbar; short rule 1540-45
+b* Land revenue | Explain the zabt (dahsala) system. | Todar Mal; measurement with bamboo rods; classes of land: polaj, parauti, chachar, banjar; average of ten years' produce and prices; one-third in cash; areas with other systems; burden and relief for peasants
+b Shivaji | Describe the administration of Shivaji. | Council of eight ministers (ashtapradhan); swarajya and areas paying chauth and sardeshmukhi; land survey, less hereditary power; forts, navy, disciplined army paid in cash; later change under the Peshwas
+c* Decline | Discuss the debate on the decline of the Mughal empire. | Older view: Aurangzeb's religious policy, weak successors; Satish Chandra: crisis of jagirs; Irfan Habib: agrarian crisis and peasant revolts; Athar Ali: Deccan and nobles; regional view: Alam, Bayly: growth and new power in the provinces; invasions of Nadir Shah and Abdali; more than one cause; conclusion
+c Akbar | Examine Akbar's religious policy. | Family, Rajput relations, end of jizya and pilgrim tax; Ibadat Khana; Mahzar 1579; sulh-i kul; Din-i Ilahi: not a new religion; translation bureau; political need and personal search; reaction of the orthodox; effect on the empire; views of historians
+
+## colonial-india | Colonial India, 1757-1857
+a* Company | What did the grant of the diwani in 1765 give to the Company? | The right to collect the revenue of Bengal, Bihar and Orissa.
+a* Permanent Settlement | Who introduced the Permanent Settlement in 1793? | Lord Cornwallis.
+a Policy | What was the doctrine of lapse? | Annexation of a state whose ruler died without a natural heir, used widely by Lord Dalhousie.
+a Reform | Who led the campaign for the Widow Remarriage Act of 1856? | Ishwar Chandra Vidyasagar.
+b* Land systems | Compare the Permanent, the Ryotwari and the Mahalwari settlements. | Permanent: zamindars, Bengal, fixed for ever; Ryotwari: direct with the peasant, Madras and Bombay, revised; Mahalwari: village or estate, north India; high demand in all; results: debt, sale of land, new landlords
+b* Drain | What was the drain of wealth? | Transfer of resources without equal return; Dadabhai Naoroji, R. C. Dutt; home charges, salaries, profits, Company purchases from Indian revenue; effects on capital and poverty; debate about its size
+b Bengal Renaissance | Discuss the character and limits of the Bengal Renaissance. | Contact with Western ideas, press, colleges; Rammohun Roy, Young Bengal, Vidyasagar, Brahmo Samaj; reform of women's position; new literature; limits: urban, upper caste, little touch with peasants and Muslims; debate on the word
+c* Revolt of 1857 | Examine the causes and the nature of the Revolt of 1857. | Political: lapse, Awadh; economic: revenue, artisans; social and religious fears; army: pay, service abroad, cartridges; spread and centres, leaders; nature: sepoy mutiny, first war of independence (Savarkar), feudal reaction, popular rising; views of R. C. Majumdar, S. N. Sen, Stokes; reasons for failure; results: Crown rule 1858, army changes
+c Economy | Discuss the debate on de-industrialisation in colonial India. | Fall of textile exports after 1813; machine goods, one-sided tariffs; loss of courts as customers; evidence of Bagchi and nationalist writers; doubts of Morris and others; regional differences, survival of handloom; more pressure on land; link with drain and famine; conclusion
+
+## indian-nationalism | Indian National Movement and Independent India
+a* Congress | When and where did the Indian National Congress first meet? | In Bombay in December 1885.
+a* Partition of Bengal | In which year was Bengal partitioned by Curzon, and when was this cancelled? | 1905; cancelled in 1911.
+a Gandhi | Which event led Gandhi to stop the Non-Cooperation Movement in 1922? | The violence at Chauri Chaura.
+a Independence | Who was mainly in charge of joining the princely states to India? | Vallabhbhai Patel, with V. P. Menon.
+b* Moderates | Compare the Moderates and the Extremists in the Congress. | Petition, prayer, faith in British justice against boycott, swadeshi, passive resistance; Gokhale, Naoroji against Tilak, Pal, Lajpat Rai; self-government within the empire against swaraj; split at Surat 1907
+b* Swadeshi | What was the importance of the Swadeshi movement in Bengal? | Protest against 1905; boycott, national education, industries; songs and festivals; students and women; revolutionary groups; weak link with peasants and Muslims; model for later mass movements
+b States | How were the states of India reorganised on a linguistic basis? | Demand before 1947, hesitation after Partition; death of Potti Sriramulu, Andhra 1953; Fazl Ali Commission; States Reorganisation Act 1956; later changes: Maharashtra and Gujarat 1960, Punjab 1966; unity strengthened
+c* Mass movements | Compare the Non-Cooperation, Civil Disobedience and Quit India movements. | Background of each: Khilafat and Punjab, Simon Commission and world crisis, war and failure of Cripps; aims: swaraj in one year, purna swaraj, end of British rule; methods: boycott, breaking laws (salt), direct action; groups that took part; role of women, peasants, workers; withdrawal, pact, repression; results
+c Partition | Discuss the causes of the Partition of India. | Growth of separate politics: 1906, 1909 electorates; 1937 ministries; Lahore resolution 1940; war years; elections 1946, Cabinet Mission, Direct Action Day; Mountbatten plan; roles of League, Congress and British; historians: Jalal, others; human cost, Bengal and Punjab; no single cause
+
+## ancient-medieval-world | Ancient and Medieval World
+a* Greece | What was a polis? | A Greek city-state with its own government and surrounding land.
+a* Rome | Which ruler moved the capital of the Roman empire to Constantinople? | Constantine.
+a Mesopotamia | What is the writing of ancient Mesopotamia called? | Cuneiform.
+a Feudalism | What was a manor? | The estate of a lord, worked by peasants, as the basic economic unit of feudal Europe.
+b* Athens and Sparta | Compare Athens and Sparta. | Democracy with assembly against mixed rule with two kings and elders; trade and navy against land and army; culture against military education; women: more freedom in Sparta; slaves and helots; Peloponnesian war
+b* Slavery | What was the role of slavery in the Roman economy? | War captives; large estates, mines, households; effect on small farmers; revolt of Spartacus; freeing of slaves; decline of supply and rise of the colonate; debate on slavery and the fall of Rome
+b Crusades | What were the causes and results of the Crusades? | Call of Urban II 1095; religion, land, trade, papal power; capture and loss of Jerusalem; growth of Italian cities; contact with Arab learning; hostility between religions; weaker feudal lords
+c* Fall of Rome | Discuss the causes of the fall of the Western Roman empire. | Political instability, civil wars; economic crisis, taxes, inflation; end of expansion and slave supply; army and frontiers, Germanic peoples; division of the empire; Gibbon on Christianity, Pirenne on trade; transformation instead of sudden fall; 476; survival in the East
+c Feudalism | Explain the rise and decline of feudalism in Europe. | Breakdown of central power, invasions; lord and vassal, fief; manor and serfdom; role of the Church; growth of towns and trade; Black Death and revolts; money rent; strong monarchies and gunpowder; Dobb-Sweezy debate; regional differences
+
+## early-modern-europe | Early Modern Europe
+a* Reformation | What did Martin Luther publish in 1517? | His Ninety-five Theses against the sale of indulgences.
+a* Exploration | Who reached India by sea in 1498? | Vasco da Gama.
+a Science | Which idea of Copernicus changed astronomy? | That the earth moves around the sun.
+a Mercantilism | What did mercantilists see as the measure of a nation's wealth? | Its stock of gold and silver, gained by a favourable balance of trade.
+b* Renaissance | Why did the Renaissance begin in Italy? | Rich trading cities; patrons such as the Medici; Roman remains; scholars and texts from the East; competition of city-states; humanism; later spread by printing to the north
+b* Reformation | Explain the causes of the Reformation. | Abuses of the Church; indulgences; humanist criticism (Erasmus); printing; ambitions of princes and national feeling; economic interests; earlier reformers: Wycliffe, Hus; Luther's ideas: faith and scripture alone
+b Price revolution | What was the price revolution of the sixteenth century? | Long rise of prices; American silver; growth of population; demand for food; gains for merchants and landlords, loss for wage earners; debate on causes; link with capitalism
+c* Transition | Discuss the debate on the transition from feudalism to capitalism. | Dobb: inner crisis of feudal production; Sweezy: trade and towns; Brenner: class relations on the land; Wallerstein: world system; examples: England against Eastern Europe (second serfdom); role of colonies; population arguments (Le Roy Ladurie); weigh the views
+c Scientific Revolution | Explain the character and results of the Scientific Revolution. | Copernicus, Kepler, Galileo, Newton; observation, experiment, mathematics; Bacon and Descartes; academies and printing; conflict with authority; mechanical picture of nature; effects on technology, religion and Enlightenment; debate: revolution or slow change; contribution of earlier Arab and Asian knowledge
+
+## modern-europe | Modern Europe, 1780-1945
+a* French Revolution | What was the Third Estate? | All people of France who were neither clergy nor nobles.
+a* Napoleon | What was the Napoleonic Code of 1804? | A single civil law with equality before the law, property rights and secular rules, but unequal rights for women.
+a Unification | Which policy is linked with Bismarck's words "iron and blood"? | Unifying Germany by Prussian power and war.
+a Versailles | What did article 231 of the Treaty of Versailles state? | The responsibility of Germany and its allies for the war (war guilt).
+b* French Revolution | What was the role of the philosophers in the French Revolution? | Montesquieu: division of powers; Voltaire: tolerance; Rousseau: popular sovereignty; criticism of privilege and Church; prepared minds, did not cause it alone; social and financial crisis as direct causes
+b* Industrial Revolution | Why did the Industrial Revolution begin in Britain? | Coal and iron; agricultural change and labour; capital and banks; colonies and markets; inventions; stable government; transport; high wages and cheap energy argument
+b Italy | Compare the roles of Mazzini, Cavour and Garibaldi in the unification of Italy. | Mazzini: ideas, Young Italy, republic; Cavour: diplomacy, alliance with France, Piedmont; Garibaldi: volunteers, Sicily and Naples 1860; Victor Emmanuel; Venice 1866, Rome 1870
+c* First World War | Discuss the causes of the First World War. | Alliances; militarism and naval race; imperial rivalry; nationalism in the Balkans; Moroccan and Balkan crises; Sarajevo and July crisis 1914; Fischer debate on German responsibility; Clark: shared failure; long-term and immediate causes; conclusion
+c Nazism | How did the Nazis come to power in Germany? | Versailles, weakness of Weimar; inflation 1923, depression 1929; fear of communism; propaganda, organisation, Hitler; support of middle classes and elites; elections and appointment January 1933; Reichstag fire, Enabling Act; ideology; no necessary result: role of choices
+
+## east-asia-history | Modern East Asia: China and Japan
+a* China | Which treaty ended the First Opium War? | The Treaty of Nanking (1842).
+a* Japan | In which year did the Meiji Restoration take place? | 1868.
+a China | What were Sun Yat-sen's Three Principles of the People? | Nationalism, democracy and people's livelihood.
+a Japan | Who forced Japan to open its ports in 1853-54? | Commodore Matthew Perry of the United States.
+b* Opium War | What were the causes and results of the First Opium War? | Canton system, trade deficit, opium from India; Lin Zexu destroys opium; British naval power; Nanking: Hong Kong, five ports, indemnity; unequal treaties; start of the century of humiliation
+b* May Fourth | What was the significance of the May Fourth Movement of 1919? | Shandong decision at Versailles; student protest, boycott; New Culture: science and democracy, plain language; criticism of Confucian order; workers join; led to the Communist Party 1921
+b Taiping | Explain the character of the Taiping rebellion. | Hong Xiuquan and Christian ideas; land sharing, equality of women; anti-Manchu; peasants in distress; Nanjing as capital; defeated by regional armies with foreign help; peasant revolution or old-style rebellion
+c* Meiji Japan | Discuss the reforms of Meiji Japan and explain why Japan modernised successfully. | End of feudal domains, samurai privileges; conscription, education, land tax; constitution 1889; state-led industry, zaibatsu; "rich country, strong army"; Tokugawa heritage: literacy, commerce; borrowing with selection; Compare with China; result: war with China 1894-95 and Russia 1904-05; social cost
+c Chinese Communists | Why did the Communists win in China in 1949? | Failure of the Guomindang: corruption, inflation; peasant base and land reform; Long March and Yan'an; guerrilla war and patriotism against Japan; mass line and discipline; Mao's adaptation of Marxism; civil war 1946-49, foreign aid not decisive; views of historians (Johnson, Selden)
+
+## historiography-method | Historiography and Historical Method
+a* Sources | What is a primary source? | A source from the time studied or from a witness of the event.
+a* Carr | How does E. H. Carr describe history? | As a continuous dialogue between the present and the past.
+a Ranke | Which aim did Ranke set for the historian? | To show how it really was, based on critical study of documents.
+a Subaltern Studies | Who began the Subaltern Studies group? | Ranajit Guha, in the early 1980s.
+b* Criticism | Distinguish between external and internal criticism of sources. | External: is it genuine: date, author, place, material; internal: is it true: meaning, bias, competence, comparison; both needed before use; examples of forged documents
+b* Annales | What was new in the Annales school? | Founded 1929 by Bloch and Febvre; total history, work with other social sciences; mentalities; Braudel: three levels of time; less politics and great men; influence and criticism
+b Objectivity | Can history be objective? | Selection of facts; values and time of the historian; evidence and method limit freedom; agreement among historians; postmodern doubt; honest use of sources as practical answer
+c* Indian history writing | Compare the colonial, nationalist, Marxist and subaltern approaches to Indian history. | Colonial: Mill's periods, static East, defence of rule; nationalist: unity and glory of the past, drain; Marxist: classes, economy (Kosambi, Habib); Cambridge school: interests and patronage; subaltern: people's own politics (Guha); merits, silences; gender and Dalit history; example: 1857 seen by each
+c Research | Describe the steps of a historical research project. | Choice of subject and question; survey of literature; hypothesis; finding sources: archives, press, oral history, visual, digital; criticism of sources; notes and references; interpretation and argument; writing: chapters, footnotes, bibliography; ethics and plagiarism
+
+## indian-philosophy | Indian Philosophy
+a* Carvaka | Which source of knowledge do the Cārvākas accept? | Only perception (pratyakṣa).
+a* Buddhism | What are the Four Noble Truths about? | Suffering, its cause, its end and the path that leads to its end.
+a Samkhya | Which two ultimate realities does Sāṁkhya accept? | Puruṣa (consciousness) and Prakṛti (matter).
+a Nyaya | How many pramāṇas does Nyāya accept? | Four: perception, inference, comparison and testimony.
+b* Jainism | Explain anekāntavāda and syādvāda. | Reality has many sides; every judgement is true only from one point of view; seven forms of judgement (saptabhaṅgī); "somehow" (syāt); against one-sided views; criticism of self-contradiction and the answer
+b* Causality | Compare satkāryavāda and asatkāryavāda. | Effect exists in the cause before it is produced (Sāṁkhya) or not (Nyāya-Vaiśeṣika); arguments: nothing comes from nothing, right material; pot and clay; pariṇāma and vivarta as two forms of the first
+b Buddhism | Explain the theory of dependent origination. | Everything arises from conditions; middle way between eternalism and nihilism; twelve links from ignorance to old age and death; link with the second and third truth; leads to momentariness and no-self
+c* Advaita | Explain Śaṁkara's view of Brahman, the world and the self. | Brahman alone is real, without qualities; saguṇa Brahman (Īśvara) at the practical level; māyā: veils and projects, neither real nor unreal; three levels of reality; rope and snake; jīva is not different from Brahman; liberation by knowledge, also in life; Rāmānuja's criticism of māyā
+c Inference | Explain the nature of inference (anumāna) in Nyāya. | Knowledge after knowledge; pakṣa, sādhya, hetu; vyāpti: invariable relation; parāmarśa; for oneself and for others; five members with the example of smoke and fire; kinds of inference; fallacies (hetvābhāsa); Cārvāka's doubt about vyāpti and the answer
+
+## western-philosophy | Western Philosophy and Metaphysics
+a* Descartes | What is the meaning of "cogito ergo sum"? | I think, therefore I am.
+a* Locke | What does Locke mean by tabula rasa? | The mind at birth is a blank sheet without innate ideas.
+a Kant | Give Kant's name for judgements that add knowledge but do not depend on experience. | Synthetic a priori judgements.
+a Berkeley | What does "esse est percipi" mean? | To be is to be perceived.
+b* Hume | Explain Hume's analysis of causality. | Only contiguity, succession and constant conjunction are observed; no impression of necessary connection; habit of the mind; causal laws not certain; problem of induction; Kant's answer
+b* Truth | Compare the correspondence and the coherence theory of truth. | Agreement with facts against agreement within a system; common sense and science against mathematics and idealism; problems: how to compare with facts, two consistent systems; pragmatic theory: what works
+b Locke | Distinguish between primary and secondary qualities in Locke. | Primary: shape, size, motion, number, in the object itself; secondary: colour, taste, sound, powers to produce ideas; argument from varying perception; Berkeley's criticism: both depend on the mind
+c* Descartes | Explain Descartes's method of doubt and its results. | Aim: certain foundation; doubt of senses, dream, evil demon; cogito; clear and distinct ideas as criterion; God's existence guarantees truth; external world; mind and body as two substances; interactionism; criticisms: circle, ghost in the machine; importance for modern philosophy
+c Kant | How does Kant join rationalism and empiricism? | Knowledge begins with experience, but does not all arise from it; sensibility and understanding; space and time as forms; categories; synthetic a priori in mathematics and physics; phenomena and noumena; Copernican revolution; limits of metaphysics; criticism of the thing in itself
+
+## logic | Logic
+a* Arguments | When is a deductive argument valid? | When it is impossible that the premises are true and the conclusion false.
+a* Propositions | Which terms are distributed in an E proposition? | Both the subject and the predicate.
+a Truth functions | When is a material conditional p ⊃ q false? | Only when p is true and q is false.
+a Syllogism | What is the fallacy of the undistributed middle? | The middle term is not distributed in either premise.
+b* Truth and validity | Distinguish between truth and validity, with examples. | Truth belongs to propositions, validity to arguments; a valid argument can have false premises; an invalid one can have a true conclusion; sound = valid with true premises
+b* Square of opposition | Explain the traditional square of opposition. | A, E, I, O; contradictories: A-O and E-I; contraries: A-E cannot both be true; subcontraries: I-O cannot both be false; subalternation; existential import and Boole's change
+b Syllogism | State the rules of a valid categorical syllogism. | Three terms in the same sense; middle distributed at least once; a term distributed in the conclusion must be distributed in its premise; not two negative premises; one negative premise gives a negative conclusion; no particular conclusion from two universal premises (Boolean view)
+c* Mill's methods | Explain Mill's methods of experimental inquiry and assess them. | Agreement; difference; joint method; residues; concomitant variation; one example for each; discovery and proof; criticism: need an idea of relevant circumstances, plurality of causes, no certain proof; use in science
+c Symbolic logic | Explain truth tables, tautology, contradiction and contingent forms, and the method of deduction. | Truth-functional connectives and their tables; tautology: always true; contradiction: always false; contingent: mixed; testing an argument by table and short-cut table; formal proof: rules such as modus ponens, modus tollens, syllogisms; replacement rules, De Morgan; advantage over long tables
+
+## ethics | Ethics
+a* Kant | State Kant's categorical imperative in its first form. | Act only on that maxim which you can at the same time will to become a universal law.
+a* Utilitarianism | What is the principle of utility? | An action is right if it produces the greatest happiness of the greatest number.
+a Indian ethics | Name the four puruṣārthas. | Dharma, artha, kāma and mokṣa.
+a Moral judgement | What is the difference between a motive and an intention? | The motive is what moves a person to act; the intention includes the end aimed at together with the means and foreseen results.
+b* Mill and Bentham | Compare the utilitarianism of Bentham and Mill. | Bentham: quantity, seven dimensions of pleasure; Mill: quality, higher and lower pleasures, competent judges; external and internal sanctions; Mill's change creates a new standard
+b* Punishment | Explain the theories of punishment. | Retributive: deserved, justice; deterrent: prevent by fear; reformative: change the person; merits and defects; capital punishment as test case; a combination in practice
+b Gita | What is niṣkāma karma? | Action as duty without desire for its fruit; not inaction; equal mind in success and failure; svadharma; comparison with Kant's duty for duty's sake and the difference
+c* Kant | Critically discuss Kant's moral theory. | Good will; duty for its own sake; hypothetical and categorical imperative; universal law, humanity as an end, kingdom of ends; postulates: freedom, immortality, God; strengths: equality, dignity; criticism: formalism, conflict of duties, feelings, consequences
+c Applied ethics | Discuss the moral problem of euthanasia. | Active and passive, voluntary, non-voluntary and involuntary; arguments for: autonomy, mercy, dignity; against: sanctity of life, misuse, role of the doctor; difference between killing and letting die (Rachels); law in India: passive euthanasia and living will allowed under conditions (2018); own reasoned position
+
+## psychology-basics | Basic Psychology
+a* History | Who opened the first psychological laboratory in 1879? | Wilhelm Wundt in Leipzig.
+a* Memory | How many items can short-term memory hold according to Miller? | About seven, plus or minus two.
+a Brain | Which part of the brain is important for forming new long-term memories? | The hippocampus.
+a Perception | What is a sensory threshold? | The smallest stimulus that can be noticed (absolute threshold).
+b* Gestalt | Explain the Gestalt laws of perceptual organisation. | Figure and ground; proximity; similarity; continuity; closure; common fate; the whole is different from the sum of its parts; everyday examples
+b* Forgetting | Discuss the causes of forgetting. | Decay; interference: proactive and retroactive; retrieval failure and missing cues; repression; lack of consolidation; Ebbinghaus's curve; improve memory by spacing, organisation, rehearsal
+b Emotion | Compare the James-Lange and the Cannon-Bard theories of emotion. | Body change first, then feeling; both at the same time through the thalamus; evidence for and against; Schachter-Singer: arousal plus label; example of meeting a dog
+c* Memory | Explain the multi-store model of memory and its later changes. | Atkinson and Shiffrin: sensory, short-term, long-term; capacity, duration, coding; rehearsal; evidence: serial position, H. M.; working memory of Baddeley: loop, sketchpad, executive, buffer; levels of processing; episodic, semantic, procedural memory; limits
+c Intelligence | Discuss the main theories of intelligence. | Spearman: g and s; Thurstone: primary abilities; Guilford's structure; Cattell: fluid and crystallised; Gardner: multiple intelligences; Sternberg: triarchic; tests and IQ; heredity and environment; culture-fair testing; use and misuse
+
+## personality-clinical-social-psychology | Personality, Abnormal and Social Psychology
+a* Freud | Name the three parts of personality according to Freud. | Id, ego and superego.
+a* Traits | What are the Big Five personality factors? | Openness, conscientiousness, extraversion, agreeableness and neuroticism.
+a Social psychology | What did Asch's line experiment show? | That many people conform to a wrong group judgement.
+a Stress | Name the three stages of Selye's general adaptation syndrome. | Alarm, resistance and exhaustion.
+b* Abnormality | What criteria are used to define abnormal behaviour? | Deviation from the average; breaking of social norms; personal distress; problems in daily functioning; danger; no single criterion is enough; culture; use of DSM and ICD
+b* Attitude | What is an attitude and how can it be changed? | Feeling, thinking and acting components; learning, experience, groups; persuasion: source, message, audience; central and peripheral route; cognitive dissonance (Festinger); contact reduces prejudice
+b Stress | Explain ways of coping with stress. | Appraisal (Lazarus); problem-focused and emotion-focused coping; social support; exercise, sleep, relaxation; time planning; seeking professional help early; poor coping: avoidance, drugs
+c* Personality | Compare the psychoanalytic, humanistic and trait approaches to personality. | Freud: unconscious, structure, defence mechanisms, stages; Rogers and Maslow: self, growth, conditions of worth; Allport, Cattell, Eysenck, Big Five: description by dimensions; methods: projective tests, interviews, questionnaires; evidence; strengths and limits; what each adds
+c Disorders | Describe anxiety disorders and depression: signs, causes and treatment. | Generalised anxiety, panic, phobias; depressive episode: low mood, loss of interest, sleep, energy, thoughts of death; causes: biological, psychological (Beck), social: diathesis-stress; treatment: cognitive behaviour therapy, medicine, support; stigma; when and where to get help (in India Tele-MANAS 14416)
+
+## mass-communication | Journalism and Mass Communication
+a* News | What are the five Ws and one H? | Who, what, when, where, why and how.
+a* Communication | In Lasswell's model, which question follows "Who says what"? | In which channel, to whom, with what effect.
+a History | Which was the first newspaper printed in India (1780)? | Hicky's Bengal Gazette.
+a Law | What is defamation? | A false statement published about a person that harms the person's reputation.
+b* News writing | Explain the inverted pyramid. | Most important facts first; lead; body with details in falling order; background last; reader can stop, editor can cut from the end; other forms: feature, narrative
+b* Theories | Explain agenda setting and gatekeeping. | Media tell what to think about (McCombs and Shaw 1972); order and frequency of news; gatekeepers select, shorten, place; factors: values, routine, owners; social media change both
+b Public relations | Distinguish between advertising and public relations. | Paid space against earned attention; control of message; sales against goodwill; short against long term; tools: advertisement against press release, press conference, events; credibility; both belong to integrated communication
+c* Press freedom | Discuss freedom of the press in India and its limits. | Part of article 19(1)(a); reasonable restrictions in 19(2); cases: Romesh Thappar, Bennett Coleman; emergency 1975; laws on defamation, contempt, official secrets; Press Council; ownership, advertising pressure, safety of journalists; digital media and fake news; duty of accuracy
+c Media effects | Trace the main theories of media effects. | Bullet theory; two-step flow (Lazarsfeld): opinion leaders; uses and gratifications: active audience; agenda setting; cultivation (Gerbner): heavy viewers; spiral of silence; critical theory: culture industry; reception (Hall): encoding and decoding; use for social media
+
+## sanskrit-literature | Sanskrit Literature and Grammar
+a* Vedas | Name the four Vedas. | Ṛgveda, Sāmaveda, Yajurveda and Atharvaveda.
+a* Grammar | Who wrote the Aṣṭādhyāyī? | Pāṇini.
+a Drama | Who is the author of Svapnavāsavadatta? | Bhāsa.
+a Prose | Which advice is given in the Śukanāsopadeśa of Bāṇabhaṭṭa? | The minister Śukanāsa warns the young prince Candrāpīḍa of the dangers of youth, power and wealth.
+b* Vedic literature | Describe the four layers of Vedic literature. | Saṁhitā: hymns; Brāhmaṇa: explanation of ritual; Āraṇyaka: forest texts; Upaniṣad: knowledge of the self; śruti; from ritual to philosophy; Vedāṅgas as helping sciences
+b* Mahakavya | What are the features of a mahākāvya? | Divided into cantos (sarga), more than eight; noble hero; one main rasa; descriptions of cities, seasons, battles; varied metres; beginning with blessing or theme; aim: the four puruṣārthas; examples: Raghuvaṁśa, Kirātārjunīya
+b Arthasastra | What does Kauṭilya say about the training of the king? | Discipline (vinaya) from learning and good company; four branches of knowledge; control of the senses: six enemies; daily routine; appointment of ministers after tests; welfare of the subjects is the king's welfare
+c* Kalidasa | Discuss Kālidāsa as a dramatist with reference to Abhijñānaśākuntalam. | Source in the Mahābhārata and changes: curse of Durvāsas, ring; characters: Śakuntalā, Duṣyanta, Kaṇva; fourth act: farewell and nature; śṛṅgāra rasa; similes; structure of seven acts, heaven and earth; union through suffering; Goethe's praise; place in world literature
+c Poetics | Explain the main schools of Sanskrit poetics. | Rasa: Bharata, eight or nine rasas, vibhāva, anubhāva, vyabhicāribhāva; alaṁkāra: Bhāmaha; rīti: Vāmana; dhvani: Ānandavardhana, suggested meaning; vakrokti: Kuntaka; aucitya: Kṣemendra; Viśvanātha: a sentence with rasa is poetry; relation of the schools

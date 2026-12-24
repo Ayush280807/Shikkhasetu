@@ -1,0 +1,113 @@
+# Units and topics of the papers of ku-computer-application. See ../README.md for the format.
+
+= CA-MJ-T-1
+1 | Introduction to Computer and Problem Solving | 3 | Information and Data
+2 | Hardware | 6 | Primary and Secondary storage; I/O devices Software; Systems and Application; Generation of Computers; Super; Mainframe; Mini and Personal Computer
+3 | Introduction to Programming Languages | 12 | Machine Language; Assembly Language; High Level Language; Problem Solving; Flow Charts; Decision Tables and Pseudo codes; Number Systems and Codes
+4 | Number representation | 6 | Weighted Codes; Non-weighted codes; Positional; Binary; Octal; Hexadecimal; Binary Coded Decimal (BCD); Conversion of bases; Complement notions; Binary Arithmetic
+5 | Fundamentals of Boolean Algebra | 3 | Switches and Inverters; Functionally Complete Gates (AND, OR, NOT); NAND; Switching function and Boolean function; De Morgan's theorem; Minterm and Maxterm; Truth table and minimization of switching function up to four variables; Algebraic and Kmap method of logic circuit synthesis; Two level and Multi level; C Language preliminaries
+6 | C character set | 1 | Identifiers and keywords; Data types; Declarations; Expressions; Statements and symbolic constants; Input-Output
+7 | Getchar | 1 | Putchar; Scanf; Printf; Gets; Puts; Functions; Pre-processor commands
+8 | Include | 2 | #define; #ifdef Operators and expressions
+
+= CA-MJ-T-2
+1 | Combinational Circuits | 25 | Realization of AND and OR Gates using diodes and NOT Gate using transistors
+2 | Standard Gate Assemblies | 25 | IC chips packaging nomenclature; Half and Full Adder(3 bits); Multi-bit adders; Ripple carry and Carry Look Ahead Adder; Adder/subtractor; BCD-Adder; Data selectors/multiplexers; Expansions; Reductions; Function realization
+3 | Circuit | 10 | RS-Latch; RS Latch as a Static RAM Cell; Problems of Basic Latch circuits; Digital Clock; Duty Cycle; Rising time; Falling time; Clocked Flip Flops; Level Trigger and Edge Trigger; Excitation Functions of each flip-flops
+
+= CA-MJ-T-3
+1 | Logic gates | 9 | Boolean algebra; Combinational circuits; Circuit simplification; Flip-flops and sequential
+2 | Circuits | 12 | Decoders; Multiplexers; Registers; Counters and memory units; Number systems; Complements; Fixed and floating point representation; Character representation
+3 | Addition | 10 | Subtraction; Magnitude comparison; Multiplication and division algorithms for integers Computer registers; Bus system; Instruction set; Timing and control; Instruction cycle; Memory reference
+4 | Input-output and interrupt | 9 | Interconnection Structures; Bus Interconnection design of basic computer; Register organization; Arithmetic and logical micro-operations; Stack organization; Micro programmed
+5 | Control | 10 | Instruction formats; Addressing modes; Instruction codes; Machine language; Assembly language; Input output programming; RISC; CISC architectures; Pipelining and parallel architecture; Cache memory
+6 | Input / Output | 10 | External Devices; I/O Modules; Programmed I/O; Interrupt-Driven I/O; Direct Memory
+
+= CA-MJ-T-4
+1 | Concept of OOPs | 2 |
+2 | Difference with procedure-oriented programming | 4 | Data abstraction and information hiding; Objects; Classes; Methods; Introduction to Java
+3 | Java Architecture and Features | 8 | Understanding the semantic and syntax differences between C++ and Java; Compiling and Executing a Java Program; Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting; Arrays
+4 | Creating & Using Arrays (One Dimension and Multi-dimensional) | 4 | Referencing Arrays Dynamically; Java Strings; Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System; Out and the Scanner class
+5 | Principles of Object-Oriented Programming | 10 | Defining & Using Classes; Controlling Access to Class Members; Class Constructors; Method Overloading; Class Variables & Methods; Objects as parameters; Final classes; Object class; Garbage Collection; Inheritance
+6 | Single Level and Multilevel | 12 | Method Overriding; Dynamic Method Dispatch; Abstract Classes; Interfaces and Packages; Extending interfaces and packages; Package and Class Visibility; Wrapper Classes; Autoboxing/Unboxing; Enumerations and Metadata; Understanding utility of structures and unions
+7 | Unions | 15 | Manipulating individual members of structures and unions; Array of Structures; Individual data members as structures; Passing and returning structures from functions; Structure with union as members; Union with structures as members; Understanding a Pointer Variable; Simple use of Pointers (Declaring and Dereferencing Pointers to simple variables); Pointers to Pointers; Pointers to structures
+8 | Threading | 5 | Thread class and Runnable interface; Creating single and multiple threads; Thread prioritization; Synchronization and communication; Suspending/resuming threads; Differentiating between static and dynamic memory allocation; Use of malloc; Calloc and free functions; Use of new and delete operators; Storage of variables in static and dynamic memory allocation
+
+= CA-MJ-T-5
+1 | Data Types | 10 | Sparse Matrices; Polynomial representation; Singly
+2 | Circular and Doubly Lists Array and linked representation of stack | 12 | Prefix; Infix and Postfix expressions; Utility and conversion
+3 | These expressions from one to another | 15 | Evaluation of postfix and prefix expression using stack; Applications of stack; Limitations of Array representation of stack; Array and Linked representation of Queue; Circular Queue; De-queue; Priority Queues; Developing Recursive Definition of Simple Problems and their implementation; Advantages and Limitations of Recursion; Understanding what goes behind Recursion (Internal Stack Implementation)
+4 | Tree (Traversal | 3 | Insertion; Deletion and Searching; Threaded Binary Trees (Traversal and advantages); Linear Search; Binary Search; Comparison of Linear and Binary Search with respect to time complexity; Selection Sort; Bubble sort; Insertion Sort; Merge Sort
+5 | Addressing | 8 | Closed Hashing; Separate Chaining; Choosing a Hash Function; Basic Design and Analysis techniques of Algorithms; Time and space complexity; Correctness
+6 | Algorithm | 12 | Asymptotic Notations; Big-O; Omega; Theta etc. Advanced Analysis Technique of algorithm; Amortized analysis; Master's Theorem Iterative techniques; Divide and Conquer (Examples: Merge sort, Quick Sort, Binary Search); Dynamic
+
+= CA-MJ-T-6
+1 | Drawbacks of Legacy System | 4 | Advantages of DBMS; Layered Architecture of Database; Data Independence
+2 | Data Models | 4 | Schemas and Instances; Database Languages; Database Users; Data Dictionary; Entity; Attributes and Relationship; Structural Constraints; Keys; ER Diagram of Some Example Database
+3 | Weak and strong Entity Set | 8 | Specialization and Generalization; Constraints of Specialization and Generalization; Aggregation Basic Concepts of Relational Model; Relational Algebra; Tuple Relational Calculus; Domain Relational
+4 | Calculus | 4 | Domain Constraints; Referential Integrity; View
+5 | Basic Structure | 12 | Data Definition; Constraints and Schema Changes; Basic SQL Queries Selection, Insertion
+6 | Deletion | 16 | Update; Order by Clause; Complex Queries; Aggregate Function and Group by Clause; Nested Sub Queries; Views; Joined Relations; Set Comparisons (All, Some); Derived Relations; Problems of Un-Normalized Database
+7 | Canonical Cover | 8 | Normalization; Decomposition to 1NF; Lossless Join Decomposition Algorithm; Dependency preservation Fixed Length and Variable Length Records; Spanned and Un-Spanned Organization of Records; Primary File
+8 | Organizations and Access Structures Concepts | 4 | Unordered; Sequential; Hashed; Concepts of Primary and Secondary Index; Dense and Sparse Index; Index Sequential Files; Multilevel Indices; (Concepts only) Operations on files; File of Unordered and ordered records; Overview of File organizations
+
+= CA-MJ-T-7
+1 | Introduction to computer graphics & graphics systems | 10 |
+2 | Overview of computer graphics | 10 | Representing pictures; Preparing; Presenting & interacting with pictures for presentations; Visualization & image processing; RGB color model; Direct coding; Lookup table; Storage tube graphics display; Raster scan display; Plotters
+3 | Points & lines | 12 | Line drawing algorithms; DDA algorithm; Bresenham's line algorithm; Circle generation algorithm; Ellipse generating algorithm; Scan line polygon; Fill algorithm; Boundary fill algorithm; Flood fill algorithm; Basic transformations
+4 | Transformations between coordinate systems | 12 | Reflection shear; Transformation of points; Lines; Parallel lines; Intersecting lines; Viewing pipeline; Window to viewport co-ordinate transformation; Clipping operations; Point clipping; Line clipping
+5 | D transformations | 5 | Translation; Rotation; Scaling & other transformations; Rotation about an arbitrary axis in space; Reflection through an arbitrary plane; General parallel projection transformation; Clipping; Viewport clipping; Curve representation; Surfaces
+6 | Curves | 11 | Rational B-spline curves; Components; Uses of multimedia; Fonts & Faces; Font Editing & Design Tools
+
+= CA-MJ-T-8
+1 | Difference between procedure and oriented programming | 2 | Data abstraction and information hiding
+2 | Objects | 4 | Classes; Methods; Java Architecture and Features; Understanding the semantic and syntax differences between C++ and Java
+3 | Compiling and Executing a Java Program | 8 | Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting; Creating & Using Arrays (One Dimension and Multi-dimensional); Referencing Arrays Dynamically; Java
+4 | Strings | 4 | Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System; Out and the Scanner class; Byte and Character streams; Reading/Writing from console and files
+5 | Members | 10 | Class Constructors; Method Overloading; Class Variables & Methods; Objects as parameters; Final classes; Object class; Garbage Collection; Single Level and Multilevel; Method Overriding; Dynamic Method Dispatch
+6 | And Packages | 12 | Extending interfaces and packages; Package and Class Visibility; Wrapper Classes; Autoboxing/Unboxing; Enumerations and Metadata; Exception types; Uncaught exceptions; Throw; Built-in exceptions; Creating your own exceptions
+7 | Threading | 12 | Thread class and Runnable interface; Creating single and multiple threads; Thread prioritization; Synchronization and communication; Suspending/resuming threads; Net package; Overview of TCP/IP and Datagram programming; Accessing and manipulating databases using JDBC; Java Applets; Introduction to Applets
+8 | Sounds | 8 | Event Handling Mechanisms; Listener Interfaces; Adapter and Inner Classes; Design and Implementation of GUIs using the AWT controls; Swing components of Java Foundation Classes such as labels; Buttons; Textfields; Layout managers; Menus; Events and listeners
+
+= CA-MJ-T-9
+1 | The Evolving Role of Software | 9 | Software Characteristics; Changing Nature of Software; Software
+2 | Engineering as a Layered Technology | 8 | Software Process Framework; Framework and Umbrella Activities; Process Models; Capability Maturity Model Integration (CMMI); Software Requirement Analysis; Initiating Requirement Engineering Process; Requirement Analysis
+3 | Modeling Techniques | 8 | Flow Oriented Modeling; Need for SRS; Characteristics and Components of SRS; Estimation in Project Planning Process; Project Scheduling
+4 | Software Risks | 8 | Risk Identification; Risk Projection and Risk Refinement; RMMM Plan
+5 | Quality Concepts | 8 | Software Quality Assurance; Software Reviews; Metrics for Process and Projects
+6 | Design Concepts | 9 | Architectural Design Elements; Software Architecture; Data Design at the Architectural
+7 | Level and Component Level | 10 | Mapping of Data Flow into Software Architecture; Modeling Component Level Design; Software Testing Fundamentals; Strategic Approach to Software Testing; Test Strategies for Conventional
+
+= CA-MJ-T-10
+1 | Difference between procedure and oriented programming | 2 | Data abstraction and information hiding
+2 | Objects | 4 | Classes; Methods; Java Architecture and Features; Understanding the semantic and syntax differences between C++ and Java
+3 | Compiling and Executing a Java Program | 8 | Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting; Creating & Using Arrays (One Dimension and Multi-dimensional); Referencing Arrays Dynamically; Java
+4 | Strings | 4 | Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System; Out and the Scanner class; Byte and Character streams; Reading/Writing from console and files
+5 | Members | 10 | Class Constructors; Method Overloading; Class Variables & Methods; Objects as parameters; Final classes; Object class; Garbage Collection; Single Level and Multilevel; Method Overriding; Dynamic Method Dispatch
+6 | And Packages | 12 | Extending interfaces and packages; Package and Class Visibility; Wrapper Classes; Autoboxing/Unboxing; Enumerations and Metadata; Exception types; Uncaught exceptions; Throw; Built-in exceptions; Creating your own exceptions
+7 | Threading | 12 | Thread class and Runnable interface; Creating single and multiple threads; Thread prioritization; Synchronization and communication; Suspending/resuming threads; Net package; Overview of TCP/IP and Datagram programming; Accessing and manipulating databases using JDBC; Java Applets; Introduction to Applets
+8 | Sounds | 8 | Event Handling Mechanisms; Listener Interfaces; Adapter and Inner Classes; Design and Implementation of GUIs using the AWT controls; Swing components of Java Foundation Classes such as labels; Buttons; Textfields; Layout managers; Menus; Events and listeners
+
+= CA-MJ-T-11
+1 | Introduction | 6 | Data communications; Components; Data representation (ASCII, ISO etc.); Direction of data
+2 | Flow (simplex | 5 | Half duplex; Full duplex; Networks; Distributed processing; Network criteria; Physical structure (type of connection, topology); Categories of network (LAN, MAN, WAN); Internet; Brief history; Internet today
+
+= CA-MJ-T-12
+1 | System structure | 6 | User perspective
+2 | O/S services assumption about Hardware | 10 | Kernel and buffer cache architecture of Unix O/S System concepts; Kernel data Structure; System administration Buffer headers; Structure of the buffer pool Scenarios for retrieval of the buffer; Reading and writing disk block; Advantage and disadvantage of buffer cache; INODES; Structure of regular; Directories conversions
+
+= CA-MJ-T-13
+1 | Definition of Data Mining | 15 | Data pre-processing; Data cleaning; Data transformation; Data Reduction; Data
+2 | Visualization | 20 | Data extraction from large dataset; Data integration; Sub-sampling; Feature selection; Scalability issues of data mining algorithms; Text mining; Web mining; Classification and Prediction
+3 | Structural patterns of data | 15 | Tools for pattern recognition (preliminary concept); Linear models for classification; Evaluating the accuracy of the classifier or predictor; Bayesian Classification; Training and Test sets; Parametric and Non-parametric Learning; Minimum Distance Classifiers; K-NN rule; Discriminant Analysis; Decision trees
+
+= CA-MJ-T-14
+1 | Defining a Cloud | 10 | Cloud Types; NIST model; Cloud Cube model; Deployment models Public
+2 | Private | 10 | Hybrid and Community Clouds; Service model; Infrastructure as a Service; Platform as a Service; Software as a Service with examples of services/ service providers; Cloud Reference model; Characteristics of Cloud Computing; Benefits and advantages of Cloud Computing; Brief introduction on Composability; Infrastructure
+3 | Concepts of Abstraction and Virtualization technologies | 8 | Types of virtualization (access, application, CPU, storage); Load Balancing and Virtualization; Basic Concepts; Network resources for load balancing; Mention of The Google Cloud as an example of use of load balancing; Hypervisors; Virtual machine technology and types; VMware vSphere Machine Imaging; Porting of applications in the Cloud; Simple Cloud API and AppZero Virtual Application appliance
+
+= CA-MJ-T-15
+1 | Concepts of Research Design | 10 |
+2 | Research | 10 | Overview types and basic steps; Locating relevant literature; Writing a survey and identifying the research problem; Research Proposal- Planning and writing a research proposal; Structure and components of research proposal; Methodology for quality research; Report writing and quality publications Scientific Research and Statistical Analysis
+3 | Scientific Research | 10 | Introduction; Modelling-Introduction; Types and stages of Model building; Data consideration and testing heuristics; Statistical Analysis; Reasoning; Error Analysis and Accuracy; Descriptive Statistics; Probability; Hypothesis Testing
+4 | Advanced Searching Methods in online repositories/consortium | 10 | Like in flibnet; Indest; Scopus; Meta search engines and techniques; Tools for Editing; Presentation; Data visualization- Writing Research Paper- Hands-on with LaTeX; Syntax of Research Paper-Hands-on with Grammarly; Referencing Tools- Introduction; Importance and citation

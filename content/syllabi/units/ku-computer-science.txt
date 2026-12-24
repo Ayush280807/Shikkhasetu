@@ -1,0 +1,131 @@
+# Units and topics of the papers of ku-computer-science. See ../README.md for the format.
+
+= CS-MJ-T-1
+1 | Introduction to Computer and Problem Solving |  | Information and Data; Hardware; Primary and Secondary storage; I/O devices Software; Systems 3 and Application
+2 | Introduction to Programming Languages |  | Machine Language; Assembly Language; High Level Language; Problem Solving; Flow Charts; Decision 3 Tables and Pseudo codes
+3 | Number Representation |  | Weighted Codes; Non-weighted codes; Positional; Binary; Octal; Hexadecimal; Binary Coded Decimal (BCD); Conversion of bases; Complement notions; Binary Arithmetic
+4 | Boolean Algebra |  | Fundamentals of Boolean Algebra; Switches and Inverters; Functionally Complete Gates (AND, OR, 4 NOT); NAND; Switching function and Boolean function; De Morgan's theorem; Minterm and Maxterm; Truth table and minimization of switching function up to four variables; Algebraic and Kmap method of logic circuit synthesis; Two level and Multi level
+5 | Introduction to C |  | C character set; Identifiers and keywords; Data types; Declarations; Expressions; Statements and 6 symbolic constants; Input-Output; Getchar; Putchar; Scanf
+6 | #include, #define, #ifdef |  | Operators; Expressions and storage Types; Arithmetic; Unary; Logical; Bit-wise; Assignment and conditional operators
+7 | Storage types |  | Automatic; External; Register and static variables; Functions; Defining and accessing; Passing arguments; Function prototypes; Recursion; Library functions; Static Hrs
+8 | Functions |  | Arrays and Strings; Arrays- Defining and processing; Passing arrays to a function; Multi dimensional arrays
+9 | Strings |  | Defining and operations on strings; Pointers and Structures; Pointers- Declarations; Passing pointers to a function; Operations on pointers; Pointer Arithmetic; Arrays of pointers function pointers; Structures- Defining and processing; Passing to a function; Unions
+10 | Pointer to structure |  | File Handling; Definitions; Concept of record; File operations; Storing; Creating; Retrieving; Updating Sequential; Indexed and random access mode; Files with binary mode(Low level)
+
+= CS-MJ-T-2
+1 | Combinational Circuits |  | Realization of AND and OR Gates using diodes and NOT Gate using transistors; Standard Gate Assemblies; IC chips packaging nomenclature; Half and Full Adder(3 bits); Multi-bit adders; Ripple carry and Carry Look Ahead Adder; Adder/subtractor; BCD-Adder; Data selectors/multiplexers; Expansions
+2 | Sequential Circuits |  | Model of Sequential computing; Difference between Combinational and Sequential circuit; RS-Latch; RS Latch as a Static RAM Cell; Problems of Basic Latch circuits; Digital Clock; Duty Cycle; Rising time; Falling time; Clocked Flip Flops
+3 | Data Converter |  | D/A Conversion principle using basic circuit; R-2R Ladder circuit; Counter based A/D converter; Successive approximation method for A/D conversion; DTL and TTL; NAND gate circuits and its operations; Fan in & Fan out; Noise margin; VLSI classifications; Digital Circuits
+
+= CS-MJ-T-3
+1 | Introduction |  | Logic gates; Boolean algebra; Combinational circuits; Circuit simplification; Flip-flops and sequential circuits; Decoders; Multiplexers; Registers; Counters and memory units
+2 | Data Representation and Basic Computer Arithmetic |  | Number systems; Complements; Fixed and floating point representation; Character representation; Subtraction; Magnitude comparison; Multiplication and division algorithms for integers
+3 | Basic Computer Organization and Design |  | Computer registers; Bus system; Instruction set; Timing and control; Instruction cycle; Memory reference; Input-output and interrupt; Interconnection Structures; Bus Interconnection design
+4 | Basic computer |  | Central Processing Unit; Register organization; Arithmetic and logical micro-operations; Stack organization; Micro programmed Hrs; Control; Instruction formats; Addressing modes; Instruction codes; Machine language
+5 | Language, input output programming, RISC, CISC architectures |  | Language; Input output programming; RISC; CISC architectures; Pipelining and parallel architecture; Memory Organization
+6 | Cache memory, Associative memory, mapping |  | Hrs Input-Output Organization; Input / Output; External Devices; I/O Modules; Programmed I/O; Interrupt-Driven I/O; Direct Memory Hrs; Access; I/O Channels; M. Mano
+
+= CS-MJ-T-4
+1 | Introduction |  | Basic definitions; Classifications; Linear Data Structures; Sequential representations; Nonlinear data structures; Representations
+2 | Arrays |  | Single and Multi-dimensional Arrays; Sparse Matrices (Array and Linked Representation); Rowmajor 2 and column-major order; Different applications
+3 | Stacks |  | Implementing single / multiple stack/s in an Array; Prefix; Infix and Postfix expressions; Utility and 3 conversion of these expressions from one to another; Evaluation of postfix expression using stack
+4 | Applications of stack; Limitations of Array representation of stack |  | Linked Lists; Singly; Doubly and Circular Lists (Array and Linked representation); Normal and Circular Hrs
+5 | Representation of Stack in Lists; Self Organizing Lists; Skip Lists |  | Queues
+6 | Array and Linked representation of Queue, De-queue, Priority Queues Hrs |  | Recursion; Developing Recursive Definition of Simple Problems and their implementation; Advantages and Hrs; Limitations of Recursion; Understanding what goes behind Recursion (Internal Stack Implementation)
+7 | Tail Recursion; When not to use recursion; Removal of recursion |  | Trees and Graphs; Introduction to Tree as a data structure; Different properties of Binary trees; Threaded Binary Trees (Insertion, Deletion, Traversals); Height-Balanced Trees (Various operations on AVL Trees); Btree
+8 | Tree; Graphs |  | Representations; Breadth-first and Depth-first Search; Searching and Sorting; Linear Search; Binary Search; Comparison of Linear and Binary Search; Bubble Sort; Selection Sort; Heap Sort; Merge Sort
+9 | Techniques |  | Hashing; Introduction to Hashing; Deleting from Hash Table; Efficiency of Rehash Methods; Hash Table Hrs; Reordering; Resolving collision by Open Addressing; Coalesced Hashing; Separate Chaining; Dynamic
+10 | And Extendible Hashing, Choosing a Hash Function, Perfect Hashing Function |  | File Structures; Sequential and Direct Access; Relative Files; Indexed Files; B+ tree as index; Multi-indexed Files; Inverted Files; Hashed Files; Adam Drozdek; "Data Structures and algorithm in C++"
+
+= CS-MJ-T-5
+1 | Introduction |  | Sets; Finite and Infinite sets; Uncountably Infinite Sets; Functions; Relations; Properties of Binary Relations; Closure; Partial Ordering Relations; Counting; Pigeonhole Principle
+2 | Growth of Functions |  | Asymptotic Notations; Summation formulas and properties; Bounding Summations; Approximation by 12 Integrals
+3 | Recurrences |  | Recurrence Relations; Generating functions; Linear Recurrence Relations with constant coefficients
+4 | And their solution, Substitution Method, Recurrence Trees, Master Theorem |  | Graph Theory; Basic Terminology; Models and Types; Multigraphs and weighted graphs; Graph Representation; Graph Isomorphism; Connectivity; Euler and Hamiltonian Paths and Circuits; Planar Graphs; Graph
+5 | Coloring, Trees, Basic Terminology and properties of Trees |  | Coloring; Trees; Basic Terminology and properties of Trees; Introduction to Spanning Trees; Propositional Logic; Logical Connectives; Well-formed Formulas; Tautologies; Equivalences; Inference Theory
+
+= CS-MJ-T-7
+1 | 14 |  | Time Complexity; Efficiency of an algorithm; Growth of Functions; Polynomial and Exponential Complexity; Asymptotic Notations; Big O Notation; Big Ω Notations; Properties; Best case/worst case/average case analysis of well-known algorithms; Searching and Sorting Techniques
+2 | 10 |  | Advanced Sorting techniques- Merge Sort; Heap Sort; Quick Sort; Sorting in Linear Time- Bucket Sort; Complexity Analysis; Algorithm Design Techniques; Concepts and simple case studies of Greedy algorithms; Divide and conquer; Basic concepts; Case study of 16
+3 | Hrs |  | Selected searching and sorting problems as divide and conquer techniques; Dynamic programming; General issues in Dynamic Programming; Case study of Binomial Coefficient computation; Backtracking Algorithms; Case study of N-Queen problem; Graph Representation and Algorithm; Graph traversal algorithms; Breadth First Search; Depth First Search and its Applications
+4 | Decision Trees, Red-Black Trees |  | Classification of Problems; Satisfiability; Cook's Theorem (Statement Only); T.H. Cormen; Charles E. Leiserson; Ronald L. Rivest; Clifford Stein Introduction to Algorithms; Sara Basse & A.V. Gelder Computer Algorithm– Introduction to Design and Analysis; Fundamentals of Computer Algorithms; Horowitz and Sahani
+
+= CS-MJ-T-6
+1 | Introduction |  | Concept & Overview of DBMS; Data Models; Database Languages; Database Administrator; Database Users; Three Schema architecture of DBMS; Characteristics of database approach; Database system architecture and data independence
+2 | Entity Relationship(ER) Modelling |  | Basic concepts; Design Issues; Mapping Constraints; Keys; Entity-Relationship Diagram; Weak Entity 5 Sets; Extended E-R features
+3 | Relation data model |  | Structure of relational Databases; Relational Algebra; Relational Calculus; Extended Relational Algebra Operations; Views; Modifications Of the Database
+4 | SQL and Integrity Constraints |  | Concept of DDL; Basic Structure; Set operations; Aggregate Functions; Null Values; Domain 6 Constraints; Referential Integrity Constraints; Assertions; Views; Nested Subqueries
+5 | Relational Database Design |  | Functional Dependency; Different anomalies in designing a Database; Normalization using functional 8 dependencies; Decomposition; Boyce-Codd Normal Form; Normalization using multi-valued
+6 | Dependencies, 4NF, 5NF |  | Internals of RDBMS; Physical data structures; Query optimization; Join algorithm; Statistics and cost bas optimization
+7 | Transaction processing |  | ACID properties; Concurrency control and Recovery Management; Transaction model properties
+8 | State serializability, lock base protocols, two phase locking |  | File Structure and Indexing; Operations on files; File of Unordered and ordered records; Overview of File organizations; Indexing Hrs; Structures for files (Primary index, secondary index, clustering index); Henry F. Korth and Silberschatz Abraham; ―Database System Concepts‖; Graw Hill; Elmasri Ramez and Novathe Shamkant
+
+= CS-MJ-T-8
+1 | Introduction to Microprocessors & 8085 Assembly Language Programming 2 |  | Microprocessors; Instruction set and computer languages; Instruction classification; Instruction; Data format and storage
+2 | 8085 Microprocessor architecture 8 |  | Microprocessor Architecture and its operations; Memory; I/O Devices; Memory interfacing; Interfacing I/O devices; Basics; Interfacing input and output devices; Memory mapped I/O
+3 | Programming 8085 |  | Instruction Set of 8085; Data Transfer; Arithmetic; Logic; Branch; Writing ALP and Debugging programs; Looping; Counting and Indexing; Logic operations; Counters and Time Delay
+4 | Interfacing I/O Devices |  | Stack and subroutines; Restart; Conditional call and Return instruction; Advanced subroutine concepts; Code conversion; BCD Arithmetic and 16-bit operations; BCD- Binary conversion; Binary to BCD conversion; BCD to seven segment LED code conversion; Binary to ASCII and ASCII to binary conversion
+5 | Interfacing Peripheral (I/O) and Applications |  | Interrupts; RST instructions; Software and Hardware interrupt; Multiple Interrupts and Priorities; Restart as Software Instructions; Multipurpose programmable Device; Interrupts and DMA; Peripherals
+6 | And D/A converters and interfacing of the same |  | Introduction to 8086 6 16 bit processors; Segmented memory has cycles; Read/write cycle in min/max mode; Reset operation; Wait state; Halt state; Hold state; Lock operation; Interrupt processing; Addressing modes and their features
+
+= CS-MJ-T-9
+1 | Introduction; Data communications |  | Components; Data representation (ASCII,ISO etc.); Direction of data flow(simplex, half duplex, full duplex); Networks; Distributed processing; Network criteria; Physical structure (type of connection, topology); Categories of network (LAN, MAN,WAN); Internet; Brief history
+2 | Data Communication Fundamentals and Techniques |  | Analog and digital signal; Data-rate limits; Digital to digital line encoding schemes; Pulse code modulation; Parallel and serial transmission; Digital to analog modulation; Multiplexing techniques- FDM; Transmission media
+3 | Networks Switching Techniques and Access mechanisms |  |
+
+= CS-MJ-T-10
+1 | Operating System Structures |  | Operating systems services; System calls; Process Management; Hrs Concept of processes; Process states; Process scheduling; Operations on processes; Cooperating processes; Interprocess communication; Threads Overview
+2 | CPU scheduling |  | Scheduling criteria; Preemptive & non-preemptive scheduling; Scheduling algorithms Hrs (FCFS, SJF, RR, priority); Algorithm evaluation; Multi-processor scheduling; Process Synchronization; Background; Critical section problem; Critical region; Synchronization hardware
+3 | Physical and virtual address space; swapping; memory allocation strategies |  | Fixed and variable 16 partitions; Paging; Segmentation; Segmentation with paging; Virtual memory; Demand paging; Page Hrs; Replacement algorithms and their relative advantages and disadvantages; Thrashing
+4 | File and I/O Management |  | File concept; Access methods; Directory structure; File system structure; Allocation methods 14 (contiguous, linked, indexed); Free-space management (bit vector, linked list, grouping); Directory Hrs; Implementation (linear list, hash table); Efficiency & performance; I/O hardware
+5 | Protection and Security |  | Goals of protection; Domain of protection; Security problem; Authentication; One time password; System threats; Threat monitoring; Encryption; Silberschatz; Gagne
+
+= CS-MJ-T-11
+1 | Inheritance and Polymorphism in Java |  | Types of inheritance; Single inheritance; Multilevel inheritance; Hierarchical inheritance; IV Method Overloading and Method Overriding in Java; Use of super keyword for calling parent class methods and constructors; Abstract classes and interfaces in Java; Polymorphism; Dynamic method dispatch; Method overriding
+2 | Advanced Object-Oriented Features in Java | 12 | Exception Handling; Try-catch blocks; Exception propagation; Custom exceptions; V File I/O; Streams; Reading from and writing to files using FileReader; BufferedReader; FileWriter; BufferedWriter
+
+= CS-MJ-T-12
+1 | Optimization Techniques | 15 | Linear Programming; Mathematical Model; Graphical Solution; Simplex Method; Integer Hrs; Programming; Transportation and Assignment Problems
+2 | Combinatorics and Probability | 15 | Permutations and Combinations; Mathematical Induction; Probability; Bayes' Theorem; Random Hrs; Variables and their distributions; Discrete and Continuous
+3 | Group Theory | 15 | Groups; Subgroups; Semi Groups; Product and Quotients of Algebraic Structures; Isomorphism
+4 | Homomorphism, Automorphism, Rings, Integral Domains, Fields |  | Homomorphism; Automorphism; Rings; Integral Domains; Fields; Applications of Group Theory; Determinants and Matrices 15; Matrices; Determinants; System of linear equations
+
+= CS-MJ-T-13
+1 | Intelligent Agents |  | Agents and environments; Good behavior; Nature of environments- Hrs Structure of agents- Problem Solving; Searching Techniques 12
+2 | Informed search strategies |  | Structure of problems
+3 | Adversarial Search |  | Games- Optimal decisions in games; Alpha; Beta Pruning; Knowledge Representation 10; First order logic; Representation revisited- Syntax and semantics for first order logic Using first order Hrs; Logic-Knowledge engineering in first order logic- Inference in First order logic; Prepositional versus first order logic- Unification and lifting- Forward chaining; Backward chaining- Resolution
+4 | Planning and Reasoning with Uncertainty | 12 | Planning; Classical planning and STRIPS representation; Partial-order planning concepts; Hierarchical Hrs; Task network planning; State-space and plan-space search approaches; Rule-Based Expert Systems; Architecture and examples; Reasoning with Uncertainty; Probability review and Bayesian reasoning
+
+= CS-MJ-T-14
+1 | Alphabets, string, language, basic operations on language, concatenation |  | Alphabets; String; Language; Basic operations on language; Concatenation; Union; Kleene star; Finite Hrs Automata (FA); Non deterministic FA and deterministic FA; NFA with ε- moves
+2 | Context free grammars, Normal forms, Simplification of CFG |  | Context free grammars; Normal forms; Simplification of CFG; Derivation trees and ambiguity; Hrs Pushdown automata; Acceptance by empty store and final state; Deterministic pushdown automata; Equivalence between pushdown automata and context-free grammars; Pumping lemma for CFL
+3 | Closure properties of CFL |  | Turing Machine 15; Turing machine as a model of computation; Configuration of simple Turing machine; Church Turing Hrs; Thesis; Universal Turing Machine; Decidability; Halting problem; Context sensitive languages and linear bounded automata; Chomsky Hierarchy
+4 | Undecidability | 15 | Language that is not Recursively Enumerable (RE); Undecidable Problem that is RE; Undecidable Hrs; Problems about Turing Machine; Post's Correspondence Problem; Classes P and NP; Hopcraft; Motwani; & Ullman; Introduction to automata theory
+
+= CS-MJ-T-15
+1 | And Components of SRS |  | Software Project Management; III Estimation in Project Planning Process; Project Scheduling; Risk Management; Software Risks; Risk Identification; Risk Projection and Risk Refinement; RMMM Plan; IV Quality Management; Quality Concepts
+2 | Modelling Component Level Design |  | Testing Strategies & Tactics; VII Software Testing Fundamentals; Strategic Approach to Software Testing; Test Strategies for Hrs; Conventional Software; Validation Testing; System testing; Black-Box Testing; White-Box Testing and their type; Basis Path Testing
+
+= CS-MJ-T-16
+1 | Reduction |  | Performance Evaluation 10; Evaluating Machine Learning algorithms and Model Selection; Performance Measure; Error Analysis; Confusion Matrix; Precision and Recall Tradeoff; F1 Score; Macro F1; Accuracy; Skewed Classes Introduction to Statistical Learning Theory
+2 | Modelling and Applications | 10 | Sparse Modeling and Estimation; Modeling Sequence/Time-Series Data; Feature Representation Hrs; IV Learning; Discriminative vs. Generative Models; Marginalization; Conditioning; Normalization; Conditional Independence; Bayes Theorem
+
+= CS-MJ-T-17
+1 | Introduction to soft computing |  | Introduction to biological and artificial neural network; Introduction Hrs; I An Introduction to Artificial Neural Network
+2 | Fundamental concepts, Evolution of NN, Basic Models of ANN |  | Fundamental concepts; Evolution of NN; Basic Models of ANN; Connections and learning; Terminologies such as weights; Bias; Threshold; Learning Rate etc; McCulloch-Pitts Neuron; Heb Network
+3 | As recognition of characters, fabric defect identification etc |  | Introduction to Fuzzy Logic; Classical Sets; Fuzzy Sets; Operations and properties; Operations on fuzzy relations; Membership functions; Features; Fuzzification; Methods of membership value assignments; Defuzzification
+4 | Genetic Algorithms |  | Concept of Genetics and Evolution and its application to probabilistic search techniques; Basic GA framework and different GA architectures; GA operators; Encoding; Crossover; Selection; Mutation; Timothy J. Ross; "Fuzzy Logic with Engineering Applications; Simon Haykin
+
+= CS-MJ-T-18
+1 | Data warehousing Components –Building a Data warehouse –Data Warehouse Architecture |  | DBMS 4 Schemas for Decision Support; Data Extraction; Cleanup; Transformation Tools –Metadata; Reporting; Query tools and Applications; Online Analytical Processing (OLAP); OLAP and Multidimensional Data Analysis; Data Mining
+2 | Data Mining Functionalities |  | Data Preprocessing; Data Cleaning; Data Integration and 8 Transformation; Data Reduction; Data Discretization and Concept Hierarchy Generation- Hrs
+3 | Architecture Of A Typical Data Mining Systems |  | Classification Of Data Mining Systems; Association Rule Mining 8; Efficient and Scalable Frequent Item set Mining Methods; Mining Various Kinds of Association Rules Hrs; Association Mining to Correlation Analysis; Constraint-Based Association Mining
+4 | Cluster Analysis | 10 | Types of Data in Cluster Analysis; Categorization of Major Clustering Methods; Partitioning Hrs; Methods; Hierarchical methods; Density-Based Methods; Grid-Based Methods; Model Based Clustering Methods; Clustering High-Dimensional Data; Constraint-Based Cluster Analysis
+5 | Classification and Prediction |  | Issues Regarding Classification and Prediction; Nearest Neighbor Classification; Classification by Decision Tree Introduction; Bayesian Classification; Rule Based Classification –Support Vector 10 Machines; Associative Classification –Prediction; Accuracy and Error Measures; Evaluating the Hrs; Accuracy of a Classifier or Predictor; Ensemble Methods
+
+= CS-MJ-T-19
+1 | Overview of computer graphics |  | Representing pictures; Preparing; Presenting; Interacting with 10 pictures for presentations; Visualization and image processing; RGB color model; Direct coding; Lookup table; Storage tube graphics display; Raster scan display
+2 | Points and lines |  | Line drawing algorithms; DDA algorithm; Bresenham's line algorithm; Circle 10 generation algorithm; Ellipse generation algorithm; Scan-line polygon fill algorithm; Boundary fill Hrs
+3 | Algorithm |  | Flood fill algorithm 2D Transformation and Viewing 16; Basic transformations; Translation; Rotation; Scaling; Matrix representations and homogeneous Hrs; Coordinates; Transformations between coordinate systems; Reflection; Shear
+4 | 3D Transformation and Viewing | 14 | Translation; Rotation; Scaling; Other transformations; Rotation about an Hrs; Arbitrary axis in space; Reflection through an arbitrary plane; General parallel projection transformation; Clipping; Viewport clipping
+5 | Curves, Hidden Surfaces, Color and Shading Models |  | Curves; Curve representation; Surfaces; Designs; Bezier curves; B-spline curves; End conditions for periodic B-spline curves; Rational B-spline curves; Hidden Surfaces; Depth comparison

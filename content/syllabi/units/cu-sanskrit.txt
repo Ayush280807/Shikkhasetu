@@ -1,0 +1,125 @@
+# Units and topics of the papers of cu-sanskrit. See ../README.md for the format.
+
+= DSCC-1
+1 | General Grammar |  | General Grammar 1
+2 | Metre from Chandomañjarī |  | Metre from Chandomañjarī 1; Scan; Verb conjugations (dhātu-rūpas) across various cases; Numbers; Tenses and recognize alternate forms in declension and conjugation patterns; CO2 Identify and analyse Sanskrit metres (chandas); Scan verses using appropriate syllabic and gaṇa-based classification
+
+= DSCC-2
+1 | History of Vedic Literature |  |
+2 | History of Classical Sanskrit Literature 1 Epic Literature |  | Demonstrating understanding of classical themes; Literary styles; Cultural contexts; Cultural significance; Historical relevance
+
+= DSCC-3
+1 | Kālidāsa's Raghuvaṃśa (Canto-1) & Bhāravi's Kirātārjunīya (Canto-1) |  | Kālidāsa's Raghuvaṃśa (Canto-1) & Bhāravi's Kirātārjunīya (Canto-1) 2; Textual Grammar
+2 | Bāṇabhaṭṭa's Śukanāsopadeśa & Daṇḍin's Rājavāhanacarita |  | Bāṇabhaṭṭa's Śukanāsopadeśa & Daṇḍin's Rājavāhanacarita 1; Write precise Sanskrit explanations in Devanāgarī; Translate prescribed verses into Bengali/English with contextual accuracy; Identify sandhis and derive textual words; Prepare accurate Sanskrit explanations in Devanāgarī; Provide faithful translations into Bengali/English; Analyse textual grammar involving sandhi and derivation; CO 3 Evaluate the ethical; Political; Literary dimensions of Śukanāsopadeśa by articulating broad conceptual responses
+
+= DSCC-4
+1 | Sāhityadarpaṇa of Viśvanātha Kavirāja Chapter VI |  | Sanskrit; KĀVYĀLAṂKĀRASŪTRAVR̥TTI OF VĀMANA
+2 | GENERAL ACQUAINTANCE WITH THE EMINENT SANSKRIT ĀLAṂKĀRIKAS |  | GENERAL ACQUAINTANCE; EMINENT SANSKRIT ĀLAṂKĀRIKAS; Bharata; Bhāmaha; Ᾱnandavardhana; Mammaṭa; Abhinavagupta; Kuntaka; Jagannātha; Kṣemendra
+3 | SELECTED ALAṂKĀRAS FROM VIŚVANĀTHA-KAVIRĀJA'S SĀHITYADARPAṆA |  | DARPAṆA; Upamā; Rūpaka; Bhrāntimat; Prativastūpamā; Vibhāvanā; Viśeṣokti; Atiśayokti; Svabhāvokti
+4 | Kāvyālaṃkārasūtravr̥tti of Vāmana |  |
+5 | Definition & Divisions of Śravyakāvya |  |
+6 | General Acquaintance with the Eminent Sanskrit Ālaṃkārikas |  |
+7 | Selected Alaṃkāras from Viśvanāthakavirāja's Sāhityadarpaṇa |  | CO 1 Critically analyse Vāmana's Kāvyālaṃkārasūtravṛtti; Composing accurate explanations; Writing focused short notes; CO 2 Explain; Classify; Evaluate the major divisions of Śravyakāvya; Producing structured long answers; Concise short notes; Constructing analytical essays
+
+= DSCC-5
+1 | Abhijñānaśākuntalam of Kālidāsa |  | KĀLIDĀSA'S ABHIJÑĀNAŚAKUNTALA 30 & N.G. Suru; Motilal Banarsidass
+2 | Kālidāsa |  | Abhijñāna-śakuntalam A Stylistic Study; Modern Book Agency; Abhijñānaśakuntalam of Kālidāsa; Sanskrit Pustak Bhandar; Kolkata; Sanskrit Book Depot; Svapnavāsavadattam of Bhāsa; M. R. Kale; Motilal
+3 | Kālidāsa's Abhijñānaśakuntala |  |
+4 | Bhāsa's Svapnavāsavadatta |  | Poetic style; Character dynamics of Acts I–IV of Abhijñānaśakuntala; Demonstrating proficiency in explanation (vyākhyā) in Sanskrit; Prakrit rendering; Producing coherent amplification in Sanskrit; Accurate translation; Concise short notes that reflect a deeper understanding of Kālidāsa's dramatic artistry; CO 3 Examine Bhāsa's dramaturgical techniques in Svapnavāsavadatta; Demonstrating competence in broad textual analysis
+
+= DSCC-6
+1 | Śrῑmadbhagavadgῑtā |  | Swami Jagadῑsvarānanda; Prelude & Concept of a Person 15 Udbodhana Kāryālaya; (Gītā-Prelude); Karmayogaśāstra Religion; Original Sanskrit stanzas
+2 | Gītā |  | Prelude & Concept of a Person
+3 | Personality Types |  |
+4 | Measures of Behavioural Improvement |  | Composing analytical short notes; Thereby showing clarity in philosophical concepts and textual interpretation; Concise short notes; Reflecting competence in interpreting behavioural and ethical frameworks; Providing Sanskrit-based explanations; Translating key passages
+
+= DSCC-7
+1 | Grammatical Kāvya |  | Bhaṭṭikāvya (Canto II) 1
+2 | Siddhāntakaumudī |  | Kāraka-prakaraṇa 2; Showing awareness of its grammatical and literary features; Amplifications; Translations; Grammatical notes; Reflecting proficiency in grammatical illustration within poetic composition; Critically discuss kāraka-theory through structured long answers and short notes; Accounting for case-endings with relevant sutras in Sanskrit; Thereby demonstrating operational command over Pāṇinian syntax
+
+= DSCC-8
+1 | Concise History of Dharmaśāstra |  | Sureshchandra; HISTORY OF SMR̥TI LITERATURE; Bandyopadhyay; MLBD; Dharma and Society; Mess; Dharmasūtra- Gautama; Baudhāyana; House
+2 | History of Smr̥ti Literature |  |
+3 | Rājadharma |  | Governance & Administration; Manusaṃhitā- Rājadharma (Chapter VII, verses: 1-76)
+4 | Administrative Management |  | Kauṭilīya Arthaśāstra; Vidyā-samuddeśa from Vinayādhikaraṇa
+5 | Jurisprudence |  | Thematic scope; Textual transmission of the Smṛti literature; Compose short notes; Through broad explanations; Exegetical interpretation in Sanskrit; Faithful translations into Bengali/English; Expressing key ideas of administrative management through focused short-note responses; CO 4 Explain fundamental concepts of ancient Indian legal practice and jurisprudence; Demonstrating competence in textual explanation in Sanskrit
+
+= DSCC-9
+1 | Saṃjñā-prakaraṇa & Paribhāṣā-prakaraṇa |  | Saṃjñā-prakaraṇa & Paribhāṣā-prakaraṇa 1
+2 | Ac-sandhi-prakaraṇa |  | Ac-sandhi-prakaraṇa 1
+3 | Showing conceptual clarity and familiarity with grammatical metalanguage |  | CO 2 Apply Pāṇinian rules of vowel sandhi accurately; Explaining relevant sūtras and vacanas; Performing both sandhi-joining and sandhisplitting according to canonical principles; They will develop the skill to identify; Derive; Produce accurate case/number forms within the Pāṇinian framework
+
+= DSCC-10
+1 | General Introduction to Indian Philosophy |  | Ᾱstika & Nāstika Darśana 1
+2 | Tarkasaṃgraha of Annaṃbhaṭṭa |  | Tarkasaṃgraha of Annaṃbhaṭṭa 2; Classify; Through well-structured analytical essays and explanatory notes; Fallacies (hetvābhāsas)
+
+= DSCC-11
+1 | R̥gvedic Hymns with Sāyaṇa's Commentary |  |
+2 | Hymns from Yajurveda & Atharvaveda |  |
+3 | Excerpts from the Brāhmaṇa Literature |  | Explain; Translate Ṛgvedic passages; Showing competence in Vedic Padapāṭa; Demonstrating familiarity with Vedic idiom; Contextual meaning; Exegetical conventions; CO 3 Analyse excerpts from Brāhmaṇa literature; Articulating their ritual; Symbolic
+
+= DSCC-12
+1 | General Acquaintance with Epigraphy & Inscriptions |  | General Acquaintance with Epigraphy & Inscriptions 1
+2 | Chronology |  | Chronology 1; Determination of dates; Functions; Characteristics of inscriptions; Showing familiarity with their historical; Linguistic; Cultural significance; Demonstrating ability to identify important features; Interpret content; Contextualise epigraphic data
+
+= DSCC-13
+1 | Mahābhāṣya of Patañjali (Paspaśāhnika) |  | BHAṬṬOJĪ DĪKṢITA; SAMĀSA-PRAKARAṆA; Sasibhushan Mishra
+2 | Siddhāntakaumudī (Samāsa Prakaraṇa) |  | Saccidananda Mukhopadhyay; Sahitya Niketan; BHAṬṬOJĪ DĪKṢITA; TIṄANTA-PRAKARAṆA; MLBD; Krshnananda Tirtha & M.L; One Project on the above-mentioned theory; Parboty Chakraborty; Tutorial and Theory Examination will be as per instructions
+3 | Samāsa-prakaraṇa |  |
+4 | Tiṅanta-Prakaraṇa (bhū- & edh-) |  | Produce accurate explanations of the text; CO 2 Expound and apply the rules of samāsa formation in Sanskrit; Thus attaining advanced proficiency in the operational mechanisms of Sanskrit compounding; CO 3 Analyse and generate tiṅanta forms of bhū- and edh; Thereby deepening their understanding of verbal morphology within the Pāṇinian system
+
+= DSCC-14
+1 | Arthasaṃgraha |  | 'Mimansa Artha Sangraha PŪRVAMĪMĀṂSĀ; ARTHASAṂGRAHA Kaumudy Artha Prakashika'; Madhava Janardana [Bhāvanā and Vidhi]; Ratate; Bharatiya Vidya Bhavan; Arthasaṃgraha of Laugākṣi Bhāskara; Gajendragadkar & Karmakar; MLBD; One Project on the above-mentioned theory
+2 | Sāṃkhya-kārikā |  | Sāṃkhya-kārikā 2
+3 | Pātañjala-Yogasūtra [Samādhipāda] |  | Pātañjala-Yogasūtra [Samādhipāda] 1
+4 | Pūrvaīmāṃsā |  | Arthasaṃgraha (Bhāvanā and Vidhi); Short notes; Interpret selected kārikās through detailed explanation; Puruṣa– prakṛti framework; CO 2 Critically examine the philosophical and psychological framework of Classical Yoga; Explain essential sūtras from the Samādhipāda with clarity; Abhyāsa-vairāgya; Stages of samādhi; CO 3 Analyse and interpret core Mīmāṃsā doctrines related to bhāvanā
+
+= DSCC-15
+1 | Vedāntasāra of Sadānanda-Yogīndra |  |
+2 | Kaṭhopaniṣad (1-3 Vallī) with Śaṅkara's Commentary |  |
+3 | Br̥hadāraṇyakopaniṣad with Śaṅkara's Commentary |  | CO 1 Demonstrate a foundational understanding of key Advaita Vedānta concepts; Explaining selected portions; CO 2 Interpret; Explain; Translate essential philosophical teachings of the Kaṭhopaniṣad; CO 3 Critically analyse the non-dualistic doctrines articulated in Bṛhadāraṇyakopaniṣad
+
+= DSCC-16
+1 | Vasudev Shastri Abhyankar |  | BORI; BHĀṢĀPARICCHEDA OF VIŚVANĀTHA; Bhāṣāpariccheda; Gopal Chandra Mukhopadhyay; Burdwan University; Pratyakṣakhaṇḍa; Anumānakhaṇḍa; Rajendra Chandra Shastri; Kalikata
+2 | Sarvadarśanasaṃgraha of Mādhavācārya (Buddhism) |  |
+3 | Bhāṣāpariccheda of Viśvanātha (Pratyakṣakhaṇḍa & Anumānakhaṇḍa) |  | Explanatory discussions
+
+= DSCC-17
+1 | ŚUKLA-YAJURVEDA & ATHARVAVEDA |  | Śivasaṃkalpa Sūkta ŚYV; Kāla Sūkta AV IX; Varuṇa Sūkta AV IV
+2 | BRĀHMAṆA LITERATURE |  | Śatapathabrāhmaṇa (Pañcamahāyajña XI. 5.6 1-9); Taittirīyabrāhmaṇa Vidyāpraśaṃsā; One Project on the above-mentioned Theory; Tutorial and Theory Examination will be as per instructions
+3 | R̥gveda |  |
+
+= DSCC-19
+1 | Bharata's Nāṭyaśāstra (Chapter 1-2) |  | Bharata's Nāṭyaśāstra (Chapter 1-2) 2
+2 | Sāhityadarpaṇa (Pariccheda 6) |  | Sāhityadarpaṇa (Pariccheda 6) 2; Identifying major texts; Theorists; Conceptual milestones; Rasa; Origin of drama; Short notes; Showing a coherent grasp of classical Sanskrit dramaturgical aesthetics
+
+= DSCC-20
+1 | Siddhāntakaumudī of Bhaṭṭojī-dīkśita |  | MLBD; SIDDHĀNTAKAUMUDĪ; Saṃskr̥ta Bhāṣātattva; Satyaranjana; Bandhopadhyaya; Taddhitapratyaya- Apatyārtha; Matvarthīya 9; Saṃskr̥ta o Prākr̥ta Bhāṣār Kramavikāśa; Paresh
+2 | Vedic Grammar |  |
+3 | Siddhāntakaumudī |  | Taddhitapratyaya- Apatyārtha; Matvarthīya 1
+4 | Linguistics |  | Conjugation (aorist and subjunctive forms); Prefixes; Infinitives; Identification of resulting forms; Distinction of derivative meanings; Demonstrating in Sanskrit their competence in applied Pāṇinian grammar; Demonstrating foundational competence in comparative linguistics; Apply these concepts analytically in both broad and short-note responses
+
+= DSCC-21
+1 | Brief Survey of Āyurvedic Literature |  |
+2 | Carakasaṃhitā |  | Sūtrasthāna; Chapter I; Verses
+3 | Suśrutasaṃhitā |  | Sūtrasthāna (Chapter 25); Authors; Thematic evolutions; CO 2 Interpret and evaluate the core concepts of select portion of Carakasaṃhitā; Sūtrasthāna; Chapter I through accurate translation and analytical discussion; CO 3 Explain the surgical and medical principles presented in Suśruta's Sūtrasthāna; Chapter
+
+= DSCC-22
+1 | Viduranīti in Mahābhārata's Prajāgaraparvan |  |
+2 | Nītiśataka |  |
+3 | Women's Studies |  | Administrative; Philosophical principles articulated in Viduranīti; Demonstrating their understanding through explanatory answers; Translations; CO 2 Interpret and evaluate the moral teachings; Poetic expressions; Ethical reflections of Bhartṛhari's Nītiśataka; Presenting coherent arguments; Amplifications in Sanskrit
+
+= DSCC-23
+1 | General Survey of Modern Sanskrit Literature |  | General Survey of Modern Sanskrit Literature 1
+2 | Kathā |  | Kathā 2
+3 | Genres |  | Representative authors of modern Sanskrit literature; Demonstrating their understanding through broad answers; CO 2 Interpret; Evaluate; Translate selected modern Sanskrit prose narratives (kathā); Showing competence in thematic analysis; Narrative techniques; Accurate rendering into Bengali/English; CO 3 Explain
+
+= DSCC-24
+1 | Brahmasūtra with Śaṅkara's Commentary |  |
+2 | Sarvadarśanasaṃgraha (Cārvāka, Arhat) |  |
+3 | Tarkabhāṣā |  | Tarkabhāṣā 1; Producing well-argued long answers; Precise explanations; Demonstrating their competence by writing structured long answers; Explaining technical passages; Preparing brief analytical notes on key logical doctrines
+
+= DSCC-25
+1 | Kāvyaprakāśa (Ullāsa 1 & 2) |  | Short Notes
+2 | Sāhityadarpaṇa (Parichheda 3) |  |
+3 | Dhvanyāloka (Uddyota 1 & 2) |  | Through analytical responses; Textual explanations in Sanskrit; Accurate identification of key terminologies and figures of speech; Demonstrating interpretive skills through explanations in Sanskrit; Reflective long answers and concise conceptual notes; IV SEMESTER VIII (For the Students with Research); RESEARCH METHODOLOGY; SAN-H-RM1-8-Th/Vv

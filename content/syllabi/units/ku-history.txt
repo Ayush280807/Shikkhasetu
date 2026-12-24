@@ -1,0 +1,98 @@
+# Units and topics of the papers of ku-history. See ../README.md for the format.
+
+= Major-1.1
+1 | Irfan Habib |  | Pre-History; Indus Civilization (2002); Vedic Age (2003) 4; Romila Thapar; Early India from the Beginning to 1300 5; Upinder Singh; History of Ancient and Early Medieval India
+2 | R.S.Sharma |  | India's Ancient Past
+3 | Bridget and Allchin |  | Rise of Civilization in India and Pakistan
+4 | Uma Chakraborty |  | Social Dimensions of Early Buddhism
+
+= Major-2.1
+1 | Beyond India |  | Oxford History of the Classical World; Burns and Ralph; World Civilizations; Gordon Childe; What Happened in History; Amar Farooqui; Early Social Formations
+
+= Major-3.1
+1 | Features of post-Vedic polity in India |  | Maurya Rule in Magadha; Asoka's Dhamma and administration; Policy of Dhammaghosha (cultural conquest)
+2 | The post-Maurya India |  | Kushanas; Satavahanas and Tamil powers; Chera; Chola and Pandya; Sangama Age and Sangama literature; Peasantisation of tribes and changes in the caste system; Spread of megalithic culture; Splits in Jainism and Buddhism; Vaishnavism; Saivism and Tantricism
+3 | Consolidation of the Gupta Empire |  | Debates on the Golden Age; Decline of the Gupta power; Regional powers in Northern and Eastern India; Gaudas and Sasanka; Pushyabhutis under Harshabardhana; Debate on feudalism in Ancient India
+4 | Early India in retrospect |  | Society; Culture and environment; Literature and philosophy; Art and architecture; Science and technology; Trade; Industry and guild; Beginning of new urbanisation
+
+= Major-4.1
+1 | Sources of history |  | Historiography of the transition from centralized to decentralized India; Rajputs in North India; Palas and Senas in Bengal; Kingdoms of the South; Polity; Economy; Society; Religion and culture
+2 | Northern India under the Delhi Sultanate |  | Turkish invasions from 997 to 1206 AD; Consolidation of the Sultanate from 1206 to 1286 AD; Khalji Revolution and the omnipotent state under the Khaljis; Tughluq period of reforms and counter reforms; Decline of the Delhi Sultanate and rise of the regional states like Bijoynagar and Bahmani
+3 | Delhi on the eve of the Mughal ascent |  | Timur's invasion; Sayyids and Lodis; Babur's adventure; Babur's central Asian connection; Humayun's misfortune; Sher Shah Sur and Afghan rule in India Polity; Economy; Society and culture of Sultanate India; Ideas of state and kingshipnew agrarian; Commercial and industrial relations
+
+= Major-4.2
+1 | Meenaxi Phukan |  | Rise of the Modern West; Eugene F. Rice and Jr; Anthony Grafton; Foundations of Early Modern Europe; Euan Cameron; Early Modern Europe; Green; Renaissance and Reformation; Survey of European History Between 1450-1660
+
+= Major-5.1
+1 | Historiography and historians of Mughal India |  | AbulFazal; Badauni; Abdul Hamid Lahori and Bernier; Writings of Sir Jadunath Sarkar and other historians from Delhi and Aligarh school(s)
+2 | Making of the Mughal State from Akbar to Aurangzeb |  | State and religion; Evolution of the administrative system; Mansab and jagir; Village community; Class structure of the rulers and the ruled; Nobles; Zamindars and peasants; Economy; Agriculture; Commerce and industry
+3 | Cultural patterns of Mughal India |  | Religion of the masses; Language and literature; Art and architecture
+4 | Decline of the Mughal State |  | Challenge from the Marathas and the Sikhs; Problems in the jagirdari system; Agrarian crisis; Peasants in revolt
+
+= Major-5.2
+1 | Society |  | Polity and economy of eighteenth century Europe; Philosophers steering ideological changes; Montesquieu; Voltaire; Rousseau and Diderot; Idea of Revolution
+2 | Socio-economic background of the French Revolution (1789) |  | Impact of the American War of Independence(1776) on France; Major events of the Revolution
+3 | Historiography of the French Revolution |  | Interpreting the class character; Role of the aristocracy; Bourgeois; Peasants and workers; Reign of Terror and rise and fall of the Jacobin Republic; Thermidorian Reaction and the Directory
+4 | The Napoleonic Era |  | Confederation of the Rhine and reconstruction of Germany; Continental System and its effects; Peninsular War and its significance; Failure of Napoleon's Russian Campaign; Revival of Prussia and the War of Liberation; Fall of Napoleon and rise of Metternich
+
+= Major-6.1
+1 | Twilight of the Mughals |  | Structural changes in the polity and economy of India; Eighteenth century debate
+2 | Rise of the 'successor states' |  | Maharashtra; Punjab; Awadh; Mysore; Hyderabad and Bengal
+3 | Decline of the Indian shipping and trade in the Indian Ocean |  | Expansion of European trade; Growth of the English East India Company's trade and influence in India; Shift from trade to power politics
+4 | Response of Indian States to European Challenge |  | Bengal; Alivardi Khan and his times; Battle of Plassey (1757) and the British occupation of Bengal
+
+= Major-6.2
+1 | Understanding colonialism and colonial India historiography, concepts |  | Understanding colonialism and colonial India historiography; Concepts; Terminologies; Approaches
+2 | Expansion and Consolidation of British Rule with special reference to Bengal |  | Maharashtra; Mysore; Punjab and Awadh; Colonial state and its ideology; Rule of Law; Orientalism; Utilitarianism
+3 | Rural Economy and Society |  | Land revenue settlements; Changes in the agrarian structure; Transformation debate; Commercialization of agriculture; Rural stratification thesis; Peasants and landless labourers; De-industrialization
+4 | Nature of colonial exploitation |  | Drain of wealth; Famines in India; Monetization and entitlement debate; Resistance from the tribes and peasants till the Revolt of 1857; Analysing the Revolt and its consequences
+5 | Modern Europe |  | Liberal revolutions (1830-1850)- transformation of the Russian society; Remaking of Eastern Europe
+6 | The economic revolutions |  | Consolidation of capitalism and formation of big national states in Germany and Italy; Imperial advances before and after Bismarck; Developments in Eastern Europe; New balance of power; Europe divided
+7 | Politics of democracy |  | Industrial society and its critics; New concept of welfare state; Revolution in medical science; Socio-political reforms; New woman; Arts transformed
+8 | The socialist challenge |  | German; French and Russian variety of socialist politics
+
+= Major-7.1
+1 | The cultural revolution of the nineteenth century |  | Critique of the Young Bengal Movement and Bengal Renaissance; Social and religious reforms; Colonization of education
+2 | Re-industrialization of India following the spread of railway network |  | Colonial fiscal policy and the balance of Indian trade; Rise and growth of the Indian capitalist and working class
+3 | Interpreting Indian nationalism |  | Messianic and developmental; Different phases of the nationalist struggle; Politics of association and politics of union; Debates regarding foundation of the Indian National Congress; Different political parties and their ideologies; Role of Gandhi; Tagore; Subhas Bose; Nehru and Jinnah; Workers' and peasants' movements
+4 | Colonial policy of divide and rule |  | Religious polarisation of national leadership; Two-nation theory and demand for Pakistan; Towards independence; Partition of 1947
+
+= Major-7.2
+1 | China as a feudal state and 'informal colony' in the early nineteenth century |  | Response through revolts; Reforms and revolutions (1850 – 1912); Sun Yat Sen; Yuan Shi Kai and the Kuomintang; Phases of national movements (1919 – 1948); Role of Chiang Kai Shek; Socialist revolution in China under the leadership of Mao Tse Tung (1949)
+2 | Feudal Japan confronting the West in the nineteenth century |  | Meiji Restoration(1868); State policy of modernisation; Growth of militarism; Japan in two World Wars
+3 | Africa and her society before colonisation |  | European imperialism and partition of Africa in the early twentieth century; Post-war changes; Popular protests and nationalist movements in Algeria; Ghana; Kenya; Congo; Angola and South Africa
+4 | Rising Southeast Asia |  | Western influence on Thailand; Growth of communism in Vietnam; Role of Ho Chi Minh; Emergence of nationalist Indonesia; Role of Sukarno
+
+= Major-7.3
+1 | Roots of European imperialism and the World War as the total war |  | Impact of the First world War on European geo-politics; Peace settlement of 1919 and search for collective security; League of Nations
+2 | Aspects of the war economy in the inter-war period |  | Depression and new theories of mixed economy; Collapse of the Weimer Republic in Germany and the rise of the Nazis to power; Fascism in Italy
+3 | European panic over Soviet communism |  | Diplomatic blunders from the Spanish Civil War to the Munich Pact; Rome Berlin Tokyo Axis; Russo-German Non-Aggression Pact; Beginning of the Second World War as the 'Mass War; ' The World after 1945; Theories of Cold War in the divided of Europe; Regional conflicts in the bi-polar world; Vietnam; Korea; Cuba
+
+= Major-8.1
+1 | Bengal in the 14 century |  | Geographical and socio-economic formation; Chaitanya Movement; Aspects of social transformation; Influence of Vaishnavism; Bauls and other folk communities –the syncretic trends
+2 | Bengal's response to the Western Impact |  | Social and religious reforms in the 19 and th 20 centuries; Ramkrishna Movement and Vivekananda; Language; Literature; Cinema and theatre
+3 | Growth of different forms of music in Bengal in the 18th, 19th and early 20th centuries |  | Bishnupur Gharana; Rabindrasangeet; Nazrulgeeti; Dwijendrageeti; Atulprasadi Rajanikanter Gaan; Swadeshi and nationalist songs
+4 | The Bengal School of art and architecture |  | Birbhum; Bankura and Bishnupur Gharana; Art Movements; Santiniketan style; Progressive Artists' Group; Major artists and their works; Popular art forms; Folk art traditions
+
+= Major-8.2
+1 | Partition and birth of the new State of India in 1947 |  | Making the Republicthe Constituent Assembly and framing the Constitution; Integration of princely states and subsequent reorganization of states; Pangs of the partition
+2 | Setting the tone for new foreign policy |  | Non-aligned movement; Issues of Pakistan; Bangladesh and China
+3 | The Indian Economy |  | Planned economy; Industry and labour; Science and technology
+4 | The Indian Society |  | Caste; Religion and gender; Various political parties; Movements and legislations; Educational policies; Cultural trends; Ideas and institutions
+
+= Major-8.3
+1 | Definition and genesis of the Indian Knowledge System |  | Knowledge framework and classification of Indian knowledge; Chronology of knowledge development
+2 | Language and grammar |  | Scripts and epics; Literary styles and genres of classical Sanskrit; Bharatiya Natyasastra
+3 | Indian concept of time and space |  | Different philosophical schools; Bharatiya Nyay and Nitisastra; Idea of History (Bharatiya Itihastattva)
+4 | Knowledge of science and technology in ancient India |  | Ayurveda; Niyuddha Vidya (martial art); Yuddha Vidya (military science); Krishividya; Jyotirvidya; Dhatuvidya and Vastukala (architectural knowledge)
+
+= Major-8.4
+1 | Concepts and theories of environment and ecology |  | Idealist; Materialist; Nonmaterialist and post-materialist philosophies
+2 | Indigenous knowledge of environment |  | Animal ethics; Social formation and collective management of rivers; Forests and hills in pre-colonial India
+3 | The colonial impact |  | Structural changes in land and environment of India; Jangalmahals and jalmahals; Spread of railway network; Environmental degradation and problems of public health
+4 | Political economy of environment in post-colonial India |  | Industry and pollution; Development vs environment debate; Various environmental movements
+
+= Major-8.5
+1 | Women in the Indian tradition |  | Different socio-religious movements in precolonial India and women's position re-defined
+2 | Feminism revisited in the Indian context |  | Debates on sati; Purdah; Siksha (education) and samsara (age of consent and marriage)
+3 | Emerging new woman in post-colonial India |  | Women's organizations and fight against their marginalization; Women in Indian literature and performing art

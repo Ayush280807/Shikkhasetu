@@ -1,0 +1,222 @@
+# Units and topics of the papers of cu-zoology. See ../README.md for the format.
+
+= DSCC-1
+1 | Plasma Membrane | 8 | Structure of the Plasma Membrane; Lipid Bilayer (Phospholipids and Cholesterol); Peripheral and Integral Membrane proteins; Glycolipids and Glycoproteins (basic concept of Glycocalyx); Fluid Mosaic Model with special reference to Lipid rafts; Cell-cell junctions; Transport through plasma membrane
+2 | Cytoplasmic organelles I | 8 | Basic concepts on Ultrastructure of ER; Golgi and Lysosome; Overview of Protein sorting; ER Morphology; Targeting proteins to ER; Signal hypothesis; Insertion of proteins into ER membrane; Protein folding and processing in ER; Export of proteins and lipids from ER; Golgi Apparatus
+3 | Cytoplasmic organelles II | 4 | Mitochondria; Structure; Mitochondrial Respiratory Chain; Centrosome and its organization
+4 | Cytoskeleton | 4 | Structure and Types; Microtubules; Actin filaments; Intermediate filaments; Composition and function of ECM
+5 | Nucleus | 5 | Nuclear envelope; Nuclear pore complex (transport not included); Kinetochore and cent romer ic DNA; Chromatin and levels of its packaging; Euchromatin & Heterochromatin
+6 | Nucleic Acids | 3 | Structure and composition of DNA; Chargaff's Rule; Hypo and Hyperchromic shift; Watson and Crick Model of the Three-Dimensional Structure of DNA; Different forms of DNA-A; BandZDNA(comparative overview) RNA as the Genetic Material; Types and Function
+7 | DNA Replication | 10 | Meselson–Stahl Experiment; Enzymes/Proteins associated with Replication -Polymerase; Primase; Helicase; DNA ligase; RNA priming; End replication Problem and Replication of telomeres in eukaryotes
+8 | Tools and Techniques in Cell Biology | 4 | Animal Cell Culture; Primary cell culture and Cell line; Sub cellular fractionation and Ultra centrifugation; Freeze fracture Replication and Freeze Etching; Working Principle of Light Microscope; Brightfield; Phase contrast microscope; Fluorescence Microscope with reference to FRET; Working Principle of SEM & TEM; Cell Biology Lab
+
+= DSCC-2
+1 | Carbohydrates | 8 | Structure; Classification and properties of Monosaccharides (aldose and ketose); Disaccharides; Polysaccharides; Reducing and non; Reducing sugars; Physiological importance of Monosaccharides
+2 | Proteins | 7 | Amino acids; Structure; Classification; General and Electrochemical properties ofα-amino acids; Essential and non-essential amino acids; Structures of Protein; Primary; Secondary; Tertiary and quaternary of protein; Classification of proteins
+3 | Lipids | 4 | Classification of lipids; Saturated and unsaturated fatty acids; Essential and non; Essential fatty acids; Structure and formation of Triglyceride; Iodine number and saponification number of fats
+4 | Enzymes | 8 | Nomenclature; Classification and properties; Cofactors and coenzymes; Effect of Temperature; Substrate concentration; Enzyme concentration on enzyme action; Isozymes and Pro enzyme; Mechanism of enzyme action (Lock and key model, Induced fit model); Enzyme kinetics; Derivation of Michael is-Menten equation with its significance
+5 | Carbohydrates Metabolism | 6 | Glycolysis; Citric acid cycle; Pentose phosphate pathway; Gluconeogenesis from lactate and glycerate; Glycogenesis and Glycogenolysis; (Pathways with name of enzymes and significance)
+6 | Protein Metabolism | 4 | Transamination
+7 | Lipid Metabolism | 4 | Β-oxidation of fatty acids-a; Palmiticacid{saturated }; Linoleicacid{unsaturated }; Fatty acid biosynthesis
+8 | Nucleic acid Metabolism | 3 | Degradation of purine; Purine Salvage pathway and significance
+9 | Free radicals and Antioxidants | 1 | Concept of free radicals and antioxidants with examples; Biochemistry Lab; DSCC-2-P; Listof Practical; Qualitative tests for carbohydrates; Proteins and lipids 1; Benedict test; Barfoed test; Seliwanoff test; Hydrolysis test for sucrose
+
+= DSCC-3
+1 | Chromosome | 4 | Structural organization of Chromosomes; Polytene; Lampbrush and Satellite chromosomes; Human Karyotyping
+2 | Allele concept | 8 | Epistasis; Multiple alleles (ABO blood group in human); I so allele (White eye mutations in Drosophila); Pseudoallele (Lozenge Locus in Drosophila) & Cis-trans test for allelism; Lethal alleles; Pleiotropy; Penetrance & Expressivity
+3 | Genetic Fine Structure | 2 | Complementation test in Bacteriophage (Benzer'sexperimentonrII locus)
+4 | Linkage, Crossing over and linkage mapping | 10 |
+
+= DSCC-4
+1 | Stain, Dyeand Histochemistry | 8 | Difference between stain and dye
+2 | Epithelial Tissue | 8 | Salient features; Cell polarity and modifications; Apical domain; Basal domain & Lateral domain; Clinical correlation; Epithelial metaplasia
+3 | Connective Tissue | 14 | Classification; Bone tissue (cell types, extra cellular matrix and ossification with diagram); Cartilage tissue (structure, types with location and diagram); Blood tissue (composition with function); Brief idea on epithelial membrane; Cutaneous membrane; Mucous membrane Clinical correlation with respect to bone tissue; Osteoarthritisand Osteoporosis
+4 | Muscle tissue | 5 | Salient features; Types based on function and striations; Ultrastructure of skeletal muscle; Features of single unit and multi unit smooth muscle; Cardiac muscle; Difference between white muscle fiber and red muscle fiber; Clinical correlation; Duchene muscular dystrophy
+5 | Nervous Tissue | 5 | Salient features; Structure of neurons and types based on origin; Myelinsheath and processes; Neuroglia and functions; Clinical correlation; Multiple sclerosis
+6 | Tissue repair | 2 | Steps of tissue (skin as an example) repair; Inflammation2; Organization3; Regeneration and/or Fibrosis; Factors affecting it; Type of tissue2; Type of injury; Adequacy of blood supply; State of health; Cells and Tissue Structure Lab
+
+= DSCC-5
+1 | Kingdom Protista | 4 | Sub kingdom Protozoa; General characteristics and Classification up to phylum (Levine et. al., 1980); Locomotion in Euglena; Paramoecium and Amoeba; Asexual reproduction and Conjugation in Paramoecium
+2 | Kingdom Animal i | 4 | Basic structural organization of animals; Body symmetry; Body cavities with reference to pseudo coelom and coelom; Protostomes and Deuterostomes; Origin of Metazoa
+3 | Phylum Porifera | 4 | Canal system in sponge; Spicules in sponges
+4 | Phylum Cnidaria | 4 | Metagenesis in Obelia; Polymorphism in Siphonophora; Coralreef; Formation; Threats and Conservation
+5 | Phylum Helminths | 4 | Type study (description of digestive, excretory and reproductive); Fasciola hepatica; Ascaris lumbricoides
+6 | Phylum Annelida | 4 | General characteristics and Classification upto classes (Ruppert and Barnes,1994); Excretion in Annelida; Metamerism in Annelida
+7 | Phylum Onychophora | 2 | Affinities and Systematic position of Onychophorans
+8 | Phylum Arthropoda | 6 | General characteristics and Classification upto classes (Ruppert and Barnes,1994); Type study; Macro brachium (respiration and excretion)
+9 | Phylum Mollusca | 5 | General characteristics and Classification up to classes (Ruppert and Barnes, 1994); Type study Pila sp; (Nervous system and respiratory) and Octopus sp; (Nervous system); Torsion in Gastropoda
+10 | Phylum Echinodermata | 5 | General characteristics and Classification upto classes (Ruppert and Barnes,1994); Water vascular system in Star fish; Echinoderm larva and affinities with chordates
+11 | Phylum Hemichordata | 3 | General characteristics of Phylum Hemichordata; Affinities and systematic position of Hemichordates; Non-Chordate Structure and Function Lab; DSCC-5-P; Listof Practical 1; Identification with reason & Systematic position of Entamoeba; Trypanosoma; Sycon; Obelia; Aurelia
+
+= DSCC-6
+1 | Introduction to Parasitology | 4 | Parasitism; Parasite; Parasitoid; Parasitic ca strati; Vectors and reservoir concept; Zoonosis
+2 | Parasitic Protists | 7 | Study of Epidemiology; Morphology; Life Cycle; Pathogenicity; Diagnosis and Control mechanisms of Entamoeba histolytica; Leishmania donovani; Plasmodium vivax; Plasmodium falciparum
+3 | Parasitic Platyhelminthes | 8 | Study of Epidemiology; Morphology; Life Cycle; Pathogenicity; Diagnosis and Control mechanisms of Schistosoma haematobium and Echinococcus granulosus
+4 | Parasitic Nematodes | 8 | Study of Epidemiology; Morphology; Life Cycle; Pathogenicity; Diagnosis and Control mechanisms of Ascaris lumbricoides and Ancylostoma duodenale; Study of structure; Lifecycle and importance of Meloidogyne incognita (root-knot nematode)
+5 | Parasitic Arthropods | 8 | Biology; Mites (Sarcoptessp.); Lice (Pediculussp.)
+6 | Parasitic Vertebrates | 3 | Brief account of parasitic nature of Cookiecutter Shark; Hood Mockingbird; Vampire bat
+7 | Parasitic Adaptation and host relation | 4 | Parasitic adaptation in Helminths; Host parasitic interactions; Parasitology Lab; DSCC-6-P; Listof Practical; Identification of Entamoeba histolytica; Leishmania donovani; Plasmodium vivax through permanent slides/microphotographs; Identification of Schistosoma haematobium; Echinococcus granulosus through permanent slides/microphotographs
+
+= DSCC-7
+1 | Transcription | 6 | Mechanism of Transcription in prokaryotes and eukaryotes; Transcription factors; Difference between prokaryotic and eukaryotic transcription
+2 | Post Transcriptional Modifications and Processing of Eukaryotic RNA | 6 | Capping and Poly A tail formation in mRNA; Concept of introns and exons and Split genes; Splicing mechanism [Intron Removal by Spliceosome]; RNA editing (gRNA mediated and cytidine deaminase mediated)
+3 | Translation | 6 | Genetic code; Characteristics of the Genetic Code; Amino acylation of at RNA molecule; Mechanism of protein synthesis in prokaryotes
+4 | Gene Regulation | 8 | Regulation of Transcription in prokaryotes; Lac operon and tr po per on (Attenuation control); Regulation of Transcription in eukaryotes; Activators; Enhancers; Silencer; Repressors; MiRNA mediated gene silencing; Epigenetic Regulation; DNA Methylation (byDNMT)
+5 | Cell Cycle | 9 | Phases of the eukaryotic cell cycle; Protein Kinases and Cell cycle regulation; Growth factors and regulation of G1-Cdks; S phase and regulation of DNA replication; Cell Death; Extrinsic (Death receptors) and Intrinsic Pathways (apoptosome); Cancer; Concept of Proto oncogene & Tumor suppressor genes; Different ways of activation of a proto oncogene to Oncogene
+6 | Cell Signaling | 5 | Signalling system; Modes of cell-cell signalling; Types of Signalling molecules Signalling receptors; Types and example with special reference to regulation of G protein; Adenyl cyclase-cAMP; Enzyme linked Receptors; RTK (ras-raf) and JAK/STAT
+7 | DNA Repair Mechanisms | 4 | Types of DNA repair mechanisms; RecBCD model in prokaryotes; Nucleotide and base excision repair; SOS repair
+8 | Molecular Techniques | 4 | Principle and use of Agarose Gel Electrophoresis; Principle and useofSDS PAGE; Blot Technique; Southern; Northern and Western Blot; Basic Principle; Reverse Transcriptase-PCR; Molecular Biology Lab; DSCC-7-P; Listof Practical 1
+
+= DSCC-8
+1 | Introduction to Ecology | 5 | Autecology/Synecology; Laws of Limiting factor; Light as limiting factor (photo periodism in plants and animals)
+2 | Energy Flowin Ecosystem | 8 | Functional components of Ecosystem; Energy flow (Universal model and Yshaped model, Ten percent law of energy flow); Productivity (Primary and secondary) and ecological efficiencies; Types of Ecological Pyramids with examples; Food chain (Detritus Food Chain and Grazing Food Chain); Food web and types; Bio geochemical cycles (Nitrogen cycle)
+3 | Population Ecology |  | Population regulation (density dependent and independent); Rand k; Strategies
+4 | Niche and Competition | 8 | Definition of Habitat and Niche; Types of Niche; N-dimensional niche concept; Niche overlap and resource partitioning; Competition and exclusion principle; Gause'sand Connell's Field experiment; Niche segregation and character displacement; Lotka Volterra equation for competition; Habitat Ecology–Metabolism and Ecosystem services of Tropical Rainforest and Wetlands
+5 | Community Ecology | 4 | Community; Definition and types; Stratification; Species richness and Evenness; Dominance– Diversity Analysis; Inter specific interaction within equilibria communities (definition and examples)
+6 | Ecological Succession | 4 | Definition of succession; Types of succession; Seral stages of succession with special reference to Hydrosere and Lithosere; Models of ecological succession; Resource-Ratio Hypothesis
+7 | Pollution Biology | 8 | Types of Pollutants (primary and secondary with examples); Causes and effects of acid rain; Photochemical smog; Ozone layer depletion and eutrophication; Cause and effects of heavy metal pollution in water (Pb, As, Hg); Groundwater Pollution; Concept of Bio concentration and Bio magnification; Ecology Lab; DSCC-8-P
+
+= DSCC-9
+1 | Introduction to Phylum Chordata | 4 | General characteristics and outline classification (J.Z. Young, 1981)
+2 | Protochordata, Agnatha and Pisces | 8 | Protochordata and Agnatha; General characters and classification up to class (J.Z. Young,1981); Structure of pharynx and feeding in Branchiostoma; Retrogressive metamorphosis in Ascidia; Pisces; Swimbladderinfishes; Structure of gills in ca rtilaginousandbony fishes; Accessory respiratory organs; Olfactory apparatus in Tilapia; Electric organ in Torpedo
+3 | Amphibia and Reptilia | 7 | Origin of Tetrapods (Evolution of terrestrial ectotherms); Structure; Function and derivatives of integument in amphibia; Paedomorphosis in Axolotl; Poisonous and Non-Poisonous snake; Poison apparatus and Biting mechanism in Snake
+4 | Aves and Mammalia | 8 | Exoskeletonin Birds; Air-sacsin Pigeon; Aerodynamics of flight in birds; Exoskeleton derivatives of mammals; Dentition in mammals; Ruminants to ma ch; Echolocation in Microchiropterans
+5 | Comparative anatomy in chordates | 10 | Heart and Aortic arches; Brain with reference to cerebrum & cerebellum; Kidney sandurino-genital ducts
+6 | Skeletal system | 8 | Jawsus pension invertebrates; Brief account of axial skeleton and appendicular skeleton; Vertebrae (structure, types based oncentrum and regional specialization in mammals); Chordate Structure and Function Lab; DSCC-9-P; Listof Practical 1; Identification (upto order) with Reasons (Preserve specimen or Photograph) Protochordata; Herdmania; Branchiostoma; Agnatha
+
+= DSCC-10
+1 | Introduction to Endocrinology | 2 | General idea of Endocrine system; Classification (with examples)& Transport of Hormones
+2 | Hypothalamo-Hypophyseal Axis | 5 | Hypothalamic nuclei; Name; Secretion and Function; Feedback mechanism with Hypothalamohypophyseal; Gonadal axes; Chromophobes and chromophils of anterior pituitary with their hormone and functions; Posterior pituitary; Hormones and functions in brief; Hypothalamo-hypophyseal portal system
+3 | Regulation of Hormone Action | 5 | Receptors; Steroid hormone receptor; I so receptor; Ph an receptor Mechanism of action of steroidal; Non-steroidal hormones with receptors (cAMP, IP3-DAG)
+4 | Thyroid gland and parathyroid gland | 5 | Histology of thyroid gland (LMandTEM study); Biosynthesis of thyroxine; Role of thyroxinin calorigenesis and metabolism (carbohydrate, protein and fat)
+5 | Adrenal gland | 5 | Histology of adrenal gland (LM study); Corticoid hormones with source; Structure and function; Biosynthesis of adrenaline andnor adrenaline; Function of adrenaline; Generalised Adaptation Syndrome
+6 | Pancreas | 5 | Histology of pancreas (LM study) mentioning cell types with their hormone and function; Biosynthesis of insulin; Role of insulin and glucagon on carbohydrate homeostasis
+7 | Pineal gland | 3 | Histology of pineal gland (TEMstudy); Melatonin; Biosynthesis and its role invitellogenesisin fish
+8 | Reproductive endocrinology | 5 | Histology of testis and ovary (LM study); Biosynthesis of estrogenandtestost er one; Effect of test osterone on pro state function; Effect of estrogen on uterus; Lactation and its hormonal control; Parturition and its hormonal control
+9 | Endocrine disorders | 2 | Cause; Symptoms and Treatment; Graves'disease; Type I and type II diabetes; Cushing Syndrome
+10 | Endocrine regulation of insect metamorphosis | 3 | Endocrine glands; DSCC-10-P; Listof Practical 1; Demonstration tolocalize thyroid; Pancreas; Adrenal; Ovary and testis in rat; Identification with reasons; Histological section of thyroid; Ovaryandtestisofrat
+
+= DSCC-11
+1 | Physiology of Digestion | 6 | Anatomy of alimentary system in human; Mechanical digestion and chemical digestion of Carbohydrates; Lipids and Proteins in Human; Absorption of simple sugars; Amino acids and fat; Role of GI hormones in digestion; Source and function of Gas tr; Secret; Motilin
+2 | Physiology of Respiration | 6 | Anatomy of respiratory system in human; Mechanism of breathing; Pulmonary volumes and capacities; Transport of Oxygen and Carbon dioxide in blood; Oxygen Dissociation curve and the factors influencing it (Bohr effect and Haldane effect); Carbon monoxide poisoning
+3 | Physiology of Circulation | 8 | Structure of hemoglobin; R and T form of hemoglobin; Hemostasis and Mechanism of blood clotting [pathways and clotting factors (I -XIII)]; Hematopoiesis; Basic steps; Blood groups; ABOand Rhfactor; Erythro blastosisfoetalis; Bombay phenotype; Structure of human heart and conducting system of human heart
+4 | Renal Physiology | 8 | Ammonotelic; Ureotelic and Uricotelic animals with examples; Steps of urea cycle; Mechanism of urine formation; Glomerular filtration; Obligatory and facultative water re absorption and sodium dependent re absorption; Counter-current mechanism; Role of ADHandRAASinurine formation; Osmoregulation in marine (elasmo branch and teleost) and freshwater (teleost) fishes; Case study
+5 | Neurophysiology | 5 | Structure of neuron; Mechanism of impulse propagation across the myelinated and nonmyelinated nerve fibres; Synapse; Chemical and Electrical; Mechanism of Synaptic transmission
+6 | Muscular physiology | 5 | Muscle twitch; Muscular fatigue
+7 | Thermoregulation | 3 | Definition and example of Aestivation and hibernation; Thermoregulation incamel; Polarbear
+8 | Reproductive physiology | 4 | Menstrual cycle; Stages with ovarian; Uterine and hormonal changes; Estrous cycle; Vaginal and hormonal changes; Animal Physiology Lab; DSCC-11-P; Listof Practical 1; Identification of blood cells from human blood film (permanent slide); Staining
+
+= DSCC-12
+1 | Introduction to Biodiversity | 10 | Biodiversity Values; Direct and Indirect values; Types of Biodiversity; Depicting Species Diversity at alpha diversity; Beta diversity and gamma diversity; Biodiversity indices; Shannon diversity index; Simpson'sdiversity indices; Genetic Diversity
+2 | Threats to biodiversity | 7 | Habitat loss; Habitat Degradation; Habitat Fragmentation and Edge effects in Ecotonal communities; Over exploitation of Natural Resource; Concept of Exoticor Invasive Species; Climate change; Cause and effects on Forest and Marine Ecosystems; Climate
+
+= DSCC-13
+1 | Gametogenesis | 5 | Origin and fate of Primordial Germ Cells; Structure of mammalian sperm and ovum; Spermatogenesis in mammals; Stages of Spermiogenesis; Sperm i ation; Oogenesis in mammal
+2 | Fertilization | 4 | Internal and external fertilization; Phases of fertilization inseaurchin and mammal
+3 | Post Fertilization events | 10 | Cleavage; Types based on plane and pattern; Role of yolkin cleavage; Blastula formation in chick; Gastrulation; Process of gastrulation in chick; Process of Gastrulation infrog; Fate map in chick embryo; Fate mapping using vital dye technique
+4 | Organogenesis | 8 | Induction and its types; Organizer concept; Competence; Spemann and Man gold experiment as Origin of organizer concept; Induction; Neural Tube Formation and Development of Brain; Development of eye; Retina; Optic cup and lens; Development of Kidney
+5 | Implantation | 4 | Implantation in humans; Types and hormonal control; Placenta; Structure; Types based on histological association and distribution of villi; Functions of placenta
+6 | Infertility and ART | 4 | Causes of infertility; Types of ART(ZIFT, GIFT, ICSI, IUI); Cryopreservation of gametes; Method; Advantages and disadvantages
+7 | Stem cells and its application | 4 | Types with examples; Concept of potency
+8 | Regeneration | 4 | Morphallaxis and Epimorphosis in Hydra; Epimorphiclimbre generations in Salamander; Developmental Biology Lab; DSCC-13-P; Listof Practical 1; Study of whole mounts of developmental stages of chick embryo through permanent slides; Study of different sections of placenta (photograph) 4; Zoea; Veliger; Glochidium
+
+= DSCC-14
+1 | Taxonomy1 |  | Basics of Taxonomy and Systematics; Taxonomy and Systematics; Definition and importance; Binomial and Trinomial nomenclature; Law of priority; Homonymy and Synonymy; Definition with example; Taxonomic types; Holotype; Para type
+2 | Taxonomy2 |  | Character and Character states; Types of characters with examples; Primitive; Advance; Convergence; Parallel is ms; Reversal of characters; Out group and in group; Homology versus Analogy; Monophyly
+3 | Taxonomy3 |  | Approaches in Classification; Classification; Phenetics; Single linkage clustering and construction of phenogram; Cladistics; Brief concept on parsimony; DNA Barcoding and application
+4 | Evolution1 |  | Gene frequency in a Population and Factors influencing gene 8 frequency; Hardy-Weinberg Principle; Assumption; Proof of equilibrium; Calculation of gene frequency and genotype frequency (for autosomal gene only); Testing for equilibrium; Equilibrium de stabilizing forces; Mutation (changes from dominant to recessive allele only) and Migration
+5 | Evolution2 |  | Concept of Organic Evolution; Biochemical Origin of life; Concept of Protenoids; Micro spheres and Protobionts; RNA-world Hypothesis; Darwinism and its limitations; Modern Synthetic Theory of Evolution; Sources of variation; Natural selection (types with example); Genetic drift and population bottle neck
+6 | Evolution3 |  | Evidences; Biogeographical realms; Names of six realms; Geographical limit; Climate and important vertebrate fauna of Oriental; Palaearctic and Australian realms; Geological time scale (only outline idea, detail description not needed); Fossil; Types and age determination by Carbon dating
+7 | Adaptation1 |  | Basics of adaptation; Adaptation; Adaptive convergence; Adaptive divergence; Definition with examples; Adaptive radiation inmarsupial mammals and Darwin's finches
+8 | Adaptation2 |  | Formof adaptation; Cursorial adaptation; Fossorial adaptation; Desert adaptation; Primary and secondary aquatic adaptation; Colour ation and Mimicry; Page23of; Taxonomy; Evolution and Adaptation Lab; DSCC-14-P
+
+= DSCC-15
+1 | Introduction to Animal Behaviour | 5 | Contribution of Konrad Lorenz; Karl Von Frisch and Niko Tinbergen; Three foundations of behaviour study; Natural selection; Individuals learning and cultural transmission; Approaches in behaviour study; Conceptual; Theoretical and empirical
+2 | Patterns of Behaviour | 6 | Stereotyped Behaviours (Orientation and Reflex); Primary and secondary orientation; Kinesisorthokinesis; Klinokinesis; Taxis; Tropotaxis and klinotaxis; Menotaxis (light compass orientation); Sign stimulus and Fixed Action pattern in Stickleback; Individual Behavioural patterns; Instinct vs. Learned Behaviour
+3 | Social Behaviour | 7 | Advantage of group living; Eusociality; Social organisation in termites and Lionpride; Kinship theory; Relatedness & inclusive fitness; Altruism; Selfishness; Hamilton'srule; Reciprocal altruism; Cooperation and co-operative behaviours
+4 | Sexual Behaviour | 7 | Sexual dimorphism; Courtship behaviour and Matechoice; Good genes model in sexual selection; Runaway Sexual Selection Hypothesis; Intra-sexual selection (male rivalry in Red Deer); Inter-sexual selection (female choice in peacock); Definition with example; Monogamy; Polygamy and Polyandry
+5 | Evolutionary Strategies | 8 | Concept of Parental care and parental investment; Parental care in fishes; Oviparity; Vi vi parity and ovovivi parity; Nest building behavior of fish and amphibia; Cost and benefit of parental care by male fish; Parent-off spring conflict; Infanticide; Sexual conflict in parental care; Territorial behaviour in monkey
+6 | Biological Rhythm | 5 | Types and characteristics of biological rhythms; Photic and non-photic zeitgebers; Concept of synchronization and masking; Biological oscillation; Concept of Average; Amplitude; Phase and period; Adaptive significance of biological clocks; Circa annual rhythm; Case Study-Bird migration
+7 | Communication | 6 | Adaptive value of Communication; Example of yelling Raven and related hypothesis; Cost-benefits of Signal producer; Singer birds'advantage; Coping with illegitimate receiver byfrog; Chemical Communication; Pheromones in social insects; (trail, alarm, sexual, home range making and queen pheromones); Pheromones in Big-cat; Definition and examples of kiromones
+
+= DSCC-16
+1 | Introduction and Molecular Techniques in Gene manipulation | 8 | OrganizationofE; Coli; Recombinant DNA Technology; Restriction endonucleases; Cloning Vectors & their features; Plasmids; Phage vectors; Cosmids; Phage mi ds; Shuttle and Expression Vectors
+2 | Genetically Modified Organisms | 5 | Production of cloned and transgenic animals; Nuclear Transplantation; Retroviral Method; DNA microinjection
+3 | Culture Techniques and Applications | 5 | Animal cell culture; Expressing cloned genes in mammalian cells; Molecular diagnosis of genetic diseases (Cystic fibrosis, Sickle Cell Anaemia); Dolly & Pollycloning; Gene Therapy
+4 | Introduction to Bioinformatics | 9 | Overview of Bioinformatics; Scope; Significance in modern biology and biotechnology; Types of molecular biological data; Genomic sequences; Protein sequences and structures; Gene expression data; Biological Databases and Data Sources; Nucleotide Sequence Databases
+5 | Tools of Bioinformatics | 9 | Sequence Alignment and Comparative Genomics; Importance and applications in functional and evolutionary biology; Key Concepts; Similarity vs Homology; Homology; Paralogy; Orthology; Analogy; Xenology; Sequence Alignment Techniques
+6 | Microbial Biotechnology | 5 | Food Production-Diary products & probiotics
+7 | Biosafety | 5 | Biosafety Principle; Primary and Secondary Barriers; Types of Risk (occupational, environmental, ethical) & Risk management process; Biosafety level (BS to BSL-4); Biosafety Cabinet; (I, II, II) Occupational health support of Biomedical Research; Personal Protective equipment (PPE) Page30of 48; BIOTECHNOLOGY& ITS APPLICATION LAB; DSCC-16-P; Listof Practical 7
+
+= DSCC-17
+1 | Structures of Nervous System | 9 | Types of Invertebrates nervous system; Ladder Annelida (Earthworm); Insects (Cockroach); Mollusca (Octopus); Echinodermata (Asterias); General plan and organizations of central; Peripheral and autonomic nervous system in Vertebrate; Different nuclei/lobes/areas and function of thalamus; Hypothalamus; Cerebellum
+2 | Nerve And Nerve-Muscle Physiology | 5 | Structure of neuromuscular junction and mechanism of neuromuscular transmission; Modulation of Synaptic transmission
+3 | Sensory Nervous System | 8 | Structure of retina; Photochemistry of vision and visual pathways; Modern concept of color vision; Structure and function of organ of Corti; Auditory pathways; Structure of gustatory and olfactory organs; Gustatory and olfactory pathways; Neuronal pathways carrying pain; Thermal; Touch and kinesthetic impulses
+4 | Neuro development And Higher Brain Functions | 8 | Neuro genes is; Neuronal migration and neuronal differentiation invertebrate models; Human Brain evolution; Brain and cognitive development; Neural control of Learning and Behaviour; Higher Brain Functions; Sleep; Memory; Emotions and Speech
+5 | Neurochmistry And Neuroendocrine System | 5 | Cellular and Molecular foundation of Neuro-biochemistry (Human)
+6 | Tools In Neuroscience | 5 | Techniques and tools applicable in neuroscience; Opto genetics; Patch Clamp; Neural stimulation; Brain-computer interface
+7 | Neuro pathology | 5 | Degeneration and regeneration of nerve fibers in Peripheral and Central Nervous System; Cellular and Molecular Mechanisms and genetics of the Neuro logical Diseases; Alzheimer's disease; Parkinson's Disease; Cerebral Stroke; Epilepsy; Muscular Dystrophy; NEUROBIOLOGY LAB; DSCC-17-P; Listof Practical 1
+
+= DSCC-18
+1 | Introduction to Toxicology | 10 | Definition and Types of Toxin; Pollutants; Contaminants; Toxicants; Classification of toxic agents and their effects; Natural toxins; Micro plastics; Acute toxicity; Chronic toxicity; Systemic toxicity
+2 | Toxicants |  | Routes; Dose Toxicity test and influencing factors 10; Exposure to Toxicants; Species; Strains; Nutritional Status; Environmental Stressors; Dose of toxicants; Measurement of Dose response relationship; Graded and Quantal Response
+3 | Xenobiotic Classification and Metabolism | 7 | Xenobiotics; Types and significance; Target organ toxicity; Hemato toxicity; Hepatotoxicity; Nephro toxicity
+4 | Action of Toxicants | 10 | Receptors; Mechanism of action of Lead; Bioremediation in soil and aquatic system; Therapeutic Index Potency and Efficacy
+5 | Environmental Contaminants | 6 | Food additives[Metan Ilyellow, Argemoneoil, RhodamineB]; Bio indicators [Chironomid larva, Dragonfly, Tubifex sp.]; Genotoxicology; Effects; Molecular mechanisms and prevention of Acrylamide; Ethylene oxide; Formaldehyde; Acridine Orange and EMS
+6 | Endocrine Disruptors | 4 | Source; Effects; Mechanism of action on behavior and neuroendocrine system; Phthalate; TOXICOLOGY LAB; DSCC-18-P; Listof Practical 1; Study of Acute; Sub acute and Chronic toxicity of Fomaldehydeon Drosophilalarva
+
+= DSCC-19
+1 | Introduction | 5 | Cells and Organs[Primary, Secondary and Tertiary]ofthe Immune system
+2 | Innate and Adaptive Immunity | 7 | Anatomical barriers; Inflammation; Cell and molecules involved in innate immunity [PAMPS & PRR]
+3 | Antigens | 4 | Antigen i city and Immunogenicity; Immunogens; Adjuvants and Haptens; Factors influencing immunogenicity; BandT-Cell epitopes
+4 | Immunoglobulins | 7 | Structure and functions of different classes of immunoglobulins; Antigen-antibody interactions; Immunoassays (ELISA, RIA and Immuno precipitation); Monoclonal antibody production
+5 | Major Histocompatibility Complex | 6 | Processing of exogenous and endogenous antigens [Pathway only]; Structure of Tcell Receptor and its Signaling; Tcelldevelopment & selection
+6 | Cytokines | 3 | Properties and functions of cytokines
+7 | Complement System | 4 | Components and pathways of complement activation
+8 | Hypersensitivity | 6 | Autoimmunity; Major factors that contribute to the development of autoimmunity; Genetic susceptibility and environmental triggers; Examples-Rheumatoid arthritis & Systemic lupus erythematosus
+9 | Vaccines & Immunotherapy | 5 | Various types of vaccines; Active & Passive immunization (Artificial and natural); Cancer immunotherapy; MABs in treating cancer; Cytokine a ug ment ation; Therapeutic vaccines; IMMUNOLOGY LAB; DSCC-19-P; Listof Practical 1; Widaltest
+
+= DSCC-20
+1 | Concept of Animal Model and their Application in Research | 6 | Different Animal Models and their Advantage and Limitations; Cnidaria; Elegans; Drosophila; Star fish and Seaurchin; Zebrafish; Mouse; Rat and Monkey
+2 | Cnidaria | 6 | Classic Hydra Regeneration Experiments; Spemann; Embryonic Development and Induction; Lenhoff; & Lenhoff; Hydra and the Birth of Experimental Biology; GFPDiscoveryin Aequorea Victor i; Shimomura; Johnson; Saiga
+3 | C. elegans | 6 | Genetic Regulation of Organ Development & Programmed Cell Death; Nobel Prize; Shaham; Ledoux; Ellis; Horvitz; "TheC; " Cell; RNA Interference (RNAi) Discovery Nobel Prize; Fire
+4 | Drosophila | 10 | Sex determination and Dosage compensation; Cytological Demonstration of Crossing over[Sterns Experiment]; Mullers experiment for Balanced-lethal system; Concept of Balancer; Position effect variegation; Concept of axis formation and homeoticgenein Drosophila; CharacterizationofBX-C; Discovery Nobel Prize; Lewis; Gene complex controlling segmentation in Drosophila
+5 | Star fish and Sea-urchin | 6 | Star fish; Classic Star fish Larva Phagocytosis Experiment ByÉlie Metchnikoff; [Nobel Prizein Physiology or Medicine, 1908]; Metchnikoff; Immunity in Infective Diseases; Sea Urchin; Tim Hunt; Discovery of Cyclins; Nobel Prize in Physiology or Medicine; Evans
+6 | Zebra fish | 6 | Establishing the zebrafish developmental st aging series; Page35of 48; Kimmel; Ball a rd; Ullmann; & Schilling; Stages of embryonic development of the zebrafish; Developmental Dynamics; Https; //doi
+
+= DSCC-21
+1 | Plan And Design of Research Framework |  | Types of investigation; Hypothesis; Items; Observation; Sample and types of sampling; Population; Treatment; Variables; Test and controls; Replica
+2 | Data |  | Qualitative; Quantitative; Descriptive; Discrete; Continuous; Rank able; Nominal; Ordinal; Interval; Derived Variable
+3 | Estimate OfThe Central Tendency |  | Median and mode (only for normal distribution); Estimation of variance and standard distribution of normally distributed data
+4 | Hypothesis Testing |  | Sampling error; Test statistics; P-value; One-tailed and twotailed test; Degree of freedom; Chi-squared goodness of fit test; Student's t-test (matched and unmatched data)
+5 | Correlation And Regression |  | Positive and negative correlation; Co-variance; Linear regression and regression line; Concept of outlier
+6 | Research Ethics |  | Emergence of concept of biomedical research ethics; Types of biomedical research (Basic, Pre clinical, Clinical, translational); ICMR guideline for biomedical research in India; Research ethics committee on human subject and its duty; Pre clinical Research; Indian regulations of animal ethics; Animal ethics committee; Animal Welfare Board in India (AWBI) andits activity; CCASEA guideline in India
+7 | Biological Research And Society |  | Contemporary factors shaping societal perception; Public mi st rust and strategies for trust building; Sciencesociety dialogue; Socio-economic; Political; Commercial aspect of biomedical research; Page37of 48; PARTIV
+
+= DSCC-22
+1 | Writing Of A Scientific Paper |  | Shape and organization of scientific paper; Concept of types of plagiarism sand data piracy; Organization of a paper; Selection of title; Authorship criteria; Abstract; Material and methods; Results and its interpretation; Discussion; Acknowledgement
+2 | Literature Review |  | Purpose; Types (narrating, systemic, scoping, meta-analyses, annotated bibliography); Steps of literature review; Criteria of good literature review; Commonpit-fall to avoid; Web resources for literature review; Attribute and use of Google scholar; Semantic scholar; Pub Med; Science Direct
+3 | Bibliography |  | Purpose; Branches of bibliography; Components of a bibliography; Indian National bibliographies; Bibliographical controls; Online bibliographical tools; Use and key features of Zotero; Jab Ref; Cite Fast
+4 | Presentation Of Research |  | Criteria of a good presentation; Basic structure of scientific powerpoint presentation; Slide designing principle; Presenting scientific data; Scientific writing style on slide; Strategy for verbal presentation; Common mistaketoavoid; Evaluation of good scientific presentation
+5 | Writing A Research Proposal For Grant And Preparing Its Report |  | Abstract/Summary; Introduction and Background; Hypothesis; Methodology; Work-plan and Timeline (Gantt Chart); Budget estimate and justification; Grant report format and importance of grant report; Indian Grant agencies and their project format; DST-SERB; ICMR
+6 | Intellectual Property Right (IPR) | 4 | Definition of IPandIPR; CategoriesofIP; ScopeofIP; TypesofIP; Importance of IPR; Evolution of IP acts and treaties; Agencies responsible for IP registration; Issues affecting IP internationally
+7 | Copyright And Patent |  | Importance; Originality of material; Indian copyright act; Copyright registration and its application; Patent definition; Types of patent; Foundation of patent law; Patent search in India; Patent status; Basic criteria for patent ability
+
+= DSCC-23
+1 | Elements of Biophysics | 6 | Concept of energy and entropy in biological systems; Membrane potential and Nernst equation; Donnan membrane equilibrium; Electrostatics in biological systems; Poisson-Boltzman equation
+2 | Chromatography | 6 | Principles and Applications; Paper Chromatography; Thin-layer Chromatography; Adsorption chromatography; Affinity Chromatography; Ion-exchange Chromatography; Molecular sieve Chromatography; High performance liquid Chromatography; Gas Chromatography
+3 | Spectroscopy | 10 | Difference between Absorption and Emission Spectroscopy; Principles and Applications; UV/VIS absorption Spectroscopy; Infrared and Raman Spectroscopy; X- Ray Spectroscopy; Spectro fluorimetry; Circular Dichroism Spectroscopy; Atomic Absorption Spectroscopy; Mass Spectrometry
+4 | Flow Cytometry | 5 | Basic components of aflowcyto meter (Fluid i cs, Optics and Electronics system); Concept of Flu orescence Activated Cell Sorting (FACS); Analysis of Apoptosis and Cell Cycle through Flow Cytometry
+5 | Basic Laboratory Instruments | 4 | Applications of Water distillation plant; Dry bath and Water bath; BOD incubator; PH meter; Vortex; Magnetic stirrer; Weighing balance (manual and digital); Autoclave
+6 | Polymerase Chain Reaction (PCR) | 5 | Basic concept; Stages in PCR; PCR primer designing; Types of PCR(Allele specific PCR, RT- PCR, qRT-PCR, RAPD PCR); Applications of PCR
+7 | Medical Diagnostic Tools | 4 | Working Principles and Applications of Blood Pressure machine (manual and digital); Glucometer; Pulse Oximeter; Electrocardiogram (with brief idea on data analysis); X- Ray; BIOPHYSICS AND LABORATORY TECHNIQUES LAB; DSCC-23-P; Listof Practical 1; Analysis; Apoptosisandb Cell Cycle from flow cytometry data sheets
+
+= DSCC-24
+1 | Introduction | 7 | Modes of transmission of diseases; Routes of entry and different agents with examples
+2 | Zoonosis | 7 | List Of Zoonotic Diseases; Concept of Zoonosis with respect to Taeniasis; Chikungunya; Typhus; Dengue
+3 | Communicable diseases | 4 | Causes; Symptoms; Epidemiology; Prevention; Diagnostic Techniques of AIDS; HepatitisB; Tuberculosis; Andits Types; SARS; MARS
+4 | Non-Communicable diseases | 10 | Causes; Symptoms; Epidemiology; Prevention; Risk Factors of Obesity and Hypertension
+5 | Occupational disease | 6 | Definition and detail of Silicosis; Anthracosis; Byssinosis; Asbestosis; Farmer's Lung; Lead poisoning and Occupational dermatitis
+6 | Mental health | 3 | TypesaccordingtoICD10; Causes and prevention
+7 | Nutrition and health | 5 | Nutrients classification with sources and functions; Dietary fibres; Types and functions; Malnutrition–definition and types; Deficiency diseases of vitamins and minerals; Balanced diet and dietary goals
+8 | Health planning and management | 4 | Targets and goals; Planning cycle and health sector planning; DISEASE BIOLOGY AND PUBLIC HEALTH LAB; DSCC-24-P; Listof Practical 1; Identification and clinical significance (with picture) of Mycobacterium tuberculosis; Xenopsylla cheopis; HepatitisB; Hexacanth/On co sphere; Ebola

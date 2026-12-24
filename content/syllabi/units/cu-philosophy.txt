@@ -1,0 +1,184 @@
+# Units and topics of the papers of cu-philosophy. See ../README.md for the format.
+
+= PHIM-DSCC-1
+1 | Introduction |  | Nature of philosophy; Commonsense, science and philosophy; Branches of philosophy
+2 | Metaphysics |  | Substance: rationalist and empiricist views; Causality: entailment theory; Causality: regularity theory
+3 | Epistemology |  | Three principal uses of the verb "to know"; Conditions of propositional knowledge; Strong and weak senses of "know"; Rationalism; Empiricism; Kant's critical theory
+4 | Ethics |  | Normative ethics, meta-ethics and applied ethics; Moral and non-moral actions; Good and bad, right and wrong; Duty, obligation and virtue; Motive and intention as object of moral judgement
+
+= PHIM-DSCC-2
+1 | Indian Philosophy: A Historical Overview |  | Rise of different philosophical systems; Common characteristics of the systems
+2 | Concepts of the Vedas and the Upaniṣads |  | Ṛta; Ṛṇa
+3 | Self, World and Liberation |  | The reality of the world; The Law of Karma; The reality of Self; Liberation
+4 | Dharma |  | Meaning of Dharma; Sādhāraṇadharma; Asādhāraṇadharma; Varṇāśrama dharma
+
+= PHIM-DSCC-3
+1 | Cārvāka School |  | Epistemology; Metaphysics; Ethics
+2 | Jainism |  | Sat, Dravya, Paryāya and Guṇa; Anekāntavāda; Syādvāda; Saptabhaṅgīnaya
+3 | Buddhism |  | Four Noble Truths; Theory of dependent origination; Definition of reality; Doctrine of momentariness; Theory of no-soul; Four schools of Buddhism
+4 | Nyāya School |  | Pramā and Pramāṇa; Perception (Pratyakṣa); Sannikarṣa; Anumiti, Vyāpti and Parāmarśa; Upamiti; Śabda; Theory of causality: Asatkāryavāda
+5 | Vaiśeṣika School |  | Dravya; Guṇa; Karma; Sāmānya; Viśeṣa; Samavāya; Abhāva
+
+= PHIM-DSCC-4
+1 | What is Logic, premises and conclusion, arguments |  | What is Logic; Premises and conclusion; Arguments; Deductive and Inductive Arguments; Truth and Validity
+2 | Categorical propositions and classes |  | Quality; Quantity and distribution of terms; Translating categorical propositions into standard form
+3 | Immediate inferences |  | Traditional square of opposition and Immediate Inferences based thereon; Conversion; Obversion and Contraposition; Existential Import; Symbolism and Diagrams for categorical propositions
+4 | Categorical Syllogisms |  | Standard Form Categorical Syllogisms; Formal nature of Syllogistic Argument; Boolean Interpretation of categorical propositions; Venn Diagram Technique for Testing; Syllogisms; Rules and Fallacies; Testing Syllogistic Arguments for validity (by applying general rules for syllogism)
+5 | Review of the Traditional Laws of Logic concerning immediate |  | Inference and syllogism; Hypothetical and Disjunctive Syllogisms; Enthymemes
+6 | Symbolic Logic |  | Value of special symbols; Truth-Functions; Symbols for Conjunction; Negation; Disjunction; Conditional Statements and Material Implication; Argument Forms and Arguments; Construction of Truth Tables; Statement Forms and Statements; Material Equivalence and Logical Equivalence
+7 | Tautologous, Contradictory and Contingent Statement-Forms; testing |  | Argument Forms and Arguments; Statement Forms and statements for validity by the method of Truth table; Paradoxes of Material Implication; Three Laws of Thought
+8 | Causal Connections |  | Cause and Effect; Meaning of Cause; Induction by Simple Enumeration; Mill's Method of Experimental; Inquiry; Mill's Method of Agreement; Method of Difference; Joint; Method of Agreement and Difference; Method of Residues
+
+= PHIM-DSCC-5
+1 | Pre-Socratic Philosophy |  | Thales; Heraclitus; Parmenides; Empedocles; Anaxagoras; Democritus; Protagoras
+2 | Plato |  |
+3 | Aristotle |  | Critique of Plato's theory of Forms; Doctrine of four causes; Form and Matter
+4 | St. Thomas Aquinas |  | Faith and Reason; Essence and Existence
+5 | Descartes |  | Cartesian method of doubt; Cogito ergo sum; Criterion of truth; Types of ideas; Proofs for the existence of God; Mindbody dualism; Proofs for the existence of the external world
+6 | Spinoza |  | Doctrine of substance; Attributes and Modes; Existence of God; Pantheism; Three orders of knowing
+7 | Leibniz |  | Monads; Truths of reason; Truths of facts; Innateness of ideas; Some metaphysical principles; Law of Identity of indiscernibles; Law of sufficient reason; Law of continuity; Doctrine of Pre-established harmony
+
+= PHIM-DSCC-6
+1 | Sāṁkhya |  | Theory of causality (Satkāryavāda); Nature of Prakṛti; Nature of Puruṣa; Plurality of Puruṣas; Theory of evolution; Theory of liberation
+2 | Yoga |  | Citta, Cittavṛtti and Cittabhūmi; Eight-fold path of Yoga; God
+3 | Mīmāṁsā (Prābhākara and Bhāṭṭa) |  | Anvitābhidhānavāda and Abhihitānvayavāda; Arthāpatti; Anupalabdhi
+4 | Advaita Vedānta |  | Saṁkara's view of Brahman; Saguṇa and Nirguṇa Brahman; Three grades of reality; Jīva, Jagat and Māyā; Theory of liberation
+5 | Viśiṣṭādvaita |  | Rāmānuja's view of Brahman, Jīva and Jagat; Refutation of the doctrine of Māyā
+
+= PHIM-DSCC-7
+1 | Determining the logical character of statement forms and statements |  | Method of Resolution
+2 | The Method of Deduction |  | Formal Proof of Validity; Difference between Implicational Rules and the Rules of Replacement; Construction of Formal Proof of Validity by using nineteen rules; Proof of invalidity by assigning truth-values
+3 | Quantification Theory |  | Need for Quantification Theory; Singular; Propositions; General Propositions; Quantification
+4 | Quantification Rules and Proving Validity |  | Proving Invalidity for arguments involving quantifiers
+5 | Induction |  | Argument by Analogy; Appraising Analogical Arguments; Refutation by Logical Analogy
+6 | Science and Hypothesis |  | Explanations; Scientific and Unscientific; Evaluating Scientific Explanations; Pattern of Scientific; Investigation; Crucial Experiments and Ad Hoc Hypotheses
+7 | Probability |  | Alternative Conception of Probability; Calculus; Joint Occurrences; Alternative Occurrences
+
+= PHIM-DSCC-8
+1 | Nature and Scope of Social Philosophy ii) Nature and Scope of Political |  | Philosophy iii Relation between Social and Political Philosophy
+2 | Primary concepts |  | Society; Community; Association; Institution; Family nature; Different forms of family; Role of family in the society
+3 | Social Class and Caste |  | Principles of class and caste; Marxist conception of class; Varṇāśrama dharma
+4 | Theories regarding the relation between individual and society i) Individualistic theory |  | Organic theory iii Idealistic theory
+5 | Secularism—its nature, Secularism in India |  |
+6 | Social Change |  | Nature; Relation to social progress; Marx-Engels on social change; Gandhi on social change
+7 | Political Ideals |  | Nature of Democracy and its different forms; Direct and Indirect democracy; Liberal democracy; Democracy as a political ideal; Socialism; Utopian and Scientific; Anarchism
+
+= PHIM-DSCC-9
+1 | Mangalācaran Śloka of the text |  | Tarkasaṁgraha
+2 | Definition of buddhi or jñāna (cognition), its two kinds; Definition |  | Two kinds of smṛti (memory cognition); Definition of anubhava; Division into veridical (yathārtha) and non-veridical (ayathārtha) cognition; Three kinds of non-veridical cognition (anubhava)
+3 | Four-fold division of pramā and pramāṇa |  | Definition of karaņa (special causal condition) and kāraņa (general causal condition); Concept of anyathāsiddhi (irrelevance) and its varieties; Definition of kārya (effect); Kinds of cause; Samavāyī; A-samavāyī and nimitta kāraṇa (definitions and analysis)
+4 | Definition of pratyakṣa and its two-fold division |  | Nirvikalpaka and savikalpaka jñāna; Evidence for the reality of nirvikalpaka jñāna
+5 | Laukika sannikarṣa and its six varieties |  | Problem of transmission of sound; Claim of anupalabdhi as a distinct pramāṇa and Annaṃbhaṭṭa's reaction to it; Text; Tarkasaṁgraha by Annaṃbhaṭṭa
+
+= PHIM-DSCC-10
+1 | Locke |  | Refutation of innate ideas; Origin and formation of ideas; Simple and Complex ideas; Substance; Modes and Relations; Nature of knowledge and its degrees; Limits of knowledge; Primary and Secondary qualities; Representative Realism
+2 | Berkeley |  | Refutation of Abstract ideas; Criticism of Locke's distinction between Primary and Secondary qualities; Immaterialism; Esse est percipi; Role of God
+3 | Hume |  | Impression and ideas; Association of ideas; Scepticism
+4 | Kant |  | Conception of Critical Philosophy; Distinction between a priori and a posteriori judgement; Distinction between analytic and synthetic judgements; Synthetic a priori judgements; General problem of the Critique; Copernican Revolution in Philosophy; Transcendental Aesthetic; Space & Time; Metaphysical & Transcendental expositions of the Concepts of Space & Time
+
+= PHIM-DSCC-11
+1 | Psychology |  | Nature and Scope
+2 | Methods of Psychology |  | Introspection; Extrospection; Experimental; Methods; Variables; Dependent & independent; Controls in experiment; Limitations of experimental method
+3 | Sensation and Perception |  | Nature of Sensation; Nature of Perception; Relation between Sensation and Perception; Gestalt Theory of Perception; Illusion and Hallucination
+4 | Learning |  | Theories of Learning; Trial and Error Theory; Thorndike's; Laws of Learning; Gestalt Theory; Pavlov's Theory of Conditioned; Response; Skinner's Theory of Operant Conditioning (Reinforcement, Extinction, Punishment)
+5 | Personality |  | Factors and Traits of Personality
+6 | Nature of Philosophy of Mind |  |
+7 | Philosophical Theories of Mind |  | Interactionism; Double-Aspect; Philosophical Behaviorism; Materialism; Mind-Brain Identity Theory; Person Theory (Strawson)
+8 | Consciousness |  | Levels of mind—Conscious; Sub-conscious; Unconscious; Proofs for the existence of Unconscious; Freud's Theory of Dream
+
+= PHIM-DSCC-12
+1 | Nature and scope of Philosophy of Religion |  | Doctrine of karma and rebirth doctrine of liberation; (Nyāya, Bauddha and Jaina views)
+2 | The Philosophical teachings of the Holy Quran |  | Ultimate Reality; His attributes; His relation to the world and man
+3 | Some basic tenets of Christianity |  | Doctrine of Trinity
+4 | Arguments for the existence of God |  | Cosmological; Teleological and Ontological arguments; Nyāya arguments
+5 | Grounds for Disbelief in God |  | Sociological theory (Durkheim); Freudian theory; Cārvāka; Bauddha and Jaina views
+6 | The Peculiarity of Religious Language |  | Doctrine of analogy; Religious statements as Symbolic; Religious language as Non-Cognitive (Randal's view); Language game theory (D. Z. Phillip)
+7 | Religious Pluralism, Inter-religious dialogue and Possibility of Universal |  | Religion
+
+= PHIM-DSCC-13
+1 | Definition of anumiti, concept of pakșadharmatā and parāmarśa |  | Analysis of pakṣatā; Definition of vyāpti; Vyāptigrahopāya; Classification of anumiti; Svārthānumiti and parārthānumiti; Analysis of pañcāvayavī nyāya; Necessity of parāmarśa; Three kinds of linga or hetu; Kevalānvayī; Kevalavyātirekī and anvayavyatirekī
+2 | Arthāpatti as a distinct pramāṇa |  | Controversy between the Mīmāṃsakas and the Naiyāyikas
+3 | The theory of prāmānya |  | Issue between svataḥprāmānyavāda and parataḥprāmānyavāda regarding utpatti and jñapti; Text; Tarkasaṁgraha by Annaṁbhatta
+
+= PHIM-DSCC-14
+1 | Concepts, Truth, Sources of Knowledge |  |
+2 | Analytic Truth and Logical Possibility, The A priori |  |
+3 | Law, Theory and Explanation |  |
+4 | Cause, The Causal Principle, Determinism and Freedom |  |
+5 | Some Metaphysical Problems |  | Substance and Universal; Matter and Life
+6 | Realism, Idealism, Phenomenalism |  | Text; Introduction to Philosophical Analysis- John Hospers
+
+= PHIM-DSCC-15
+1 | Introduction |  | Concerns and Presuppositions of Indian Ethics; Concept of Sthitaprajña; Karmayoga in Gītā; Puruṣārthas and their inter-relations
+2 | Buddhist Ethics |  | Pañcaśīla; Brahmavihārabhāvanā
+3 | Jaina Ethics |  | Mahāvrata; Aṇuvrata; Concept of Ahimsā
+4 | Mīmāṃsā Ethics |  | Nitya karma; Naimittika karma; Nitya Naimittika karma and kāmyakarma; Vidhi and Niṣedha
+5 | Moral Theories |  | Plato and Aristotle
+6 | Standards of Morality |  | Hedonism—Ethical; Psychological; Utilitarianism; Act-utilitarianism; Rule-utilitarianism; Deontological Theories; Act-Deontological Theories; Rule- Deontological Theories— Kant's Theory; Perfectionism
+7 | Theories of Punishment |  |
+
+= PHIM-DSCC-17
+1 | Ethics and Morality |  |
+2 | Postulates of Morality |  |
+3 | Virtue Ethics |  | Brief historical background; Virtue Ethics with respect to Aristotle's Eudaemonism
+4 | Concept of Value |  | Types of Value; Subjectivity/Objectivity of Values; Moral Skepticism
+5 | Introduction to Metaethics |  | Nature of metaethics; Distinction between normative and metaethics
+6 | Cognitivism and Non-Cognitivism |  | Naturalism in Metaethics; Intuitionism (Moore's View); Emotivism (A. J. Ayer's View); Prescriptivism (R. M. Hare's View) and Descriptivism (Philippa Foot's View)
+
+= PHIM-DSCC-18
+1 | Definition of vākya and pada |  |
+2 | Concept of vŗtti and its classification |  |
+3 | Definition of śakti, means of knowing śakti (śaktigrahopāya) |  |
+4 | Definition and classification of lakṣaṇā |  |
+5 | Nature of Verbal Understanding (śābdabodha) |  |
+6 | Concepts of ākāṁkṣā, yogyatā, sannidhi and tātparya |  |
+7 | Theories of Verbal Understanding (śābdabodha) |  | Anvitābidhānavāda and abhihitānvayavāda
+
+= PHIM-DSCC-19
+1 | Syntax, Semantics, Pragmatics |  |
+2 | Word-meaning, Definition, Vagueness, Sentence-meaning |  |
+3 | Basic tenets of Logical Positivism (in brief) |  |
+4 | Verifiability Criterion of Meaning |  | Complete Verifiability and A. J; Ayer's Weak Verifiability
+5 | Theories of Proper Name |  | Mill's theory; Frege's theory (with reference to the distinction between sense and reference)
+
+= PHIM-DSCC-20
+1 | Sāṁkhyayoga (Chapter 2) |  |
+2 | Karmayoga (Chapter 3) |  |
+3 | Jñānayoga (Chapter 4) |  |
+4 | Bhaktiyoga (Chapter 12) |  |
+
+= PHIM-DSCC-21
+1 | Rabindranath Tagore |  | Nature of Man; Surplus in man; Tagore's Humanism
+2 | Swami Vivekananda |  | Nature of Religion; Ideal of Universal Religion; Concept of Practical Vedanta
+3 | M. K |  | Gandhi; Nature of Man; Non-Violence; Satyāgraha; Sarvodaya; Swaraj
+
+= PHIM-DSCC-22
+1 | Nature and scope of applied ethics |  |
+2 | Issues in Life and Death |  | Suicide; Euthanasia; Abortion; Surrogacy; Animal killing
+3 | Poverty, Affluence and Morality |  |
+4 | War and Violence |  | Terrorism
+5 | Bio-ethics |  | Brief Introduction; Cloning; Meaning of human cloning; Cloning and human procreation; Cloning and bio-medical science; Moral reason in favour of cloning and arguments against cloning; Patient-Physician Relationship; Some ethical issues regarding organ donation and transplantation; Determining brain death; Organ allocation criteria
+
+= PHIM-DSCC-23
+1 | Manglācaran śloka and its explanation |  |
+2 | Three fallacies of definition |  |
+3 | Definition of dravya |  |
+4 | Nine types of dravya |  |
+5 | Quality (guṇa) and its classification |  |
+6 | Action(karma) and its classification |  |
+7 | Sāmānya, reason for accepting sāmānya as a distinct category |  | Sāmānya; Reason for accepting sāmānya as a distinct category; Jātibādhaka and its classification
+8 | Viśeṣa |  | Nature and definition; Reason for accepting viśeṣa as a distinct category
+9 | Definition of samavāya, distinction between saṁyoga and samavāya |  |
+10 | Definition and classification of abhāva |  | Dispute between Naiyāyikas and Mīmāṁsākas regarding the apprehension of abhāva
+
+= PHIM-DSCC-24
+1 | Appearance and Reality |  |
+2 | The Existence of Matter |  |
+3 | The Nature of Matter |  |
+4 | Idealism |  |
+5 | Knowledge by Acquaintance and Knowledge by Description |  |
+6 | The Limits of Philosophical Knowledge |  |
+7 | The Value of Philosophy |  |
+
+= PHIM-DSCC-25
+1 | Text |  | Introduction to Logic; W.B. Joseph; Chapter II; Terms and their principal distinctions; Chapter IV; Predicables; Chapter V; Rules of Definition and Division; Classification and Dichotomy; Introduction to Logical Theory

@@ -1,0 +1,113 @@
+# Units and topics of the papers of wbsu-sociology. See ../README.md for the format.
+
+= SOCDSC101T
+1 | Sociology | 25 | Discipline and Perspective; Emergence of Sociology; Sociological Imagination; Relationships
+2 | Some Basic Concepts | 35 | Concepts and Meaning; Subculture; Counterculture; Cultural Lag; Processes and Agencies; Integrative and Disintegrative; Types and Agencies; Concept and Theories (Linear and Cyclical)
+
+= SOCDSC202T
+1 | Caste | 20 | Features; Sanskritization; Westernization
+2 | Village | 10 |
+3 | Family | 15 |
+4 | Tribe | 15 | Term; Tribes as indigenous; Adivasi consciousness; But as a diverse; Multi-layered social construct shaped by unique historical and cultural forces; Such as the caste system; Tribes; Joint family; Village community; How they have evolved from tradition to modernity
+
+= SOCDSC303T
+1 | Plurality of Sociological Perspective | 10 |
+2 | Functionalism | 20 | Auguste Comte; Emile Durkheim (basic idea); Talcott Parsons; Robert K. Merton
+3 | Conflict Perspective | 10 | Karl Marx and Max Weber (basic idea); Interactionism
+4 | Feminist Perspective | 10 | Interpret and critique original works of various thinkers
+
+= SOCDSC404T
+1 | Ideas on Indian Society | 20 | Rabindranath Tagore; Mahatma Gandhi; R. Ambedkar; Indological (G. S. Ghurye) and Ethnographic Approaches (M. N Srinivas, A. Béteille)
+2 | Resistance and Mobilization | 20 | Dalit Movement
+3 | Challenges to State and Society | 20 | Communalism; Secularism; Nationalism
+
+= SOCDSC405T
+1 | Political Culture and Political Socialization | 20 |
+2 | Basic Concepts | 20 |
+3 | Political Parties, Pressure Groups, and Local Structures of Power | 20 | Structure and Functions 3; Panchayat System
+
+= SOCDSC406T
+1 | Gender as a Social Construct | 15 | Gender; Sexuality 1; Construction of Masculinity and Femininity
+2 | Understanding Patriarchy | 15 | Sexism; Androcentrism 2
+3 | Differences and Inequalities | 15 |
+4 | Resistance and Movements | 15 | Additionally; Learners gain a professional vocabulary including terms like patriarchy; Gender stereotypes; Hegemonic masculinity; Heteronormativity; Such as Liberal; Marxist; Radical and Socialist feminism
+
+= SOCDSC407T
+1 | G. S | 10 | Ghurye 1
+2 | Benoy Kumar Sarkar | 20 | Society and Social Progress
+3 | Radhakamal Mukerjee | 10 |
+4 | D. P | 20 | Mukerji 4; Students learn about the emergence of sociology in India and the social; Political; Intellectual contexts that shaped its growth as a distinct academic field; Benoy Kumar Sarkar and Radhakamal Mukherjee
+
+= SOCDSC508T
+1 | Introducing Social Stratification | 5 | Forms and Consequences
+2 | Social Mobility | 5 | Concept and Types; Theories of Stratification; Marx; Class; Functionalism; Kingsley Davis and Wilbert E.Moore; Tumin's Critique; Max Weber; Status and Power
+3 | Identities and Inequalities | 15 | Caste and Ethnicity
+4 | Gender Stratification | 15 | Inequality; Hierarchy; Comprehend stratification as a structural feature of the society; Understand the relevance of caste; Race; Ethnic identities in the contemporary world; Including functionalism and conflict theory; Learners will develop the ability to analyze how multiple axes of identity; Such as caste; Class
+
+= SOCDSC509T
+1 | Approaches to the Study of Religion | 35 | Society as Sacred 1; Religion as Alienation 1; Religion as 'Social Action'
+2 | Contemporary Directions in the Sociology of Religion | 25 | Learners will gain in-depth knowledge of classical theories; Specifically Emile Durkheim's study of the sacred vs the profane; Max Weber's work on the Protestant Ethic; Karl Marx's view of religion as the 'opium' of the people; Including rituals; Myths; Symbols; Beliefs; Students also learn to analyze the intersection of religion with power; Focussing on contemporary issues like communalism
+
+= SOCDSC510T
+1 | Introduction | 20 | Descent; Consanguinity; Filiations; Incest Taboo; Affinity; Family; Residence
+2 | Family, Household and Marriage | 20 | Characteristics; Household dimensions of joint family; Disintegration Debate 2; Family andHousehold 2; Factors Causing Marriage and Migration; Inter-regional Variations of Marriage Migration; Positive and Negative Aspects of Marriage Migration; Marriage Migration and Globalisation
+3 | Re-casting Family and Kinship | 20 | Bisexual; Transgender and queer (LGBTQ) and Live-in Relationships; Marriage; Kinship; Fatherhood; Relatedness; They learn to examine the rise of nontraditional families; Including single-parent households; Cohabitation; Queer kinship networks
+
+= SOCDSC511T
+1 | What is Sociological Research? | 20 |
+2 | Perspectives towards the study of social phenomenon | 25 | Deductive and Inductive 2; Qualitative; Quantitative andTriangulation 2; Basic and Applied; Historical; Empirical; Descriptive; Exploratory; Comparative; Feminist
+3 | Modes of Enquiry | 15 | It focuses on the logic and philosophy behind how we "know" what we know about society; They also engage with the ideals of objectivity and reflexivity
+
+= SOCDSC612T
+1 | Rabindranath Tagore | 10 | Rural Reconstruction
+2 | M. K | 5 | Gandhi; Model of Rural Development
+3 | B. R | 10 | Ambedkar; Annihilation of Caste
+4 | Verrier Elwin | 10 | Tribes in India
+5 | M.N | 10 | Srinivas; Social Change
+6 | Irawati Karve | 10 | Gender and Kinship
+7 | Leela Dube | 5 | Caste and Gender; Comprehend how the Indian sociologists attempt to understand social reality; Through some original texts and their role in building sociological knowledge
+
+= SOCDSC613T
+1 | Sampling | 12 |
+2 | Data Collection | 12 |
+3 | Statistical Methods | 36 | Bar Diagrams; Pie Chart; Histogram; Frequency Polygon; Smoothed Frequency Curve and Ogive 3; Mean; Median; Mode 3; Range; Variance
+
+= SOCDSC614T
+1 | Aron |  | Main Currents in Sociological Thought; Harmondsworth; Middlesex; Penguin Books; Bannerji; Historical Materialism and Political Analysis; Kolkata; Barnes; Introduction to the History of Sociology
+
+= SOCDSC615T
+1 | Introduction to Academic Writing | 10 | Purpose of Academic writing; Features of Academic writing
+2 | Source Management and Critical Thinking | 20 | Synthesizing existing knowledge; Types of texts; Titles; Subtitles and Text features; Facts and Opinions
+3 | Writing | 15 | Developing Critical Approaches; Paper; Essay and Dissertation; Planning; Outlining; Drafting; Revising and Editing
+4 | Avoiding Plagiarism | 15 | Concise; Abstract; Introduction; Methodology and the timeline; They will also master the skill of searching; Synthesizing and critically analyzing existing scholarly work to justify a new study; Paragraph unity; Clear expression
+
+= SOCDSC716T
+1 | Perspectives in Economic Sociology | 15 |
+2 | Forms of Exchange | 10 |
+3 | Systems of Production | 30 |
+4 | Globalization | 5 | Networks; Cultural norms shape economic activities such as production; Consumption; Exchange; Rather than viewing markets as purely rational; Course examines them as social systems embedded within society; Including globalization; Informal economy; Changing nature of work and consumption
+
+= SOCDSC717T
+1 | Concepts and Approaches | 20 | Functional; Systemic Factors Leading to Social Problems; Societal Response to Social Problems
+2 | Theories | 20 |
+3 | Indian Social Problems | 20 | Paper is designed to move students beyond "common-sense" knowledge to a rigorous; Scientific understanding of societal challenges; Delinquency; Corruption; Unemployment in contemporary Indian society
+
+= SOCDSC818T
+1 | Emile Durkheim (1858-1917) |  |
+2 | Harold Garfinkel (1917-2011) |  |
+3 | Erving Goffman (1922-1982) |  | Introduction 3
+4 | Michel Foucault (1926-1984) |  | Identity; Institutional control; Further; Through some original texts and their role in building sociological knowledge
+
+= SOCDSC819T
+1 | Concepts and Issues | 20 |
+2 | Social Movements in India | 40 | Revolts; Mob behaviour; Culture; Lifestyle (like LGBTQ+ or environmentalism)
+
+= SOCDSC820T
+1 | Social Demography | 15 | Fertility; Mortality; Migration
+2 | Theories of Social Demography | 35 |
+3 | Problems and Policies (India) | 10 | Including fertility; Mortality; Migration; Role in shaping population size; Composition; Structure; Demographic Transition theory; Optimum Population theory to historical and contemporary scenarios
+
+= SOCDSC821T
+1 | Envisioning Environmental Sociology | 15 | What is Environmental Sociology? 1; Realist Constructionist Debate
+2 | Approaches | 25 |
+3 | Environmental Movements in India | 20 | Chipko 3; Narmada; Learners can use theoretical frameworks and identify how human social structures; Economic systems; Cultural practices drive environmental degradation and resource depletion; Focusing on Indian movements like Chipko; Narmada Bachao Andolan; Effects and possible solutions of environmental issues and problems

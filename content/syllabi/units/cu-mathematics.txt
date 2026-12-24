@@ -1,0 +1,146 @@
+# Units and topics of the papers of cu-mathematics. See ../README.md for the format.
+
+= MTHM-DSCC-1
+1 | Calculus | 16 | Differentiability of a function at a point and in an interval; Meaning of sign of derivative; Differentiating Hyperbolic functions; Higher order derivatives; Leibnitz rule and its applications to functions of type ax+b ax+b n n e sin x; E cos x; (ax + b) sin x; (ax + b) cos x; Indeterminate forms; L'Hospital's rule (statement and example)
+2 | Geometry | 28 | Rotation of axes and second degree equations; Classification of conics using the discriminant; Reduction to canonical form; Tangent and normal; Polar equations of conics; Spheres; Cylindrical surfaces; Central conicoids; Paraboloids; Plane sections of conicoids
+3 | Vector Analysis | 16 | Triple product; Vector equations; Applications to geometry and mechanics; Concurrent forces in a plane; System of parallel forces; Introduction to vector functions; Operations with vector-valued functions; Limits and continuity of vector functions; Differentiation and integration of vector functions of one variable
+
+= MTHM-DSCC-2
+1 | Polar representation of complex numbers | 20 | N-th roots of unity; De Moivre's theorem for rational indices and its applications; Exponential; Logarithmic; Trigonometric and hyperbolic functions of complex variable; Relation between roots and coefficients; Transformation of equation; Descartes rule of signs; Application of Sturm's theorem
+2 | Relation | 20 | Equivalence relation; Equivalence classes & partition; Partial order relation; Poset; Linear order relation; Mapping; Composition of mappings; Relation between composition of mappings and various set theoretic operations; Meaning and properties of f (B); X → Y and B ⊆ Y
+3 | Systems of linear equations | 20 | Homogeneous and non-homogeneous systems; Existence and uniqueness of solution; Row reduction and echelon forms; Uniqueness of reduced echelon form; Rank of a matrix and characterization of invertible matrices; Pivot positions; Basic and free variables; Parametric description of the solution set; Existence and uniqueness theorem
+
+= MTHM-DSCC-3
+1 | Intuitive idea of real numbers | 24 | Idea of countable sets; L.B. (infimum) of a set and their properties; L.U.B. axiom or order completeness axiom; Archimedean property of R. Density of rational (and Irrational) numbers in R; Intervals; Neighbourhood of a point; Interior point; Open set; Union
+2 | Real sequence | 28 | Bounded sequence; Convergence and non-convergence; Boundedness of convergent sequence; Uniqueness of limit; Algebra of limits; Monotone sequences and their convergence; Sandwich rule; Nested interval theorem
+3 | Infinite series | 8 | Convergence and non-convergence of infinite series; Cauchy criterion; Tests for convergence; Comparison test; Limit comparison test; Ratio test; Cauchy's n-th root test; Kummer's test (statement and problems); Raabe's test (statement and problems)
+
+= MTHM-DSCC-4
+1 | Ordinary Differential Equations | 36 | Formation of differential equations; Order and degree of a differential equation; First order and first degree differential equations; Homogeneous and exact differential equations; Conditions for an equation of the first order to be exact; Integrating factors; Rules for finding integrating factors; Linear equations and Bernoulli equations; First order higher degree differential equations solvable for x; Y and p
+2 | Group Theory | 24 | Definition of a group; Examples of groups including permutation groups; Dihedral groups and quaternion groups (through matrices); Elementary properties of groups; Examples of commutative and non-commutative groups; Subgroups and examples of subgroups; Necessary and sufficient condition for a nonempty subset of a group to be a subgroup; Normalizer; Centralizer; Center of a group
+
+= MTHM-DSCC-5
+1 | Limit & Continuity of functions | 36 | Limits of functions (ϵ − δ approach); Sequential criterion for limits; Cauchy's criterion of existence of limit (statement only); Limit theorems; One sided limits; Infinite limits and limits at infinity; Important limits sin x log ax−1 like; Continuity of a function on an interval and at an isolated point; Sequential criteria for continuity; Concept of oscillation of a function at a point
+2 | Differentiability of functions | 24 | Darboux theorem; Rolle's theorem; Mean value theorems of Lagrange and Cauchy; Expansion of e; Sin x; Cos x with their range of validity (assuming relevant theorems); Application of Taylor's theorem to inequalities; Point of local extremum (maximum, minimum) of a function in an interval; Application of the principle of maximum/minimum in geometrical problems
+
+= MTHM-DSCC-6
+1 | Statics-I |  | Principle of transmissibility of forces; Parallelogram law of forces; Concurrent forces in a plane; Lami's theorem; Moment of a force; Varignon's theorem; Reduction and equilibrium of coplanar forces
+2 | Particle Dynamics-I: Rectilinear Motion |  | Law of gravitation; Newton's laws of motion; Simple harmonic motion; Damped and forced oscillations; Resonance; Motion of elastic strings; Motion in a resisting medium
+3 | Work, Power and Energy | 6 | Conservative forces; Potential energy; Conservation of energy
+4 | Impulse and Collision | 8 | Impulsive force; Conservation of linear momentum; Coefficient of restitution; Newton's law of collision; Direct and oblique impact
+5 | Motion of a Particle in a Plane |  | Angular velocity and acceleration; Tangential and normal components; Projectile in a resisting medium; Central forces and central orbits; Kepler's laws; Motion of artificial satellites; Constrained motion
+
+= MTHM-DSCC-7
+1 | Multivariate Calculus | 50 | Concept of neighbourhood of a point in R; Interior point; Limit point; Open set and closed set in R; Functions from R to R; Limit and continuity of functions of two or more variables; Partial derivatives; Related mean value theorem; Sufficient condition for continuity; Differentiability
+2 | Partial Differential Equations | 10 | Order and degree of PDE; Classification of PDE (linear, quasilinear, semilinear and nonlinear); First order equations; Solution of quasi linear equations; Lagrange's method of solution; Cauchy problem for quasi linear PDE; Method of characteristics; Method of characteristics for linear; Semilinear equations
+
+= MTHM-DSCC-8
+1 | Group theory | 32 | Normal subgroup and its properties; Quotient group; Properties of homomorphisms; Cayley's theorem; Properties of isomorphisms; First; Second and Third isomorphism theorems; Automorphism; Inner automorphism; Automorphism groups
+2 | Ring theory | 28 | Definition and examples of rings; Properties of rings; Subrings; Necessary and sufficient condition for a nonempty subset of a ring to be a subring; Integral domains and fields; Subfield; Necessary and sufficient condition for a nonempty subset of a field to be a subfield; Characteristic of a ring; Ideal; Ideal generated by a subset of a ring
+
+= MTHM-DSCC-9
+1 | Probability | 35 | Random experiment; Sample space; Events; Σ-field; Probability as a set function; Probability axioms; Probability space; Conditional probability; Multiplication rule; Law of total probability and Bayes' theorem
+2 | Statistics | 25 | Populations and Samples; Random Sample; Sampling and Sampling Distributions; Distribution of the sample; Simple random sampling with and without replacement; Sample Statistic; Sample characteristics; Sample moments; Sample variance; Sampling from the normal distributions
+
+= MTHM-DSCC-10
+1 | Ring Theory | 32 | Principal ideal ring; Principal ideal domain; Prime element; Irreducible element; Greatest common divisor (gcd); Least common multiple (lcm); Expression of gcd; Examples of a ring R and a pair of elements; B ∈ R such that gcd(a, b) does not exist; Euclidean domain
+2 | Linear Algebra | 28 | Vector spaces; Subspaces; Algebra of subspaces; Quotient spaces; Linear combination of vectors; Linear span; Linear independence; Basis and dimension; Dimension of subspaces; Subspaces of R
+
+= MTHM-DSCC-11
+1 | Riemann integration | 40 | Partition of a closed and bounded interval and refinement of partition; Upper Darboux sum U (P, f) and lower Darboux sum L(P, f) and associated results; Upper integral and lower integral; Darboux's theorem; Darboux's definition of integration over a closed and bounded interval; Riemann's definition of integrability; Equivalence with Darboux definition of integrability (statement only); Necessary and sufficient condition for Riemann integrability; Examples of negligible sets; Any subset of a negligible set
+2 | Series of functions | 20 | Sequence of functions defined on a set; Pointwise and uniform convergence; Cauchy criterion of uniform convergence; Weirstrass' M-test; Boundedness; Continuity; Series of functions defined on a set; Weierstrass' M-test; Passage to the limit term by term; Integrability
+
+= MTHM-DSCC-12
+1 | Equilibrium of a particle constrained to rest | 4 | Virtual work; Degrees of Freedom; Constraints; Virtual Displacement; Workless Constraints; Forces which do not appear in the equation of virtual work; Forces which appear in the equation of virtual work; Principle of virtual work for any system of coplanar forces acting on a rigid body
+2 | Deduction of conditions of equilibrium from the Principle of virtual work | 6 | Stable and unstable equilibrium; Field of forces; Conservative field; Potential energy of a system; Concepts of Stable; Unstable and Neutral equilibrium; Energy test of stability for a system having one degree of freedom; Stability when gravity is the only external force; Condition of stability of equilibrium
+3 | Two heavy bodies resting one upon another | 6 | Bodies being rough enough to prevent sliding; Arbitrary force system in three dimensions; Axis of a couple; Resultant of any number of couples acting on a rigid body; Reduction of a system of forces acting on a rigid body; Equilibrium equations; Reduction to wrench intensity and pitch of a wrench; Poinsot's central axis; Equation of the central axis
+4 | Of a given system of forces, Invariants of a given system of forces | 6 | Particle Dynamics; Dynamics of a particle; Stability of nearly circular orbits; Disturbed orbits; Motion of a particle on rough curve; Expressions for components of velocity and acceleration referred to a set of rotating axes; Dynamics of a system of particles; General theorems (Emphasis should be given on theoretical discussion only in this part); Configuration of a mechanical system and its degrees of freedom; External forces
+5 | The energy principle and Conservation of energy | 4 | Dynamics of a rigid body
+6 | Vector angular velocity and its existence, particle velocities in a rigid body | 2 | Moments and Products of Inertia; Moment of inertia of a body about any line through the origin of a coordinate frame; Radius of gyration; Equimomental systems; Principal axis and Momental ellipsoid
+7 | Theorems of parallel and perpendicular axes (statements only) | 4 | −→ →− −→ −→ dV dLG; General motion; Deduction of the equations; KG from linear and angular momentum dt dt principle; Deductions of equations of motions from D'Alembert's Principle; Motion of a rigid body about a fixed axis
+8 | Compound pendulum | 10 | Interchangeability of the point of suspension and centre of oscillation; Motion of a rigid body in two dimensions; Expressions for K.E. and angular momentum about the dt dt dt
+9 | Origin, Condition of pure rolling and sliding | 6 | Motion under impulsive forces; Equation of motion for impulsive forces for two dimensions; Statements of the conservation of linear and angular momentum; Problems of impulse applied to a free rod and a rod
+10 | Constrained to rotate about a fixed axis | 4 |
+
+= MTHM-DSCC-13
+1 | Metric space | 35 | Definition and examples of metric spaces; Open ball; Open set; Closed set defined as complement of open set; Interior point and interior of a set; Limit point and closure of a set; Boundary point and boundary of a set; Properties of interior; Closure and boundary; Bounded set and diameter of a set
+2 | Complex Analysis | 25 | Stereographic projection; Regions in the complex plane; Limits; Limits involving the point at infinity; Continuity of functions of a complex variable; Derivatives; Differentiation formulae; Cauchy-Riemann equations; Sufficient conditions for differentiability; Analytic function
+
+= MTHM-DSCC-14
+1 | Multivariate Calculus | 35 | Functions from R to R; Continuity and differentiability of such functions; Jacobian n m matrix; Function f; R → R is differentiable if and only if its every component is differentiable; Inverse function theorem (statement only); Implicit function theorem (statement only); Level sets; Tangent spaces; Definition of vector field
+2 | Applications of Calculus | 25 | Tangents and normals; Pedal equation of a curve; Pedal of a curve; Curvature (Cartesian, Polar and pedal form); Curvature at the origin; Newton's theorem; Radius of curvature; Centre of curvature; Evolute of a curve; Rectilinear asymptotes of a curve (Cartesian & parametric form only)
+
+= MTHM-DSCC-15
+1 | Interpolation by Lagrange's formula |  |
+2 | Interpolation by Newton's forward formula |  |
+3 | Interpolation by Newton's backward formula |  |
+4 | Integration by composite Trapezoidal rule |  |
+5 | Integration by composite Simpson's rule |  |
+6 | Integration by composite Weddle's rule |  |
+7 | Solution of equation by Bisection method |  |
+8 | Solution of equation by Newton-Raphson method |  |
+9 | Solution of equation by Regula-falsi method |  |
+10 | Solution of a system of linear equations by Gaussian elimination method |  |
+11 | Solution of a system of linear equations by Gauss-Seidel method |  |
+12 | Matrix inversion by Gaussian elimination method |  |
+13 | Finding largest eigen-pair of a matrix Power method |  |
+14 | Solution of ordinary differential equation by modified Euler method |  |
+
+= MTHM-DSCC-16
+1 | Group Theory | 28 | Finite Abelian group; Fundamental theorem of finite Abelian groups; Classification of all non-isomorphic Abelian groups of a given finite order; Finitely generated free Abelian groups; Structure of finitely generated free Abelian groups; Torsion of a group; Permutation representation of group action; Orbit; Stabilizer; Applications of group actions
+2 | Linear Algebra | 32 | Finite dimensional inner product spaces and norms; Gram-Schmidt orthonormalisation process; Orthogonal complements; Bessel's inequality; Adjoint of a linear operator and its basic properties; Bilinear and quadratic forms; Diagonalisation of symmetric matrices; Second derivative test for critical point of a function of several variables; Hessian matrix; Sylvester's law of inertia (statement only)
+
+= MTHM-DSCC-17
+1 | Complex Analysis | 32 | Curves in the complex plane; Complex line integrations and its properties; Fundamental theorem of calculus; Cauchy-Goursat theorem (statement only); Cauchy's integral formula; Cauchy's integral formula for derivatives (statement only); Morera's theorem; Liouville's theorem; Fundamental theorem of algebra; Maximum Modulus theorem (statement only) and its applications
+2 | Measure Theory | 28 | Extended real number system R ≡ R ∪ {∞, −∞}; Arithmetic operations on R; Linear order on R; Motivation for the Theory of Lebesgue integration; Limitations of Riemann integration; Necessity of ex- ∗ tending the concept of length of an interval to an arbitrary set; Lebesgue outer measure (m); Properties ∗ ∗ ∗ of m; Monotonicity; M (I) is the length of I for any interval I
+
+= MTHM-DSCC-18
+1 | Generalised Functions | 12 | Introduction and notations; Test functions; Linear functional; Space of Generalised functions; Completeness of Generalised functions; Support of a Generalised Function; Regular Generalised functions; Singular Generalised Function; Dirac Delta function; Support of a Delta function
+2 | Integral Transforms | 28 | Fourier Transform; Definition and Algebraic properties of Fourier transform; Convolution; Translation; Modulation; Analytical properties of Fourier transforms; Transform of derivatives and derivatives of transform; Perseval formula; Inversion theorem; Application to solving ordinary differential equations
+3 | Integral Equations | 20 | Fredholm equation; Solution by the method of successive approximation; Neumann series; Existence and uniqueness of the solution of Fredholm equation; Equations with degenerate kernel; Eigen values and eigen solutions; Volterra equation; Solution by the method of iterated kernel; Existence and uniqueness of solution; Solution of Abel equation
+
+= MTHM-DSCC-19
+1 | Basic Concepts |  | Topological spaces; Open and closed sets; Closure, interior and boundary; Bases and subbases; Subspace topology; Product of topological spaces; Kuratowski closure operator
+2 | Countability Axioms |  | First countability; Second countability; Separability; Lindelöf spaces
+3 | Continuous Functions |  | Characterizations of continuity; Pasting lemma; Heine's continuity criterion; Open map, closed map and homeomorphism; Topological invariants
+4 | Separation Axioms |  | Regularity; Complete regularity; Normality; Urysohn's lemma; Tietze's extension theorem
+5 | Compactness |  | Characterizations of compactness; Alexander subbase theorem; Finite intersection property; Compactness and separation axioms; Countably compact spaces; Sequentially compact spaces
+
+= MTHM-DSCC-20
+1 | Cardinal Numbers and Infinite Basis |  | Cardinality of infinite sets; Order relation of cardinal numbers; Schröder-Bernstein theorem; Infinite basis and dimension of a linear space
+2 | Normed Linear Spaces |  | Normed linear space as a metric space; Finite dimensional spaces; The space C[a, b]; Banach spaces; Absolutely convergent series
+3 | Bounded Linear Transformations |  | Norm of a bounded linear transformation; Equivalence of norms; Topological isomorphism; Riesz lemma
+4 | Bounded Linear Functionals |  | Kernel of a functional; Norm of a bounded linear functional; Hahn-Banach theorem; Dual space
+
+= MTHM-DSCC-21
+1 | Ordinary Differential Equation | 40 | Qualitative Analysis of One-dimensional Continuous Systems; Stability and asymptotic stability of a steady state; Linearization and stability analysis; One-dimensional Bifurcations; Saddle-node; Transcritical and Pitchfork bifurcations in one-dimensional case; Simple examples; Systems of Differential Equations; Types of linear systems; Differential Operators and an Operator Method
+2 | Partial Differential Equation | 20 | Classification of second order quasi linear partial differential equations; Reduction to Canonical form and general solution; Characteristic curves of second order equation; Hyperbolic Equations; One-dimensional Wave Equation; Wave equation and its formulation; Cauchy problem and d'Alembert's solution; Physical interpretation of the solution; Solution by the method of Integral transform; Parabolic equations
+
+= MTHM-DSCC-22
+1 | Introduction to Graphs |  | Seven bridges problem; Degree of a vertex; Degree sequences; Havel-Hakimi theorem
+2 | Walks, Paths and Connectedness |  | Walks, paths, trails and cycles; Subgraphs; Connected graphs and components; Complete and complementary graphs
+3 | Eulerian and Hamiltonian Graphs |  | Euler paths and circuits; Conditions of Dirac and Ore; Travelling Salesman Problem
+4 | Trees |  | Properties of trees; Minimal spanning tree; Prim's algorithm; Binary trees; Dijkstra's algorithm
+5 | Planar Graphs |  | Kuratowski's two graphs; Euler polyhedral formula; Detection of planarity; Dual of a graph
+6 | Directed Graphs, Matrices and Colouring |  | Digraphs; Adjacency and incidence matrices; Chromatic number; Four Colour Problem
+
+= MTHM-DSCC-23.1
+1 | Classical Mechanics | 48 | Mechanics of a system of particles; Constraints; Degrees of freedom; Reactions due to constraints; D'Alembert's principle; Lagrange's first kind equations; Generalized coordinates; Generalized forces; Lagrangian; Second kind Lagrange's equations of motion
+2 | Continuum Mechanics | 12 | Continuum hypothesis; Deformation and flow; Lagrangian and Eulerian descriptions; Material derivative; Deformation tensors; Finite strain tensor; Small deformation; Infinitesimal strain tensor; Principal strains; Strain invariants
+
+= MTHM-DSCC-23.2
+1 | Lebesgue Measurable Functions |  | Characterisation of measurable functions; Almost everywhere; Algebra of measurable functions; Borel measurable functions; Simple functions; Approximation by continuous functions
+2 | Lebesgue Integral |  | Integral of non-negative measurable functions; Properties of the Lebesgue integral; Dominated Convergence Theorem; Relation with the Riemann integral
+
+= MTHM-DSCC-24.1
+1 | Operations Research | 40 | Integer Programming; Integer programming models; Branch-and-Bound method; Gomory's Cuttingplane method; Network Optimization; Graph representations; Shortest path algorithms (Dijkstra, Bellman–Ford); Minimum spanning tree (Kruskal, Prim); Maximum flow (Ford–Fulkerson, Edmonds–Karp); Minimum cost flow problems
+2 | Stochastic process | 20 | Basic Idea and Definition; Classification of Stochastic processes; Stationary Processes; Markov Chain-Introduction; Discrete Parameter Markov Chain; Transition Probabilities; Stochastic matrices; Random Walk with no Barrier; Absorbing barrier
+
+= MTHM-DSCC-24.2
+1 | Theory of Curves |  | Curves in plane and space; Arc-length; Curvature; Torsion; Serret-Frenet formula; Four Vertex Theorem
+2 | Theory of Surfaces |  | Smooth parametrized surfaces; Quadric surfaces; Ruled surfaces; Surfaces of revolution; Tangent plane; First fundamental form; Isometries; Conformal mappings
+3 | Geometry of Surfaces |  | Geodesics; Second fundamental form; Gauss and Weingarten maps; Geodesic curvature; Gaussian and mean curvature; Principal curvatures
+
+= MTHM-DSCC-25.1
+1 | Fluid Mechanics | 28 | Introduction to material continuum; Lagrangian and Eulerian formulation; Fluid Kinematics; Path lines; Stream lines; Velocity field; Acceleration of a fluid particle; Material derivative; Basic concepts of fluid at rest and fluid in motion; Viscous
+2 | Computational Mathematics | 32 | Numerical Integration; Gaussian quadrature; Romberg integration; Numerical Solution of System of Linear Equations; Direct methods- LU Factorisation; Crout's method; Ill-conditioned linear systems; Numerical Solution of Ordinary Differential Equations (ODE); First Order ODE (Initial value problems); Multistep method

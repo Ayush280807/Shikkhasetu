@@ -1,0 +1,179 @@
+# Units and topics of the papers of wbsu-zoology-2023. See ../README.md for the format.
+
+= ZOODSC101T/P
+1 | General introduction to Protista and Metazoa | 15 | Paramoecium and Euglena; Life cycle and pathogenicity of Entamoeba histolytica; Plasmodium vivax; Giardia intestinalis and Leishmania donovani
+2 | Porifera | 6 | General organization and Classification up to classes Canal system and spicules in sponges
+3 | Cnidaria | 5 | Corals and coral reefs; Formation; Distribution; Conservation significance
+4 | Ctenophora | 3 | General organization and evolutionary significance
+5 | Platyhelminthes | 6 | General organization and Classification up to classes; Life cycle and pathogenicity of Fasciola hepatica and Taenia solium
+6 | Nematoda | 10 | General organization and Classification up to classes; Life cycle; Origin and evolution of parasitic helminths; Classification to be followed as per Barnes (1994)
+
+= ZOODSC202T/P
+1 | Introduction to Coelomates | 3 | Evolution of coelom and metamerism
+2 | Annelida | 4 |
+3 | Arthropoda | 10 | King Crab and Crustacean Larvae
+4 | Onychophora | 2 | General organization and evolutionary significance
+5 | Mollusca | 10 | Evolutionary significance of trochophore larva
+6 | Echinodermata | 8 | General characteristics and Classification up to classes; Water-vascular system in Asteroidea; Larval forms in Echinodermata
+7 | Hemichordata | 8 | General organization of phylum Hemichordata; Phylogenetic relationship with non-chordates and chordates (only recent concepts); Filter feeding in Balanoglossus; Classification to be followed as per Barnes (1994)
+
+= ZOODSC303T/P
+1 | Introduction to Chordates | 2 | General characteristics and outline classification of Phylum Chordata up to Class
+2 | Protochordata | 4 | Metamorphosis in Ascidia; Chordate Features and Feeding in Branchiostoma
+3 | Origin of Chordata | 4 |
+4 | Agnatha | 2 | General characteristics and classification of cyclostomes up to order
+5 | Pisces | 5 | Accessory respiratory organ; Osmoregulation and swim bladder in fishes
+6 | Amphibia | 4 | General characteristics and classification up to living Orders; Metamorphosis and parental care in Amphibia
+7 | Reptilia 4 clasees |  | General characteristics and classification up to living Orders; Poison apparatus and biting mechanism in snake
+8 | Aves | 8 | General characteristics and classification up to Sub-Classes; Respiration in birds; Migration in birds; Principles and aerodynamics of flight
+9 | Mammals | 8 | General characters and classification up to living orders; Phylogenetic significance of Prototheria
+10 | Zoogeography | 4 | Zoogeographical realms; Plate tectonic and Continental drift theory; Distribution of birds and mammals in different realms; Classification schemes are to be followed as given in Kardong
+
+= ZOODSC404T/P
+1 | Structure | 2 | Function and derivatives of integument in amphibians; Birds and mammals
+2 | Overview of axial and appendicular skeleton | 3 | Jaw suspension; Visceral arches
+3 | Dentition in mammals | 2 |
+4 | General plan of circulation | 3 | Comparative account of heart and aortic arches
+5 | Respiratory organs in fish | 3 | Amphibian; Birds and mammals
+6 | Succession of kidney | 2 | Evolution of urinogenital ducts
+7 | Comparative account of brain in vertebrates | 3 | Fish; Bird and mammal; Physiology
+8 | Tissues | 2 | Structure; Classification and functions of epithelial tissues; Connective tissues and muscular tissues
+9 | Digestive System | 4 | Structural organization and functions of Gastrointestinal tract and associated glands; Modification of digestive tract in ruminants
+10 | Respiratory System | 4 | Mechanism of Respiration; Respiratory volumes and capacities; Transport of Oxygen and Carbon dioxide in blood; Dissociation curves and the factors influencing it; Respiratory pigments
+11 | Muscular system | 2 | Ultra structure of skeletal muscle; Molecular and chemical basis of muscle contraction
+12 | Circulatory System | 4 | Structure and working of conducting myocardial fibers; Origin and conduction of cardiac impulses; Cardiac Cycle and cardiac output; Components of Blood and their functions (blood buffering mechanism); Haemostasis; Blood clotting system
+13 | Nervous System | 4 | Structure of neuron; Resting membrane potential; Types of synapse; Synaptic transmission and Neuromuscular junction
+14 | Thermoregulation | 3 | Physiological classification based on thermal biology; Thermal biology of endotherms; Hibernation; Torpor aestivation; Anti-freezing mechanism in polar fish
+
+= ZOODSC405T/P
+1 | Introduction to Ecology | 4 | History of ecology; Autecology and synecology; Levels of organization; Laws of limiting factors; Study of Physical factors; Biomes
+2 | Population | 20 | Concept of population and metapopulation; Unique and group attributes of population; Demographic factors; Life tables; Fecundity tables; Survivorship curves; Dispersal and dispersion; Geometric; Exponential and logistic growth; Equation and patterns
+3 | Community | 8 | Population Interactions; Gause's Principle with laboratory and field examples; Lotka-Volterra equation for competition; Community characteristics; Species diversity; Measures of diversity; Abundance; Dominance; Richness; Vertical stratification
+4 | Ecosystem | 8 | Food chains; Food web; Ecological pyramids; Energy flow through the ecosystem; Ecological efficiencies; Biogeochemical cycles (Nitrogen cycle and water cycle); Human modified ecosystem
+5 | Applied Ecology | 5 | Introduction to Indian ecosystems (outline idea of mangrove, desert, wetland, montane); Concept of Ramsar site; Ramsar sites of India; Ecosystem services with special reference to wetlands; Sustainable environment; SDG goals
+
+= ZOODSC406T/P
+1 | Overview of Cells | 3 | Prokaryotic and Eukaryotic cells; Virus; Viroids; Mycoplasma; Prions
+2 | Plasma Membrane | 10 | Various models of plasma membrane; Transport across membranes; Active and Passive transport; Facilitated transport Cell junctions; Tight junctions; Desmosomes; Gap junctions; Extracellular Matrix-Cell Interactions
+3 | Endomembrane System | 4 | Structure and Functions; Golgi Apparatus; Endoplasmic Reticulum; Lysosomes
+4 | Mitochondria and Peroxisomes | 8 | Mitochondria; Structure; Semi-autonomous nature; Endosymbiotic hypothesis; Mitochondrial Respiratory Chain; Chemi-osmotic hypothesis; Peroxisomes
+5 | Cytoskeleton | 2 | Structure and Functions; Microtubules; Microfilaments and Intermediate filaments
+6 | Nucleus | 6 | Structure of Nucleus; Nuclear envelope; Nuclear pore complex; Nucleolus; Chromatin; Euchromatin and Heterochromatin and packaging (nucleosome)
+7 | Cell Division | 8 | Mitosis and Meiosis; Cell cycle and its regulation; Cancer (Concept of oncogenes and tumor suppressor genes) Mechanisms of cell death; Brief overview
+8 | Cell Signaling | 4 | Cell signaling transduction pathways; Types of signaling molecules and receptors GPCR and Role of secondary messenger (cAMP)
+
+= ZOODSC407T/P
+1 | Fundamentals of biochemical reactions and metabolism | 4 | Thermodynamics; Concept of Free energy changes; Ionization of water; Weak acids and bases; Buffering and pH changes in living systems
+2 | Carbohydrates | 5 | Basic Structure of carbohydrate structure; Isomerism; Carbohydrate metabolism; Glycolysis; Citric acid cycle; Pentose phosphate pathway; Gluconeogenesis
+3 | Lipids | 6 | Structure and Significance; Physiologically important saturated and unsaturated fatty acids; Triacylglycerols; Phospholipids; Sphingolipid; Glycolipids; Steroids; Eicosanoids and terpenoids; Lipid metabolism; Β-oxidation of fatty acids
+4 | Proteins | 8 | Amino acids Structure; Classification; General and Electro chemical properties of α-amino acids; Levels of organization Protein metabolism; Transamination; Deamination; Urea cycle; Fate of C-skeleton of Glucogenic and Ketogenic amino acids
+5 | Nucleic Acids | 8 | Structure; Purines and pyrimidines; Nucleosides; Nucleotides; Nucleic acids Types of DNA and RNA; Complementarity of DNA; Hypo- Hyperchromaticity of DNA; Outlines of nucleotide metabolism
+6 | Enzymes | 10 | Nomenclature and classification; Cofactors; Specificity of enzyme action; Isozymes; Mechanism of enzyme action; Enzyme kinetics; Derivation of Michaelis-Menten equation; Lineweaver- Burk plot; Factors affecting rate of enzyme-catalyzed reactions; Enzyme inhibition
+7 | Oxidative Phosphorylation | 4 | Redox systems; Review of mitochondrial respiratory chain; Inhibitors and un-couplers of Electron Transport System
+
+= ZOODSC508T/P
+1 | Nucleic Acids | 4 | Salient features of DNA and RNA; Watson and Crick Model of DNA
+2 | DNA Replication | 6 | Mechanism of DNA Replication in Prokaryotes; Semi-conservative; Bidirectional and discontinuous replication; RNA priming; Replication of telomeres
+3 | Transcription | 6 | Mechanism of Transcription in prokaryotes and eukaryotes; Transcription factors; Difference between prokaryotic and eukaryotic transcription
+4 | Translation | 8 | Mechanism of protein synthesis in prokaryotes; Ribosome structure and assembly in prokaryotes; Fidelity of protein synthesis; Aminoacyl tRNA synthetases and charging of tRNA; Proteins involved in initiation; Elongation and termination of polypeptide chain; Genetic code; Degeneracy of the genetic code and Wobble Hypothesis; Inhibitors of protein synthesis; Difference between prokaryotic and eukaryotic translation
+5 | Post Transcriptional Modifications and Processing of Eukaryotic RNA | 6 | Capping and Poly A tail formation in mRNA; Split genes; Concept of introns and exons; Splicing mechanism; Alternative splicing; Exon shuffling; RNA editing; Processing of tRNA
+6 | Gene Regulation | 6 | Regulation of Transcription in prokaryotes; Lac operon and trp operon; Regulation of Transcription in eukaryotes; Activators; Enhancers; Silencer; Repressors; MiRNA mediated gene silencing; Genetic imprinting
+7 | DNA Repair Mechanisms | 4 | Types of DNA repair mechanisms; RecBCD model in prokaryotes; Nucleotide and base excision repair; SOS repair
+8 | Molecular Lab Techniques | 5 | Western and Southern blot; Northern Blot; Sanger DNA sequencing; CDNA technology
+
+= ZOODSC509T/P
+1 | Mendelian Genetics and its Extension | 8 | Background of Mendel's experiments; Principles of Mendelian inheritance; Incomplete dominance and co-dominance; Epistasis; Multiple alleles; Lethal alleles; Pleiotropy; Sexlinked; Sexinfluenced and sex-limited inheritance; Polygenic Inheritance
+2 | Linkage, Crossing Over and Chromosomal Mapping | 8 |
+
+= ZOODSC510T/P
+1 | Introduction to Animal Behaviour | 8 | Brief history and schools of animal behaviour studies including the works of Fabre; Darwin; Von Frisch; Lorenz; Tinbergen; Jane Goodal; Biruté Galdikas; Dian Fossey; Salim Ali; Gopal Bhattacharyya
+2 | Behaviours of Individuals | 10 | Reflexes and Orientations; Instinct; Learning; Imprinting and other Programmed Learning; Habituation; Innovations and Cultural Transmission / Social Learning
+3 | Social and Sexual Behaviour | 14 | Social Behaviour; Concept of Sociality; Types of animal Society with examples; Insects' society with Honey bee as example; Foraging in honey bee and advantages of the waggle dance; Sexual Behaviour; Asymmetry of sex; Sexual dimorphism; Mate choice; Intra-sexual selection (male rivalry)
+4 | Introduction to Chronobiology | 7 | Historical developments in chronobiology; Biological oscillation; Concept of Average; Amplitude; Phase and period Adaptive significance of biological clocks
+5 | Biological Rhythm | 6 | Types and characteristics of biological rhythms; Shortand Longterm rhythms; Circadian rhythms; Tidal rhythms and Lunar rhythms; Concept of synchronization and masking; Photic and non-photic zeitgebers; Circannual rhythms; Photoperiod and regulation of seasonal reproduction of vertebrates; Role of melatonin
+
+= ZOODSC511T/P
+1 | Introduction to Endocrinology | 2 | General idea of Endocrine systems; Classification; Characteristics and Transport of Hormones; Neurosecretions and Neurohormones
+2 | Epiphysis, Hypothalamo-hypophysial Axis | 8 | Structure of pineal gland; Secretions and their functions in biological rhythms and reproduction; Structure of pituitary gland; Hormones and their functions; Disorders; Hypothalamus (neuroendocrine gland); Principal nuclei involved in neuroendocrine control; Hypothalamo-hypophysial portal system
+3 | Peripheral Endocrine Glands | 8 | Thyroid; Parathyroid; Adrenal; Pancreas; Ovary and testis; Structure; Hormones; Functions; Regulations and disorders
+4 | Mechanism of Hormone Action | 8 | Signal transduction pathways for steroidal and non steroidal hormones and receptors; Bioassays of hormones using RIA & ELISA; Estrous cycle in rat and menstrual cycle in human; Hormonal regulation of parturition; Histology and Histochemistry
+5 | Theory and principles of different staining procedures in Histology | 4 |
+6 | Theory and principles of different staining procedures in Histochemistry |  | Fixatives; Staining solutions; Decalcification of calcified tissue before sectioning
+7 | Immunohistochemistry | 3 |
+8 | Histopathology in cancer tissue 2 classes |  | Comparing normal and abnormal tissue
+
+= ZOODSC612T/P
+1 | Introduction to Biostatistics | 10 | Importance of statistics in biological research; Basic idea of population and sample; Variation– continuous versus discrete; Types of variables; Frequency and frequency distribution; Introduction to some distributions with examples; Gaussian; Poisson and Binomial; Measures of central tendency; Mean
+2 | Comparing distributions | 8 | Concept of significance testing and its purpose; Type I and Type II error; Concept of parametric versus non-parametric tests; One tailed versus two tailed tests; Testing for difference of means; Student's t test; Testing for goodness of fit; Chi square; Analysis of variance (one way)
+3 | Finding patterns | 4 | Correlation; Linear regression; Basic concept of multiple regression and non-linear regression
+4 | Basic taxonomy | 6 | Definition and explanation; Taxonomy; Identification; Systematics; Classification; Different levels (alpha, beta and gamma taxonomy, micro and macrotaxonomy); Priory and posteriori weighting; Artificial and natural classification; Properties of good classification; Upward and downward classification
+5 | Special characters | 2 | Strong selection pressure; Environmental effects; Molecular sequence characters; Microcharacters; Cryptic characters; Animal artifacts; Behavioural characters; Morphological; Structure of genitalia; Physiological
+6 | Species and species concept | 4 | Species; Taxon; Phenon; Taxonomic category; Subspecies concept and types of subspecies; Polytopic subspecies and superspecies; Other infraspecific categories; Species concept; Biological species concept and its limitations
+7 | Type concept and ICZN | 4 | Type concept; Typification and Essential features of typification; Categories of type; Special kinds of typification; ICZN; Principle of nomenclature; Authorship; Priority; Synonymy and homonymy; Concept of Taxonomic Key (indented, dichotomous and pictorial)
+8 | Phylogenetic reconstruction | 7 | Basic idea on molecular taxonomy and bar-coding; Basics of phenetics and cladistics; Understanding tree topologies; Tree length; Parsimony analysis; Construction of phylogenetic trees (distance method, UPGMA, NJ)
+
+= ZOODSC613T/P
+1 | Introduction | 3 | Basic concepts; Phases of Development; Morphogenetic movements; Cell-cell interaction; Differentiation and growth; Differential gene expression
+2 | Early Embryonic Development | 14 | Gametogenesis; Spermatogenesis; Oogenesis; Types of eggs; Egg membranes; (Amphibia and Fish) Fertilization (External and Internal); Changes in gametes; Blocks to polyspermy; Planes and patterns of cleavage; Types of Blastula
+3 | Late Embryonic Development | 6 | Fate of Germ Layers; Extra-embryonic membranes in birds; Implantation of embryo in humans; Placenta (Structure, types and functions of placenta)
+4 | Post Embryonic Development | 10 | Development of brain and eye in Vertebrate Regeneration; Modes of regeneration; Epimorphosis; Morphallaxis and compensatory regeneration (with one example each)
+5 | Development in murine model | 8 | Early Mammalian Development; Cleavage in Mammals; Escape from the Zona Pellucida; Gastrulation in Mammals; Mammalian Anterior-Posterior Axis Formation; Dorsal-Ventral and Left-Right Axes in Mammals
+6 | Implications of Developmental Biology | 4 | Teratogenesis; Teratogenic agents and their effects on embryonic development; Stem cell (ESC); Amniocentesis
+
+= ZOODSC614T/P
+1 | Origin of earliest life | 4 | Chemogeny; RNA world; Biogeny; Origin of photosynthesis; Evolution of eukaryotes; Three domains of life with special reference to LUCA hypothesis
+2 | Historical review of evolutionary concept | 5 | Pre-Darwinian Concepts and theories including Lamarckism; Wallace and Darwin's Theory Neo-Darwinian Synthesis
+3 | Evidences in favor of Evolution | 4 | Fossil records; Types of fossils; Geological time scale; Transitional forms; Examples of fossils depicting the evolutionary stages of the modern horses; Molecular (universality of genetic code and protein synthesis machinery) evidences
+4 | Sources of variations | 3 |
+
+= ZOODSC615T/P
+1 | Overview of Immune System | 6 | Historical perspective of Immunology
+2 | Innate and Adaptive Immunity | 6 | Principle of Innate; Components of innate immunity; Epithelial barriers (skin and mucosal membranes [concept]); Humoral mechanisms (complement, cytokines, chemokines etc. [concept]) Adaptive Immunity; Components of adaptive immunity; Cellular mechanisms (Cell-Mediated Immune System (CMIS) or Т- Cell Immunity [concept]); Humoral mechanisms (Formation of Plasma В cells and Memory В cells [concept])
+3 | Antigen, Antigen presentation & MHC | 8 | Concept of Antigen; Immunogen; Allergen & Pathogen; Adjuvants and haptens; Factors influencing immunogenicity; Epitope; Types of Antigen Presenting Cells (APC); Structure of Major Histocompatibility Complex (MHC) molecules; Co-stimulatory molecules on APC
+4 | T Cell development and differentiation | 6 | Structure of T cell receptors; Central differentiation of T cells; T cell selection in thymus Peripheral differentiation of T cells
+5 | Immunoglobulins | 6 | Structure and functions of different classes of immunoglobulins; Antigenantibody interactions; Immunoassays (ELISA and RIA); Hybridoma technology; Monoclonal antibody production
+6 | Complement System | 2 | Components and pathways of complement activation
+7 | Hypersensitivity | 2 |
+8 | Immunology of diseases | 6 | Malaria; Visceral Leishmaniasis; Filariasis; Dengue and Tuberculosis
+9 | Vaccines | 3 | Various types of vaccines; Active & passive immunization (artificial and natural)
+
+= ZOODSC716T/P
+1 | General Entomology | 17 | Insect metamorphosis with special reference to role of hormones
+2 | Applied Entomology | 18 | Economically Beneficial Insects and their cultures; Honey bees; Lac insect and Mulberry Silk Moths; Insect Pests; Agricultural Pests (Rice, wheat, vegetable crops); Insecticides; Chemical and Biological Controls; Insecticide resistance and mechanism of resistance; IPM (Integrated Pest Management)
+3 | Medical Entomology | 10 | Vector Biology of Plasmodium sp; Japanese Encephalitis; Dengue; Leishmaniasis; Brief concept of Ticks and Mites and their role in disease propagation and allergy; Methods of Vector Control; Forensic entomology
+
+= ZOODSC717T/P
+1 | Introduction to Biodiversity and Wildlife | 5 | Levels; Patterns/scales and values of Biodiversity; Concept of Biodiversity Hotspots; Causes of depletion of biodiversity in India; Definition and endangered animals of West Bengal
+2 | Evaluation and management of biodiversity | 4 | Overview of Climatic Zones and Biodiversity; Background and current rates of extinction; Extinction vortices; Red Data Book and its significance; Significance of gene banks and germplasm conservation
+3 | Management of Forest Habitats | 10 | Major forest types of India and West Bengal; Forest cover estimation; Remote sensing and GIS; Management of Successional wild habitats; Forest fire; Fragmentation and corridors; Joint forest management
+4 | Population estimation | 3 | Populations and population density estimations; Different methods in practice; Sex Ratio computation and Fertility status
+5 | Wildlife conservation practices in India | 3 | Traditional Conservation ethics and practices in India; Conservation strategies and Practices; Wildlife ProtectionActs; IUCN; CITES; TRAFFIC; Wildlife Conservation (in-situ and ex-situ conservation); Management strategies for tiger conservation
+6 | Management planning of wildlife in protected areas | 5 | Estimation of carrying capacity; Concept of climax persistence; Ecology of perturbance; Major wildlife diseases and their control; Single Large Or Several Small (SLOSS) Debate
+7 | Man and Wildlife | 5 | Urban biodiversity; Strays and feral populations; Causes and consequences of human-wildlife conflicts and mitigation; Traditional practices to overcome conflict; Wildlife/Ecotourism advantages and disadvantages; Concept of PBR
+8 | Protected areas | 10 | Wildlife Reserves; Biosphere Reserves; Community reserve; Concepts and examples; Management challenges in Tiger reserve
+
+= ZOODSC818T/P
+1 | Foundations of research | 8 | Origins of the scientific method; Summary of steps involved in research; Case studies of at least 2 major scientific discoveries; Types of research; Analytical versus descriptive; Qualitative versus quantitative; Basic versus applied
+2 | Process of research | 12 | Problem identification; Observation and facts; Prediction and explanation; Identifying variables; Constructing a hypothesis; Hypothesis testing; Study design; Determining experimental and sampling designs; Literature review; Developing a research plan with timeline
+3 | Data collection and analysis | 8 | Selecting a data collection method; Sampling and sampling methods; Processing and displaying collected data; Overview of data analysis; Interpreting analysed data
+4 | Scientific writing | 12 | Standard practices followed in writing a research paper and review article; Covering letter and responding to referee's comments; Writing a research proposal; Oral presentation; Poster presentation; Writing a popular science article
+5 | Research ethics | 5 | Plagiarism and infringement of intellectual property; Collaboration agreement and authorship agreement; Bias underlying scientific thinking
+
+= ZOODSC819T/P
+1 | Basics of Toxicology | 22 | General principles of Toxicology; Dose-Response relationships; Characteristics of exposure to toxic agents; Absorption; Distribution; Metabolism and excretion of Xenobiotics; Toxicokinetics (Introductory level); Interaction of toxicants with their target site; Pesticides; Pollutants
+2 | Cancer Biology | 23 | Cytology of Cancer cells; Fundamental concepts in the molecular biology of cancer; Including oncogenes; Tumor suppressor genes; Cell cycle and cell cycle check points; Cell proliferation and apoptosis; Nature of Cancer; Multistage carcinogenesis; Classification of cancer; Introducing key cellular mechanisms and processes that underlie cancer development
+
+= ZOODSC820T/P
+1 | Introduction and Classification | 4 | General description of fish; Feeding habit
+2 | Morphology and Physiology | 10 | Types of fins and their modifications; Locomotion in fish; Hydrodynamics; Types of Scales; Use of scales in Classification and determination of age of fish; Gills and gas exchange; Swim Bladder; Types and role in Respiration; Buoyancy; Osmoregulation in Elasmobranchs
+3 | Fisheries | 6 | Inland Fisheries; Marine Fisheries; Fishing crafts and gears; Depletion of fishery resources; Application of remote sensing and GIS in fisheries; Fisheries laws and regulations
+4 | Aquaculture | 10 | Sustainable Aquaculture; Extensive; Semi-intensive and intensive culture of fish; Pen and cage culture; Polyculture; Composite fish culture; Brood stock management; Induced breeding of fish; Management of fin fish hatcheries; Preparation and maintenance of fish aquarium
+5 | Fish in research 5 classes |  | Transgenic fish; Zebra fish as a model organism in research
+
+= ZOODSC821T/P
+1 | Introduction to Parasitology | 4 | Brief introduction of Parasitism and other animal associations; Parasite
+2 | Parasitic Protists | 12 | Study of Morphology; Life Cycle; Prevalence; Epidemiology; Pathogenicity; Diagnosis and Prophylaxis of Trypanosoma gambiense; Plasmodum falciparum; Leishmania donovani and Toxoplasma gondii
+3 | Parasitic Platyhelminthes | 12 | Study of Morphology; Life Cycle; Prevalence; Epidemiology; Pathogenicity; Diagnosis and Prophylaxis of Paragonimus westermani; Schistosoma haematobium; Echinococcus granulosus and Hymenolepis nana
+4 | Parasitic Nematodes | 12 | Study of Morphology; Life Cycle; Prevalence; Epidemiology; Pathogenicity; Diagnosis and Prophylaxis of Ancylostoma duodenale and Trichinella spiralis; Study of structure; Life cycle and importance of Meloidogyne (root knot nematode); Pratylencus (lesion nematode)
+5 | Parasitic Arthropoda | 3 | Mosquitoes and flies as vectors of human pathogen biology; Importance and control of myiasis causing Diptera; Biology; Importance and control of ticks; Mites; Pediculus humanus (head and body louse); Xenopsylla cheopis and Cimex lectularius
+6 | Parasitic Vertebrates | 2 | Brief account of parasitic vertebrates; Cookiecutter Shark; Candiru; Hood Mockingbird and Vampire bat

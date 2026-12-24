@@ -1,0 +1,126 @@
+# Units and topics of the papers of ku-microbiology. See ../README.md for the format.
+
+= MB-M-L-01
+1 | Cell organization |  | Cell size; Shape and arrangements; Capsule; Flagella and pili; Composition and detailed structure of cell envelope of grampositive; Gramnegative bacteria and archaea; Bacterial Structure; Chemical composition and functions of bacterial and archaeal cell membranes; Ribosomes; Cellular inclusions
+2 | Stains and Staining Techniques |  | Nature of dyes; Physical and chemical theories of staining- Stainingtechniques principle; Procedure and applications; Simple stainingnegative staining; Differential staining-Grams and acid fast staining; Structural stainingcell wall; Endospore; Flagella and capsular staining
+3 | Microbial nutrition and culture techniques |  | Nutritional types of microorganisms; Autotrophs and heterotrophs; Phototrophs and chemotrophs; Physical factors affecting growth of microorganisms; Temperature; PH and Oxygen; Culture media; Components of media; Synthetic or defined media; Complex media
+4 | Bacterial Growth |  | Concept of growth of microorganisms; Measurement of growth; Culture system; Concept of batch and continuous culture; Growth kinetics in batch system emphasizing different phases of bacterial growth; Specific growth rate; Growth curve; Diauxic growth; Counting of bacteria -Viable count; Total count and turbidimetric estimation
+5 | Sterilization and aseptic Techniques |  | Definition of terms -sterilization; Disinfectant; Antiseptic; Sanitizer germicide; Microbicidal agents; Microbiostatic agents and antimicrobial agent; Physical methods of control; Principle; Construction and application of moist heat sterilization- Boiling; Pasteurization
+
+= MB-M-T-02
+1 | Microbial Systematics |  | General account of systematics; Classification and nomenclature; Classification systems artificial or phonetic; Natural and phylogenetic; Species concept in microbiology; Monophyletic; Paraphyletic; Polyphyletic; Newer approaches for exploring non-culturable bacteria-molecular taxonomy; Molecular phylogeny
+2 | Phylogeny of prokaryons |  | Diversity of more complex unicellular complex microorganisms; Monera (Prokaryote); Protista; Five kingdom domains in Whittaker's system of classification and Archaea; Bacteria and Eukarya; RNA world
+3 | An account of prokaryons |  | Brief accounts of major subgroups of these classes; Thermophlic; Methanogenic and halophilic Archaea; Photosynthetic bacteria; Cyanobacteria; Gram positive and Gram negative Eubacteria; Including the five classes of Proteobacteria; Spirochetes and Actinomyectes
+4 | Phycology |  | General characteristics of algae including occurrence; Thallus organization; Algae cellular structure pigments; Flagella; Eye spot; Food reserves and vegetative; Asexual and sexual reproduction; General characters of the following classes; Chlorophyta; Xanthophyta
+5 | An account of eukaryotic microbes |  | Fungi including Zygomycetes; Oomycetes; Ascomycetes
+6 | General Account of Virology |  | Discovery of viruses; Distinctive property of viruses; Morphology and ultrastructure; Capsids & their arrangements; Types of envelopes and their composition; Viral genome; Types and structures; Nomenclature and classification of virus (Animal, plant, bacterial viruses); Virus related agents; Viriods
+
+= MB-M-T-03
+1 | Microorganisms and their Habitats |  | Structure and function of ecosystems; Terrestrial Environment; Soil profile and soil microflora; Aquatic Environment; Microflora of fresh water and marine habitats; Atmosphere; Aeromicroflora and dispersal of microbes; Animal Environment; Microbes in/on human body (Microbiomics) & animal (ruminants) body; Extreme Habitats
+2 | Biogeochemical Cycling |  | Carbon cycle; Microbial degradation of cellulose; Hemicelluloses; Lignin and chitin Nitrogen cycle; Nitrogen fixation; Ammonification; Nitrification; Denitrification and nitrate reduction; Phosphorus cycle; Phosphate immobilization and solubilization
+3 | Waste Management |  | Solid Waste management; Sources and types of solid waste; Methods of solid waste disposal (composting and sanitary landfill); Liquid waste management; Composition and strength of sewage (BOD and COD); Primary
+4 | Microbial Bioremediation |  | Principles and degradation of common pesticides; Organic (hydrocarbons,oil spills) and inorganic (metals) matter; Biosurfactants
+5 | Water Potability |  | Treatment and safety of drinking (potable) water; Methods to detect potability of water samples; Standard qualitative procedure; Presumptive test/MPN test
+
+= MB-M-T-04
+1 | Microbial spoilage of various foods |  | Intrinsic and extrinsic factors that affect growth and survival of microbes in foods; Natural flora and source of contamination of foods in general; Spoilage of vegetables; Fruits; Meat; Eggs; Milk and butter; Bread; Canned Foods; Food-borne intoxication and infection- Botulism
+2 | Principles and methods of food preservation |  | Principles; Physical methods of food preservation temperature (low, high, canning, drying); Irradiation; Hydrostatic pressure; High voltage pulse; Microwave processing and aseptic packaging; Chemical methods of food preservation; Salt; Sugar; Organic acids
+3 | Fermented foods |  | Dairy starter cultures; Fermented dairy products; Yogurt; Acidophilus milk; Dahi andcheese other fermented foods; Dosa; Sauerkraut; Soy sauce; Probiotics; Health benefits
+4 | Introduction to industrial microbiology |  | Brief history and developments in industrial microbiology; Sources of industrially important microbes and methods for their isolation; Preservation and maintenance of industrial strains; Strain improvement
+5 | Types of fermentation processes |  | Bio-reactors and measurement of fermentation parameters; Solid-state and liquid-state (stationary and submerged) fermentations; Batch; Fedbatch (eg. baker's yeast) and continuous fermentations; Components of a typical bio-reactor; Types of Bioreactors- Laboratory; Pilotscale and production fermenters; Constantly stirred tank and air-lift fermenters; Measurement and control of fermentation parameters; Temperature
+6 | Down-stream processing |  | Cell disruption; Filtration; Centrifugation; Solvent extraction; Precipitation lyophilization and spray drying
+7 | Microbial production of industrial products |  | Micro-organisms involved; Media; Fermentation conditions downstream processing and uses for the production of Citric acid; Ethanol; Penicillin; Vitamin B12; Amylase; Wine; Beer; Microbial biopolymers
+
+= MB-M-T-05
+1 | Basic concept |  | Microbial ecology vs. macroecology; Basic concept of ecosystem and biosphere; Concept of habitat and niche; Concept of population and community; Basic concept of food chain-food web and energy flow; Development of microbial communities; R and k strategies; Microbial community succession-biofilm communities; Community resistance and resilience
+2 | Microbial interaction |  | Symbiosis; Mutualism; Commensalisms; Competition; Amensalism; Synergism; Parasitism and predation-mathematical model
+3 | Quantitative ecology |  | Diversity indices; Samples and samplings; Concept of culturability; Determination of total and viable microbial number; Molecular analysis of function and diversity of microbial community; Metagenomics; Measurement of microbial metabolism-stable isotope probing
+4 | Plant-microbe interaction |  | Useful and harmful microbes to crop growth; Microflora of rhizosphere and rhizoplane phyllosphere and phylloplane
+5 | Plant-pathogen interaction |  | Entry
+6 | Microbes and crop productivity |  | Biofertilizers; Plant growth promoting rhizobacteria and Mycorrhizal fungi microbes in crop protection
+
+= MB-M-T-06
+1 | Carbohydrates |  | General properties; Classification of carbohydrates; Families of monosaccharides; Structural concept; Isomerism; Sugar derivatives; Glucosamine; Galactosamine; Muramic acid; N-acetyl neuraminic acid
+2 | Lipids |  | Fatty acids; Structures and functions; Essential fatty acids; Lipid; Functions of lipid; Introduction of lipid micelles; Monolayers; Bilayers
+3 | Proteins |  | Amino acids structure and properties; Titration curve of amino acid and its significance; Ninhydrin reaction; Non protein amino acids; Structure of proteins; Primary; Secondary; Tertiary and Quaternary; Peptide unit and its salient features; Alpha helix
+4 | Vitamins and Enzymes |  | Classification and characteristics of Vitamins with suitable examples; Sources and importance; Structure of enzyme; Apoenzyme and cofactors; Prosthetic group; Coenzyme; Classification of enzymes; Mechanism of action of enzymes; Lock and key hypothesis; Induced Fit hypothesis
+
+= MB-M-T-07
+1 | Genes and Mutations |  | Structures of DNA and RNA/Genetic Material- DNA Structure; Miescher to Watson and Crickhistoric perspective; DNA structure; Salient features of double helix; Types of DNA; Types of genetic material; Denaturation and renaturation; Cot curves; DNA topology; Linking number
+2 | Plasmids |  | Types of plasmids; F plasmid; R Plasmids; Colicinogenic plasmids; Ti plasmids; Linear plasmids; Yeast 2 μ plasmid; Plasmid replication and partitioning; Host range; Plasmid-incompatibility
+3 | Mechanisms of Genetic Exchange |  | Transformation; Discovery; Mechanism of natural competence; Conjugation; Mechanism; Hfr and F' strains; Interrupted mating technique and time of entry mapping; Transduction; Generalized transduction; Specialized transduction
+4 | Phage Genetics |  | Features of T4 genetics; Genetic basis of lytic versus lysogenic switch of phage lambda
+5 | Transposable elements |  | Prokaryotic transposable elements; Insertion Sequences; Composite and non-composite transposons; Replicative and Non replicative transposition; Mu transposon; Eukaryotic transposable elements; Yeast (Ty retrotransposon); Drosophila (P elements); Maize (Ac/Ds); Uses of transposons and transposition
+
+= MB-M-T-08
+1 | Introduction |  | Fundamental concept of Innate and Adaptive immunity; Contributions of following scientists to the development of field of immunology; Edward Jenner; Louis Pasteur; Karl Landsteiner; Robert Koch; Paul Ehrlich; Elie Metchnikoff; Peter Medawar; MacFarlane Burnet and Rodney Porter
+2 | Immune Cells and Organs |  | Structure; Functions and Properties; Immune Cells –B cell; T cell; NKcell Macrophage; Dendritic cell; Stem cell Immune Organs; Bone Marrow; Thymus; Lymph Node
+3 | Antigens |  | Characteristics of an antigen; T-dependent and T-independent antigens Concept of Epitopes Adjuvants; Haptens; Carrier
+4 | Antibodies |  | Structure; Functions of antibodies; Production and Clinical uses of Monoclonal antibodies
+5 | Major Histocompatibility Complex |  | Organization of MHC locus (Mice & Human) Structure and Functions of MHC I & II molecules
+6 | Complement System |  | Components of the Complement system; Complement Activation pathways (Classical Alternative and Lectin pathways); Biological consequences of complement Activation
+7 | Generation of Immune Response and Hypersensitive reactions |  | Different types of hypersensitive response; Generation of Humoral and Cell Mediated Immune Response; Antibody dependent cellular cytotoxicity (ADCC)
+8 | Types of Immunization |  | Characteristics and functions of Active and Passive Immunization
+9 | Immunological Techniques |  | Principles of Precipitation; Agglutination; Immunodiffusion; Immuno electrophoresis; ELISA; ELISPOT; Western blotting; Immunofluoresence; Immunoelectron microscopy
+
+= MB-M-T-09
+1 | Normal microflora of the human body and host pathogen interaction |  | Normal microflora of skin; Respiratory tract; Gastrointestinal tract; Urogenital tract; Host pathogen interaction; Infection; Invasion; Pathogen; Pathogenicity; Virulence
+2 | Bacterial diseases |  | Symptoms; Mode of transmission; Prophylaxis and control of following diseases; Respiratory Diseases; Tuberculosis; Gastrointestinal Diseases; Typhoid; Cholera; Wound infections; Tetanus
+3 | Viral diseases |  | Symptoms; Mode of transmission; Prophylaxis and control of following diseases; AIDS; Dengue Chikungunya; Japanese Encephalitis
+4 | Protozoan diseases |  | Symptoms; Mode of transmission; Prophylaxis and control of following diseases; Malaria Kala-azar
+5 | Fungal diseases |  | General account on transmission; Symptoms and prevention of Cutaneous mycoses; Systemic mycoses; Opportunistic mycoses (Candidiasis)
+6 | Antimicrobial agents |  | General characteristics and mode of action- Naturally produced drugs; Antibiotics produced by bacteria; Actinomycetes and fungi used in chemotherapy; Classification of antibiotics on the basis of structure and mode of action; Assay of antibiotics; Antibiotic spectrum Semisynthetic antibiotic; Sulfa drugs; Use and mechanism of action; Naldixic acid; Nitrofurans
+
+= MB-M-T-10
+1 | Structures of DNA and RNA/Genetic Material |  | DNA Structure; Miescher to Watson and Crickhistoric perspective; Salient features of double helix; Types of DNA; Types of genetic material; Denaturation and renaturation; Cot curves; DNA topology; Linking number; Topoisomerases
+2 | Replication of DNA (Prokaryotes and Eukaryotes) |  | Bidirectional and unidirectional replication; Semi conservative; Semidiscontinuous replication; Mechanism of DNA replication; Enzymes and proteins involved inDNA replication –DNA polymerases; DNA ligase; Primase; Telomerase; Various modelsof DNA replication including rolling circle; Dloop (mitochondrial)
+3 | Transcription in Prokaryotes and Eukaryotes |  | Transcription; Difference from replication; Promoter; Concept and strength of promoter; RNA Polymerase and the transcription unit; Transcription in Eukaryotes; RNA polymerases; General Transcription factors
+4 | Post-Transcriptional Processing |  | Split genes; Concept of introns and exons; RNA splicing; Spliceosome machinery; Concept of alternative splicing; Polyadenylation and capping; Processing of rRNA; RNA interference; SiRNA; MiRNA and its significance
+5 | Translation (Prokaryotes and Eukaryotes) |  | Translational machinery; Charging of tRNA; Aminoacyl tRNA synthetases; Mechanisms of initiation; Elongation and termination of polypeptides in both prokaryotes and eukaryotes; Fidelity of translation; Inhibitors of protein synthesis in prokaryotes and eukaryote
+6 | Regulation of gene Expression in Prokaryotes and Eukaryotes |  | Sporulation in Bacillus; Yeast mating type switching; Changes in Chromatin Structure; DNA methylation and Histone Acetylation mechanisms
+
+= MB-M-T-11
+1 | Introduction to Genetic Engineering |  | Milestones in genetic engineering and biotechnology
+2 | Molecular Cloning |  | Tools and Strategies; Mode of action and applications of Type I; II and III restriction endonucleases in genetic engineering; Definition and function of restriction site; Linkers; Adaptors; Topoisomerase; DNA ligase; Genomic library; DNA Modifying enzymes
+3 | Methods in Molecular Cloning |  | Gene delivery; Microinjection; Electroporation; Ballistic method (gene gun) liposome and Viral mediated delivery; Agrobacterium; Mediated delivery; Agarose gel electrophoresis; Southern and Northernblotting; Dot blot; DNA microarray analysis
+4 | DNA Amplification and DNA sequencing |  | Basic concept of PCR; RT-PCR; Real-Time PCRSanger's method of DNA Sequencing; Traditional and automated sequencing; Primer walking and shotgun sequencing
+5 | Construction and Screening of Genomic and cDNA libraries |  | Genomic and cDNA libraries; Preparation and uses; Screening of libraries; Colony hybridization and colony PCR; Chromosome walking and chromosome jumping
+6 | Applications of Recombinant DNA Technology |  | Products of recombinant DNA technology; Insulin; Antisense molecules; GM Crops; Cotton; Bt-brinjal; Gene therapy; Recombinant vaccines; Protein engineering and site directed mutagenesis
+
+= MB-M-T-12
+1 | Bioenegetics |  | First and second laws of Thermodynamics; Definitions of Gibb's Free Energy; Enthalpy; Entropy and mathematical relationship among them; Standard free energy change and equilibrium constant; Coupled reactions and additive nature of standard free energy change; Energy rich compounds; Phosphoenolpyruvate; Thioesters
+2 | Nutrient uptake and Transport |  | Passive and facilitated diffusion; Primary and secondary active transport; Concept of uniport; Symport and antiport; Iron uptake
+3 | Chemoheterotrophic Metabolism |  | Concept of aerobic respiration; Anaerobic respiration and fermentation; Sugar degradation pathways i; Pentose phosphate pathway; TCA cycle; Electron transport chain; Components of respiratory chain; Comparison of mitochondrial and bacterial ETC; Electron transport phosphorylation; Uncouplers and inhibitors
+4 | Chemolithotrophic and Phototrophic Metabolism |  | Introduction to aerobic and anaerobic chemolithotrophy with an example each; Groups of phototrophic microorganisms; Anoxygenic vs. oxygenic photosynthesis with reference to photosynthesis in green bacteria; Purple bacteria and cyanobacteria
+5 | Nitrogen Metabolism |  | Overview; Introduction to biological nitrogen fixation; Ammonia assimilation Assimilatory nitrate reduction; Dissimilatory nitrate reduction; Denitrification
+
+= MB-M-T-13
+1 | Microscopy |  | Brightfield and darkfield microscopy; Fluorescence Microscopy; Phase contrast Microscopy Confocal Microscopy; Electron Microscopy (Scanning and Transmission Electron Microscopy) and Micrometry
+2 | Chromatography |  | Principles and applications of paper chromatography (including Descending and 2-D); Thin layer chromatography; Column packing and fraction collection; Gel filtration chromatography; Ion exchange chromatography and affinity chromatography; HPLC
+3 | Electrophoresis |  | Principle and applications of native polyacrylamide gel electrophoresis; SDS-polyacrylamide gel electrophoresis; Isoelectric focusing; Agarose gel electrophoresis
+4 | Spectrophotometry |  | Principle and use of study of absorption spectra of biomolecules; Analysis of biomolecules using UV and visible range; Colorimetry and turbidometry
+5 | Centrifugation |  | Preparative and analytical centrifugation; Fixed angle and swinging bucket rotors; RCF and sedimentation coefficient; Principle and application of differential centrifugation; Density gradient centrifugation and isopycnic ultracentrifugation
+
+= MB-M-T-14
+1 | Protein Sorting and Transport |  | Ribosomes; Endoplasmic Reticulum; Structure; Targeting and insertion of proteins in the ER; Protein folding; Processing and quality control in ER; Smooth ER and lipid synthesis; Export of proteins and lipids from ER; Golgi Apparatus; Organization
+2 | Cell Signaling |  | Modes of Cell-to-Cell Signaling; Signaling molecules and their receptors; Function of cell surface receptors; Pathways of intra-cellular receptors; Cyclic AMP pathway; Cyclic GMP and MAP kinase pathway
+3 | Cell Cycle, Cell Death and Cell Renewal |  | Regulation of Programmed cell death; Development of cancer causes and types; Concept of stem cellsembryonic stem cell and induced pluripotent stem cells; Bacterial cell division; SUGGESTED READING 1; Lewin; Krebs; Kilpatrick; & Goldstein; Lewin's genes X. Jones & Bartlett Learning
+
+= MB-M-T-15
+1 | Laws of probability, theorem of total probability |  |
+2 | Testing of hypothesis, comparison of population means and variances |  | F-test; Notion of confidence limit; Count data; Examples of count data; Bacterial cell count; Radioactivity count; Colony and plaque counts; Statistical treatment to count data
+3 | Poisson distribution, standard error, confidence limits of counts |  | Poisson distribution; Standard error; Confidence limits of counts; Test of significance; Difference of means in large samples; T-test (small samples); SUGGESTED READING 1; Daniel; & Cross; Biostatistics
+
+= MB-M-T-17
+1 | Nature and Properties of Viruses |  | Introduction; Discovery of viruses; Nature and definition of viruses; General properties; Concept of viroids; Virusoids; Satellite viruses and Prions; Theories of viral origin; Structure of Viruses; Capsid symmetry
+2 | Bacteriophages |  | Diversity; Classification; One step multiplication curve; Lytic and lysogenic phages (lambda phage) concept of early and late proteins; Regulation of transcription in lambda phage
+3 | Viral Transmission, Salient features of viral nucleic acids and Replication |  | Modes of viral transmission; Persistent; Non-persistent; Vertical and horizontal; Salient features of viral Nucleic acid; Unusual bases (TMV, T4 phage); Alternate splicing (HIV); Terminal redundancy (T4 phage); Terminal cohesive ends (lambda phage); Partial double stranded genomes (Hepatitis B)
+4 | Viruses and Cancer |  | Introduction to oncogenic viruses; Types of oncogenic DNA and RNA viruses; Concepts of oncogenes and proto-oncogenes
+5 | Prevention & control of viral diseases |  | SARS-CoV2; Structure; Transmission; Rationale of vaccine design; Antiviral compounds and their mode of action; Interferon and theirmode of action; General principles of viral vaccination
+
+= MB-M-T-18
+1 | Microbial Biotechnology and its Applications |  | Microbial biotechnology; Scope and its applications in human therapeutics; Agriculture (Biofertilizers, PGPR, Mycorrhizae); Environmental; Food technology; Use of prokaryotic and eukaryotic microorganisms in biotechnological applications; Genetically engineered microbes for industrial application; Bacteria and yeast
+2 | Therapeutic and Industrial Biotechnology |  | Recombinant microbial production processes in pharmaceutical industries; Streptokinase; Recombinant vaccines (Hepatitis B vaccine); Microbial polysaccharides and polyesters; Microbial production of bio-pesticides; Bioplastics; Microbial biosensors
+3 | Applications of Microbes in Biotransformation |  | Microbial based transformation of steroids and sterols; Bio catalytic processes and their industrial applications; Production of high fructose syrup and production of cocoa butter substitute
+4 | Microbial Products and their Recovery |  | Microbial product purification; Filtration; Ion exchange & affinity chromatography techniques; Immobilization methods and their application; Whole cell immobilization
+5 | Microbes for Bio-energy and Environment |  | Bio-ethanol and bio-diesel production; Commercial production from lignocellulosic waste and algal biomass; Biogas production; Methane and hydrogen production using microbial culture; Microorganisms in bioremediation; Degradation of xenobiotics; Mineral recovery; Removal of heavy metals from aqueous effluents

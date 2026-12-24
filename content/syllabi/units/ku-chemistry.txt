@@ -1,0 +1,23 @@
+# Units and topics of the papers of ku-chemistry. See ../README.md for the format.
+
+= CHEM-MAT-1
+1 | Physica | 1 | CHEM-MIT-1A Inorganic-1& Minor-1(Theory) 3 3 25
+
+= CHEM-MAT-2
+1 | Bonding and Physical Properties | 18 | Valence Bond Theory; Concept of hybridisation; Shapes of molecules; Resonance (including hyperconjugation); Calculation of formal charges and double bond equivalent (DBE); Electronic displacements; Inductive effect; Field effect; Mesomeric effect; Resonance energy
+2 | General Treatment of Reaction Mechanism | 24 | I Mechanistic classification; Ionic; Radical and pericyclic (definition and example); Reaction type; Addition; Elimination and substitution reactions (definition and example); Nature of bond cleavage and bond formation; Homolytic and heterolytic bond fission; Homogenic and heterogenic bond formation; Curly arrow rules in representation of mechanistic steps
+3 | Stereochemistry-I | 18 | Bonding geometries of carbon compounds and representation of molecules; Tetrahedral nature of carbon and concept of asymmetry; Fischer; Sawhorse; Flying-wedge and Newman projection formulae and their inter translations; Concept of chirality and symmetry; Relative and absolute configuration; D/L and R/S descriptors; Erythro/threo and meso nomenclature of compounds; Syn/anti nomenclatures for aldols
+
+= CHEM-MAT-3
+1 | Redox Reactions and precipitation reactions | 15 | Qualitative idea about complimentary; Noncomplimentary; Disproportionation and comproportionation reactions; Standard redox potentials with sign conventions; Nernst equation; Effect of pH; Complexation and precipitation on redox potentials; Formal potential; Basis of redox titration and redox indicators; Redox potential diagrams (Latimer and Frost) of common elements and their applications
+2 | Acid-Base Concepts and Solvents | 15 | Recapitulation of Arrhenius concept; Bronsted-Lowry concept; Solvent system concept (in H2O, liq. NH3, liq. SO2 and liq. HF); Lux-Flood concept; Lewis concept; Solvent levelling and differentiating effects; Relative strength of different acids and bases; Pauling's rules; Hammett acidity function and super acids; HSAB principle and its applications
+
+= CHEM-MAT-4
+1 | Stereochemistry-II | 14 | Chirality arising out of stereoaxis; Stereoisomerism of substituted cumulenes with even and odd number of double bonds; Chiral axis in allenes; Spiro compounds; Alkylidenecycloalkanes and biphenyls; Related configurational descriptors (Ra/Sa and P/M); Atropisomerism; Racemisation of chiral biphenyls; Buttressing effect; N Concept of prostereoisomerism
+2 | General Treatment of Reaction Mechanism II | 18 | Reaction thermodynamics; Free energy and equilibrium; Enthalpy and entropy factor; Calculation of enthalpy change via BDE; Intermolecular & intramolecular reactions; Concept of organic acids and bases; Effect of structure; Substituent and solvent on acidity and basicity; Proton sponge; Gas-phase acidity and basicity
+3 | Substitution and Elimination Reactions | 28 | Free-radical substitution reaction; Halogentaion of alkanes; Mechanism (with evidence) and stereochemical features; Reactivity-selectivity principle in the light of Hammond's postulate; Nucleophilic substitution reactions; Substitution at sp centre; Mechanisms (with evidence); Relative rates & stereochemical features; SN1' (allylic rearrangement) and SNi; Effects of solvent
+
+= CHEM-MAT-5
+1 | Transport processes | 20 | Viscosity; General features of fluid flow (streamline flow and turbulent flow); Newton's equation; Viscosity coefficient; Poiseuille's equation; Principle of determination of viscosity coefficient of liquids by falling sphere method; Temperature variation of viscosity of liquids and comparison with that of gases; Conductance and transport number; Ion conductance; Conductance and measurement of conductance
+2 | Applications of Thermodynamics –I | 20 | Partial properties and chemical potential; Chemical potential and activity; Partial molar quantities; Variation of chemical potential (μ) with temperature and pressure; Gibbs-Duhem equation; Fugacity and fugacity coefficient; Variation of thermodynamic functions for systems with variable composition; Equations of states for these systems; Change in G; S H and V during mixing for binary solutions
+3 | Foundations of Quantum Mechanics | 20 | Advent of Quantum Mechanics; Wave-particle duality; Light as particles; Photoelectric and Compton effects; Electrons as waves and the de Broglie hypothesis; Uncertainty relations (without proof); Wave function; Schrodinger time-independent equation; Nature of the equation; Concept of Operators

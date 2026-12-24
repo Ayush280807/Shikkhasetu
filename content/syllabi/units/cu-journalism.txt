@@ -1,0 +1,71 @@
+# Units and topics of the papers of cu-journalism. See ../README.md for the format.
+
+= DSCC-1
+1 | Types of Media |  | Print; Broadcast and New Media (Digital and Social Media); Structure of Newspaper organization; News; Types Elements; News Sources; Structure of news; Inverted Pyramid; Intro or Lead
+2 | Print Media Editing |  | Principles of Editing; Headlines; Page Making; Principles; Photo journalism; Photo Journalist; Caption writing; Feature
+3 | Understanding Communication |  | Definition and Components (Sender, Message, Channel, Receiver, feedback, noise); Processes and Semiotic school; Forms of Communication (verbal, non-verbal, paralanguage, iconic, semiotic etc.); Levels of Communication (intrapersonal, interpersonal, group, public, mass communication)
+
+= DSCC-2
+1 | Radio |  | Development projects through Radio broadcasting in India; AIR- Services (External News Division, Vividh Bharti, Yuva Vani); Radio News; Elements of radio news; Programme patterns of AIR; Radio Drama; Radio Talk; News Reel; Radio Magazines; Community Radio
+2 | Television and National Development |  | Satellite TV Experiment (SITE); Satellite Channels operating in India; Agenda Setting techniques used by TV channels; Basic camera movements; Ethical issues and recent sting operations; TV news techniques; Finding the story; Packaging; Use of clippings
+3 | Understanding Television Soap Opera |  | Decoding Reality Shows; Impact of Television on Children; Women; Television Cartoon; Entertainment and Reality; Live Telecast for various TV programmes; Educational TV; Differences in reporting and presentation between Radio and Television
+
+= DSCC-3
+1 | Positions, qualities, duties and responsibilities |  | Correspondents; Special Correspondent; District Correspondent; Foreign Correspondent Columnist; Photo Journalist; News Coordinator; Executive Editor; Assistant Editor; Chief Reporter; Chief Sub-Editor
+2 | Specialization in Journalism |  | Interpretative and Investigative Journalism; Political Journalism; Crime and Legal Journalism; Public Affairs Reporting; Human Interest Stories and Human Rights Reporting; Corporate; Economic; Financial and Business Journalism
+3 | Agriculture Journalism |  | Science Journalism; Sports Journalism; Film Journalism; Environment Journalism; Fashion and Entertainment Journalism; Page-3 Reporting; Column Writing; Writing for Magazine; Special and supplementary Pages
+
+= DSCC-4
+1 | General Linear models of Communication |  | Shannon-Weaver's Mathematical model of communication and criticism; Schramm-Osgood's Interactive model of communication; Newcomb's Systemic model and Westley-McLean's Mass Communication model; David Berlo's Linear model; Roman Jakobson's communication model; Concepts of Semiology; Sign; Code; Text and Signification; Four Models of communication
+2 | Phases of media society relations |  | Mass Society; Functionalism; Critical Political Economy; Technological Determinism; Information Society Dominant media paradigm and Hypodermic series of models; One-step flow theory; Development paradigm of media; Two-step flow theory; Diffusion of Innovation and Media Dependency theory; Active Audience proposition
+3 | Cultivation Theory |  | Spiral of Silence; Information Imbalance; McBride Commission; Globalization of media and Propaganda model; Understanding Media Conglomeration; Corporate (organizational) Communication models; Conduit Model; Grapevine model
+
+= DSCC-5
+1 | Early Indian Journalism |  | Contributions of James Augustus Hickey; James Silk Buckingham and Calcutta Journal; Digdarshan; Samachar Darpan; Social Reform Movement and Raja Rammohan Roy; L.V. Derozio and Young Bengal Movement; Iswar Chandra Gupta and Sambad Prabhakar; Inception and Rise of Nationalist Journalism; Hindu Patriot and contributions of Harish Chandra Mukherjee; Somprakash
+2 | Sandhya |  | Bande-Mataram and Jugantar; Contribution of Bipin Chandra Pal and Bal Gangadhar Tilak; Contribution of Mahatma Gandhi in Indian Journalism; National Herald; Hindsthan Times
+3 | Ananda Bazar Patrika |  | Telegraph; National Herald; Hindu; Times of India; Statesman; Development of News Agencies; Contributions of Eminent Journalists; M. Chalapathi Rau; Vivekananda Mukhopadhyay
+
+= DSCC-6
+1 | Positions, qualities, duties and responsibilities |  | Correspondents; Special Correspondent; District Correspondent; Foreign Correspondent Columnist; Photo Journalist; News Coordinator; Executive Editor; Assistant Editor; Chief Reporter; Chief Sub-Editor
+2 | Specialization in Journalism |  | Interpretative and Investigative Journalism; Political Journalism; Crime and Legal Journalism; Public Affairs Reporting; Human Interest Stories and Human Rights Reporting; Corporate; Economic; Financial and Business Journalism
+3 | Agriculture Journalism |  | Science Journalism; Sports Journalism; Film Journalism; Environment Journalism; Fashion and Entertainment Journalism; Page-3 Reporting; Column Writing; Writing for Magazine; Special and supplementary Pages
+
+= DSCC-7
+1 | Advertisement as a medium of communication |  | Contemporary experiences; Historical overview of advertising; Socio-economic and cultural impact; Advertising theories; AIDA model; DAGMAR; Maslow's hierarchy model; Advertising in mass media; Media positioning; Planning and scheduling
+2 | Advertising research; advertising campaigning strategy (CPT analysis) |  | Advertising research; Advertising campaigning strategy (CPT analysis); Sales and marketing; SWOT(C) analysis; Marketing and sales promotion; Unique Selling Proposition; Consumer behaviour; Target Audience; Brand positioning; Surrogate Advertising
+3 | Ad Agency |  | Research and planning including media planning; Work procedure; Agency-client relationship; Regulatory Boards; Case studies Ethics and Law; Advertising ethics and Laws; Cultural codes; Online Advertising
+
+= DSCC-8
+1 | PR-Definitions |  | Historical overview of the discipline; PR as Management function; Image Management; Public Relations versus Advertisement; Non-PR issues; Publicity; Propaganda; Public Opinion and Marketing; Publics
+2 | PR Theories and principles |  | Research; Planning; Implementation and evaluation; James Grunig's Four PR models; Publicity model; Public Information model; Two-way asymmetrical model; Two-way symmetrical model; Strategic Communication; Role
+3 | Tools of PR |  | Annual Report; House Journal; Corporate Film; Relationship Management; Media Relations; Community Relations and CSR; Internal or Employee Relations; Financial PR; Crisis PR; Issue-emergency-crisis
+
+= DSCC-9
+1 | Key Concepts and Theory |  | Defining new media; Terminologies and their meanings; Digital media; New media; Online; Media; Overview of Online Journalism; Why newspapers and broadcast outlets are on the Web; Understanding Virtual Cultures and Digital Journalism; Information society and new media
+2 | Internet and its Beginnings |  | Remediation and New Media technologies; Online Communities; User Generated Content and Web 2; Networked Journalism; Alternative Journalism; Social; Media in Context; Activism and New Media; Citizen and Participatory Journalism
+3 | Hyperlocal Journalism; Security and Ethical Challenges in Online Journalism |  | Security challenges; Ethics of online journalism; Tools of Online Journalism; Multimedia; Interactivity; Social Networking Sites; Storytelling structures; AI and Large Language Models; Use of AI in Journalism- Pros and Cons; AI and Social Surrealism
+
+= DSCC-10
+1 | Development |  | Concerns; Paradigms; Concept of development; Measurement of development; Development versus growth; Human development; Development as freedom; Models of development; Basic needs model
+2 | Role of media in development |  | Mass Media as a tool for development; Creativity; Role and performance of each media-comparative study of pre and post-liberalization eras; Role; Performance record of each mediumprint; Radio; Video; Traditional media; Role of development agencies and NGOs in development communication
+3 | Critical appraisal of dev comm. programmes and govt. schemes |  | SITE; Krishi Darshan; Kheda; Jhabua; MNREGA; Cyber media and dev –e governance; National knowledge network; ICT for dev narrow casting Development support communication in India in the areas; Agriculture; Health& family welfare
+
+= DSCC-11
+1 | Frankfurt Critical School |  | Culture Industry; Semiotic School; Ferdinand De Saussure; S. Peirce; Roland Barthes; Meaning of text message Signification; Myth; Birmingham School; Centre for Contemporary Cultural Studies; Marshall McLuhan
+2 | Understanding Culture; Definitions of Culture |  | Mass Culture; Popular Culture; Folk Culture; Elite culture; Commercial culture; Media as Texts Signs and Codes in Media; Discourse Analysis; Understanding Media Culture; Media Culture and Power; Understanding media Codes
+3 | Political Economy of media, Ideology and Hegemony; Ideas of Cultural Studies |  | Colonialism; Postcolonialism; Nationalism; Internationalism; Scape Theories; Concept of Hybrid Culture; Poststructuralism and Postmodernism; Representation of nation; Class; Caste and gender issues in Media (assignment based)
+
+= DSCC-12
+1 | Film and Cinema |  | Film as a medium of mass communication; History of Indian Motion Pictures; French New Wave Cinema; Left Bank and Cahier du cinema group; Italian Neo-Realist Movement; Auteur theory; Overview of Iranian New Wave Cinema; Abbas Kiarostami; Mohsen Makmalbaf
+2 | Overview of Indian New Wave |  | Satyajit Ray; Rittick Ghatak; Mrinal Sen; Shyam Benegal; Rituparno Ghosh; Aparna Sen; Mira Nair; Adoor Gopalkrishnan; Exploring contemporary Bombay cinema narratives; Satire
+3 | Film production |  | Pre-production; Production and post-production; Basic camera shots and sequence; Direction; Editing; Dubbing; Lights; Sound Effects and Music; Language of cinema; Montage
+
+= DSCC-13
+1 | Introduction to Research |  | Role; Function; Basic and Applied Research; Scientific Approach; Role of theory; Methods of Media Research; Qualitative-quantitative components; Content Analysis; Exploratory research
+2 | Sampling |  | Need for Sampling; Sampling Methods; Representativeness of the Samples; Sampling Error; Tools of data collection; Focus Groups; Telephone; Surveys; Online Polls; Signs and Codes in Research Methods
+3 | Data Analysis Techniques |  | Coding and Tabulation; Non-Statistical Methods (Descriptive and Historical); Bibliography Writing the research report; Ethnographies and other Methods; Readership and Audience Surveys; Ethnographies; Textual analysis; Discourse analysis Ethical perspectives of mass media research
+
+= DSCC-14
+1 | Basic concept of Epistemology and Indian Epistemology |  | Nyaya School; Concept of Sadharanikaran; Rasa theory; Nine Rasas; Bhartrihari's philosophy of language; Sphota Theory; Meaning significance in Indian Linguistics; Understanding Lokayata Darshan; Plato's Divided Line and Knowledge
+2 | Communicating Codes and Text |  | Types of codes and Texts; Critical forms of communication; Non-linear modes of communication Deconstruction method of communicating Codes; Barthes' method of deconstructing forms of message; Foucault's concept of Power Discourse; Derrida's agrammaticality in communication; Concept of Deconstruction and Differance
+3 | Understanding mediated Metaphors and Metonyms (Visual and Text) |  | Analyzing (Reading and Decoding) Media Forms & Genres; Soap Opera; Advertisement Texts (Print and Display Ad copies); Meta verse; Stages of MV- Digital Twins; Digital Natives; Surreality; Components of Meta verse communication; Virtual Reality

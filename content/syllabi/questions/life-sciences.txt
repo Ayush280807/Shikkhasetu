@@ -1,0 +1,242 @@
+# Botany, zoology, microbiology, physiology, nutrition, sericulture and physical education. Written for ShikkhaSetu; not past papers.
+
+## cell-biology | Cell Biology
+a* Membrane | Which model describes the cell membrane as lipid bilayer with moving proteins? | The fluid mosaic model of Singer and Nicolson (1972).
+a* Organelles | Which organelles contain their own DNA? | Mitochondria and chloroplasts.
+a Cell cycle | In which phase of the cell cycle is DNA copied? | In the S phase.
+a Cytoskeleton | Which protein forms microtubules? | Tubulin.
+b* Division | Compare mitosis and meiosis. | One division against two; two identical cells against four different haploid cells; no pairing against pairing and crossing over in prophase I; growth and repair against gametes or spores; centromeres divide in mitosis and in meiosis II
+b* Transport | Compare passive and active transport through membranes. | Down the gradient without energy: diffusion, facilitated diffusion, osmosis; against the gradient with ATP: sodium-potassium pump, 3 Na⁺ out and 2 K⁺ in; secondary active transport uses an ion gradient; bulk transport: endocytosis, exocytosis
+b Endosymbiosis | Give the evidence for the endosymbiotic origin of mitochondria and chloroplasts. | Double membrane; circular DNA; 70S ribosomes; division like bacteria; sensitive to antibacterial antibiotics; gene sequences near to α-proteobacteria and cyanobacteria; Lynn Margulis
+c* Cell cycle control | Explain how the cell cycle is controlled and what goes wrong in cancer. | G1, S, G2, M, G0; cyclins and cyclin-dependent kinases; checkpoints: G1/S, G2/M, spindle; p53 and p21, Rb and E2F; proto-oncogenes, tumour suppressor genes; mutation, uncontrolled division, no apoptosis, spread; telomerase; ideas of treatment
+c Endomembrane system | Describe the path of a secretory protein from the ribosome to the outside of the cell. | Signal sequence, SRP, rough ER; folding, N-glycosylation, quality control; COPII vesicles; Golgi: cis, medial, trans, sorting; mannose-6-phosphate for lysosomes; secretory vesicles, SNARE proteins; constitutive and regulated secretion; pulse-chase experiment of Palade; diseases such as I-cell disease
+
+## ecology | Ecology and Biodiversity
+a* Ecosystem | Who introduced the word "ecosystem"? | A. G. Tansley, in 1935.
+a* Energy flow | What does the 10% law say? | Only about 10% of the energy of one trophic level passes to the next (Lindeman).
+a Species | What is a keystone species? | A species whose effect on its community is much larger than its number suggests.
+a Hotspots | Which conditions must a biodiversity hotspot fulfil? | At least 1,500 endemic species of vascular plants and loss of at least 70% of its original vegetation.
+b* Population growth | Compare exponential and logistic growth. | $dN/dt=rN$: J curve, no limits; $dN/dt=rN\dfrac{K-N}{K}$: S curve, carrying capacity K; fastest at K/2; examples: bacteria in fresh medium, yeast; r- and K-selected species
+b* Conservation | Distinguish between in situ and ex situ conservation. | In the natural home against outside; national parks, sanctuaries, biosphere reserves against zoos, botanical gardens, seed banks, cryopreservation; evolution goes on in situ; ex situ for species in great danger; both together; Sundarbans as example
+b Niche | Distinguish between habitat and niche and explain competitive exclusion. | Place against role of a species; fundamental and realised niche (Hutchinson); two species with the same niche cannot live together for long (Gause, Paramecium); resource partitioning
+c* Succession | Explain ecological succession with a hydrosere as example. | Orderly change of a community; primary and secondary, autogenic and allogenic; pioneers to climax; hydrosere: phytoplankton, submerged, floating, reed swamp, sedge meadow, woodland, forest; changes: more biomass, soil, diversity; climax theories: Clements, Tansley, Whittaker; use in restoration
+c Biodiversity loss | Discuss the levels, values and threats of biodiversity and the measures to protect it in India. | Genetic, species, ecosystem diversity; alpha, beta, gamma; values: direct, indirect, ethical; threats: habitat loss, overuse, invasive species, pollution, climate change; IUCN categories; Wildlife Protection Act 1972, Biological Diversity Act 2002, Project Tiger; Convention on Biological Diversity; people's participation: joint forest management at Arabari in West Bengal
+
+## algae-fungi | Algae, Fungi and Lichens
+a* Algae | Which pigments give red algae their colour? | Phycobilins, mainly phycoerythrin.
+a* Fungi | What is the main material of the cell wall of true fungi? | Chitin.
+a Lichens | Which two partners form a lichen? | A fungus (mycobiont) and an alga or cyanobacterium (photobiont).
+a Diatoms | What is the cell wall of a diatom made of? | Silica (frustule of two halves).
+b* Heterothallism | What is heterothallism? Explain with Rhizopus. | Two compatible strains, plus and minus, are needed; Blakeslee 1904; trisporic acid; progametangia, gametangia, zygospore; homothallic species need one thallus only; genetic mixing
+b* Life cycles | Compare the haplontic and the diplontic life cycle in algae. | Haploid plant, only the zygote is diploid, zygotic meiosis: Chlamydomonas; diploid plant, only gametes haploid, gametic meiosis: Fucus, diatoms; diplohaplontic: both generations, Ectocarpus; sketch each
+b Heterocyst | Describe the structure and the function of the heterocyst. | Thick-walled pale cell in Nostoc, Anabaena; no photosystem II, no oxygen; nitrogenase protected; gives fixed nitrogen, receives sugar; polar nodules; biofertiliser in rice fields
+c* Puccinia | Describe the life cycle of Puccinia graminis. | Heteroecious, macrocyclic rust; wheat: urediniospores, repeating, then teliospores; karyogamy, basidiospores; barberry: spermogonia and spermatisation, aecia; aeciospores infect wheat; dikaryotic and haploid phases; physiological races; control: resistant varieties, fungicide, removing barberry; sketches
+c Economic importance | Discuss the economic importance of algae and fungi. | Algae: food (Porphyra, Spirulina), agar, carrageenan, algin, biofertiliser, diatomite, biofuel; blooms and toxins; fungi: antibiotics, organic acids, enzymes, bread and alcohol, mushrooms, mycorrhiza, biocontrol by Trichoderma; plant and human diseases, mycotoxins such as aflatoxin, decay of wood and food
+
+## archegoniates | Bryophytes, Pteridophytes, Gymnosperms and Fossil Plants
+a* Bryophytes | Which generation is dominant in bryophytes? | The gametophyte.
+a* Heterospory | Name two heterosporous pteridophytes. | Selaginella and Marsilea.
+a Gymnosperms | Which living gymnosperm is called a living fossil? | Ginkgo biloba.
+a Fossils | What is a form genus? | A genus made for a detached fossil part, such as a leaf or stem, whose whole plant is not known.
+b* Heterospory | Why is heterospory seen as a step towards the seed habit? | Two spore sizes; separate, reduced gametophytes; development inside the spore; Selaginella: megaspore may stay in the sporangium; one functional megaspore, integument and embryo rest are still missing; compare with a seed
+b* Steles | Explain the evolution of the stele in pteridophytes. | Protostele: haplo-, actino-, plectostele; siphonostele with pith: ectophloic and amphiphloic; solenostele, dictyostele by leaf gaps; polystele in Selaginella; eustele in seed plants; Jeffrey's stelar theory
+b Fossilisation | Describe the types of plant fossils. | Compression, impression, petrifaction, cast and mould, amber, coal ball; conditions: quick burial, no oxygen; what each shows; age by strata and radioactive dating; Rhynia and Lyginopteris as examples
+c* Cycas and Pinus | Compare the reproduction of Cycas, Pinus and Gnetum. | Cones: loose megasporophylls in Cycas, compact cones in others; ovules on the leaf margin, on the scale, in whorls; wind pollination, pollination drop; Cycas: large, motile sperm with flagella; Pinus: pollen tube carries sperm nuclei; long gap to fertilisation; archegonia missing in Gnetum; vessels; angiosperm-like features; polyembryony in Pinus
+c Alternation of generations | Trace the change of the sporophyte from bryophytes to pteridophytes. | Riccia: capsule only; Marchantia: foot, seta, capsule, elaters; Anthoceros: meristem, columella, stomata; Funaria: peristome; progressive sterilisation; pteridophytes: independent sporophyte with roots and vascular tissue; Rhynia; antithetic and homologous theory; move to land
+
+## plant-systematics-economic | Plant Systematics, Morphology and Economic Botany
+a* Nomenclature | What is a holotype? | The one specimen or illustration chosen by the author as the type of a name.
+a* Families | Give the typical ovary of the family Malvaceae. | Superior, with several joined carpels and axile placentation.
+a Morphology | What is a cyathium? | The special flower-like inflorescence of Euphorbia.
+a Drugs | From which plant is quinine obtained? | From the bark of Cinchona.
+b* Classification | Compare the systems of Bentham and Hooker and of the Angiosperm Phylogeny Group. | Natural system on many visible features, 1862-83, against phylogeny from DNA data; Polypetalae, Gamopetalae, Monochlamydeae; gymnosperms placed between dicots and monocots; clades, monophyly; use in Indian herbaria against modern research
+b* Herbarium | Explain the preparation and the use of a herbarium. | Collecting, pressing, drying, poisoning, mounting on 42 × 28 cm sheets, label; type specimens; identification, distribution, teaching, history; Central National Herbarium at Howrah; digital herbaria
+b Drug evaluation | How are crude drugs evaluated? | Organoleptic: colour, smell, taste; microscopic: starch, crystals, trichomes; physical: ash value, extractive value, moisture; chemical tests: alkaloids, glycosides, tannins; biological; finding adulteration
+c* Families | Compare Fabaceae, Asteraceae and Poaceae by vegetative and floral characters and economic importance. | Compound leaves with stipules, simple without, sheath with ligule; papilionaceous flower, 1 carpel, legume; capitulum, ray and disc florets, syngenesious anthers, inferior ovary, cypsela; spikelet, lodicules, 3 stamens, feathery stigma, caryopsis; floral formula and diagram; pulses, oil and ornamentals, cereals; evolutionary position
+c Useful plants | Give an account of the source, processing and use of tea, jute and one oil-yielding plant. | Tea: Camellia sinensis, two leaves and a bud, withering, rolling, oxidation, drying; Darjeeling; jute: Corchorus, bast fibre, retting by microbes, stripping, washing; sacks, geotextiles; mustard: Brassica, seed, pressing and solvent extraction; residue as cake; family of each; importance for West Bengal
+
+## plant-anatomy-embryology | Plant Anatomy, Reproduction and Breeding
+a* Anatomy | What does the casparian strip contain and where is it found? | Suberin and lignin, in the radial and transverse walls of the endodermis.
+a* Embryology | What is double fertilisation? | One male gamete joins the egg, the other the two polar nuclei (or the secondary nucleus).
+a Breeding | What is heterosis? | The greater vigour of a hybrid compared with its parents.
+a Apomixis | What is apomixis? | Formation of seeds without fertilisation.
+b* Embryo sac | Describe the Polygonum type of embryo sac. | One functional megaspore of the chalazal end; three nuclear divisions, eight nuclei; seven cells: egg, two synergids, three antipodals, central cell with two polar nuclei; monosporic; the most common type; sketch
+b* Secondary growth | How does normal secondary growth take place in a dicot stem? | Fascicular and interfascicular cambium form a ring; xylem inside, phloem outside; medullary rays; annual rings: spring and autumn wood; cork cambium: phellem, phelloderm, lenticels; heartwood and sapwood
+b Self-incompatibility | Explain self-incompatibility and its use in breeding. | Own pollen refused, S alleles; gametophytic: pollen genotype, style; sporophytic: parent plant, stigma surface; outcrossing; hybrid seed without removing anthers; bud pollination to overcome it
+c* Breeding methods | Describe the methods of plant breeding for self-pollinated and cross-pollinated crops. | Introduction and acclimatisation; mass and pure line selection; hybridisation: choice of parents, emasculation, bagging, crossing; pedigree, bulk and back-cross method; recurrent selection, synthetic varieties; hybrid seed with male sterility; mutation and polyploidy; marker-assisted selection; release of a variety; examples: IR8, Pusa rice
+c Anomalous growth | Discuss anomalous secondary growth with examples and its causes. | Different position or activity of the cambium; Bignonia: phloem wedges; Boerhavia: successive rings; Tecoma: inner cambium; Dracaena: monocot with secondary growth; roots of beet; adaptation to climbing or storage; draw and label two of them
+
+## plant-physiology-metabolism | Plant Physiology and Metabolism
+a* Photosynthesis | What is the first stable product of the Calvin cycle? | 3-phosphoglycerate, a compound with three carbon atoms.
+a* Water relations | What is the water potential of pure water at normal pressure? | Zero.
+a Hormones | Which plant hormone causes closing of stomata in drought? | Abscisic acid.
+a Photoperiodism | Which pigment measures the length of the night? | Phytochrome.
+b* C3 and C4 plants | Compare C3 and C4 plants. | First product: 3-PGA against oxaloacetate; first enzyme: Rubisco against PEP carboxylase; Kranz anatomy, two cell types; photorespiration high against almost none; 3 against 5 ATP per CO₂; best temperature; rice, wheat against maize, sugar cane
+b* Ascent of sap | Explain the cohesion-tension theory. | Transpiration pull in the leaf; cohesion of water, adhesion to the xylem wall; continuous column; tension passes to the root; Dixon and Joly 1894; cavitation as objection; root pressure too small for tall trees
+b Photorespiration | What is photorespiration and why does it take place? | Rubisco takes O₂ instead of CO₂; high temperature, light, low CO₂; phosphoglycolate; chloroplast, peroxisome, mitochondrion; loss of about a quarter of fixed carbon; may protect against excess light
+c* Light reactions | Describe the light reactions of photosynthesis and the making of ATP. | Photosystems II and I, antenna, reaction centres P680 and P700; splitting of water, oxygen; plastoquinone, cytochrome b6f, plastocyanin, ferredoxin, NADP⁺ reductase (Z scheme); proton gradient, ATP synthase (Mitchell); cyclic flow: only ATP; thylakoid place of each complex; products used in the Calvin cycle
+c Plant hormones and stress | Discuss the role of plant hormones in growth and in the answer to stress. | Auxin: elongation, apical dominance, acid growth; gibberellin: stem growth, α-amylase in barley; cytokinin: division, delay of ageing; ethylene: ripening, triple response; abscisic acid: drought, dormancy; salicylic and jasmonic acid: defence; drought and salt: compatible solutes, proline, ion pumps, antioxidant enzymes; signal chains; uses in agriculture
+
+## plant-pathology | Plant Pathology
+a* Terms | What does the disease triangle show? | That disease needs a susceptible host, a virulent pathogen and a favourable environment together.
+a* Late blight | Which organism causes the late blight of potato? | Phytophthora infestans.
+a Viruses | Which was the first virus to be discovered? | Tobacco mosaic virus.
+a Defence | What are phytoalexins? | Antimicrobial substances of small size made by a plant after infection.
+b* Koch's postulates | State Koch's postulates and their limits in plant pathology. | Always present with the disease; isolated in pure culture; causes the same disease in a healthy plant; isolated again; limits: obligate parasites such as rusts, viruses, mixed infections; changed by growing on living host or DNA tests
+b* Biological control | Explain biological control of plant diseases with examples. | Antagonism, competition, parasitism, induced resistance; Trichoderma, Pseudomonas fluorescens, Bacillus subtilis; safe for people and soil; slower, depends on weather; part of integrated management
+b Resistance | Compare vertical and horizontal resistance. | One or few major genes against many minor genes; complete against partial; against some races against all races; can break down suddenly against lasting; gene-for-gene theory of Flor; breeding with both
+c* Diseases of rice | Give the cause, signs, disease cycle and management of brown spot or blast of rice. | Brown spot: Bipolaris oryzae (Cochliobolus miyabeanus), oval brown spots, seed and air borne, poor soils, Bengal famine of 1943; blast: Magnaporthe oryzae, spindle-shaped spots, neck rot; conidia in humid weather; many cycles in a season; healthy seed, treatment, balanced nitrogen, resistant varieties, fungicide; forecasting
+c Host-parasite interaction | Explain how pathogens attack plants and how plants defend themselves. | Entry through stomata, wounds, direct with appressorium; enzymes: cutinase, pectinase; toxins, growth substances; pre-formed defence: wax, cuticle, phenols; induced: papillae, cork layer, tyloses, hypersensitive death; pathogen patterns and effectors, R genes; systemic acquired resistance with salicylic acid; use in crop protection
+
+## animal-diversity | Animal Diversity: Non-chordates and Chordates
+a* Phyla | In which phylum is a water vascular system found? | Echinodermata.
+a* Chordates | Name the main characters of all chordates at some stage of life. | Notochord, dorsal hollow nerve cord, pharyngeal slits and post-anal tail.
+a Parasites | Which stage of Plasmodium does the mosquito inject? | The sporozoite.
+a Birds | What are pneumatic bones? | Bones with air spaces that make the body of a bird lighter.
+b* Torsion | Explain torsion in Gastropoda and its meaning. | Turning of the visceral mass by 180° in the larva; mantle cavity comes to the front; nerve cord like figure eight (streptoneury); possible use: protection of the head, clean water; fouling problem; detorsion in opisthobranchs; different from coiling
+b* Snakes | How do poisonous and non-poisonous snakes differ? | Fangs; head scales and shields, belly plates; bite marks; neurotoxic: cobra, krait; haemotoxic: vipers; first aid: keep still, hospital, antivenom; no cutting; not every rule is safe
+b Coral reefs | Describe the types and the formation of coral reefs. | Fringing, barrier, atoll; polyps with calcium carbonate, zooxanthellae; warm, clear, shallow sea; Darwin's subsidence theory, Daly's glacial theory; bleaching; Indian reefs: Lakshadweep, Gulf of Mannar
+c* Aortic arches | Trace the change of the heart and the aortic arches in the vertebrates. | Fish: two chambers, single circulation, four to five pairs of gill arches; amphibia: three chambers, arches III, IV, VI; reptiles: partly divided ventricle, two systemic arches; birds: four chambers, right systemic arch; mammals: left systemic arch; III carotid, IV systemic, VI pulmonary; sketches; link with life on land and body temperature
+c Migration | Discuss parental care in amphibians or migration in birds. | Definition; amphibia: nests, carrying eggs (Alytes, Pipa), brooding in vocal sacs (Rhinoderma), live birth; birds: latitudinal, altitudinal; causes: food, day length, hormones; way finding by sun, stars, magnetic field; ringing and satellite tags; dangers; value for survival
+
+## animal-physiology-endocrinology | Animal Physiology, Endocrinology and Neurobiology
+a* Nerve | What is the resting membrane potential of a typical nerve cell? | About −70 mV.
+a* Muscle | Which ion starts the contraction of a skeletal muscle fibre by binding to troponin? | Calcium.
+a Hormones | Which hormone causes ovulation? | A sudden rise of luteinising hormone (LH).
+a Kidney | Where in the nephron does most reabsorption take place? | In the proximal convoluted tubule.
+b* Action potential | Explain the ionic basis of the action potential. | Threshold; sodium channels open, inside becomes positive; sodium channels close, potassium flows out; hyperpolarisation; pump restores the ions; all-or-none, refractory period; saltatory conduction in myelinated fibres
+b* Oxygen transport | Explain the oxygen dissociation curve and the Bohr effect. | Sigmoid by cooperative binding; loading in the lung, unloading in tissue; CO₂, H⁺, temperature and 2,3-BPG shift it to the right; fetal haemoglobin to the left; myoglobin: hyperbola
+b Hormone action | Compare the action of peptide and steroid hormones. | Receptor on the membrane against inside the cell; second messenger: cAMP, IP₃, Ca²⁺ against gene expression; fast, short against slow, lasting; adrenaline, insulin (tyrosine kinase) against cortisol, oestrogen
+c* Muscle contraction | Explain the sliding filament theory and excitation-contraction coupling. | Sarcomere: A, I, H, Z; actin, myosin, troponin, tropomyosin; acetylcholine at the junction, action potential, T-tubules, calcium from the sarcoplasmic reticulum; cross-bridge cycle with ATP; relaxation: calcium pump; H. E. Huxley and A. F. Huxley; twitch, summation, tetanus; energy sources; rigor mortis
+c Menstrual cycle | Describe the hormonal control of the menstrual cycle. | Hypothalamus GnRH, pituitary FSH and LH, ovary; follicular phase: FSH, oestrogen, repair of the endometrium; positive feedback, LH surge, ovulation near day 14 of 28; luteal phase: corpus luteum, progesterone; no pregnancy: fall of hormones, bleeding; pregnancy: hCG; contraception; graph of the four hormones
+
+## developmental-biology | Developmental Biology
+a* Cleavage | Which type of cleavage does the chick egg show? | Meroblastic discoidal cleavage.
+a* Germ layers | From which germ layer does the nervous system develop? | From the ectoderm.
+a Organiser | Who discovered the organiser in the amphibian embryo? | Hans Spemann and Hilde Mangold (1924).
+b* Polyspermy | How is polyspermy prevented in the sea urchin? | Fast block: membrane potential becomes positive; slow block: cortical reaction with calcium; fertilisation envelope; why needed: extra centrioles and chromosomes; acrosome reaction before
+b* Membranes | Describe the extra-embryonic membranes of the chick. | Amnion: fluid, protection; chorion: gas exchange; yolk sac: food; allantois: waste, gas exchange; origin from somatopleure or splanchnopleure; meaning for life on land
+b Stem cells | Explain the types and possible uses of stem cells. | Self-renewal and differentiation; totipotent, pluripotent, multipotent; embryonic, adult, induced pluripotent (Yamanaka); bone marrow transplant; research on tissues; ethical questions and unproven treatments
+c* Gastrulation | Describe gastrulation in the frog or the chick and its result. | Movements: epiboly, invagination, involution, ingression, delamination; frog: dorsal lip, archenteron, yolk plug; chick: primitive streak, Hensen's node, hypoblast; three germ layers and their organs; fate map; induction by the organiser; draw stages
+c Placenta | Discuss the types and the functions of the placenta in mammals. | By structure: yolk sac and chorioallantoic; by villi: diffuse, cotyledonary, zonary, discoidal; by layers: epitheliochorial, endotheliochorial, haemochorial; exchange of gas, food and waste; hormones: hCG, progesterone; protection by antibodies (IgG); barrier not complete: drugs, viruses
+
+## evolution-behaviour | Evolution, Adaptation and Animal Behaviour
+a* Darwin | What are the main ideas of natural selection? | Variation, inheritance, struggle for existence and better survival and reproduction of the best adapted.
+a* Population genetics | Write the Hardy-Weinberg equation for two alleles. | $p^2+2pq+q^2=1$, with $p+q=1$.
+a Behaviour | Who first described imprinting in geese in detail? | Konrad Lorenz.
+a Rhythms | What is a circadian rhythm? | An inner rhythm with a period of about 24 hours.
+b* Hardy-Weinberg | State the conditions of the Hardy-Weinberg equilibrium and use it for a recessive disease with frequency 1 in 10,000. | Large population, random mating, no mutation, migration or selection; $q^2=0.0001$, $q=0.01$; $p=0.99$; carriers $2pq\approx0.02$, about 1 in 50; departure shows evolution
+b* Honey bee dance | How do honey bees tell others where food is? | Karl von Frisch; round dance: near; waggle dance: far; angle to the vertical = angle to the sun; length of the waggle run = distance; smell and sound; example of symbolic communication
+b Selection | Compare directional, stabilising and disruptive selection. | One end favoured: peppered moth, antibiotic resistance; middle favoured: birth weight; both ends favoured: may lead to new species; curves before and after
+c* Speciation | What is a species? Explain the ways in which new species form. | Biological species concept (Mayr) and limits; isolation: pre- and post-zygotic; allopatric: geographical barrier, Darwin's finches; peripatric: founder effect; sympatric: polyploidy, cichlids; parapatric; genetic drift and gene flow; reinforcement; gradual change and punctuated equilibrium
+c Altruism | Discuss altruism and social behaviour in animals. | Cost for the giver, gain for others; kin selection, Hamilton's rule $rB>C$; haplodiploidy in bees; reciprocal altruism: vampire bats; alarm calls; society of the honey bee: castes and division of work; dominance in primates; costs and benefits of groups; selfish gene view
+
+## parasitology-entomology-fisheries | Parasitology, Entomology and Fisheries
+a* Malaria | Which mosquito spreads malaria? | The female Anopheles mosquito.
+a* Kala-azar | Which insect carries Leishmania donovani? | The sand fly, Phlebotomus argentipes in India.
+a Fishery | What is composite fish culture? | Keeping several compatible fast-growing species with different food habits in one pond.
+a Insects | Which mosquito is the main vector of dengue? | Aedes aegypti.
+b* Filaria | Describe the life cycle of Wuchereria bancrofti in short. | Microfilariae in blood at night; taken by Culex; three larval stages in the mosquito; enters at the bite; adults in lymph vessels; lymphoedema, elephantiasis; control: drugs for all people of an area, mosquito control
+b* Pest management | What is integrated pest management? | Economic threshold; watching the field; cultural, mechanical, biological, genetic methods; pesticide last and selective; advantages: less residue, resistance and cost; example: rice stem borer with Trichogramma
+b Induced breeding | Explain induced breeding of carps. | Major carps do not breed in still ponds; pituitary extract injection (Chaudhuri and Alikunhi 1957) or ready-made hormones; female and male doses; breeding hapa, hatchery; pure seed at the right time
+c* Life cycle of Plasmodium | Describe the life cycle of Plasmodium vivax and the control of malaria. | Sporozoites to the liver; exoerythrocytic schizogony, hypnozoites and relapse; red cells: ring, trophozoite, schizont, merozoites, fever every 48 hours; gametocytes; mosquito: gametes, zygote, ookinete, oocyst, sporozoites; diagnosis: blood smear, rapid test; artemisinin combination, primaquine; nets, spraying, larvae control; difference from P. falciparum
+c Toxicology | Explain the principles of toxicology: dose, response, fate in the body and food chains. | Dose makes the poison; LD50, dose-response curve; ways of entry; distribution, phase I (cytochrome P450) and phase II reactions, excretion; bioaccumulation and biomagnification: DDT, mercury (Minamata); arsenic in ground water of West Bengal; acute and chronic effect; tests and safe limits; choice of animal models and ethics
+
+## bacteriology-virology | Bacteriology and Virology
+a* Gram stain | Which colour do Gram-negative bacteria show after Gram staining? | Pink or red.
+a* Growth | In which phase of growth are bacteria most sensitive to penicillin? | In the exponential (log) phase.
+a Viruses | Which enzyme do retroviruses carry to make DNA from RNA? | Reverse transcriptase.
+a Prions | What is a prion? | An infectious protein without nucleic acid.
+b* Cell wall | Compare the cell walls of Gram-positive and Gram-negative bacteria. | Thick against thin peptidoglycan; teichoic acids against outer membrane with lipopolysaccharide; periplasm; crystal violet-iodine kept against washed out by alcohol; penicillin and lysozyme act better on Gram-positive cells
+b* Growth curve | Explain the bacterial growth curve. | Batch culture; lag: enzymes; log: constant generation time, $N=N_0\,2^n$; stationary: food used up, wastes, endospores; death; continuous culture in a chemostat; counting: plate, turbidity
+b Phage cycles | Compare the lytic and the lysogenic cycle. | Adsorption, entry, copying, assembly, lysis: T4; prophage in the chromosome: lambda; repressor cI; induction by UV; lysogenic conversion: diphtheria toxin; specialised transduction
+c* Control of microbes | Describe the physical and chemical methods of controlling microorganisms and how antibiotics act. | Sterilisation, disinfection, antisepsis; autoclave 121 °C, 15 lb, 15 minutes; hot air, filtration, UV and gamma rays; alcohol, phenols, halogens; antibiotics: cell wall, ribosome 30S and 50S, nucleic acid, folate, membrane; resistance: enzymes, efflux, changed target, spread by plasmids; careful use
+c Viral replication | Discuss virus structure, the Baltimore classification and the replication of HIV or SARS-CoV-2. | Capsid: helical, icosahedral; envelope, spikes; seven classes by genome and way to mRNA; HIV: CD4 and CCR5, reverse transcription, integration, assembly, protease; SARS-CoV-2: spike and ACE2, positive RNA, polymerase, subgenomic RNA, budding; host cell damage; drugs and vaccines; new variants
+
+## medical-environmental-microbiology | Medical, Food and Environmental Microbiology
+a* Water | Which bacterium is used as the indicator of faecal pollution of water? | Escherichia coli.
+a* Tuberculosis | Which stain is used for Mycobacterium tuberculosis? | The acid-fast (Ziehl-Neelsen) stain.
+a Nitrogen | Which bacterium fixes nitrogen in the root nodules of legumes? | Rhizobium.
+a Milk | Give the time and temperature of HTST pasteurisation. | About 72 °C for 15 seconds.
+b* Toxins | Compare exotoxins and endotoxins. | Protein, secreted by living cells, against lipopolysaccharide of the outer membrane; strong against weak; destroyed by heat (mostly) against stable; toxoid possible against not possible; special effects: tetanus, botulism, against fever and shock
+b* Water testing | Describe the standard test for coliforms in water. | Presumptive: lactose broth, acid and gas, most probable number; confirmed: BGLB, EMB agar with green sheen; completed: Gram-negative rods, gas again; membrane filter method; IMViC tests: E. coli ++−−
+b Biogeochemical cycle | Explain the part of microbes in the nitrogen cycle. | Fixation: Rhizobium, Azotobacter, cyanobacteria, nitrogenase; ammonification; nitrification: Nitrosomonas, Nitrobacter; denitrification: Pseudomonas; anammox; biofertiliser and pollution by excess fertiliser
+c* Infection | Take one bacterial disease of your course and discuss the pathogen, its spread, how it causes disease, diagnosis and prevention. | Cholera as example: Vibrio cholerae O1 and O139; contaminated water; colonises the small intestine by pili; cholera toxin: ADP-ribosylation of Gs, cAMP rises, chloride and water lost; rice-water stool, dehydration; culture on TCBS, rapid test; oral rehydration (work of Dilip Mahalanabis), antibiotics; safe water, vaccine
+c Industrial production | Describe the industrial production of penicillin or ethanol. | Strain and its improvement; inoculum; medium: corn steep liquor and lactose, or molasses; fermenter: air, stirring, pH, temperature; penicillin: secondary metabolite, fed-batch, precursor; filtration, solvent extraction, crystals; ethanol: Saccharomyces, without oxygen, distillation; yield, contamination, waste; uses
+
+## microbial-molecular-genetics | Microbial Genetics and Gene Expression
+a* Transformation | Who discovered transformation in 1928? | Frederick Griffith, with pneumococci.
+a* Operon | What is the inducer of the lac operon in the cell? | Allolactose.
+a Mutation | What is a missense mutation? | A base change that puts another amino acid into the protein.
+a Repair | Which test finds mutagenic substances with Salmonella? | The Ames test.
+b* Gene transfer | Compare transformation, conjugation and transduction. | Free DNA; cell contact with the F plasmid; bacteriophage; DNase stops only transformation; Hfr and interrupted mating for mapping; generalised and specialised transduction; spread of resistance
+b* Operons | Explain the control of the lac operon. | Genes z, y, a, promoter, operator, repressor gene i; no lactose: repressor bound; lactose: allolactose frees the operator; glucose low: cAMP-CAP helps the polymerase; both conditions for full expression; mutants $i^-$, $o^c$, $i^s$
+b DNA repair | Describe three mechanisms of DNA repair. | Photoreactivation: photolyase; base excision: glycosylase, AP endonuclease; nucleotide excision: UvrABC; mismatch repair: MutS, MutL, MutH, methylation shows the old strand; recombination repair; SOS with errors; disease: xeroderma pigmentosum
+c* Central dogma | Describe transcription and its processing in eukaryotes and compare with bacteria. | One against three RNA polymerases; promoter −10 and −35 against TATA box and general factors; termination: rho; capping, splicing by the spliceosome, poly(A) tail; alternative splicing; nucleus and cytoplasm separate; polycistronic against monocistronic; chromatin changes, enhancers; small RNAs
+c Transposons | Discuss transposable elements and their importance. | Barbara McClintock, Ac/Ds in maize; insertion sequences, composite transposons Tn5, Tn10; cut-and-paste and replicative transposition; retrotransposons: LINE, SINE; P elements in Drosophila; effects: mutation, rearrangement, genome size; resistance genes; tools: gene tagging; control by silencing
+
+## biostatistics | Biostatistics
+a* Averages | Which measure shows the spread around the mean? | The standard deviation.
+a* Error | How is the standard error of the mean calculated? | Standard deviation ÷ $\sqrt n$.
+a Test | How many degrees of freedom has the chi-square test of a 9:3:3:1 ratio? | Three.
+a Probability | What does p < 0.05 mean? | If the null hypothesis were true, a result at least this extreme would come in less than 5% of cases.
+b* Chi-square | In a cross with expected ratio 3:1, 290 tall and 110 dwarf plants are found. Test the ratio at the 5% level (table value 3.84). | Expected: 300 and 100; $\chi^2=\dfrac{(290-300)^2}{300}+\dfrac{(110-100)^2}{100}=0.33+1.00=1.33$; 1 degree of freedom; 1.33 < 3.84; the difference is due to chance, the ratio 3:1 is accepted
+b* t test | When is Student's t test used? Write its steps. | Small samples, nearly normal data, unknown variance; null hypothesis; $t=\dfrac{\bar x_1-\bar x_2}{s\sqrt{1/n_1+1/n_2}}$; degrees of freedom $n_1+n_2-2$; compare with the table; paired test for before and after
+b Data | Distinguish between correlation and regression. | Strength of a relation, −1 to +1, against a line to predict y from x; symmetric against not symmetric; no unit against unit; $r^2$ share explained; correlation is not a proof of cause
+c* Analysis of variance | Explain one-way analysis of variance with its assumptions and table. | More than two means without many t tests; independent, normal, equal variances; total = between groups + within groups; degrees of freedom k − 1 and N − k; mean squares, F ratio; compare with the table; if significant: Tukey or LSD test; example with three fertilisers; graphs of results
+c Presentation of data | Describe how biological data are collected, classified and shown, and how the mean, median, mode and standard deviation are found. | Population and sample, random sampling; types of variables; frequency table and class width; bar diagram, histogram, polygon, pie, box plot; formulas for grouped data; coefficient of variation to compare; normal curve: 68, 95, 99.7%; errors in graphs
+
+## environmental-pollution-law | Environmental Pollution, Management and Law
+a* Water | What does BOD measure? | The oxygen used by microorganisms to break down organic matter in water, usually in 5 days at 20 °C.
+a* Air | Which gases cause acid rain? | Mainly sulphur dioxide and oxides of nitrogen.
+a Law | Which Indian law was made after the Bhopal gas disaster as an umbrella law? | The Environment (Protection) Act, 1986.
+a Ozone | Which agreement of 1987 protects the ozone layer? | The Montreal Protocol.
+b* Smog | Compare classical and photochemical smog. | London, coal, SO₂ and smoke, cool and humid, reducing; Los Angeles, traffic, NOx and hydrocarbons, sunlight, ozone and PAN, oxidising; lung damage; damage to plants; control measures of each
+b* Eutrophication | Explain eutrophication and its control. | Nitrogen and phosphorus from sewage and fields; algal bloom; decay, oxygen falls; fish die; toxins; control: treat waste water, less fertiliser, buffer strips, remove plants; example lake
+b Impact assessment | List the steps of an environmental impact assessment in India. | Screening: category A and B; scoping, terms of reference; baseline study and prediction; public consultation; appraisal by the expert committee; decision, monitoring; notification of 2006; weak points
+c* Arsenic | Discuss arsenic pollution of ground water in West Bengal. | Districts along the Bhagirathi: Malda, Murshidabad, Nadia, North and South 24 Parganas; natural source in young sediments, reducing conditions; limit 0.01 mg/L; skin lesions, cancer; way into rice; deep tube wells, surface water, filters with iron; safe disposal of sludge; information and health care; monitoring
+c Climate change | Explain the greenhouse effect, the evidence and effects of climate change and the international answers. | Natural and enhanced effect; CO₂, CH₄, N₂O; rise of temperature, sea level, ice loss; effects in India: monsoon, heat, Sundarbans, agriculture, health; UNFCCC 1992, Kyoto 1997, Paris 2015: well below 2 °C; mitigation and adaptation; India's targets: net zero 2070; justice between countries
+
+## dietetics-community-nutrition | Dietetics and Community Nutrition
+a* BMI | Write the formula of the body mass index. | Weight in kg ÷ (height in m)².
+a* Deficiency | Which deficiency causes goitre? | Iodine deficiency.
+a Diets | Which salt is limited in high blood pressure? | Sodium chloride (common salt).
+a Infants | For how long is exclusive breastfeeding recommended? | For the first six months of life.
+b* Malnutrition | Compare kwashiorkor and marasmus. | Protein deficiency with some energy against lack of energy and protein; oedema, moon face, skin and hair changes against extreme wasting, "old man" face; age: 1 to 3 years against below 1; treatment in steps, infection control; prevention
+b* Diabetes | Plan the diet principles for a person with type 2 diabetes. | Energy for a healthy weight; whole grains, pulses, vegetables, low glycaemic index; spread carbohydrates over regular meals; fibre; little sugar and saturated fat; activity; medicine and low sugar risk; advice of doctor and dietitian for the single person
+b Nutrition assessment | Explain the ABCD methods of nutritional assessment. | Anthropometric: weight, height, arm circumference; biochemical: haemoglobin, vitamin A; clinical signs; dietary: 24-hour recall, food frequency; strengths and limits; use together
+c* Life span | Discuss the nutritional needs in pregnancy, childhood, adolescence and old age. | Pregnancy: extra energy, protein, iron, folic acid, calcium; low birth weight; infancy: breast milk, complementary food from six months; school age: growth, breakfast, school meal; adolescence: growth spurt, iron for girls, eating problems; old age: less energy, more nutrient-dense, soft food, calcium, vitamin D, water; link with Indian recommended allowances and local food
+c Programmes | Describe the main nutrition programmes in India and assess them. | ICDS and anganwadi: extra food, immunisation, preschool; school meals (PM POSHAN); Poshan Abhiyaan; anaemia programme with iron and folic acid; vitamin A; iodised salt; National Food Security Act 2013; coverage, quality, monitoring, role of women; survey data; suggestions
+
+## sericulture | Sericulture
+a* Silkworm | Give the scientific name of the mulberry silkworm. | Bombyx mori.
+a* Vanya silk | Name the three non-mulberry silks of India. | Tasar, eri and muga.
+a Silk | What are the two main proteins of silk? | Fibroin and sericin.
+a Mulberry | To which family does mulberry belong? | Moraceae.
+b* Life cycle | Describe the life cycle of Bombyx mori. | Egg, larva with five instars and four moults, pupa in the cocoon, moth; larval period about 25 days; univoltine, bivoltine, multivoltine races; diapause; complete metamorphosis; fifth instar eats most of the leaf
+b* Rearing | What conditions are needed for young-age (chawki) rearing? | Clean, disinfected room; 26–28 °C, 80–90% humidity; soft, juicy leaves cut small; three to four feedings; right spacing and bed cleaning; protects against later disease; central chawki centres
+b Diseases | Describe pebrine and its control. | Nosema bombycis, a microsporidian; passes through the egg; black pepper-like spots, uneven growth; mother moth examination (Pasteur); disease-free layings; disinfection with formalin or bleaching powder; burning of infected material
+c* Reeling | Explain the steps from the cocoon to raw silk and the quality tests of cocoons. | Sorting; stifling: sun, steam, hot air; storage; cooking to soften sericin; brushing, reeling on charkha, cottage basin or multi-end machine; re-reeling, skeins; shell ratio, filament length, reelability, renditta; by-products: waste silk, pupae; spun silk; use of water and energy
+c Economy | Discuss the importance and the problems of sericulture in West Bengal. | Malda, Murshidabad, Birbhum; work for families and women, little land, quick income; Baluchari and other sarees, handloom; problems: disease, price changes, imported silk, small farms, climate; support: Central Silk Board, seed farms, cooperatives; better races and mulberry varieties; new products and by-products; marketing; entrepreneurship
+
+## physical-education-foundations | Foundations and Management of Physical Education
+a* Olympics | Where and when were the first modern Olympic Games held? | In Athens in 1896.
+a* Fixtures | How many matches are played in a single league tournament with 8 teams? | 28, from $N(N-1)/2$.
+a Yoga | Name the first two limbs of Patanjali's eightfold yoga. | Yama and niyama.
+a Institutions | Where was LNIPE, first called Lakshmibai College of Physical Education, set up in 1957? | In Gwalior.
+b* Fixtures | How is a knock-out fixture for 11 teams made? | Matches: N − 1 = 10; next power of two 16, byes = 5; upper half 6 teams, lower half 5; byes in the fixed order: last of the lower half first; four rounds; seeding of strong teams; merits and limits against a league
+b* Fitness | Distinguish between health-related and skill-related fitness. | Heart-lung endurance, strength, muscular endurance, flexibility, body composition; speed, agility, balance, coordination, power, reaction time; tests: 12-minute run, sit and reach, shuttle run; both for a player
+b Test construction | What are the criteria of a good test in physical education? | Validity, reliability, objectivity, norms, simple to give, economy, educational value; example: AAHPERD youth fitness test; use: grouping, motivation, progress; test, measurement, evaluation differ
+c* History | Trace the development of physical education in ancient Greece and in India. | Greece: Sparta military, Athens harmony of body and mind, palaestra, Olympic games 776 BCE; India: Vedic, epics, wrestling, yoga; Nalanda; British time: gymnastics, YMCA College Madras 1920 (H. C. Buck); after 1947: advisory board, coaching scheme, SAI 1984, Khelo India; akharas of Bengal and the national movement
+c Psychology and society | Discuss the psychological and social values of sport. | Motivation, arousal and performance (inverted U), anxiety; personality; learning of skills, transfer; social: cooperation, leadership, integration, gender equality, inclusion of disabled players; problems: violence, doping, commercial pressure; role of teacher and parents; examples
+
+## exercise-science-training | Exercise Science and Sports Training
+a* Training | What does the principle of overload mean? | The training load must be greater than the usual load to bring improvement.
+a* Energy | Which energy system gives most energy in a 100 m sprint? | The ATP-phosphocreatine system, with anaerobic glycolysis.
+a Levers | Which class of lever is most common in the human body? | The third class.
+a Heart | What is cardiac output? | Stroke volume × heart rate.
+b* Interval training | Explain interval training and its advantages. | Periods of work with incomplete rest; load by distance, speed, number, rest; heart rate returns to about 120–130 per minute; aerobic and anaerobic endurance; short time, easy to control; risk of overload for beginners; compare with continuous and fartlek training
+b* Newton's laws | Use Newton's laws of motion for sport. | Inertia: starting block, follow-through; $F=ma$: lighter shot goes faster with the same force; action and reaction: jump, swimming; impulse: catching a ball with drawn-back hands; stability: low centre of gravity, wide base
+b Muscles | Compare slow-twitch and fast-twitch muscle fibres. | Red, many mitochondria, slow to tire, against white, strong, quick to tire; aerobic against anaerobic; marathon against sprint; share is partly inherited; types IIa and IIx; effect of training
+c* Effects of exercise | Discuss the immediate and the long-term effects of exercise on the heart, lungs and muscles. | At once: heart rate, stroke volume, blood pressure, breathing, temperature rise, blood goes to muscles; long term: larger heart, lower resting rate, higher maximum oxygen uptake, more capillaries; muscles: thicker fibres, more mitochondria, stores; lactate threshold; bones; loss after stopping; health gains; safe start for beginners
+c Periodisation | What is periodisation? Plan a training year for a sport of your choice. | Cycles: macro, meso, micro; preparation: general, special; competition; transition; volume high to low, intensity low to high; strength, speed, endurance, flexibility, technique; single, double periodisation; load and recovery, supercompensation; tests, rest, food; avoiding overtraining; example table for football

@@ -1,0 +1,232 @@
+# Economics, sociology, political science, education and geography. Written for ShikkhaSetu; not past papers.
+
+## microeconomics | Microeconomics
+a* Consumer | What is the slope of an indifference curve called? | The marginal rate of substitution.
+a* Equilibrium | State the condition of consumer equilibrium with indifference curves. | The marginal rate of substitution equals the ratio of prices, at the point where the budget line touches the highest indifference curve.
+a Costs | Why does the average fixed cost curve fall continuously? | The same fixed cost is spread over more and more units.
+a Oligopoly | Which feature separates oligopoly from other markets? | Interdependence of a few firms.
+b* Price effect | Explain the substitution effect and the income effect of a price fall for a normal, an inferior and a Giffen good. | Substitution effect always raises demand for the cheaper good; income effect: positive for normal, negative for inferior; for an inferior good the substitution effect is stronger; for a Giffen good the negative income effect is stronger, so demand falls with the price; split with the Hicks or Slutsky method
+b* Monopoly | Why does a monopoly cause a loss of welfare? | Output is below and price above the competitive level; price is greater than marginal cost; consumer surplus turns partly into profit; the rest is lost to nobody: deadweight loss; show in a diagram
+b Production | What are returns to scale and how do they differ from returns to a factor? | All factors change in the same proportion in the long run against one factor in the short run; increasing, constant and decreasing returns; examples of economies and diseconomies of scale; homogeneous production function: degree above, equal to or below one
+c* Market forms | Compare the long-run equilibrium of a firm under perfect competition, monopoly and monopolistic competition. | Condition MR = MC in all; perfect competition: P = MC = minimum AC, normal profit; monopoly: P > MC, profit can last because of barriers; monopolistic competition: normal profit but P > MC and excess capacity; product differentiation and selling cost; effect on welfare; diagrams for each
+c Oligopoly and games | Explain the Cournot model and the prisoners' dilemma, and what they show about cooperation between firms. | Cournot: each firm chooses output taking the other's output as given; reaction curves meet at equilibrium; output between monopoly and competition; prisoners' dilemma: dominant strategy leads to a worse result for both; a cartel is unstable because of the gain from cheating; repeated games can support cooperation
+
+## macroeconomics | Macroeconomics
+a* National income | Write the difference between GDP and GNP. | GNP = GDP + net factor income from abroad.
+a* Multiplier | Write the simple Keynesian multiplier. | $k=\dfrac{1}{1-c}$, where c is the marginal propensity to consume.
+a Inflation | What does the Phillips curve show in the short run? | An inverse relation between inflation and unemployment.
+a IS-LM | What does each point of the LM curve show? | A pair of income and interest rate at which the money market is in equilibrium.
+b* National income | Explain the three methods of measuring national income and one precaution for each. | Value added method: avoid double counting; income method: leave out transfer payments; expenditure method: leave out intermediate goods and second-hand goods; all three give the same total in principle; difficulties in India: informal sector, non-monetised output
+b* Policy | Show with the IS-LM model when fiscal policy is most and least effective. | Fiscal expansion moves IS to the right; interest rate rises and crowds out private investment; most effective with a flat LM (liquidity trap); not effective with a vertical LM; monetary policy is the reverse case
+b Money | What are the motives for holding money according to Keynes? | Transactions; precautionary; speculative, which depends inversely on the interest rate; liquidity trap at a very low rate; interest is the price of giving up liquidity
+c* Income determination | Compare the classical and the Keynesian theory of employment. | Classical: flexible wages and prices, Say's law, full employment, saving and investment equated by interest; Keynes: effective demand, wage rigidity, equilibrium below full employment, saving and investment equated by income; role of the state; policy in a depression; criticism of both
+c Growth | Explain the Solow model of growth and its main results. | Production function with constant returns and diminishing marginal product; saving gives investment, minus depreciation and population growth; steady state; higher saving raises the level, not the long-run rate of growth; technology explains lasting growth; conditional convergence; limit: technology is not explained
+
+## development-indian-economy | Development and the Indian Economy
+a* Development | Which three dimensions does the Human Development Index combine? | Health (life expectancy), education and standard of living (income per head).
+a* Inequality | What does a Gini coefficient of zero mean? | Perfect equality of incomes.
+a Planning | Which body replaced the Planning Commission in 2015? | NITI Aayog.
+a Dual economy | From which sector does labour move in the Lewis model? | From the traditional agricultural sector, with surplus labour, to the modern industrial sector.
+b* Growth and development | Distinguish between economic growth and economic development. | Growth: rise of real output; development: growth with change in structure and better quality of life; measured by GDP per head against indicators of health, education, poverty and equality; growth is needed but not enough
+b* Reforms | What were the main elements of the economic reforms of 1991? | Balance of payments crisis as the start; liberalisation: end of most industrial licences; privatisation and disinvestment; globalisation: lower tariffs, foreign investment, exchange rate reform; financial sector and tax reform; stabilisation and structural adjustment
+b Poverty | Explain the vicious circle of poverty of Nurkse. | Supply side: low income, low saving, low investment, low productivity, low income; demand side: low income, small market, little reason to invest; break it by investment (balanced growth), foreign capital, education; criticism
+c* Agriculture | Discuss the problems of Indian agriculture and the main policy measures since independence. | Small and scattered holdings, dependence on monsoon, low productivity, credit, marketing, disguised unemployment; land reforms; green revolution and its regional effects; minimum support price and public distribution; credit through banks and NABARD; crop insurance; diversification and environment; critical assessment
+c Unemployment and poverty | Explain the types and causes of unemployment in India and assess the measures against it. | Disguised, seasonal, structural, frictional, educated unemployment; causes: slow growth of industry, population, skills that do not fit, capital-intensive methods; measures: rural employment guarantee, skill programmes, self-employment credit, support for small industry; difficulties of leakage and quality of work
+
+## international-public-economics | International and Public Economics
+a* Trade | State the principle of comparative advantage. | A country gains by exporting the goods it makes at a lower opportunity cost than others, even if it has an absolute advantage in none.
+a* Public goods | Which two features make a good a pure public good? | Non-rivalry in consumption and non-excludability.
+a Trade | What does the Heckscher-Ohlin theorem say? | A country exports the good that uses its abundant factor intensively.
+a Externality | What is a Pigouvian tax? | A tax equal to the marginal external damage, which makes the polluter bear the full social cost.
+b* Trade policy | Show the effects of a tariff in a small country. | Domestic price rises by the tariff; production rises, consumption and imports fall; producers gain, government earns revenue, consumers lose more; net loss: production and consumption distortion; a quota has similar effects but the rent may go to licence holders
+b Taxation | What is the difference between the benefit principle and the ability-to-pay principle of taxation? | Benefit: pay according to services received; ability: pay according to income or wealth; equal, proportional and marginal sacrifice; progressive taxes follow ability; the benefit principle cannot be used for redistribution or pure public goods
+b* Balance of payments | Explain the parts of the balance of payments and what a deficit means. | Current account: goods, services, income, transfers; capital and financial account; reserves; the whole always balances in accounting terms; a deficit means autonomous payments exceed receipts; correction by devaluation, control of demand, export promotion; Marshall-Lerner condition for devaluation
+c* Market failure | Explain the causes of market failure and the ways the state can correct them. | Public goods and free riding; externalities; monopoly; imperfect information; instruments: provision, tax and subsidy, regulation, tradable permits, Coase bargaining with clear property rights; limits: government failure, information, cost
+c Trade theory | Compare the Ricardian and the Heckscher-Ohlin theory of trade and mention the Leontief paradox. | Ricardo: one factor, differences in labour productivity, complete specialisation; Heckscher-Ohlin: two factors, same technology, differences in endowments, incomplete specialisation; effect on income distribution (Stolper-Samuelson); factor price equalisation; Leontief found that exports of the USA were less capital-intensive than its import substitutes; explanations: skills, resources, demand
+
+## econometrics | Econometrics
+a* Regression | What does the ordinary least squares method minimise? | The sum of the squared residuals.
+a* Fit | What does $R^2$ measure? | The share of the variation of the dependent variable that the regression explains.
+a Errors | What is heteroscedasticity? | The variance of the error term is not constant across observations.
+a Dummy variables | How many dummy variables are needed for a quality with m categories if the model has an intercept? | m − 1.
+b* Gauss-Markov | State the assumptions of the classical linear regression model and the Gauss-Markov theorem. | Linear in parameters; error with mean zero; constant variance; no autocorrelation; regressors not correlated with the error; no perfect multicollinearity; then least squares estimators are best linear unbiased; normal errors are needed only for exact tests
+b* Multicollinearity | What are the consequences of multicollinearity and how can it be found? | Estimates stay unbiased but have large variances; low t-values with high $R^2$; signs may be wrong and estimates unstable; detection: correlation of regressors, variance inflation factor; remedies: more data, drop or combine variables
+b Testing | Explain type I and type II errors and the p-value. | Type I: reject a true null hypothesis, probability is the significance level; type II: keep a false one; power = 1 − probability of type II; p-value: probability of a result at least as extreme if the null hypothesis is true; reject if it is below the chosen level
+c* Autocorrelation | What is autocorrelation? Explain its causes, consequences, detection and remedies. | Errors of different periods are related; causes: inertia, omitted variables, wrong form; consequences: unbiased but not efficient, wrong standard errors; detection: plot of residuals, Durbin-Watson d near 2 means none, Breusch-Godfrey test; remedies: transformation with $\rho$ (generalised least squares, Cochrane-Orcutt), robust standard errors, better model
+c Simple regression | Derive the least squares estimators of the two-variable model and show how the slope is tested. | Minimise $\sum(Y_i-a-bX_i)^2$; normal equations; $\hat b=\dfrac{\sum x_iy_i}{\sum x_i^2}$ in deviations, $\hat a=\bar Y-\hat b\bar X$; standard error from the residual variance with n − 2 degrees of freedom; $t=\hat b/se(\hat b)$; compare with the t table; confidence interval
+
+## sociology-basics | Basic Concepts of Sociology
+a* Origins | Who coined the word "sociology"? | Auguste Comte, in the 19th century.
+a* Groups | Who introduced the idea of the primary group? | Charles Horton Cooley.
+a Status | What is the difference between ascribed and achieved status? | Ascribed status is given by birth, achieved status is gained by one's own effort.
+a Culture | What is ethnocentrism? | Judging other cultures by the standards of one's own.
+b* Groups | Distinguish between primary and secondary groups. | Small and face to face against large and impersonal; lasting and emotional against formal and for a purpose; family and friends against company or union; control by custom against rules
+b* Socialisation | What is socialisation? Name its agencies. | Lifelong process of learning the culture of a group; makes a biological being a social person; family; peer group; school; mass media; workplace, religion; primary and secondary socialisation
+b Institutions | How does a social institution differ from an association? | An institution is a set of rules and ways of acting, an association is a group organised for an aim; one belongs to an association, one follows an institution; marriage and family as example; state and government
+c* Stratification | What is social stratification? Compare the functionalist and the conflict view. | Ranking of groups in layers with unequal rewards; forms: slavery, estate, caste, class; Davis and Moore: rewards attract able people to important positions; criticism by Tumin; Marx: ownership of the means of production, exploitation and class conflict; Weber: class, status and party; mobility
+c Social change | Discuss the main factors and theories of social change. | Demographic, technological, economic, cultural factors; cultural lag of Ogburn; evolutionary theory; cyclical theory; conflict theory; functional theory; change against progress; examples from India
+
+## sociological-thinkers | Sociological Thinkers and Theories
+a* Durkheim | How did Durkheim define social facts? | Ways of acting, thinking and feeling that are outside the individual and have power to constrain.
+a* Weber | What is an ideal type? | A mental construct that stresses certain features of reality and is used as a measure for comparison.
+a Merton | What are latent functions? | Results of a social practice that are not intended and not recognised.
+a Marx | What does Marx call the class that owns the means of production under capitalism? | The bourgeoisie.
+b* Durkheim | Distinguish between mechanical and organic solidarity. | Mechanical: likeness, strong collective conscience, little division of labour, repressive law; organic: difference and mutual dependence, high division of labour, restitutive law; change through growing density of population; anomie as a danger
+b* Weber | Explain the three types of legitimate authority. | Traditional: custom; charismatic: extraordinary qualities of a leader; legal-rational: rules and office, bureaucracy; charisma tends to become routine; real cases are mixtures
+b Interactionism | State the main ideas of symbolic interactionism. | People act on the basis of meanings; meanings come from interaction; they are interpreted and changed; Mead: the self, I and me, taking the role of the other; Blumer; Goffman's dramaturgy: front stage and back stage
+c* Marx | Explain historical materialism and class struggle, and assess them critically. | Economic base shapes the superstructure; forces and relations of production; stages of history; contradiction leads to revolution; surplus value, exploitation, alienation; class in itself and for itself; criticism: economic determinism, growth of the middle class, role of ideas (Weber); lasting importance
+c Suicide | How did Durkheim explain suicide as a social fact? | Rates differ by group and stay stable, so causes are social; two axes: integration and regulation; egoistic: weak integration; altruistic: too strong integration; anomic: weak regulation; fatalistic: too strong regulation; use of statistics; criticism of official figures
+
+## indian-society | Indian Society
+a* Caste | Which term did M. N. Srinivas use when a lower caste adopts the customs of a higher one? | Sanskritisation.
+a* Caste | What is endogamy? | The rule of marrying within one's own group.
+a Village | What is the jajmani system? | A traditional system in which castes of a village exchange services against goods or payment in kind.
+a Gender | What is the difference between sex and gender? | Sex is biological; gender is the social and cultural meaning given to it.
+b* Caste | State the features of the caste system according to G. S. Ghurye. | Segmental division of society; hierarchy; restrictions on feeding and social intercourse; civil and religious disabilities and privileges; lack of free choice of occupation; restrictions on marriage
+b Tribe | Discuss the main problems of tribal communities in India. | Loss of land and forest rights; displacement by projects; indebtedness; education and health; loss of language and identity; measures: Fifth and Sixth Schedules, Forest Rights Act 2006, reservation
+b* Family | How is the joint family changing in India? | Common residence, kitchen, property and worship; causes: industry, cities, education, law, work of women; structural change, but functional ties remain; nuclear households with joint obligations; new forms of care
+c* Caste today | Discuss how the caste system has changed in modern India. | Sanskritisation and westernisation; weaker link with occupation; inter-dining and city life; reservation and law against untouchability (article 17); caste associations and politics; marriage still largely within caste; caste and class; violence and inequality remain; different views of scholars
+c Gender | Explain patriarchy and discuss the forms of gender inequality in India with measures against it. | Male control over property, work, sexuality; socialisation; sex ratio, education, wage gap, unpaid work, violence; laws: dowry prohibition, protection from domestic violence 2005, workplace harassment 2013, equal inheritance 2005; reservation in panchayats; women's movement; gap between law and practice
+
+## political-theory | Political Theory
+a* Liberty | What is the difference between negative and positive liberty? | Negative liberty is absence of interference, positive liberty is the power to be one's own master (Isaiah Berlin).
+a* Justice | What is the "veil of ignorance" in Rawls's theory? | An imagined position in which people choose principles of justice without knowing their own place in society.
+a Sovereignty | Who gave the classical legal theory of sovereignty in the 19th century? | John Austin.
+a Power | How does authority differ from power? | Authority is power that is accepted as legitimate.
+b* Sovereignty | Explain Austin's theory of sovereignty and the pluralist criticism. | A determinate human superior who is habitually obeyed and obeys no one; law is the command of the sovereign; absolute, indivisible, inalienable; pluralists such as Laski: society has many associations, custom and rights limit the state, federal states and international law do not fit
+b* Rights | How are rights and duties related? | Rights are claims recognised by society and the state; my right is a duty of others; a right to be used for the common good; civil, political, economic rights; human rights; no right without the duty to respect the same right of others
+b Democracy | Compare participatory and representative democracy. | Citizens decide directly against through elected persons; small units and referendum against large states; higher participation against practical use; problems: time and size, or distance and elites; deliberative democracy as a further idea
+c* Justice | Explain John Rawls's theory of justice and two criticisms. | Original position and veil of ignorance; first principle: equal basic liberties; second: fair equality of opportunity and difference principle; order of priority; against utilitarianism; Nozick: entitlement and minimal state; communitarians: the self is not without ties; feminists: justice in the family; Sen: compare real situations
+c Approaches | Compare the liberal and the Marxist theory of the state. | Liberal: neutral, contract and consent, protects rights, limited government, welfare state; Marxist: instrument of the ruling class, base and superstructure, relative autonomy, withering away; Gramsci's hegemony; strengths and weaknesses of both
+
+## indian-government-politics | Indian Constitution and Politics
+a* Constitution | On which date did the Constitution of India come into force? | 26 January 1950.
+a* Basic structure | In which case did the Supreme Court lay down the basic structure doctrine? | Kesavananda Bharati v. State of Kerala (1973).
+a Local government | Which amendment gave constitutional status to the panchayats? | The 73rd Amendment, 1992.
+a Emergency | Under which article can President's rule be imposed in a state? | Article 356.
+b* Rights and principles | Distinguish between Fundamental Rights and Directive Principles of State Policy. | Part III against Part IV; enforceable in court (articles 32 and 226) against not enforceable; limits on the state against duties for the state; political democracy against social and economic democracy; harmony stressed in Minerva Mills (1980)
+b* Federalism | Is India a federal state? Give reasons on both sides. | Federal: written constitution, division of powers in three lists, supreme court, two houses; unitary: strong centre, single citizenship, governors, emergency powers, change of state boundaries by Parliament; quasi-federal, cooperative federalism; finance commission and GST Council
+b Judiciary | What is judicial review and why is it important in India? | Power of courts to examine laws and executive acts; articles 13, 32, 226; protects rights and federal balance; basic structure; public interest litigation; debate on judicial activism and restraint
+c* Party system | Discuss the changing nature of the party system in India. | One-party dominance until 1967 (Congress system, Rajni Kothari); growth of regional parties; 1977 change; multi-party coalitions from 1989; bipolar alliances; renewed dominance since 2014; caste, religion, region; anti-defection law; money and internal democracy
+c Parliament and executive | Explain the powers and position of the Prime Minister and the ways Parliament controls the government. | Leader of the majority, council of ministers, link with the President, cabinet committees, foreign policy; collective responsibility under article 75; question hour, adjournment and no-confidence motion, control of finance, committees; decline of control: party discipline, ordinances, few sittings
+
+## western-political-thought | Western Political Thought
+a* Plato | Who should rule in Plato's ideal state? | The philosopher king.
+a* Aristotle | What does Aristotle mean by calling man a political animal? | That human beings can reach a good life only within the state (polis).
+a Hobbes | How does Hobbes describe life in the state of nature? | As solitary, poor, nasty, brutish and short.
+a Rousseau | What is the general will in Rousseau's thought? | The will of the community directed to the common good, not the mere sum of private wills.
+b* Plato | Explain Plato's theory of justice. | Three parts of the soul: reason, spirit, appetite; three classes: rulers, soldiers, producers; justice: each does its own work; education and communism for the guardians; criticism: no equal rights, too much unity
+b* Contract | Compare the state of nature and the contract in Hobbes and Locke. | Hobbes: war of all against all, all rights given up to an absolute sovereign; Locke: peace but no common judge, only the right to punish is given up, limited government; natural rights to life, liberty and property; right to resist in Locke
+b Machiavelli | Why is Machiavelli called the first modern political thinker? | Politics separated from religion and private morality; realistic study of power; nation state; view of human nature; advice to the prince: fox and lion; republican side in the Discourses
+c* Mill | Discuss John Stuart Mill's ideas on liberty and representative government. | Harm principle: self-regarding and other-regarding acts; freedom of thought and discussion; individuality and danger of the tyranny of the majority; representative government as the best form; proportional representation, plural voting, votes for women; change of Bentham's utilitarianism: quality of pleasures; criticism
+c Aristotle | Explain Aristotle's classification of constitutions and his idea of the best practicable state. | Method: study of many constitutions; number of rulers and aim: monarchy, aristocracy, polity; perverted forms: tyranny, oligarchy, democracy; cycle of change; polity as mixed form with a strong middle class; causes of revolution and remedies; limits: slavery, exclusion of women
+
+## indian-political-thought | Indian Political Thought
+a* Kautilya | How many elements of the state does Kautilya's saptanga theory name? | Seven: ruler, minister, territory with people, fort, treasury, army and ally.
+a* Gandhi | What does satyagraha mean? | Holding on to truth; non-violent resistance to injustice.
+a Ambedkar | Which book by B. R. Ambedkar argues that caste must be abolished with its religious basis? | Annihilation of Caste (1936).
+a Rammohun Roy | Which practice did Rammohun Roy fight, which was banned in 1829? | Sati.
+b* Gandhi | Explain Gandhi's idea of swaraj. | Self-rule of the individual and of the nation; more than political freedom; decentralised village republics; bread labour, trusteeship, swadeshi; criticism of modern civilisation in Hind Swaraj (1909); means and ends
+b* Kautilya | Explain Kautilya's mandala theory. | Neighbour as natural enemy, neighbour's neighbour as friend; circle of twelve kings; six measures: peace, war, waiting, marching, alliance, double policy; four means: sama, dana, bheda, danda; aim is the welfare and growth of the state
+b Tagore | Why did Rabindranath Tagore criticise nationalism? | Nation as organised self-interest and machine; danger for humanity and creativity; difference between society and state in India; support for freedom but against hatred; international cooperation, Visva-Bharati
+c* Ambedkar | Discuss B. R. Ambedkar's ideas on social justice and democracy. | Caste as graded inequality; social democracy: liberty, equality, fraternity as one; political power and separate representation, Poona Pact 1932; role in the Constitution, safeguards and reservation; state socialism in States and Minorities; women's rights and the Hindu Code Bill; conversion to Buddhism; differences with Gandhi
+c Modern thought | Compare the political ideas of Gandhi and Nehru on state, economy and modernity. | Both: freedom, democracy, secularism, non-violence in the movement; Gandhi: minimal state, village industry, moral politics; Nehru: active state, planning, heavy industry, science; secularism as equal respect against separation; influence on independent India
+
+## international-relations | International Relations
+a* Realism | What is the national interest, according to Morgenthau, defined in terms of? | Power.
+a* United Nations | Name the five permanent members of the UN Security Council. | China, France, Russia, the United Kingdom and the United States.
+a Non-alignment | Where was the first summit of the Non-Aligned Movement held in 1961? | In Belgrade.
+a South Asia | In which year was SAARC founded? | 1985.
+b* Theories | Compare realism and liberalism in international relations. | Realism: states, anarchy, power, security, conflict; liberalism: cooperation, trade, institutions, democracy; view of human nature; balance of power against interdependence; example of the UN or trade agreements
+b* Foreign policy | What are the main principles of India's foreign policy? | Panchsheel (1954); non-alignment, today strategic autonomy; anti-colonialism and anti-racism; peaceful settlement; good relations with neighbours; nuclear policy of no first use; economic diplomacy
+b Cold War | What were the main causes of the Cold War? | Different ideologies; distrust after the war; division of Germany and Eastern Europe; Truman Doctrine and Marshall Plan against Cominform and Comecon; atomic weapons; military blocs NATO and Warsaw Pact
+c* Cold War | Trace the main phases of the Cold War and explain why it ended. | 1945-53: division of Europe, Berlin blockade, Korean war; crisis phase: Hungary, Berlin wall, Cuban missile crisis 1962; détente: SALT, Helsinki; second Cold War after Afghanistan 1979; end: Gorbachev's reforms, economic weakness, movements in Eastern Europe, fall of the Berlin wall 1989, end of the Soviet Union 1991; results
+c United Nations | Assess the role of the United Nations in keeping peace and discuss proposals for reform. | Security Council, General Assembly, Secretary-General; peacekeeping, sanctions, peace-building; successes and failures; veto; other work: development, human rights, refugees; reform: more permanent members, limits on the veto, finance; India's claim
+
+## public-administration | Public Administration
+a* Scientific management | Who is called the father of scientific management? | Frederick Winslow Taylor.
+a* Principles | What does span of control mean? | The number of subordinates one superior can control effectively.
+a Bureaucracy | Which thinker described the ideal type of bureaucracy? | Max Weber.
+a Accountability | What does the Right to Information Act, 2005 give to citizens? | The right to obtain information held by public authorities.
+b* Politics and administration | Distinguish between public and private administration. | Public welfare against profit; laws and political control against owners; public accountability; equal treatment; monopoly in many services; common techniques of management
+b* Bureaucracy | State the features of Weber's bureaucracy and two criticisms. | Hierarchy; written rules; division of work; impersonality; selection by merit; separate office and property; criticism: red tape, goal displacement (Merton), resistance to change, not responsive
+b Budget | Explain the stages of the budget process in India. | Preparation by ministries and finance ministry; presentation; general discussion; committees and demands for grants; appropriation bill and finance bill; execution; audit by the Comptroller and Auditor General and the Public Accounts Committee
+c* New approaches | Explain New Public Administration, New Public Management and good governance. | Minnowbrook 1968: relevance, values, equity, change; New Public Management: efficiency, results, competition, citizen as customer; good governance: participation, rule of law, transparency, responsiveness, equity, accountability; use in India: citizens' charter, e-governance; criticism: market values against equity
+c Civil service | Discuss the role and problems of the civil service in India. | Advice on policy, implementation, continuity; all-India services under article 312; recruitment by the UPSC; neutrality and minister relations; problems: political pressure, corruption, generalists and specialists, delays; reforms: training, tenure, accountability, lateral entry
+
+## education-philosophy | Philosophy and Sociology of Education
+a* Pragmatism | Who is the best-known thinker of pragmatism in education? | John Dewey.
+a* Naturalism | In which book did Rousseau explain his ideas on education? | Émile (1762).
+a Meaning | What does the Latin word "educere" mean? | To lead out or draw out.
+a Indian thinkers | Which four pillars of learning did the Delors report name? | Learning to know, to do, to live together and to be.
+b* Schools of philosophy | Compare idealism and naturalism in education. | Aim: self-realisation and values against natural development; teacher in the centre against child in the centre; curriculum of literature, ethics against science, play and experience; discipline: self-control against free discipline and natural results
+b* Tagore | Explain Rabindranath Tagore's ideas on education. | Freedom, nature and creative expression; mother tongue; education in harmony with life; arts, music, crafts; Santiniketan and Visva-Bharati; meeting of East and West; Sriniketan for the village
+b Formal education | Distinguish between formal, informal and non-formal education. | Formal: school, fixed course, certificate; informal: life, family, no plan; non-formal: planned but flexible, e.g. open schooling and adult education; lifelong learning needs all three
+c* Dewey | Discuss John Dewey's educational ideas and their influence. | Experience and growth; education is life; learning by doing; problem method and project method; school as a small society; democracy and education; teacher as guide; influence on activity methods; criticism: neglect of content and lasting values
+c Gandhi | Explain Gandhi's basic education (Nai Talim) and its relevance today. | Wardha scheme 1937; free and compulsory education for seven years; craft in the centre; mother tongue; correlation of subjects; self-support; character and non-violence; reasons for weak results; relevance: skills, dignity of labour, NEP 2020
+
+## educational-psychology | Educational Psychology
+a* Development | Name Piaget's four stages of cognitive development. | Sensorimotor, preoperational, concrete operational and formal operational.
+a* Learning | Who carried out the experiments with dogs on classical conditioning? | Ivan Pavlov.
+a Intelligence | How was the intelligence quotient first calculated? | Mental age ÷ chronological age × 100.
+a Vygotsky | What is the zone of proximal development? | The distance between what a learner can do alone and what is possible with help.
+b* Conditioning | Compare classical and operant conditioning. | Pavlov: stimulus before the response, involuntary; Skinner: consequence after the response, voluntary; association against reinforcement; use: attitudes and fears against praise, feedback, programmed learning
+b* Growth | Distinguish between growth and development. | Quantitative against qualitative; body size against whole person; growth stops at maturity, development goes on; growth can be measured, development is assessed; principles: continuity, sequence, individual differences
+b Motivation | Explain Maslow's hierarchy of needs and its meaning for the classroom. | Physiological, safety, belonging, esteem, self-actualisation; lower needs come first; hungry or afraid children cannot learn well; accept every pupil, give recognition, give scope for talent; criticism of the fixed order
+c* Learning theories | Explain Thorndike's trial and error theory and insight learning, with their use in teaching. | Thorndike: cat in the puzzle box; laws of readiness, exercise and effect; practice, reward; Köhler: chimpanzee Sultan; perceiving the whole situation, sudden solution; use: presenting the whole, understanding; compare: mechanical against cognitive; both are needed
+c Personality and guidance | What is guidance? Explain its types and how it differs from counselling. | Help to understand oneself and to decide; educational, vocational, personal guidance; individual and group; counselling: face-to-face professional relation, one part of guidance; directive, non-directive and eclectic counselling; role of the teacher; cumulative record
+
+## indian-education-history | History of Education in India
+a* Macaulay | In which year was Macaulay's Minute on education written? | 1835.
+a* Wood's Despatch | Which document of 1854 is called the Magna Carta of English education in India? | Wood's Despatch.
+a Commission | Which commission reported in 1966 on all stages of education? | The Kothari Commission (1964-66).
+a Right to education | Which article makes education for children of 6 to 14 years a fundamental right? | Article 21A.
+b* Ancient education | Compare Vedic (Brahmanic) and Buddhist education. | Gurukula against monastery; upanayana against pabbajja; Sanskrit against Pali and people's languages; open mainly to upper castes against wider access; centres: Nalanda, Vikramshila; both: teacher-pupil relation, character
+b* Orientalists | What was the Oriental-Occidental controversy? | Charter Act of 1813 gave one lakh rupees; dispute on language and content; Orientalists: classical languages; Anglicists: English and Western science; Macaulay's Minute and Bentinck's decision of 1835; downward filtration theory; results
+b Curzon | What was the importance of the Indian Universities Act of 1904? | Followed the University Commission of 1902; stricter control and affiliation; smaller senates; teaching by universities; opposed by nationalists as control; helped to start the national education movement
+c* Kothari Commission | Discuss the main recommendations of the Kothari Commission. | Education and national development; common structure 10+2+3; common school system; three-language formula; work experience and science; teachers' status and salary; 6% of national income; equal opportunity; influence on the policy of 1968; what remained undone
+c National policies | Trace the national policies on education from 1968 to 2020. | 1968: Kothari report; 1986 and programme of action 1992: Operation Blackboard, Navodaya, minimum levels of learning; Right to Education Act 2009; 2020: 5+3+3+4, foundational literacy, mother tongue, multidisciplinary degrees with exits, credit bank; compare aims and problems of implementation
+
+## educational-measurement | Measurement, Evaluation and Teaching
+a* Tests | What does the validity of a test mean? | That it measures what it is meant to measure.
+a* Tests | What does the reliability of a test mean? | That it gives consistent results when repeated.
+a Evaluation | What is formative evaluation? | Evaluation during teaching, to improve learning.
+a Curriculum | What is the hidden curriculum? | Values and habits learned at school that are not written in the syllabus.
+b* Evaluation | Distinguish between measurement and evaluation. | Measurement gives a number, evaluation a judgement of value; measurement is a part of evaluation; evaluation is continuous and covers the whole person; example: 60 marks against "good progress"
+b* Items | Compare essay-type and objective-type tests. | Essay: expression and organisation, easy to set, low reliability of marking, few topics; objective: covers much, reliable and quick marking, hard to set, guessing possible; short answers as a middle way
+b Management | What are the functions of educational management? | Planning; organising; directing; coordinating; controlling and evaluation; democratic and authoritarian leadership; use of resources; difference from business management
+c* Good test | Explain the characteristics of a good test and the steps in constructing an achievement test. | Validity, reliability, objectivity, usability, discrimination, norms; steps: objectives, blueprint, writing items, editing, try-out, item analysis (difficulty and discrimination), final form, instructions, scoring key, standardisation
+c Statistics | Explain how the mean, median and standard deviation are used to describe the scores of a class. | Mean uses all scores but is affected by extreme values; median is the middle score; mode the most frequent; standard deviation shows the spread; same mean with different spread; normal curve; standard scores to compare subjects; draw a frequency table and histogram
+
+## physical-geography | Physical Geography
+a* Interior | Which discontinuity separates the crust from the mantle? | The Mohorovičić (Moho) discontinuity.
+a* Atmosphere | In which layer of the atmosphere do weather events take place? | In the troposphere.
+a Wegener | What did Wegener call the supercontinent of his theory? | Pangaea.
+a Soil | What is the O horizon of a soil? | The top layer made mainly of organic matter.
+b* Plates | Describe the three types of plate boundaries with examples. | Divergent: new crust, Mid-Atlantic Ridge; convergent: ocean-continent (Andes), ocean-ocean (Japan), continent-continent (Himalaya); transform: San Andreas fault; related earthquakes, volcanoes and landforms
+b* Monsoon | Explain the mechanism of the Indian monsoon. | Heating of land and low pressure; movement of the ITCZ to the north; Tibetan plateau; tropical easterly jet and withdrawal of the westerly jet; Mascarene high; Arabian Sea and Bay of Bengal branches; El Niño can weaken it
+b Isostasy | Compare the views of Airy and Pratt on isostasy. | Airy: same density, different depth, mountains have roots; Pratt: different density, same depth of compensation; uplift after erosion as evidence; both explain balance in part
+c* River landforms | Explain the landforms made by a river in its upper, middle and lower course. | Upper: vertical erosion, V-shaped valley, gorge, waterfall, potholes; middle: meanders, river cliffs and slip-off slopes, alluvial fans; lower: flood plain, natural levees, ox-bow lakes, delta and its types; role of gradient, load and discharge; rejuvenation; examples from India and West Bengal; sketches
+c Davis | Explain Davis's normal cycle of erosion and Penck's criticism. | Structure, process and stage; quick uplift, then youth, maturity, old age, peneplain with monadnocks; assumptions; Penck: uplift and erosion together, slope development with parallel retreat; climate and interruption by rejuvenation; later dynamic equilibrium of Hack; value for teaching
+
+## human-geography | Human and Economic Geography
+a* Thought | Which idea says that nature offers possibilities and people choose among them? | Possibilism, linked with Vidal de la Blache.
+a* Population | What does the demographic transition model describe? | The change from high birth and death rates to low birth and death rates with development.
+a Settlement | In Christaller's central place theory, which shape do market areas have? | Hexagons.
+a Industry | Which three costs or factors does Weber's theory of industrial location consider? | Transport cost, labour cost and agglomeration.
+b* Population | Explain the stages of the demographic transition model. | High and stationary: both rates high; early expanding: death rate falls; late expanding: birth rate falls; low stationary: both low; possibly decline; India in the late third stage; limits: based on Europe, migration left out
+b* Agriculture | Explain von Thünen's model of agricultural land use. | Isolated state with one market and equal land; rent falls with distance; rings: dairy and vegetables, forest, intensive grain, fallow, three-field, ranching; transport cost and perishability; changes by river, second market, modern transport
+b City structure | Compare the concentric zone, sector and multiple nuclei models. | Burgess: rings from the business district; Hoyt: sectors along transport lines; Harris and Ullman: several centres; growth by invasion and succession; none fits every city; Indian cities: mixed land use, colonial parts
+c* Regions | What is a region? Explain the types of regions and the need for regional planning in India. | Area with common features; formal, functional and planning region; levels macro, meso, micro; growth pole theory of Perroux; imbalance in income, industry, infrastructure; programmes for hill, tribal and drought areas; river basin planning, Damodar Valley Corporation; difficulties
+c Thought | Trace the debate between determinism and possibilism and the change after the quantitative revolution. | Determinism: Ratzel, Semple; possibilism: Vidal, Febvre; neo-determinism of Griffith Taylor: stop and go; regional geography of Hartshorne; Schaefer 1953; models and statistics; criticism: humanistic, radical and behavioural geography; today GIS and critical approaches
+
+## cartography-methods | Cartography and Geographical Methods
+a* Scale | What does a representative fraction of 1:50,000 mean? | One unit on the map stands for 50,000 of the same units on the ground.
+a* Projections | Which property does the Mercator projection keep? | Shape at each point (it is conformal), so lines of constant bearing are straight.
+a Contours | What do closely spaced contour lines show? | A steep slope.
+a Maps | Which map shows quantities by shading areas? | A choropleth map.
+b* Projections | Classify map projections by the preserved property and by the surface used. | Equal-area, conformal, equidistant, true direction; cylindrical, conical, zenithal, conventional; none keeps all properties; use: equal-area for distribution, conformal for navigation; choice by position and size of the area
+b* Thematic maps | Compare choropleth and isopleth maps. | Choropleth: administrative units, densities, sudden change at borders; isopleth: lines of equal value, continuous data such as rain; data needs and class intervals; errors: hides variation inside units, needs many points
+b Sampling | Explain random, systematic and stratified sampling for a field survey. | Random: every unit has the same chance; systematic: every nth unit; stratified: groups first, then random within each; when each is useful; sample size and bias
+c* Topographical maps | Explain how to read a Survey of India topographical sheet. | Number, scale, grid reference, contour interval, conventional signs and colours; relief: slope, profile; drainage: pattern and direction; vegetation; settlement: type and site; transport; relation of relief with settlement and roads; draw a cross-section
+c Remote sensing and GIS | Explain the parts and uses of a geographical information system. | Hardware, software, data, people, methods; raster and vector data; spatial and attribute data; layers and overlay, buffer, query; sources: satellite images, GPS, survey; uses: land use, disaster, planning, health; errors and ethics of data

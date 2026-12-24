@@ -1,0 +1,145 @@
+# Units and topics of the papers of wbsu-computer-application. See ../README.md for the format.
+
+= CMADSC101T/P
+1 | Introduction | 3 | Functional units of a Computer Systems; Different Types of computers; Software and Hardware; Types of software; System s/w and Application s/w; Operating System as user interfaces
+2 | Data Representation | 8 | Base or radix; Conversion from one number system to another; Binary arithmetic(addition and subtraction); Integer representation(Signed magnitude,1's complement,2's complement); Character representation and Floating Point representation
+3 | Boolean Algebra and Digital Logic | 10 | Logic Gates; & NOT(basic logic gates); NAND & NOR(universal logic gates); XNOR(graphical symbol,truth table and Boolean expression of all logic gates); Basic laws of Boolean Algebra; De Morgan's theorems; Cannonical expressions; MIN terms and MAX terms; SOP and POS expressions and their conversion; Simplifications of expressions by both boolean algebra and K-MAP method(upto 4 variables)
+4 | Combinational and Sequential Logic | 12 | Sequential logic circuits; Adder (half adder and full adder); Subtractor (half subtractor and full subtractor); Encoder; Decoder; Multiplexer & Demultiplexer Combinational logic circuits; Flip-flops; Latch; Clocked; Types of flip-flops(RS,JK,D,T)
+5 | Devices | 4 | Input and output devices (with connections and practical demo); Keyboard; Mouse; Joystick; Scanner; Barcode reader; Web camera; Monitor; Printer; Plotter
+6 | Memory | 4 | Primary; Secondary; Auxiliary memory; Cache memory; Hard disks; Optical disks
+7 | Computer Organisation and Architecture | 4 | Registers; System bus; Inside a computer; SMPS; Motherboard; Ports and Interfaces; Expansion cards; Ribbon cables; Memory chips; Mano
+
+= CMADSC202T/P
+1 | Overview of Programming elements | 6 | History; Basic Structure; Algorithms; Structured programming and Object Oriented Programming Concept; Character sets; C Token; Keywords; Variables; Data Types
+2 | Operators, expressions and Preprocessor | 8 | Arithmetic; Relational; Logical and Assignment; Increment and Decrement and Conditional; Bitwise; Special operator; Operator Precedence and Associativity; Arithmetic Expressions; Evaluation of expression; Type casting
+3 | Decision & Loop Control Structure | 8 | If-else statements; Nested if-else; Switch; Conditional operator; While; Do-While; Break statements; Continue statements; Goto statements
+4 | Functions and Arrays | 8 | Utility of functions; Call by Value; Call by Reference; Functions returning value; Void functions; Return data type of functions; Functions parameters; Differentiating between Declaration and Definition of Functions; Command Line Arguments/Parameters in Functions; Functions with variable number of Arguments
+5 | User defined data types and memory Allocation | 7 | Enumerated data types; Structures; Structure arrays; Pointers to Functions and Structures; Unions; Differentiating between static and dynamic memory allocation; Use of malloc; Calloc and free functions; Use of new and delete operators; Storage of variables in static and dynamic memory allocation
+6 | Pointers and File Access | 8 | Definition and initialization; Pointer arithmetic; Pointers and arrays; String functions and manipulation; Dynamic storage allocation; Opening and closing a file; Reading and writing Text Files; Get(); Read() and write() functions; Random access in files
+
+= CMADSC303T/P
+1 | Introduction | 5 | Data Object; Abstract Data Type; Data Structures and Data Types; Types of Data Structures; Linear and non-linear Data Structures; Single and Multi-dimensional Arrays; Address Calculations; Sparse Matrices (Array Representation)
+2 | Linked Lists | 7 | Singly; Doubly and Circular Lists (Array and Linked representation); Operations on Lists; Sparse Matrices (Linked Representation)
+3 | Stacks and Queues | 9 | Implementing single / multiple stack/s in an Array; Prefix; Infix and Postfix expressions; Utility and conversion of these expressions from one to another; Applications of stack; Limitations of Array representation of stack; Array and Linked representation of Queue; De-queue; Priority Queues
+4 | Recursion | 5 | Developing Recursive Definition of Simple Problems and their implementation; Advantages and Limitations of Recursion; Understanding what goes behind Recursion (Internal Stack Implementation)
+5 | Binary Trees | 10 | Introduction; Properties; Binary Trees Traversals (Recursive and Non-Recursive); Binary Search Trees (Insertion, Deletion); Recursive and Iterative Traversals in Binary Search Trees; Threaded Binary Trees (Concept only); Height-Balanced Trees (Concept only)
+6 | Searching, Sorting and Hashing | 9 | Linear Search; Binary Search; Comparison of Linear and Binary Search; Selection Sort; Insertion Sort; Bubble Sort; Comparison of Sorting Techniques; Introduction to Hashing; Resolving collusion by Open Addressing; Coalesced Hashing
+
+= CMADSC404T/P
+1 | Introduction to Java | 5 | Java Architecture and Features; Understanding the semantic and syntax differences between C and Java; Compiling and Executing a Java Program; Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting
+2 | Arrays, Strings and I/O | 8 | Creating & Using Arrays (One Dimension and Multi-dimensional); Referencing Arrays Dynamically; Java Strings; Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System
+
+= CMADSC405T/P
+1 | Introduction | 4 | Basic OS functions; Resource abstraction; Types of operating systems–multiprogramming systems; Batch systems; Time sharing systems; Real time systems
+2 | Operating System Organization | 6 | Processor and user modes; Kernels; System calls and system programs
+3 | Process Management | 20 | System view of the process and resources; Process abstraction; Process hierarchy; Threads; Threading issues; Thread libraries; Process Scheduling; Non-pre-emptive and pre-emptive scheduling algorithms; Concurrent processes; Critical section
+4 | Memory Management | 10 | Physical and virtual address space; Memory allocation strategies -fixedand variable partitions; Paging; Segmentation; Virtual memory
+5 | File, I/O and Disk Management | 5 | Introduction to Directory structure; File access and allocation methods; Device Management; Disk Scheduling algorithms; Silberschatz; Gagne; Operating Systems Concepts; S. Tanenbaum; Modern Operating Systems
+
+= CMADSC406T
+1 | Introduction | 20 | Sets; Finite and Infinite sets; Operations of Matrices( Addition, Subtraction, Multiplication and transpose); Functions; Relations; Mapping; Counting; Pigeonhole Principle; Permutation and Combination; Mathematical Induction
+2 | Growth of Functions | 4 | Asymptotic Notations
+3 | Recurrences | 10 | Recurrence Relations; Solution using and characteristics equation
+4 | Graph Theory | 16 | Basic Terminology; Models and Types; Multigraphs and weighted graphs; Graph Representation; Graph Isomorphism; Connectivity; Euler and Hamiltonian Paths and Circuits; Planar Graphs (concepts only); Trees; Basic Terminology and properties of Trees
+5 | Propositional Logic | 10 | Logical Connectives; Well-formed Formulas; Tautologies; Equivalences; Inference Theory 1; L. Liu; Elements of Discrete mathematics; Kenneth Rosen; Discrete Mathematics and Its Applications; T.H. Coremen
+
+= CMADSC407T
+1 | Introduction to basic computer organization and design | 12 | Registers; Bus system; Instruction set; Timing and control; Instruction cycle; Memory reference; Input -output and interrupt; Interconnection Structures; Bus Interconnection design of basic computer
+2 | Data Representation and Basic Computer Arithmetic | 6 | Magnitude comparison; Multiplication and division algorithms for integers(Booth's Algorithm)
+3 | Central Processing Unit | 20 | Register organization; Arithmetic and logical micro-operations; Stack organization; Micro programmed control; Instruction formats; Addressing modes; Instruction codes; Machine language; Assembly language; Input output programming
+4 | Memory Organization | 12 | Main Memory; Auxiliary Memory; Associative memory; Cache memory mapping techniques
+5 | Input-Output Organization | 10 | Input / Output; External Devices; I/O Modules; Programmed I/O; Interrupt-Driven I/O; Direct Memory Access; I/O Channels 1; M. Mano; Computer System Architecture; J. Dos Reis
+
+= CMADSC508T/P
+1 | Introduction & Analysis Technique | 8 | Characteristics; Correctness of Algorithm; Recursive and Non-recursive algorithms; Space and Time Complexity; Efficiency of an algorithm; Growth of Functions; Polynomial and Exponential Complexity; Asymptotic Notations; Big O Notation
+2 | Sara Basse & A.V |  | Gelder Computer Algorithm; Introduction to Design and Analysis
+
+= CMADSC509T/P
+1 | Introduction | 4 | Characteristics of database approach; Data models; Database system architecture and data independence
+2 | Entity Relationship(ER) Modeling | 5 | Entity types; Relationships; Constraints
+3 | Relation data model | 15 | Relational model concepts; Relational constraints; Relational algebra; SQL queries
+4 | Database design | 12 | Mapping ER/EER model to relational database; Functional dependencies; Lossless decomposition; Normal forms (up to BCNF)
+5 | Transaction Processing | 3 | ACID properties; Concurrency control
+6 | File Structure and Indexing | 6 | Operations on files; File of Unordered and ordered records; Overview of File organizations; Indexing structures for files( Primary index, secondary index, clustering index); Multilevel indexing using B and B+ trees; R. Elmasri; S.B. Navathe; Silberschatz; Korth; S. Sudarshan
+
+= CMADSC510T/P
+1 | Introduction | 6 | Evolving Role of Software; Software Characteristics; Changing Nature of Software; Software Engineering as a Layered Technology; Software Process Framework; Framework and Umbrella Activities; Process Models; Capability Maturity Model Integration (CMMI)
+2 | Requirement Analysis | 8 | Software Requirement Analysis; Initiating Requirement Engineering Process; Requirement Analysis and Modeling Techniques; Flow Oriented Modeling; Need for SRS; Characteristics and Components of SRS
+3 | Software Project & Risk Management | 12 | Estimation in Project Planning Process; Project Scheduling Software Risks; Risk Identification; Risk Projection and Risk Refinement; RMMM Plan
+4 | Quality Management | 6 | Quality Concepts; Software Quality Assurance; Software Reviews; Metrics for Process and Projects
+5 | Design Engineering | 7 | Design Concepts; Architectural Design Elements; Software Architectural Level and Component Level; Mapping of Data Flow into Software Architecture; Modeling Component Level Design
+6 | Testing Strategies & Tactics | 6 | Software Testing Fundamentals; Strategic Approach to Software Testing; Test Strategies for Conventional Software; Validation Testing; System testing; Black-Box Testing; White-Box Testing and their type; Basis Path Testing; R.S. Pressman; Software Engineering
+
+= CMADSC511T
+1 | Introduction to Computer Networks | 8 | Network definition; Network topologies; Network classifications; Network protocol; Layered network architecture; Overview of OSI reference model; Overview of TCP/IP protocol suite
+2 | Data Communication Fundamentals and Techniques | 10 | Analog and digital signal; Data-rate limits; Digital to digital line encoding schemes; Pulse code modulation; Parallel and serial transmission; Digital to analog modulation; Multiplexing techniques- FDM; Transmission media
+3 | Networks Switching Techniques and Access mechanisms | 10 | Circuit switching; Packet switchingconnectionless datagram switching; Connection-oriented virtual circuit switching; Dial-up modems; Digital subscriber line; Cable TV for data transfer
+4 | Data Link Layer Functions and Multiple Access Protocol | 10 | Error detection and error correction techniques; Data-link controlframing and flow control; Error recovery protocolsstop and wait ARQ; Go-back-n ARQ; Point to Point Protocol on Internet; CSMA/CD protocols; Ethernet LANS
+5 | Networks Layer and Transport Layer Functions and Protocols connecting LAN and back-bone networks- repeaters, hubs | 16 | Switches; Bridges; Router and gateways; Routing; Routing algorithms; Network layer protocol of Internet- IP protocol; Internet control protocols; Transport serviceserror and flow control; Connection establishment and releasethree way handshake
+6 | Overview of Application layer protocol | 6 | Overview of DNS protocol; Overview of WWW &HTTP protocol; Forouzan; Data Communications and Networking; S. Tanenbaum; Computer Networks
+
+= CMADSC612T/P
+1 | Introduction | 4 | Basic elements of Computer graphics; Applications of Computer Graphics
+2 | Graphics Hardware | 4 | Architecture of Raster and Random scan display devices; Input/output devices
+3 | Fundamental Techniques in Graphics | 8 | Raster scan line; Line Drawing Algorithm(DDA and Bresenham's)
+4 | Introduction to Multimedia and its components | 15 | Concepts and uses of multimedia; Hypertext and hypermedia; Image; Video and audio standards; Digital audio; MIDI; Processing sound; Sampling; Compression; Digitization of sound
+5 | Animation | 8 | Techniques; Key frame animation; Utility; Morphing; Virtual Reality concepts; Morphing and tweening
+6 | Introduction to Web technology | 6 | Concept of Client Server Architecture; Hyper Text Transfer Protocol (HTTP); File Transfer Protocol (FTP); Web Pages; Domain Names; Internet Protocol Address; Website; Web browser; Web Servers; Web Hosting
+
+= CMADSC613T/P
+1 | Introduction | 6 | Introduction to artificial intelligence; Background and applications; Turing test and rational agent approaches to AI; Agents & environment; Nature of environment; Structure of agents; Goal-based agents; Intelligent agent; Learning agents
+2 | Problem Solving by Searching | 8 | Problems; Defining the problem as state space search; Production system; Problem characteristics; Issues in the design of search programs; Solving problems by searching; Problem solving agents; Searching for solutions; Uninform search strategies; Breadth first search
+3 | Heuristic Search Strategies | 6 | Greedy best first search; A* algorithm; Memory bounded heuristic search; Local search algorithms & optimization problems; Hill climbing and its variations; Constraint satisfaction problem; Means-End analysis
+4 | Adversarial Search | 5 | Introduction to game playing; Optimal decisions and strategies in games; Min-Max and Alpha-Beta pruning algorithms
+5 | Knowledge Representation | 20 | Introduction to First Order predicate logic; Resolution principle; Unification; Semantic nets; Conceptual dependencies; Frames; Scripts; Production rules; Conceptual graphs; Programming in Logic (PROLOG) 1
+
+= CMADSC614T
+1 | Introduction to Internet of Things (IoT) | 15 | Defining IoT; Characteristics of IoT; Physical design of IoT; Functional blocks of IoT; Communication models & APIs; Difference between IoT and M2M; Software defined Network; Network function virtualization (NFV); Difference between SDN and NFV
+2 | Network & Communication aspects | 10 | Wireless medium access issues; MAC protocol survey; Survey routing protocols; Sensor deployment & Node discovery; Edge connectivity and protocols; Fog/Gateway Devices for Data aggregation and dissemination; Security challenges
+3 | IoT Physical Servers and Cloud Offerings | 10 | Introduction to Cloud Storage models and communication APIs Web Server; Web Server for IoT; Cloud for IoT; Python web application framework
+4 | Developing IoTs | 10 | Introduction to Python; Introduction to different IoT tools; Developing applications through IoT tools; Developing sensor based application through embedded system platform; Implementing IoT concepts with python
+5 | IoT Physical Devices and Endpoints | 8 | Introduction to Raspberry PI-Interfaces (serial, SPI,I2C) Programming; Python program with Raspberry PI with focus of interfacing external gadgets
+6 | IoT Analytics and Domain specific applications of IoT | 7 | Signal processing; Real-time and local analytics; Databases; Cloud analytics and applications; Home automation; Industry applications; Surveillance applications; Internet Of Things by Bahga; Madishetty; IOT fundamentals
+
+= CMADSC615T
+1 | Alphabets, Strings and Languages |  | Basic operations on languages
+2 | Finite Automata and Regular Languages | 20 | Deterministic finite automata; Non-deterministic finite automata; Regular expressions; Regular languages; Closure properties; Regular grammars
+3 | Classification of Grammar | 2 | Chomsky classification
+4 | Context Free Languages | 15 | Context free grammars; Parse trees; Ambiguity; Pushdown automata; Properties of context free languages
+5 | Turing Machines and Models of Computations | 15 | Turing machine as a model of computation; Universal Turing machine
+
+= CMADSC716T/P
+1 | Introduction | 4 | Light; Brightness adaptation and discrimination; Pixels; Coordinate conventions; Imaging Geometry; Perspective Projection; Spatial Domain Filtering; Sampling and quantization
+2 | Spatial Domain Filtering | 10 | Intensity transformations; Contrast stretching; Histogram equalization; Correlation and convolution; Smoothing filters; Sharpening filters; Gradient and Laplacian
+3 | Filtering in the Frequency domain | 10 | Hotelling Transform; Fourier Transforms and properties; FFT (Decimation in Frequency and Decimation in Time Techniques); Convolution; Correlation; Discrete Cosine Transform; Frequency domain filtering
+4 | Image Restoration | 10 | Basic Framework; Interactive Restoration; Image deformation and geometric transformations; Image morphing; Restoration techniques; Noise characterization; Noise restoration filters; Adaptive filters; Linear; Position invariant degradations
+5 | Image Compression | 7 | Encoder-Decoder model; Types of redundancies; Lossy and Lossless compression; Entropy of an information source; Shannon's 1st Theorem; Huffman Coding; Arithmetic Coding; Run length coding
+6 | Image Segmentation | 6 | Boundary detection based techniques; Point; Line detection; Edge detection; Edge linking; Local processing; Regional processing; Hough transform; Thresholding; Iterative thresholding
+
+= CMADSC717T/P
+1 | Introduction |  | Data Scientist's Tool Box; Turning data into actionable knowledge; Introduction to the tools that will be used in building data analysis software; Version control; Markdown; GitHub; Rstudio
+2 | Basics of R Programming in respect to Data Science | 15 | Overview of R; R data types and objects; Reading and writing data; Control structures; Functions; Scoping rules; Dates and times; Loop functions; Debugging tools; Simulation
+3 | Getting and Cleaning Data | 15 | Obtaining data from the web; Basics of data cleaning and making data ―tidy
+4 | Exploratory Data Analysis | 5 | Essential exploratory techniques for summarizing data; Cielen; Arno D. B. Meysman; M. Ali; Introducing Data Science; Rachel Schutt; Cathy O'Neil; "Doing Data Science; Straight Talk from the Frontiline" by Schroff/O'Reilly; Foster Provost
+
+= CMADSC818T
+1 | Understanding Big Data | 10 | What is big data; Why big data; Data!; Data Storage and Analysis; Comparison with Other Systems; Rational Database Management System; Grid Computing; Volunteer Computing; Convergence of key trends; Unstructured data
+2 | NOSQL Data Management | 20 | Introduction to NoSQL; Aggregate data models; Aggregates; Key-value and document data models; Relationships; Graph databases; Schema less databases; Materialized views; Distribution models; Shading
+3 | Basics Of Hadoop | 18 | Data format; Analyzing data with Hadoop; Scaling out; Hadoop streaming; Hadoop pipes; Design of Hadoop distributed file system (HDFS); HDFS concepts; Java interface; Data flow; Hadoop I/O
+4 | Mapreduce Application | 15 | MapReduce workflows; Test data and local tests; Anatomy of MapReduce job run; Classic Map-reduce; YARN; Failures in classic Map-reduce and YARN; Job scheduling; Shuffle and sort; Task execution; MapReduce types
+5 | Hadoop Related Tools | 12 | Hbase; Data model and implementations; Hbase clients; Hbase examples –praxis; Cassandra Cassandra data model; Cassandra examples; Cassandra clients; Hadoop integration; Grunt; Pig data model
+
+= CMADSC819T
+1 | Introduction to Cyber Security | 8 | Cyber Security definition and Concepts; OSI Security Architecture; Security Attacksactive and Passive attack; Security Services; Security Mechanisms; Fundamental Security Design Principles; Cyber Security model
+2 | Cryptography and Digital signature | 12 | Classical Encryption Techniques-Symmetric Cipher Model; Substitution Techniques; Transposition Techniques and Steganography; Public-Key Cryptography and RSA algorithm; Digital Signatures Requirements; Properties and mechanism
+3 | Malicious Software | 10 | Introduction to Malicious Software (Malware); Types of Malware- Viruses; Worms; Spam E-mail; Trojans; Keyloggers; Phishing and Spyware; Propagation of Viruses; Worms and Trojans; Countermeasures
+4 | Firewalls and Intrusion Detection System | 10 | Intruders; Intrusion Detection; Password Management; Need for Firewalls; Firewall Characteristics and Access Policy; Types of Firewalls; Firewall Basing; Firewall Location and Configurations
+5 | Legal and Ethical Aspects | 10 | Cybercrime and Computer Crime; Intellectual Property; Privacy and Ethical Issues
+6 | Introduction to Cyber Law | 10 | Emerging Trends; Cyberspace; Cyber Security awareness and its policies 1; Cryptography and Network Security-Principles and Practice; William Stallings; Cryptogramphy and Network Security; Atul Kahate
+
+= CMADSC820T
+1 | Introduction | 15 | Introduction to Mobile Computing; Spread spectrum -MAC Protocols; SDMA; TDMA; FDMA; CDMA
+2 | Mobile Telecommunication System | 15 | Introduction to Cellular Systems; Services & Architecture; Protocols; Connection Establishment; Frequency Allocation; Routing; Mobility Management; Security; GPRS- UMTS; Architecture
+3 | Mobile Network Layer | 12 | Mobile IP; DHCP; AdHoc; Proactive protocol-DSDV; Reactive Routing Protocols; AODV; Hybrid routing –ZRP; Multicast Routing- ODMRP; Vehicular Ad Hoc networks ( VANET) –MANET Vs VANET; Security
+4 | Mobile Transport and Application Layer | 8 | Overview; Mobile TCP– WAP; Architecture; WTLS; WTA Architecture
+5 | Mobile Platforms and Application | 10 | Mobile Device Operating Systems; Special Constraints & Requirements; Commercial Mobile Operating Systems; Software Development Kit; Android; BlackBerry; Windows Phone; MCommerce; Structure; Pros & Cons

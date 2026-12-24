@@ -1,0 +1,152 @@
+# Units and topics of the papers of wbsu-history. See ../README.md for the format.
+
+= DS-1
+1 | Reconstructing Ancient Indian History (a)Early Indian Notions of History |  | Sources and approaches to ancient Indian history
+2 | Pre-historic hunter-gatherers |  | Pre-historic hunter-gatherers (a) Paleolithic cultures-sequence and distribution; Stone; New developments in technology and economy; Rock art
+3 | Food production |  | Subsistence and patterns of exchange
+4 | The Harappan civilization |  | Origin & antiquity; Settlement patterns; Agrarian base; Craft productions and trade; Religious beliefs and practices; Art and architecture; First urbanization; Problem of urban decline and the late/post-Harappa Cultures
+5 | Cultures in transition (since circa 1500 BCE) |  | Society; Economy; Craft production; Trade; Social structure
+6 | Polity & Religion (since circa 600 BCE) |  | Janapadas and Mahajanapadas; Early monarchical states and gana-sanghas; Rise of Magadhan Empire b Protestant religious movements; Jainism; Buddhism; Ajivikas and other systems
+
+= DS-2
+1 | Human Evolution; Paleolithic, Mesolithic, and Neolithic cultures |  |
+2 | Bronze Age Civilization in Mesopotamia (up to the Akkadian Empire) |  | State structure economy; Social stratification; Religion
+3 | Nomadic groups in Central and West Asia |  | Debate on the advent of iron and its implications
+4 | Polis in ancient Greece |  | Athens and Sparta; Political developments; Peloponnesian War
+5 | Economy, society, and Culture in Ancient Greece |  |
+6 | The Roman Republic, the Principate, and Empire |  | Political institutions and administration
+7 | Economy, society, and Culture in Ancient Rome |  | Economy; Society
+
+= DS-3
+1 | Economy and Society (circa 300 BCE to circa CE 300) |  | Expansion of agrarian economy production relations; Urban growth; North India; Central India; Deccan; Craft Production; Trade and trade routes; Coinage; Social stratification; Class
+2 | Changing political formations (circa 300 BCE to circa CE 300) |  | Mauryan Empire administration; Ashoka's dhamma; Post-Mauryan Polities with special reference to the Kushanas and the Satavahanas
+3 | Towards early medieval India (circa CE fourth century to CE 750) |  | Agrarian expansion; Land grants; Changing production relations; Graded Land rights and peasantry; Problem of urban decline; Patterns of trade; Currency; Urban Settlements; Proliferation of jatis; Changing norms of marriage and property
+4 | Religion, philosophy, and society (circa 300 BCE |  | Consolidation of the Brahmanical tradition; Dharma; Theistic cults(from circa second century BC); Mahayana; Puranic tradition; Beginnings of Tantricism
+5 | Cultural developments (circa 300 BCE |  | Achievements during the Mauryan post-Mauryan; Gupta; Post-Gupta periods; Brief survey of Sanskrit; Pali; Prakrit and Tamil literature; Scientific and technical treatises; Art and architecture; Sculpture
+
+= DS-4
+1 | Decline and fall of the Roman Empire; Different perspectives |  |
+2 | Political developments since 800 CE |  | Charlemagne
+3 | Economic developments in Europe from the 5th to the 14th centuries |  | Emergence of Feudalism; Different theories; Pirenne Thesis b Organization of the feudal system of production; Growth of medieval towns and trade; Technological developments; Crisis of feudalism; Debate
+4 | Religion in medieval Europe |  | Growth of Papacy in Western Christendom; Pope; Gregory VIII and Innocent III; Monasticism; Different Monastic Orders; Benedictines; Cluny; Cistercians
+5 | Patterns of culture; a) medieval thought |  | Scholastic philosophy b the medieval universities; Literature; Twelfth Century Renaissance
+6 | Developments in Central Islamic Lands |  | Tribal background; Ummah; Caliphal state; Rise of Sultanates (b) Religious developments; Origins of shariah; Mihna
+
+= DS-5
+1 | Studying Early Medieval India |  | Historical geography Sources; Texts; Epigraphic and numismatic data Debates on Indian feudalism; Rise of the Rajputs; Nature of the state
+2 | Political Structures |  | Evolution of political structures; Rashtrakutas; Palas; Pratiharas Rajputs and Cholas (b) Legitimization of kingship; Brahmanas and temples; Royal genealogies and rituals (c) Arab conquest of Sindh; Nature and impact of the new set-up; Ismaili dawah (d) Causes and consequences of early Turkish invasions; Mahmud of Ghazni; Shahab-ud-Din of Ghur
+3 | Agrarian Structure and Social Change |  | Agricultural expansion; Crops (b) Landlords and peasants (c) Proliferation of castes; Status of untouchables (d) Tribes as peasants and their place in the Varna order
+4 | Trade and Commerce |  |
+5 | Religious and Cultural Developments |  | Bhakti; Tantrism; Puranic traditions; Buddhism and Jainism; Popular religious cults (b) Islamic intellectual traditions; Al-Biruni; Al-Hujwiri (c) Regional languages and literature (d) Art and architecture; Evolution of regional style
+
+= DS-6
+1 | Transition from feudalism to capitalism |  | Problems and theories
+2 | Early colonial expansion |  | Motives; Voyages and explorations; Conquests of the Americas beginning of the era of colonization; Mining and plantation; African slaves
+3 | Renaissance |  | Social roots; City-states of Italy; Spread of humanism in Europe
+4 | Origins, course, and results of the European Reformation in the 16th century |  |
+5 | Economic developments of the sixteenth century |  | Shift of economic balance from the Mediterranean to the Atlantic; Commercial Revolution; Influx of American silver and the Price Revolution
+6 | Emergence of European state system |  | Spain; France; England; Russia
+
+= DS-7
+1 | Sources for studying/Interpreting the Delhi Sultanate Survey of sources |  | Persian tarikh tradition vernacular histories; Epigraphy
+2 | Sultanate Political Structures |  | Foundation; Expansion and consolidation of the Sultanate of Delhi; Khaljis and the Tughluqs; Mongol threat and Timur's invasion; Lodis; Conquest of Bahlul and Sikandar; Ibrahim Lodi and the battle of Panipat Theories of kingship; Ruling elites; Sufis; Ulama and the political authority
+3 | Regional Political structures |  | Emergence of provincial dynasties; Bahamanis; Vijayanagar and Bengal Consolidation of regional identities; Regional art; Architecture; Literature
+4 | Sultanate Society and Economy |  | Revenue systems; Monetization; Market regulations; Growth of urban centers; Trade and commerce; Indian Ocean trade
+5 | Religion and Culture |  | Sufi silsilas; Chishtis and Suhrawardis; Doctrines and practices; Social roles; Bhakti movements and monotheistic traditions in South and North India; Women Bhaktas; Nathpanthis; Kabir; Nanak and the Sant tradition
+
+= DS-8
+1 | 17th century European crisis |  | Economic; Social and political dimensions
+2 | The English Revolution |  | Major issues; Political and intellectual currents
+3 | Rise of modern science in relation to European society from the Renaissance to the 17th century |  |
+4 | Mercantilism and European economics; 17th and 18th centuries |  |
+5 | European politics in the 18th century |  | Parliamentary monarchy; Patterns of Absolutism in Europe
+6 | Political and economic issues in the American Revolution |  |
+7 | Prelude to the Industrial Revolution |  |
+
+= DS-9
+1 | Sources and Historiography Persian literary culture; translations |  | Literature in regional languages
+2 | Establishment of Mughal rule |  | Babur's invasion of India; Struggle for Empire in North India –significance of Babar and Humayun's reign; Significance of Afghan despotism and rise of Sher Shah to power; His administrative and revenue reforms
+3 | Akbar and Consolidation of Mughal Empire |  | Akbar's Conquests; His Rajput Policy & administrative and religious reforms; Reign of Jahangir; Nurjahanher role in imperial politics; Mughals and the North Western frontier and central Asia; Making of a new imperial system and administration; Mughal nobility; Mansab and Jagir
+4 | Mughal Empire Under Aurangazeb |  | State and religion under Aurangzeb; Issues in the war of success ion; Policies regarding Religious groups and Institutions; Conquests and limits of expansion; Beginning of the crisis; Contemporary perceptions; Agrarian and Jagirdari crises; Revolts; Inland and ocean trade network
+5 | Mughal Art, Architecture & Painting |  |
+6 | Patterns of Regional Politics |  | Rajput political culture and state formation -Rise of Maratha power under Shivaji; Expansion under the Peshwas; Emergence of regional powers; Case studies of Maharashtra; Awadh and Bengal; Bengal Nawabs and the rise of the English East India Company in Bengal; Debate of the 18th Century on the decline of the Mughal Empire
+
+= DS-10
+1 | Foundations of Company's Rule |  | Early contestations between the Dutch; Bengal as the 'British bridgehead'; Company; Bengal Nawabs and the battle of Plassey; Buxar and the grant of Dewani Anglo-Mysore; Anglo-Maratha and Anglo-Sikh relations; Subsidiary alliance and the Doctrine of Lapse
+2 | Legitimization of Company's rule in India |  | Regulating Act; Pitt's India Act; Charter Acts of 1813; Military; Police and Educational Reforms
+3 | Rural Economy and Society |  | Land revenue systems; Permanent settlement; Rayatwari and Mahalwari Commercialization of agriculture and indebtedness; Rural society; Change and continuity; Famines
+4 | Trade and Industry De industrialization |  | Trade and fiscal policy; Drain of Wealth; Growth of modern industry
+5 | Renaissance and Reforms |  | Bengal Renaissance and Socio-religious Reforms; Rammohan Roy (Brahma Samaj); Young Bengal; Vidyasagar and others; Educational Reforms initiated by the Company
+6 | Popular Resistance Santhal uprising (1855-57); Sanyasi Uprising |  | Popular Resistance Santhal uprising (1855-57); Sanyasi Uprising; KolBhumijuprisisng; Wahabi Faraizi and Santhal Uprising; Revolt of 1857; Causes and nature
+
+= DS-11
+1 | The French Revolution and its European repercussions |  | Crisis of Ancien regime; Political social; Aristocratic Revolt and the consolidation of the Third Estate; Constituent Assembly; Radicalization of the Revolution; Reign of Terror and the Thermedorian reaction; Social base of the Revolution- Sans culottes; Peasants and women; Directory and its achievements and failures
+2 | Napoleon Bonaparte and the French Revolution |  | Rise of Napoleon; Napoleonic reforms; Napoleonic Empire and Europe Fall of Napoleon; Continental System; Spanish Ulcer; Moscow campaign; Assessment of Napoleon; Character of the French Revolution; Impact of French Revolution on Europe and abroad
+3 | Restoration and Revolution (1815-1848) Vienna Congress |  | Concert of Europe; Metternich; System Greek War of Independence; Revolution of 1830 &1848; & their Impact
+4 | Industrialization and socio economic transformation Industrial Revolution; Definition |  | Characteristics; Pre Industrial society; Industrial Revolution in Britain; Impact on society; Economy and polities; Industrialization in the continents; Case study of France; Germany and Russia; Emergence of working class and its movements; Early Utopian socialist thoughts
+5 | Age of Nationalism Unification of Italy and Germany Specificities of economic |  | Development; Political and administrative re organization; Italy and Germany The second Empire in France and Louis Napoleon; Crimean War; Treaty of Paris; Balkan Nationalism VII; Imperial Expansion; Bismarck's diplomacy and the new balance of power; Kaiser William II and Welt Politik; New course in German foreign policy
+
+= DS-12
+1 | The aftermath of 1857 |  | Queen's Proclamation; Indigo rebellion; Deccan Riots; Growth of the new middle class; Age of associations; Aligarh movement; Arya and the PrarthanaSamaj
+2 | The early phase of Indian Freedom Movement |  | Historiography of Indian Nationalism; Birth of Indian National Congress; Moderates and the Extremists; Partition of Bengal; Swadeshi movement; Muslim League; Morle Minto Reforns; Revolutionaries in India and abroad; Lucknow pact
+3 | The Gandhian era |  | Gandhi's rise to power; Rowlatt Satyagraha; Montagu Chelmsford reforms; Khilafat and Non-co-operation movement; Swarajya party; Poona Pact; Civil Disobedience Movement; Quit India Movement
+4 | Towards freedom |  | Government of India Act 1935; Rise of the leftist movements; Peasant and Working class movements; Cripps Mission; Subhas Bose and INA; RIN mutiny; Wavell Plan; Cabinet Mission; Tebhaga and Telengana movements
+5 | Communal Politics and Partition of India |  | Demand for Pakistan; Lahore session of the Muslim League; Rise of Hindu Mahasabha and the RSS; Akali Dal; Partition and its consequences
+
+= DS-13
+1 | The Nehru era |  | Internal policy between 1947 to 1964movements for social justice; New constitution; Integration of the princely states; Growth of parliamentary democracy; Five years' plan
+2 | Towards Independence and Emergence of the New State Government of India Act |  | Negotiations for Independence and Popular Movements
+3 | Partition |  | Riots and Rehabilitation
+4 | Making of the Republic The Constituent Assembly |  | Drafting of the Constitution Integration of Princely States
+5 | Indian Democracy at Work c1950 |  | Region; Caste and Religion; Electoral; Politics and the Changing Party System; Regional Experiences India and the World; Non Aligned Movement; Economy; Planned Economy; Industry and Labour Science and Education; Movements and Legislation
+
+= DS-14
+1 | Challenges to the new European order |  | Consolidation and Development of power of the Soviet State; French search for security; Rise of Fascism in Italy and Nazism in Germany; World Economic depression of 1929; Crisis of the Inter War European Order
+2 | The Road to 2nd World War; Germany's aggressive foreign policy |  | Road to 2nd World War; Germany's aggressive foreign policy; Role of the war; Economy; Spanish civil war; Mussolini's foreign policy and Abyssinian crisis; Formation of the Rome Berlin Tokyo Axis; Grand Alliance and the Second World War; Impact of the War
+3 | United Nations Organization |  | Origin and functions
+4 | Cold War and the emergence of bipolar politics |  | Rise of Communist China; Cold War in Asia; Korea; Cuba; Vietnam; Middle East; Third World and Non Aligned Movement
+5 | Détente and disintegration of the Soviet Bloc |  | Iranian Revolution; Afghanistan in turmoil
+6 | Globalization and its impact |  | Rise of Terrorism
+
+= DS-15
+1 | Pre-colonial China |  | Nature and structure of the traditional Chinese society; Peasantry and gentry; Government bureaucracy and central control; Confucian value system; China's pre-modern economy
+2 | Anglo Chinese relations till the Opium War |  | Tribute system; Canton trade and its collapse; First & Second Opium Wars—the unequal treaties; Financial Imperialism; Open Door policy
+3 | Rebellion, Restoration and Nationalism |  | Taiping Rebellion; Causes; Nature and failure; Tung- Chih Restoration; Hundred Days' Reform and the Self –Strengthening Movement; Boxer Uprising; Background and causes; Nature and significance; Role of Dr Sun Yat- Sen; Principles and polities
+4 | Nationalism in China |  | Emergence of the Republic and Yuan Shih Kai; Warlordism; May 4th Movement; Origin; Nature and significance
+5 | The Kuomintang and the Nationalist government |  | Rise of the Kuomintang Party; Political crisis in the 1920s; First United Front; Chiang Kai-shek; KMT-CCP conflict; Ten Years of Nanking Government
+6 | The Communist Victory in China |  | Background of the foundation of the Communist; Party; CCP under Mao Tse-tung; Making of the Red Army; Second United Front; Long March; Yenan experiment; Chinese Revolution (1949); Ideology; Causes and significance
+
+= DS-16
+1 | Pre-Meji Japan (a) Tokugawa Shogunate |  | Feudal society and the government; Shintoism (b) Economic condition; Encounter with the West; Perry Mission; Opening of the Japan to the west; Crisis and fall of the Shogunate
+2 | Meiji Restoration (a) Causes and nature of Restoration |  | Transformation of Japan; Process of modernization; Meiji Constitution
+3 | Expansion of Japan up to the First World War (a) Sino–Japanese war (1894-95) |  | Anglo-Japanese Alliance (1902); Contest for Korea and the Russo-Japanese war (1904-05); Japan and the First World War
+4 | Rise of modern Japan |  | Process of modernization; Social; Military; Political and educational; Popular and democratic movement; Rise of Political Parties; Abolition of feudalism and economic growth; Industrialization and the role of the state; Zaibatsu
+5 | Imperial Japan |  | Japan and World war I; Twenty-one Demands; Washington; Conference; Manchurian crisis; Role of the League of Nations; Failure of the Democratic system and the rise of militarism in the 1930s and the 1940s
+6 | Japan and World War II |  | Japan's bid for supremacy and defeat; Post war Japan under General Douglas MacArthur
+
+= DS-19
+1 | Bengal under the Nawabs |  | Rise of British power in Bengal; Nature of the 'Plassey; Revolution'
+2 | Grant of Diwani and Dual Administration |  | Administrative evolution (1772-1833)
+3 | Internal trade and European commercial activities |  | Agency Houses; Drain of Wealth
+4 | Famine of 1770 |  | Background and impact on rural society and economy
+5 | Revenue systems |  | Origins and impact of the Permanent settlement; Zamindars; Jotedars and peasants
+6 | Impact of western ideas and education |  | Christian missionaries and utilitarians; Social and religious reform; Rammohun Roy; Derozio and Vidyasagar
+7 | Revivalist and protest movements |  | Farazi and Wahabi movements; Fakir & Sannyasi revolts; Rangpur uprising; Indigo revolt and Pabna uprisings; Bengal during the Revolt of 1857
+8 | Growth of political consciousness and associations in Bengal |  | Bengal and the Indian; National Congress (1885-1905); Background to the Partition of Bengal (1905)
+
+= DS-20
+1 | Rise and growth of Extremist politics in Bengal |  | Partition of Bengal and the Swadeshi movement; National education and industrial enterprise; Revolutionary movement till 1915
+2 | Birth of Muslim League (1906) and the growth of Muslim politics |  |
+3 | Gandhian movements in Bengal from Noncooperation to Quit India |  |
+4 | Leftist politics and M.N |  | Swarajya Party; Reform of 1935; Krishak Praja Party; Muslim League and Hindu Mahasabha in Bengal; Subhas Chandra Bose; Forward Bloc and the INA
+5 | Peasant and working class movements in Bengal |  | Women's movements; Caste movements
+6 | Post War Bengal |  | Famine of 1943; Communal politics and communal riots; Great; Calcutta Killings and Noakhali riots; Freedom and Partition of Bengal
+
+= DS-21
+1 | Partition of India and the Birth of West Bengal |  | Refugee influx; Rehabilitation and assimilation
+2 | Bidhan Chandra Roy and the reconstruction of West Bengal |  |
+3 | Popular movements in Calcutta |  | Teachers' Movement; Tram Workers' Movement; Student; Movement
+4 | Rise and growth of leftist politics in West Bengal |  |
+5 | Food Crisis and Food Movements in West Bengal |  |
+6 | Naxalite Movement |  | Origins; Growth; Limitations and legacies
+7 | Transition in West Bengal politics |  | Rise of Left Front to Power; Land Reforms and Panchayati Raj System

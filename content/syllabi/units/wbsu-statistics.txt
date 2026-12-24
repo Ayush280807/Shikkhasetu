@@ -1,0 +1,113 @@
+# Units and topics of the papers of wbsu-statistics. See ../README.md for the format.
+
+= STSDSC101T/P
+1 | Statistical Data | 12 | Statistics; Definition and scope; Concepts of statistical population and sample; Data; Quantitative and qualitative; Cross-sectional and time-series; Discrete and continuous; Scales of measurement; Nominal; Ordinal
+2 | Univariate Data Analysis | 15 | Measures of Central Tendency; Mean; Median; Mode; Measures of Dispersion; Range; Mean deviation; Standard deviation; Coefficient of variation; Gini's Coefficient
+3 | Introduction to Probability | 18 | Introduction; Random experiments; Sample space; Events and algebra of events; Definitions of Probability; Classical; Statistical and axiomatic; Probability space and different properties of probability function; Conditional Probability; Laws of addition and multiplication
+
+= STSDSC202T/P
+1 | Bivariate Data Analysis | 12 | Bivariate data; Scatterdiagram; Simple correlation; Linear regression; Principle of least squares; Fitting of polynomial and exponential curves; Correlation ratio; Correlation index; Intra-class correlation
+2 | Categorical Data Analysis | 12 | Analysis of Categorical Data; Contingency table; Independence & association of attributes; Ideas of complete and absolute association; Yule's measures of association and colligation; Cramer's measure of association; Odds-ratio
+3 | Random Variables & Standard Discrete and Continuous Probability | 21 | Distributions-I; Random Variables; Definition of discrete and continuous random variables; Cumulative distribution function (c.d.f.) and its properties (without proof); Expectation and Variance; Standard discrete probability distributions I; Discrete Uniform; Binomial; Poisson; Standard continuous probability distributions I
+
+= STSDSC303T
+1 | Background on Real Analysis | 18 | Basic set theory; Countability of a set and related results; Countability; Supremum and infimum of a set; Concept of function; Equivalent set; Basic theorems on real numbers; Density property; Completeness property; Archimedeanproperty
+2 | Sequence and Series of Real Numbers | 32 | Sequence of real numbers and their convergence; Limits of sequences; Cauchy'sgeneral principle of convergence; Cauchy's first theorem on limits; Monotonic sequences; Monotone convergence theorem of sequence; Squeeze theorem; Concept of subsequences; Bolzano-Weierstrass theorem; Limit superior and limitinferior of a bounded sequence
+
+= STSDSC404T/P
+1 | Vector & Matrix | 25 | Vector and vector spaces; Vectors defined on Euclidean space; Definition of nullvector; Sum and inner product of two vectors; Linear dependence and independence of vectors; Spanning set; Basis and dimension of a subspace; Norm of a vector; Orthogonal and orthonormal vectors; Gram-Schmidt orthogonalization
+2 | Rank of Matrix | 20 | Rank of a matrix; Row-rank; Column rank and rank of a matrix; Echelon matrix and rank determination; Rank inequalities; Rank factorization; Null space and nullity of a matrix; Sylvester's and Frobenius inequality; Idempotent matrix and projector; Solution of equation and elementary concept of g-inverse of a matrix
+
+= STSDSC405T/P
+1 | Sampling Distribution | 20 | Distribution of functions of random variables (using transformation); Reproductive properties; Illustration through standard discrete and continuous distributions; Definition and derivation of Chi-square distribution; T-distribution; Fdistribution; Nature of p; Curve for different degrees of freedom; Mean; Variance
+2 | Unbiasedness | 8 | Elementary concepts; Family of distributions; Labelling parameter; Parametric space; Random sample; Statistic; Equivalent statistic; Estimator and estimate; Mean square error; Unbiased estimator and its properties
+3 | Best Choice of Estimator | 17 | Sufficiency; Factorization theorem; Minimal sufficiency; Completeness; Complete-sufficient statistic; Role of exponential family of distribution in finding complete-sufficient statistic; Ancillary statistic; Basu's theorem; UMVUE
+
+= STSDSC406T/P
+1 | Moments and Inequalities | 8 | Illustrations and properties; Univariate transformations through c; Derivation of moments; Probability Inequalities; Markov and Chebyshev
+2 | Generating Functions | 10 | Probability generating function; Moment generating function; Cumulant generating function and characteristic function; Uniqueness and inversion theorems (without proof) along with applications
+3 | Standard Univariate Discrete and Continuous Probability Distributions |  | II & Bivariate Distributions; Univariate Discrete un distributions-II; Geometric; Negative binomial and Hypergeometric; Univariate Continuous distributions II; Cauchy; Beta; Gamma; Lognormal; Logistic
+
+= STSDSC407T/P
+1 | Simple Random Sample | 15 | Concept of population and sample; Complete enumeration versus sampling; Sampling and nonsampling errors; Types of sampling; Non-probability and probability sampling; Basic principles of sample survey; Simple random sampling with and without replacement; Definition and procedure of selecting a sample; Estimates of population mean; Total and proportion
+2 | Stratified and Systematic Sampling | 18 | Stratified random sampling; Technique; Estimates of population mean and total; Variances of these estimates; Proportional and optimum allocations and their comparison with SRS; Estimation of gain in precision; Systematic Sampling
+3 | Other Sampling Methods | 12 | Cluster sampling (equal-size clusters only) estimation of population mean and its variance; Concept of sub-sampling; Two-stage sampling; Estimation of Population mean and variance of the estimate; Comparison between two-stage; Cluster and uni
+
+= STSDSC508T/P
+1 | Introduction to Hypothesis Testing | 15 | Elements of hypothesis testing; Null and alternative hypotheses; Simple & composite hypotheses; Critical region; Type I and type II errors; Level of significance; Size; Power; P-value; Exact tests
+2 | Construction of Tests | 20 | Test function; Randomized and non-randomized tests; Most powerful (MP) test; Uniformly most powerful (UMP) test; Likelihood ratio tests; Properties of likelihood ratio tests (without proof)
+3 | Confidence Interval and Sequential Analysis | 10 | Interval Estimation; Confidence intervals; Concepts of Uniformly Most Accurate (UMA) confidence sets; Uniformly Most Accurate Unbiased (UMAU) confidence sets; Relationship with tests of hypotheses; Sequential Analysis; Stopping variables; Sequential Tests; Wald's equation for ASN; SPRT and its properties –fundamental identity
+
+= STSDSC509T/P
+1 | Basics of Linear Modeling | 10 | Inference and prediction; Difference between parametric and nonparametric approaches; Review of simple linear regression and its properties; Extension of linear regression; Polynomial regression; Multiple regression; General Linear Model; Introduction and examples; Use of dummy variables; Different types of linear models and their parameter interpretations
+2 | Gauss-Markov set-up | 15 | Estimability of linear parametric functions; Method of least squares; Gauss-Markov Theorem; Estimation space and error space; Estimation of error variance; Fundamental theorems on least squares (statements only); Tests of General Linear Hypotheses (statements only); Classification of linear models
+3 | Regression model and its diagnostic checking | 20 | Fitting of multiple regression model; Model accuracy checking; Checking the linear relation between study and explanatory variables; Residual analysis-standardized residual; Studentized residual; R-student; Residual plot; Normal probability plot; Partial regression and partial residual plot; Outlier detection based on R-student
+
+= STSDSC510T
+1 | Eigen values and Quadratic form | 18 | Eigenvalues and eigenvectors; Definition of eigenvalues and eigenvectors; Matrix polynomial; Caley Hamilton theorem and its application; Eigenspace; Geometric and algebraic multiplicity of eigenvalues; Spectral decomposition theorem with application; Quadratic form; Quadratic form and its classification; Important properties of positive definite and non-negative definite matrix
+2 | Riemann and Improper Integral | 15 | Reimann Integration of Real-valued Functions; Darboux approach; Improperintegrals; Convergence of integrals; Simple tests; Beta and gamma integral
+3 | Sequence and Series of Functions | 22 | Pointwise and uniform convergences; Simple tests; Weierstrass M-test; Power series; Radius and interval of convergence; Basic properties of power series
+4 | Functions of Several Variables | 20 | Functions on several variables; Constrain optimization using Lagrange's multipliers; Double and multiple integrals; Fubini's theorem; Change of variables; Concept of Jacobian
+
+= STSDSC511T/P
+1 | Quality and Control Chart | 20 | Dimensions of quality; Historical perspective of quality control and improvements starting from World War II; Historical perspective of Quality Gurus and Quality Hall of Fame; Quality system; X-bar & R-chart; X-bar & s-chart; Control charts for attributes; Np-chart; P-chart
+2 | Sampling Inspection Plan for Attributes | 15 | Principle of acceptance sampling plans; Single and Double sampling plan their OC; LTPD; AOQL; ATI functions with graphical interpretation; Use and interpretation of Dodge andRomig's sampling inspection plan tables
+3 | Introduction to Six Sigma | 10 | Overview of Six Sigma; Lean Manufacturing and Total Quality Management (TQM); Voice of customers (VOC); Importance and VOC data collection; Critical to Quality (CTQ); Introduction to DMAIC using one case study; Define Phase; Measure Phase; Analyse Phase; ImprovePhase and Control Phase
+
+= STSDSC612T/P
+1 | Time Series Data | 15 | Introduction to time series data and application of time series from various fields; Components of a time series (trend, cyclical and seasonal patterns, random error); Estimation of trend by free hand curve method; Method of semi averages; Method of moving averages; Fitting various mathematical curves and growth curves; Effect of elimination of trend on other components of the time series; Estimation of seasonal component by method of simple averages; Ratio to trend; Ratio to moving average and link relative method
+2 | Stochastic Processes | 10 | Introduction of stochastic process and stationary process; Markov Chains; Definition of Markov Chain; Examples including 2-state chain; Random walk; Transition probability matrix; Higher order transition probabilities; Order of a Markov chain; Markov chain as graphs; Classification of states of a Markov Chain
+3 | Time Series Model, Estimation and Forecasting | 20 | Time Series as a Stochastic Process; Stationary time series; Weak stationarity; Autocorrelation function and correlogram; Some special processes; Moving-average (MA) process and Autoregressive (AR) process of orders one and two; PACF and their graphical use in guessing the order of AR and MA processes; Estimation of the parameters of AR and AR; Yule-Walker equations; Introduction to ARMA and ARIMA models
+
+= STSDSC613T/P
+1 | Limit Theorems | 18 | Convergence in probability; Convergence in distribution; Convergence in r mean; Almost sure convergence; Relation between these of convergences; Associate theorems; Weak Laws of Large Numbers (WLLN); Strong Laws of Large Numbers (SLLN) and their applications; Khinchini's WLLN; Kolmogorov's SLLN (without proof)
+2 | Standard Errors of Statistics and Variance Stabilization | 12 | Delta method and Cramér-Wold device; Derivation and uses of large sample standard error of sample moments; Standard deviation; Coefficient of variation; & measures; Correlation coefficient; Regression coefficient; Asymptotic distribution ofsample quantiles; Variance stabilizing transformation of Statistic; Derivation
+3 | Consistency | 15 | Asymptotic efficiency; CAN and BAN estimators
+
+= STSDSC614T/P
+1 | Introduction and Measures of Mortality | 20 | Demographic events and processes; Sources of population data; Census and registration; Errors incensus and registration data; Rates and ratios of vital events; Crude death rate (CDR); Specific death rate (SDR); Infant mortality rate (IMR) and Standardized death rates; Life (Mortality) tables; Assumption
+2 | Measures of Fertility | 13 | Crude Birth Rate (CBR); General Fertility rate (GFR); Specific Fertility rate (SFR) and total Fertility rate (TFR); Measurement of population growth; Crude rates of natural increase; Pearl's Vital index; Gross Reproduction Rate (GRR) and Net reproduction rate (NRR)
+3 | Estimation | 12 | Population estimation; Projection and Forecasting; Use of AP and GP methods for population estimates; Fitting of population curve for population forecasting using Rhode's method
+
+= STSDSC615T/P
+1 | Introduction to Random Vector | 12 | Random Vector; Probability mass/density functions; Distribution function; Mean vector and Dispersion matrix; Marginal and Conditional distributions
+2 | Multivariate Distributions and Applications | 15 | Multinomial Distribution; Multivariate Normal distribution and its properties; Sampling distribution for mean vector and variance-covariance matrix (Statement only); Multiple and partial correlation coefficients and their properties; Population principal components; Principal components obtained from standardized variables; Principal components for covariance matrix with special structures; Summarizing sample variation by principal components; Number of principal components; Interpretation of sample principal components
+3 | Nonparametric Inference | 18 | Nonparametric Tests; Introduction and concept; Nonparametric location problem and scale problem; Simple linear rank statistics; Score functions; Test for randomness based on total number of runs; Empirical distribution function; Kolmogorov Smirnov test for one sample and two samples; Sign tests one sample and two samples; Signed rank test
+
+= STSDSC716T/P
+1 | Analyses of Variance and Covariance | 15 | Hypothesis testing in the case of simple and multiple regression models; Tests for parallelism and identity; Linearity in regression models; Random; Mixed-effect models
+2 | Experimental Designs and Models | 15 | Experimental designs; Role and historical perspective; Terminologies; Experimental unit; Basic principles; Uniformity trials; Fertility contour maps; Choice of size and shape of plots and blocks; Completely Randomized Design (CRD); Randomized Block Design (RBD)
+3 | Factorial Experiments | 15 | Advantages; Notations and concepts of factorial experiments; Design and analyses; Total and partial confounding; Construction of one-half and one-quarter fractions of factorial experiments
+
+= STSDSC717T/P
+1 | Numerical Analysis | 20 | Approximation of numbers and functions; Absolute and Relative errors; Interpolation; Polynomial approximation; Weierstrass Theorem (Statement); Difference Table; Error terms; Numerical Integration; Trapezoidal and Simpson's 1/3rd rules; Numerical solution of equations
+2 | Statistical Computing | 25 | Brief look at some popular approaches (no mathematical justification needed); Simulating a coin toss; Die roll and a card shuffle; CDF inversion method; Simulation from standard distributions; Finding probabilities and moments using simulation; Monte Carlo integration; Basic idea of importance sampling; (MCMC not included); Generating from Binomial and Poisson distributions
+
+= STSDSC818T/P
+1 | Index Numbers and National accounts | 20 | Index Numbers; Price; Quantity and value indices; Choice of weights; Various formulae and their comparisons; Tests of index numbers; Fisher's ideal index number; Chain Index Number; ConsumerPrice Index; Wholesale Price index & Index of industrial Productionmethods of construction and uses
+2 | Measurement of poverty and inequality and Social Statistics | 20 | Measurement of poverty and inequality; Desirable properties and different descriptive measures including Gini's coefficient; Lorenz curve; Use of Pareto and Log Normal distributions; Measures ofunemployment; Comparative Social Statistics; Indices related to human development and gender disparity
+3 | Official statistical | 5 | Present official statistical system in India; Methods of collection of official statistics; Reliability and limitations; Role of Ministry of Statistics and Program Implementation (MoSPI)
+
+= STSDSC819T/P
+1 | Analyzing Contingency Tables | 17 | Measures of variability; Measures of association using variability; Simpson's paradox; 𝑘 × 𝑙 contingency table; Kendall's 𝑟 and 𝑟𝑏; Goodman Kruskal's 𝛾
+2 | Generalized Linear Model | 18 | Components of a generalized linear model; Random component; Systematic component; Link function; Generalized linear model for binary data; Logistic and probit regression model; Multiple logistic regression; Model fitting by using score function; Multicategory Logit models; Latent variable approach
+3 | Models for contingency table | 10 | Log linear model of independence for two-way table; Interpretation of the parameters in independence model; Saturated model for two-way table; Loglinear-logistic connection
+
+= STSDSC820T/P
+1 | Non-stationary Financial Time Series Data | 16 | Recapitulation of Stationary Time Series Analysis; Strongly and weekly Stationary processes; Ergodicity; Stationarity of time series and its importance in analysis; Wald Decomposition; Correlogram; ACF and PACF; MA and ARMA model; Stationarity and invertibility conditions; Fitting of AR
+2 | Volatility, its Characteristics & Modelling | 16 | Concept of volatility; Volatility clustering; Conditional heteroscedasticity; Volatility modelling and forecasting; ARCH; GARCH; E-GARCH models and their illustrative applications in real data and associated forecasting
+3 | Asset Portfolio Risk Measure & CAPM | 10 | Definition of risk; Value at Risk (VaR) as a quantile measure of risk; Parametric and nonparametric approaches to VaR estimation; Expected Shortfall; Density forecasting of risk using ARCH models; Risk measure; Real data applications; Capital asset pricing model (CAPM); Share price; Modern portfolio theory
+
+= STSDSC821T/P
+1 | Introduction | 25 | Elements of decision theory; Preliminary ideas of decision rules; Loss and risk; Overview and comparison of two paradigms; Classical statistical analysis and Bayesian analysis; Relative advantages and disadvantages; Motivation for choice of different priors; Bayesian Inference; Estimation; Testing
+2 | Applications | 20 | Hierarchical Bayes; Hierarchical Bayesian shrinkage and Bayesian estimation; Empirical Bayes estimation (with examples); James-Stein estimator; Comparison of Hierarchical vs. Empirical Bayes
+
+= STSDSC822T/P
+1 | Introduction and Heteroscedasticity | 10 | Comparing mathematical and econometric model with illustrative examples; Consumption and production function; Stages of econometric methodology; Review of simple linear regression model; Nature of heteroscedasticity; Illustrative examples; OLS method under heteroscedasticity and its consequences; Detecting heteroscedasticity; Residual plot; Glejser test
+2 | Autocorrelation | 15 | Nature of autocorrelation; Illustrative examples; OLS method under autocorrelation; AR model; Detecting autocorrelation; Residual plot; Runs test; Durbin-Watson test
+3 | Multicollinearity | 20 | Nature of multicollinearity; Illustrative examples; OLS method under perfect multicollinearity and its consequences; Detecting multicollinearity; Thumb rules based on R; Pair-wise and partial correlations; Remedial measures via more data; Dropping and transformation of variables
+
+= STSDSC823T/P
+1 | Preliminary Topics and censoring | 15 | Survival Analysis; Functions of survival times; Survival distributions and their applications; Exponential; Gamma; Weibull; Lognormal; Censoring Schemes; Type I; Type II and progressive or random censoring with biological examples
+2 | Testing and model fitting | 15 | Log rank test; Introduction to Cox Proportional Hazard (PH) regression; Model diagnostic checking; Accelerated failure time (AFT) model; Competing risk theory; Gray's test and Fine-Gray model
+3 | Clinical Trials | 15 | Ethics; Masking and blinding; Phases; Multicenter trials; Randomized control trial; Dose-Response study; Discussions of different historical clinical trials

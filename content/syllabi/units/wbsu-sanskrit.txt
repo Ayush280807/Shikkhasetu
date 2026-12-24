@@ -1,0 +1,92 @@
+# Units and topics of the papers of wbsu-sanskrit. See ../README.md for the format.
+
+= SANDSC101T
+1 | Metre(Chandomanjari) |  | Padya; Vritta; Akshara; Gana; Laghuguruvyavastha; Yati; Selected Metres- Indravajra; Upendravajra; Upajati; Bhujaṅgaprayata
+
+= SANDSC202T
+1 | (History of Classical Sanskrit Literature.) |  | Pre Kalidasa; Kalidasa& Post Kalidasa era; Important prose romances and fables (i) Subandhu; Dandin; Bana (ii)Panchatantra; Hitopadesha; Vetalapanchavimshatika; Siṁhasanadvatrimshika; Purushapariksha; Shukasaptati
+2 | (History of Technical and Scientific Sanskrit |  | Literature
+
+= SANDSC303T
+1 | Kāvyālaṁkārasūtravṛtti |  | Prathamādhikaraṇam
+2 | Sāhityadarpaṇa, Chapter 6 |  | Rūpaka; Nāṭaka; Mahākāvya; Dṛśya and śravya kāvya; Khaṇḍakāvya; Kathā and ākhyāyikā
+3 | Sāhityadarpaṇa, Chapter 10 |  | Anuprāsa; Yamaka; Śleṣa; Upamā; Rūpaka; Sandeha; Bhrāntimān; Apahnuti; Utprekṣā; Atiśayokti
+
+= SANDSC404T
+1 | Svapnavasavadattam |  |
+2 | Raghuvamsham |  | (Canto-I) 20; Continuous; Evaluation
+
+= SANDSC405T
+1 | Abhijnanashakuntalam |  |
+2 | Shukanasopadeshah |  | Continuous; Evaluation
+
+= SANDSC406T
+1 | Rajavahanacharitam |  |
+2 | Kiratarjuniyam–(Canto I) |  | Continuous; Evaluation
+
+= SANDSC407T
+1 | Manusaṁhitā, Chapter 7 |  |
+2 | Yājñavalkyasaṁhitā |  | Vyavahārādhyāya
+3 | Kauṭilīyārthaśāstra |  | Vinayādhikaraṇa
+
+= SANDSC508T
+1 | Vaiyakaranasiddhantakaumudi |  | Achsandhiprakaranam
+
+= SANDSC509T
+1 | Bramhana |  | Manumatsyakathā; Shatapathabrahmanam; Suklayajurvedah; Rudradhyayah(1to 20 Mantras)
+2 | Vedic Grammar |  | Declensions (Shabdarupa); Subjunctive Mood (leṭ); Gerunds (ktvarthaka, Tumarthaka); Vedic Accent and Padapatha; Difference between Vedic & Classical Sanskrit
+
+= SANDSC510T
+1 | Mahabhaṣyam |  | Pashpashahnikam
+2 | Linguistics |  | Paninian Grammar; Formation of Subantas; Continuous 5 4 + 1 Evaluation
+
+= SANDSC511T
+1 | Ajantapumliṅgaprakaranam |  |
+2 | Tinantaprakaranam (Vaiyakaranasiddhantakaumudi) |  | Bhu&edhdhatu (lat& lit only)
+3 | Krityapratyas |  |
+
+= SANDSC612T
+1 | Karakaprakaranam |  |
+2 | Samasaprakaranam |  | (Laghusiddhantakaumudi)
+
+= SANDSC613T
+1 | Niruktam |  | (Chapter – I)
+2 | Brihadaranyakopanishad |  | Chapter; Bramhanas
+3 | Ishopanishad |  |
+
+= SANDSC614T
+1 | Tarkasamgrahah |  |
+2 | Vedantasarah |  |
+
+= SANDSC615T
+1 | Kāvyaprakāśa |  | Ullāsa 1 and 2
+2 | Daśarūpaka |  | Chapter 1
+
+= SANDSC716T
+1 | Hymns from Rigveda |  | Purushasuktam; Hiranyagarbhasuktam; Nasadiyasuktam
+2 | Hymns from Atharvaveda |  | Prithvisuktam; Kalasuktam
+3 | Rigvedabhashyabhumika by Sayana |  | Indian Epigraphy; Paleography and Continuous 5 4 + 1 Evaluation; Chronology Home; Paleography and Chronology
+
+= SANDSC717T
+1 | Paleography |  | Antiquity of the Art of Writing; Writing Materials; Inscribers and Library; Introduction to Ancient Indian Scripts
+2 | Chronology |  | General Introduction to Ancient Indian Chronology; System of Dating the Inscriptions (Chronograms); Main Eras used in Inscriptions; Vikrama Era; Shaka; Era and Gupta Era
+
+= SANDSC818T
+1 | Dhvanyāloka |  | Uddyota 1
+2 | Nāṭyaśāstra |  | Chapter 1
+3 | Bhāratavivekam |  |
+
+= SANDSC819T
+1 | Samkhyakarika (Karikas 1 to 39) |  |
+2 | Patanjalayogasutram (samadhipadah -Sutras 1 |  |
+3 | Arthasamgrahah |  | Laugakshibhaskara
+
+= SANDSC820T
+1 | Vedic Metre |  | Pingala's Chandasutra (Vaidikachandaprakriya) (1 to 3 Chapter)
+2 | Ashvalayanashrautasutram(Chapter |  |
+3 | Rikpratishakhyam (Patala |  | Paninian Grammar; Application & 50 5 4 + 1 50 100; Philosophy
+
+= SANDSC821T
+1 | Ravanavadham (Canto |  |
+2 | Matvarthiyapratyayas & Stripratyayas |  |
+3 | Vakyapadiyam (brahmakandam) |  | MINOR DISCIPLINE COURSES Other than Sanskrit as Major Discipline Specific Core Course

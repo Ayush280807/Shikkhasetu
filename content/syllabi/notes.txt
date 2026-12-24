@@ -1,0 +1,16 @@
+# What a student should know about one syllabus: course = text. It stands under the list of its papers.
+
+cu-physics = The document is a revision of 2025, so earlier batches may have had small differences.
+cu-history = The document is a revision of 2025, so earlier batches may have had small differences. It gives the written paper 75 marks, three questions of 5 and three of 20 marks, and the tutorial 25.
+cu-microbiology = The document is a revision of 2025, so earlier batches may have had small differences.
+cu-computer-science = The university published this syllabus in several documents. The papers of semesters 3, 4 and 8 could not be found.
+cu-environmental-science = The official document only lists the papers.
+cu-psychology = The official document only lists the papers and prints no codes. The codes used here, such as S1-1, only give the semester and the place in the list.
+cu-physiology = Written for the batches of 2023 and 2024.
+cu-chemistry = The document prints the question pattern of each paper on its last pages.
+cu-economics = The document prints the question pattern of each paper on its last pages.
+cu-mathematics = The document prints the question pattern of each paper.
+wbsu-political-science = The document is a revision of 2025, so earlier batches may have had small differences.
+wbsu-history = The document is a revision of 2026, so earlier batches may have had small differences.
+wbsu-geography = The document is a revision of 2026, so earlier batches may have had small differences.
+wbsu-commerce = The document prints the question pattern of each paper on its last pages.

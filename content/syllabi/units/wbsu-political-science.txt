@@ -1,0 +1,203 @@
+# Units and topics of the papers of wbsu-political-science. See ../README.md for the format.
+
+= PLSDSC101T
+1 | Meaning of the Political |  | What is Political Theory?; Political Theory and Political; Practice
+2 | Sovereignty |  | Monism and Pluralism
+3 | Nation and State |  | Social Contract Theory
+4 | Power and Authority |  | Types and Linkages
+5 | Rights, Law, Liberty, Equality |  | Meanings and Inter-relationships
+6 | Justice |  |
+7 | Democracy |  | Liberal; Deliberative and Participatory Models of Democracy (David Held)
+8 | Citizenship |  | Nature and Types; Multicultural Citizenship
+
+= PLSDSC202T
+1 | Evolution of the Indian Constitution |  | Constitutional Assembly; Preamble
+2 | Citizenship |  | Fundamental Rights and Duties; Directive Principles of State Policy
+3 | Indian Federalism |  | Union; State Relations
+4 | Constitutional Amendment |  |
+5 | Union Executive |  | President; Vice-President; Prime Minister; Council of Ministers election; Position; Functions (Emergency Powers and relationship between Prime Minister and President)
+6 | Union Legislature |  | Rajya Sabha; Lok Sabha; Organisation; Functions; Lawmaking procedure; Parliamentary Procedure; Privileges; Committee system—Speaker
+7 | Government in States |  | Governor; Chief Minister; Council of Ministers; Position and functions -- State Legislature; Composition and functions
+8 | Judiciary |  | Supreme Court and High Courts; Composition and functions; Judicial activism; Judicial Review (with reference to recent debate between Legislature and Judiciary)
+
+= PLSDSC303T
+1 | Normative, Legal-Institutional, Behavioural, Post-Behavioural |  |
+2 | Systems Analysis, Structural Functionalism |  |
+3 | Idealism (Ancient Greek and German), Social Contract Theory (Hobbes, Locke |  | Rousseau
+4 | Liberalism (Bentham, J.S Mill), Social Welfarism (Amartya Sen) |  | Liberalism (Bentham, J.S Mill); Social Welfarism (Amartya Sen); Neo-Liberalism (Nozick)
+5 | Marxian Approach (I) |  | Dialectical Materialism and Historical Materialism; Base and Superstructure
+6 | Marxian Approach (II) |  | Class and Class Struggle; Surplus Value; Alienation
+7 | Marxian Approach (III) |  | State and its Relative Autonomy; Revolution (Contributions of Lenin and Mao Zedong)
+8 | Decline and Resurgence of Political Theory |  |
+
+= PLSDSC404T
+1 | Party System in India |  | Features and Trends
+2 | Coalition Politics in India |  |
+3 | Major national political parties in India |  | Ideologies and Programmes
+4 | Electoral Process in India |  | Election Commission— Composition; Function; Role; Electoral Reforms
+5 | Issues in Indian Politics |  | Religion (b) Caste (c) Tribe (d) Region (e) Language
+6 | Role of (a) Business groups (b) Working classes (c) Peasants |  |
+7 | New Social Movements |  | Women; Environment; Human Rights
+8 | Role of Media in Indian Politics—Print and Social Media |  |
+
+= PLSDSC405T
+1 | Evolution and Scope of Comparative Politics |  | Overview; Distinction between Comparative Government and Comparative Politics
+2 | Approaches to the study of Comparative Politics |  | Institutional Approach Systems; Approach and Structural-Functional Approach; New Institutionalism; Political Economy
+3 | Classification of Political Systems |  | Liberal and Socialist Political Systems
+4 | Key features of major political systems |  | Conventions and Rule of Law (UK); Separation of Powers; Checks and Balances; Judicial Review (USA); Referendum and Initiative (Switzerland)
+5 | Executive in the UK, USA, France |  | Comparative Study of (a) French and American; Presidency (b) British and French cabinet systems
+6 | Legislature in UK, USA and PRC |  | Composition and Functions of the Legislative; Chambers; Committee system in UK and USA
+7 | Judiciary in the UK, USA and PRC (with focus on the Procuratorate) |  |
+8 | Party System in the UK, USA, and PRC |  | Features and Roles; Federalism; USA and Russia (comparative study)
+
+= PLSDSC406T
+1 | Understanding International Relations (IR) |  | Evolution of IR as an Academic; Discipline
+2 | Major theories in IR |  | Classical Realism and Neo-Realism; Feminist Theory (Ann Tickner)
+3 | Eurocentrism and perspective from the Global South |  |
+4 | Key Concepts |  | National Power; Balance of Power; Unipolarity; Bipolarity and Multipolarity; Collective Security; Diplomacy
+5 | Major institutions of Global Governance |  | World Bank; Overview
+6 | Regional Economic and Security Organizations |  | OPEC and NATO
+7 | Regional Organizations |  | QUAD; BRICS; Goals and Functioning
+8 | UNO |  | Major organs; General Assembly; Security Council and Secretariat (with focus on Secretary General); Role of UNO in Peacekeeping
+
+= PLSDSC407T
+1 | Public Administration |  | Meaning; Significance; Nature; Scope and Evolution—Private and Public Administration
+2 | Theoretical Perspectives |  | Classical Theories; Scientific Management F. W; Taylor; Administrative Management (Gullick, Urwick and Fayol); Marx and Weber on Bureaucracy; Neo-Classical Theories; Human Relations Theory (Elton Mayo); Rational Decision-Making (Herbert Simon)
+3 | Contemporary Theories |  | Ecological Approach (Fred Riggs) (b) Innovation and Entrepreneurship (Peter Drucker)
+4 | Challenges to the discipline of Public Administration |  | New Public Administration; Comparative Public Administration; Development Administration; Feminist Perspectives
+5 | Major Concepts in Public Administration |  | Hierarchy (b) Unity of Command (c); Span of Control (d) Authority (e) Centralization; Decentralization and Delegation (f) Line and Staff
+6 | Administrative Processes |  | Decision making (b) Communication and Control (c); Leadership (d) Coordination
+7 | Public Administration in the era of Globalization |  | Liberalization and Privatization; State versus Market debate
+8 | Public-Private Partnership |  | New Public Management; Public Choice Theory
+
+= PLSDSC508T
+1 | Evolution of Indian Bureaucracy |  | Colonial Legacy; Continuity and Change; Civil Services in India (UPSC, SPSC)—Recruitment; Training; Role
+2 | Organisation of Union Government |  | PMO and Cabinet Secretariat
+3 | Organisation of State Government |  | Chief Secretary; Relations between Secretariat and Directorate
+4 | District Administration |  | District Magistrate; BDO—Local Self Government; Panchayats
+5 | Administrative Planning |  | NITI Aayog and Governing Council; District Planning
+6 | Budget |  | Significance; Budget Cycle in India
+7 | Financial Administration |  | Public Accounts Committee; Estimates Committee; Role of the CAG
+8 | Public Policy in India |  | Process; Formulation; Implementation; Evaluation
+
+= PLSDSC509T
+1 | Making of India's Foreign Policy |  | Basic Determinants—Historical; Geo-Political; Economic; Domestic and Strategic
+2 | Core Principles and Traditions |  | Nonalignment (b) Panchasheel (c) India's normative commitments in global diplomacy
+3 | Phases of Evolution (Key Periods) |  | Post 2014 transformation
+4 | India's Global Aspirations |  |
+5 | India's Relations with Major Powers |  | Post-Cold War Strategic Partnerships with Russia and the United States
+6 | India and its Neighbours —Bilateral Relations |  | Pakistan (b) Nepal (c) Bangladesh (d) Sri Lanka; China (PRC)—Border Disputes; Trade; Geopolitics
+7 | Regional Cooperation Frameworks |  | Role and relevance of SAARC; ASEAN; BIMSTEC; BBIN in India's regional diplomacy
+8 | India's Engagement with Multilateral Organisations |  | QUAD and SCO (Overview)
+
+= PLSDSC510T
+1 | Philosophical Foundations of Politics |  | Political Theory and Political Philosophy
+2 | Plato's Political Philosophy |  | Ideal Rulership—Philosopher; King; Communism of property and family; Critique of Athenian Democracy
+3 | Aristotle's Theory of the State |  | Concepts of Virtue and Justice; Classification of Governments; Idea of Citizenship
+4 | Roman Law, Civic Duty, and Notions of Citizenship |  |
+5 | Machiavelli |  | Conceptions of virtue; Morality; Religion in politics; Republicanism and realist statecraft (The Prince and Discourses on Livy)
+6 | Hobbes |  |
+7 | Locke |  | Liberal variant of the social contract—Natural rights; Property; Consent Right to dissent against unjust authority
+8 | Rousseau |  |
+
+= PLSDSC511T
+1 | Genesis of Indian Political Thought |  | Key features; Sources and intellectual milieu
+2 | Brahmanic Thought—Normative authority, varna-based social order, dharma |  | Governance; Shramanic Thought—Egalitarian critiques; Non-violence; Alternative visions of polity
+3 | Ved Vyasa (Shantiparva) |  | Rajadharma—Duties of rulers; Ethical dimensions of kingship; Just governance in the Mahabharata
+4 | Manu |  | Law and Justice; Hierarchical Ordering of Society
+5 | Kautilya's Arthashastra |  | Theories of State—Saptanga model; Dandaniti (penal policy); Principles of diplomacy and strategic governance
+6 | Aggannasutta (Digha Nikaya) |  |
+7 | Medieval Thinkers and Political Visions |  | Ziauddin Barani—Ideal Polity; Abul; Fazal; Monarchy; Kabir; Syncretism
+8 | Islamic and Syncretic Political Thought |  | Overview
+
+= PLSDSC612T
+1 | Political Sociology |  | Emergence and Relevance; Nature; Scope
+2 | Political Culture |  | Meaning; Components; Division; Role in Political Stability; Change; Conflict
+3 | Political Socialisation |  | Meaning; Agents; Implications
+4 | Political Participation |  | Concept and types; Electorate and electoral behaviour
+
+= PLSDSC613T
+1 | Understanding Gender—What is feminism? (a) Distinction between Sex and Gender |  | Biologism vs. Social Constructivism; Equality vs. Difference debates; Public-Private divide in political theory
+2 | Patriarchy and Gender Norms |  | Structures of patriarchal power; Cultural constructions of masculinity and femininity; Intersectionality and systems of domination
+3 | Classical Feminist Theories |  | Liberal feminism—rights and equality; Socialist and Marxist feminism—labour; Class; Gender; Radical feminism—patriarchy; Sexuality; Power
+4 | Contemporary Feminist Traditions |  | Black Feminism—race; Gender; Resistance; Cyber Feminism—technology; Bodies; Digital activism
+5 | Post-independence Women's Movement in India |  | Shifts in feminist activism and demands—Legal reforms; Grassroots mobilisations
+6 | Gender and Family |  | Gendered access to consumption; Entitlement; Property
+7 | Emerging Perspectives |  | Gender and Development—critique of mainstream development paradigms; Going beyond the binary—LGBTQ++ (Queer Politics)
+
+= PLSDSC614T
+1 | J. Bentham |  | Utilitarianism
+2 | John Stuart Mill |  | Liberty; Suffrage and subjection of women
+3 | Hegel |  | Civil Society and State
+4 | Mary Wollstonecraft |  | Vindication of Rights of Women; Betty Friedan; Feminine; Mystique
+5 | Utopian Socialism and Scientific Socialism |  | Overview
+6 | Varieties of non-Marxist Socialism |  | Fabianism; Syndicalism; Guild Socialism
+7 | Anarchism |  | Basic characteristics
+8 | Debates within Communism |  | Lenin and Rosa Luxemburg debate; Lenin and Trotsky debate
+
+= PLSDSC615T
+1 | Rammohun Roy |  | Rights; Liberalism; Justice
+2 | Pandita Ramabai |  | Gender and Social Justice
+3 | Vivekananda |  | Socialism and Ideal Society
+4 | Gandhi |  | Philosophical Anarchist; Concept of Property and Trusteeship
+5 | Ambedkar |  | Caste System and Social Justice; Gandhi and Ambedkar debate
+6 | Tagore |  | Nationalism and Internationalism
+7 | Iqbal |  | Nationalism and Community; Savarkar; Hindutva; Jinnah; Two-Nation Theory
+8 | Subhas Chandra Bose |  | Socialism; M.N. Roy; Radical Humanism
+
+= PLSDSC716T
+1 | Foundations of Political Science Research |  | Defining Research—Importance of Research Methodology
+2 | Dimensions of Research |  | Use—Basic and Applied; Purpose; Explorative; Descriptive; Exploratory; Technique—Quantitative Research vs. Qualitative Research
+3 | Understanding the Research Process |  | Basic Steps (Quantitative and Qualitative)
+4 | Basic Concepts |  | Concepts; Variables; Assumption; Proposition; Hypothesis; Units of Analysis; Scope and Levels of Research; Time dimension; Inductive and Deductive Research
+5 | Data Analysis—Basic Statistics |  | Measures of Central Tendency; Mean; Median and Mode
+6 | How to Write a Research Proposal and a Research Report/Dissertation? |  |
+7 | Research Methods |  | Survey Research (Quantitative); Case and Historical Methods (Qualitative)
+8 | Referencing |  | Formats—In-Text Citation; Endnotes; Footnotes; References
+
+= PLSDSC717T
+1 | Major Schools of Thought |  | Liberalism; Marxism; Communitarianism; Libertarianism and Neo-Marxism; Postmodernism and Critical Theory; (Brief Overview)
+2 | Justice and Equality |  | Rawlsian and post-Rawlsian debates; Capabilities; Approach and Global Justice
+3 | Power, Knowledge and Post-Structuralism |  | Foucault on power and discourse (b); Orientalism and critiques of Western thought
+4 | Democracy and Its Discontents |  | Crisis of representation and populism; Democracy in digital and global contexts
+5 | Globalisation and Sovereignty |  | Cosmopolitanism vs. Nationalism; Global governance and transnational activism; Migration and Multicultural Citizenship
+6 | Identity and Recognition |  | Politics of difference and group rights; Debates on Secularism
+
+= PLSDSC818T
+1 | The Cold War |  | Evolution and Key Phases; Collapse of the Soviet Union and the end of bipolarity; Post-Cold War era—Emergence of new power centres
+2 | Europe in Transition |  | European Union—Formation and Evolution; Brexit causes; Process; Implications for regional integration
+3 | The Global South in International Relations |  | Rise of the Global South; Nonaligned Movement; Pan-Africanism; G-20 and emerging Southern voices in global governance
+4 | Globalisation |  | Concept and Dimensions—economic; Political; Cultural; Contemporary Issues—poverty and development; Concept of Human Security
+5 | Environmental Politics and Global Cooperation |  | International Environmental regimes; Key treaties; Summits and sustainability initiatives
+6 | Terrorism in Global Politics |  | Definitions and Typologies of Terrorism; Historical evolution and global impact on security frameworks
+7 | Nuclear Politics and Disarmament |  | Understanding nuclear proliferation and its types; Global efforts and treaties—NPT; CTBT; NSG and disarmament challenges
+
+= PLSDSC819T
+1 | Governance |  | Meaning; Genesis; Evolution and importance
+2 | Perspectives on Local Governance |  | John Stuart Mill and Gandhi—idea of Gram; Swaraj
+3 | Idea of Good Governance |  | Relations with development and democracy; Corporate; Social Responsibility
+4 | Government and Governance |  | Role of State; Market and Civil Society since 1990s (with some focus on India)
+5 | Major issues in Governance |  | People's Participation and Public Service Delivery
+6 | Citizen and Governance Interface |  | Functions of Lokpal and Lokayukt; Right to Information (RTI); Citizens' Charter
+7 | E-Governance |  | Issues and Opportunities; National E; Governance Plan; Recent Initiatives in India & West Bengal
+8 | Green Governance |  | Human-Environment Interaction; Sustainable Human; Development
+
+= PLSDSC820T
+1 | Foundations of Human Rights |  | Idea of Natural Rights; Universal; Inherent inalienable and moral rights (b) Universalism v; Cultural Relativism
+2 | Historical Evolution of Human Rights—Different Generations of Human Rights—UN |  | Charter and Universal Declaration of Human Rights (1948)
+3 | Human Rights and Political Ideologies |  | Liberalism; Socialism; Conservatism (from human rights' perspectives)
+4 | International Frameworks for Human Rights |  | ICCPR and ICESCR (1966); Role of UNHRC and ICJ (c) Regional regimes; ECHR; ACHPR; IACHR
+5 | Indian Constitutional Visions and Human Rights (a) Fundamental Rights, (b) |  | Directive Principles of State Policy; Fundamental Duties
+6 | Indian Judiciary and Human Rights |  | Public Interest Litigation (PIL); Police
+7 | Human Rights Enforcement in India |  | Protection of Human Rights Act; SHRC
+8 | Challenges in Human Rights |  | Caste Prejudice and Discrimination; Ethnic; Violence; Child Abuse and Child Labour; Domestic Violence and Offenses against Women; Human Trafficking
+
+= PLSDSC821T
+1 | Introduction to Environmental Politics |  | Global History (Ramchandra Guha); Waves of Environmentalism
+2 | Concept of Sustainability |  | Sustainable Development—SDG; Ecological; Modernisation; Earth Democracy (Vandana Shiva)
+3 | Gandhi and Marx on Environment |  |
+4 | Green Political Theory |  | Deep Ecology; Social Ecology; Eco-Socialism; Ecological; Postmodernism; Eco-Feminism
+5 | Key Issues and Policies |  | Climate Change and Global Warming
+6 | Actors and Institutions in Global Environmental Politics |  | States; International; Organisations; Corporations (d) Transnational Actors
+7 | Environmental Ethics |  | Philosophy; Ecology and other species; Environmental Justice pollution; Poverty; Marginalised communities
+8 | Environmental Movements and Policy Frameworks in India |  | Forests and Protected; Areas; Chipko Movement; Appiko Movement; Silent Valley Movement; Kancha Gachibowli Movement (b) Dams; Narmada Bachao Andolan (NBA); Marine Resources; Fishworkers' Movement in Kerala

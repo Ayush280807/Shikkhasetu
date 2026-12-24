@@ -1,0 +1,176 @@
+# Units and topics of the papers of cu-history. See ../README.md for the format.
+
+= HISM-DSCC-1
+1 | Reconstructing Ancient Indian History a) Early Indian notions of history and the idea of Bharat |  | Sources and tools of historical reconstruction
+2 | Hunter-gatherers and the advent of food products |  | Paleolithic culturessequence and distribution; Stone industries and other technological developments; Mesolithic cultures; Regional and chronological distribution; New developments in technology and economy; Rock art; Neolithic and Chalcolithic cultures; Distribution and subsistence pattern
+3 | The Harappan civilization |  | Origins; Settlement patterns and town planning; Agrarian base; Craft productions and trade; Social and political organization; Religious beliefs and practices; Problem of urban decline and the late/post- Harappan traditions
+4 | Cultures in transition |  | Settlement patterns; Technological and economic developments; Social stratification; Political relations; Religion and philosophy; Aryan problem
+
+= HISM-DSCC-2
+1 | Evolution of human kind |  | Paleolithic and Mesolithic cultures; Role of social Institutions in the development of early societies
+2 | Food production |  | Debate on the origins of food production; Neolithic cultures in West Asia and Europe
+3 | Bronze Age civilizations, Egypt (Old Kingdom); economy |  | Social stratification; State structure; Religion architecture
+4 | Nomadic groups |  | Debate on the advent of iron and its implications in Central and West Asia
+5 | Ancient Rome |  | Polity and societyslavery; Agrarian economy; Urbanization; & trade
+6 | Polis in ancient Greece |  | Athens and Sparta; Polity and society- Slavery; Athenian democracy; Greek culture- Sophists; Drama; Tragedy and Comedy; Art and architecture
+
+= HISM-DSCC-3
+1 | Economy and Society |  | Economy and Society circa 300 BCE to circa CE 300 a Expansion of agrarian economy; Production relations b Urban growth; North India; Central India and the Deccan; Craft Production; Trade and trade routes; Coinage c Social stratification; Class; Varna; Jati
+2 | Changing political formations |  | Changing political formations circa 300 BCE to circa CE 300 a The Mauryan Empire; Post-Mauryan Poliities with special reference to the Kushanas and the Satavahanas; Gana-Sanghas
+3 | Towards early medieval India (circa CE fourth century to CE 750) |  | Agrarian expansion; Land grants; Changing production relations; Graded land rights and peasantry; Problem of urban decline; Patterns of trade; Currency; Urban settlements; Varna; Proliferation of Jatis
+4 | Religion, philosophy and society (circa 300 BCE |  | CE 750 a Consolidation of the Brahmanical tradition; Dharma; Varnashram; Purushastras; Samskaras; Theistic cults (from circa second century BC); Mahayana; Puranic tradition; Beginnings of Tantricism
+5 | Cultural developments (circa 300 BCE to circa CE 750) |  | Brief survey of Sanskrit; Pali; Prakrit and Tamil literature; Scientific and technical treatises; Art and architecture; Forms and patronage; Mauryan; Post-Mauryan; Gupta; Post-Gupta
+
+= HISM-DSCC-4
+1 | Crisis of the Roman Empire and its principal causes |  | Historiography
+2 | Religion in Medieval Europe |  | Religious organizations (Church and Monastery); Struggle between the Empire and Papacy
+3 | Culture in Medieval Europe |  | Carolingian renaissance; Rise of University –impact on society and culture; Medieval art and architecture
+4 | Society in Medieval Europe |  | Feudal societyits origins; Manorialism; Serfdom; Chivalry
+5 | Rise and growth of towns and technological developments in Medieval Europe |  |
+6 | Origins of the crisis of Feudalism |  | Historiography; VII Relation between Judaism; Christainity & Islam; Crusades; Context; Nature and impact
+
+= HISM-DSCC-5
+1 | Studying Early Medieval India |  | Historical geography sources; Texts; Epigraphic and numismatic data; Debates on Indian Feudalism; Rise of the Rajputs and the nature of the state
+2 | Political Structures |  | Evolution of political structures; Rashtrakutas; Palas; Pratiharas; Rajputs and Cholas; Legitimization of kingship; Brahmanas and temples; Royal genealogies and rituals c Arab conquest of Sindh; Nature and impact of the new set-up; Ismaili Dawah d Cause and consequences of early Turkish invasions
+3 | Agrarian structure and social change a) Agricultural expansion; crops |  | Landlords and peasants c Proliferation of castes; Status of untouchables d Tribes as peasants and their place in the Varna order
+4 | Trade and Commerce |  |
+5 | Religious and Cultural developments |  | Bhakti; Tantrism; Puranic traditions; Buddhism and Jainism; Popular religious cults; Islamic intellectual traditions; Al-Beruni; Al-Hujwiri c Regional languages and literature d Art and architecture; Evolution of regional styles
+
+= HISM-DSCC-6
+1 | Transition Debate |  | Transition from feudalism to capitalism; Problems and theories
+2 | The exploration of the new world |  | Motives
+3 | Renaissance |  | Social roots; Culture; Education and political thought
+4 | Reformation movements |  | Origins & courses; Anabaptists and Huguenots
+5 | Economic developments |  |
+6 | Development of national monarchy |  |
+
+= HISM-DSCC-7
+1 | Interpreting the Delhi Sultanate |  | Survey of sources; Persian tarikh tradition; Vernacular histories; Epigraphy
+2 | Sultanate Political Structures |  | Foundation; Expansion and consolidation of the Sultanate of Delhi; Khaljis and the Tughluqs; Mongol threat and Timur's invasion; Rise and fall of Syed dynasty; Lodis; Conquest of Bahlul and Sikandar; Ibrahim Lodi and the battle of Panipat; Theories of Kingship; Ruling elites
+3 | Society and Economy |  | Iqta and the revenue-free grantsAgriculture production; Technology b; Changes in rural society; Revenue systems c; Monetization; Market regulations; Growth of urban centres; Trade and commerce; Indian Ocean trade
+4 | Religion and Culture |  | Sufi silsilas; Chishtis and Suhrawardis; Doctrines and practices; Social roles; Bhakti movements and monotheistic traditions in South and North India; Women Bhaktas; Nathpanthis; Kabir; Nanak and the Sant tradition c; Sufi literature
+
+= HISM-DSCC-8
+1 | Printing Revolution |  |
+2 | Crisis in Europe in the 17th Century |  | Social and political dimensions
+3 | The English Revolution |  | Major issues
+4 | Scientific Revolution |  |
+5 | Mercantilism and European Economies |  |
+
+= HISM-DSCC-9
+1 | Sources and the Historiography |  | Important sources of Mughal Indian History; Persian and vernacular b Different Interpretations of the Mughal state
+2 | Establishment of the Mughal rule a)India on the Eve of Babur's Invasion |  |
+3 | Consolidation of Mughal Rule under Akbar |  | Campaigns and conquests with special reference to Gujarat; Deccan and Bengal; Resistance of Hemu Vikramaditya; Rana Pratap; Rani Durgavati; Chand Bibi b Evolution of administrative institutions; Zabt; Mansab; Jagir; Madaad-i-Mash c Incorporation of the Rajputs
+4 | Society and Economy |  | Conditions of Agriculture and Industry-agricultural productions; Zamindars; Peasants; Rural tensions; Trade routes; Overseas trade
+5 | Religion and Culture |  | Religious tolerance and principle of Suhl-i-Kul; Sufi mystical movement b Bhakti movement
+
+= HISM-DSCC-10
+1 | Hindu and MuslimSociety |  | Caste and Occupational groups; Lifestyle; Education; Customs and Traditions
+2 | Condition of agriculture, crafts and industry; Monetary system |  |
+3 | Development of Trade and Commerce |  | Indian Ocean trade network; Sikhism and other Sects in South India; Bengal and Kashmir; Development of Mughal Art; Architecture; Literature
+
+= HISM-DSCC-11
+1 | The French Revolution and its European repercussions a) Crisis of ancien regime |  | Intellectual currents c Social classes and emerging gender relations; Reform and empire
+2 | Restoration and Revolution |  | Social; Political and intellectual currents; Revolutionary and Radical movements
+3 | Capitalist Industrialization and Social and Economic Transformation (Late |  | Case studies of Britain; France; German States and Russia; Evolution and Differentiation of social classes; Bourgeoisie; Proletariat; Land Owning classes and peasantry; Changing trends in demography and urban patterns d Family; Gender and process of industrialization
+4 | Varieties of Nationalism and the Remaking of States in the 19 and 20 centuries |  | Intellectual currents; Popular movements and the formation of National identities in Germany; Italy; Ireland and the Balkans; Specifications of economic development; Political and administrative Reorganization; Germany; Revolutions of 1905; Bolshevik Revolution of 1917
+5 | Imperialism, War and Crisis |  | Growth of Militarism; Power bloc and alliances; Expansion of European empires e War of 1914; VII Europe between Two World Wars; Post War Europe
+
+= HISM-DSCC-12
+1 | India in the mid 18 Century; Society, Economy, Polity |  |
+2 | Expansion and Consolidation of Colonial Power |  | Mercantilism; Foreign trade and early forms of exactions from Bengal b Dynamics of expansion; Mysore; Western India; Awadh; Punjab and Sindh
+3 | Colonial State and Ideology a) Arms of the colonial state |  | Army; Police; Law b Ideologies of the Raj and racial attitudes; Education; Indigenous and western
+4 | Rural Economy and Society |  | Change and continuity; Famines e Pastoral economy and shifting cultivation
+5 | Trade and Industry |  |
+6 | Popular Resistance |  | Santhal uprising (1855); Uprising of 1857
+
+= HISM-DSCC-13
+1 | Cultural changes and Social and Religious Reform Movements |  | Growth of a new intelligentsia; Brahmo Samaj; Prarthana Samaj; Ramakrishna and Vivekananda; Arya Samaj; Wahabi; Deoband; Aligarh and Singh Sabha Movements; Debates around gender d Making of religious and linguistic identities e Caste; Sanskritising and anti Brahmanical trends
+2 | Nationalism |  |
+3 | Gandhian nationalism after 1919 |  | Ideas and Movements a Mahatma Gandhi; Quit India and INA f Left wing movements g Princely India; States people movements
+4 | Nationalism and Social Groups |  | Interfaces a Landlords
+5 | Communalism |  | Ideologies and practices; Hindu Maha Sabha; Muslim League; VII Emergence of a New State
+
+= HISM-DSCC-14
+1 | The USA in World Politics |  | Truman Doctrine; Marshall Plan; NATO
+2 | The USSR in World Politics |  | Molotov Plan; COMECON; Sovietisation of Eastern Europe; Berlin Blockade; Warsaw Pact
+3 | Manifestation of Cold War |  | The Korean Crisis; End of French colonial rule in Indo-China; The Vietnam War; Cuban Missile Crisis
+4 | Emergence of the Third World and Non-Aligned Movement |  |
+5 | De-Stalinisation and Détente |  | Aftermath in the East European countries; Thaw in the Cold War
+6 | Impact of the People's Republic of China |  | Sino-Soviet relations; Sino-USA relations
+7 | Emergence of Independent Nations in Asia and Africa |  | Algeria; Kenya; Bangladesh
+8 | West Asian Crisis |  | Birth of Israel; Arab-Israel conflict (1948-1973); Camp David Accord
+9 | Disintegration and Decline of the Soviet Union |  | Glasnost and Perestroika; Reunification of Germany; Velvet Revolution; End of Cold War and unipolar world
+
+= HISM-DSCC-15
+1 | Imperialism and China |  | Chinese feudalism: gentry, bureaucracy and peasantry; The Confucian value system; The canton commercial system; The Opium Wars; The Unequal Treaties; The Open Door policy
+2 | Popular Movements and Reform |  | Agrarian and popular movements: Taiping and Yi Ho Tuan; Attempts at self-strengthening; Reforms of 1860-95
+3 | Emergence of Nationalism in China |  | The Revolution of 1911; Sun Yat-sen and his contribution; War Lordism; May Fourth Movement of 1919
+4 | Nationalism and Communism in China (1921-1937) |  | Formation of the CCP; The First United Front
+5 | The Communist Movement (1938-1949) |  | The Jiangxi period; Rise of Mao Tse Tung
+
+= HISM-DSCC-16
+1 | Transition from Feudalism to Capitalism a) Crisis of Tokugawa Bakuhan system |  | Opening of Japan; U.S.-Japan Treaties 1853-1858
+2 | Meiji Restoration |  | Nature and Significance c Political Reorganization d Military Reforms e Social
+3 | Japanese Imperialism |  | China b Manchuria c Korea
+4 | Democracy and Militarism |  | Causes of Japan's defeat in the Second World War
+
+= HISM-DSCC-17
+1 | Political history of Bengal under the Nawabs |  | Rise of British power in Bengal
+2 | Colonial economy |  | Agriculture b Trade and industry
+3 | Cultural changes, Social and Religious Reform Movements |  | Hindu and Muslim religious revivalist movements
+4 | Protest movements and insurgencies against the Raj |  | Fakir and Sannyasi revolts c Indigo Revolt 1859-1860 d Pabna Peasant Uprisings 1873-76
+5 | Partition of Bengal 1905 |  | Curzon and the administrative blueprint
+
+= HISM-DSCC-18
+1 | Partition of Bengal and Swadeshi Movement (1905-08) Political ideology and organizations |  | Rise of Extremism; Revolutionary Nationalism in Bengal; Trends and limitations of the Swadeshi Movement; Significance of the Swadeshi Movement; Swadeshi ideology of art with reference to the Bengal School; Swadeshi songs; National education; Swadeshi Enterprises; National Journalism
+2 | Communal Politics |  | Hindu response b Gandhian nationalism after 1919; Non- Cooperation and Khilafat movement; R.Das- Swaraj Party and the Bengal Pact; Civil Disobedience movement; Revolutionary Nationalists and the beginnings of Left politics in the 1920s
+3 | Rise of Krishak Praja Party |  | Muslim League in Bengal politics; Peasant Movements in Bengal 1920-1946; Labour Movement in Bengal 1920-1946; Caste Movement in Bengal 1920-1946
+4 | Subhash Chandra Bose and the Congress |  | Quit India Movement in Bengal; Post -war upsurges in Bengal- Left wing movements
+5 | Independence and Partition |  | Communal Riots; Hindu Mahasabha; Muslim League; Birth of West Bengal and East Pakistan
+
+= HISM-DSCC-19
+1 | Women's position in the society in the early nineteenth century Bengal |  | Overview b Women's issues in the nineteenth century; Colonial and indigenous responses
+2 | Education |  | Savitribai Phule, Begum Rokeya Sakhawat Hossain, Saraladevi Chaudhurani b Medicine; (Kadambini Ganguly, Haimavati Sen); (Cornelia Sorabji, Regina Guha)
+3 | Women writings in colonial India |  | Rassundari Devi, Pandita Ramabai, Swarnakumari Devi; Ashapurna Devi; Tarabai Shinde; Sister Nivedita; Mahadevi Verma b Women and journalism; Bharati; Bamabodhini Patrika
+4 | Emergence of women's organisations-Bharat Stree Mahamandal |  | National Council of Women in India 1925; All India Women's Conference
+
+= HISM-DSCC-20
+1 | Evolution of Historical Tourism |  |
+2 | Archaeological sites as tourist attractions |  | Dholavira; Nalanda Vihara; Hampi; Chandraketugarh
+3 | Understanding Built Heritage |  | Cave Paintings; Bhimbhetka; Ajanta; Ellora; Stupa Architecture- Sanchi Stupa; Temple Architecture- Konark Sun Temple; Mahabalipuram Shore Temple; Mahabodhi Temple in Bodh Gaya; Golden Temple; Amritsar
+4 | Historical Tourism in Bengal |  | Architectural Wonders; Terracota Temples of Bishnupur; Hazarduari Palace; BelurMath; Victoria Memorial; Jorasanko Thakurbari; Coochbehar Palace; Adina Masjid; St. Pauls Cathedral Church; Kolkata Heritage eco-tourism- Darjeeling
+
+= HISM-DSCC-21
+1 | The Feudalism Debate in Indian History |  | Plassey Debate in Indian History
+2 | The 1857 Debate in Indian History |  | Debate on the paradox of Colonial Modernity; Debate on the Partition of India
+3 | Debates on Indian Nationalism |  | Bankim Chandra Chattopadhyay; Rabindranath Tagore; Aurobindo Ghosh b B.G. Tilak; Annie Besant; M.K.Gandhi; Subhas Chandra Bose; J.L.Nehru; Sarojini Naidu d M.A.K. Azad; R. Ambedkar; Bhagat Singh
+4 | Debate on the English Revolution |  | Debate on the French Revolution; Debate on the Russian Revolution
+
+= HISM-DSCC-22
+1 | Legacy of Partition with reference to the problem of rehabilitation of refugees |  | Evolution of Parliamentary Democracy; Political Integration and Administrative Re-organisation; Issues of regional inequalities
+2 | The Post-colonial State and Society [Policies and Institutions] |  | Bombay; Madras; Kanpur 1951-1960 c Emergence of Indian Institutes of Management- Calcutta; Ahmedabad; Bangalore (1961-1973)
+3 | The ' Right' alternative to the Nehruvian Approach |  | Syama Prasad Mookerjee; Deen Dayal; Upadhyay and the Bhartiya Jana Sangh; 'left 'in Independent India; Indian State and Civil Society; Vinoba Bhave and Bhoodan Movement
+4 | Indian State from Shastri to Indira Gandhi |  | Indira Gandhi Years; Crisis of India State; Emergency; Political alternative of the Janata Government; Issues and Policies
+5 | Challenges to India's Mixed Economy leading to Liberalisation |  | Indian Foreign Policy; Panchsheel; Nonaligned Movement; SAARC
+
+= HISM-DSCC-23
+1 | History of Science, Technology, Environment and Medicine (HISTEM): Meaning and Nature |  |
+2 | Western Science in the Colonial Process |  | Debates on the nature and growth of Western science; Role of science, technology and medicine in the colonial process; Role of the Asiatic Society
+3 | Science and Colonial Explorations |  | East India Company and scientific explorations; European scientists, surveyors, botanists and geologists under the company
+4 | Indian Response to Western Science |  | Emergence of national science; National and colonial science; Impact of western science on Indian society
+5 | Development of Technological Education |  | British initiatives in the 19th century; Calcutta Medical College; Guindy Engineering College; Thomason College (Roorkee); Bengal Engineering College; Indian initiatives in the 20th century; Bengal Technical Institute; Swadeshi Movement; Bengal National College and School to Jadavpur University
+6 | Science in Independent India |  | The Nehruvian era; Science in nation building
+
+= HISM-DSCC-24
+1 | Introduction to Historiography |  | Uses and value of history; Subjectivity and objectivity; History as both arts and science; Definitions of history
+2 | History and the Social Sciences |  | Marxist School; Annales School; Subaltern School; Post-modernism
+3 | Historiography of Indian Nationalism and Dalit Historiography |  |
+4 | Variety of Sources |  | Primary and secondary sources; Oral history sources; Unconventional sources; Source criticism
+5 | Methods and Tools |  | Qualitative and quantitative methods in writing history; Data collection; Data analysis; Writing research papers
+
+= HISM-DSCC-25
+1 | Nationalism Theory and Practice |  | Democracy Theory and Practice
+2 | Indian National Movement and its global ideological impact in the 20 century |  | Nationalist Liberation Movements in Africa; Nigeria; Ghana; Congo; Indonesian Revolution 1945-1949; Cuban Revolution 1953-1959
+3 | Student led pro –democracy uprising in Thailand |  | Solidarity led movement for democracy in Poland; Singing Revolution in the Baltic states of Estonia; Latvia; Lithuania ( 1987-1991) Prodemocracy movement in Myanmer led by Aung San Suu Kyi
+4 | Social movements on environmental issues in India |  | Chipko Movement; Silent Valley; Movement in Kerala; Narmada Bachao Movement; Global Environmental Movements; Greenpeace; U.N. led Global environmental diplomacy –Rio Earth Summit 1992
