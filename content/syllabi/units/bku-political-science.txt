@@ -1,0 +1,127 @@
+# Units and topics of the papers of bku-political-science. See ../README.md for the format.
+
+= APLS/101/MJC-1
+1 | Introducing Political Theory |  | What is politics? Political Theory; Meaning and Importance; Decline and Resurgence of Political Theory; Approaches; Normative; Empirical and Behavioural; Critical and Contemporary Perspectives in Political Theory; Feminist and Postmodern
+2 | Karl Marx, Lenin and Mao |  | Marx; Dialectical Materialism; Historical Materialism; Revolution and State; Contribution of Lenin and Mao on Marxism
+
+= APLS/201/MJC-2
+1 | The Changing Nature of the Indian State |  | Developmental b; Welfare
+2 | Political Parties and the Party System |  | Trends in the Party System; Determinants of Voting Behaviour; Caste; Religion and Gender
+3 | National Integration and Its Challenges |  | National Integration; Concept b; Linguistic Movements and 'The States Reorganization Act; Demands for Separate Statehood; Gorkhaland and Karbi Anglong
+4 | Religion and Politics |  | Debates on Secularism; Communalism
+5 | Caste and Politics |  | Politics of Reservation; Rise of Dalits in Indian Politics
+
+= APLS/301/MJC-3
+1 | Greek Political Thought |  | General features of Greek Political ideas and institutions
+2 | Roman Political Thought |  | General features of Roman political thought with special reference to Citizenship and Law; Contribution of Cicero and Polybius
+3 | Medieval Political Thought |  | General features of medieval political ideas; Conflict between the Church and the State; St. Augustine; St. Thomas Acquinas and Marsiglio of Padua; International Relations; Concepts and Theories
+
+= APLS/302/MJC-4
+1 | Foundation of International Relations |  | International Relations and International Politics; Characteristics and differences b; Evolution of International Relations as an autonomous discipline
+2 | Key Concepts |  | Balance of Power; Collective Security; Bipolarity; Uni-polarity and Multi-polarity; Non- Alignment; Disarmament and Arms Control; Anarchy; Order; Interdependence & Globalization
+3 | Major IR theories |  | Realism and Neo-Realism b; Liberalism and Neo-Liberalism c; Pluralism d; World System Theory; International Relations; Concepts and Theories; APLS/ 303/ MN-3; /week
+
+= APLS/401/MJC-5
+1 | Emergence of European Renaissance |  | Machiavelli; Religion; Ethics and Power
+2 | Concept of Sovereignty and rise of Liberalism |  | Jean Bodin; Concept of Sovereignty b; Hobbes; Supremacy of State Power; Liberal Understanding of Locke; Rousseau; General Will
+3 | Utilitarianism |  | Two Strands; J. Bentham b; J.S. Mill
+4 | Idealism and Socialism |  | Hegel's theory of state; Marxian concept of Proletarian Dictatorship and the nature of Socialist Democracy
+
+= APLS/402/MJC-6
+1 | Ancient and Medieval Political Thought |  | Ancient Indian Political Thought; Nature and Features b; Kautilya; Diplomacy; Dandaneeti; Saptanga (Statecraft); Medieval Political Thought; Basic Tenets
+2 | Liberal-Reformists Trends in Nationalist Thought |  | Rammohan Roy; Elements of Liberalism and Social Justice b; Bankim Chandra; Nationalism; Rabindranath Tagore; Nation; Nationalism and Internationalism; Vivekananda; Society and State; Aurobindo
+
+= APLS/403/MJC-7
+1 | Evolution of the Indian Constitution |  | Role of the Constituent Assembly; Preamble
+2 | Fundamental Rights and Duties, Directive Principles |  |
+3 | Indian Federal Structure and Centre-State Relations |  | Legislative relations; Executive relations; Financial relations; Debate on centralising tendencies in the Indian Constitution
+4 | Union Legislature |  | Rajya Sabha and Lok Sabha: organization and functions; Role of the Speaker
+5 | State Legislature |  | Composition and functions; Relevance of the Legislative Council
+6 | Supreme Court and High Courts |  | Role of the Supreme Court and High Courts; Judicial activism and PIL
+
+= APLS/404/MJC-8
+1 | Public Administration |  | Definitions, scope and significance; Public and private administration; Evolution of public administration as a separate discipline
+2 | Major Concepts |  | Hierarchy; Unity of command; Span of control; Authority; Centralisation and decentralisation; Line and staff
+3 | Administrative Theories |  | Classical theory; Scientific management; Human relations; Decision-making
+4 | Bureaucracy |  | Max Weber; Changing notion of bureaucracy in the context of globalization
+5 | Development Administration |  | Features; Ecological model of Fred Riggs
+
+= APLS/501/MJC-9
+1 | Historical Development |  | Development of Political Sociology as a separate discipline; Historical context; Nature and Scope of Political Sociology
+2 | Political Culture and Political Socialization a) Political culture |  | Meaning; Components and Orientations; Political Socialization; Roles and Agencies; Political Participation; Meaning and Components
+3 | Concept of Political Development and Modernization a) Political Development |  | Meaning and Evolution in the context of Third World; Political Modernization and Political Development; Political Development and Social Change
+4 | Concept of Globalization and Nationalism a) Globalization |  | Meaning; Politics of ethnicity in the context of globalization; Nationalism; Types of nationalism in the west and the third world
+
+= APLS/502/MJC-10
+1 | Gandhian Tradition |  | Gandhi; Nonviolence; Truth; State and Trusteeship; Legacy of Gandhi; J.P Narayan- Constitutionalism and Total Revolution
+2 | Leftist Tradition |  | Acharya Narendra Deva; Democratic Socialism b; Rammonohar Lohia; Critic of Capitalism; Vision of New Socialist Civilization c; Bhupendranath Dutta; Views on Feudalism and Land Distribution
+3 | Contending notion of Nationality |  | Mohammed Iqbal; Idea of Nation and Nationalism b; Savarkar; Cultural Nationalism
+4 | Understanding Social Justice |  | R. Ambedkar; Views on Caste and Untouchability b; Jyotiba Phule; Views on exploitative Hindu social order and Social Reform
+
+= APLS/503/MJC-11
+1 | Approaches to the Study of Nationalism in India |  | Modern; Cultural and Radical; Basic features and Significance
+2 | The end of Great Revolt of 1857 |  | Early signs of Nationalism-The role of Bharat Sabha and Indian Association; Emergence of Indian National Congress
+3 | Popular Mass Uprisings |  | Indigo rebellion; Santal rebellion and Mopla rebellion
+4 | The Bengal Partition (1905) |  | Emergence and significance of Swadeshi Movement in nationalist struggle
+5 | The role of Gandhi in Nationalist Struggle |  | Non-Cooperation Movement; Civil; Disobedience Movement and Quit India Movement
+6 | The Socialist tradition in freedom movement |  | Swarajya Party; Congress Socialists and Leftists
+7 | Role of women in the National Movement |  | Significance of All; India Women's Conference (AIWC)
+8 | Communalism in Indian Politics |  | Role of 'Communal Award'-The Two-Nation Theory; Issue of Partition
+
+= APLS/504/MJC-12
+1 | International Organization |  | United Nations; Emergence; General Assembly and Security council; Economic and Social Council; Trusteeship Council; Secretariat; Secretary General; International Court of Justice; Composition and Functions; United Nations and Security Concerns
+2 | Regional Organizations |  | Purpose and Functions; Regional Economic Organizations- APEC & OPEC; Regional Security Organizations; NATO & ARF; SAARC and ASEAN; BRICS; BIMSTEC and QUAD
+
+= A/PLS/601/MJC-13
+1 | Evolution of Indian Administration |  | Kautilya's 'Arthashastra'; Saptanga Theory b; Gupta Period; Local Administration; Mughal Administration; Revenue System; Mansabdadri System; British Colonial Administration; Salient Features; Significance of Government of India Act
+2 | Union Government and Administration |  | President; Election; Powers and Functions and Position b; Prime Minister; Powers and Functions; Council of Ministers; Composition and Working; Cabinet Secretariat; Structure and Roles
+3 | State Government and Administration |  | Governor; Powers and Functions; Relevance b; Chief Minister; Position; Council of Ministers; Composition and Functions; State Secretariat; Organisation and Functions
+4 | Local-Self Government |  | Urban Local-Self Governance; Characteristics of 74 Constitutional Amendment Act; Composition and Functions of Kolkata Municipal Corporation; Municipalities; Categories; Composition and Functions; Rural Local-Self Governance; Characteristics of 73 Constitutional Amendment Act; Composition; Powers and Functions of Gram Panchayat
+
+= A/PLS/602/MJC-14
+1 | Brief outline of Indian Foreign policy |  | Shift from Nehruvian; Policy after the disintegration of Soviet Union; Changing nature of Foreign policy under Globalization; Changing pattern of Indo-US Relations
+2 | Strategic Thinking |  | Relevance of NAM; India's relation with ASEAN; EU and IOC; India's Neighbourhood First Policy and Gujral Doctrine
+3 | Major Bilateral Relations |  | India-China; India-US; India and Russia
+4 | Defining Defense Policy, Defense Cooperation, and Shift |  | Defense Strategy after 1991; Defining Defense Policy; Minimum; Deterrence theory; Defense Cooperation with Israel and France
+5 | New Maritime Policy |  | India and Indian Ocean Region
+6 | India's Policy towards South Asia, East and Southeast Asia in st |  |
+
+= A/PLS/603/MJC-15
+1 | Issue of Gender in Post-Independence India |  | Constitutional Rights and Privileges of Indian Women; Role of National and State Women's; Commissions
+2 | State's Approaches to Gender based violence in India |  | Dowry; Domestic and Sexual Violence; Role of Patriarchy in Gender inequality
+3 | Status of Indian Women in respect of Caste, Class and Religion |  | Importance of Gender in Indian Politics; Issue of Reservation in Parliament and State Assemblies
+4 | Nature and Scope of Women's movement in Independent India |  | Mainstream and Grassroots; Issue of Empowerment and Participation in Decision-making Process
+5 | Gender and Development |  | Gender Disparity in mainstream developmental Process; Issue of Production and reproduction in India
+6 | The issue of Gender and Sexuality in Indian Context |  | Movement of the homosexual rights
+
+= A/PLS/604/MJC-16
+1 | Research in social sciences |  | Introduction to Research; Meaning; Review of Literature; Hypothesis; Identifying and Formulating Research Problem; Research Design; Features of Preparing Good Research Design; Various Types; Exploratory; Descriptive and Experimental
+2 | Use of Tools / Techniques in Collecting Data (a) Sampling and Survey |  |
+3 | Writing Dissertation |  | Ethical issues related to publication; Preparing Layout of a Research paper; Access on-line Journals/ Information and Database; Referencing style
+
+= A/PLS/701/MJC-17
+1 | Introduction |  | Public Institutions; Types and Importance
+2 | Major Constitutional Bodies |  | Election Commission of India; Union Public Service Commission; State Public Service Commission; Finance Commission of India; Comptroller and Auditor General of India
+3 | Important Regulatory Bodies |  | Reserve Bank of India; Central Bureau of Investigation; Securities and Exchange Board of India
+4 | Public Policy Think Tank Body |  | NITI Aayog
+5 | Challenges Faced by the Public Institutions and Reforms Required |  | Challenges; Political and Bureaucratic Intervention; Corruption; Reforms; Modernization and E-Governance; Transparency and Accountability
+
+= A/PLS/702/MJC-18
+1 | Introduction to Strategic Studies |  | Strategic Studies; Significance; Basic Concepts on War; Battle; Tactics; Defence
+2 | History of Indian Strategic Studies |  | Military System in Vedic and Epic Period; Kautilya's Concept on War; Sikh Military System with special reference to the battle of Sobraon (1846AD)
+3 | National Security |  | Origin; Concept of National Security; National Power and its Elements; Threats to National Security; Military and Non-Military (Cyber Warfare and Terrorism)
+4 | Military Psychology |  | Definition and Scope; Psychological Weapons; Propaganda; Rumour
+5 | Methods to Settle Disputes |  | Diplomacy; Civil Society Initiatives
+
+= A/PLS/703/MJC-19
+1 | Basic Understanding of Environment |  | Environment; Meaning; Features and its Importance; Ecosystem and Ecology; Properties and Dynamics; Green Politics; Emergence and Significance
+2 | Global Environmental Issues and Initiatives |  | Issues; Climate Change and Global Warming; Biodiversity Loss and Threats; Hot-Spot of Biodiversity; Initiatives; UN Conference on the Human Environment; Stockholm; UNEP-World Commission on Environment and Development; United Nations Conference on Environment and Development; World Summit on Sustainable Development 2002
+3 | Major Environmental Movements in India |  | Environmental Movements; Causes and Impact; Bishnoi Movement; Chipko Movement; Silent Valley Movement; Narmada Bachao Andolan
+4 | Institutional Measures for Environmental Protection in India Modelled |  | Sustainable Development Goals and Millennium Development Goals; Constitutional Provisions; Article 14; Wildlife Protection Act (1972); Environmental Protection Act (1986); Forest Conservation Act (1980) (with Amendments of 1988); National Environment Policy (2006); National Green Tribunal Act (2010)
+
+= A/PLS/704/MJC-20
+1 | Disaster |  | Key Concepts on Hazards; Disasters; Vulnerability; Resilience; Capacity Building
+2 | Natural Disaster |  | Earthquakes; Landslides; Tsunamis; Floods; Drought
+3 | Anthropogenic Disaster |  | Industrial and Chemical; Nuclear; Building Collapses; Water; Soil Contamination
+4 | Disaster Management |  | Meaning; Basic Principles and Scope; Elements of Disaster Management; Disaster Risk and Vulnerability
+5 | Relief Administration in India |  | Disaster Management Act; Various Bodies at National; State and District Levels

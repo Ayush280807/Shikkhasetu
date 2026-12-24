@@ -10,7 +10,7 @@ import { Card, Page } from '@/components/ui/Page'
 import { isStaff, useMe } from '@/features/auth/auth'
 import {
   type Enrolment,
-  paperNote,
+  usePaperNote,
   type Subject,
   useEnrolment,
   useMySubjects,
@@ -61,6 +61,7 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
   const universities = useUniversities()
   const courses = useCourses(subject === OTHER ? other.university || undefined : undefined)
   const groups = useGroups()
+  const paperNote = usePaperNote()
   const known = groups.data?.find((g) => g.subject_id === subject)?.years ?? []
   const isOne = files.length > 1 && mode === 'one'
 

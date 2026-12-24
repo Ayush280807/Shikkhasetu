@@ -385,7 +385,9 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
          join programmes p on p.id = v.programme_id where not exists (select 1 from units where subject_id = s.id)
            and not exists (select 1 from subject_question_sets where subject_id = s.id) order by 1, 2 limit 1`,
       )
-      await p.go(`/important-questions/${bare!.slug}/${bare!.year}/${bare!.code}`)
+      await p.go(
+        `/important-questions/${bare!.slug}/${bare!.year}/${bare!.code.replace(/[/.]/g, '-')}`,
+      )
       await p.see('No questions yet')
       await p.see(/The units of this paper have not been added/)
       await p.audit('paper-bare')
@@ -406,7 +408,9 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       const some = homes.filter((_, i) => i % Math.floor(homes.length / 150) === 0).slice(0, 150)
       for (const path of some) ready.push({ path, html: await text(path) })
       check(
-        ['cu-', 'ku-', 'wbsu-'].every((start) => some.some((path) => path.includes(`/${start}`))),
+        ['cu-', 'ku-', 'wbsu-', 'bku-', 'hs-'].every((start) =>
+          some.some((path) => path.includes(`/${start}`)),
+        ),
         'a university has no finished papers',
       )
       const wrong: string[] = []
@@ -1576,6 +1580,12 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
           (window as unknown as { tracks: MediaStreamTrack[] }).tracks.map((t) => t.readyState),
         )
       const speak = () => p.click('Speak instead of typing')
+      // The test microphone beeps now and then. Before the first beep a recording is really silent.
+      const firstSound = () =>
+        page.waitForFunction(() => {
+          const bars = document.querySelector<HTMLElement>('[style*="--loudness"]')
+          return Number(bars?.style.getPropertyValue('--loudness')) > 0.1
+        })
       const field = page.getByLabel('Your question', { exact: true })
       await p.go('/app/tutor')
 
@@ -1602,6 +1612,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       if (shots) await page.screenshot({ path: join(shots, 'voice-recording.png') })
       await page.getByLabel('বাংলা').check()
       check(ai.recordings.length === heard, 'the recording was sent before it was finished')
+      await firstSound()
       await p.click('Done')
       await page.waitForFunction(
         () => document.querySelector('textarea')?.value === 'বাইনারি সার্চ কীভাবে কাজ করে?',
@@ -1623,6 +1634,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await speak()
       await p.heading('Recording')
       await page.getByLabel('English', { exact: true }).check()
+      await firstSound()
       await p.click('Done')
       await page.waitForFunction(
         () =>
@@ -1638,6 +1650,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await speak()
       await p.heading('Recording')
       await page.getByText('0:01').waitFor()
+      await firstSound()
       await page.evaluate(() => {
         Object.defineProperty(document, 'hidden', { value: true, configurable: true })
         document.dispatchEvent(new Event('visibilitychange'))

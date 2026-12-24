@@ -1,0 +1,103 @@
+# Units and topics of the papers of bku-geography. See ../README.md for the format.
+
+= S/GEO/101/MJC-1T
+1 | Earth | 20 | Origin and Tectonic Processes; Seismological Evidences; Physical; Chemical andseismic properties of Earth layers; Models of Airy and Pratt; Continental Drift Theory of Alfred Wegener; Plate Tectonic Theory- Processes at plate margins and Triple Junctions
+2 | Landform Development | 20 | Weathering; Mass Wasting and resultant landforms; Folded and Faulted Strata; Davis; Penck and Hack; Fluvial; Glacial and Aeolian environment
+3 | Biosphere | 20 | Origin and profile characteristics of Laterite; Podzol and Chernozem soils; Ecosystem; Biome and Ecotone; Food Chain and Food Web; Energy Flow in ecosystem
+
+= S/GEO/201/MJC-2T
+1 | Nature and Principles | 20 | Resource; Landscape; Environmental and Contemporary
+2 | Concept of Human Society | 20 | Hunting; Food Gathering and Pastoral Nomadism
+3 | Concept of Culture | 20 | Culture and Civilization; Eskimo and Santal
+
+= S/GEO/301/MJC-3T
+1 | Fundamentals of Geomorphology | 20 | Profile of equilibrium and base level; Epeirogenic and orogenic earth movements; Concept of and cymatogency
+2 | Process Geomorphology | 20 | Basic concepts; Morphoclimatic Zones of Peltier; Genesis and Morphology; Landform relationship; Morphometric property of river basin; Linear and areal aspects
+3 | Applied Geomorphology | 20 | TIN
+
+= S/GEO/302/MJC-4P
+1 | Data Collection and Representation |  | Collection (Sampling Techniques- Significance and Types); Classification; Tabulation; Interpretation and Analysis of Geographical Data; Attribute and Variable; Discrete and Continuous; Mean; Median and Mode; Partition values (Quartiles, Deciles, Percentiles); Range
+2 | Data Analysis and Interpretation |  | Actual Trend; Semi Average; Moving Average
+3 | Analysis of Hypothesis |  | Concept and Types of Error; Statistical Significance of Rejection and Acceptance of Hypothesis
+
+= S/GEO/401/MJC-5T
+1 | Composition of Atmosphere | 20 | Factors and Distribution; Global Heat Budget; Processes and Impact on Surface Weather; Mechanism of Precipitation; Ice Crystal and Collision-Coalescence Theory
+2 | Atmospheric Circulation | 20 | Walker Circulation and ENSO; Origin; Characteristics and Impact on Surface Weather
+3 | Extreme Events and Climatic Classification | 20 | Frontogenesis and Frontolysis; Schemes of Koppen and Thornthwaite; Impact and adaptation; Weather forecasting
+
+= S/GEO/402/MJC-6T
+1 | Soil Geography | 20 | Pedon; Epipedon; Polypedon; Soil Catena; Physical; Texture; Structure and Moisture; Organic matter and NPK; Genetic and USDA (Orders and Sub-orders)
+2 | Bio-Geography | 20 | Climate and Soil; Taiga and Grassland Biomes
+3 | Man and Biosphere | 20 | Present status; Factors; Processes and mitigation measures; Causes; Consequences and management; Threats and conservation measures
+
+= S/GEO/403/MJC-7P
+1 | Cartographic Representation of Geographical Data5 |  | Types and Differences; Proportionate Pie; Ombrothermic Diagram; Dependency Ratio
+2 | Mapping Techniques |  | Population Data; Agricultural Data; Location Quotient; Gini's Coefficient and Lorenz Curve; Nearest Neighbour Analysis; Gravity Model; Weaver's Crop Combination
+3 | Basic Surveying |  | Bearing; Azimuths; Traversing; Radiation and Intersection
+
+= S/GEO/404/MJC-8P
+1 | Interpretation of Topographical Maps |  | Relative Relief (Smith, 1935); Average Slope (Wentworth, 1930); Stream Frequency (Horton, 1945) and Stream Ordering (1964)
+2 | Geological Map |  | Strike and Dip; Rock Beds and Bedding Plane; Geological Succession; Outcrops; Unconformity; Horizontal; Uniclinal and Folded Structures
+3 | Climatic Data and Weather Maps |  | Pre-monsoon; Monsoon and Postmonsoon
+
+= S/GEO/501/MJC-9T
+1 | Hydrology |  | Global hydrological cycle; Physical and biological role; Controlling factors; Infiltration and Evapotranspiration; Run off Cycle; Principles of water harvesting and Watershed Management; Occurrence and Storage; Factors controlling recharge; Discharge and movement
+2 | Oceanography |  | Distribution and determinants; T–S diagram
+3 | Ocean Resources and Sea Level Change |  | Formation; Classification and threats; Classification and sustainable utilization; Theories of Origin ( Progressive Wave Theory, Stationary Wave Theory); Types and Causes
+
+= S/GEO/502/MJC-10T
+1 | Economic Activity |  | Agriculture; Plantation Agriculture & Mixed Farming; Von Thunen's Model; Haggerstrand's Model on Diffusion of Innovations; Industry; Role of transport in industrial location; Weber & Losch; Mumbai-Pune; Asansol-Durgapur; Haldia
+
+= S/GEO/503/MJC-11T
+1 | Physical Setting of India |  | Physiographic divisions; Peninsular and Extra-peninsular Drainage-origin and regimes; Soil and Vegetation; Characteristics and general classification; Iron ore; Petroleum
+2 | Cultural and Economic setting |  | Distribution; Growth and policy; Caste; Religion and Language; Automobile and Information Technology
+3 | Geography of West Bengal |  | Physiographic divisions; Forest and Water Resources; Distribution & growth; Human Development; Agriculture; Mining and Industries; Water Scarcity and Irrigation Problem of Bankura Jangalmahal Area
+
+= S/GEO/504/MJC-12P
+1 | Environmental Impact Assessment |  | EIS; Adhoc; Matrixsimple and Weighted; Checklist and Leopold Matrix
+2 | Measurement of Environmental Parameters |  | PH and Organic Carbon; PH by pH Meter; TDS by TDS Meter; Calculation of API/AQI based on CPCB/WBPCB method and data
+3 | Environmental Project Report |  | Quality of soil-pH and Organic Carbon; Quality of waterpH and TDS; Presence of any contaminant; Collection of PM; Solid waste disposal and management; Vehicular pollution; If any; Industrial/agricultural pollution; Any other
+
+= S/GEO/601/MJC-13T
+1 | Development of Geography |  | Scope and Content of Geography; Contributions of Greek; Arabian and Indian Geographers; Quantitative Revolution and its impact
+2 | Development of Schools of Thought in Modern Geography |  |
+3 | Concepts and Trends in Geography |  | Possibilism and Neo-Determinism; Systematic Vs; Regional Approach; Post Modernism; Feminism
+
+= S/GEO/602/MJC-14T
+1 | Cultural Geography |  | Scope and content of Cultural Geography; Development of cultural geography in relation to allied disciplines; Segregation and Cultural diversity; Cultural Landscape; Technology and Development
+2 | Rural Settlement |  | Nature and Characteristics of Rural Settlements
+3 | Urban Settlement |  | Census definition and categories in India; Classical models-Burgess; Homer Hoyt; Harris and Ullman; Concept of Smart City; Harris; Nelson and Mackenzie
+
+= S/GEO/603/MJC-15T
+1 | Basic Concepts |  | Nature and scope; Different approaches; Recent trends in Urban Geography; Medieval; Modern and Post-Modern periodsfactors; Stages; Characteristics; Hydraulic Theory; Economic Theory; Central Place Theory of W. Christaller
+2 | Urban Processes |  | Urban Fringe; Location; Site and Situation; Rank Size Rule; Law of the Primate City
+3 | Urbanization in India |  | Problems of Housing; Slums; Civic Amenities (water and transport); Kolkata; Chandigarh with reference to land use
+
+= S/GEO/604/MJC-16P
+1 | Basic Concepts |  | Interactions with atmosphere; Interactions with Earth's surface; Types of RS satellites and sensors; Spatial; Spectral; Radiometric and Temporal
+2 | Data Acquisition and Classification |  | NRSC and USGS; Supervised and Unsupervised; NDBI and NDWI
+3 | Terrain Modelling |  | CARTODEM and SRTM DEM; Hillshade
+
+= S/GEO/701/MJC-17T
+1 | Basic Concepts |  | Nature; Scope and Development of Population Geography; Relation between Population Geography and Demography; Factors and Measures; Determinants and Measures of Fertility; Mortality; Fecundity and Morbidity; Over Population and Optimum Population; Demographic Transition Theory with special reference to India
+2 | Population Composition |  | Age-sex composition of population in Developed and Developing countries; Robert Malthus and Karl Marx; Factors and types; Consequences; Theories of Migration; Lee and Ravenstein
+3 | Population Policies |  | Concept of Human Development Index (HDI) and Gender Empowerment Measure (GEM); Population-Resource Regions (Ackerman's); Developing (India) and Less Developed (Sudan) Countries; Ageing Population; Declining Sex Ratio; HIV/AIDS and IVF
+
+= S/GEO/702/MJC-18T
+1 | Basic Concepts |  | Ecotourism; Cultural Tourism; Adventure Tourism; Medical Tourism; Pilgrimage Tourism
+2 | Tourism Evolution and Impacts |  | TALC Model of R.W. Butler; Economic; Socio-cultural and Environmental; Case Study of Susunia; Case Study of Bishnupur
+3 | Tourism Planning and Management |  | Tourism Policy of West Bengal; Travel Agencies and Tour Operators; Types of Itineraries and Tour Packaging; Digital Tourism; Accommodation- Hotels and Homestay; WTTC; ITDC; WBTDC
+
+= S/GEO/703/MJC-19T
+1 | Regional Planning |  | Delineation of Formal and Functional Regions; Multilevel Planning in India; Meso and Micro
+2 | Regional Development |  | Economic Development; Human Development
+3 | Rural Development in India |  | VB-G RAM G; PMGSY; SBM (G)
+
+= S/GEO/704/MJC-20P
+1 | Research Methodology |  | Methods and Methodology; Types and Significance of Research in Geography; Research Ethics; Research Gap and Formulation of Research Design; Preparing Notes; Abstract; Keywords
+2 | Techniques of Field Work |  | Pre- Field Preparations; Observation (Participant, Non-Participant); Rating Scale; Landscape Survey using Transects and Quadrants; Constructing a Sketch; Photo and Video Recording; Post-Field Tasks
+
+= S/GEO/804/MJC-24T
+1 | Earth | 20 | Origin and Tectonic Processes; Seismological Evidences; Physical; Chemical and seismic properties of Earth layers; Models of Airy and Pratt; Continental Drift Theory of Alfred Wegener; Plate Tectonic Theory- Processes at plate margins and Triple Junctions
+2 | Geomorphology | 20 | Weathering; Mass Wasting and resultant landforms; Folded and Faulted Strata; Davis; Penck and Hack; Fluvial; Glacial and Aeolian environment
+3 | Biosphere | 20 | Origin and profile characteristics of Lateritic; Podzol and Chernozem soils; Ecosystem; Biome and Ecotone; Food Chain and Food Web; Energy Flow in ecosystem

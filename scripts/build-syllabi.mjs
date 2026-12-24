@@ -5,18 +5,37 @@
  *   node scripts/build-syllabi.mjs --write   check them and write the migrations
  *
  * content/syllabi/README.md explains the format of every file. The migrations call the function
- * private.load_syllabi, so a later group of universities only needs a new entry in `outputs`.
- * A migration that has been applied to a real database is never written again.
+ * private.load_syllabi, so a later group of universities only needs new entries in `outputs` and
+ * `questionOutputs`. A migration that the live database already has is never written again.
  */
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 
 const content = new URL('../content/', import.meta.url)
 const folder = new URL('syllabi/', content)
+/** The newest migration of the live database. */
+const live = '20261224001000'
+/** The files in questions/ that each migration contains. */
+const questionOutputs = {
+  '20261224000700_questions_for_more_subjects.sql': [
+    'commerce',
+    'humanities',
+    'life-sciences',
+    'more-topics',
+    'physical-sciences',
+    'social-science',
+  ],
+  '20261225000100_questions_for_health_and_more.sql': [
+    'health',
+    'health-practice',
+    'more-arts-and-science',
+  ],
+}
 const outputs = {
-  questions: '20261224000700_questions_for_more_subjects.sql',
   calcutta: '20261224000800_syllabi_calcutta.sql',
   kalyani: '20261224000900_syllabi_kalyani.sql',
   'west-bengal-state': '20261224001000_syllabi_west_bengal_state.sql',
+  bankura: '20261225000200_syllabi_bankura.sql',
+  'health-sciences': '20261225000300_syllabi_health_sciences.sql',
 }
 const marks = { a: 1, b: 5, c: 15 }
 const problems = []
@@ -87,15 +106,20 @@ const oldSets = readdirSync(new URL('important-questions/', content)).flatMap((f
     .map(({ line }) => line.slice(3).split(' | ')[0]),
 )
 const sets = new Map()
-for (const file of readdirSync(new URL('questions/', folder)).sort()) {
-  if (file === 'links.txt') continue
+const questionFiles = readdirSync(new URL('questions/', folder))
+  .filter((file) => file !== 'links.txt')
+  .map((file) => file.replace('.txt', ''))
+  .sort()
+const planned = Object.values(questionOutputs).flat()
+check([...planned].sort().join() === questionFiles.join(), `questionOutputs is not complete`)
+for (const file of questionFiles) {
   let set
-  for (const { line, where } of linesOf(`questions/${file}`)) {
+  for (const { line, where } of linesOf(`questions/${file}.txt`)) {
     if (line.startsWith('## ')) {
       const [slug, title] = line.slice(3).split(' | ')
       check(/^[a-z0-9-]{2,80}$/.test(slug) && between(title ?? '', 2, 200), `${where}: bad heading`)
       check(!sets.has(slug) && !oldSets.includes(slug), `${where}: ${slug} is there twice`)
-      sets.set(slug, (set = { slug, title, questions: [] }))
+      sets.set(slug, (set = { slug, title, file, questions: [] }))
       continue
     }
     const match = /^([abc])(\*?) (.+?) \| (.+?) \| (.+)$/.exec(line)
@@ -187,7 +211,7 @@ function readUniversity(file) {
         .split(';')
         .map((slug) => slug.trim())
     } else if (line.startsWith('= ')) {
-      const [slug, degree, subject, short, area, years, source] = cells(line.slice(2))
+      const [slug, degree, subject, short, area, years, source, length = ''] = cells(line.slice(2))
       check(sources.has(source), `${where}: no source ${source}`)
       const last = courses.at(-1)
       if (!degree) {
@@ -209,8 +233,19 @@ function readUniversity(file) {
           (i ? `-${name.replace(/ .*/, '').replace(/\W/g, '').toLowerCase()}` : ''),
       }))
       for (const programme of programmes) check(programme.slug.length <= 40, `${where}: too long`)
-      const papers = []
-      courses.push({ slug, programmes, short, area, from, to: to ?? null, source, papers })
+      const [, terms, kind] = /^(\d+) (semester|year)s$/.exec(length) ?? []
+      check(!length || terms, `${where}: bad length`)
+      courses.push({
+        slug,
+        programmes,
+        short,
+        area,
+        from,
+        to: to ?? null,
+        source,
+        ...(terms && { terms: Number(terms), termKind: kind }),
+        papers: [],
+      })
     } else courses.at(-1).papers.push(...readPapers(row, courses.at(-1).source))
   }
   for (const slug of fresh)
@@ -221,6 +256,8 @@ function readUniversity(file) {
 
   for (const course of courses) {
     const { slug, papers } = course
+    const last = Math.max(...papers.map((paper) => paper.semester))
+    check(last <= (course.terms ?? 8), `${file}.txt: ${slug} is longer than it says`)
     const codes = papers.map((paper) => paper.code)
     const twice = codes.filter((code, i) => codes.indexOf(code) !== i)
     check(!twice.length, `${file}.txt: ${slug} uses a code twice: ${twice}`)
@@ -248,7 +285,7 @@ function readUniversity(file) {
   return { file, university, courses }
 }
 
-const universities = Object.keys(outputs).slice(1).map(readUniversity)
+const universities = Object.keys(outputs).map(readUniversity)
 const courses = universities.flatMap((u) => u.courses)
 const known = new Set(courses.map((course) => course.slug))
 for (const [file, map] of Object.entries({ notes, patterns, links }))
@@ -280,22 +317,28 @@ if (problems.length) {
 
 const json = (value) => `$json$${JSON.stringify(value)}$json$::jsonb`
 function write(name, sql) {
+  if (name.slice(0, live.length) <= live) return
   if (sql.split('$json$').length !== 3) throw new Error(`${name}: the text contains $json$`)
   writeFileSync(new URL(`../supabase/migrations/${name}`, import.meta.url), sql)
   console.log(`Wrote ${(sql.length / 1024).toFixed(0)} KB to ${name}`)
 }
 
 if (process.argv.includes('--write')) {
-  write(
-    outputs.questions,
-    `-- Written by scripts/build-syllabi.mjs from the files in content/syllabi. Do not edit by hand.
+  for (const [name, files] of Object.entries(questionOutputs))
+    write(
+      name,
+      `-- Written by scripts/build-syllabi.mjs from the files in content/syllabi. Do not edit by hand.
 --
 -- Questions for subjects outside engineering. They were written for ShikkhaSetu. They are not past
 -- papers and not a prediction, and every set stays "unverified" until a teacher has checked it.
 
-select private.load_question_sets(${json([...sets.values()])});
+select private.load_question_sets(${json(
+        [...sets.values()]
+          .filter((set) => files.includes(set.file))
+          .map(({ slug, title, questions }) => ({ slug, title, questions })),
+      )});
 `,
-  )
+    )
   for (const { file, university, courses } of universities)
     write(
       outputs[file],
@@ -321,10 +364,13 @@ select private.load_syllabi(${json({
             regulation: university.regulation,
             from: course.from,
             to: course.to,
+            ...(course.terms && { terms: course.terms, termKind: course.termKind }),
             source: url,
             day,
             notes: [
-              'Only the major papers are listed, because minor, skill, ability and value-added papers differ from student to student.',
+              course.terms
+                ? 'All papers of the course are listed.'
+                : 'Only the major papers are listed, because minor, skill, ability and value-added papers differ from student to student.',
               withUnits === course.papers.length
                 ? 'Every paper has its units and topics.'
                 : withUnits

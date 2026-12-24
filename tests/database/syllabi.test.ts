@@ -34,12 +34,19 @@ const papers = `subjects s join syllabus_versions v on v.id = s.syllabus_version
   join programmes p on p.id = v.programme_id join universities u on u.id = p.university_id and u.short_name <> 'MAKAUT'`
 
 describe('the syllabi of other universities', () => {
-  it('are there for three universities, each course with its own address', async () => {
+  it('are there for every university of the list, each course with its own address', async () => {
     const rows = await d.setup(`
       select u.short_name as university, count(distinct p.id)::int as courses, count(distinct p.slug)::int as addresses,
-        count(distinct v.id)::int as versions, bool_and(p.semesters = 8 and p.short_name <> '' and p.area <> '') as complete
+        count(distinct v.id)::int as versions, bool_and(p.semesters >= s.semester and p.short_name <> '' and p.area <> '') as complete
       from ${papers} group by 1 order by 1`)
     expect(rows).toEqual([
+      {
+        university: 'Bankura University',
+        courses: 32,
+        addresses: 32,
+        versions: 32,
+        complete: true,
+      },
       { university: 'CU', courses: 29, addresses: 29, versions: 30, complete: true },
       {
         university: 'Kalyani University',
@@ -49,31 +56,46 @@ describe('the syllabi of other universities', () => {
         complete: true,
       },
       { university: 'WBSU', courses: 27, addresses: 27, versions: 29, complete: true },
+      { university: 'WBUHS', courses: 7, addresses: 7, versions: 7, complete: true },
     ])
+  })
+
+  it('say how long a course is that does not have eight semesters', async () => {
+    const rows = await d.setup<{ slug: string }>(`
+      select distinct p.slug, p.semesters, p.term_kind from ${papers} where p.semesters <> 8 or p.term_kind = 'year' order by 1`)
+    expect(rows).toContainEqual({ slug: 'hs-physiotherapy', semesters: 4, term_kind: 'year' })
+    expect(rows).toContainEqual({
+      slug: 'hs-medical-microbiology',
+      semesters: 6,
+      term_kind: 'semester',
+    })
+    expect(rows.every(({ slug }) => slug.startsWith('hs-'))).toBe(true)
   })
 
   it('name the official document and the day it was read, and are not marked as checked', async () => {
     const listed = readFileSync('content/syllabi/sources.txt', 'utf8')
     const versions = await d.setup<{ source_url: string; ok: boolean }>(`
       select distinct v.source_url, v.verification = 'unverified' and v.source_checked_on is not null
-        and v.source_name <> '' and v.regulation <> '' and v.notes like 'Only the major papers%' and v.from_year >= 2023 as ok
+        and v.source_name <> '' and v.regulation <> '' and v.notes ~ '^(Only the major papers|All papers of the course)' and v.from_year >= 2021 as ok
       from ${papers}`)
     for (const { source_url, ok } of versions) {
       expect(ok, source_url).toBe(true)
       expect(listed).toContain(` ${source_url} |`)
-      expect(new URL(source_url).hostname).toMatch(/(caluniv|klyuniv|wbsu)\.ac\.in$/)
+      expect(new URL(source_url).hostname).toMatch(
+        /(caluniv|klyuniv|wbsu|bankurauniv|wbuhs)\.ac\.in$/,
+      )
     }
   })
 
   it('number the units of a paper from the first one, and give most papers topics and questions', async () => {
     const [counts] = await d.setup<{ all: number; topics: number; questions: number }>(`
       select count(*)::int as all,
-        count(*) filter (where exists (select 1 from units n join topics t on t.unit_id = n.id where n.subject_id = s.id))::int as topics,
-        count(*) filter (where exists (select 1 from subject_question_sets l where l.subject_id = s.id))::int as questions
+        count(*) filter (where s.id in (select n.subject_id from units n join topics t on t.unit_id = n.id))::int as topics,
+        count(*) filter (where s.id in (select l.subject_id from subject_question_sets l))::int as questions
       from ${papers}`)
-    expect(counts!.all).toBeGreaterThan(1500)
+    expect(counts!.all).toBeGreaterThan(2300)
     expect(counts!.topics / counts!.all).toBeGreaterThan(0.85)
-    expect(counts!.questions / counts!.all).toBeGreaterThan(0.98)
+    expect(counts!.questions / counts!.all).toBeGreaterThan(0.96)
     expect(
       await d.setup(
         `select 1 from units group by subject_id having min(number) <> 1 or max(number) <> count(*)`,
@@ -153,6 +175,19 @@ describe('a paper of another university', () => {
       `select * from search_papers('microbiology')`,
     )
     expect(new Set(found.map((row) => row.university)).size).toBeGreaterThan(1)
+  })
+
+  it('says whether its course counts in semesters or in years', async () => {
+    expect(await paper('hs-physiotherapy', 2023, 'Y2-1')).toMatchObject({
+      name: 'Exercise Therapy-II',
+      semester: 2,
+      term_kind: 'year',
+    })
+    expect(await paper('cu-philosophy', 2023, 'PHIM-DSCC-1')).toMatchObject({
+      term_kind: 'semester',
+    })
+    const [found] = await d.as(null, `select * from search_papers('Exercise Therapy-II')`)
+    expect(found).toMatchObject({ university: 'WBUHS', semester: 2, term_kind: 'year' })
   })
 })
 

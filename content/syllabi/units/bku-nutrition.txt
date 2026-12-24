@@ -1,0 +1,170 @@
+# Units and topics of the papers of bku-nutrition. See ../README.md for the format.
+
+= S/NUT/101/MJC-1
+1 | Historical Perspective of Nutrition |  | Brief history of nutrition science; Landmarks in the history of nutrition; Pioneers of nutrition research in India
+2 | Basic concept of food and nutrition |  | Definition and classification of food and nutrients; Meaning of nutrition and balanced diet
+3 | Carbohydrates |  | Classification; General physical properties of sugars and non-sugars; General chemical properties of carbohydrates; Structure and configuration of glucose; Fructose and galactose; Isomerism; Epimers; Anomers; D & L sugars
+4 | Lipids |  | Classification; General physical properties; General chemical properties; General structure of glycerides; Simple and mixed glycerides; Distinction between fats and oils; Hydrolysis; Hydrogenation; Hydrogenolysis
+5 | Amino acids and Proteins |  | Classification; General properties of amino acids and proteins; Zwitterion; Isoelectric point; Peptide linkage; Colloidal nature; Denaturation; General chemical properties of proteins; Formation of salts
+
+= S/NUT/201/MJC-2
+1 | Vitamins |  | Dietary sources; Requirements; Physiological and biochemical roles and effects of deficiencies and excesses; Fat soluble vitamins; Vitamin; Vitamin D; Vitamin E; Vitamin K; Water-soluble vitamins; Thiamine
+2 | Minerals |  | Dietary sources; Requirements; Functions and effects of deficiencies and excesses of calcium; Phosphorus; Sodium; Potassium; Iron iodine; Selenium; Zinc; Fluoride
+3 | Water |  | Requirement; Functions; Deficiencies and excesses; Water balance and its regulation Food Science and Basic Nutrition II (Practical) 1; Colorimetric estimation of carbohydrate (Anthrone method); Protein (Lowry method); Estimation of calcium using EDTA by titration; Estimation of ascorbic acid by using 2
+
+= S/NUT/301/MJC-3
+1 | Fundamentals of nutrition |  | Concept and definition of terms; Definition and formulation; General dietary recommendations
+2 | Growth & Development |  | Growth and development from infancy to adulthood; Factors affecting growth and development
+3 | Body Composition |  | Changes through lifecycle
+4 | Energy in human nutrition |  | Units; Bomb calorimeter; Physiological fuel value; Energy balance
+5 | Nutrition during different stages of life |  | Nutrition during pregnancy; Nutritional requirements; Common problems & complications of pregnancy; Nutrition during lactation; Factors affecting the volume and composition of breast milk; Nutrition during infancy; Breastfeeding; Formula feeding and weaning; Nutrition during preschool age; Nutrition related problems of preschoolers
+
+= S/NUT/302/MJC-4
+1 | Eukaryotic Cell |  | Structure and functions of cell membrane, nucleus, endoplasmic reticulum, mitochondria, ribosomes and centromere; Cellular transport
+2 | Blood and Cardiovascular System |  | Composition of blood; Abnormal constituents of blood; Clotting time and bleeding time; Blood groups; Blood coagulation; Structure and function of heart; Cardiac cycle; Cardiac output; Blood pressure and its regulation
+3 | Alimentary System |  | Organs of the GI tract; Digestive juices; Digestion and absorption of food
+4 | Respiratory System |  | Structure and functions of lungs; Oxygen and carbon dioxide transport; Lung volumes and capacities; Acclimatization
+5 | Excretory System |  | Structure and function of kidney; Structure of nephron; Glomerular filtration and tubular functions; Formation of urine; Role of kidney in homeostasis
+
+= S/NUT/401/MJC-5
+1 | Endocrine System |  | Structure of pituitary; Thyroid and adrenal gland and endocrine pancreas; Functions; Deficiency and excess of hormones releasing from pituitary; Prolactin; Gonadotrophins; Oxytocin; Hormones of the thyroid gland; Thyroxine and tri-iodothyronine; Calcitonin
+2 | Reproductive System |  | Structure and functions of gonads; Male and female sex hormones; Gametogenesis; Menstrual cycle; Brief idea of implantation; Pregnancy; Parturition; Lactation and menopause
+3 | Musculoskeletal System |  | Properties of skeletal muscles; Muscle contraction and relaxation
+4 | Nervous System |  | Neuron and neuromuscular junction; CNS and PNS; Sympathetic and parasympathetic nervous system; Cerebrospinal fluid; Blood brain barrier; Brief anatomy and functions of cerebrum; Cerebellum; Hypothalamus; General idea of reflex arc
+5 | Immune system |  | Basic concept on lymphoid organs and cells of the immune system; Types of immunity; Human Physiology II (Practical) 1; Identification with reasons of histological slides; Lung; Liver; Kidney; Small intestine; Stomach; Thyroid
+
+= S/NUT/402/MJC-6
+1 | Basic concept on food science |  | Food groups; Food guide pyramid; Food exchange list
+2 | Cereals |  | General structure of cereal grains; Nutritional aspects; Cereal cookery; Breakfast cereals; Ready-to-eat & ready-to-cook; Fermented and non-fermented cereals and cereal products
+3 | Pulses & Legumes |  | Nutritional contribution; Toxic constituents
+4 | Milk & Milk products |  | Nutritive value; Composition; Milk products -- butter; Curd cheese; Paneer
+5 | Eggs |  | Different parts; Nutritional aspects and uses; Quality of eggs; Egg white foam
+6 | Meat, Fish and Poultry |  | Nutritional contribution; Post-mortem changes; Ageing tenderisation; Curing of meat; Spoilage of meat; Classification of fish; Nutritive value; Selection; Spoilage
+7 | Vegetables & Fruits |  | Nutritional contribution; Spoilage
+8 | Sugar |  | Properties and nutritional aspects; Crystallisation and factor regulating sugar crystallisation; Sugar cookery; Types of natural sweeteners; Artificial sweeteners
+9 | Fats and Oils |  | Classification and types; Sources; Uses and nutritional aspects
+10 | Beverages |  | Processing and gradation; Coffee; Composition and processing alcoholic beverages; Aerated beverages
+11 | Spices |  | Chillies; Turmeric; Garlic; Ginger; Fenugreek; Cumin; Ajwain; Cloves; Active principle; Medicinal properties
+
+= S/NUT/403/MJC-7
+1 | Nutritional Status Assessment |  | Direct and indirect methods of assessment; Nutritional Anthropometry; Biochemical and biophysical methods of Nutritional status assessment; Clinical Assessment of Nutritional deficiencies; Diet Survey
+2 | Nutrition Monitoring and Nutrition Surveillance |  | Meaning; Growth monitoring and growth chart
+3 | Malnutrition |  | Causes; Consequences and preventive measures
+4 | International and National Agencies |  | Role of WHO; UNICEF; CARE; ICMR; ICAR and CFTRI to combat malnutrition
+5 | National Nutrition Intervention Programmes |  | Beneficiaries and activities of ICDS; Midday meal and Public Distribution System; Current intervention programmes to combat malnutrition in India
+6 | Community Health Care |  | Concept and levels of health care; Health care delivery system; Primary health care in India; Health for All; Millennium Development Goals (MDG); Sustainable Development Goals (SDG); Indian public health standards for sub-centres; PHCs; Community health centres; Community Nutrition (Practical) 1
+
+= S/NUT/404/MJC-8
+1 | Food Standards |  | Agmark; Codex Alimentarius; HACCP; FSSAI
+2 | Post-harvest Processing and Storage |  | Storage and processing of wheat; Rice and oats pulses; Milk; Meat; Fish; Eggs; Vegetables
+3 | Food preservation |  | General idea of food preservation and processing; Uses of high and low temperature; Dehydration; Freezing; Freeze drying; Irradiation and preservatives in food preservation; Convenience foods
+4 | Preserved products |  | Jams; Jellies; Pickles; Syrup; Squash; Uses and nutritional aspects
+5 | Nutrient losses and enhancing nutritional quality of foods |  | Nutrient losses in cooking; Enhancing nutritional quality by supplementation; Germination; Fermentation; Fortification; Enrichment
+6 | Organic and genetically modified foods |  | Basic concept; Advantages and disadvantages
+7 | Functional foods |  | Prebiotics and probiotics; Nutraceuticals; Food safety and sustainable nutrition (Practical) 1; Visit to any food processing industry and submission of report; Preparation of preserved food products; Jelly; Squash; Pickle
+
+= S/NUT/501/MJC-9
+1 | Enzymes |  | Classification; Properties; Mechanism of action; Factors affecting enzyme activity; Kinetics inhibitions; Isozymes
+2 | Carbohydrate Metabolism |  | Glycolysis; TCA cycle; Cori cycle; Pentose phosphate pathway biological oxidation; Gluconeogenesis; Glycogenesis; Glycogenolysis
+3 | Lipids Metabolism |  | Synthesis of fatty acids; Beta oxidation of fatty acids; Ketone bodies; Lipoproteins
+4 | Proteins Metabolism |  | Deamination; Transamination; Urea cycle; Catabolism of some specific amino acids; Tryptophan; Phenylalanine; Serine; Methionine
+
+= S/NUT/502/MJC-10
+1 | General idea of diet therapy |  | Principles of diet therapy; Therapeutic adaptations of normal diet classification of therapeutic diets
+2 | Role of dietitian & Nutritional Assessment of Hospitalized Patients |  | Types of dietitians and their role; Code of ethics; Role of dietitian in hospital management; MUST
+3 | Routine hospital diets |  | Oral feeding; Tube feeding; Monomeric; Oligomeric and polymeric diet; F-75 diet
+4 | Energy modification of diet |  | Contributing factors; Complications; Measurement; Nutritional care and prevention of overweight; Obesity and underweight
+5 | Diets for febrile conditions |  | Mechanism and Types of fever; Metabolic changes in fever; Diet for infections and febrile conditions; Typhoid; Tuberculosis and malaria; Immuno-nutrients and their role in diet; Immunity boosting foods
+6 | Diets in surgical conditions (pre |  | Post-operative diets and burn injuries; Nutritional care in Pre and Post -operative conditions; Types and severity of burns; Rule of Nine; Metabolic changes in burns; Nutritional support in burns
+7 | Diseases of gastro-intestinal tract (upper & lower) |  | Aetiology; Symptoms; Diagnostic tests management and nutritional care of peptic ulcer; Diarrhoea; Constipation; Irritable bowel syndrome; Inflammatory bowel disease; Flatulence; Haemorrhoids; Diverticular disease
+
+= S/NUT/503/MJC-11
+1 | Maternal and child health |  | Indicators of maternal and child health; Maternal and age specific mortality rates; Causes of poor maternal and child health; Schedule of antenatal care; Postnatal care; Postpartum depression
+2 | Physiology of pregnancy and lactation |  | Physiological changes and hormonal regulation of pregnancy; Lactation; Hormonal regulation of milk production and secretion; Let down reflex
+3 | Pre-term and low birth weight infants |  | Definitions; Causes of pre-term birth and low birth weight; Developmental problems; Nutritional management
+4 | Children with special needs |  | Relationship of Nutrition with disability; Feeding problems and management of children with autism spectrum disorder; Cerebral palsy; Down syndrome; Prader-Willi Syndrome cleft palate and lip
+5 | Nutritional problems of infancy |  | Causes and nutritional management of growth faltering; SAM and MAM children; Diagnosis; Nutritional care and rehabilitation; Obesity; GERD; Maternal and Child Nutrition (Practical) 1; Planning and preparation; Weaning food; Planning and preparation of supplementary nutritious dishes
+
+= S/NUT/504/MJC-12
+1 | Hygiene and sanitation |  | Concept of hygiene and sanitation and relation to nutrition; Personal hygiene
+2 | BUMT model and colour coding in relation to public health |  |
+3 | Community water and waste management |  | Different sources of water; Toxic agents in water and their adverse effects on health; Purification of water; Management of solid waste; Sewage and biomedical waste
+4 | Food borne diseases |  | Food borne infection; Food borne intoxication and food poisoning; Symptoms mode of transmission and prevention of Salmonellosis; Shigellosis and Listeriosis; Staphylococcal infection; Botulism and Aflatoxicosis
+5 | Water borne diseases |  | Causative agent; Mode of transmission; Prevention & control of Cholera and amoebiasis
+6 | Air pollution |  | Sources of air pollution; Nutrition in extreme climates; Physiological changes and nutrition in high altitude; Extreme hot and extreme cold/polar environment
+7 | Nutrition Security |  | Meaning of food and nutrition security; Determinants of nutrition security Factors affecting nutrition security; Food and nutrition security in India
+
+= S/NUT/601/MJC-13
+1 | Nucleic acids |  | Central dogma of life; DNA and RNA; Replication; Transcription; Translation and Protein Synthesis
+2 | Biochemical roles of Vitamins |  | Thiamine; Riboflavin; Niacin; Folic acid; Vitamin B12; Vitamin C; Pantothenic Acid; Vitamin; Vitamin D; Vitamin E
+3 | Nutrient-Drug Interactions |  | Absorption; Distribution; Metabolism; Excretion
+
+= S/NUT/602/MJC-14
+1 | Nutritional anaemia |  | Causes; Pathogenesis; Diagnosis and dietary management
+2 | Diseases of liver and gall bladder |  | Aetiology; Symptoms; Diagnostic tests; Management and nutritional care of viral hepatitis; Cirrhosis of liver and cholelithiasis; Liver function test
+3 | Diabetes mellitus |  | Aetiology; Symptoms; Diagnostic tests; Management and nutritional care Complications of diabetes mellitus
+4 | Diseases of the cardiovascular system |  | Aetiology; Symptoms; Risk factors; Lifestyle modifications and nutritional care for atherosclerosis; Hypertension; Dyslipidaemia and ischaemic heart disease
+5 | Renal diseases |  | Aetiology; Symptoms; Diagnostic tests; Management and nutritional care of Glomerulonephritis; Nephrosis; Renal failure; Nephrolithiasis; Haemodialysis; Diet Therapy II (Practical) 1; Planning and preparation of diet chart of patient suffering from the following
+
+= S/NUT/603/MJC-15
+1 | Concept of Health |  | Changing concepts (Biomedical, Ecological, Psychosocial and Holistic) Dimension of health; Determinants of health
+2 | Concept of disease |  | Endemic; Epidemic and pandemic diseases; Acute and chronic diseases Communicable and non-communicable diseases; Zoonosis; Epizootic; Enzootic; Vector-borne and nosocomial diseases; Theories of disease causation; Transmission of disease
+3 | Concept of epidemiology |  | Epidemiological methods (descriptive, analytical and experimental)
+4 | Epidemiology of communicable diseases |  | Chickenpox; Mumps; Measles; Influenza; Covid-19 tuberculosis; Typhoid; Dengue syndrome; Malaria; Japanese encephalitis and HIV-AIDS
+5 | Immunization |  | Active and passive immunization; Immunizing agents; Herd immunity; National immunization schedule
+6 | Demographic Cycle |  | Concept of demography; Different phases of demographic cycle
+
+= S/NUT/604/MJC-16
+1 | Sources of microorganisms in food |  | Primary sources; Soil; Water; Animal hides; Animal feed
+2 | Cellular structure of bacteria, moulds and virus |  |
+3 | Sterilisation and disinfection |  | Physical and Chemical methods; Advantages and disadvantages
+4 | Nutritional requirements of microorganisms |  | Requirements of macro and micro nutrients; Types of culture media; Isolation of pure culture
+5 | Bacterial growth |  | Bacterial growth curve; Extrinsic and intrinsic parameters affecting bacterial growth; Generation time and TDT
+6 | Food Spoilage and Contamination |  | Cereal and cereal products; Vegetables and fruits; Fish and other sea foods; Meat and meat products; Milk and milk products
+7 | Microbiological examination |  | Microbiological examination of water and milk; Food Microbiology (Practical); Gram Staining of bacteria; Preparation of liquid and solid media for routine cultivation of bacteria; Preparation of slant and stab culture; Methylene blue reduction test of milk; Determination of potability of water by presumptive coliform test
+
+= S/NUT/701/MJC-17
+1 | Introduction to metabolism and genetic disorders |  | Concept of Inborn Errors of Metabolism; Genetic mutations and enzyme deficiencies
+2 | Disorders of carbohydrate metabolism and nutritional management |  | Concept of disorders of carbohydrate metabolism; Glycogen storage diseases; Lactose intolerance; Galactosemia
+3 | Disorders of protein and amino acid metabolism and nutritional management |  | Phenylketonuria; Maple Syrup Urine Disease; Tyrosinemia and homocystinuria
+4 | Disorders of lipid metabolism and nutritional management |  | Fatty acid oxidation disorders; Lipoprotein metabolism disorders
+5 | Food Allergies and Intolerances |  | Immunological basis of food allergy; Types of food allergy; Pathophysiology of anaphylaxis; Difference between allergy and intolerance; Major food allergens (milk, egg, peanut, fish, wheat); Celiac Disease; Diagnosis and elimination diets Course Type; Inborn Errors of Metabolism and Food Allergies (Practical) 1; Diet planning for PKU; Lactose intolerance
+
+= S/NUT/702/MJC-18
+1 | Modern Food Processing Technologies |  | High-pressure processing; Extrusion technology; Food additives as preservatives; Membrane technology; Ohmic heating; Pulsed electric field; Ozonization
+2 | Packaging Technologies |  | Active and intelligent packaging; Shelf-life testing
+3 | Fermentation technology in food processing |  |
+4 | Instrumentation in Food Science |  | Chromatography; HPLC and Gas Chromatography (GC); Paper chromatography; Spectroscopy; Electrophoresis; Laminar air flow; Refractometry Course Type; Advanced Techniques in Food Technology (Practical); Demonstration of TLC
+
+= S/NUT/703/MJC-19
+1 | Fundamentals of research |  | Meaning; Significance of research; Types of research based on purpose; Approach; Time; Research design
+2 | Research Problem |  | Defining research problem; Technique involved in defining a problem; Steps of research process; Thrust areas in research in nutrition and dietetics; Research proposal
+3 | Literature survey and documentation |  | Methods of literature survey; Use of offline and online resources for literature survey; Importance of documentation and documentation techniques; Use of computer in literature survey and documentation
+4 | Sampling design and data collection |  | Steps in sampling design; Sample size; Census and sample survey; Collection of Secondary data; Pilot project and its importance
+5 | Hypothesis |  | Types of hypotheses (experimental and nonexperimental); Hypothesis testing (parametric and non-parametric tests); Types of errors and their control
+6 | Reporting of research |  | Technique of research report writing; Types of research report; Components of research report; Title; Abstract; Key words; Introduction; Methodology; Results; Discussion
+7 | Ethical issues in research |  | Code of Ethics in Research; Ethics and Research Process; Importance of Ethics in Research; Course Type; Research Methodology (Practical); Assignment; Presentation of prepared report by ppt
+
+= S/NUT/704/MJC-20
+1 | Introduction to Statistics and Data |  | Basic Concepts; Definition and importance of statistics in nutrition and health science
+2 | Types of Data and methods of data collection |  | Qualitative vs quantitative data; Discrete and continuous variables; Primary and secondary data; Sources of data in nutrition studies; Surveys; Dietary assessment methods; Anthropometric measurements for data collection
+3 | Classification of Data and tabulation |  | Frequency distribution; Class intervals; Cumulative frequency; Construction of tables; Types of tables; Tabulation rules 4; Diagrammatic and Graphical Presentation; Bar diagrams; Pie charts; Histograms
+
+= S/NUT/801/MJC-21
+1 | Chemical Contaminants |  | Pesticide residues; Heavy metals (lead, mercury, cadmium, arsenic, chromium); Veterinary drug residues
+2 | Toxins Generated During Food Processing |  | Heat-Induced Toxicants; Acrylamide formation; Heterocyclic amines (HCAs); Polycyclic aromatic hydrocarbons (PAHs); Chemical Changes During Processing; Nitrosamines in processed meat; Lipid oxidation products; Advanced glycation end products (AGEs); Packaging and Storage Hazards; Migration of chemicals from packaging and storage
+
+= S/NUT/802/MJC-22
+1 | Formulation of functional and probiotic food products |  | Nutraceuticals; Functional Foods and Nutrigenomics 1; Nutraceuticals and functional foods; Classification and importance; Probiotics; Prebiotics; Symbiotic and postbiotics; Bioactive compounds in foods
+2 | Nutrigenetics and nutrigenomics |  | Gene–nutrient interactions and personalized nutrition
+3 | Management of Diseases |  | Functional foods in the prevention and management of chronic diseases-CVD; DM Obesity; Neurodegenerative disorder; Cancer; AIDS
+4 | Product development |  | Development; Processing and quality evaluation of nutraceutical products
+5 | Market regulations |  | Regulatory aspects; Safety; Efficacy and labelling of nutraceuticals and functional foods Nutraceuticals; Functional Foods and Nutrigenomics (Practical) 1; Preparation of functional food products; Formulation of probiotic and prebiotic foods
+
+= S/NUT/803/MJC-23
+1 | Ergogenic aids, sports supplements and their safety, anti-doping regulations |  |
+2 | Eating disorders and disordered eating in athletes |  | Female athlete triad; Nutrition for Sports & Fitness (Practical) 1; Planning diets for endurance and strength athletes; Planning of pre-exercise; During-exercise and post-exercise meals
+
+= S/NUT/804/MJC-24
+1 | Sepsis |  | Study of Sepsis; Systemic inflammatory response; Septic shock; Multiple organ dysfunction syndrome (MODS); Hypermetabolism in critical illness; Nutritional support in ICU patients; Protein and calorie requirements
+2 | Rheumatism and Inflammatory Disorders |  | Chronic inflammation and joint damage; Rheumatoid arthritis; Role of omega-3 fatty acids; Anti-inflammatory diets; Weight management for joint health Advanced Nutrition and Dietetics (Practical) 1; Planning condition-specific therapeutic diets for advanced nutritional care Parkinson's; PMOS; Cancer; Prostate; Cervical

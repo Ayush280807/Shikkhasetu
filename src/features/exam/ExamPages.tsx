@@ -16,6 +16,8 @@ import {
   type Stream,
   streamName,
   type Subject,
+  type TermKind,
+  termName,
   type UniversityName,
   universityName,
   useEnrolment,
@@ -107,7 +109,7 @@ export function StreamsPage() {
       head={{
         title: 'Important questions and syllabi for colleges in West Bengal',
         description:
-          'Free important questions with answers, and the syllabus of each paper, for MAKAUT B.Tech and for honours courses of Calcutta, Kalyani and West Bengal State University.',
+          'Free important questions with answers, and the syllabus of each paper, for MAKAUT B.Tech and for courses of Calcutta, Kalyani, Bankura and more universities.',
       }}
     >
       <form
@@ -243,6 +245,7 @@ type Found = {
   name: string
   code: string
   semester: number
+  term_kind: TermKind
   slug: string
   stream: string
   year: number
@@ -268,7 +271,8 @@ function Results({ term }: { term: string }) {
                     <RowLink to={`${base}/${paper.slug}/${paper.year}/${codeInPath(paper.code)}`}>
                       <span className="block font-semibold text-heading">{paper.name}</span>
                       <span className="text-sm text-muted">
-                        {paper.stream}, {paper.university}, semester {paper.semester}, {paper.code},
+                        {paper.stream}, {paper.university},{' '}
+                        {termName(paper.term_kind, paper.semester).toLowerCase()}, {paper.code},
                         admitted from {paper.year}
                       </span>
                     </RowLink>
@@ -307,15 +311,21 @@ function MyPapers() {
   if (!rows.length) return null
   return (
     <Section title="Your papers">
-      <PaperList papers={rows} />
+      <PaperList
+        papers={rows}
+        kind={streams.data?.find((s) => rows[0]!.path.startsWith(`${s.slug}/`))?.term_kind}
+      />
     </Section>
   )
 }
 
 function PaperList({
   papers,
+  kind,
 }: {
   papers: (Pick<Subject, 'id' | 'name' | 'code' | 'semester'> & { path: string })[]
+  /** Only needed for papers of different semesters or years. */
+  kind?: TermKind
 }) {
   const base = useExamBase()
   const mixed = papers.some((paper) => paper.semester !== papers[0]!.semester)
@@ -327,7 +337,7 @@ function PaperList({
             <span className="block font-semibold text-heading">{paper.name}</span>
             <span className="text-sm text-muted">
               {paper.code}
-              {mixed && `, semester ${paper.semester}`}
+              {mixed && `, ${termName(kind, paper.semester).toLowerCase()}`}
             </span>
           </RowLink>
         </li>
@@ -388,8 +398,9 @@ function OneStream({ stream }: { stream: Stream }) {
               description: `Important questions for ${stream.degree} in ${stream.branch} at MAKAUT, semester by semester: 1, 5 and 15 marks, with the points a good answer needs.`,
             }
           : {
-              title: `${name.replace(' Honours)', ')')}, ${place}: syllabus`,
-              description: `${name} at ${place}: the major papers of each semester, with their units and topics and with important questions and answers.`,
+              // Search engines cut off long titles.
+              title: `${name.length > 60 ? stream.short_name : name.replace(' Honours)', ')')}, ${place}: syllabus`,
+              description: `${name} at ${place}: the papers of each ${stream.term_kind}, with their units and topics and with important questions and answers.`,
             }),
         facts: breadcrumbs([
           { name: 'Important questions', path: '/important-questions' },
@@ -419,9 +430,9 @@ function OneStream({ stream }: { stream: Stream }) {
           return (
             <>
               <Choices
-                label="Semesters"
+                label={stream.term_kind === 'year' ? 'Years' : 'Semesters'}
                 options={semesters.map((n) => [
-                  `Semester ${n}`,
+                  termName(stream.term_kind, n),
                   String(
                     new URLSearchParams({
                       admitted: String(version.from_year),
@@ -431,7 +442,7 @@ function OneStream({ stream }: { stream: Stream }) {
                   n === semester,
                 ])}
               />
-              <Section title={`Semester ${semester}`}>
+              <Section title={termName(stream.term_kind, semester!)}>
                 <PaperList papers={here.filter((paper) => !paper.elective_group)} />
                 {groups.map((group) => (
                   <div key={group} className="mt-6">
@@ -528,7 +539,7 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
       title={paper.name}
       back={{
         to: `${base}/${back}&semester=${paper.semester}`,
-        label: `${paper.stream}, semester ${paper.semester}`,
+        label: `${paper.stream}, ${termName(paper.term_kind, paper.semester).toLowerCase()}`,
       }}
       intro={`${paper.code}, ${universityName(paper.university)}`}
       head={paperHead(paper, pathname.replace(/^\/app/, ''))}

@@ -1,0 +1,257 @@
+# Units and topics of the papers of bku-computer-application. See ../README.md for the format.
+
+= BCA/101/MJC-1
+1 | Introduction |  | Introduction to computers; Evolution of computer; Characteristics and capabilities; Block Diagram of a Computer; Types of Computers; Analogue; Digital; Hybrid; General and Special Purpose Computers; Generation of Computers
+2 | Number systems |  | Decimal Number system; Binary number system; Octal & Hexadecimal number system 1's&2's complement Codes; ASCH; EBCDI Codes; Gray code & BCD
+3 | Logic Gates |  | NOT GATES and their Truth tables; NAND & XOR gates
+4 | Input Devices |  | Categorizing Input Hardware; Keyboard; Direct Entry; Card Readers; Scanning Devices O.M.R; Character Readers; Thumb Scanner; MICR; Smart Cards; Voice Input Devices
+5 | Output Devices |  | Output Fundamentals; Hardcopy Output Devices; Impact Printers; Non-Impact Printers Plotters; Computer output Microfilm/Microfiche (COM) systems; Softcopy Output Devices; Cathode Ray Tube; Flat Screen Technologies; Projectors; Speakers
+6 | Central Processing Unit |  | Microprocessor; Control unit; Registers; Buses; Main Memory
+7 | Storage Devices |  | Storage Fundamentals; Primary and Secondary Storage; Data Storage and Retrieval Methods; Sequential; Direct & Indexed Sequential; Tape Storage and Retrieval Methods Tape storage Devices; Characteristics and limitations; Direct access Storage and Microcomputers; Hard Disks; Disk Cartridges
+8 | Computer Software & Languages |  | System Software; System software Vs; Application Software; Types of System Software; Introduction and Types of Operating Systems; Boot Loader; Diagnostic Programs; BIOS; Utility Programs; Microcomputer Software
+9 | Problem Solving |  | Algorithms; Flow Charts; Decision Tables and Pseudo Code
+
+= BCA/201/MJC-2
+1 | Introduction to C |  | History of C; Compiling and Executing Simple Programs in C
+2 | Data Types, Variables, Constants, Operators and Basic I/O |  | Declaring; Defining and Initializing Variables; Scope of Variables; Keywords; Data Types; Casting of Data Types; Operators (Arithmetic, Logical and Bitwise); Character I/O (getc, getchar, putc, putcharetc); Formatted and Console I/O (printf(), scanf())
+3 | Expressions, Conditional Statements and Iterative Statements |  | Simple Expressions in C including Unary; Operator Expressions; Binary Operator Expressions; Understanding Operators Precedence in Expressions; Conditional Statements (if construct, switch-case construct); Understanding syntax and utility of Iterative Statements (while, dowhile, and for loops); Use of break and continue in Loops
+4 | Functions and Arrays |  | Utility of functions; Call by Value; Call by Reference; Functions returning value; Void functions; Inline Functions; Return data type of functions; Functions parameters; Differentiating between Declaration and Definition of Functions; Command Line Arguments/Parameters in Functions
+5 | Derived Data Types (Structures and Unions) |  | Understanding utility of structures and unions; Declaring initializing and using simple structures and unions; Manipulating individual members of structures and unions; Array of Structures; Individual data members as structures; Passing and returning structures from functions; Structure with union as members; Union with structures as members
+6 | Pointers in C |  | Understanding a Pointer Variable; Simple use of Pointers (Declaring and Dereferencing Pointers to simple variables); Pointers to Pointers; Pointers to structures; Problems with Pointers; Passing pointers as function arguments; Returning a pointer from a function; Passing arrays to functions; Pointers vs. References; Declaring and initializing references
+7 | Memory Allocation in C |  | Differentiating between static and dynamic memory allocation; Use of malloc; Calloc and free functions; Storage of variables in static and dynamic memory allocation
+8 | File I/O, Preprocessor Directives |  | Opening and closing a file; Reading and writing Text Files; Get() read() and write() functions; Random access in files; Understanding the Preprocessor Directives
+
+= BCA/301/MJC-3
+1 | Introduction to number system |  | Digital system; Binary numbers; Number base conversation; Positional number system; Binary; Octal; Hexadecimal and decimal number system; Representation of signed numbers and signed magnitude; Binary arithmetic; Binary Addition
+2 | Boolean algebra and Logic gates |  | Logic gates and Truth tables; Logic; NOT logic; NAND logic; NOR logic; EX-OR logic; EX- NOR logic; Boolean rules and Laws; De-Morgan's theorem
+3 | Gate level minimization |  | Realization of switching function using logic gates -Canonical forms; Standard forms; Sum of product forms; Product of sum forms; Universal gates; NAND and NOR gates as universal gates; Realization of Boolean function using universal gates; Map method; Three variable map; Four variable map
+4 | Analysis and Design of combinational circuit |  | Introduction -Binary Adders; Half adder; Full adder; Binary; Subtractor; Half Subtractor; Full Subtractor; Parallel binary adder; Binary comparator or Magnitude comparator; Decoders
+5 | Latches and Flip-Flops |  | Latches; Active High S-R Latch (NOR gate S-R latch); Active Low S-R latch (NAND gate S-R latch); Gated S-R Flip-Flop; D-flip-flop; Edge triggered flip-flop; Edge Triggered S-R FF; Edge Triggered D-ff; Edge Triggered J-K flip-flop; Race condition
+6 | Counters and Registers |  | Introduction to Three bit Asynchronous counter; Four bit asynchronous counter; Ripple counter; Three Bit synchronous binary up counter; Three Bit synchronous binary down counter; Four Bit synchronous binary up counter; Four Bit synchronous binary down counter; Serial In and Serial Out register; Universal Shift register
+7 | Memory and Programmable Logic |  | Introduction; Random Access memory; Read only memory; Programmable logic array; Sequential programmable devices
+
+= BCA/302/MJC-4
+1 | Evolution of Programming methodologies |  | Introduction to OOP and its basic features; Basic components of a C++; Program and program structure; Compiling and Executing C++ Program; Selection control statements in C++
+2 | Data types, Expression and control statements Iteration statements in C++, Introduction to Arrays |  | Multidimensional Arrays; Strings and String related Library Functions
+3 | Functions |  | Introduction to functions; Passing Data to Functions; Scope and Visibility of variables in Functions; Structures in C++
+4 | Creating classes and Abstraction |  | Declaration of classes and objects; Data members; Member functions this Pointer; Friends; Friend Functions; Friend Classes; Fri end Scope; Static Functions; Objects as function arguments; Arrays of objects
+5 | Constructors and Destructors |  | Constructors; Basic constructors; Parameterized constructors; Constructors with default argument; Dynamic initialization of objects; Copy constructors; Dynamic constructors; Destructors; Constraints on constructors and destructors
+6 | Operator Overloading |  | Overloading unary operators; Binary operators and arithmetic operators; Multiple overloading; Comparison operators; Conversion between objects and basic types; Conversion between objects of difference classes; Constraints on type conversion
+7 | Derived Classes and Inheritance |  | Derived classes and base classes; Defining a derived class; Accessing base class member; Protected access specifier; Derived class constructors; Overriding the member function; Class hierarchies; Abstract base class; Constructors and member function; Public and private
+8 | Pointers |  | Pointers to objects; Virtual Functions; Polymorphism; Abstract classes
+9 | Files and streams in C++ |  | Character and String input and output to files; Command Line Arguments and Printer Output
+10 | Standard input and output operations |  | C++ iostream hierarchy; Standard Input/output Stream Library; Organization Elements of the iostream Library; Programming using Streams; Basic Stream Concepts
+11 | File input and output |  | Reading a File; Managing I/O Streams; Opening a File; Different Methods Checking for Failure with File Commands; Checking the I/O Status Flags; Dealing with Binary Files; Useful Functions
+12 | Templates |  | Function templates and class templates
+13 | Standard Template library |  | Containers; Iterators and application of container classes
+14 | Exception handling |  | Throwing an exception; Catching an exception; Try block; Exception handlers Termination vs. Resumption; Exception specification; Re -throwing an exception; Uncaught exceptions; Standard exceptions; Programming with exceptions
+
+= BCA/401/MJC-5
+1 | Introduction |  | Definition and functions of Operating System; Evolution of Operating Systems -Simple Batch Operating Systems; Multi-programmed Batched Operating Systems; Time- Sharing operating Systems; Personal Computer Operating Systems; Multi-processor Operating Systems; Distributed Systems; Real-Time Systems; Operating system structures-Layered approach; Kernel based approach
+2 | Operating System Architecture |  | Operating System as an Extended Machine; Layered Approach; Micro; Kernels; UNIX Kernel Components; Modules; Introduction to Virtual Machines; Virtual Environment & Machine Aggregation; Implementation Techniques
+3 | Process Management |  | Process; Process State; Process Control Block; Process Scheduling; Opera tion on processes; Co-operating Processes; Threads
+4 | CPU Scheduling Algorithms |  | Basic Concepts of Scheduling; CPU-I/O Burst Cycle; CPU Scheduler; Pre emptive / non pre-emptive scheduling; Dispatcher; Scheduling Criteria; Scheduling Algorithms; Fi rst come First Served Scheduling; Shortest-Job-First Scheduling; Priority Scheduling
+5 | Process Synchronization |  | Inter process Communication; Basic Structure; Naming; Direct Communication Indirect Communication; Buffering; Critical -section problem; Two Process Solution; Multiple Process Solutions; Semaphores; Monitors
+6 | Deadlocks |  | System Model; Deadlock Characterization; Deadlock Handling; Deadlock Prevention Deadlock Avoidance-Safe State; Resource-Allocation Graph Algorithm; Banker's Algorithm; Deadlock Detection- Single Instance of a Resource; Multiple Instances of a Resource and Recovery from Deadlock
+7 | Memory Management |  | Logical versus Physical Address Space Swapping; Contiguous Allocation -Single partition Allocation; Multiple Partition Allocation; Fragmentation; Paging -Concept of paging; Segmentation-Concept of Segmentation; Segmentation Hardware; External Fragmentation
+8 | Virtual Memory |  | Need for Virtual Memory Technique; Demand Paging; Optimal Algorithm; LRU page Replacement Algorithm; Thrashing-Causes for Thrashing; Working Set Model
+9 | File System Interface and Implementation |  | Concept of a File- Attributes of a File; Operations on Files; Types of Files; Structure of File; File Access Methods-Sequential Access; Direct Access; Indexed Sequential Access; Directory Structure; Single Level Directory; Two Level Directory
+10 | Input-Output Architecture |  | I/O Structure; I/O Control Strategies-Program controlled I/O; Interrupt controlled I/O; Direct memory access; I/O Address Space
+11 | Operating Systems in Distributed Processing |  | Centralized and Distributed Processing; Network; Operating System (NOS) Architecture; Functions of NOS; Global Operating System (GOS); Remote Procedure Call (RPC); Distributed File Management
+12 | Security and Protection |  | Attacks on Security; Computer Worms; Computer Virus; Security Design Principles; Authentication; Protection Mechanism; Encryption; Security in Distributed Environment
+13 | Unix Editors and commands |  | Vi editor; Redirections; Piping; Tees; Filters; UNIX utilities; Grep; Awk tr etc
+14 | Introduction to Shell scripts |  | Bourne shell; C shell; Shell variables; Scripts; Meta-characters and environments if and case statements; While and until loops
+
+= BCA/402/MJC-6
+1 | Software Engineering Fundamentals |  | Definition of software product; Software Engineering Paradigms; Software engineering; Knowledge engineering; End user development approaches
+2 | System Analysis |  | Abstraction; Partitioning and projection; Systems specification; Software Requirements Specification (SRS) standards; Formal Specification methods; Specification tools; Flow based; Data based and Object; Oriented Analysis
+3 | System Documentation |  | Principles of system documentation; Types of documentation and their importance
+4 | System Planning |  | Data and fact gathering techniques-Interviewing; Communications; Presentations and site visit Feasibility study; Feasibility reports; Prototyping; Cost-benefit analysis-tools and techniques
+5 | Systems Design |  | Idealized and constrained design; Process oriented design (Game and Sarson and Yourdon notations); Data oriented design (Warnier–Orr, E-R modelling); Object oriented design (Booch approach); Cohesion and Coupling; Design matrices; Design documentation standard
+6 | Role of CASE Tools |  | Relevance of CASE Tools; High-end and Low-end CASE Tools
+7 | Coding and Programming |  | Choice of programming languages; Mixed language programming and cell semantics Reengineering legacy systems; Coding standard
+8 | Software Quality and testing |  | Software quality assurance; Debugging and Software Reliability analysis; Software quality and matrices; Software maturity model and extensions
+9 | Software Cost and Time estimation |  | Functions points; Issues in software cost estimation; Introduction to the Rayleigh curve; Algorithmic cost models (COCOMO, Putnam- Slim, Watson, and Felix)
+10 | Software Project Management |  | Planning software; Projects; Work breakdown structures; Integrating software design and project planning; Software project teams; Projecting monitoring and control
+
+= BCA/403/MJC-7
+1 | Analysis of Algorithm |  | Introduction to Algorithm Design and Data Structures; Design and analysis of algorithm Algorithm definition; Comparison of algorithms; Top down and bottom up approaches to Algorithm design; Structured approach to programming
+2 | Elementary Data Structures-I (Arrays) |  | Representation of arrays; Single and multidimensional arrays; Address calculation using column and row major ordering; Various operations on Arrays; Vectors; Application of arrays; Matrix multiplication; Sparse polynomial representation and addition; Stacks and Queues; Representation of stacks and queues using arrays
+3 | Elementary Data Structures-II (Linked Lists) |  | Linked list; Singly linked list; Operations on list; Linked Stacks and Queues; Representation of stacks and queues using Link List; Polynomial representation and manipulation using linked lists; Circular linked lists; Doubly linked lists; Generalized list structure; Sparse Matrix representation using generalized list structure
+4 | Abstract Data types Stacks and Queues |  | Definition of ADT; Stack ADT (array implementation); FIFO queue ADT (array implementation)
+5 | Trees |  | Binary tree traversal methods; Preorder; Post-ordered traversal; Recursive Algorithms for above mentioned Traversal methods; Representation of trees and its applications; Binary tree representation of a general tree; Conversion of forest into tree; Threaded binary trees; Binary search tree; Height balanced (AVL) tree
+6 | Searching, Sorting and Complexity |  | Selection sort; Insertion sort; Bubble sort; Quick sort; Merge sort; Heap sort Radix sort and their complexity; Searching; Sequential search; Binary Search; Binary Search Tree
+7 | Graphs |  | Graph representation; Adjacency matrix; Adjacency lists; Traversal schemes; Depth first search; Breadth first search; Spanning tree; Minimal spanning tree algorithms; Shortest Path algorithms (Prime's and Kruskal 's)
+
+= BCA/404/MJC-8
+1 | Data Communications |  | Introduction; Communication Systems; Signal and data; Transmission modes; Synchronous and asynchronous transmission; Circuits; Channels and multi channeling; Signaling; Encoding and decoding; Error detection and Recovery
+2 | Communication Network Fundamentals |  | Introduction; Switching techniques; Circuit Switching; Packet switching Datagram; Virtual circuit and Permanent Virtual Circuit; Connectionless and connection oriented communication; Message switching; Cell switching (ATM); Telephone network signaling Network topologies; Layering the communication process
+3 | Media Access Control |  | Introduction; Access Techniques (STDM, FDMA, TDMA, Spread Spectrum techniques and CDMA, DSSS, FHSS); Aloha and Slotted Aloha; Media Access Control Address; Polling; CSMA; CSMA/CA; CSMA/CD and Reservation Aloha; Digital hierarchies [SONET/SDH]
+4 | Network Components |  | Introduction; LAN Hardware; LAN Operating Systems; Transmission Media; Guided Media (Twisted pair, Co-axial cable, Optical fiber); Unguided Media (Radio, VHF, microwave, satellite, Infrared); Fiber Optics Communication Components (Source, Channel Detector)
+5 | Layered Protocols OSI Model |  | Goals of layered protocols; Network design problems; Communication between layers; Introduction to standard organizations and the OSI model; Standards organizations; Layers of OSI; OSI status
+6 | Switching and Routing in Networks |  | Message switching; Packet switching; When and when not to use packet switching; Packet routing; Packet switching support to circuit switching networks
+7 | Link Control and MAC Protocols |  | Framing; Error Detection and Correction; Window-based Flow Control; Logical Link Control; HDLC Protocol; Point-to-Point Protocol (PPP); Media access control; Random Access Techniques; Scheduling Mechanisms
+8 | Local Area Network (LAN) |  | LAN topologies and protocols; IEEE 802 Standard; Ethernet (Standard, Fast, Gigabit) Token Ring; FDDI; Wireless LANs; Connecting LANs; Repeaters; Bridges; Switches; Routers
+9 | Wide Area Network (WAN) |  | Network Layer Addressing and Routing concepts (Forwarding Function, Filtering Function); Routing Methods (Static and dynamic routing, Distributed routing, Hierarchical Routing); Distance Vector Protocol; Link State protocol; Open Shortest Path First (OSPF); Internet Protocol (IP); Addressing & Routing; Internet Control
+
+= BCA/501/MJC-9
+1 | Introduction to computer graphics & graphics systems |  | Overview of computer graphics; Representing pictures; Preparing; Presenting & interacting with pictures for presentations; Visualization & image processing; RGB color model; Direct coding; Lookup table
+2 | Devices |  | Storage tube graphics display; Raster scan display; Plotters; Print ers digitizers; Light pens etc; Active & Passive graphics devices; Computer graphics software
+3 | Scan conversion Points & lines |  | Line drawing algorithms; DDA algorithm; Bresenham's line algorithm
+4 | Scan conversion -2 |  | Circle generation algorithm; Ellipse generating algorithm; Scan line polygon; Fill algorithm; Boundary fill algorithm; Flood fill algorithm
+5 | 2D transformation Basic transformations |  | Translation; Rotation; Scaling; Matrix representations homogeneous coordinates; Transformations between coordinate systems; Reflection shear; Transformation of points; Lines; Parallel lines; Intersecting lines
+6 | 2D Viewing |  | Viewing pipeline; Window to viewport Co-ordinate transformation; Clipping operations point clipping; Line clipping; Clipping circles; Polygons & ellipse
+7 | 3D transformation & viewing 3D transformations |  | Translation; Rotation; Scaling & other transformations; Rotation about an arbitrary axis in space; Reflection through an arbitrary plane; Ge neral parallel projection transformation; Clipping; Viewport clipping
+8 | Curves |  | Curve representation; Surfaces; Designs; Bezier curves; B -spline curves; End conditions for periodic B-spline curves; Rational B-spline curves
+9 | Hidden surfaces Depth comparison |  | Z-buffer algorithm; Back face detection; BSP tree method; Printer's algorithm; Scan-line algorithm; Hidden line elimination; Wire frame methods; Fractal; Geometry
+10 | Color & shading models |  | Light & color model; Interpolative shading model; Texture
+11 | Graphics Languages |  | PHIGS
+12 | Multimedia |  | Introduction to multimedia hardware; Networking; Software applications; Environment; CDROM WORM Optical Drives; Flat panel Displays; Non Temporal Media-Text; Hypertext; Images; Image Operations
+
+= BCA/502/MJC-10
+1 | Database Management System Concepts |  | Introduction; Significance of Database; Database System; Applications; Data Independence; Data Modeling for a Database; Entities and their Attributes; Entities; Attributes; Relationships and Relationships Types
+2 | Database System Architecture |  | Three Level Architecture of DBMS; External Level or Subschema; Conceptual Level or Conceptual Schema; Internal Level or Physical Schema; Mapping; MySQL Architecture; SQL Server 2000 and above Architecture; Oracle Architecture; Database Management System Facilities; Data Definition Language
+3 | Database Models and Implementation |  | Data Model and Types of Data Model; Relational Data Model; Hierarchical Model; Network Data Model; Object/Relational Model; Object -Oriented Model; Entity-Relationship Model; Modeling using E-R Diagrams; Notation used in E-R Model; Relationships and Relationship Types
+4 | File Organization for Conventional DBMS |  | Storage Devices and its Characteristics; Magnetic Disks; Physical Characteristics of Disks; Performance Measures of Disks; Optimization of Disk -Block Access; File Organization; Fixed-Length Records; Variable-Length Records; Organization of records in files; Sequential file Organization
+5 | An Introduction to RDBMS |  | Informal look at the relational model; Relational Database Management System; RDBMS Properties; Entity-Relationship Model; Overview of Relational Query Optimization; System Catalog in a Relational DBMS; Information Stored in the System Catalog; How Catalogs are Stored
+6 | Relational Algebra |  | Basic Operations; Union (U); Difference (-); Cartesian Product (x) Additional Relational Algebraic Operations; JOIN ()
+7 | Relational Calculus |  | Tuple Relational Calculus; Semantics of TRC Queries; Examples of TRC Queries Domain Relational Calculus; Relational ALGEBRA vs Relational CALCULUS
+8 | Normalization |  | Functional Dependency; Anomalies in a Database; Properties of Normalized Relations First Normalization; Second Normal Form Relation; Third Normal Form; Boyce -Codd Normal Form (BNCF); Fourth and Fifth Normal Form
+9 | SQL |  | Categories of SQL Commands; Data Definition; Data Manipulation Statements; SELECT; Basic Form; Subqueries; Functions; Updating the Database; Data Definition Facili ties; Views
+10 | Indexing and Hashing |  | Introduction; Overview; Primary Secondary Multi level; Dense and Space Index
+11 | NoSQL |  | Overview and History of NoSQL; NoSQL to manage Big Data; Comparison of relation database to new NoSQL stores; MongoDB; Redis; Cassandera; Neo4j use and deployment
+
+= BCA/503/MJC-11
+1 | Introduction of Microcomputer System |  | I/O devices; Clock; Memory; Bussed architecture; Tristate logic address bus; Data bus and control bus
+2 | Semiconductor Memories |  | Development of semiconductor memory; Internal structure and decoding; Memory read and write timing diagrams; MROM; EPROM; EEPROM; DRAM
+3 | Architecture of 8-bit Microprocessor |  | Intel 8085 microprocessor; Pin description and internal architecture
+4 | Operation and Control of Microprocessor |  | Timing and control unit; Op-code fetch machine cycle; Memory read/write machine cycles; I/O read/write machine cycles; Interrupt acknowledge machine cycle; State transition diagram
+5 | Instruction Set |  | Addressing modes; Data transfer; Arithmetic; Logical; Branch; Stack and machine control groups of instruction set; Macro RTLand micro RTL flow chart of few typical instructions; Unspecified flags and instructions
+6 | Assembly Language Programming |  | Assembler directives; Simple examples; Subroutines; Parameter; Passing to subroutine
+7 | Interfacing |  | Interfacing of memory chips; Address allocation technique and decoding; Interfacing of I/O devices LEDs and toggle-switches as examples; Memory mapped and isolated I/O structure; Input/output techniques; CPU initiated unconditional and conditional I/O transfer; Device initiated interrupt I/O transfer
+8 | Interrupts |  | Interrupt structure of 8085 microprocessors; Processing of vectored and non-vectored interrupts latency time and response time; Handling multiple interrupts
+9 | Programmable Peripheral Interface |  | Intel 8255; Pin configuration; Internal structure of a port bit; Modes of operation; Bit SET/RESET feature; Programming; DC and DAC chips and their interfacing
+10 | Programmable Interval Timer |  | Intel 8253; Pin configuration; Internal block diagram of counter and modes of operation; Counter read methods; Programming; READ-BACK command of Intel 8254
+11 | System Programming |  | Assemblers-Assembler directives; Design of two-pass assembler; Microprocessors-Macro definition and expansion; Conditional macro expansion; Macro defining macros; Design of microprocessor (without macro defining macros)
+12 | Loader and linker |  | Loader and linker -relocation and linking; Dynamic linking and overlaying programs; Compilers phases in compilation process and operations done in each phase
+
+= BCA/504/MJC-12
+1 | IOT |  | What is the IoT and why is it important? Elements of an IoT ecosystem; Technology drivers; Business drivers; Trends and implications; Overview of Governance; Privacy and Security Issues
+2 | Iot Protocols |  | Protocol Standardization for IoT; Efforts; M2M and WSN Protocols; SCADA and RFID Protocols; Issues with IoT Standardization; Unified Data Standards; Protocols; IEEE802; Zigbee– Network layer; APS layer
+3 | Iot Architecture |  | Open source IoT stack; Overview- IoTivity stack architecture- Resource model and Abstraction
+4 | Web of Things |  | Web of Things versus Internet of Things; Two Pillars of the Web; Architecture Standardization for WoT– Platform Middleware for WoT; Unified Multitier WoT Architecture; WoT Portals and Business Intelligence
+5 | Iot Applications |  | IoT applications for industry; Future Factory Concepts; Brownfield IoT; Smart Objects Smart Applications; Study of existing IoT platforms /middleware; IoT-; Hydra; AI based IoT Applications etc
+
+= BCA/601/MJC-13
+1 | Getting Started |  | Features of Java; Java Magic; Byte Code
+2 | Basics of Java Keywords |  | Working of Java; Including Comments; Data Types in Java; Primitives Data Types; Abstract / Derived Data Types; Variables in Java; Naming Variables; Standard for Coding; Declaring Methods in Java; Code to Display Test Value
+3 | Operators and Control Statements |  | Operators; Arithmetic Operators; Increment and Decrement; Comparison Operators; Logical Operators; Operator Precedence; Control Flow Stat ements; If-else Statement; Switch Statement; While Loop
+4 | Arrays and Strings |  | String Constructors; Special String Operations; Character Extraction; String Comparison; Searching Strings; Modifying a String; StringBuffer
+5 | Inheritance, Package and Interface |  | Inheritance; Types of Relationships; What is Inheritance? Why; Generalize? Implementing Inheritance in Java; Access Specifiers; Abstract Class; Packages; Defining a Package; Understanding CLASSPATH; Interface
+6 | Exception Handling |  | Definition of an Exception; Exception Classes; Common Exceptions; Exception Handling Techniques
+7 | Streams in Java |  | Abstract Streams; Stream Classes; Readers and Writers; Random Access Files Serialization
+8 | Applets |  | What are Applets? The Applet Class; Applet and HTML; Life Cycle of an Applet; Graphics Class; Painting the Applet; User Interfaces for Applet; Adding Components to user interface; AWT Controls
+9 | Event Handling |  | Components of an Event; Event Classes; Event Listener; Adapter Classes; Inner Classes; Anonymous Classes; JDBC; Database Management; Mechanism for connecting to a back end database; Loading the ODBC driver
+10 | RMI, CORBA and Java Beans |  | Remote Method Invocation (RMI); Introduction; RMI Terminology; Common Object Request Broker Architecture (CORBA); What is Java IDL? Example; Hello Client-Server; Java Beans; BeanBox; Running the BeanBox
+11 | JSP and Servlets |  | Java Server Pages (JSP); Introduction; History of Web Application; Web Architecture; Servlet Life Cycle
+12 | Swing |  | Concepts of Swing; Java Foundation Class (JFC); Swing Packages and Classes; Working with Swing An Example; Swing Components
+13 | Networking |  | Networking in Java; URL Objects
+14 | Case Studies |  | Real world case studies; Java based stock market; Fintech Application etc
+
+= BCA/602/MJC-14
+1 | Introduction to Internet |  | Evolution of Internet; Concept of Intranet and Internet; Applications of Internet; Types of Connectivity such as dial; Leased; VSAT; Internet Server and Clients module in various Operating Systems; TCP/IP; Introduction to RFC; Addressing in Internet
+2 | E-mail and List-servers |  | E-mail Networks; E-mail protocols( X.400, SMTP, UUCP); Format of an Email message Description of E-mail Headers; Email contents and encoding; E-mail routing; List servers; E-mail clients; POP-3; IMAP-4
+3 | File Transfer Protocol |  | Introduction to FTP; Public domain Software; Types of FTP Servers; FTP clients; Common Commands
+4 | Telnet |  | Telnet protocol; Server daemon; Telnet clients; Terminal emulation
+5 | Usenet and Internet Relay Chart Introduction to World Wide Web |  | Evolution of WWW; Basics Features; Browsers; WWW servers; HTTP & URL's
+6 | WWW Browsers |  | Basic features; Bookmarks; History; Progress indicators; Personalization of Browsers; Printing displayed pages and forms; Saving Web pages; Netscape Communicators; Internet Explorer; Search and Downloads
+7 | Technology Overview |  | Web site planning; Where to host your Web site; Multiple sites on one; Server; Maintaining a Web site
+8 | HTML |  | Document overview; Header elements; Blockoriented elements; Lists; Inline elements; Hypertext links; Uniform Resource Locators; (URL's); Images; Forms
+9 | Interactivity Tools |  | ActiveX; VB Script; Java Script and java
+10 | Multimedia and Graphics |  | VRML
+11 | Search Engines |  | Technology overview; Popular Search Engines; How to register a Web site on search engines
+12 | Internet Security |  | Overview of Internet Security threats; Firewalls; Introduction to AAA
+13 | E-commerce |  | Introduction to E-commerce; Payment Methodology; Security aspects; Standard in electronic payment; E-commerce and Banking; E-commerce and Retailing
+
+= BCA/603/MJC-15
+1 | Introduction to.NET Framework |  | Introducing VB; NET Framework Class Hierarchy-The System Namespace; File I/O
+2 | Introduction to ADO.NET |  | Comparison between ADO & ADO; NET—The difference between Connection Model Disconnected Model; Difference between the DataSet and RecordSet- The Dataset Model; Accessing Data using ADO; Two Managed Providers; SQL Managed Provider-OLEDB Managed Provider; NET Object Model; Working with Master-Detail relationship
+3 | Differences between ASP and ASP.NET |  | NET Web Forms
+4 | ASP.NET Server Controls |  | Web Forms Server Controls Recommendation; Between ranges; Pattern matching; NET Data Access; Data Binding Server Controls-Viewing Data Collections in a Grid; NET Caching Mechanism for caching Dynamic response data
+5 | Web Services |  | Introduction to webservice-Architecture of Web service
+
+= BCA/604/MJC-16
+1 | Introduction |  | Major Change; Relational Data Model; Object Roles in Databases; Sample uses of Object oriented Databases; Benefits of Object Orientation
+2 | Object Orientated DBMS |  | Object-oriented Data Model; Object-Oriented Data Relationships; Object Identifiers One-to-Many relationships; Many-to-Many relationships; Extends relationship; Whole-Part relationship; Relationship Integrity; ER Diagramming Models for Object-Oriented Relationships; Booch Notation; Unified Modeling Language Integrating Objects into a Relational Database
+3 | The Proposed Object Database Standard |  | Basic OODBMS Terminology; Understanding Types; External specifiers Implementations; Primitive Types; Inheritance; Interfaces and Inheritance; Classes and Extensions Objects; Collection Objects; Structured Objects; Creating and Destroying Objects Representing Logical Relationships
+4 | Semantic Database Models & Systems |  | Entity Relationship Model; Relational Model; Tasmania (RMT)
+5 | Object Oriented Database Systems |  | Performance Issues in OODBMS; Application Selection for OODBMS; He Object Oriented Database Paradigm Manifesto; Mandatory Features; Optional Features
+6 | OODBMS Architecture |  | Introduction; Overview
+7 | Introducing object oriented programming |  | Data and Procedural Abstraction Object Type Overview; Creating; Object Types; Object type specification; Attributes; Methods Declaring and initializing objects; SELF parameter; MAP and ORDER Methods Object type inheritance
+8 | Objects in the Database |  | Introduction to objects in the database; Object Tables; Creating Object tables Inheritance and attribute chaining Object views
+9 | Large Objects |  | Introduction to Large Objects Features Comparison; Types of LOBS; LOB Locators; Internal LOBs BLOB; CLOB; NCLOB; External LOBS; BFILE VARRAY
+
+= BCA/701/MJC-17
+1 | Concept of Automation |  | Concept of sequential circuits; State table & state diagram; Concept of synchronous; Asynchronous machines
+2 | Finite State Machines |  | Basic definition; Mathematical representation; Moore versus Mealy m/c; Capability limitations of FSM; State equivalence & minimization; Machine equivalence; Incompletely specified machines; Merger graph & compatibility graph; Information loss less & inverse machines; Testing table & testing graph
+3 | Finite Automation |  | Preliminaries (strings, alphabets & languages, graphs & trees, set & relations); Definition recognition of a language by an automata; Idea of grammar; Deterministic Finite Automata (DFA); Non-Deterministic Finite Automata (NFA); Regular Expressions; Equivalence of DFAs; NFAs; Regular; Expressions
+4 | Introduction, definition, derivation trees, simplification |  | Introduction; Derivation trees; Simplification; Context-Free Grammar (CFG); Parse Trees
+5 | Pushdown Automata |  | Moves; Instantaneous Descriptions; Deterministic & Non-Deterministic Push Down Automata (PDA); Acceptance by final state & Empty stack; Equivalence of CFGs and PDAs
+
+= BCA/702/MJC-18
+1 | Introduction to Python Scripting |  | Why Scripting is Useful in Computational Science; Classification of Programming Languages; Productive Pairs of Programming Languages; Gluing Existing Applications; Scripting Yields Shorter Code and Efficiency; Type-Specification (Declaration) of Variables; Flexible Function Interfaces; Interactive Computing; Creating Code at Run Time; Nested Heterogeneous Data Structures
+2 | Basic of Python |  | Python identifiers and reserved words; Lines and indentation; Multi-line statements; Comments Input/output with print and input functions; Command line arguments and processing command line arguments; Standard data types; Basic; None; Boolean (true & False)and numbers; Python strings
+3 | Python Strings |  | Escape characters; String special operations; String formatting operator; Single quotes Double quotes; Triple quotes; Raw String; Unicode strings; Built-in String methods; Python Lists
+4 | Python Tuples and Sets |  | Creating & deleting tuples; Accessing values in a tuple; Updating tuples; Delete tuple elements; Basic tuple operations; Indexing; Slicing and Matrices; Builtin tuple functions; Sets
+5 | Python Dictionary |  | Concept (mutable); Creating and accessing values in a dictionary; Updating dictionary; Delete dictionary elements; Properties of dictionary keys; Built-in dictionary functions and methods
+6 | Functions |  | Defining a function (def); Calling a function; Function arguments; Pass by value; Keyword Arguments default arguments; Scope of variable; Basic rules; Documentation Strings; Variable Number of Arguments; Call by Reference
+7 | Files and Directories |  | Creating files; Operations on files (open, close, read, write); File object attributes; File positions; Listing Files in a Directory; Testing File Types; Removing Files and Directories; Copying and Renaming Files; Splitting Pathnames; Creating and Moving to Directories
+8 | Python packages |  | Simple programs using the built-in functions of packages matplotlib; Numpy; Pandas etc. GUI Programming; Tkinter introduction; Tkinter and Python Programming; Tk Widgets; Tkinter examples; Python programming with IDE
+9 | Python Database Programming |  | Connecting to a database; Creating Tables; INSERT; UPDATE; DELETE and READ operations; Transaction Control; Disconnecting from a database; Exception Handling in Databases
+10 | Python Exceptions |  | Exception handling; Assert statement; Except clause; Finally; Raising exceptions; User-defined exceptions
+
+= BCA/703/MJC-19
+1 | Digital Image Fundamentals, Sampling and Quantization |  | Digital Image Fundamentals; Sampling and Quantization; Relationship between Pixels; Image Transforms; Walsh Transform; Hadamard Transform; Discrete Cosine Transform; Haar Transform; Slant Transform; Hotelling Transform
+2 | Extension to 2-D, DCT, Walsh, Hadamard transforms |  | Enhancement and segmentation; Point and region dependent techniques; Image encoding; Fidelity criteria; Transform compression; Fourier; Spatial compression; Run length coding; Huffman and contour coding
+3 | Restoration |  | Models; Constrained & Unconstrained; Inverse filtering; Least squares filtering; Recursive filtering
+
+= BCA/704/MJC-20
+1 | Introduction |  | Cloud Computing Fundamentals; Cloud Computing definition; Types of cloud; Cloud services Benefits and challenges of cloud computing; Evolution of Cloud Computing; Usage scenarios and Applications; Business models around Cloud; Major Players in Cloud Computing; Issues in Cloud; Eucalyptus
+2 | Cloud Services and File System |  | Types of Cloud services; Software as a Service; Platform as a Service Infrastructure as a Service; Database as a Service; Monitoring as a Service; Communication as services; Service providers- Google App Engine; Amazon EC2; Microsoft Azure; Sales force
+3 | Collaborating with Cloud |  | Collaborating on Calendars; Schedules and Task Management; Collaborating on Event Management; Contact Management; Project Management; Collaborating on Word Processing; Databases; Storing and Sharing Files- Collaborating via Web-Based Communication Tools; Evaluating Web Mail Services; Collaborating via Social Networks
+4 | Virtualization For Cloud |  | Need for Virtualization; Pros and cons of Virtualization; Types of Virtualization System Vm; Process VM; Virtual Machine monitor; Virtual machine properties; Interpretation and binary translation; HLL VM; Hypervisors; VMWare
+5 | Security, Standards, and Applications |  | Security in Clouds; Cloud security challenges; Software as a Service Security; Common Standards; Open Cloud Consortium; Distributed Management Task Force; Standards for application Developers; Standards for Messaging; Standards for Security; End user access to cloud computing
+
+= BCA/801/MJC-21
+1 | Characterization of Distributed Systems |  | Introduction; Examples of Distributed Systems; Resource Sharing and the Web; Challenges; System Models; Architectural Models; Fundamental Models
+2 | Time and Global States |  | Introduction; Clocks Events and Process States; Synchronizing Physical Clocks; Logical Time and Logical Clocks; Global States; Distributed Debugging; Coordination and Agreement; Distributed Mutual Exclusion; Elections; Multicast Communication
+3 | Inter Process Communication |  | Introduction; API for the Internet Protocols; External Data Representation and Marshalling; Client-Server Communication; Case Study; IPC in UNIX; Distributed Objects and Remote Invocation; Communication between Distributed Objects; Remote Procedure Call; Events and Notifications
+4 | Distributed File Systems |  | Introduction; File Service Architecture; Case Study 1; Sun Network File System; Case Study 2; Andrew File System; Name Services; Name Services and the Domain Name System; Directory Services; Case Study of the Global Name Services
+5 | Transactions and Concurrency Control |  | Introduction; Transactions; Nested Transactions; Locks; Optimistic Concurrency Control; Timestamp Ordering; Comparison of Methods for Concurrency Control; Distributed Transactions; Flat and Nested Distributed Transactions; Atomic Commit Protocols
+
+= BCA/802/MJC-22
+1 | Introduction to unix-Brief History-What is Unix-Unix Components-Using Unix-Commands in Unix-Some Basic |  | Commands-Command Substitution-Giving Multiple Commands
+2 | The File system –The Basics of Files-What's in a File-Directories and File Names-PermissionsINodes-The Directory |  | Hierarchy
+3 | Using the Shell-Command Line Structure-Met characters-Creating New Commands-Command Arguments |  |
+4 | Filters-The Grep Family-Other Filters-The Stream Editor Sed-The AWK Pattern Scanning and processing Language |  | Good Files and Good Filters
+5 | Shell Programming-Shell Variables-The Export Command-The Profile File a Script Run During Starting-The First Shell |  |
+6 | The Process-The Meaning-Parent and Child Processes-Types of Processes-More about Foreground and Background |  | Brief introduction to unix socket programming
+7 | Linux System Administration and Cloud Deployment |  |
+
+= BCA/803/MJC-23
+1 | Introduction to PL/SQL |  | History; Benefits; Creating PL/SQL Blocks
+2 | Variables and Datatypes |  | Defining Variables and Datatypes; Variables in PL/SQL; Recognizing PL/SQL Lexical Units Recognizing Data Types; Scalar Data Types; Writing PL/SQL Executable Statements; Nested Blocks and Variable Scope; Composite Data types; User-Defined Records; Indexing Tables of Records
+3 | SQL in PL/SQL |  | Review of SQL DML; Retrieving Data in PL/SQL; Manipulating Data in PL/SQL; Transaction Control Statements
+4 | Program Structures |  | Conditional Control; IF Statements; CASE Statements; Iterative Control Basic Loops; Iterative Control; WHILE and FOR Loops; Nested Loops
+5 | Cursors and Parameters |  | Introduction to Explicit Cursors; Explicit Cursor Attributes; Cursor FOR Loops; Cursors with Parameters; Cursors for UPDATE; Multiple Cursors
+6 | Exception Handling |  | Handling Exceptions; Trapping Oracle Server Exceptions; Trapping User-Defined Exceptions Recognizing the Scope of Exceptions
+7 | Procedures |  | Creating Procedures; Parameters in Procedures; Passing Parameters
+8 | Functions |  | Creating Functions; Functions in SQL Statements; Review of the Data Dictionary; Managing Procedures and Functions; Review of Object Privileges; Invoker's Rights and Autonomous Transactions
+9 | Packages |  | Creating Packages; Managing Package Concepts; Advanced Package Concepts; Persistent State
+
+= BCA/804/MJC-24
+1 | Basics of Internet and Web |  | Basics of Internet; World Wide Web; Web page; Home page; Web site; Static Dynamic and Active web page; Overview of Protocols; Simple Mail Transfer Protocol; Gopher; Telnet
+2 | Web Client and Web Sever |  | Web Browser; Browsers e; Netscape navigator; Internet Explorer; Mozilla Firefox ClientSide Scripting Languages- VB Script and Java Script; Active X control and Plug-ins; Web Server Architecture; Image maps; API web database connectivity-DBC; ODBC
+3 | Web Servers and Servlets |  | Introduction to Servlets; Lifecycle of a Servlet; JSDK; Deploying Servlet; Servlet API The javax; Servlet Package; Reading Servlet parameters; Reading Initialization parameters; Javax; Servlet HTTP package
+4 | Database Access |  | Database Programming using JDBC; JDBC drivers; Studying Javax; Package; Connecting to database in PHP; Execute Simple Queries; Accessing a Database from a Servlet; Introduction to struts frameworks
+5 | Application Development using JSP |  | JSP Processing; JSP Application Design and JSP Environment; JSP Declarations; Directives; Expressions; Scripting Elements; Implicit objects; Java Beans; Introduction to Beans

@@ -93,6 +93,7 @@ export async function loadAllPapers(queries: QueryClient) {
       code: subject.code,
       name: subject.name,
       semester: subject.semester,
+      term_kind: stream.term_kind,
       elective_group: subject.elective_group,
       stream: stream.short_name,
       programme: [stream.degree, stream.branch].filter(Boolean).join(', '),

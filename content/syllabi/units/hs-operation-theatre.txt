@@ -1,0 +1,48 @@
+= Y1-1
+1 | Anatomy | 50 | Human skeleton; Brain, spinal cord, cranial and peripheral nerves; Autonomic nervous system; Heart and great vessels; Chest wall, muscles of respiration and diaphragm; Lungs and mediastinum; Abdominal wall and inguinal canal; Abdominal viscera; Upper and lower limb
+2 | Physiology | 30 | Ventilation and transport of gases; Lung volumes; Pulse, blood pressure and cardiac output; Cardiac cycle; Digestion, absorption and bile; Urine formation and micturition; Endocrine system; Nervous system; Blood
+3 | Physics and Biophysics | 10 | Force and motion; Heat, light and sound; Electricity; Surface tension and viscosity; Density, mole and osmolarity; Diffusion; Elasticity
+4 | Biochemistry | 10 | Chemistry and metabolism of carbohydrates; Chemistry and metabolism of proteins; Chemistry and metabolism of lipids; Vitamins; Minerals
+= Y1-2
+1 | Patient care | 50 | Bed, mouth and back care; Care of critically ill, ventilated and post-operative patients; Hand washing; Dressing; Barrier nursing; Cardiopulmonary resuscitation; Basic life support; Airway management; Oxygen therapy; Self-protection during assisted breathing; Consent; Communication with relatives; Infection control
+2 | Patient monitoring and relevant gadgets | 50 | Monitoring of critically ill and ventilated patients; Multipara monitor; Ryles tube and Foleys catheter; Laryngoscope, airways and endotracheal tube; Central venous catheter and arterial cannula; Chest drains; ECG; Pacemaker; IV cannula, drip sets and IV fluids; Glucometer; Sphygmomanometer
+= Y1-3
+1 | Basic Anaesthesia | 50 | General anaesthesia: premedication, induction, intubation and maintenance; Drugs of general anaesthesia; Regional anaesthesia; Local anaesthetics; Monitoring during general and regional anaesthesia; Breathing systems and airway equipment; Anaesthesia machine; Fasting guidelines; Regurgitation and aspiration prophylaxis; Consent
+2 | Basic Surgery | 50 | Surgical instruments; Sutures; Cleaning and sterilization; Diathermy; Bleeding and haemostasis; Layout of instruments; Dressing and draping; Positions of the patient; Counting of instruments; Abdominal incisions
+= Y1-4
+1 | Community Health | 50 | Health and disease; Epidemiology of infectious diseases; Occupational health hazards; Disease prevention and control; Health programmes in India; Nutrition; Public awareness; Health education; Communication skill
+2 | Environmental Science | 50 | Safe water and its purification; Water pollution and water-related diseases; Composition of air and air pollution; Environment Protection Act; Noise pollution; Radiation hazards; Housing and health; Disposal of solid, liquid and biochemical waste; Sanitation and hygiene
+= Y2-1
+1 | Pathology | 40 | Inflammation; Wound healing; Necrosis and gangrene; Neoplasm; Shock; Oedema; Thrombosis and embolism; Rheumatic fever and rheumatic heart disease; Jaundice; Diseases of red cells, white cells and platelets
+2 | Microbiology | 30 | Morphology and physiology of bacteria; Culture media and methods; Immune system; Hypersensitivity and autoimmunity; Specific bacterial diseases; Clinically important viruses; Hepatitis and HIV; Medical mycology and fungal diseases; Protozoal diseases; Helminthic diseases
+3 | Pharmacology | 30 | Routes of administration, pharmacokinetics and pharmacodynamics; Autonomic drugs and inotropes; NSAIDs; Hormones; Sedatives and psychiatric drugs; Antihypertensive and antianginal drugs; Antiarrhythmic drugs; Diuretics; Drugs for bleeding and coagulation; Drugs for peptic ulcer, constipation and diarrhoea; Antimicrobials; Vaccines
+= Y2-2
+1 | Common surgical procedures including related instruments | 60 | Excision of cysts and soft tissue tumours; Drainage of abscess; Hernia; Appendicectomy; Cholecystectomy and CBD exploration; Intestinal resection and anastomosis; Gastrectomy and gastrojejunostomy; Hemicolectomy; Anterior resection and APR; Enterocutaneous fistula; Haemorrhoid surgery; Mastectomy; Thyroid surgeries; Feeding jejunostomy; Normal labour and caesarean section; Hysterectomy; Minimal access surgery; Preoperative preparation
+2 | Orthopaedic surgery | 10 | Fixation of fractures; Prosthesis; Hip and knee replacement; Bone tumours; Amputation
+3 | Anaesthesia | 30 | Patient positioning and its risks; Supraglottic devices; Specific anaesthetic drugs; Specific monitors; Protocol to receive and hand over a patient
+= Y2-3
+1 | Basics of Haematology | 40 | Haemoglobin, blood counts and differential count; Anaemia and polycythaemia; Thrombocytopenia; BT, CT, PT, INR and APTT; Coagulation disorders; Transfusion hazards
+2 | Basic clinical investigations | 40 | Examination of body fluids and stool; Cytopathology and PAP stain; Histopathology and staining; Identification of microorganisms; Culture and sensitivity; Serological tests; Biochemical tests; Arterial blood gas; Blood sugar; Renal profile and liver function test; Hormone assay and thyroid tests; Electrolytes
+3 | Basics of imaging studies | 20 | X-ray and C-arm; Ultrasonography; Echocardiography and Doppler; CT; MRI; Angiography; Contrast imaging
+= Y2-4
+1 | Basic steps and materials used in CSSD | 50 | Function of the CSSD; Sterilization and disinfection; Autoclave and hot air oven; Radiation; Ultrasonic cleaning; Alcohols, aldehydes and halogens; Ethylene oxide; Hydrogen peroxide and plasma sterilization; Surface active agents; Antiseptic solutions
+2 | Advanced CSSD | 50 | Monitoring of sterilization and indicators; CSSD cycle; Sterilization of the operation theatre and ITU; Infection control protocol and barrier nursing; Hand washing; Nosocomial infection and multidrug resistance; Universal precaution; Biomedical waste; Plasma pyrolysis and incinerator; Disposal of waste of seropositive patients
+= Y3-1
+1 | Cardiothoracic and vascular surgery | 30 | Open heart surgery; Cardiopulmonary bypass; ASD and VSD; Valve replacement; CABG; Thoracotomy and lung surgeries; Intercostal drain; Vascular surgery; Monitoring
+2 | Urosurgery | 20 | Nephrectomy; PCNL and ESWL; Energies used in urology; TURP and TURBT; Cystectomy; Surgery of the urethra
+3 | Neurosurgery | 10 | Burr hole; Craniotomy; Surgery of the posterior cranial fossa
+4 | Plastic surgery | 10 | Skin grafting; Flaps and rotation flaps; Microvascular anastomosis
+5 | Paediatric surgery | 10 | Tracheoesophageal fistula; Congenital diaphragmatic hernia; Anaesthetic considerations and paediatric breathing circuit
+6 | Eye surgeries | 10 | Cataract; Glaucoma; Eye injury; Operating microscope
+7 | ENT surgery | 10 | Tonsillectomy and adenoidectomy; Septoplasty; Tympanoplasty; Polypectomy
+= Y3-2
+1 | Respiratory and cardiovascular system | 40 | Cardiovascular examination and investigations; Ischaemic heart disease; Valvular heart diseases; Arrhythmias; Hypertension; Heart failure; Cardiomyopathies; Respiratory examination; Asthma and COPD; Pneumonia; Pulmonary tuberculosis; Bronchiectasis and lung abscess; Pneumothorax and pleural effusion; Respiratory failure; Carcinoma of the lung
+2 | Specific organ dysfunction | 50 | Gastrointestinal examination and oesophageal diseases; Peptic ulcer; Hepatitis and hepatic failure; Portal hypertension and cirrhosis; Inflammatory bowel disease; Abdominal tuberculosis; Anaemia and haemorrhagic disorders; Lymphomas and leukaemias; Thyroid disorders; Diabetes mellitus; Acute and chronic renal failure; Convulsion and cerebrovascular accident; Spinal cord diseases; Myopathies and myasthenia gravis; Poisonings and snake bite
+3 | Paediatrics | 10 | Growth and development; Neonatal jaundice; Congenital heart diseases
+= Y3-3
+1 | Clinical surgery | 60 | Shock; Wound, tissue repair and scar; Surgical infection; Preoperative preparation; Minimal access surgery; Trauma and burns; Examination of a surgical patient; Skin; Thyroid; Vascular disorders; Hernias; Oesophagus, stomach and duodenum; Liver, biliary system, pancreas and spleen; Intestinal obstruction and appendix; Rectum and anal canal; Kidney, ureter, bladder and urethra; Stone diseases; Neoplasms of the urinary tract
+2 | Orthopaedic surgery | 40 | Fractures and dislocations; Upper limb fractures; Spine diseases; Hip disorders; Lower limb fractures; Plaster; Peripheral nerve injuries
+= Y3-4
+1 | Gynaecology and Obstetrics | 70 | Menstrual cycle, puberty and menopause; Menstrual abnormalities; Examination and investigations; Benign and malignant lesions; Diagnosis of pregnancy and antenatal period; Abortion and MTP; Ectopic pregnancy; Eclampsia; High risk pregnancy; Intrauterine growth restriction and fetal death; Normal labour; Caesarean section; Abnormal labour and postpartum haemorrhage
+2 | Ophthalmology | 10 | Anatomy of the eye; Cataract; Glaucoma; Retinal diseases; Blindness; Eye surgeries
+3 | Otorhinolaryngology | 20 | Anatomy of ear, nose and throat; Deafness; Otitis media; Nasal septum and nasal polyps; Epistaxis; Tonsils; Pharyngitis and abscesses; Laryngitis; Foreign bodies in the throat

@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 24 December 2026, version 0.13.0. What changed is in the [changelog](../CHANGELOG.md).
+**Updated:** 25 December 2026, version 0.14.0. What changed is in the [changelog](../CHANGELOG.md).
 
 Website: https://shikkhasetu-learn.vercel.app. Version 0.13 was published there on 25 December 2026.
 
@@ -8,8 +8,8 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.13 was published there 
 
 "Tested" means with the project's test server and stand-ins for the AI and for foreign websites. See the [testing report](TESTING_REPORT.md).
 
-- **Important questions:** 4,884 questions. They cover 2,490 papers in 36 MAKAUT B.Tech streams and 1,546 papers in 73 honours courses of Calcutta, Kalyani and West Bengal State University
-- **Units and topics:** for 1,414 of the 1,560 papers of those three universities
+- **Important questions:** 5,253 questions. They cover 2,490 papers in 36 MAKAUT B.Tech streams and 2,352 papers in 112 courses of 5 other universities
+- **Units and topics:** for 2,201 of the 2,412 papers of those universities
 - **Universities:** all 62 of West Bengal, and a syllabus that follows from the batch. See [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md)
 - **Tutor:** general and syllabus questions in three languages, several models, and answers from the question library when none is available
 - **Question papers:** upload, correction, analysis, mock papers, practice, sharing after a review

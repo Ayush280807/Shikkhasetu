@@ -1,0 +1,100 @@
+# Units and topics of the papers of bku-sanskrit. See ../README.md for the format.
+
+= A/SNS/101/MJC-1
+1 | General Grammar |  | Dhāturūpāṇi; Śabdarūpāṇi; Avyayas; Pratyayas; Kāraka-vibhaktis; Change of voice
+2 | Translation and Sentence Making |  | Sentence making; Corrections; Fill in the blanks; Translation from English to Sanskrit
+3 | Metre (Chandomanjarī) |  | Definition writing; Identification of metres
+
+= A/SNS/201/MJC-2
+1 | History of Vedic Literature |  | Ṛgveda; Yajurveda; Sāmaveda; Atharvaveda; Brāhmaṇa; Āraṇyaka; Upaniṣad; Vedāṅgas
+2 | History of Classical Sanskrit Literature |  | Rāmāyaṇa; Mahābhārata; Purāṇa; Aśvaghoṣa
+3 | Scientific and Technical Literature |  | Grammatical literature; Philosophy; Poetics; Ayurveda; Vāstuśāstra; Musical literature; Mathematical literature; Śilpaśāstra
+
+= A/SNS/301/MJC-3
+1 | Brief Description of Sanskrit Poetics |  |
+2 | Sāhityadarpaṇa, Chapter 6 |  |
+
+= A/SNS/302/MJC-4
+1 | Kāvyālaṃkārasūtravṛttiḥ (Adhikaraṇa 1-3) |  |
+2 | Sāhityadarpaṇa, Chapter 10 |  |
+
+= A/SNS/401/MJC-5
+1 | Abhijñānaśakuntalam |  |
+2 | Śukanāsopadeśaḥ |  |
+
+= A/SNS/402/MJC-6
+1 | Svapnavāsavadattam |  |
+2 | Kirātārjunīyam (Canto I) |  |
+
+= A/SNS/403/MJC-7
+1 | Kumārasambhavam (Canto V) |  |
+2 | Daśakumāracaritam (Rājavāhanacaritam) |  |
+
+= A/SNS/404/MJC-8
+1 | Raghuvaṁśam (Canto I) |  |
+2 | Kādambarī (Kathāmukha) |  |
+
+= A/SNS/501/MJC-9
+1 | Vedic Hymns with Sāyaṇa's Bhāṣya |  | Agni (Ṛgveda 1.1); Indra (2.12); Uṣas (3.61); Akṣa (10.34); Hiraṇyagarbha (10.121)
+2 | Vedic Grammar |  | Declensions; Compounds; Subjunctive mood; Optative mood; Gerunds; Vedic accent; Padapāṭha; Upasarga
+3 | Īśopaniṣad with Śāṅkarabhāṣya |  |
+
+= A/SNS/502/MJC-10
+1 | Siddhāntakaumudī (Kārakaprakaraṇam) |  | Sūtravyākhyā; Vṛttivyākhyā
+2 | Linguistics |  | Introduction to linguistics; Classification of language; Sanskrit phonology; Sanskrit morphology; Syntax and semantics; Causes of semantic changes; Phonetic laws and tendencies of Indo-European languages
+
+= A/SNS/503/MJC-11
+1 | History of Indian Philosophy |  |
+2 | Tarkasaṃgraha |  |
+
+= A/SNS/504/MJC-12
+1 | Introduction to Indian Epigraphy, Palaeography and Chronology |  |
+2 | Ancient Indian Scripts |  | Learning Brāhmī script
+3 | Selected Inscriptions |  | Aśoka's Girnāra Rock Edict 1; Aśoka's Sāranātha Pillar Edict; Girnāra Inscription of Rudradāman; Eran Pillar Inscription of Samudragupta; Meherauli Iron Pillar Inscription of Candra; Delhi Topra Edict of Bīsaladeva
+
+= A/SNS/601/MJC-13
+1 | Brāhmaṇa |  | Manumatsyakathā (Śatapathabrāhmaṇam); Śunaḥśepopākhyānam (Aitareyabrāhmaṇam)
+2 | Upaniṣad |  | Bṛhadāraṇyakopaniṣad, Adhyāya 2, Brāhmaṇa 4; Bṛhadāraṇyakopaniṣad, Adhyāya 4, Brāhmaṇa 4
+
+= A/SNS/602/MJC-14
+1 | Siddhāntakaumudī: Samāsaprakaraṇam |  | Sūtravyākhyā; Vṛttivyākhyā
+2 | Siddhāntakaumudī: Strīpratyayaprakaraṇam |  |
+
+= A/SNS/603/MJC-15
+1 | Yoga: Pātañjalayogasūtra (Samādhipāda) |  |
+2 | Vedānta: Vedāntasāra |  |
+
+= A/SNS/604/MJC-16
+1 | Manusaṃhitā, Chapter 7, with Manvarthamuktāvalī |  |
+2 | Yājñavalkyasaṃhitā: Vyavahārādhyāya |  |
+3 | Arthaśāstra, Adhikaraṇam 1 |  | Prakaraṇas 1 to 4, 6, 8 to 10, 15, 16 and 21
+
+= A/SNS/701/MJC-17
+1 | Vedic Culture and Vedic Studies in Bengal |  |
+2 | Muṇḍakopaniṣad |  | Muṇḍaka 1, khaṇḍas 1 and 2
+
+= A/SNS/702/MJC-18
+1 | Laghu-Siddhāntakaumudī: Saṃjñāprakaraṇam |  |
+2 | Laghu-Siddhāntakaumudī: Sandhiprakaraṇam |  |
+
+= A/SNS/703/MJC-19
+1 | Tarkabhāṣā |  |
+2 | Sāṃkhyakārikā |  | Kārikās 1; Kārikās 56; Kārikās 64
+
+= A/SNS/704/MJC-20
+1 | Sāhityadarpaṇa, Chapter 1 |  |
+2 | Bhaṭṭikāvyam (Canto II) |  |
+
+= A/SNS/801/MJC-21
+1 | Theoretical Concept of Research |  | Introduction, objectives and types of research; Outline of research work; Research methodologies; Topic selection and writing methods; Primary and secondary material; E-resources and research tools; Literature review; Survey techniques and tools
+
+= A/SNS/802/MJC-22
+1 | Taittirīyopaniṣad (Śikṣāvallī) |  |
+2 | Kenopaniṣad |  |
+
+= A/SNS/803/MJC-23
+1 | Taddhita |  | Apatyārthaka; Matvarthīya (According to Sidhāntakaumudī); Internal; Assessment; Number Division; Essential/recommended readings; MLBD; Matvarthīyaprakaraṇam; Edited by Parvati Chakravarti; Pāṇini'sTaddhita Rules"
+
+= A/SNS/804/MJC-24
+1 | Bhāratavivekam of Yatīndravimala Caudhurī |  |
+2 | Sāhityadarpaṇa, Chapter 2 |  |

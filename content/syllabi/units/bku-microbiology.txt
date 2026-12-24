@@ -1,0 +1,189 @@
+# Units and topics of the papers of bku-microbiology. See ../README.md for the format.
+
+= S/MCB/101/MJC-1
+1 | History and Development of Microbiology |  | History; Development and Scope of microbiology; Germ theory of disease; Contributions of Antonie van Leeuwenhoek; Louis Pasteur; Robert Koch; Joseph Lister; Alexander Fleming; Edward Jenner; Paul Ehrlich
+2 | Diversity of Microbial World |  | Systems of classification; Basic idea about Haeckel and Whittaker's kingdom concept and domain concept of Carl Woese; Aim and principles of classification; Systematics and taxonomy; Concept of species; Taxa; Strain; General characteristics and representative members of different groups; Cellular microorganisms (Archaea, Bacteria, Algae, Fungi and Protozoa); Acellular microorganisms (Viruses, Viroids, Prions)
+3 | Basic Microscopy |  | Principle and applications of Bright Field Microscope; Dark Field Microscope; Phase Contrast Microscope
+4 | Phycology |  | General characteristics of algae; Occurrence; Thallus organization; Cell ultrastructure; Pigments; Flagella; Eye spot; Food reserves and vegetative; Asexual and sexual reproduction; Economic importance of algae
+5 | Mycology |  | General characteristics of fungi; Habitat; Distribution; Nutritional requirements; Fungal cell ultrastructure; Thallus organization and aggregation; Economic importance of fungi
+6 | Protozoa |  | General characteristics of protozoa; Occurrence; Cell ultra-structure; Organs and appendages; Nutrition; Locomotion and economic importance
+
+= S/MCB/201/MJC-2
+1 | Cell organization | 10 | Cell size; Shape and arrangement; Glycocalyx; Capsule; Flagella; Endoflagella; Fimbriae and pili; Cell-wall; Composition and detailed structure of Gram-positive and Gram-negative cell walls; Archaebacterial cell wall
+2 | Bacteriological techniques | 6 | Pure culture isolation; Streaking; Serial dilution and plating methods; Cultivation; Cultivation of anaerobic bacteria; Accessing non-culturable bacteria
+3 | Growth and nutrition | 6 | Nutritional requirements in bacteria and nutritional categories; Culture media; Components of media; Natural and synthetic media; Chemically defined media; Complex media; Selective; Differential; Indicator; Enriched media and enrichment technique
+4 | Reproduction in Bacteria | 6 | Definitions of growth; Measurement of microbial growth; Batch culture; Continuous culture; Mode of reproduction; Logarithmic representation of bacterial populations; Phases of growth; Calculation of generation time and specific growth rate
+5 | Important archaeal and eubacterial groups | 8 | Archaebacteria; General characteristics; Suitable example and economic importance; Eubacteria; General characteristics with suitable example; Non proteo-bacteria; Proteo-bacteria; Low G+C (Firmicutes); High G+C (Actinobacteria); Cyanobacteria
+6 | Culture preservation techniques | 4 | Maintenance and Preservation / stocking of pure cultures; Short-term preservation methods; Slant; Stab; Mineral oil; Long-term preservation methods; Lyophilization; Cryopreservation
+
+= S/MCB/301/MJC-3
+1 | Physicochemical Properties of water |  | Tetra-hedron structure of water molecule; Physical properties; Ionic product of water; Relation to acids; Bases & buffers in biological system; Electrostatic bond; Hydrogen bond; Hydrophobic bonds & Van der Wall's interactions
+2 | Bioenergetics |  | First and second laws of Thermodynamics; Definitions of Gibb's Free Energy; Enthalpy and Entropy and mathematical relationship among them; Energy rich compounds; Phosphoenol pyruvate
+3 | Carbohydrates |  | General properties; Classification of carbohydrates; Families of monosaccharides; Structural concept of aldoses and ketoses; Trioses; Tetroses; Pentoses; Hexoses (glucose and fructose); Stereo isomerism of monosaccharides; Epimers and anomers of glucose
+4 | Lipids |  | Fatty acids; Structures and functions; Essential fatty acids; Lipid; Functions of lipid; Introduction of lipid micelles; Monolayers; Bilayers
+5 | Proteins |  | Amino acids; Building blocks of proteins; General formula of amino acid and concept of zwitterion; Classification; Biochemical structure and notation of standard protein amino acids; Primary; Secondary; Tertiary and Quaternary structures of Protein
+6 | Enzymes |  | Enzyme; Properties; Apoenzyme; Coenzyme and cofactors; Classification of enzymes; Isozyme; Ribozyme & abzyme; Mechanism of action of enzymes; Enzyme kinetics
+7 | Vitamins and Nucleic Acids |  | Classification and characteristics of with suitable examples; Sources and importance; (Vitamin A, B, C, D,E & K); Purine and pyrimidine bases; Nucleoside; Nucleotide-structure; Properties; Types of DNA and RNA
+
+= S/MCB/302/MJC-4
+1 | Nature and Properties of Viruses |  | Introduction; Discovery of viruses; Nature and definition of viruses; General properties Concept of virusoids; Satellite viruses; Structure of Viruses; Symmetry; Enveloped and non-enveloped virus; Isolation; Purification and cultivation of viruses
+2 | Bacteriophages |  | Diversity; Classification; Lytic and lysogenic cycle of T4/T2 phage; Lysogenic to lytic switch over mechanism
+3 | Viral Transmission, Salient features of viral nucleic acids |  | Structure; Transmission; Replication; Symptoms; Preventive measures & treatment; Adenovirus; Hepatitis B virus; Influenza virus; SARS-CoV-2
+4 | Viruses and Cancer |  | Introduction to oncogenic viruses; Types of oncogenic DNA and RNA viruses; Concepts of oncogenes and proto-oncogenes
+5 | Prevention & control of viral diseases |  | Antiviral compounds and their mode of actions; Basic concept about Viral Vaccine
+6 | Applications of Virology |  | Use of viral vectors in cloning and expression; Gene therapy; Phage therapy
+
+= S/MCB/401/MJC-5
+1 | Microbial Growth and Effect of Environment |  | PH (acidophiles, alkaliphiles); Solute and water activity (halophiles, xerophiles, osmophilic); Oxygen (aerobic, anaerobic, microaerophilic, facultative aerobe, facultative anaerobe); Barophilic; Microbial growth in response to nutrition and energy (Definition with example only); Autotroph/Phototroph; Heterotroph; Chemolithoautotroph; Chemolithoheterotroph; Chemoheterotroph
+2 | Nutrient uptake and Transport |  | Passive and facilitated diffusion; Primary and secondary active transport; Concept of uniport; Symport and antiport; Iron uptake
+3 | Chemoheterotrophic Metabolism |  | Aerobic Respiration Lectures 10; Concept of aerobic respiration; Sugar degradation pathways i; Pentose phosphate pathway; Glyoxylate cycle; TCA cycle; Electron transport chain; Components of respiratory chain; Comparison of mitochondrial and bacterial ETC; Electron transport phosphorylation
+4 | Chemolithotrophic and Phototrophic Metabolism |  | Introduction to aerobic and anaerobic chemolithotrophy with an example each; Hydrogen oxidation (definition and reaction) and methanogenesis (definition and reaction); Introduction to phototrophic metabolism; Groups of phototrophic microorganisms; Anoxygenic vs. oxygenic; Photosynthesis with reference to photosynthesis in green bacteria; Purple bacteria and cyanobacteria
+5 | Nitrogen Metabolism |  | Overview Lectures 6; Introduction to biological nitrogen fixation; Ammonia assimilation; Assimilatory nitrate reduction; Dissimilatory nitrate reduction; Denitrification
+6 | Amino acid and Lipid Metabolism |  | Endoand exo-peptidase; Transamination; Deamination; Transmethylation and decarboxylation; Saturated and unsaturated fatty acids
+
+= S/MCB/402/MJC-6
+1 | Foods as a substrate for microorganisms | 6 | Intrinsic and extrinsic factors that affect growth and survival of microbes in foods; Natural flora and Source of contamination of foods in general
+2 | Microbial spoilage of various foods | 6 | Principles; Spoilage of vegetables; Fruits; Meat; Eggs; Milk and butter; Bread; Canned Foods
+3 | Principles and methods of food preservation | 8 | Principles; Physical methods of food preservation; Temperature (low, high, canning, drying); Irradiation; Hydrostatic pressure; High voltage pulse; Microwave processing and aseptic packaging; Chemical methods of food preservation; Salt; Sugar
+4 | Fermented foods | 8 | Dairy starter cultures; Fermented dairy products; Yogurt; Acidophilus milk; Dahi and cheese; Other fermented foods; Dosa; Sauerkraut; Soy sauce
+5 | Probiotics | 8 | General concept on Probiotic; Prebiotic & Synbiotic; Salient features; Health benefits Mode of action of probiotics; Common probiotic foods
+6 | Food borne diseases (causative agents, foods involved | 10 | Food borne diseases (causative agents, foods involved, symptoms and preventive measures); Lectures; Food intoxications; Staphylococcus aureus; Clostridium botulinum; Food infections; Bacillus cereus; Vibrio parahaemolyticus; Escherichia coli; Salmonella typhi
+7 | Food sanitation and control | 4 | HACCP; Indices of food sanitary quality and sanitizers
+
+= S/MCB/403/MJC-7
+1 | Microorganisms and their Habitats | 8 | Structure and function of ecosystems; Terrestrial Environment; Soil profile and soil microflora; Aquatic Environment; Microflora of fresh water and marine habitats; Atmosphere; Aero-microflora and dispersal of microbes; Animal Environment; Microbes in/on human body (Microbiomes) & animal (ruminants) body; Extreme Habitats
+2 | Microbial Interactions | 8 | Microbe interactions; Mutualism; Synergism; Commensalism; Competition; Amensalism; Parasitism; Predation; Microbe-Plant interaction; Symbiotic and non-symbiotic interactions
+3 | Biogeochemical Cycling | 8 | Carbon cycle; Microbial degradation of cellulose; Hemicelluloses; Lignin and chitin; Nitrogen cycle; Nitrogen fixation; Ammonification; Nitrification; Denitrification and nitrate reduction; Phosphorus cycle
+4 | Waste Management | 8 | Solid Waste management; Sources and types of solid waste; Methods of solid waste disposal (composting and sanitary landfill); Liquid waste management; Composition and strength of sewage (BOD and COD); Primary; Application of Anammox organisms in water purification
+5 | Microbial Bioremediation | 4 | Principles and degradation of common pesticides; Organic (hydrocarbons, oil spills) and inorganic (metals) matter; Biosurfactants
+6 | Water Potability | 4 | Treatment and safety of drinking (potable) water; Methods to detect potability of water samples; Standard qualitative procedure; Presumptive test/MPN test
+
+= S/MCB/404/MJC-8
+1 | Introduction to Bacterial Pathogenesis | 8 | Basic concepts of infection and host-pathogen interactions; Bacterial virulence factors; Toxins (types, mechanisms of action, and their effects on the host)
+2 | Mechanisms of Bacterial Pathogenesis | 8 | Adhesion factors involved in bacterial attachment; Invasion strategies; Host colonization; Inflammatory response of host; Tissue damage and disease progression; Biofilm formation and quorum sensing
+3 | Bacterial Diseases | 18 | Causative agents; Symptoms; Mode of transmission; Pathogenesis; Treatment and control Respiratory disease; Tuberculosis (Mycobacterium tuberculosis); Pneumonia (Streptococcus pneumoniae) Gastrointestinal disease; Salmonellosis (Salmonella typhi); Cholera (Vibrio cholerae) Sexually transmitted infections; Gonorrhea (Neisseria gonorrhoeae)
+4 | Antibiotics | 8 | Classification of antibiotics based on their mechanism of action; Mechanisms of action of antibiotics; Cell wall inhibitors (beta-lactams); Protein synthesis inhibitors (tetracyclines); DNA synthesis inhibitors (quinolones); RNA synthesis inhibitors (rifamycins); Quorum quenching; Lantibiotics
+5 | Antibiotic Resistance | 8 | Overview of antibiotic resistance mechanisms; Factors contributing to the emergence and spread of antibiotic resistance; Strategies to combat antibiotic resistance
+
+= S/MCB/501/MJC-9
+1 | Structures of DNA and RNA / Genetic Material | 6 | DNA Structure; Watson and Crickhistoric perspective; Salient features of double helix; Types of DNA; Types of genetic material; Denaturation and renaturation; Cot curves; DNA topology; Linking number; Topoisomerases
+2 | Replication of DNA (Prokaryotes and Eukaryotes) | 10 | Bidirectional and unidirectional replication; Semiconservative; Semidiscontinuous replication; Mechanism of DNA replication; Enzymes and proteins involved in DNA replication –DNA polymerases; DNA ligase; Primase; Telomerase; Ө (theta) mode of replication; Mismatch and excision repair
+3 | Transcription in Prokaryotes and Eukaryotes | 8 | Transcription; Difference from replication; Promoter; RNA polymerases; General transcription factors
+4 | Post-Transcriptional Processing | 8 | Split genes; Concept of introns and exons; RNA splicing; Spliceosome machinery; Concept of alternative splicing; Polyadenylation and capping; Processing of rRNA; RNA interference; Si RNA; Significance in brief
+5 | Translation (Prokaryotes and Eukaryotes) | 10 | Translational machinery; Charging of tRNA; Aminoacyl tRNA synthetases; Mechanisms of initiation; Elongation and termination of polypeptides in both prokaryotes and eukaryotes; Inhibitors of protein synthesis in prokaryotes and eukaryotes
+6 | Regulation of gene Expression in Prokaryotes and Eukaryotes | 8 | Principles of transcriptional regulation; Regulation at initiation with examples from lac and trp operons; Changes in Chromatin Structure -DNA methylation and Histone Acetylation mechanisms
+
+= S/MCB/502/MJC-10
+1 | Introduction | 6 | Contributions of following scientists to the development of field of immunology; Edward Jenner; Louis Pasteur; Karl Landsteiner; Robert Koch; Paul Ehrlich; Elie Metchnikoff; Peter Medawar; Emil von Behring; MacFarlane Burnet and Rodney Porter
+2 | Immune Cells and Organs | 6 | Structure; Functions and Properties; Immune Cells –B cell; T cell; NK cell; Macrophage; Dendritic cell; Stem cell Immune Organs; Bone Marrow; Thymus
+3 | Antigens | 8 | Characteristics of an antigen; T-dependent and T-independent antigens; Concept of Epitopes; Adjuvants; Haptens; Carrier
+4 | Antibodies | 8 | Structure; Functions of antibodies; Production and Clinical uses of Monoclonal antibodies
+5 | Antigen-Antibody Interactions | 6 | Principles; Types and applications of Precipitation and Agglutination reactions
+6 | Major Histocompatibility Complex | 8 | Organization of MHC locus (Mice & Human); Structure and Functions of MHC I molecule; Structure and Functions of MHC II molecule
+7 | Generation of Immune Response | 8 | Fundamental concept of Innate and Adaptive immunity; Generation of Humoral and Cell Mediated Immune Response; Antibody dependent cellular cytotoxicity (ADCC)
+
+= S/MCB/503/MJC-11
+1 | Microscopy | 10 | Bright field and dark field microscopy; Fluorescence Microscopy; Phase contrast Microscopy; Confocal Microscopy; Electron Microscopy (Scanning and Transmission Electron Microscopy) and Micrometry
+2 | Chromatography | 14 | Principles and applications of paper chromatography (including Descending and 2-D); Thin layer chromatography; Column packing and fraction collection; Gel filtration chromatography; Ion exchange chromatography and affinity chromatography; HPLC
+3 | Electrophoresis | 10 | Principle and applications of native polyacrylamide gel electrophoresis; SDSpolyacrylamide gel electrophoresis; Isoelectric focusing; Agarose gel electrophoresis
+4 | Spectrophotometry | 8 | Principle and use of study of absorption spectra of biomolecules; Basic instrumentations & analysis of biomolecules using UV and visible range; Colorimetry and turbidometry
+5 | Centrifugation | 8 | Preparative and analytical centrifugation; Fixed angle and swinging bucket rotors; RCF and sedimentation coefficient; Principle and application of differential centrifugation; Density gradient Centrifugation and ultracentrifugation
+
+= S/MCB/504/MJC-12
+1 | Fungal diseases | 10 | Brief description of mycoses; Transmission; Symptoms and prevention of Cutaneous mycoses; Tinea pedis (Athlete's foot) & Systemic mycoses; Histoplasmosis; Opportunistic mycoses; Candidiasis
+2 | Protozoan disease | 8 | Mode of transmission; Symptoms; Prophylaxis and control of following diseases; Malaria; Kala-azar
+3 | Viral diseases | 8 | Salient features; Mode of transmission; Symptoms; Prophylaxis and control of following diseases; Ebola; Dengue; Chikungunya; Japanese Encephalitis
+4 | Antimicrobial agents | 14 | General characteristics and mode of action; Antifungal agents; Mechanism of action of Amphotericin B; Griseofulvin Antiviral agents; Mechanism of action of Amantadine; Acyclovir; Azidothymidine; Anti-Protozoal medicine; Chloroquine phosphate; Liposomal amphotericin B
+5 | Host pathogen interaction | 10 | Opportunistic infections; Nosocomial infections; Transmission of infection; Pathophysiologic effects of LPS
+
+= S/MCB/601/MJC-13
+1 | Genome Organization and Mutations | 10 | Genome organization of E. coli; Mutations and mutagenesis; Definition and types of Mutations; Physical and chemical mutagens; Molecular basis of mutations; Uses of mutations; Reversion and suppression; True revertants; Intraand inter-genic suppression; Ames test
+2 | Plasmids | 10 | Types of plasmids; F plasmid; R Plasmids; Colicinogenic plasmids; Ti plasmids; Linear plasmids; Plasmid replication and partitioning; Host range; Plasmid-incompatibility; Plasmid amplification
+3 | Mechanisms of Genetic Exchange | 12 | Transformation; Discovery; Mechanism; Identification of recombinants Conjugation; Hfr and F' strains; Transduction; Generalized transduction; Specialized transduction; LFT & HFT lysates; Mapping By recombination and co-transduction of markers
+4 | Phage Genetics | 8 | Features of T4 genetics; Genetic basis of lytic versus lysogenic switch of phage lambda
+5 | Transposable elements | 10 | Prokaryotic transposable elements; Insertion Sequences; Composite and non-composite transposons; Replicative and Non replicative transposition; Uses of transposons and transposition
+
+= S/MCB/602/MJC-14
+1 | Extremophiles | 10 | Brief introduction to extremophiles; Diversity; Occurrence and their importance in environment; Extremophile Biota and categories; Evolutionary history and genetic makeup; Utility in Biotechnology
+2 | Characteristics and classification of Extremophiles | 10 | Types of extremophiles based on their habitat; Environmental variables- Temperature; Radiation; Pressure; Salinity; Oxygen tension; Chemicals (Methane, Metals etc.)
+3 | Physiology and metabolism of extremophiles | 12 | Physiological versatility; Stress Response; Modified anabolic pathways; (Carbohydrates, lipids); Cellular structural & molecular adaptations; Modifications in tRNA and rRNA structure; Novel 7S rRNA; Signature sequences
+4 | Marine Microbiology | 8 | Introduction to oceanography; Microbes in deep-sea hydrothermal vents and deep hypersaline anoxic basins; Quorum sensing and luminescent bacteria; Bioactive compounds from marine microorganisms
+5 | Space Microbiology | 10 | Occurrence; Diversity of microbial life in space under gravitational force; Applications of Microorganisms in Space
+
+= S/MCB/603/MJC-15
+1 | Complement System | 10 | Components of the Complement system
+2 | Immunization | 8 | Types & functions; Characteristics and functions of Active and Passive Immunization
+3 | Cytokines | 8 | Properties; Types & functions
+4 | Hypersensitive reactions | 6 | Definitions; Types and mechanisms
+5 | Immune response to infectious diseases | 6 | Immune response to viral (Influenza); Bacterial (Corynebacterium diphtheriae); Protozoan (Plasmodium) infections
+6 | Autoimmunity | 6 | General concepts
+7 | Immunological Techniques | 6 | Immunoelectrophoresis; ELISA; ELISPOT; Immunofluorescence; Immunoelectron microscopy
+
+= S/MCB/604/MJC-16
+1 | Introduction to Genetic Engineering | 4 | Milestones in genetic engineering and biotechnology
+2 | Molecular Cloning | 8 | Tools and Strategies; Restriction endonuclease in genetic engineering; Definition and function of restriction site; Linkers; Adaptors; DNA Modifying enzymes; Topoisomerase; DNA ligase; Terminal deoxy nucleotidyl transferase; Kinases
+3 | Methods in Molecular Cloning | 10 | Gene delivery; Microinjection; Electroporation; Biolistic method (gene gun); Liposome and viral mediated delivery; Agrobacterium; Mediated delivery; Agarose gel electrophoresis; Southern and Northern blotting; Dot blot
+4 | DNA Amplification and DNA sequencing | 10 | Basic concept of PCR; RT-PCR; Real-Time PCR; Sanger's method of DNA Sequencing; Traditional and automated sequencing Primer walking and shotgun sequencing
+5 | Construction and Screening of Genomic and cDNA libraries | 8 | Genomic and cDNA libraries; Preparation and uses; Screening of libraries; Colony hybridization And colony PCR; Chromosome walking and chromosome jumping
+6 | Applications of Recombinant DNA Technology | 10 | Products of recombinant DNA technology; Insulin; Antisense molecules; Bt transgenic; Cotton; Brinjal; Gene therapy; Recombinant vaccines; (Hepatitis B) protein engineering and site directed mutagenesis
+
+= S/MCB/701/MJC-17
+1 | Introduction to Indian Knowledge System (IKS) and traditional microbiology | 6 | Concept and scope of Indian Knowledge System (IKS); Traditional knowledge of microorganisms in Indian culture and daily life; Historical use of microbes in fermented foods; Medicine; Agriculture; Relevance of traditional microbiological practices in modern science and sustainability
+2 | Traditional Microbiological Practices | 8 | Role of microorganisms in traditional fermented foods (curd, idli, dosa, pickles); Ayurvedic medicine preparations (Asava, Arishta); Agricultural practices (biofertilizers, composting, Panchagavya); Food preservatives (Lepana)
+3 | Isolation of industrially important microbial strains and fermentation media | 8 | Sources of industrially important microbes and methods for their isolation; Preservation and maintenance of industrial strains; Strain improvement; Crude and synthetic media; Molasses; Corn steep Liquor; Sulphite waste liquor; Whey; Yeast extract and protein hydrolysates
+4 | Types of fermentation processes | 10 | Bio-reactors and measurement of fermentation parameters; Lectures; Solid-state and liquid-state (stationary and submerged) fermentations; Batch; Fed-batch (eg. baker's yeast) and continuous fermentations; Components of a typical bio-reactor; Types of Bioreactors-Laboratory; Pilotscale and production fermenters; Constantly stirred tank and air-lift fermenters; Measurement and control of fermentation parameters pH
+5 | Microbial production of industrial products & Down-stream processing | 12 | Ethanol; Penicillin; Enzyme (amylase); Vitamin B12; Wine & beer; Downstream processing; Cell disruption; Filtration; Centrifugation; Solvent extraction
+6 | Enzyme immobilization | 6 | Methods of immobilization; Advantages and applications of immobilization; Large scale applications of immobilized enzymes (glucose isomerase)
+
+= S/MCB/702/MJC-18
+1 | Fundamentals of Computer and Bioinformatics | 6 | Fundamentals of computers and software systems; Types of computers; Operating Systems & Computer Networks; Introduction to Linux OS; Database Management System; Introduction to Bioinformatics; Scope and applications in biological research; Types of biological data; Protein sequences and structural data
+2 | Introduction to Biological Databases | 12 | Biological databases; Nucleic acid; Genome; Protein sequence and structure; Gene expression databases; Database of metabolic pathways; Mode of data storage; File formats; FASTA; Genbank and Uniprot
+3 | Sequence Alignments, Phylogeny and Phylogenetic trees | 12 | Local and Global Sequence alignment; Pairwise and multiple sequence alignment; Scoring an alignment; Scoring matrices; PAM & BLOSUM series of matrices; Types of phylogenetic trees; Different approaches of phylogenetic tree construction; UPGMA; Neighbour joining; Maximum Parsimony
+4 | Genomics, Transcriptomics & Proteomics | 10 | Genome; Transcriptome; Proteome; MALDI-TOF spectroscopy Genetic mapping tools; DNA markers; RFLPs; Physical mapping; Restriction mapping; Fluorescent in situ hybridization; Radiation hybrid and Sequence tagged site mapping
+5 | Protein Structure Predictions | 10 | Hierarchy of protein structure; Primary; Secondary and tertiary structures; Protein modeling Structural Classes; Motifs; Folds and Domains; Rational drug design; Structure and ligand based; Concept of ADMET
+
+= S/MCB/703/MJC-19
+1 | Aquatic Biomes | 8 | Brief introduction to the aquatic biomes; Freshwater ecosystem (lakes, wetlands, streams and rivers); Estuaries; Intertidal zones; Oceanic pelagic zone; Marine benthic zone
+2 | Aquaculture pathogen | 8 | Microbiology of drinking-water; Water-borne pathogens; Pathogenic marine bacteria; Role of microbes in marine fouling
+3 | Physico-chemical Characteristics | 8 | Light; Temperature; Thermal stratification; Dissolved Solids; Carbonate; Bicarbonates; Phosphates and Nitrates; Turbidity; Dissolved gases; Nutrient Cycles in Lakes (Nitrogen, Sulphur and Phosphorous)
+4 | Aquatic pollution | 8 | Causes of pollution; Agricultural; Industrial; Sewage; Thermal and Oil spills; Eutrophication
+5 | Fish pathology | 10 | Microbiology and fish pathology; Control of aquaculture diseases; Fish immunology; Pathogenic human viruses in coastal waters; Public health risk
+6 | Aquaculture engineering | 8 | Mode of actions and applications of Probiotics and prebiotics in aquaculture; Applications of biotechnology in the diagnosis and control of diseases; Blue economy
+
+= S/MCB/704/MJC-20
+1 | Fundamental of Research | 6 | Meaning; Motivation; Utility; Concept of theory; Empiricism; Deductive and inductive theory; Characteristics of scientific method; Understanding the research; Construct
+2 | Research Design | 6 | Essentials and types of research design; Errors and types of errors in research design; Research problem; Analysing the research problem; Problem statement formulation; Formulation of hypothesis
+3 | Literature Review | 6 | Purpose; Sources; Importance; Literature review procedure; Definitions
+4 | Research Ethics and Plagiarism | 8 | Ethics; Concepts; Code of Ethics in Research; Ethics and Research Process; Importance of Ethics in Research; Ethical issues to consider relating to the researcher; Misuse of information; Plagiarism; Concept and regulations; Detection tools
+5 | Computer Application in Research | 8 | Introduction to MS Excel; Features for Statistical Data Analysis; Generating Charts/Graphs; Introduction to MS Word; Features and Functions; Writing Report in MS Word; Introduction to Open Office; Creating Presentations in MS Power Point
+6 | Advanced Research Techniques | 6 | Web based literature search tools; Retrieval & Exploration of Data through advanced database; Exploration of Google scholar and PubMed Central; Bibliography Management (Zotero/Mendeley); Research index; Database indexing; H-index; G index; I10 index
+7 | Basic Statistics & Statistical tools in Research | 10 | Frequency; Measures of Central Tendency; Dispersion; Regression and Interpretation of Results; Digital Documentation; Basic concept of Statistical tools (SPSS & ANOVA); Application of tools in writing a Paper; Thesis; Report; Bibliography
+
+= S/MCB/801/MJC-21
+1 | Structure and organization of Cell | 8 | Cell Organization; Eukaryotic and prokaryotic; Plasma membrane; Structure and transport of small molecules; Nucleus; Mitochondria; Chloroplasts and peroxisomes
+2 | Protein Sorting and Transport | 8 | Ribosomes; Endoplasmic Reticulum; Structure and Functions; Golgi Apparatus; Organization; Protein glycosylation; Functions Lysosomes
+3 | Cell Signalling | 12 | Fundamental concept of cell signalling molecules; Steroid hormones and the nuclear receptor superfamily; Nitric Oxide and Carbon Monoxide; Neurotransmitters; Peptide Hormones and Growth Factors; Eicosanoids; Plant Hormone mediated cell signalling process; Modes of Cell-to-Cell Signalling
+4 | Cell Surface Receptors | 8 | Function of cell surface receptors; G Protein-Coupled Receptors; Receptor Protein-Tyrosine Kinases; Cytokine Receptors and Non-Receptor Protein-Tyrosine Kinases; Receptors Linked to Other Enzymatic Activities
+5 | Signal transduction | 8 | Cyclic AMP pathway; Cyclic GMP pathway; MAP Kinase pathway
+6 | Cell Cycle & its regulation | 6 | Basic concept of cell cycle; Regulation of Programmed cell death; Cancer; General properties p53 gene product; Stem cells; General properties & types
+
+= S/MCB/802/MJC-22
+1 | Antibiotics and Synthetic antimicrobial agents | 12 | Source; Structure & Mode of action; Antibacterial Antibiotics- β-lactam; Aminoglycosides; Tetracyclines; Macrolides Antifungal antibiotics; Griseofulvin; Antiviral drugs; Amantadine; Nucleoside analogues
+2 | Drug Resistance | 8 | Study of resistance of microbes to antimicrobial agents; Current issues of MDR/XDR (ESKAPE) microbial strains; Alternative strategies to overcome drug resistance
+3 | Microbial contamination of pharmaceuticals and its analysis | 10 | General idea about Microbial contamination of pharmaceuticals; Product recalls; Microbial limit standards; Preservation of microbial product; Type of Preservatives
+4 | Microbiological Control and Risk Management | 10 | Microbiological control; Risk Assessment; Disinfectants; Factors in Choice and Use of Disinfectants; Qualification of Disinfectants Test Methods and Validation of disinfectants
+5 | Regulatory Aspects of Pharmaceuticals | 10 | Maintenance and requirement criteria as per Indian Pharmacopeia
+
+= S/MCB/803/MJC-23
+1 | Soil Microbiology | 6 | Soil as Microbial Habitat; Diversity and distribution of microorganisms in soil
+2 | Mineralization of Organic & Inorganic Matter in Soil | 8 | Mineralization of cellulose; Hemicelluloses; Lignocelluloses; Lignin and humus; Phosphate; Nitrate; Silica; Potassium
+3 | Microbial Activity in Soil and Green House Gases | 6 | Carbon dioxide; Methane; Production and control
+4 | Microbial Control of Soil Borne Plant Pathogens | 6 | Biocontrol mechanisms and ways; Microorganisms used as biocontrol agents against Microbial Plant pathogens; Insects; Weeds
+5 | Biofertilization, Phytostimulation, Bioinsecticides | 10 | General concept of Biofertilizers; Isolation; Mass multiplication & application; Bioinsecticidestypes & mode of action (Bacillus thuringiensis, NPV)
+6 | Secondary Agriculture Biotechnology | 6 | Biomanure; Biogas; Biofuels; Principle; Advantages; Applications and processing parameters
+7 | GM crops | 8 | Advantages; Limitations; Social and environmental aspects of Bt crops; Golden rice; Frost resistant plants
+
+= S/MCB/804/MJC-24
+1 | Introduction to Epidemiology | 12 | Scope; History of epidemiology; Basic concepts; Incidence; Prevalence; Morbidity; Mortality; Case fatality rate; Types of epidemiological studies
+2 | Disease Transmission & Dynamics | 10 | Modes of transmission; Direct; Indirect; Airborne; Vector-borne; Zoonotic; Chain of infection and breaking the chain; Reservoirs of infection in humans; Animals; Environment
+3 | Public Health Microbiology & Surveillance | 8 | Structure and role of public health systems (WHO, CDC, ICMR, NCDC); Microbiological aspects of public health; Water; Food; Air quality monitoring; Surveillance systems; Passive; Active; Sentinel; Syndromic surveillance

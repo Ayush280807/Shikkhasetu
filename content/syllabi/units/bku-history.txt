@@ -1,0 +1,156 @@
+# Units and topics of the papers of bku-history. See ../README.md for the format.
+
+= A/HIS/101/MJC-1
+1 | Bharat |  | Land and its people; Synonyms of the term 'Bharat'; Unity in diversity
+2 | Sources of Ancient Indian history |  |
+3 | The Indian sense of the past |  | Problem of chronology; Connotation of Itihasa
+4 | Ancient Indian cultural traditions |  | Evolution of language and script; Pali; Prakrit; Sanskrit; Tamil; Brahmi and Kharosthi; Salient features of Indian art and architecture; Painting; Rock and cave painting; Bhimbetka and Gudahandi
+5 | Concepts of science and ethics |  | Indian numeral system and Mathematics; Health consciousness; Ayurveda and Yoga; Indian perception of Dharma and Darshan; Concept of Vasudhaiva Kutumbakam; Family; Society; World polity and governance
+
+= A/HIS/201/MJC-2
+1 | Classical Greece |  | Polis; Athenian democracy; War with Sparta; Greek drama and sports
+2 | The Roman Empire |  | Rise and Evolution; Roman republic and Roman law
+3 | Mesopotamian Civilization |  | Sumer and Babylon; Society and culture
+4 | Early medieval world |  | Rise and spread of Christianity
+5 | The Barbarian invasion and the fall of western empire |  | Barbarian invasion and the fall of western empire; Birth and expansion of Islam; Impact; Arab civilization and its contribution; Crusades
+6 | Rise and growth of European feudalism |  |
+
+= A/HIS/301/MJC-3
+1 | Early Human Settlements and Civilizations |  | Paleolithic; Mesolithic; Neolithic Ages; Transition from hunter-gatherer societies to settled agricultural communities; Technological advancements; Social organization; Cultural practices; Neolithic Cultures; Emergence of neolithic societies; Chalcolithic Cultures
+2 | Political and Socio-Economic Dynamics of Ancient India |  | Vedic Polity and Society; Political structures; Social hierarchy; Religious beliefs; Economic activities during the Vedic period; Evolution of early Indian society; Sixteen Mahajanapadas; Formation; Territorial expansion; Governance
+3 | The Mauryan Empire |  | Socio-Cultural Landscape; Socio-cultural developments under the Mauryan Empire; Religious pluralism; Art and architecture; Literature; Societal norms; Political Administration; Administrative system of the Mauryan Empire; Role of central and provincial administration; Bureaucracy
+4 | Regional Powers and Geopolitics |  | Kushanas and Satavahanas; Political; Economic; Cultural contributions of the Kushana and Satavahana dynasties; Impact on trade; Administration; Societal development; Geographical Division of Ancient Bengal; Geographical features of ancient Bengal and its influence on political; Cultural developments
+5 | The Gupta Empire |  | Political achievements; Socio-economic developments; Cultural advancements; Portrayal as a golden age by historians
+6 | Urbanization and Trade Route |  | Urban Development; Growth and decline of urban centers from the Harappan Civilization to the Gupta period; Urban planning; Infrastructure; Trade; Cultural exchange
+7 | Art, Architecture, and Cultural Expressions |  | Evolution of Artistic Traditions; Development of art and architecture from the 6th century BCE to the 6th century CE; Buddhist; Jain; Mauryan artistic expressions; Cultural Significance; Religious; Political; Social significance of artistic creations; Role of sculptures
+
+= A/HIS/302/MJC-4
+1 | Debates and Dynamics of Early Medieval India |  | Debate on Early Medieval India; Differing perspectives and methodologies employed by historians; Feudalism in India; Considering factors such as land tenure; Vassalage; State formation; Urban Decay; Theories and arguments regarding the phenomenon of urban decay in medieval India; Environmental changes; Political instability
+2 | The Rise and Fall of Regional Powers |  | Sasanka; Thaneswar; Kannauj; Political landscape of early medieval India; Rise of Thaneswar as a center of power; Significance of Kannauj in the Tripartite Struggle; Tripartite Struggle and Rajput; Cholas; Dynamics of the Tripartite Struggle between the Pratiharas; Rashtrakutas
+3 | Islamic Invasions and Their Impact |  | Arab Conquest of Sindh; Implications for the Indian subcontinent; Including religious; Cultural; Political changes resulting from the Arab incursions; Impact of Arab Invasion; Long-term impact of Arab invasions on Indian society; Economy; Culture; Examining aspects such as trade
+4 | Evolution of Art and Architecture |  | Artistic and Architectural Development; Evolution of art and architecture from the Gupta period to the Chola dynasty; Regional variations; Stylistic influences; Patronage under different ruling dynasties
+5 | Trade Networks and Urbanization |  | Inland and Maritime Trade; Trade routes; Commodities; Exchange of ideas and cultures; Urbanization; Process of urbanization in early medieval India; Analyzing factors such as trade; Administration; Population growth; Cultural interactions contributing to the development and decline of urban centers
+
+= A/HIS/401/MJC-5
+1 | Transition from Feudalism to Capitalism -problem and theories |  |
+2 | Geographical exploration of the New World |  | Motives and result-Portuguese; Dutch and Spannish Voyages
+3 | Renaissance -Its social groups |  | Humanism- Italian Renaissance and its impact on art; Culture
+4 | Reformation movement -origin and courses, Martin Luther, John Calvin |  | Zwingly-Radical Reformation; Anabaptist and Huguenots- Counter Reformation
+5 | Economic development |  | Shift of Economic balance from Mediterranean to Atlantic; Trade and Commerce; Guild system; Commercial Revolution; Price Revolution; Enclosure movement
+6 | Nature of the Absolutist State |  |
+
+= A/HIS/402/MJC-6
+1 | French Revolution |  | Crisis of the Ancien Regime; Socio-Political and Economic; Intellectual Background of the Revolution and the Role of Philosophers; Aristocratic Revolt and the Consolidation of the Third Estate
+2 | The French Revolution and Napoleon; The Constituent Assembly |  | Achievements; Thermidorian Reaction; Social base of the Revolution; Sans Culottes; Peasants and Women; Directory and the rise of Bonaparte; Napoleonic Empire and Europe; Fall of Bonaparte; Assessment of Napoleon; Character of the French Revolution
+3 | Europe after Napoleon |  | Vienna Congress; Concert of Europe; Metternich and the Conservative Order; Greek War of Independence; Revolution of 1830 and 1848
+4 | Age of Nationalism |  | Louis Napoleon and the Second Empire in France; Unification of Italy and Germany; Third Republic and the Paris Commune; Russia; Tsarist Autocracy and Reforms; Crimean War; Treaty of Paris; Balkan Nationalism
+5 | Society and Economy in 19th Century Europe |  | Industrial Transformation in Britain; Difference in the Industrialization process between England and France; Germany and Russia; Emergence of the Working Class and its Movements; Early Utopian Socialist Thought and Marxism
+6 | Imperial Expansion |  | Bismarck's Diplomacy and a new balance of Power; Kaiser; William II and Welt Politik; New Course in the German Foreign Policy; Colonial Rivalries and the Outbreak of the First World War
+7 | The Crisis of Feudalism in Russia and Experiments in Socialism |  | Emancipation of serfs; Revolution of 1905; Bolshevik Revolution of 1917
+
+= A/HIS/403/MJC-7
+1 | Historiography of Medieval India-theory, theory of kingship |  | Historiography of Medieval India-theory; Nature of state and administrative patterns in Medieval India
+2 | Agrarian Structure-Iqta, Mansabdari, Jaigirdari; Land Revenue system |  | Agrarian Structure-Iqta; Mansabdari; Jaigirdari; Land Revenue system; Social structure and peasant uprising
+3 | Provincial kingdom-Rajput, Vijaynagar and Bahmani kingdom, Mysore, Sikh |  | Marathas up to Shivaji
+4 | Medieval Bengal-from Illias Shahi dynasty to Murshid Quli Khan |  | Cultural life of Medieval Bengal
+5 | Impact of Islam on Indian Culture, Bhakti and Sufi movement; Indo |  | Persian architecture; Mughal Miniature painting
+
+= A/HIS/404/MJC-8
+1 | Coming of the Europeans -Portuguese East India Company,, British East India |  | Company; French East India Company; Establishment and expansion of the British East India Company; French East India Company's activities and its rivalry with the British
+2 | Economy and Polity-Land Revenue System and Forest Policy |  | Commercialization and Indebtedness- Famine of 1770; Drain of wealth and deindustrialization; Land Revenue Systems; Zamindari; Ryotwari; Mahalwari; Colonial Forest Policy and its impact on local communities; Commercialization of agriculture and the resulting indebtedness of peasants; Bengal Famine of 1770; Causes
+3 | Rural Society |  | Changes and Continuity- Impact of colonial rule on Bengal's agrarian society; Sannyasi; Fakir rebellion; Impact of colonial rule on Bengal's agrarian structure; Changes in land ownership and cultivation patterns; Social and economic consequences for rural communities; Sannyasi and Fakir rebellions; Causes; Course
+4 | Popular resistance |  | Santal and Wahabi movement; Revolt of 1857; Santal; Rebellion; Background; Leadership; Impact; Wahabi Movement; Ideological underpinnings and regional influences; Causes
+
+= A/HIS/501/MJC-9
+1 | Reactions to the Revolt of 1857 |  | Transfer of Power from the Company to the Crown; Queen's Proclamation and Government of India Act; British policy towards Princely States and landed aristocracy; British power and its frontiers; Afghanistan; Burma; Tibet and Nepal
+2 | Changing Cultural and Economic Condition |  | Socio-religious Reforms; Satyashodak Samaj (1873); Arya Samaj (1875); Prarthana Samaj (1876); Aligarh Movement; Hindu Revivalist Movement and Theosophical Society in India; Economic aspects; Changing agrarian economyproblem of rural indebtedness; Drain of Wealth; Decline of Handicraft Industry and rise of modern Industrycotton
+3 | Growth of Nationalism |  | Political ideology and organizations; Formation of Indian; National Congress; Moderates and Extremists; Swadeshi Movement; Revolutionaries (home and abroad)
+4 | National Movement after 1919 |  | Ideas and Movements- Mahatma Gandhihis perspectives and methods; Rowlatt Satyagraha and Jallianwala Bagh Massacre; Non- Cooperation and Civil Disobedience; Swarajya Party; Provincial Autonomy; Quit India and INA; Left wings movement; Peoples Movement; Tebhaga Movement
+5 | Independence and Partition |  | Rise of Communalism; Negotiations for Independence; Riots; Partition; Transfer of Power; Transition from Independence to Republic (1947–1950); Consolidation of independence; Integration of princely states; Role of Sardar Patel; Framing of the Indian Constitution
+
+= A/HIS/502/MJC-10
+1 | First General Elections (1952) and democratic consolidation; Implementation |  | Constitution; Fundamental Rights; Duties; Directive Principles; Refugee rehabilitation in Punjab and Bengal; Completion of integration of princely states; Planning and Development; First Three Five-Year Plans; Reorganization of states on linguistic lines (1956); Kashmir conflict and Article 370
+2 | Foreign Policy and Geopolitical Conflicts (1950s–1970s) |  | Principles of Indian foreign policy; Panchasheel; Non-Alignment; Indo-China War (1962) and its aftermath; Indo- Pak Wars (1965, 1971); Liberation of Bangladesh and Shimla Agreement (1972); Nuclear development; Nuclear Policy and Pokhran-I (1974)
+3 | Politics, Dissent, and Emergency (1964–1984) |  | Decline of Nehruvian consensus and rise of Indira Gandhi; Nationalisation of Banks; Coal; Insurance; Emergency (1975–77); Causes; Implementation; Impact; JP Movement and the challenge to authoritarianism; Return of democracy and Janata interlude (1977–1980)
+4 | Economic Development and Structural Change |  | Abolition of landlordism and land reforms; Green Revolution and agricultural transformation; Industrial policy; Growth of iron; Steel; Coal sectors; Infrastructure building; Bhakra Nangal; Evolution of nuclear energy and scientific institutions; Public sector dominance and early globalization debates
+5 | Social Justice and Popular Movements |  | Dr. Ambedkar's legacy in post-1951; Bhudan and Gramdan movements; Rise of Dalit activism and anti-caste movements; Tribal movements and regional autonomy demands; Women's movements and gender justice discourse
+6 | Communalism in Post-independent India |  | Ayodhya and Demolition of Babri; Masjid
+7 | India at the turn of the Century (1999–2000) |  | Political Consolidation and Coalition Stability; Emergence of coalition stability after a decade of political flux; Kargil Conflict and National Security; Aftermath of the Kargil War; Impact on defense policy; Lahore Declaration (Feb 1999) and its collapse; Economic and Technological Transition; Rise of Indian IT and software services amid Y2K demand; Growth of the digital economy and BPO sector; Liberalization and Reforms
+
+= A/HIS/503/MJC-11
+1 | Status of South West Bengal in the Mughal Subah of Bengal, Establishment |  | British rule in South West Bengal; Agrarian structure of South West Bengal in the colonial times; Colonial agrarian intervention and agrarian revolts
+2 | Castes and tribes of the region |  | Religious and cultural life -impact of Vaisnavism; Vishnupur and classical music and temple architecture; Caste in a changing world --- the Mahishya movement
+3 | Forms of urbanization in colonial South West Bengal |  | Bengal Nagpur Railway and its impact on local society; Urbanization; Immigration and changes in the demographic profile of major railheads; Growth of municipalities; Local and municipal politics and mobilization of the elites
+4 | Impact of western education and the growth of western educated local |  | Intelligentsia; New educational institutions and response of the indigenous elites; Changing position of women and rural economy; Newspapers and periodical journals
+5 | Nationalist Politics in the region |  | Swadeshi; Non-Cooperation and Civil
+6 | Industrialization and Environmental Change in Western Burdwan |  | Growth of the coal mining industry in Raniganj; Expansion of steel industries in Burnpur and Kulti; Labour migration; Working-class movements; Socio-economic impacts; Environmental consequences of industrialization
+7 | Birbhum's Cultural and Intellectual Heritage |  | Santiniketan and Visva; Bharati; Rabindranath Tagore's vision; Baul traditions; Folk performances; Rural aesthetic; Historical sites; Temple art; Region's archaeological importance; Cultural institutions and their influence on local identity
+8 | From Manbhum to Purulia |  | Language; Identity and empowerment; Role of Lok Sevak Sangha in the Linguistic Reorganization of 1956; Socio-cultural distinctiveness of Purulia; Role of tribal communities and traditional institutions; Language movements and cultural assertion; Nibaran Chandra Dasgupta and Mukti; Regional journalism and nationalist expression; Local contributions to the freedom struggle-Labonayapraha Debi
+
+= A/HIS/504/MJC-12
+1 | Indian Cultural Heritage |  | Introduction; Defining Cultural Heritage; Tangible; Intangible; Natural and Built Heritage; Significance of Cultural Heritage in Human Life
+2 | Pilgrimage centres of India |  | Prayag; Gaya; Kashi; Kedarnath; Rameswaram; Tirupati; Sarnath; Shravanabelagola; Puri; Nabadip
+3 | Traditional Performing Art & Heritage of India |  | Indian Classical Dances as Cultural Heritage; Bharatnatyam; Manipuri; Katthak; Odissi; Kathakali; Kuchipudi; Folk Dances and Theatre; Garva; Ghoomar
+4 | UNESCO World Heritage Sites in India (with Special Reference to Bengal) |  | Nalanda Mahavihara; Khajuraho Group of monuments; Monuments at Mahabalipuram; Ajanta & Ellora Caves; Rani-ki-Vav; Sun Temple at Konark; Fatehpur Sikri; Taj Mahal; Red Fort Complex; Darjeeling Himalayan Railways
+5 | Legislation for the Preservation of Indian Cultural Heritage |  | Evolution of Heritage legislation; Conventions and Acts; Organizations; Institutions and Agencies involved in Heritage Conservation and Preservation; Role of ASI (Archaeological Survey of India) and UNESCO; Challenges to Cultural Heritage; Urbanization; Tourism and Climate change; Government and Non-Governmental Initiatives in Heritage Conservation
+6 | Spread of Indian Culture |  | Modes of Cultural Exchange- Through Traders; Teachers; Emissaries; Missionaries etc. Spread of Indian Culture in South Asia
+
+= A/HIS/601/MJC-13
+1 | Foundations of Communication and Early Indian Practices |  | Communication; Definitions; Concepts; Elements; Scope; Types of Communication; Formal/Informal; Verbal/Non-Verbal; Oral/Graphic/Digital; Communication Theories and Philosophies
+2 | Diverse Modes of Communication in India |  | Art as Communication; Paintings; Sculptures; Symbols; Signals; Performing Arts as Communication; Dance; Drama; Theatre; Puppetry
+3 | Language, Writing, and Print in India |  | Evolution and Growth of Writing; Alphabets; Scripts (including the Indus script and other ancient Indian scripts); Inscriptions; Evolution of Printing in India; History of Newspapers in India; Communication Design; Advertisement; Postal communication; Graphic design
+4 | Key Figures and Ideas in Indian Communication |  | Influential Communicators; Analysis; Buddha; Shankar; Vivekananda; Gandhi; Literature as Communication; Exploration of myths and legends; Natyashastra; Panchtantra
+5 | Cultural Heritage and Communication |  | Museums and Archives as Communication Centers; Historical and cultural significance; Museum Practices; Artifacts; Galleries; Exhibitions; Outreach programs; Monuments as Living Museums; Role of historical sites in communicating cultural narratives; Case Study
+
+= A/HIS/602/MJC-14
+1 | Ancient Ecological Philosophies |  | Indian ecological philosophy (Ecosophy); Environmental ethics in India; Geography; Ecology and Culture in Pre-Historic times; Environmental factors and the Harappan Culture
+2 | Environmental issues in Medieval India-Man nature relation |  | Ecology forestry and garden
+3 | Colonialism and Environmental Transformation |  | Colonial intervention and Indian Environment; Colonial scientists and Early environmentalism in India b Discourses and policy; Situating forests and debating history; Forest Acts and Forest Policy; Colonial management of forests and its impact c Colonialism and Environment; Urban Ecology; Popular Responses; Forest policies and resource management during the colonial period
+4 | Environmental Issues in Post-Colonial India |  | Understanding development and environmental concerns; Deep ecology and social ecology; Indian context
+5 | Environmental Movements in Post-Colonial India |  | Eco-feminism and the role of women in environmental movements; Gaura Devi and the role of rural women in the Chipko Movement (1973); Environmental movements and issues in post-colonial India; Tehri Dam Protests (Uttarakhand); Save the Western Ghats Movement (1987); Anti-POSCO Movement (2005– 2017, Odisha)
+6 | Environmental Act |  | Wildlife (Protection) Acts of 1972 and 1974 and its impact; India's Participation in Global Environmental Frameworks; Rio Earth Summit (1992) and the Kyoto Protocol (1997)
+7 | Indian Knowledge Systems (IKS) and Environmental Sustainability |  | Indigenous and rural ecological practices; Sacred groves; Water harvesting; Biodiversity conservation; Cosmology; Agriculture; Astronomy in Indian traditions; Role of Ayurveda and traditional health systems in ecological understanding; Culturally embedded ecological ethics; Panchabhuta theory
+
+= A/HIS/603/MJC-15
+1 | Aftermath of First World War |  | Shifting Power Dynamics and International; Relations after WWI; Peace Settlement of 1919; Versailles Treaty; League of Nations
+2 | Crisis in Europe |  | Fascism and Nazism- Rise of Fascism in Italy; Rise of Nazism in Germany; World Economic Depression; Crisis of Inter-War European Order
+3 | The Road to World War II-Germany's Aggressive Foreign Policy; the War |  | Economy; Spanish Civil War; Mussolini's Foreign Policy and Abyssinian Crisis; Formation of the Rome-Berlin-Tokyo Axis
+4 | Second World War and the Quest for Peace |  | Outbreak of the Second World War; Course of the War; Evolution of the UNO
+5 | The Cold War Begins |  | Bipolarity and Decolonization (c. 1945 - 1970s); Third; World and the Non-Aligned Movement end of the Cold War and its aftermath-Collapse of USSR; Unipolarism -emergence of USA as the sole superpower; Gulf War(1991)
+6 | Late Cold War, Détente, and New World Order |  | Late Cold War; Détente; New World Order; Vietnam War as a Cold War flashpoint; German Reunification (1990)
+7 | Globalization and the World Economy |  | Definition and dimentions of Globalization; Role of WTO; India's Look East Policy; United Nations in the Post Cold War era
+
+= A/HIS/604/MJE-1
+1 | Imperialism and China during the 19th century |  | Chinese feudalism; Gentry bureaucracy and peasantry; Confucian value system; Sinocentrism; Canton commercial system; Transformation of China into an informal colony; Opium Wars; Unequal Treaties; Scramble for concessions; Finance Imperialism
+2 | The Emergence of Nationalism in China,The Revolution of 1911 |  | Causes; Nature and significance; Social composition of the Revolution; Sun Yat-sen and his contribution; Formation of the Republic; Yuan Shih Kai; Warlordism; May Fourth Movement of 1919
+3 | History of China 1919-1949 |  | Nationalism & Communism in China (1921-1937); Formation of CCP; Kuomintang (National Party of KMT); First United Front; Mao Tse-tung and Communist Movement in China; Communist Movement (1938-1949); Participation of Women in Chinese Communist movement- Significance; Jiangxi Period and the rise of Mao Tse-tung
+4 | The Making of the People's Republic of China and Maoist Era (1949 |  | Great Leap Forward and its consequences; Cultural Revolution (1966–76); Politics; Ideology; Mass mobilization; Maoist propaganda and the role of communication in shaping ideology
+5 | From Reform to Global Power |  | China's Rise in the Post-Mao Era (1978 2001); Deng Xiaoping and the Four Modernizations; Reforms in agriculture; Industry; Science & technology; National defense; Shift from Maoist orthodoxy to pragmatic socialism; "Socialism with Chinese characteristics" Economic Reforms and Opening-Up; Introduction of the Household Responsibility System in agriculture; Establishment and expansion of Special Economic Zones (SEZs)
+
+= A/HIS/701/MJC-17
+1 | Sources of History of Early, Early Medieval and Medieval Bengal |  | Epigraphic records of Bengal with special references to the Mahasthan Brahmi Inscription; Susunia Rock Inscription; Khalimpur Copperplates; Deopara Prasasti of Vijaysena
+2 | Geographical Background of Bengal |  | Geographical divisions of Early and Early; Medieval Bengal; Pundra; Vanga; Samatata; Rarh; Gauda; Varendra; Origins of the people of Bengal; Anthropological and Cultural roots
+3 | Formation of States in Bengal |  | Gangaridai and the Early Political Formations in Bengal; Bengal under the Mauryan Empire; Bengal under the Gupta Empire; Rise of Gauda and Shashanka; Matsyanyaya and the Rise of the Pala Empire; Dharmapala and Devapala; Expansion and Consolidation of the Pala Empire; Mahipala I; Ramapala and the Kaivarta Revolt; Tripartite Struggle for Kannauj and the Palas
+4 | Advent of medieval states in Bengal |  | Richard M. Eaton's theory regarding rise of Islam in frontier Bengal; Bakhtiyar Khalji and Turkish invasion of Bengal; Iliyas Shahi dynasty- Ganesh and his descendants; Habshi rule in Bengal; Hossain Shahi dynasty; Kamtapur Kingdom and the rise of the Koch Kingdom; Afghan rule in Bengal and Conflict with the Mughals; Mughal occupation in Bengal; Role of Man Singh and Islam Khan; Bhuiyans of Bengal
+5 | Society, Economy, Religion and Culture in Pre-colonial Bengal |  | Varna and Jati hierarchy; Formation of social structures; Rise of the Kayasthas; Vaidyas and Mahishyas; Concept of Kulinism; Society and Economy; Trade; Agriculture and Occupational Groups in Pre-colonial Bengal; Religious Traditions; Tantric Buddhism
+
+= A/HIS/702/MJC-18
+1 | Expansion & Consolidation of British Rule in Bengal |  | Battles of Plassey (1757) and Buxar (1764); Grant of Diwani (1765) and Dual Government- Nature of the Colonial State; Rule of Law; Orientalism vs. Anglicism; Utilitarianism; Ideology of Colonial Governance -Administrative and Judicial Reforms
+2 | Agrarian Structure & Rural Society |  | Indigo Revolt; Pabna Agrarian Unrest and Santhal Rebellion
+3 | Economy, Western Impact & Bengal Renaissance |  | Socio-religious reform movements -Bengal Renaissance; Concept and historiographical debate
+4 | Makers of Modern Bengal |  | Raja Rammohan Roy -Ishwar Chandra Vidyasagar; Bhudev Mukhopadhyay; Bankimchandra Chattopadhyay; Keshab Chandra Sen -Rabindranath Tagore -Swami Vivekananda
+5 | Growth of Nationalism in Bengal |  | Nabagopal Mitra; Surendranath Banerjee; Bankim Chandra Chattopadhyay to the growth of nationalism; Secret societies and revolutionary resistance against colonial rule
+6 | Nationalist Movements and Left Politics in Bengal |  | Tebhaga Movement
+7 | Constitutional Developments and Communal Politics in Bengal |  | Formation of the All India Muslim League (1906)- Indian Councils Act; Provincial Politics under the Government of India Act
+8 | Towards Partition (1939–1947) |  | Bengal during Second World War -Bengal Famine (1943); Direct Action Day (1946) -The Noakhali massacres(1946); Communal violence; Forced conversions; Displacement; Partition of Bengal (1947); Causes and Consequences
+
+= A/HIS/703/MJC-19
+1 | Women in Indian Civilization |  | Tradition; Knowledge and Cultural Heritage; Women in the Vedic; Epic; Buddhist; Jain; Sangam traditions; Women in family and social organization in ancient India; Women as philosophers; Teachers
+2 | Women and the Making of the Indian Nation |  | Women's participation in the Revolt of 1857; Swadeshi Movement; Non-Cooperation Movement; Civil Disobedience Movement; Quit India Movement; Revolutionary nationalism; Indian National Army; Women in tribal and peasant movements; Including the Tebhaga and Telangana movements; Women in constitutional debates
+
+= A/HIS/704/MJC-20
+1 | Meiji Restoration and Modernization of Japan |  | Background; Crisis of Tokugawa Bakuhan System; Western intrusion and the role of Commodore Matthew Perry; Meiji Restoration (1868); Nature and Significance; Political Reorganization and Centralization; Military Reforms; Social and Cultural Reforms (Bunmei Kaika); Financial and Industrial Development -Meiji Constitution (1889)
+2 | Emergence of Japan as a Military Power & Participation in the Second |  | World War; Industrial Capitalism and Zaibatsu -Sino-Japanese War (1894–95); Russo-Japanese War (1904–05); Annexation of Korea (1910); Expansion in Manchuria; Militarism and Expansionism; Japan in the Second World War
+3 | Impact of the Second World War and New Position of Japan in East Asia |  | Defeat and Surrender (1945); American Occupation under Douglas MacArthur; Constitution (1947) and Democratization; Land Reforms and Dissolution of Zaibatsu; Cold War Politics in East Asia; Japan's New Role in East Asian Regional Order
+4 | Japan in the New World Order |  | Capitalism and Globalization; Economic Miracle and High Growth Era; Rise as Technological and Industrial Power; Key Event; Tokyo Olympics; Bubble Economy and Crisis (1990s) -Japan Before and After Globalization; Cultural Globalization and Soft Power and the significance of the 2000 G8 Summit
+5 | Japanese Popular Culture |  | Emergence of New Trends in Post-1945 era; Rise of Manga and Anime as global cultural products; Film industry and post-war cinema (works of Akira Kurosawa); Rashomon (1950); Seven Samurai (1954) and Ran (1985)

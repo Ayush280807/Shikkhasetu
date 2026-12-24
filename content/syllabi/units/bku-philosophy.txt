@@ -1,0 +1,127 @@
+# Units and topics of the papers of bku-philosophy. See ../README.md for the format.
+
+= A/PHI/101/MJC-1
+1 | Ṛṇa, Yajňa | 7 | Cārvāka; Perception as the only source of knowledge; Refutation of Inference and Testimony
+2 | Sources of knowledge, Jaḍavāda and Dehātmavāda | 8 | Bauddha; Four Noble Truths; Pratītyasamutpāda; Kṣaṇabhangavāda; Nairātmyavāda 4; Jaina; Anekāntavāda; Syādvāda; Nature of Substance; Relation between Substance
+3 | And Modes | 9 | Nyāya; Perception; Inference (Excluding Hettvābhāṣa); Comparison and Testimony
+4 | Causality | 14 |
+5 | Vaiśeṣika | 14 | Paramaṇuvāda; Seven Categories
+
+= A/PHI/201/MJC-2
+1 | The Pre-Socratic Period | 18 | Thales; Parmenides; Heraclitus; Democritus
+2 | Plato | 12 |
+3 | Aristotle | 15 | Refutation of Plato's Theory of Ideas; Form and Matter
+4 | Descartes | 15 | Method of Doubt; Cogito Ergo Sum; Criterion of Truth; Nature of Substance and Mind-Body Problem
+5 | Spinoza | 15 | Substance; Attributes and Modes; Relation between Mind and Body; Parallelism Intellectual Love of God
+6 | Leibnitz | 15 | Doctrine of Monads; Truths of Reason and Truths of Fact; Doctrine of Pre established Harmony
+
+= A/PHI/301/MJC-3
+1 | Saṁkhya |  | Prakṛti and its Guṇa-s; Notion of Puruṣa Bahupuruṣavāda
+2 | Yoga |  | Citta; Cittabhūmi; Cittavṛtti; Cittavṛttinirodha; Īśvara; Aṣṭāṅga yoga
+3 | Mīmāṁsā | 5 | Arthāpatti and Anupalabdhi
+4 | Advaita Vedānta | 12 | Nature of Brahman; Vivartavāda; Māyā; Jīva and Jagat; Three grades of Sattā
+5 | Viśiṣṭādvaita Vedānta | 12 | Distinction between Advaitavāda and Viśiṣṭādvaitavāda; Nature of Īśvara; Jīva and Jagat; Ramanuja's Criticism of Śaṁkara's Doctrine of Māyā
+6 | Dvaita Vedānta |  | Rejection of Nirguņa Brahma
+
+= A/PHI/302/MJC-4
+1 | Locke | 15 | Refutation of Innate Ideas and Principles; Distinction between Primary and Secondary Qualities
+2 | Berkeley |  | Rejection of the Lockean notion of Substance; Refutation of Abstract General Ideas; Esse est percipi—esse est percipere
+3 | Hume | 15 | Origin of Knowledge; Impressions and Ideas; Laws of Association; Distinction between Relations of Ideas and Matters of Fact; Notion of Causality; Hume's Skepticism
+4 | Kant |  | Possibility of Metaphysics; Possibility of Synthetic a priori Judgments
+5 | Hegel | 5 | Dialectical Method; Absolute
+
+= A/PHI/401/MJC-5
+1 | Puruṣārtha-s (Cārvāka, and the Āstika schools) | 15 |
+2 | Dharma | 5 | Definition and classification
+3 | Karmavāda and Janmāntarvāda, Niṣkāmakarma (Gītā), Sthitaprajña | 15 | Lokasaṃgraha
+4 | Buddhist Pancaśīla and Brahmavihāra | 10 |
+5 | Jaina Triratna, Mahāvrata and Anuvrata | 10 |
+6 | Three Pillars of Sikhism | 5 |
+
+= A/PHI/402/MJC-6
+1 | Nature and Scopes of Ethics | 10 |
+2 | Postulates and Morality | 10 |
+3 | Normative theories–Egoism, Hedonism, Gross Utilitarianism |  | Normative theories–Egoism; Hedonism; Gross Utilitarianism; Moderate Utilitarianism; Act-Utilitarianism; Rule-Utilitarianism; General-Utilitarianism; Act-Deontology; Rule- Deontology; Kant's Moral theory
+4 | Theories of Punishment | 10 |
+5 | Virtue Ethics (Plato & Aristotle) | 5 |
+
+= A/PHI/403/MJC-7
+1 | Categorical Propositions | 5 | Copi, Introduction to Logic, chapter
+2 | Categorical Syllogisms | 6 | Copi, Introduction to Logic, chapter
+3 | Syllogisms in Ordinary Language | 10 | Copi, Introduction to Logic, chapter
+4 | Symbolic Logic | 12 | Copi, Introduction to Logic, chapter
+5 | Methods of Deduction | 15 | Copi, Introduction to Logic, chapter
+6 | Quantification Theory | 12 | Copi, Introduction to Logic, chapter
+
+= A/PHI/404/MJC-8
+1 | Tarkasaṁgraha with Tarkasaṁgrahadīpikā (Annaṁbhaṭṭa) |  | Jñāna to anumāna
+
+= A/PHI/501/MJC-9
+1 | Analogical Reasoning | 12 | Copi, Introduction to Logic, chapter
+2 | Causal Reasoning | 12 | Copi, Introduction to Logic, chapter
+3 | Science and Hypothesis | 18 | Copi, Introduction to Logic, chapter
+4 | Probability | 18 | Copi, Introduction to Logic, chapter
+
+= A/PHI/502/MJC-10
+1 | Buddhist Logic |  | Nature and types of anumāna; Characteristics and classification of hetu; Ways of apprehending abinābhāva
+2 | Jaina Logic |  | Nature and types of anumāna; Single characteristic of liṅga; Concept of tarka; Vyāpti and antarvyāpti
+
+= A/PHI/503/MJC-11
+1 | Nature of Psychology |  |
+2 | Methods of Psychology |  |
+3 | Sensation and Perception |  | Nature of sensation and perception; Gestalt theory of perception
+4 | Intelligence |  |
+5 | Theories of Learning |  | Thorndike's trial and error theory; Pavlov's conditioned response theory; Gestalt theory of learning
+6 | Consciousness |  | Freud's theory of consciousness; Proofs for the existence of the unconscious
+7 | Memory and Forgetting |  |
+
+= A/PHI/504/MJC-12
+1 | Maṅgalācaraṇa | 5 |
+2 | Anubandha | 15 |
+3 | Ajňāna | 15 |
+4 | Tattvamasi | 10 |
+5 | Adhyāropa | 10 |
+6 | Sukṣmaśarīra and sthūlaśarīra | 5 |
+
+= A/PHI/601/MJC-13
+1 | Concept of Religion, Dharma and Dhamma | 10 |
+2 | Hundism, Christanity, Islam, Sari and Sarna | 20 |
+3 | Concept of Manabdharma | 20 | Kabir; Nanak; Sri Chaitanya; Sufism
+4 | Naturalistic views of Religion (Dhurkheim and Freud) | 10 |
+
+= A/PHI/602/MJC-14
+1 | Swami Vivekananda |  | Practical Vedānta; Universal Religion
+2 | Sri Aurobindo |  | Human evolution and its different stages; Integral Yoga
+3 | S. Radhakrishnan |  | Nature of intuitive apprehension
+4 | Md. Iqbal |  | Nature of the Self and God
+5 | M. K. Gandhi |  | Truth; Non-violence and Satyagraha
+6 | B. R. Ambedkar |  | Neo-Buddhism
+7 | Rabindranath Tagore |  | Nature of man and religion
+8 | J. Krishnamurti |  | Notion of freedom
+9 | K. C. Bhattacharya |  | Subject as freedom
+
+= A/PHI/603/MJC-15
+1 | G. E. Moore |  | Refutation of idealism; Defence of common sense
+2 | G. Ryle |  | Category mistake
+3 | A. J. Ayer |  |
+4 | M. Heidegger |  | Being in the world; Existenz, facticity and fallenness; Authenticity and in-authenticity
+5 | W. James |  | Pragmatic theories of meaning and truth
+6 | Nietzsche |  | Will to power
+7 | L. Wittgenstein |  | Use theory of meaning
+
+= A/PHI/604/MJC-16
+1 | The Problems of Philosophy (B. Russell) |  | Chapters I to IV; Chapters IX and X
+
+= A/PHI/701/MJC-17
+1 | Nyāyasūtra with the Commentary of Vātsyāyana (Vol. I, Āhnika I) |  | Aphorisms 1 to 10 with pre-bhāṣya; Aphorisms 21 to 23
+
+= A/PHI/703/MJC-19
+1 | Preface to the First Edition |  |
+2 | Preface to the Second Edition |  |
+3 | Introduction |  |
+4 | Transcendental Aesthetic |  |
+5 | Transcendental Analytic (Book I, Chapter I) |  |
+
+= A/PHI/704/MJC-20
+1 | Social and Political Philosophy: Indian |  | Good governance and Manu's ideal of Raj-dharma; Kautilya's theory of state: Saptanga tattva; Gandhi's concept of Ramrajya, Swaraj and Panchayati raj; Nationalism of Bankimchandra, Vivekananda and Tagore
+2 | Social and Political Philosophy: Western |  | Plato's theory of state; Social contract theory of Locke, Hobbes and Rousseau; Marxist theory of state and dialectical materialism; Democracy and its different forms

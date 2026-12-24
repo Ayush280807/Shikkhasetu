@@ -1,0 +1,50 @@
+# The West Bengal University of Health Sciences: papers of the courses with an official syllabus.
+#
+# Source: https://wbuhs.ac.in/syllabus/ (read on 25 December 2026). See README.md for the format.
+# Four documents print no codes for the papers. There a code only gives the year and the place in the
+# list: Y1-2 is the second paper of the first year.
+
+university U-0586 | WBUHS | https://wbuhs.ac.in/syllabus/ | WBUHS syllabus | Syllabus of The West Bengal University of Health Sciences
+new hs-medical-microbiology; hs-critical-care; hs-perfusion
+
+= hs-physiotherapy | B.P.T. |  | Physiotherapy | Health sciences | 2023 | hs-bpt | 4 years
+1 Y1-1 Anatomy; Y1-2 Physiology; Y1-3 Biochemistry; Y1-4 Exercise Therapy-I; Y1-5 Electrotherapy-I; Y1-6 Health Care Delivery System and English Communication Skill; Y1-7 Computer Applications
+2 Y2-1 Exercise Therapy-II; Y2-2 Electrotherapy-II; Y2-3 Biomechanics and Kinesiology; Y2-4 Psychology and Sociology; Y2-5 Pathology, Microbiology and Pharmacology
+3 Y3-1 Orthopaedics; Y3-2 General Medicine; Y3-3 General Surgery; Y3-4 Neurology and Neurosurgery; Y3-5 Physical and Functional Assessment and Management; Y3-6 Research Methodology and Biostatistics
+4 Y4-1 Physiotherapy in Orthopaedics and Sports; Y4-2 Physiotherapy in Surgery including Gynaecology and Obstetrics; Y4-3 Physiotherapy in Medical Conditions including Cardiopulmonary and Paediatrics; Y4-4 Physiotherapy in Neurology and Neurosurgery; Y4-5 Physiotherapy Ethics, Administration and Principles of Rehabilitation
+
+= hs-operation-theatre | B.Sc. | Operation Theatre Technology | Operation Theatre Technology | Health sciences | 2026 | hs-allied | 3 years
+1 Y1-1 Basic Sciences 1; Y1-2 Basic Nursing; Y1-3 Basic Anaesthesia and Basic Surgery; Y1-4 Community Health and Environmental Science
+2 Y2-1 Basic Sciences 2; Y2-2 Operation Theatre Science 1; Y2-3 Laboratory Sciences; Y2-4 Central Sterilization and Supply Department
+3 Y3-1 Operation Theatre Science 2; Y3-2 Clinical Medicine and Paediatrics; Y3-3 Clinical Surgery including Orthopaedics; Y3-4 Gynaecology, Obstetrics, Ophthalmology and ENT
+
+= hs-critical-care | B.Sc. | Critical Care Technology | Critical Care Technology | Health sciences | 2026 | hs-allied | 3 years
+1 Y1-1 Basic Sciences 1; Y1-2 Basic Nursing; Y1-3 Basic Anaesthesia and Basic Surgery; Y1-4 Community Health and Environmental Science
+2 Y2-1 Basic Sciences 2; Y2-2 Critical Care Science 1; Y2-3 Laboratory Sciences; Y2-4 Central Sterilization and Supply Department
+3 Y3-1 Critical Care Science 2; Y3-2 Clinical Medicine and Paediatrics; Y3-3 Clinical Surgery including Orthopaedics; Y3-4 Gynaecology, Obstetrics, Ophthalmology and ENT
+
+= hs-perfusion | B.Sc. | Perfusion Technology | Perfusion Technology | Health sciences | 2026 | hs-allied | 3 years
+1 Y1-1 Basic Sciences 1; Y1-2 Basic Nursing; Y1-3 Basic Anaesthesia and Basic Surgery; Y1-4 Community Health and Environmental Science
+2 Y2-1 Basic Sciences 2; Y2-2 Perfusion Science 1; Y2-3 Laboratory Sciences; Y2-4 Central Sterilization and Supply Department
+3 Y3-1 Perfusion Science 2; Y3-2 Clinical Medicine and Paediatrics; Y3-3 Clinical Surgery including Orthopaedics; Y3-4 Gynaecology, Obstetrics, Ophthalmology and ENT
+
+= hs-physician-assistant | B.Sc. (Physician Assistant or Emergency and Trauma Care) |  | Physician Assistant | Health sciences | 2021 | hs-pa | 3 years
+1 Y1-1 Basic Sciences-I; Y1-2 Basic Nursing and EVS; Y1-3 Basic Surgery and Gynaecology; Y1-4 Basic Anaesthesia and General Medicine
+2 Y2-1 Basic Science-II; Y2-2 Obstetrics, Gynaecology and Paediatrics; Y2-3 Laboratory Science-I; Y2-4 CSSD-I
+3 Y3-1 Ophthalmology, ENT, Psychiatry and Orthopaedics; Y3-2 Laboratory Science-II; Y3-3 Community Health and Research Methodology; Y3-4 Hospital Organization and Administration, Medical Ethics
+
+= hs-medical-microbiology | B.Sc. | Medical Microbiology | Medical Microbiology | Health sciences | 2021 | hs-micro | 6 semesters
+1 BMM101 Cell Biology; BMM102 Basics of Anatomy; BMM103 Basics of Physiology; BMM104 General Microbiology; BMM195 Physiology and Anatomy (Practical); BMM196 Bacteriology (Practical)
+2 BMM201 Basics of Biochemistry; BMM202 Metabolism; BMM203 Instrumentation; BMM204 Microbial Physiology; BMM295 Analytical Biochemistry (Practical); BMM296 Clinical Biochemistry (Practical)
+3 BMM301 Laboratory TQM, Ethics, and Biosafety; BMM302 Mycology; BMM303 Virology; BMM304 Parasitology; BMM395 Mycology and Virology (Practical); BMM396 Parasitology (Practical)
+4 BMM401 Entomology; BMM402 Molecular Biology; BMM403 Systematic Bacteriology; BMM404 Immunology; BMM495 Molecular Biology (Practical); BMM496 Immunology and Haematology (Practical)
+5 BMM501 Computer Fundamentals; BMM502 Bioinformatics; BMM503 General Pathology; BMM504 Biostatistics; BMM595 Computer and Biostatistics (Practical); BMM596 Review Work
+6 BMM601 Diagnostic Microbiology; BMM602 Applied Microbiology; BMM603 Clinical Pathology; BMM604 Systemic Pathology; BMM695 Diagnostic Microbiology (Practical); BMM696 Pathology (Practical)
+
+= hs-hospital-administration | B.H.A. (Hospital Administration) |  | Hospital Administration | Health sciences | 2021 | hs-bha | 6 semesters
+1 101 Hospital Organization and Management Theory; 102 Human Resource Management; 103 Communication and Health System; 104 Planning and Organization of Hospital; 105 Language: English; 106 Communication Skill
+2 201 Marketing Management in Hospital; 202 Financial Management in Hospital; 203 Hospital Accounting System; 204 Health Economics; 205 Financial Problems by Pedagogy and Andragogy Methods; 206 Basic Computer
+3 301 Medical Terminology; 302 Health Information System and Software; 303 Public Health and Epidemiological Interpretation; 304 Medical Record Management; 305 Software Management
+4 401 Biostatistics and Fundamentals of Research Methodology; 402 Fundamentals of Inventory Management; 403 Clinical Law and Medical Ethics; 404 Biomedical Instrumentation; 405 Minor Project
+5 501 Support, Utility and Clinical Services-I; 502 Support, Utility and Clinical Services-II; 503 Quality Management; 504 Strategic Management; 505 Hospital Visit and BMW Visit
+6 601 Health Insurance and Medical Tourism; 602 Biomedical Waste and Disaster Management; 603 Environment and Ecology; {604A Public Relation|604B Occupational Health|604C Front Office Management|604D Hospitality Management|604E Emergency Service Department}; 605 Hospital Report Presentation; 606 Project on Special Paper

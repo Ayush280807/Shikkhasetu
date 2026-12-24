@@ -1,0 +1,193 @@
+# Units and topics of the papers of bku-physiology. See ../README.md for the format.
+
+= S/PHY/101/MJC-1
+1 | Structure and function of cell organelle |  | Plasma membrane; Nucleus; Mitochondria; Ribosome lysosome; Golgi body; Endoplasmic reticulum; Peroxisomes; Cytoskeletal elements and centrosomes; Transport across cell membranes; Active
+2 | Cell cycle |  | Different phases of cell cycles; Regulation and check points of cell cycle 2; Cell division; Mitosis; Phases and significance; Meiosis; Special emphasis on homologous; Heterologous; Chiasma formation
+
+= S/PHY/201/MJC-2
+1 | Introduction on circulating body fluids |  | Body fluids compartments and significances
+2 | Blood |  | Components; Properties and general functions
+3 | Plasma proteins |  | Origin; Synthesis; Classification and function
+4 | Blood volume |  | Measurement and factors affecting blood volume
+5 | Bone marrow |  | Types and functions
+6 | Red blood cells |  | Morphology; Erythropoiesis and applied aspects
+7 | Hemoglobin-Structure, types, synthesis and fate |  |
+8 | Brief idea on anaemia, polycythemia and hemoglobinopathies |  |
+9 | Brief idea on blood cell indices (MCV, MCH |  | MCHC and Colour index
+10 | White blood cells |  | Morphology; Classification; Functions; Leucopoiesis; Applied aspects Human leucocyte antigen (HLA) and Arneth index
+11 | Platelets |  | Structure and thrombopoiesis
+12 | Hemostasis |  | Factors; Modern concept and abnormalities in hemostasis and anticoagulants
+13 | Blood group and Rh typing |  | Cross matching (Major and minor cross matching); Blood transfusion and transfusion related hazards
+14 | Lymph |  | Composition; Formation; Circulation and function
+
+= S/PHY/301/MJC-3
+1 | Colloids |  | Properties; Importance; Protective colloid and gold number 2; Osmosis and Diffusion; Physiological importance and osmotic pressure; Surface Tension; Specific Gravity; Definition and biological application
+2 | Autoradiography |  | Principle and applied value 2; Cell Fractionation and Tracer Techniques; Process and applied value; Thermodynamics -1 Law; Entropy; Enthalpy; Gibbs free energy; General concept and application in human body; Physiological steady state and living body as a thermodynamic system
+3 | Enzymes |  | Apo-enzyme; Holoenzyme; Co-enzyme; Properties and classification of enzyme; Isoenzymes; Ribozymes and abzymes; Mechanism of enzyme action; Factors regulating enzyme activity; Kinetics
+
+= S/PHY/302/MJC-4
+1 | Definition |  |
+2 | Classification of carbohydrates and their sources |  |
+3 | Structure of carbohydrates and different types of glycosidic bonds |  |
+4 | Properties of carbohydrates |  | Physical; Chemical and optical
+5 | Functions of carbohydrates |  |
+6 | Resistance starch, dietary fibres |  |
+7 | Applied aspects of carbohydrates |  | Proteins; Classification of proteins and their sources; Different levels of protein structure; Primary; Secondary (α-helix and β- pleated sheet); Tertiary and quaternary; Forces stabilizing protein structures; Bonds present in protein structure; Properties of proteins
+8 | Applied aspects of proteins |  | Lipids; Classification of lipids and their sources; Classification of fatty acids; Structure of lipids; Properties of lipids; Functions of lipids; Lipoproteins; Properties; Classification and their importance
+
+= S/PHY/401/MJC-5
+1 | Introduction |  | Etiology of specific type of muscle; Classification and general function
+2 | Skeletal muscle |  | Electron microscopic structure of muscle fibre and its classification; Properties; Summation; Tetanus; Fatigue; Chronaxie and rheobase; Mechanism of contraction; Function e; Applied aspects of muscle; Muscle cramp and muscle flexibility
+3 | Cardiac muscle |  | Structure; Properties and functions; Properties of cardiac muscle; Mechanism of contraction
+4 | Smooth muscle |  | Structure; Properties and functions; Single unit and multi-unit smooth muscle; Mechanism of contraction
+5 | Comparative discussion between skeletal muscle |  | Smooth muscle and cardiac muscle; Nerve and Muscle Physiology Lab; S/PHY/401/MJC-5 Course ID
+
+= S/PHY/402/MJC-6
+1 | Anatomy of human heart and circulation through heart |  |
+2 | Special junctional tissues |  | Location; Structure and function
+3 | Origin and spread of cardiac impulse and pacemaker potential |  |
+4 | Properties of cardiac muscle |  |
+5 | Mechanical events of the cardiac cycle |  | Volume & pressure change and heart sounds
+6 | Cardiac Output |  | Factors affecting; Regulation and measurement
+7 | Anatomy, peculiarities and regulation of coronary circulation |  |
+8 | Regulation of heart rate, JVP |  |
+9 | Blood pressure, factors affecting and regulation |  |
+10 | ECG |  | Leads; Einthoven's triangle & law; Normal waves; Segments and intervals with significance; Cardiac vector and mean electrical axis of heart
+11 | Common cardiovascular diseases (Hypertension, myocardial ischaemia |  | Causes and Management; Respiratory System; Anatomy and function of respiratory system; Non-respiratory functions of lungs; Static and dynamic lung volumes and capacities; Lung surfactant; Lung compliance and dead space; Breathing; Respiratory muscles and mechanism
+12 | Hyperbaric syndrome, oxygen therapy and SCUBA |  |
+13 | COPD and artificial respiration |  |
+14 | Pulmonary function test and its importance |  | Cardiovascular and Respiratory Physiology
+
+= S/PHY/403/MJC-7
+1 | Brief ideas about prebiotics and probiotics and their clinical importance |  | Gastrointestinal Physiology Lab; Learners will understand the principle; Components; Functioning of Dale's apparatus and demonstrate the preparation of Dale's fluid; Introduction on Dale's apparatus and preparation of Dale's fluid
+2 | Kymographic recording of normal movements of rat's intestine in Dale's apparatus |  |
+3 | Effects of anoxia |  | Acetylcholine and adrenaline on normal intestinal movements of rat
+
+= S/PHY/404/MJC-8
+1 | Introduction to the glass goods and preliminary devices used for the quantitative estimation of biomolecules |  |
+2 | Quantitative estimation of glucose, sucrose and lactose by Benedict's method |  | Percentage and total quantity
+3 | Quantitative estimation of amino nitrogen (Sorensen's Formol titration method) |  | Percentage and total quantity
+
+= S/PHY/501/MJC-9
+1 | Structural and functional organization of the nervous system |  | Classification of nervous system
+2 | Elementary idea on brain and spinal cord |  | Structural organization of different parts of brain and spinal cord
+3 | Reflexes |  | Introduction of Reflex; Conditioned; Unconditioned; Mono synaptic; Disynaptic and poly synaptic; Reflex arc; Component; Monosynaptic reflexes; Stretch reflex; Polysynaptic Reflexes
+4 | Cutaneous, deep &visceral sensory and motor pathways |  | Ascending and descending tracts; Origin; Course; Termination and functions; Physiology of pain; Origin of pain; Perception; Regulation; Pain pathway and Gate control theory; Referred pain
+5 | Structure and functions of different parts of the brain |  | Reticular formation and the reticular activating system; Cerebral cortex; Structure; Important areas and their function; Evoked cortical potentials; Electroencephalogram; Physiological basis of EEG and abnormal EEG pattern; Neuro-physiological basis of sleep; Thalamus- Structure; Different nuclei
+6 | The autonomic nervous system b |  | Anatomic organization of autonomic outflow c; Chemical transmission; Responses of effector organs to autonomic nervous system; Cholinergic and adrenergic discharge
+7 | Central regulation of visceral function b |  | Medulla oblongata c; Hypothalamus i; Anatomic considerations; Nuclear organization; Connection and function
+8 | Neural basis of instinctual behaviour and emotion b |  | Anatomic consideration of limbic system c; Limbic system in sexual behavior; Fear and rage phenomenon
+9 | Higher functions of the nervous system |  | Learning; General concept; Memory; Short term and long term; Functions of the neocortex; Disorders relating learning and memory; Physiology of Nervous System Lab; S/PHY/501/MJC-9 Course ID
+
+= S/PHY/502/MJC-10
+1 | Introduction to special senses |  |
+2 | Vision |  | Anatomic considerations of eye; Histological structure of retina; Structure and functions of rod and cone cells; Errors of refraction; Image forming mechanism (accommodation and visual acuity); Light adaptation and dark adaptation; Photochemical changes in retina; Genesis of electrical responses; Photopic and scotopic vision; Visual pathways and effects of lesions of these pathways
+3 | Hearing and equilibrium |  | Anatomic considerations of ear; Mechanism of hearing; Auditory pathway; Electrical activity in the cochlea; Vestibular function; Loss of hearing; Audiometry; Test for conductive deafness; Neural deafness and central deafness; Role of ear on equilibrium and posture
+4 | Smell and taste |  | Smell -Receptors and pathways; Physiological basis of olfaction and its applied aspects; Physiology of taste; Taste bud; Basic modalities of taste; Receptor and pathways ii; Taste adaptation and masking effect; Applied aspects; Special Senses Lab; S/PHY/502/MJC-10 Course ID
+
+= S/PHY/503/MJC-11
+1 | Brief introduction about microbes |  | Structure and morphological classification of different microbes and bacterial spore; Plasmid and cosmid
+2 | Gram-positive, Gram-negative, pathogenic and nonpathogenic bacteria |  |
+3 | Brief idea on acid-fast stain and acid-fast bacteria |  |
+4 | Bacterial nutrition, bacterial culture media |  | Bacterial nutrition; Bacterial culture media; Bacterial growth curve and factors affecting growth curve
+5 | Bacterial genetics |  | Conjugation; Transformation and transduction
+6 | Bacterial metabolism |  | Fermentation (Ethanol and lactic acid) and Entner-Doudoroff; Pathway and their importance
+7 | Elementary idea of bacteriostatic, bactericidal agents, antibiotics |  | Elementary idea of bacteriostatic; Bactericidal agents; Antibiotics; Antibiotic resistance and sensitive bacteria
+8 | Sterilization and Pasteurization |  |
+9 | Viruses |  | Structure and types; Lytic and lysogenic cycles; Effect of RNA virus on human body system; Prions; Basic ideas and prion diseases
+10 | Basic concept of COVID-19, causative agents, transmission, pathogenesis |  | Basic concept of COVID-19; Causative agents; Transmission; Pathogenesis; Sign and symptoms; Co-morbidities of COVID-19; Ideas about CT value; Overview of immune system 1; Introduction about immune system and immune organs (Primary and secondary); Classification of immunity- Innate and acquired immunity
+11 | Immunopathology |  |
+12 | AIDS |  | Causative virus; Mode of transmission; Effects on human body and preventive measures
+13 | Basic idea on immuno-suppression, immunodeficiency and immuno-boosting |  | Microbiology and Immunology Lab; S/PHY/503/MJC-11 Course ID
+
+= S/PHY/504/MJC-12
+1 | Basic concept of First Aid |  | Aims of first aid & first aid and the law; Dealing with an emergency iii Cardiopulmonary resuscitation basic CPR; Recovery position; Initial top to toe assessment; Hand washing and Hygiene; Types and Content of a First Aid Kit; First Aid Techniques i Dressings and bandages; Fast evacuation techniques (single rescuer); Transport techniques; Stretchers
+2 | First aid related with Nervous system and Unconsciousness |  | Basic concept of the nervous system; Unconsciousness; Stroke; Fits; Convulsions; Seizures; Epilepsy; Diarrhoea; Food poisoning; Diabetes and hyperglycaemia
+3 | Specific emergency situation and disaster management |  | Emergencies at educational institutes and work; Road and traffic accidents; Emergencies in rural areas; Disasters and multiple casualty accidents; Triage; Mental Health and psychological first aid; Definition of mental health first aid; Mental health problems in the India; Mental health first aid action Plan; Understanding depression and anxiety disorders
+
+= S/PHY/601/MJC-13
+1 | Introduction to endocrinology |  | Anatomy of endocrine system
+2 | Hormones |  | Classification; Positive and negative feedback mechanism
+3 | Elementary idea of hormone action |  |
+4 | Hypothalamus |  | Basic concept of neurohormone; Hypothalamo-hypophyseal endocrine axisand portal system; Pituitary gland; Histology of pituitary gland; Anterior pituitary and posterior pituitary hormones and their functions; Growth hormone– Mechanism; Function of GH and applied aspects
+5 | Hyperfunction and hypofunction of pituitary in humans |  | Thyroid gland; Anatomic considerations of thyroid gland; Biosynthesis and regulation of secretion of thyroid hormones; Functions of thyroid hormones; Primary and secondary hyper and hypo-thyrodism; LATS; Hashimoto disease; Thyroiditis; Goiter; Thyroid storm and Grave's disease
+6 | Vitamin D as a hormone |  | Pancreas; Histology of pancreas; Structure; Biosynthesis; Mechanism of action; Functionand regulation of insulin secretion; Glucagon; Biosynthesis and function; Blood sugar homeostasis; Other Islet cell hormones
+7 | Hypoglycemia and diabetes mellitus |  | Adrenal cortex and medulla 1 Introduction; Histology of adrenal gland; Adrenal Cortex-Biosynthesis and functions of adrenocortical hormones; Adrenal Medulla- Biosynthesis and function of medullary hormones; Regulation of adrenal hormone secretion; Cushing syndrome; Addison's disease; Conn's syndrome and pheochromocytoma; Endocrine functions of the kidneys; Heart
+
+= S/PHY/602/MJC-14
+1 | Introduction on reproductive system |  |
+2 | Sex differentiation and development |  | Chromosomal sex b; Embryology of the human reproductive system; Aberrant sexual differentiation; Puberty and its hormonal control; Precocious and delayed puberty; Menopause
+3 | Pituitary gonadotropins and prolactin axis |  |
+4 | The male reproductive system |  | Primary and secondary sex organs and their functions b; Structure of sperm; Motility; Acrosomal reaction; Capacitation and viability of sperm; Gametogenesis; Spermiation and ejaculation; Endocrine function of the testes; Control of testicular function; Abnormalities of testicular function
+5 | The female reproductive system |  | Primary and secondary sex organs and their functions b; Oogenesis and ovulation; Menstrual cycle and its hormonal control; Estrous cycle; Endocrine function of ovary; Control of ovarian function; Abnormalities of ovarian function
+6 | Fertilization, development of morula, blastula and gastrula |  |
+7 | Implantation |  |
+8 | Basic idea on organogenesis with special emphasis on heart and urogenital systems |  |
+9 | Male and female infertility |  |
+10 | Placenta |  | Structure; Hormones and function
+11 | Pregnancy –Physiology of pregnancy, hormonal regulation |  | Pregnancy –Physiology of pregnancy; Hormonal regulation; Pregnancy test and ectopic pregnancy
+12 | Parturition |  |
+13 | Development of mammary gland, lactation and regulation of milk secretion |  |
+14 | Population control |  | Family planning and contraceptive measurement 3; Reproductive Physiology and Embryology Lab; S/PHY/602/MJCP-14 Course ID
+
+= S/PHY/603/MJC-15
+1 | Introduction of excretory system, its structure and its function |  |
+2 | JG apparatus |  | Structure and function
+3 | Urine formation |  | Glomerular ultrafiltration; Tubular reabsorption and tubular secretion
+4 | Physical properties and composition of urine (normal and abnormal) |  |
+5 | Role of renal buffers on acid base regulation of urine |  |
+6 | Regulation of Na and H2O balance by renal system |  |
+7 | Counter current system |  |
+8 | Renal circulation and its peculiarities |  |
+9 | Diuretics and diuresis |  |
+10 | Disorders of renal functions |  | Renal failure (Dialysis); Renal stone; Glomerulonephritis nephrotic syndrome
+11 | Urinary bladder |  | Structure; Filling and emptying of urinary bladder (Micturition- Mechanism and reflex)
+12 | Renal function test |  | Inulin and urea clearance test; Renal threshold values
+13 | Non-excretory function of kidney |  | Skin 1; Structure of skin and its functions; Sweat glands; Structure and composition of sweat; Mechanism of sweat formation; Secretion and its regulation; Sebaceous glands; Structure and functions; Insensible perspiration in brief
+
+= S/PHY/604/MJC-16
+1 | Structure and function of cell organelle |  | Plasma membrane; Nucleus; Mitochondria; Ribosome lysosome; Golgi body; Endoplasmic reticulum; Peroxisomes; Cytoskeletal elements and centrosomes; Transport across cell membranes; Active
+2 | Cell cycle |  | Different phases of cell cycles; Regulation and check points of cell cycle 2; Cell division; Mitosis; Phases and significance; Meiosis; Special emphasis on homologous; Heterologous; Chiasma formation
+
+= S/PHY/701/MJC-17
+1 | Introduction to Ergonomics |  | Brief history of Ergonomics; Definition and scope of Ergonomics; Multidisciplinary approach to Ergonomics; Application of Ergonomics; Role of Ergonomics in health safety and productivity
+2 | Human machine interaction |  | Introduction to man machine interaction and interfaces; Fundamentals of human computer interaction; Fundamental idea of display and control manmachine-environment interaction; User interface and control display compatibility
+3 | Anthropometric considerations in Ergonomics |  | Definition of anthropometry; Common terminologies used in anthropometry; Landmarks for its management; Process of different body dimensions measured in anthropometry; Static anthropometry; Brief ideas about application of anthropometric data in design; Somatotyping
+4 | The work place |  | Workplace components; Work place stressors and work place risk factors Physical work environment; Thermal environment; Its' effect; Heat stress indices; Noise and vibration; Its' effect on workers; Occupational deafness; Illumination level and its' effect on visual performances; Ergonomic principles of control of Physical hazards
+5 | Ergonomic principles of work load handling |  | Classification of Physiological work load; Concept of work rest cycle and its significance; Ergonomic principles of safe load handling
+6 | Occupational health hazards |  | Importance of ergonomics in occupational health and well being; Occupational diseases; Pneumoconiosis; Asbestosis; Silicosis and work-related musculoskeletal disorders; Prevention of accident and concept of industrial safety; Sports Physiology 1; Introduction on Exercise and Sports Physiology; Definition and types of work and exercise physiology; Fundamental concepts of work
+7 | Sports Nutrition |  | Pre-game; Intra-game and post-game meals and their nature and importance; Female athlete triad; Nutrition care of female athletes; Nutritional supplements in exercise and sports; Ergogenic aids; Types and their importance on physical performance; Doping- Brief concept; Sports drink
+
+= S/PHY/702/MJC-18
+1 | Introduction to Biomedical Instrumentation |  |
+2 | Microscope |  | Principles; Application; Advantages and disadvantages; Compound microscope Phase contrast microscope; Fluorescence microscope; Confocal microscope; Transmission and Scanning Electron Microscope
+3 | Chromatography |  | Principles; Working procedure and application of chromatographic techniques; Paper chromatography; HPLC
+4 | Proton and carbon NMR, IR |  | Principle and application in physiology
+5 | Electrophoresis |  | Principles and method; Application of agarose gel electrophoresis
+6 | Centrifuges |  | Working principle; Types and its application; Importance of Ultracentrifugation
+7 | Laminar Air flow, Autoclave and Incubator |  | Working principle; Types and its applications
+8 | Immuno-reaction-based biomolecule measurement |  | Principle and application of RIA; ELISA methods; Western; Northern and Southern blotting techniques
+9 | Polymerase Chain Reaction |  | Principle; Working procedure and application
+10 | Internal Imaging System |  | Endoscopy; Colonoscopy; CRO and Polygraph
+11 | Radiometry |  | Geiger-Müller (GM) counter
+12 | Histotechnology |  | Cryocut and Cryopreservation; Brief ideas and its application
+13 | FACS |  | Principle and applications 3; Instrumentation Lab; S/PHY/702/MJCP-18 Course ID
+
+= S/PHY/703/MJC-19
+1 | Genetics |  | Basic principles of genetics; Chromosomes and organisation of chromatin; Crossing over and linkage; Epistasis, penetrance, expressivity and pleiotropism; Aneuploids and polyploids; Human cytogenetics; Chromosomal aberrations and gene mutation; Sex determination and sex linkage
+2 | Molecular Biology |  | Central dogma; Operon concept; DNA replication; Transcription; Translation and genetic code; DNA damage and repair; Gene mapping and SNP analysis
+3 | Biotechnology |  | Branches of biotechnology; Gene therapy and transgenic animal; Fermentation; Recombinant DNA technology; Cloning and cloning vectors; Bioinformatics in biotechnology; DNA fingerprinting; Nucleic acid sequencing; RT-PCR and qRT-PCR
+
+= S/PHY/704/MJC-20
+1 | Foundation of Research |  | Meaning; Motivation of research; Types of research; Basic/fundamental; Applied and action research; Qualitative and quantitative research; Exp erimental and quasi experimental research; Research approaches; Significance of research; Research methods versus methodology
+2 | Defining the Research Problem |  | Origin; Concept and need; Identification of research problem; Defining and delimiting of research problem
+3 | Measurement issues |  | Hypothesis; Characteristics of a good hypothesis; Null hypothesis and Alternative hypothesis; Hypothesis testing; Logic and importance
+4 | Research Design |  | Meaning of research design; Needs for research design; Features of a good research design; Important concepts relating to research design; Types of research design; Concept and uses of exploratory; Descriptive; Cross-sectional; Longitudinal; Developing a research plan
+5 | Measurement and Scaling Techniques |  | Concept of measurement; Scales of measurement; Nominal; Ordinal; Interval; Ratio; Sources of error in measurement; Quality control measurement; Validity; Reliability and practicality
+6 | Sampling |  | Concepts of statistical population; Sample; Sampling frame; Sampling error; Sample size; Non-response; Characteristics of a good sample; Probability sampling; Simple random sampling; Stratified random sampling
+7 | Types of Data |  | Primary and secondary; Qualitative and quantitative; Interviews; Observation; Selection of appropriate methods for data collection; Case study method
+8 | Data Processing and use of Statistical Technique in Data Analysis |  | Data editing; Coding tabulation; Graphical presentation of data and significance
+9 | Research Tools and Publication |  | Research Journals (type); Research paper writing steps; Paper formatting; Criteria of good paper writing; Report/thesis; Reference type; Criteria of good paper presentation; Data analysis software-SPSS and ORIGIN; Biological data base-NCBI; Use of Encyclopaedia
+10 | Ethics in Research |  | Ethical Issue in Research; Plagiarism; Different forms consequences; Unintentional plagiarism; Software for plagiarism; Patent; Copyright; Collaborative work; Qualities of good Researcher
+11 | Metrics of Research Quality Assessment |  | Citation Index; Impact factor; H-Index; I-10 index g-index; (bold withdrawn)
+12 | Artificial Intelligence (AI) |  | AI in Research Methodology; Preliminary idea and application of AI in Biological Research

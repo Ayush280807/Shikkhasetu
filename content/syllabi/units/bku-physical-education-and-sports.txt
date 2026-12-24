@@ -1,0 +1,125 @@
+# Units and topics of the papers of bku-physical-education-and-sports. See ../README.md for the format.
+
+= A/PHES/101/MJC-1
+1 | Introduction |  | Scope of Physical Education and Sports
+2 | Historical Development |  | Historical Development of Physical Education and Sports by special emphasis on West Bengal; Commonwealth Games and SAF Games and National Sports Scheme 2; Dronacharya Award; Dhyanchand Award; Major Dhyan Chand Khel Ratna Award; Maulana Abul Kalam Azad Trophy; Rashtriya Khel Protsahan Puruskar; Plato; Aristotle; James Buchanan
+3 | Olympic Movement |  | Motto; Flag; Emblem; Torch; Oath; Prizes and Olympic Village; Opening; Victory and Closing Ceremony; Similarities and Dissimilarities between Ancient Olympic Games and Modern Olympic Games
+4 | Biological, Philosophical, Psychological and Sociological |  | FOUNDATIONS 4; Definition and Principles of Growth and Development; Differences between Growth and Development; Factors affecting Growth and Development; Meaning and Classification of Body types; Age and Sex differences in relation to physical activities; Concept of School of Philosophy; Naturalism; Pragmatism; Idealism and Realism
+
+= A/PHES/201/MJC/2
+1 | Introduction |  | Importance and Scope of Management of Physical Education and Sports; Importance and Principles of Time Table Management; Storeroom; Stock register; Gymnasium and Play Fields in Physical Education and Sports
+2 | Management of Physical Education & Sports Programs and Tournaments |  | College; University; Importance and types of Tournaments and Procedure of Drawing Fixture; Merits and demerits of Knock-out; League and Combination Tournaments
+3 | Leadership in Physical Education and Sports |  | Elements; Importance and principals of Leadership
+4 | Financial Management |  | College and University; Importance and criteria of good Budget in Physical Education and Sports; Steps for preparing a good budget in Physical Education and Sports; Meaning; Trends and Management process of Sports Sponsorship 4; Descriptive Type
+
+= A/PHES/301/MJC-3
+1 | Introduction and Basic Concept of Human Body |  | Physiology and Physiology of Exercise; Physiology and Physiology of Exercise in the field of Physical Education and Sports; Structure and Function of different parts of cell; Tissue; Meaning and Definition; Types and Functions
+2 | Skeletal System, Muscular System, Nervous System and Endocrine System |  | Definition of muscle and its types; Name of the bones of the human body; Functions of bones; Structure and function of muscle; Major muscles attachment to Elbow; Shoulder; Trunk; Hip Knee and Ankle joints
+3 | Respiratory System and Circulatory System |  | Circulatory system; Define Respiration and Blood Circulation; Concept of Oxygen debt / EPOC; Second wind; Vital capacity and Pulmonary ventilation; VO2 Max; Location; Structure and Function of Heart; Mechanism of Blood Circulation; Blood
+4 | Physiology of Exercise and Sports |  | Concept and types of Warming up; Cooling down and conditioning; Measurement of Blood Pressure; At Resting Condition; Measurement of Vital Capacity; Measurement of Heart Rate; Measurement of Pulse Rate– At Resting condition; Measurement of Respiratory Rate at Resting Condition; Measurement of Physical Efficiency Index (PEI)
+
+= A/PHES/301/MJC-4
+1 | Introduction |  | Flexion; Extension; Hyper Extension; Adduction; Abduction; Rotation; Circumduction; Supination; Pronation; Dorsiflexion
+2 | Kinesiological Aspects of Human Movement |  | Name of the major superficial muscles around the joints and mention their movements; Meaning; Types and Importance of good posture; Postural deformities and its remedies; All or None Law; Reciprocal Innervations; Reciprocal inhibition
+3 | Mechanical Concepts |  | Types of force and its application in Physical Education and Sports; Centripetal and Centrifugal force; Type of Levers and its application to human body with special reference; Meaning; Definition and its application in Physical Education and Sports activities; Aerodynamics; Effects of spin on aerial motion and Effects of spin on rebound; Principles of Projectile
+4 | Kinematics and Kinetics of Human Movement in Relation to Physical Education and Sports |  | Distance and Displacement; Speed and Velocity; Acceleration; Angular Distance and Displacement; Angular Speed and Velocity; Angular Acceleration; Inertia; Mass; Momentum; Friction and Impulse
+
+= A/PHES/401/MJC/5
+1 | Introduction |  | Definitions; Historical Background of Yoga; Concepts and Mis-concepts of Yoga; Place; Time; Food; Dress; Contraindications; Hata yoga
+2 | School of Yoga and Yogic Practices |  | Yoga Schools with Vedanta Tradition (Jnana, Bhakti, Karma and Dhyana yoga); Yogic Traditions of Ramakrishna; Swami Vivekananda and Shri Aurobindo; Yoga in the Bhagbat Gita (Karma, Raj, Jnana, and Bhakti yoga); Common Yoga Practice Protocolreferred by AYUSH
+3 | Pranayama, Kriya and Bandha |  | Definition and Etymology of Pranayama; Meaning and Definition of Kriya; Effect of Kriya on various systems of human body; Breathing Technique; Puraka; Kumbhaka Rechaka; Benefit; Contraindication and types of Pranayama; Kriya and Bandha– Anulom Vilom; Bhramri
+4 | Meditation, Mudra and Asana |  | Benefits of Meditation Mindfulness meditation; Spiritual meditation; Focused meditation; Movement meditation; Mantra meditation; Transcendental meditation; Progressive relaxation; Loving-kindness meditation; Visualization meditation; Type of Mudra
+
+= A/PHES/401/MJC/6
+1 | Yogasana |  | Standing Position; Sitting Position; Supine Position; Prone Position; Inverted Position; Bhagrasana
+2 | Pranayama & Kriya |  | Pranayama; Anulom Vilom; Bhramri; Bhastrika; Shitali; Sheetkari; Kriya- Kapalbhati
+3 | Meditation & Mudra |  | Meditation; Mindfulness Meditation; Spiritual Meditation; Focused Meditation; Mantra Meditation; Progressive Meditation; Visualization Meditation; Vipasana meditation; Guided Meditation; Mudra
+4 | Gymnastics |  | Roll in Acro Skill; Static Pose in Gymnastics; Basic Acro Skill; Practica
+5 | Any Two Yogasana from each Position |  |
+6 | Any One Meditation and Any One Mudra |  |
+7 | Any Two Gymnastics Activity from each Group |  | Guideline for Record Book; Content of Record Book- History; Major Rules Regulation; National and International level Competition; Name of famous National and International Players; Major Skill (Fundamentals with Picture)
+
+= A/PHES/401/MJC/7
+1 | Introduction to Sports Training |  | Motor fitness components; Technique; Tactics; Strategy and skill
+2 | Process of Development of Motor Fitness Component |  | Means; Types and method of Strength development; Component and method of Speed development; Types and method of Endurance development; Flexibility and Balance; Types and methods of Power; Flexibility and Balance development
+3 | Training Load and Adaptation, Load Dynamics and Training |  | PROCESSES 3; Components of training load and administration of Training load; Continuous Method; Interval Method; Fartlek; Circuit Training; Weight Training
+4 | Programme, Planning and System of Sports Training |  | Definition and types; Aims; Meso and Macro cycles; Good Performance and High Performance; Meaning; Process; Tests and Selection Procedure of Talented Sportsmen; Internal Total
+
+= A/PHES/401/MJC/8
+1 | Handball |  | Throwing and Ball control; Dribbling; High and low; Jump shot; Center shot; Dive shot; Reverse shot; Simple counter attack; Counter attack from two wings and center; Goal Keeping and Defensive skills
+2 | Basketball |  | Two hand Chest Pass; Two hands Bounce Pass; One hand Baseball Pass; Side arm Pass; Overhead Pass; Hook Pass; Receiving; Two hand receiving; One hand receiving; Receiving in stationary position
+3 | Hockey |  | Dribbling; Forward Pass; Flick; Scoop; Stopping and Dribbling; Duties of officials
+4 | Cricket |  | Basic elements; Grip; Stance & the back lift; Front foot defence; Front foot drive off and on side; Back foot defence; Back foot drive off and on side; Pull shot; Square Cut shot; Approach Run
+5 | Throwball |  | Stance and Service; Catching and Passing; Smash and Blocking; Strategically approach during competition; Game practice with application of Rules and Regulations; Duties of officials; Content of Record Book- History; Major Rules Regulation; National and International level Tournament; Name of famous National and International Players
+
+= A/PHES/501/MJC-9
+1 | Introduction |  | Measurement and Evaluation in Physical Education & Sports; Relationship among Test; Measurement and Evaluation; Scientific authenticity (Reliability, Validity, Objectivity & Norms); Administrative feasibility and Educational application; Definition and Difference between Physical Fitness and Motor Fitness test; Principles of Evaluation
+2 | Physical Fitness Test Items and Measurement |  |
+3 | Motor Fitness Test Items and Measurement |  |
+4 | Measurements of Sports Skills |  | Internal Total
+
+= A/PHES/501/MJC-10
+1 | Sports Medicine |  | Aspect of Sports Medicine; Symptoms; Diagnosis and management of Common Sports Injuries; Sprain; Strain; Fracture; Dislocation; Frozen Shoulder; Tennis Elbow; Shin Splint
+2 | Physiotherapy |  | Meaning; Definition and history; Cryotherapy; Hydrotherapy; Superficial thermo therapy; Penetrating thermotherapy; Electrical stimulation
+3 | Athletic Injuries |  | CARE AND MASSAGE; Definition of athletic injuries- Causes of Athletic Injuries; Steps of prevention; Pre- & post-participation evolution; Concept of safety measures in games/ sports; Taping; Bandaging; Padding and orthotics; Indications and contraindications
+4 | Rehabilitation |  | Uses of therapeutic exercises; Wrist; Fingers; Ankle; Foot joints and Neck exercises; Internal Total
+
+= A/PHES/501/MJC-11
+1 | Introduction |  | Role of Assistive Devices and Technology in Inclusive Physical Education and Sports
+2 | Classification of Special Needed People |  |
+3 | First Aid Management |  | Need and Importance of First Aid in the present day; Artificial Respiration; CPR; Snake Bite; Drowning; Heart Attack; Burn and Sugar Fall; Low & High Blood Pressure; Choking; Sun Stroke
+
+= A/PHES/501/MJC-12
+1 | Ground Marking Techniques, Practical Applications and Maintenance |  | Clearing the area; Ensuring flatness and smoothness of the playing surface; Checking for obstacles and removing any debris 1; Correctly measuring distances for accurate placement of lines and zones; Marking lines (straight and curved); Setting up Goalposts; Poles; Net and Poles; Freezone; Stop board
+2 | Lab Practical |  | Analyze body movements in sports; Use video analysis or motion capture tools to study the mechanics of running; Jumping; Throwing in sports; Analyze the joint angles; Forces; Acceleration during a sprint or jump; Cardiovascular Endurance; Beep Test; Cooper's 12-Minute Cycle Test b Muscular Strength
+
+= A/PHES/601/MJC/13
+1 | Introduction to Sports Psychology |  | Nature of General and Sports Psychology; Importance of Sports in Modern Society
+2 | Concepts of Psychological Traits |  | Definition and Principles of Learning; Meaning; Definition and Types of Motivation; Development of Motivation; Role of Motivation in Sports Performance; Transfer of Learning; Definition of Stress and Anxiety; Types of Stress and Anxiety; Definition and types of Emotion; Effects of Stress
+3 | Sociology of Sports and Socialization |  | Socialization through Physical Education and Sports; Functional theory; Conflict theory; Critical theory; Feminist theory; Sports and Media; Sports and Education; Change in Sports due to Commercialization; Role of Media in Promoting Sports
+4 | Psycho-Social Aspect of Sports |  | Individual Differences; Equity issues and cultural issues for participation in sports; Meaning; Definition and their role in the field of Physical Education and Sports; Play; Theories of Play; Differences among Play; Sports and Games; Internal Total
+
+= A/PHES/601/MJC/14
+1 | Introduction |  | Brief history of the computer and its evolution
+2 | Concepts of Computer Applications |  | Software; Operating System and Anti-Virus; Ctrl; Shift; Caps Lock; Enter; Delete; Backspace; Arrow key; Esc key
+3 | Ms Office |  | Creating; Saving; Editing a page; Inserting documents like tables and pictures; Use of margins; Use of ruler; Different alignments and their uses; Concept and use; Editing an Excel sheet; Inserting documents like tables and using mathematical formulas
+4 | Artificial Intelligence |  | Grammarly and Duolingo
+
+= A/PHES/601/MJC/15
+1 | Weight Training |  | Grips-over-grip; Under grip; Alternate grasp; Starting positionstanding; Crouch; Upright rowing; Wrist curl; Two arms front curl (dumb-bell, iron bar) and reverse curl; Good morning; Back and front squat
+2 | Combative Sports |  | Hand Positions; Front-Leaning; Side-Fighting b Hand Techniques; Punches (Form of a Punch, Straight Punch, and reverse punch); Blocks Eight basics c Leg Techniques; Snap Kicks; Stretching Straight Leg; Thrust Kicks; Sidekicks; Roundhouse
+3 | Indoor Game |  | CHESS; CARROM; Initial Position; Moves; Capture; Pawns; King's Special; Features; Check; Checkmate
+4 | Traditional Activity |  | LATHI & LAZIUM; Overhand Grip; Underhand Grip; Reverse Grip; Middle Grip (Center Hold); One-Handed Grip; Double-End Grip; Various Stances; Attention Position; Ready Position
+
+= A/PHES/601/MJC/16
+1 | Introduction of Officiating and Coaching |  | Players and spectators
+2 | Coach as a Mentor and Duties of Official |  | During and post-game; Philosophy of coaching; Psychological preparation for competition and coaching; Philosophy of officiating; Singles and movement; Ethics of officiating
+3 | Qualities and Qualifications of Coach and Official |  | DA bills; Project Report; Project Title; Project Organizer; Project Date; Venue; Introduction; Details Daily Activities Report; Project Results; Participant Feedback
+
+= A/PHES/701/MJC-17
+1 | Introduction to Research |  | Scope of Research in Physical Education & Sports; Analytical; Descriptive; Experimental; Qualitative and Meta Analysis; Meaning of the term; Location and Criteria of Selection of a Research Problem; Formulation of a Research Problem; Research Ethics
+2 | Survey of Related Literature |  | Literature Sources; Library Reading; Meaning and Significance of Research Proposal; Preliminary Part; Acknowledgement; Abstract; Contents; Main Part
+3 | Basics of Statistical Analysis |  | Meaning; Nature; Importance; Characteristics and types of data; Intervals; Raw Score; Continuous and Discrete Series data; Class Distribution; Construction of Tables
+4 | Statistical Models in Physical Education and Sports |  | Mean; Median and Mode-Meaning; Importance; Advantages; Disadvantages and Calculation from Group and Ungrouped data; Meaning; Computing from group and ungroup data; Meaning and importance of measures of Variability; Type of Measure of Variability
+
+= A/PHES/702/MJC-18
+1 | Fundamentals of Nutrition |  | Classification of nutrients; Food groups and nutrients; Proteins and fats; Vitamins and minerals; Water and electrolyte balance; Fibre; Phytonutrients
+2 | Balanced Diet and Energy Requirement |  | Components of balance diet; Basal metabolic rate (BMR); Adolescents and adults; Factors influencing dietary needs in sports
+3 | Sports Nutrition and Diet Planning for Athletes |  | Diet planning before; During and after competition; Carbohydrates; Fat and protein in sports; Weight control and body composition in sports
+4 | Nutrition, Health and Disease |  | Overnutrition and obesity; Anaemia; Rickets c Goiter d Protein-energy malnutrition; Protein supplements and energy drinks; Internal Total; Descriptive Type
+
+= A/PHES/703/MJC-19
+1 | Introduction of Talent Identification in Sports and Games |  | Importance of talent identification; Talent Selection and Talent Manifestation; Colleges; Universities; Sports organisations in identifying Talent in Sports
+2 | Factors Influencing Sports Talent |  | Height; Weight; Body Composition; Strength; Speed; Endurance; Flexibility; Agility; Aerobic Capacity; Anaerobic Capacity
+3 | Methods and Tests for Talent Identification |  | Physical Fitness-based and Skill-based testing methods
+4 | Talent Identification Programmes and Models |  | Role of sports academies and training centres; Strategies for improving talent identification systems; (NTID)- Australia; Long-Term Athlete Development Model (LTAD); National Sports Talent Contest (NSTC) -SAI; KIRTI-Khelo India Talent Identification Programme; Internal Prac; Total; Descriptive Type
+
+= A/PHES/704/MJC-20
+1 | Historical development of the game |  | International tournaments 1
+2 | Rules and Regulations and development of officiating abilities |  |
+3 | Developmental aspects of performance factors and preparation of training program and training schedule |  | Double and multiple periodisation programs including micro; Meso and macro cycle
+4 | Criteria of Selection of talented players and Common Sports injuries |  | Skill; YOGA
+5 | Philosophy and History Development of Yoga |  | Yoga Philosophy; Meaning of yoga as union; Relation to basic Hindu beliefs and Indian philosophy; Paths of Yoga; Introduction to different styles like Karma Yoga; Bhakti Yoga; Jnana Yoga; Raja Yoga; Key Texts; Overview of foundational scriptures like the Vedas
+6 | The Practice Area, Equipment, and Periodization |  | Practice Area Specifications; Detailed analysis of ideal Yoga practice conditions; Including a श ां त; Clean; Well-ventilated space with sufficient lighting; Explanation of spacing requirements to ensure safe movement and concentration; Equipment Standards; Study of essential equipment such as Yoga mats; Blocks; Straps
+7 | Fundamental Principles and Practices of Yoga |  | Session Structure & Duration; Explanation of a standard Yoga session structure; Including; Asanas; Pranayama; Meditation/relaxation; Duration and sequencing for beginners and advanced practitioners; Types of Practices & Roles; Analysis of different components such as Asanas; Meditation
+8 | Contraindications, Scientific Parameters, and Yogic Systems |  | Precautions; Contraindications; Categorization of conditions where specific asanas or practices should be avoided; Explanation of safety guidelines and the importance of proper supervision; Physiological & Biomechanical Principles; Scientific analysis of Yoga's effects on the body; Yogic Systems & Practices; Study of integrated practice approaches combining physical; Mental; Spiritual elements for overall well-being

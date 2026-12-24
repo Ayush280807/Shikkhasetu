@@ -88,6 +88,24 @@ export const streamAreas = [
       ['Zoology', 'wbsu-zoology'],
     ],
   },
+  {
+    name: 'Bankura University',
+    streams: [
+      ['Bengali', 'bku-bengali'],
+      ['Geography', 'bku-geography'],
+      ['Nutrition', 'bku-nutrition'],
+      ['Social Work', 'bku-social-work'],
+    ],
+  },
+  {
+    name: 'University of Health Sciences',
+    streams: [
+      ['Physiotherapy', 'hs-physiotherapy'],
+      ['Operation Theatre', 'hs-operation-theatre'],
+      ['Critical Care', 'hs-critical-care'],
+      ['Physician Assistant', 'hs-physician-assistant'],
+    ],
+  },
 ] as const
 
 export const contentLabels: { label: string; tone: BadgeTone; meaning: string }[] = [
@@ -134,7 +152,7 @@ export const faqs = [
   {
     question: 'Who is it for?',
     answer:
-      'Students of every university in West Bengal, in any subject. The syllabi and important questions cover MAKAUT B.Tech and many honours courses of Calcutta, Kalyani and West Bengal State University, and they are open to everyone. With another course you add your own subjects. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
+      'Students of every university in West Bengal, in any subject. The syllabi and important questions cover MAKAUT B.Tech and many courses of other universities, such as Calcutta, Kalyani, Bankura and the University of Health Sciences. They are open to everyone. With another course you add your own subjects. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
   },
   {
     question: 'Are the important questions from past papers?',

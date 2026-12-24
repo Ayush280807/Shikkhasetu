@@ -1,0 +1,115 @@
+# Units and topics of the papers of bku-social-work. See ../README.md for the format.
+
+= A/SW/101/MJC-1
+1 | Concepts, Philosophies and Approaches in Social Work |  | Meaning of charity; Philanthropy; Social welfare; Social service; Social reform; Social development and social work; Religious philosophy; Christianity; Hinduism; Buddhism
+2 | History of Social Work in India |  | History of social work in Ancient and Medieval periods; Brief history and development of social work in U.K. and U.S.A
+3 | Professionalization, Social Work Education and Challenges |  | Emergence of professional social work education and challenges in India; Values and principles of social work; Basic skills of social work practice; Goals of social work; Functions of social work
+4 | Civil Society and Philanthropic Organisations |  | Roles of Voluntary Organisations (VOs); Community-based Organisations (CBOs); Non-Government Organisations (NGOs) in social development
+
+= A/SW/201/MJC-2
+1 | Understanding society |  | Society; Origin and structure; Approaches to understand society; Units of society; Community; Institutions
+2 | Ideas of Major Sociologists |  | Emile Durkheim; Social facts; Anomie; Division of labour; Karl Marx; Class division and class struggle; Max Weber; Bureaucracy; Power; Authority
+3 | Socialization and social institutions |  | Concept of socialization; Nature; Stages; Types of socialization; Family; Marriage and kinship
+4 | Social Stratification |  | Meaning of social stratification; Means and perpetuation of stratification; Class; Caste; Gender; Social change and mobility
+
+= A/SW/301/MJC-3
+1 | Introduction to Social Group Work |  | Social Group; Introduction; Meaning; Definition and Characteristics; Social Group Work; Nature; Scope; Components; Historical Development of Social Group Work
+2 | Group Formation |  | Formulation of Groups; Identification of problems for Group Work; Stages of Group Work and role of Group Worker in different stages of Group Work Practice; Role; Leadership; Decision Making
+3 | Group Work Models and Processes |  | Models of Social Group Work; Evaluation- Need and Importance of Evaluation; Recordings in Group work; Need and Importance of Recording in Social Group Work; Principles of Recording; Recording structure
+4 | Skills and Techniques and Application of Social Group Work Practice |  | Skills and Techniques used in the Group Work processes for effective Group Work practice; Application in Health Settings; School Settings; Family Welfare Settings; Industrial Settings; Women and Child Welfare Settings
+
+= A/SW/401/MJC-5
+1 | Understanding Community |  | Community; Meaning; Structures; Classifications and Functions of Community; Features of Different Communities
+2 | Understanding Community Organization Practice |  | Community Organization; Nature; Scope; Importance and Application; Principles and Processes of Community Organization; Community Mapping; Community Mobilization and Community Chest
+3 | Contextualising Community Organisation Practices |  | Historical development of Community Organization Practice in India; Community Organization in Social Work practice; Models of Community Organization; Different Models of Community Organisation
+4 | Community Organisation and Community Development |  | Community Development; Community Organization and Community Development; Roles and Skills of Community Organisation Practitioner
+
+= A/SW/402/MJC-6
+1 | Basic Psychological Processes |  | Psychology and Social Psychology; Concept and Significance for Social Work Practice; Learning and Motivation; Emotion; Feeling and Emotional Intelligence
+2 | Growth and Development |  | Meaning and Principles of Growth and Development; Difference between Growth and Development; Developmental Tasks
+3 | Life Span Stages |  | Prenatal Period; Postnatal Period; Adolescence; Changes and Challenges; Erik Erikson's Stages of Development; Child Rearing Practices
+4 | Theories of Personality and Personality Development |  | Freud; Psychoanalytical Theory; Personality; Concept and Determinants of Personality; Leadership; Characteristics; Styles
+
+= A/SW/403/MJC-7
+1 | Introduction to Social Welfare Administration |  | Concept and Nature of Social Welfare Administration; History of Social Welfare Administration; Principles of Social Welfare Administration
+2 | Structures, Processes and Components in Welfare Administration |  | Central and State Welfare Boards; Nature; Scope; Administrative Set-up; Activities; Schemes of Social Welfare; Union; State and Local (Municipality and Panchayat) Level; Registrations of Welfare Organization
+3 | Organization of Human Services |  | Concept and Importance of Human Service Organization; Management of Human Service Organization; Team building; Leadership; Decision-making Processes; Role of Communication in Administration
+4 | Emerging Trends in Welfare Administration |  | Practice of Social Welfare Administration in Different Settings; Social Welfare Administration as an Instrument of Social Change; Roles of Social Worker in Social Welfare Administration
+
+= A/SW/501/MJC-9
+1 | Understanding Social Action |  | Social action; Meaning; Scope; Social action as a method of social work; Social action and its relation to other methods of social work
+2 | Models and Strategies of Social Action |  | Models of social action; Principles of social action; Social action and social change
+3 | Understanding Social Movements |  | Social Movements; Nature; Components; History of social movements in India; Classification of Social Movements; Peasant; Women; Dalit; Tribal and environmental movements
+4 | Social Movements and related concepts |  | Social Movements and social mobilization; Social Movements and social change; Social movements & new challenges
+
+= A/SW/502/MJC-10
+1 | Understanding Rural Community |  | Rural Community and Rural Development; Meaning and characteristics; History of Rural community development in India; Approaches to rural community development; Gandhi & Tagore; Indian Rural Economy and Livelihood; Rural Challenges; Poverty; Unemployment
+2 | Understanding Urban Community |  | Urban Community and Urban Development; Meaning and characteristics; Urbanization and its impacts; Industrialization and its impacts; Urban Issues and Challenges; Planning and development of urban community
+3 | Policies and Programmes related to Rural and Urban Development rd th |  | Local Self Governance; Rural Development Programmes- MGNREGA; NRLM; PMGSY; PMAYG; SAGY; PM-KISAN; Urban Development Programmes- AMRUT; PMAY; NULM
+4 | Social Work Skills and Competence |  | Participatory Rural Appraisal (PRA) and Urban Rapid Appraisal techniques; Building partnerships with government and NGOs; Resource Mobilization; Documentation and Capacity Building
+
+= A/SW/503/MJC-11
+1 | Ageing and Aged |  | Basic concepts; Elderly; Ageing; Geriatrics; Gerontology; Demographic profile of elderly; Trends of increasing ageing population in India; Primary needs of elderly population
+2 | Theory and Policy for Elderly |  | Theoretical perspectives on ageing; Introduction to the theories on ageing; Constitutional and Legislative Provisions for the Welfare of the Elderly; Social security measures; National Policy on Older Persons 1999; Maintenance and Welfare of Senior Citizens Act 2007
+3 | Health and Issues of Elderly |  | Physical health & mental health problems of elderly; Active and healthy aging; Empowering elderly; Preparation for old age; Issues; Changing family norms; Intergenerational gaps; Family relationships and caregiving
+4 | Social Work Intervention with Elderly |  | Rights of older persons against neglect; Abuse; Violence; Abandonment; Family Interventions and Community-based interventions and support; Sensitization and institutional intervention; Palliative care
+
+= A/SW/504/MJC-12
+1 | Understand the organizational structure and functioning of the agency |  |
+2 | Get exposed to innovative developmental projects |  |
+3 | Understand the Monitoring & Evaluation mechanisms adopted by the organisation |  |
+4 | Explore the opportunities to develop the skills of professional social work |  |
+5 | Observe and participate in the activities of the organisation, if possible |  |
+6 | Understand the scopes of social work intervention |  |
+7 | Prepare a report based on the agency field work experience |  | Field Work Evaluation; Understanding of concepts and quality of field work reports; Application of theory in to practice; Completion of final term evaluation report; Number division; Internal Exam- 10; ESE- 40 (Internal Supervisor-20, External Supervisor-20)
+
+= A/SW/601/MJC-13
+1 | Foundations of Social Work Research |  | Emergence of social research; Meaning; Characteristics and purpose of research; Social science approaches to human enquiry; Social Work Research; Scope; Need; Importance; Research process
+2 | Research Design and Sampling |  | Overview of various research designs; Experimental; Exploratory; Descriptive; Case Study and Social Survey; Sampling; Purpose; Principles; Advantages and disadvantages of sampling
+3 | Data Collection and Processing |  | Types of data; Nominal; Ordinal; Interval; Ratio; Quantitative and qualitative data; Sources of data; Primary and secondary; Methods/tools of data collection; Observation
+4 | Research Proposal and Report Writing |  | Writing research proposal; Writing research report; Abstracts; References; Bibliography; Appendix
+
+= A/SW/602/MJC-14
+1 | Understanding of Human Rights |  | Concept and history of human rights; Universal Declaration of Human Rights 1948; International Covenants and conventions on human rights
+2 | Human Rights in Indian Context |  | Human rights and Indian constitution; Protection of Human Rights Act & National Human Rights Commission; Civil society and human rights
+3 | Understanding Social Justice |  | Concept of social justice; Introduction to the theories of social justice; Social justice and social inclusion; Social justice and legal justice
+4 | Social Justice in India |  | Social legislation and social justice; Social justice and social welfare; Social justice and marginalized communities; Use of social work methods in dealing with social injustice
+
+= A/SW/603/MJC-15
+1 | Development of NGOs |  | Concept of Volunteerism; Charity; Welfare and Development; Historical perspective of volunteerism in India; NGOs in India; Past and present
+2 | Establishing an NGO |  | Steps to form an NGO; Societies Registration Act; Indian Trusts Act
+3 | NGO and Social Development |  | Contribution of NGOs in social development; Challenges faced by NGOs; Sustainable Development and Third sector
+4 | Management and Organization Skills |  | Management principles; Project Management Cycle; Concept of Team work; Team management; Team building; Digital tools for communication and programme implementation
+
+= A/SW/604/MJC-16
+1 | Understand the organizational structure and functioning of the agency |  |
+2 | Get exposed to innovative developmental projects |  |
+3 | Understand the Monitoring & Evaluation mechanisms adopted by the organisation |  |
+4 | Explore the opportunities to develop the skills of professional social work |  |
+5 | Observe and participate in the activities of the organisation, if possible |  |
+6 | Understand the scopes of social work intervention |  |
+7 | Prepare a report based on the agency field work experience |  | Field Work Evaluation; Understanding of concepts and quality of field work reports; Application of theory in to practice; Completion of final term evaluation report; Internal Exam- 10; ESE- 40 (Internal Supervisor-20, External Supervisor-20)
+
+= A/SW/701/MJC-17
+1 | Introduction to Human Resource Management |  | Meaning and concept of Human Resource Management (HRM) and Personnel Management (PM); Nature; Scope; Structure of HR department; Functions of HRM; Role of HR in strategic planning; Difference between HRM and Personnel Management
+2 | Human Resource Planning and Job Design |  | Meaning and definition of Human Resource Planning (HRP); HR Planning process; Succession planning; Recent trends in HRM; Artificial Intelligence; Impact of Machine Learning on HR; Wellness Programmes; Job design; Job analysis; Job enrichment
+3 | Training and Development |  | Training; Meaning; Importance; Needs; Overview of training methods; Types of training; Induction; Training and placement
+4 | Maintenance, Retention & HRD |  | Worker's Participation in Management (WPM); Performance Management and Performance Appraisal; Learning Management System (LMS); Fluid Task Management in the Gig Economy; Work from Home (WFH); Industrial disputesconcept; Causes & machinery for settlement of disputes; Concept of discipline and disciplinary action; Concept and sources of grievances; Grievance handling procedure
+
+= A/SW/702/MJC-18
+1 | Introduction to Social Policy |  | Social Policy; History; Principles and models; Social policy and Indian constitution
+2 | Introduction to Social Planning |  | Social Planning; Principles and types of social planning; Social planning in India; Planning Machinery and Administration
+3 | Determinants and steps of policy formulation |  | Process of policy formulation in India; Social policy and marginalized section
+4 | Social Work and Social Policy |  | Role of social workers in social policy making; Need and scope of social work intervention in social planing; Social advocacy and social legislation
+
+= A/SW/703/MJC-19
+1 | Foundations of Advanced Research |  | Philosophical Paradigms; Positivism; Interpretative; Constructionist; Critical Theory; Research Ethics; Publication ethics; Conflicts of interest; IRB procedures; Ethical conduct (COPE, WAME guidelines)
+2 | Advanced Research Design and Sampling |  | Quantitative Designs; Experimental; Quasi-experimental; Longitudinal; Cohort; Case-control studies; Qualitative & Mixed Methods; Ethnography; Phenomenology; Grounded theory
+3 | Data Collection and Advanced Analysis |  | Advanced Data Collection; Survey methods; Focus Group Discussions (FGD); Observational techniques; Qualitative & Quantitative Analysis; Content analysis; Case studies; Thematic and narrative analysis; Software Application; Introduction to SPSS for data processing
+4 | Interpretation and Reporting |  | Data Interpretation; Critically analyzing findings and comparing with existing literature; Report Writing; Techniques for writing in academic journals; Synopsis development; Structuring research proposals; Ethics in Research; Transparency in data collection; Avoiding plagiarism; Ethical treatment of data
+
+= A/SW/704/MJC-20
+1 | Concepts and Theoretical Frameworks |  | Introduction to Gender and Development; Key concepts; Gender; Socialization; Patriarchy; Gender roles; Evolution of Development Approaches; Women in Development (WID); Women and Development (WAD); Gender and Development (GAD) and WED (Women, Environment and Development)
+2 | Gendered Development Dynamics |  | Gender and Poverty; Analyses of gendered poverty and deprivation; Gender and Livelihood; Gender and work; Informal economy; Women's empowerment; Gender and Ecology; Sustainable development; Women's role in ecology and development
+3 | Gender Mainstreaming and Policy |  | Gender Mainstreaming; Examining gender roles; Relations; Gender Budgeting; Strategy and practice in gender mainstreaming; Techniques for gender-responsive budgeting; Institutional mechanism; Policies; Schemes and Programmes with gender focus
+4 | Rights, Governance, and Contemporary Issues |  | Women and Law; Legal rights; Property rights; Legislative measures and protection under the legal system; Governance and Leadership; Women in political participation and decision-making; Gendered Violence and Alternate Sexuality; Gender-based violence (GBV) and conflict; LGBTQIA+

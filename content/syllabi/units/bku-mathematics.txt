@@ -1,0 +1,116 @@
+# Units and topics of the papers of bku-mathematics. See ../README.md for the format.
+
+= S/MTH/101/MJC-1
+1 | Ax |  | Higher order derivatives; Leibnitz rule and its applications to problems of type e +bsinx; Ax n n e +bcosx; (ax+b) sinx; (ax+b) cosx; Arc length; Derivative of arc length (Cartesian and Polar); Pedal equations; Curvature; Radius of curvature
+2 | Reduction formulae |  | Area under Cartesian and Polar curves; Parametric equations; Parameterizing of a curve; Arc length; Arc length of parametric curves; Area and volume of surface of revolutions
+3 | Reflection properties of conics |  | Transformation of axes and second degree equations; Invariants; Classification of conics using the discriminant; Pair of straight lines; Polar equations of straight lines; Circles and conics; Spheres; Cone; Cylindrical surfaces
+4 | Product of three or more vectors |  | Applications in Geometry; Introduction to vector valued functions of one independent variable; Operations with vector-valued functions of one independent variable; Limits and continuity of vector functions; Differentiation and integration of vector functions of one independent variable; Graphical Demonstration (Teaching Aid) ax 1; Plotting of graphs of function e +b; Log(ax+b); Sin(ax+b)
+
+= S/MTH/201/MJC-2
+1 | Equivalence relations |  | Partial order relation; Poset; Linear order relation; Well-ordering property of positive integers; Division algorithm; Divisibility and Euclidean algorithm; Prime numbers and their properties; Euclid's theorem; Congruence relation between integers
+2 | Systems of linear equations |  | Row reduction and echelon forms; Vector equations; Solution sets of linear systems; Applications of linear systems; Linear independence
+3 | Introduction to linear transformations |  | Matrix of a linear transformation; Inverse of a matrix; Characterizations of invertible matrices; Subspace of ℝ; Dimension of subspaces of ℝ; Geometric significance of subspaces; Rank of a matrix; Eigen values; Eigen Vectors and Characteristic Equation of a matrix
+
+= S/MTH/301/MJC-3
+1 | Review of Algebraic and Order Properties of the set of real numbers ℝ |  | Intervals; 𝜀-neighbourhood of a point in ℝ; Idea of countable sets; Uncountable sets and uncountability of ℝ; Bounded above sets; Bounded below sets; Bounded Sets; Unbounded sets; Suprema and Infima
+2 | Sequences |  | Bounded sequence; Convergent sequence; Limit of a sequence; Uniqueness of limit
+
+= S/MTH/302/MJC-4
+1 | First order ordinary differential equations (ODE) |  | Linear equations and equations reducible to linear form; Bernoulli equations; Existence and uniqueness theorem of Picard (Statement only); First order higher degree equations solvable for x; Y and p; Clairaut's equations and singular solution
+2 | Second and higher order linear ODE |  | General solution of homogeneous equation of second and higher order; Principle of superposition for homogeneous equations; Wronskian; Properties and applications; Non-homogeneous equations; D operator method; Euler's equations; Method of undetermined coefficients; Method of variation of parameters
+3 | Systems of linear differential equations |  | Types of linear systems; Differential operators; Operator method for linear systems with constant coefficients; Simultaneous linear equations of form 2; Total differential equations; Basic Theory of linear systems in normal form; Homogeneous linear systems with constant coefficients; Two Equations in two unknown functions; Solution by matrix method
+4 | Power series solution of a differential equation about an ordinary point |  | Solution about a regular singular point (up to second order)
+
+= S/MTH/401/MJC-5
+1 | Riemann integration |  | Inequalities of upper and lower sums; Darbaux integration; Darbaux theorem Riemann conditions of integrability; Riemann sum and definition of Riemann integral through Riemann sums; Equivalence of two Definitions; Riemann integrability of monotone and continuous functions; Properties of the Riemann integral; Definition and integrability of piecewise continuous and monotone functions; Intermediate Value theorem for Integrals; Fundamental theorem of Integral Calculus
+2 | Pointwise and uniform convergence of sequence of functions |  | Theorems on continuity; Derivability and integrability of the limit function of a sequence of functions; Series of functions; Theorems on the continuity and derivability of the sum function of a series of functions; Cauchy criterion for uniform convergence and Weierstrass M-Test
+3 | Fourier series |  | Definition of Fourier coefficients and series; Reimann Lebesgue lemma; Bessel's inequality; Parseval's identity; Dirichlet's condition; Examples of Fourier expansions and summation results for series; Power series; Radius of convergence; Cauchy Hadamard Theorem; Differentiation and integration of power series
+
+= S/MTH/402/MJC-6
+1 | Symmetries of a square |  | Definition of group; Examples of groups including permutation groups; Dihedral groups and Quaternion groups (through matrices); Elementary properties of groups; Examples of commutative and non-commutative groups; Order of an element; Order of a group; Subgroups and examples of subgroups; Necessary and sufficient condition for a nonempty subset of a group to be a subgroup
+2 | Properties of cyclic groups |  | Classification of subgroups of cyclic groups; Cycle notation for permutations; Properties of permutations; Even and odd permutations; Alternating group; Properties of cosets; Lagrange's theorem and consequences including Fermat's Little theorem
+3 | External direct product of a finite number of groups |  | Normal subgroups; Factor groups; Cauchy's theorem for finite abelian groups
+4 | Properties of homomorphism |  | Cayley's theorem; Properties of isomorphism; First; Second and Third isomorphism theorems
+
+= S/MTH/403/MJC-7
+1 | Concept of neighbourhood of a point in 𝑅 |  | Interior point; Limit point; Open set and closed set in 𝑅
+2 | Functions from ℝ to ℝ |  | Limit and continuity of real-valued functions of two or more variables; Directional derivatives; Partial derivatives; Total derivative and differentiability; Sufficient condition for differentiability; Chain rule for one and two independent parameters; Partial derivatives of higher order; Theorems on equality of mixed partial derivatives of two variables; Homogeneous functions and Euler's theorem
+3 | Multiple integral |  | Concept of upper sum; Lower sum; Upper integral; Lower-integral and double integral (no rigorous treatment is needed); Statement of existence theorem for continuous functions; Iterated or repeated integral; Change of order of integration; Triple integral; Cylindrical and spherical coordinates; Change of variables in double integrals and triple integrals
+4 | Definition of vector field |  | Gradient; Maximal and normal property of the gradient; Tangent planes; Divergence and curl; Line integrals; Applications of line integrals; Mass and work; Fundamental theorem for line integrals; Conservative vector fields
+5 | Green's theorem |  | Surface integrals; Integrals over parametrically defined surfaces; Stoke's theorem; Divergence theorem
+
+= S/MTH/404/MJC-8
+1 | Equilibrium of a particle |  | Equilibrium of a system of particles; Necessary conditions of equilibrium; Moment of a force about a point; Moment of a force about a line; Couples; Moment of a couple; Equipollent system of forces; Work and potential energy; Forces which can be omitted in forming the equations of virtual work
+2 | Centres of gravity of plane area including a uniform thin straight rod |  | Triangle; Circular arc; Semicircular area and quadrant of a circle; Centre of gravity of a plane area bounded by a curve; Centre of gravity of a volume of revolution; Flexible strings; Common catenary; Intrinsic and Cartesian equations of the common catenary; Approximations of the catenary
+3 | Kinematics and kinetics of the motion |  | Rectilinear motion under variable accelerations; Simple harmonic motion (SHM) and its geometrical representation; SHM under elastic forces; Motion under inverse square law; Motion in resisting media; Concept of terminal velocity
+4 | Motion in two dimensions |  | Expressions for velocity and acceleration in Cartesian; Polar and intrinsic coordinates; Motion in a vertical circle; Projectiles in a vertical plane and cycloidal motion
+5 | Equation of motion under a central force |  | Differential equation of the orbit; (p, r) equation of the orbit; Apses and apsidal distances; Areal velocity; Characteristics of central orbits; Planetary motion; Kepler's laws of planetary motion
+
+= S/MTH/501/MJC-9
+1 | Definition and examples of rings |  | Properties of rings; Subrings; Polynomial rings; Integral domains and fields; Subfield; Necessary and sufficient condition for a nonempty subset of a field to be a subfield; Characteristic of a ring; Ideal; Ideal generated by a subset of a ring
+2 | Ring homomorphisms |  | Properties of ring homomorphisms; Isomorphism theorems I; II and III; Correspondence theorem; Congruence on rings; One-one correspondence between the set of ideals and the set of all congruences on a ring
+3 | Divisibility in integral domains |  | Irreducible; Primes; Unique factorization domains; Principal ideal domain; Principal ideal ring; Euclidean domain; Relation between Euclidean domain and principal ideal domain; Division algorithm; Irreducible elements (specially of degree 2 and 3) in polynomial rings
+
+= S/MTH/502/MJC-10
+1 | Vector spaces |  | Subspaces; Algebra of subspaces; Quotient spaces; Linear combination of vectors; Linear span; Linear independence; Basis and dimension; Dimension of subspaces
+2 | Linear transformations |  | Null space; Range; Rank and nullity of a linear transformation; Matrix representation of a linear transformation; Algebra of linear transformations; Isomorphisms; Isomorphism theorems; Invertibility and isomorphisms; Inner product spaces
+3 | Dual spaces |  | Dual basis; Double dual; Transpose of a linear transformation and its matrix in the dual basis; Annihilators; Eigen spaces of a linear operator; Diagonalizability; Invariant subspaces and Cayley-Hamilton theorem; Project on operator and its relation with the eigenvalues of a linear operator; Minimal polynomial for a linear operator
+4 | Adjoint of a linear operator |  | Normal and self-adjoint operators; Bessel's inequality; Orthogonal complement; Orthogonal projections; Best approximation and its application to Least Squares approximation; Minimal solutions to systems of linear equations; Bilinear and quadratic forms; Diagonalisation of symmetric matrices; Second derivative test for critical point of a function of several variables
+
+= S/MTH/503/MJC-11
+1 | Introduction to Partial differential equations |  | Definitions; Solutions; Classifications; Formation of PDE; Equations of the first order; Lagrange's solution; Characteristic Cauchy Problem; General Solution; Integral surface; Method of Separation of variables for first order equations
+2 | Derivation of heat equation |  | Wave equation and Laplace equation; Classification of second order linear equations as hyperbolic; Parabolic or elliptic; Canonical forms; Reduction of second order linear equations to canonical forms; Cauchy problem; Cauchy problem of finite and infinite string; Initial boundary value problems; De Alembert's solutions
+3 | Method of separation of variables |  | Initial and boundary value problems; Solving the vibrating string problem; Solving the heat conduction problem for finite rod; Maximum-Minimum Principle; Solution of Laplace equations; Dirichlet's and Neumann Problems
+
+= S/MTH/504/MJC-12
+1 | Computational Error |  | Round-off error; Local and global truncation errors; Inerrant errors; Algorithms and convergence; Relative and Percentage error; Propagation of Error; Solution of Algebraic and Transcendental equations; Bisection method; False position method; Fixed point iteration method
+2 | Solution of System of Linear equations |  | Partial and scaled partial pivoting; Gaussian Elimination Method; Jacobi and Gauss-Seidel methods; Convergency conditions; Greatest and least eigen values and the corresponding eigen vectors by power method
+3 | Interpolation |  | Finite difference operators; Shift operator; Gregory-Newton forward and backward difference interpolations; Lagrange's interpolation; Newton's divided difference method; Extrapolation methods
+4 | First order and higher order approximation for first derivative |  | Approximation for second Derivative; Numerical integration; Newton-Cotes formula; Trapezoidal rule; Simpson's one third rule; Error analysis; Geometry
+5 | Solution of IVP |  | Euler's method; Modified Euler's method; Taylor series method; Runge-Kutta methods
+
+= S/MTH/601/MJC-13
+1 | Introduction to linear programming problem |  | Feasible Solution; Basic Feasible solution; Convex Set; Extreme points; Related theorems; Fundamental theorem of LPP; Optimality and unboundedness; Simplex algorithm; Simplex method in tableau format
+2 | Duality |  | Formulation of the dual problem; Primaldual relationships; Duality theorems; Fundamental theorem of duality; Duality and Simplex method; Dual-simplex method; Transportation problem and its mathematical formulation; North westcorner method; Algorithm for solving transportation problems
+3 | Game theory |  | Formulation of two-person zero sum games; Solving two-person zero sum games; Games with mixed strategies; Dominance Property; Graphical solution procedure; Linear programming solution of games
+
+= S/MTH/602/MJC-14
+1 | Metrics paces |  | Definition and examples; Open and closed balls; Neighbourhood; Open set; Interior of a set; Limit point of a set; Closed set; Closed set as a complement of an open set; Diameter of a set; Distance of a set from a point
+2 | Continuous mappings |  | Sequential criterion and other characterizations of continuity; Uniform continuity; Connectedness; Connected subsets of R; Compactness; Concept of compactness; Sequential compactness; Heine Borel property; Totally bounded spaces
+3 | Normed Space |  | Banach Space; Properties of Normed space; Finite dimensional spaces and subspaces; Compactness and finite dimension; Linear operators; Bounded and Continuous Linear operators; Linear Functionals; Linear operators and Functionals on Finite dimensional spaces; Normed spaces of Operators
+4 | Inner product space |  | Hilbert Space; Properties of Inner product space; Orthogonal complements and Direct sums; Orthonormal sets and sequences; Series related to Orthonormal sequences and sets; Total orthonormal sets and sequences; Functionals on Hilbert space; Hilbert-Adjoint operators; Self-adjoint
+
+= S/MTH/603/MJC-15
+1 | Probability axioms |  | Real random variables (discrete and continuous); Cumulative distribution functions and its properties; Probability mass/density functions; Mathematical expectation; Moments; Moment generating function; Characteristic function; Mean; Variance and moments
+2 | Joint cumulative distribution function and its properties |  | Joint probability density functions; Marginal and conditional distributions; Expectation of functions of two random variables; Conditional expectations; Independent random variables; Bivariate normal distribution; Correlation coefficient; Joint moment generating function (jmgf) and calculation of covariance (from jmgf); Linear regression for two variables
+3 | Asymptotic distributions |  |
+4 | Random Samples |  | Population; Standard error; Sampling Distributions of sample mean and sample variance; Sampling from the normal distributions; Chi-square; T and F-distributions; Estimation of parameters; Point and Interval estimations; Unbiased and consistent estimator
+
+= S/MTH/604/MJC-16
+1 | Complex field, Geometric representation |  | Argand plane; Properties of complex numbers; Regions in the complex plane; Points at infinity; Stereographic Projection; Functions of complex variables; Limits; Limits involving the point at infinity; Continuity; Theorems on limits and continuity
+2 | Contours |  | Contour integrals and its examples; Upper bounds for moduli of contour integrals; Cauchy- Goursat theorem (without proof); Simply and Multiply connected domains; Cauchy integral formula (without proof) and its consequences; Liouville's theorem
+3 | Convergence of sequences and series |  | Taylor's series (statement only) and its applications; Isolated singularity; Removable singularity; Essential singularity; Poles; Zeros of an analytic function of order n
+4 | Residues |  | Cauchy's Residue theorem (statement only); Residues at poles; Applications of Residues in contour integration; Conformal mapping and its basic concept; Basic concept of Mobius Transformation; Cross ratios
+
+= S/MTH/701/MJC-17
+1 | Functions of Bounded Variation and their properties |  | Variation function; Riemann-Stieltjes integration; Necessary and sufficient conditions of RS integrability; Some basic theorems; RS Integral as limit of a sum; RS integral to Riemann integration; Mean value theorem; Integration by parts and their applications
+2 | Lebesgue outer measure |  | Measurable sets and their properties; Cantor's Set; Borel sets; Existence of non-measurable sets; Lebesgue measure
+3 | Measurable functions and their properties |  | Continuity and measurability; Monotonocity and measurability; Sequence of measurable functions; Operation on collection of measurable functions; Pointwise limit of a sequence of measurable functions; Measurability of Supremum and Infimum; Egoroff's theorem; Applications of Lusin Theorem
+4 | Simple and Step Functions |  | Lebesgue integral of simple and step functions; Lebesgue integral of a bounded function over a set of finite measure; Lebesgue integral of non-negative function; Fatou's Lemma; Monotone Convergence Theorem and its consequences; General Lebesgue integral; Definition and examples; Dominated Convergence Theorem (statement only); Bounded Convergence Theorem (statement only)
+
+= S/MTH/702/MJC-18
+1 | Automorphism |  | Inner automorphism; Automorphism groups; Automorphism groups of finite and infinite cyclic groups; Applications of factor groups to automorphism groups; Characteristic subgroups; Commutator subgroup and its properties
+2 | Properties of external direct products |  | Internal direct products; Fundamental Theorem of finite abelian groups; Invariant factors; Elementary divisors
+3 | Orbits |  | Stabilizers and kernels; Generalized Cayley's theorem; Extended Cayley's theorem; Index theorem; Burnside theorem; Groups acting on themselves by conjugation; Class equation; P-groups; Cauchy's theorem
+4 | Polynomial rings |  | Division algorithm and consequences in polynomial rings; Results regarding various domains in polynomial rings; Irreducibility in polynomial rings; Eisenstein criterion; Ring embedding and quotient field
+5 | Fields as quotients of a Polynomial ring with the help of an irreducible elements |  | Prime subfield; Extension of fields; Simple extensions; Algebraic and transcendental extensions; Construction of finite fields with 𝑝 elements
+
+= S/MTH/703/MJC-19
+1 | The Laplace transforms & its inversions |  | Definitions; Some important properties of Laplace transform of derivatives and integrals; Laplace transforms of some special functions; Definition and Uniqueness theorem of inverse Laplace transform; Laplace Inversion of some elementary functions; Some properties of inverse Laplace transform; Inverse Laplace transform of derivatives and integrals; Convolution property; Evaluation of integrals; Application of Laplace Transforms
+2 | Fourier Series and Integrals |  | Basic concept of Fourier series; Complex form of Fourier series; Fourier integral including its complex form; Fourier transforms; Including sine and cosine transforms convolution theorem; Parseval's identity for Fourier integrals; Relations between Fourier and Laplace transforms; Solution of simple partial differential equations by means of Fourier transforms
+3 | Linear Integral Equations-Definition and classification |  | Conversion of initial and boundary value problems to an integral equation; Eigen values and Eigen functions; Solution of homogenous; Fredholm integral equations second kind with separable kernels; Solution of general Fredholm integral equation of second kind with separable kernels; Resolvent kernels and its results; Conditions of uniform convergence and uniqueness of series solution; UG Mathematics Syllabus
+
+= S/MTH/704/MJC-20
+1 | Dynamics of a system of particles |  | Basic concepts; Centroid; Linear momentum; Angular momentum kinetic energy; Potential energy; Work; Power; Conservative system of forces; Use of centroid; Motion relative to the centroid
+2 | Introduction to rigid body dynamics |  | Moments and product of inertia; Basic concepts; Radius of gyration; Parallel and perpendicular axis theorems; Momental ellipsoid; Equimomental surface; Inertia matrix; Principal axes; Principal moments of inertia; Motion about a point and about fixed axesangular momentum
+3 | Lagrangian Formulation |  | Generalized co-ordinates; Geometrical equations; Holonomic and non holonomic systems; Configuration space; Lagrange's equations using D'Alembert's Principle for a holonomic conservative system

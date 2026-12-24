@@ -1,0 +1,157 @@
+# Units and topics of the papers of bku-computer-science. See ../README.md for the format.
+
+= CSC/101/MJC-01
+1 | Introduction to Programming with C |  | History of C; Overview of Procedural Programming and Object-Orientation Programming; Compiling and Executing Simple Programs in C
+2 | Data Types |  | Variables; Operators and Basic I/O; Declaring; Defining and Initializing Variables; Scope of Variables; Keywords; Casting of Data Types; Operators (Arithmetic, Logical and Bitwise)
+3 | Expressions |  | Conditional Statements and Iterative Statements; Understanding Operators Precedence in Expressions; Conditional Statements (if construct, switchcase construct); Understanding syntax and utility of Iterative Statements (while, do-while, and for loops); Use of break and continue in Loops
+4 | Functions and Arrays |  | Utility of functions; Call by Value; Call by Reference; Functions returning value; Void functions; Inline Functions; Return data type of functions; Functions parameters; Differentiating between Declaration and Definition of Functions; Command Line Arguments/Parameters in Functions
+5 | Derived Data Types (Structures and Unions) |  | Understanding utility of structures and unions; Declaring; Initializing and using simple structures and unions; Manipulating individual members of structures and unions; Array of Structures; Individual data members as structures; Passing and returning structures from functions; Structure with union as members; Union with structures as members
+6 | Pointers in C |  | Understanding a Pointer Variable; Simple use of Pointers (Declaring and Dereferencing Pointers to simple variables); Pointers to Pointers; Pointers to structures; Problems with Pointers; Passing pointers as function arguments; Returning a pointer from a function; Passing arrays to functions; Pointers vs. References; Declaring and initializing references
+7 | Memory Allocation in C |  | Differentiating between static and dynamic memory allocation; Use of malloc; Calloc and free functions; Storage of variables in static and dynamic memory allocation
+8 | File I/O |  | Preprocessor Directives; Opening and closing a file; Reading and writing Text Files; Get(); Read() and write() functions; Random access in files; Understanding the Preprocessor Directives; Macros
+
+= CSC/201/MJC-02
+1 | Basic concepts |  | Recursive algorithms; Data; Abstraction; Performance analysis; Linear and Non Linear data structures; Singly Linked Lists-Operations; Concatenating; Circularly linked lists-Operations for Circularly linked lists; Doubly Linked Lists- Operations; Representation of single
+2 | Stack |  | Definition and Operations; Array and Linked Implementations; Applications; Valid Expression Checking (Parenthesis matching); Reversal of string; Infix to Postfix Conversion; Postfix Expression Evaluation; Recursion Implementation
+3 | Queue |  | Definition and Operations; Array and Linked Implementations; Applications; Circular Queues; Insertion and Deletion Operations; Dequeue (Double Ended Queue); Introduction
+4 | Sorting Methods |  | Bubble; Insertion; Selection; Comparison of Sorting Methods; Searching Methods; Linear and Binary
+5 | Trees, Representation of Trees, Binary tree, Properties of Binary Trees |  | Trees; Representation of Trees; Binary tree; Properties of Binary Trees; Representations- Array and Linked Representations; Binary Tree Traversals; Threaded Binary Trees; Binary Search tree; Creation; Insertion
+
+= CSC/301/MJC-03
+1 | Introduction |  | Logic gates; Boolean algebra; Combinational circuits; Sequential circuits; Registers; Counters and memory units
+2 | Data Representation and Basic Computer Arithmetic |  | Number systems; Complements; Fixed and floating point representation; Character representation; Addition; Subtraction; Magnitude comparison; Multiplication and division algorithms for integers
+3 | Basic Computer Organization and Design |  | Computer registers; Bus system; Instruction set; Timing and control; Instruction cycle; Memory reference; Input -output and interrupt; Interconnection Structures; Bus Interconnection design of basic computer
+4 | Central Processing Unit |  | Register organization; Arithmetic and logical micro-operations; Stack organization; Micro programmed control; Instruction formats; Addressing modes; Instruction codes; Machine language; Assembly language; Input output programming
+5 | Memory Organization |  | Cache memory; Associative memory; Mapping
+6 | Input-Output Organization |  | Input / Output; External Devices; I/O Modules; Programmed I/O; Interrupt-Driven I/O; Direct Memory Access; I/O Channels
+
+= CSC/302/MJC-04
+1 | Object-Oriented Programming Overview |  | Principles of Object-Oriented Programming; Defining & Using Classes; Controlling Access to Class Members; Class Constructors; Method Overloading; Class Variables & Methods; Objects as parameters; Final classes; Object class; Garbage Collection
+2 | Introduction to Java |  | Java Architecture and Features; Understanding the semantic and syntax differences between C++ and Java; Compiling and Executing a Java Program; Variables; Keywords Data Types; Operators (Arithmetic, Logical and Bitwise) and Expressions; Comments; Doing Basic Program Output; Decision Making Constructs (conditional statements and loops) and Nesting
+3 | Arrays, Strings and I/O |  | Creating & Using Arrays (One Dimension and Multi-dimensional); Referencing Arrays Dynamically; Java Strings; Java String class; Creating & Using String Objects; Manipulating Strings; String Immutability & Equality; Passing Strings To & From Methods; String Buffer Classes; Simple I/O using System
+4 | Inheritance, Interfaces, Packages |  | Inheritance; (Single Level and Multilevel, Method Overriding, Dynamic, Abstract Classes); Interfaces and Packages; Extending interfaces and packages; Package and Class Visibility; Wrapper Classes
+5 | Exception Handling, Threading |  | Exception types; Uncaught exceptions; Throw; Built-in exceptions; Creating your own exceptions; Multithreading; Thread class and Runnable interface; Creating single and multiple threads; Thread prioritization; Synchronization and communication
+6 | Applets and Event Handling |  | Java Applets; Introduction to Applets; Writing Java Applets; Incorporating Images & Sounds; Event Handling Mechanisms; Listener Interfaces; Adapter and Inner Classes
+
+= CSC/401/MJC-05
+1 | Floating point representation and computer arithmetic |  | Significant digits; Errors; Round-off error; Local truncation error; Global truncation error; Order of a method; Convergence and Terminal conditions; Efficient computations
+2 | Bisection method, Secant method, Regula−Falsi method Newton−Raphson |  | Method; Gauss elimination method (with row pivoting) and Gauss−Jordan method; Iterative methods; Jacobi and Gauss-Seidel iterative methods Interpolation; Lagrange's form and Newton's form
+3 | Finite difference operators, Gregory Newton forward and backward differences |  | Interpolation, Piecewise polynomial interpolation; Linear interpolation; Cubic spline interpolation (onlymethod); Numerical differentiation; First derivatives and second order derivatives; Richardson Extrapolation
+4 | Numerical integration |  | Trapezoid rule; Simpson's rule (only method); Newton−Cotes openformulas
+5 | Extrapolation methods |  | Romberg integration; Gaussian quadrature; Ordinary differential equation; Euler's method; Modified Euler's methods; Heun method and Midpoint method
+
+= CSC/402/MJC-06
+1 | Introduction |  | Characteristics of Database Approach; Data Models; Database System Architecture and Data Independence
+2 | Entity Relationship (ER) Modeling |  | Entity Types; Relations; Constraints
+3 | Relational Data Model |  | Relational Model Concepts; Relational Constraints; Relational Algebra; SQL Queries
+4 | Database Design |  | Mapping ER model to relational database; Functional dependencies; Lossless decomposition; Normal forms (up to BCNF)
+5 | Transaction Processing |  | ACID properties; Concurrency control
+6 | File Structure and Indexing |  | Operations on File; Unordered and Ordered Records; Overview of File Organizations; IndexingStructures for Files; B and B rees
+
+= CSC/403/MJC-07
+1 | Introduction to Computer Networks |  | Network definition; Network topologies; Network classifications; Network protocol; Layered network architecture; Overview of OSI reference model; Overview of TCP/IP protocol suite
+2 | Data Communication Fundamentals and Techniques |  | Analog and digital signal; Data-rate limits; Digital to digital line encoding schemes; Pulse code modulation; Parallel and serial transmission; Digital to analog modulation; Multiplexing techniques- FDM; Transmission media
+3 | Networks Switching Techniques and Access mechanisms |  | Circuit switching; Packet switchingconnectionless datagram switching; Connection-oriented virtual circuit switching; Dial-up modems
+4 | Data Link Layer Functions and Protocol |  | Error detection and error correction techniques; Data-link controlframing and flow control; Error recovery protocolsstop and wait ARQ; Go-back-n ARQ; Point to Point Protocol on Internet
+5 | Multiple Access Protocol and Networks |  | CSMA/CD protocols; Ethernet LANS; Connecting LAN and back-bone networksrepeaters; Hubs; Switches; Bridges; Router and gateways
+6 | Networks Layer Functions and Protocols |  | Routing; Routing algorithms; Network layer protocol of Internet- IP protocol; Internet control protocols
+7 | Transport Layer Functions and Protocols |  | Transport serviceserror and flow control; Connection establishment and releasethree way handshake
+8 | Overview of Application layer protocol |  | Overview of DNS protocol; Overview of WWW &HTTP protocol
+
+= CSC/404/MJC-08
+1 | Introduction |  | Basic OS functions; Resource abstraction; Types of operating systems–multiprogramming systems; Batch systems; Time sharing systems; Operating systems for personal computers & workstations; Process control & real time systems
+2 | Operating System Organization |  | Processor and user modes; Kernels; System calls and system-programs
+3 | Process Management |  | System view of the process and resources; Process abstraction; Process hierarchy; Threads; Threading issues; Thread libraries; Process Scheduling; Non-pre-emptive and pre-emptive scheduling algorithms; Concurrent and processes; Critical section
+4 | Memory Management |  | Physical and virtual address space; Memory allocation strategies –fixed and variable partitions; Paging; Segmentation; Virtual memory
+5 | File and I/O Management |  | Directory structure; File operations; File allocation methods; Device management
+6 | Protection and Security |  | Policy mechanism; Authentication; Internal access Authorization
+
+= CSC/501/MJC-09
+1 | Introduction |  | O Sets; Finite and Infinite sets; Uncountably Infinite Sets; O Functions; Relations; Properties of Binary Relations; Closure; Partial Ordering Relations; O counting; Pigeonhole Principle
+2 | Growth of Functions |  | O Asymptotic Notations; O Summation formulas and properties; Bounding Summations; O Approximation by Integrals
+3 | Recurrences |  | O Recurrence Relations; Generating functions; Linear Recurrence Relations with constant coefficients and their solution; Substitution Method; O Recurrence Trees o Master Theorem
+4 | Graph Theory |  | O Basic Terminology; Models and Types; Multigraphs and weighted graphs; O Graph Representation; Graph Isomorphism; Connectivity; Euler and Hamiltonian Paths and Circuits; Planar Graphs; Graph Coloring; O Trees
+5 | Propositional Logic |  | O Logical Connectives; Well-formed Formulas; Tautologies; Equivalences; Inference Theory
+
+= CSC/502/MJC-10
+1 | Introduction |  | O Basic elements of Computer graphics; Applications of Computer Graphics
+2 | Graphics Hardware |  | O Architecture of Raster and Random scan display devices; Input/output devices
+3 | Fundamental Techniques in Graphics |  | O Raster scan line; Circle and ellipse drawing; Thick primitives; Polygon filling; Line and polygon o clipping algorithms; Vanishing points
+4 | Geometric Modeling |  | O Representing curves & Surfaces
+5 | Visible Surface determination o Hidden surface elimination |  |
+6 | Surface rendering |  | O Illumination and shading models; Basic colour models and Computer Animation
+
+= CSC/503/MJC-11
+1 | JavaScript |  | O Data types; Operators; Functions; Control structures; Events; Event handling
+2 | JDBC |  | O JDBC Fundamentals; Establishing Connectivity and working with connection interface; O Working with statements; Creating and Executing SQL Statements; O Working with Result Set Objects
+3 | JSP |  | JSP Processing; JSP Application Design with MVC; O The Problem with Servlets; Environment; O Implicit JSP Objects; Conditional Processing; Displaying Values; O Using an Expression to Set an Attribute; Declaring Variables and Methods
+4 | Java Beans |  | O Java Beans Fundamentals; JAR files; Introspection; Developing a Simple Bean; Connecting to DB
+
+= CSC/504/MJC-12
+1 | Introduction |  | O The Evolving Role of Software; Software Characteristics; Changing Nature of Software o Software Engineering; Program versus Software; Understanding software as a Layered Technology
+2 | Software Process Models |  | O Models
+3 | Requirement Analysis |  | O Software Requirement Analysis; Initiating Requirement Engineering Process; Requirement Analysis and Modeling Techniques; Flow Oriented Modeling; O Need for SRS; Characteristics; Components for SRS
+4 | Software Project Management o Basic Concepts |  | O COCOMO Model
+5 | Risk Management |  | O Software Risks; Types with examples; Risk Identification; Risk Projection and Risk Refinement; RMMM Plan
+6 | Quality Management |  | O Quality Concepts; Software Quality Assurance; Software Review; Metrics for Process and Project
+7 | Design Engineering |  | O Design Concepts; Architectural Design Elements; Software Architecture; O Modeling Component Level Design
+8 | Capability Maturity Models o CMM and CMMI |  |
+9 | Testing Strategies |  | O Software Testing Fundamentals; O Strategic Approach to Software Testing; O Test Strategies for Conventional Software; Validation Testing; System testing; Black-Box Testing; White-Box Testing and their type; Integrated Testing; Mutation Testing; Path testing
+
+= CSC/601/MJC-13
+1 | Introduction |  | O Basic Design and Analysis techniques of Algorithms; Correctness of Algorithm
+2 | Algorithm Design Techniques |  | O Iterative techniques; Divide and Conquer; Dynamic Programming; Greedy Algorithms
+3 | Sorting and Searching Technique |  | O Various sorting techniques; Bubble Sort; Insertion Sort; Selection Sort; Merge Sort; O Advanced Sorting techniques; Heap Sort; Quick Sort; O Sorting in Linear Time; Bucket Sort
+4 | Lower Bounding Techniques |  | O Decision Trees
+5 | Balanced Trees |  | O AVL Tree; Red-Black Trees
+6 | Advanced Analysis Technique o Amortized analysis |  |
+7 | Graphs |  | O Graph Algorithms; Breadth First Search; Depth First Search; Minimum Spanning Trees
+8 | String Processing |  | O String Matching; KMP Technique
+9 | Computational Complexity |  | NP-complete; NP-hard
+
+= CSC/602/MJC-14
+1 | Languages |  | O Alphabets; String; Language; Basic Operations on Language; Concatenation; Kleene Plus and Kleene Star
+2 | Finite Automata and Regular Languages o Regular Expressions, Transition Graphs |  | O Finite Automata; Without output (NFA, DFA)
+3 | Context-Free Languages |  | O Context-Free Grammars; Parse Trees; Properties of Context-Free Languages
+4 | Turing Machines and Models of Computation |  | O RAM; Turing Machine as a model of computation; Universal Turing Machine o Language acceptability; Decidability; Halting Problem o Recursively Enumerable and Recursive Languages; Un-decidable problems
+
+= CSC/603/MJC-15
+1 | Introduction |  | O Security Attacks; Cyber Criminals; Security Services; Security Mechanisms
+2 | Cryptographic Techniques |  | O Classical Ciphers; Transposition Ciphers; Confusion; Diffusion; Symmetric; Asymmetric Cryptography; O DES; Modes of DES; Uses of Encryption; Discrete Logarithm
+3 | Program Security |  | O Secure programs; Malicious program and code; Virus; Trap doors; Salami attacks
+4 | Threats in OS |  | O Memory and Address Protection; Access Control; File Protection; User Authentication
+5 | Database Security |  | O Requirements; Reliability; Integrity; Sensitive Data; Inference; Multilevel Security
+6 | Security in Networks |  | O Threats in Networks; Security Controls; Firewalls; Intrusion Detection Systems; Secure Emails
+
+= CSC/604/MJC-16
+1 | Problem Characteristics and Searching Techniques o Problem characteristics and its variations |  | O Production Systems; Control Strategies; Breadth-First Search; Depth-First Search; O Hill Climbing and its variations; O Heuristic Search Techniques; Best First Search; Min-Max; Alpha-Beta pruning; O Means-End Analysis
+2 | Knowledge Representation |  | O Conceptual Level Knowledge; Predicate Logic; Resolution Principle; Unification; Semantic Nets; O Inferencing; Forward and Backward Chaining; O Frames and Scripts; Production Rules; Conceptual Graphs
+3 | Dealing with Uncertainty and Inconsistencies o Non-Monotonic Reasoning |  | O Probabilistic Reasoning; Bayesian Probabilistic Inference; O Fuzzy Logic
+4 | Introduction to Natural Languages |  | O Parsing Techniques; Context-Free and Transformational Grammars; Recursive and Augmented Transition Nets
+5 | Programming Language |  | Logic (PROLOG)
+
+= CSC/701/MJC-17
+1 | Introduction to ML |  | Types of learning; Supervised; Unsupervised and Reinforcement Learning; Applications; Data preprocessing; Cross-validation
+2 | Regression |  | Linear regression; Gradient descent; Polynomial regression; Over-fitting and Under-fitting; Regularization; NOVA; T-test; Evaluation metrics
+3 | Classification |  | Logistic regression; Naive Bayes; Decision Tree; Random Forest; ROC curve
+4 | Unsupervised Learning |  | K-Means; Hierarchical clustering; Association rule mining
+5 | Neural Networks |  | Perceptron; Activation functions; Back propagation; Bias-variance trade-off; Deep learning; Generative AI
+
+= CSC/702/MJC-18
+1 | Introduction |  | Language processors; Compiler phases; Bootstrapping
+2 | Lexical Analysis |  | Tokens; Regular expressions; Finite automata; Lexical analyzer design
+3 | Syntax Analysis |  | Parse trees; Recursive descent; Shift-reduce; LR parsing (conceptual)
+4 | Semantic Analysis |  | Symbol table; Type checking; Syntax-directed translation; Three address code
+5 | Code Optimization |  | Basic blocks; Control flow graph; Peephole optimization; Loop optimization; Register allocation
+
+= CSC/703/MJC-19
+1 | Introduction to Operational Research (OR) |  | Origin & Development; Different Phases of OR study; Methodology; Scope and Limitations; Applications
+2 | Linear Programming |  | Linearly independent / dependent vectors; Basis; Convex sets; Extreme points; Graphical method; Simplex method; Artificial variable techniques; Two Phase Method; Charnes big; M Method
+3 | Duality |  | Definition of the dual problem; Primal; Dual relationships; Economic Interpretation of Duality; Dual simplex Method
+4 | Sensitivity analysis |  | Changes in cost and resource vector
+
+= CSC/704/MJC-20
+1 | Microprocessor architecture |  | Internal architecture; System bus architecture; Memory and I/O interfaces; Addressing Modes
+2 | Microprocessor programming |  | Register Organization; Instruction formats; Assembly language programming
+3 | Interfacing |  | Memory address decoding; Cache memory and cache controllers; I/O interface; Keyboard; Display; Timer; Interrupt controller; DMA controller; Video controllers; Communication interfaces
+4 | Migration to 8086 |  | Microprocessor; Limitations of 8085

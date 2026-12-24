@@ -1,0 +1,55 @@
+= Y1-1
+1 | Physics and Biophysics |  | Force and motion; Heat; Light; Sound; Electricity; Stress and strain, laws of elasticity; Surface tension; Viscosity; Electromagnetism; Maxwell's equations; Density; Resistance; X-ray; Cathode rays; Crystal structure
+2 | Chemistry and Biochemistry |  | Atom and molecule; Valency and chemical bonding; Catalyst; Mechanism of organic reaction; Ionic equilibrium; Electrochemistry; Polymers; Colloids; Nuclear chemistry and thermodynamics; Chemical kinetics; Water treatment; Transition metal chemistry; Metabolism of carbohydrates, protein and fat
+3 | Human Anatomy |  | Human skeleton; Central nervous system, cranial nerves and autonomic nervous system; Heart and circulatory system; Respiratory system; Abdominal and pelvic viscera
+4 | Physiology |  | Respiratory system; Cardiovascular system; Gastrointestinal system; Endocrine system
+5 | Pharmacology |  | Routes of administration; Toxicity, drug allergy and idiosyncrasy; Analgesics and antipyretics; Sedatives and narcotics; Anaesthetics; Stimulants and psychotherapeutics; Drugs acting on the cardiovascular system; Drugs acting on the respiratory system; Antibiotics and chemotherapeutic agents; Hormones; Drugs acting on the gastrointestinal system; Immunomodulators; Vitamin D, calcium and iron; Heavy metals and antagonists; Muscle relaxants; Drug abuse, dependence and addiction
+= Y1-2
+1 | Basic Nursing |  | Care of unconscious, ventilated and post-operative patients; Infection and sterility, hand washing; Tubes and chest drain; Monitoring of pulse, temperature, blood pressure, respiration and consciousness; Cleaning of instruments; AMBU bag; IV cannula, IV fluids and glucometer; Cardiac arrest; Cardiopulmonary resuscitation; Basic life support
+2 | Environmental Sciences |  | 
+= Y1-3
+1 | Basic Surgery |  | Surgical instruments and their use; Cleaning and sterilization of instruments; Sutures; Diathermy; Haemostasis; Layout of instruments; Positions; Counting of instruments; Sterilization and draping of the surgical area; Types of abdominal incision
+2 | Basic general surgical procedures |  | Appendicectomy; Hernioplasty and herniorrhaphy; Phimosis; Cholecystectomy; Abscess drainage; Fistula and fissure; Types of fractures
+3 | Introduction to Obstetrics and Gynaecology |  | Maternal and child health care; Neonatal care; Vaccination; Normal pregnancy and delivery; Caesarean section; Hysterectomy
+= Y1-4
+1 | Basic Anaesthesia |  | General anaesthesia; Drugs of general anaesthesia; Regional anaesthesia; Local anaesthetics; Monitoring during anaesthesia; Fasting guidelines for elective surgery; Drugs used in the operation theatre and critical care unit; Consent for surgery and anaesthesia
+2 | General Medicine |  | Diseases of the respiratory system; Diseases of the GI system and hepato-biliary disorders; Diseases of the kidney; Haematological diseases; Endocrine and metabolic diseases; Nutritional diseases; Connective tissue diseases; Infectious diseases; Diseases due to environmental factors; Cardiology
+= Y2-1
+1 | Microbiology |  | General microbiology; Infection control; Medical bacteriology; Medical virology; Medical parasitology; Medical mycology; Laboratory diagnosis of infections; Vaccines
+2 | Haematology |  | Blood cells; Haemoglobin; Blood transfusion and blood group; Coagulation and coagulopathy; Polycythaemia; Haematological malignancies; Neutropenia and agranulocytosis; Leukocyte disorders; Haemophilia; Bleeding time and clotting time
+3 | Pathology |  | Inflammation; Abscess; Necrosis; Systemic pathology; Cytopathology; Histopathology technique; Benign and malignant tumours; Biopsy
+= Y2-2
+1 | Obstetrics |  | Diagnosis of pregnancy; Obstetrical examination; Antenatal care; Preconceptional counselling; Assessment of fetal well-being; Post natal care; Puerperium and its problems; Haemorrhage in early pregnancy; Multiple pregnancy; Polyhydramnios and oligohydramnios; Hypertensive disorders in pregnancy; Antepartum haemorrhage; Medical and surgical disorders; Preterm labour; Rh negative pregnancy; Family planning; Safe motherhood
+2 | Gynaecology |  | Examination of patients; Leucorrhoea; Pruritus vulvae; Lump in the abdomen; Prolapse; Menstrual disorders; Carcinoma cervix; Post-menopausal bleeding; Pelvic pain and low back ache
+3 | Paediatrics |  | Growth and development of a child; High-risk pregnancy; Neonatal and maternal infections; Maternal diseases; Community health programmes and immunization; Cerebral palsy; Muscular dystrophy; Meningomyelocele; Still's disease; Acute CNS infection; Normal diet for newborn and child; Lung infection; Acute paediatric distress syndrome; Neonatal and paediatric cardiovascular problems
+= Y2-3
+1 | ECG |  | Definition and indication; ECG machine; Monitoring; Reading an ECG report; Arrhythmias; Myocardial infarction; Hypertension
+2 | Blood transfusion |  | Blood grouping; Storage; Administration
+3 | Fluid and electrolyte |  | Composition of body fluids; Balance and replacement; Water, sodium and potassium balance; I.V. fluids; I.V. cannulation
+4 | Blood conservation |  | Medical blood conservation technique; Preoperative technique; Intraoperative technique; Postoperative technique
+= Y2-4
+1 | Care of ventilators |  | Care of a patient on ventilator; Placement of tube; Cuff pressure; Suctioning; Humidification; Chest physiotherapy; Ventilator settings; Monitoring of ventilator parameters
+2 | Maintenance of machines |  | Ventilators; CPAP and BiPAP machines; Infusion and syringe pumps; Monitors; Echo machine; ABG machine; Defibrillator
+3 | Suction machine |  | Description; Function; Utilization
+4 | Monitoring device |  | Description; Function; Utilization
+5 | Sterilization technique and CSSD |  | Wet heat; Dry heat; Filtration; Solvents; Radiation
+= Y3-1
+1 | Ophthalmology |  | Anatomy of the eye; Embryology of the eye; Visual pathways; Motor mechanism; Physiology of vision, colour vision and accommodation; Binocular vision; Intraocular pressure; Optics and ophthalmic equipment; Aqueous humour; Corneal transparency; Tear circulation; Blood aqueous barrier
+2 | ENT |  | Anatomy and physiology of ear, nose and throat; Generation and reception of speech; Radiographic anatomy; Bacteriology; Allergy and rhinitis; Haematology; Anaesthesia for otolaryngology; Drugs used in ENT; Audiometric tests; Vestibular tests; Evoked response audiometry
+3 | Psychiatry |  | Psychiatric history and mental state examination; Anxiety and mood disorders; Major functional psychoses and schizophrenia; Substance-related disorders; Psychiatric emergencies; Assessment of suicidal risk; Disorders of pregnancy and the puerperium; Grief reactions; Psychological dysfunction in children and adolescents; Disorders of the elderly and dementia; Personality disorders; Psychotherapy; Psychotropic drugs
+4 | Orthopaedics |  | Introduction to orthopaedics; Sprains and muscle strains; Fractures and dislocations; Upper limb fractures; Lower limb fractures; Spinal fractures; Amputations; Bone and joint infections; Bone and joint tumours; Chronic arthritis; Congenital deformities; Peripheral nerve injuries; Poliomyelitis; Leprosy
+= Y3-2
+1 | Investigations |  | Collection of specimens and culture; Blood tests; Coagulation disorders; Red cell indices; Blood urea, creatinine and protein
+2 | Diseases: diagnosis and management |  | Typhoid; Urinary tract infection; Tuberculosis; Obstructive jaundice; Haematemesis and haematuria; Diabetes; Septic shock
+3 | Basics of imaging |  | X-ray; Ultrasonography; Doppler study; CT scan; PET scan; MRI; Angiography; Echocardiography
+= Y3-3
+1 | Community Health |  | Concept and dimensions of health; Determinants of health; Community health indicators; Primary health care and health centres; Health information system; Non-governmental agencies; Community nutrition programmes; Strategies for community health
+2 | Research Methodology |  | Meaning and methods of research; Data collection; Sampling; Measurement and scaling techniques; Presentation of data
+= Y3-4
+1 | Introduction to Hospital Administration |  | Roles in a hospital; Overview of health services; Types of hospital
+2 | Principles of Organizational Management |  | Culture, values and mission; Organizational structure; Planning and controlling
+3 | Clinical Services |  | Clinical departments and services; Types of doctors; Head of the department; Medical audit; Medical negligence and litigation
+4 | Patient Services |  | Reception and help desk; Patient facilities; Public relations
+5 | Managing Support Services |  | Laundry, catering, cleaning and CSSD; Transport, security and materials
+6 | Hospital Information Systems |  | Information requirements; Reporting systems; Early warning systems; Computerized systems
+7 | Medical Ethics and Consumer Protection Act |  | Structure of the Indian judicial system; Medico-legal cases; Law of contract; Medical negligence; Liabilities and compensation; Consumer Protection Act 1986; Consent; Case studies

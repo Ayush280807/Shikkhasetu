@@ -1,0 +1,154 @@
+# Units and topics of the papers of bku-commerce. See ../README.md for the format.
+
+= C/BCOM/101/MJC-1
+1 | Basic Concepts of Accounting and Accounting Process |  | Bases; Functions; Advantages and disadvantages of accounting; Cash basis and accrual basis of accounting- Recording of transaction; Journal; Ledger and preparation of Trial Balance Accounting for capital expenditure; Revenue expenditure and deferred revenue expenditure; Accounting for contingent assets and contingent liabilities; Different types of errors and their rectifications
+2 | Final Accounts of trading concerns (Sole Proprietary and Partnership Firms) | 8 | Preparation of Manufacturing Account; Trading and Profit & Loss Account; Preparation of Balance Sheet; Accounting of Non-profit seeking Concerns; Preparation of final accounts of non-trading concerns
+3 | Bank Reconciliation Statement |  | Meaning; Causes; Importance; Process of preparation (Direct and Amendment method)
+4 | Depreciation Accounting |  | Concept and causes of depreciation; Different Methods of charging depreciation; Computation and accounting treatment of depreciation; Change in depreciation methods with perspective and retrospective effect
+5 | Accounting for Bills of Exchange |  | Concepts; Difference between bills of exchange and promissory notes; Difference between bills of exchange and cheque; Issue and acceptance of bills; Dishonour and renewal of bills; Bills for accommodation
+6 | Accounting from Incomplete Records |  |
+7 | Accounting for Special Transactions |  | Consignment Accounting-Concept features; Difference with sales; Agent and agency commission; Valuation of unsold stock; Recording in the books of consignor and consignee; At cost and invoice price; Joint Venture Accounting- Concept; Joint Venture v/s Consignment; Accounting treatment under different methods; Settlement of accounts between the joint venturers
+
+= C/BCOM/201/MJC-2
+1 | Partnership Accounts |  | Partnership-I; Accounting treatment on admission of new partner; Retirement of partner; Death of partner; Treatment of goodwill; Change in profit sharing ratio; Partnership-II; Accounting for dissolution of partnership firm; Insolvency of partners (Application of Garner vs. Murray Rule); Piecemeal distribution
+2 | Sectional Balancing System and Self balancing system | 4 |
+3 | Departmental and Branch Accounts (excluding foreign branch) | 10 |
+4 | Royalty Accounts (including sub-lease) | 8 |
+5 | Hire Purchase and Installment Payment System | 10 | (including partial and complete repossession)
+6 | Accounting for Voyage | 4 |
+7 | Accounting for Goods on Sale or Return | 4 |
+
+= C/BCOM/301/MJC-3
+1 | Introduction |  | Evolution of Cost Accounting; Concepts of Cost; Costing; Cost Accounting; Cost Accountancy; Cost Unit; Cost Centre; Costing methods and costing techniques; Features; Utility
+2 | Cost Classification and Analysis |  | Various types of classification of costs; Main elements of cost (Direct Material, Direct Labour, Chargeable Exp. and Overheads); Preparation of Estimates and Fixation of Selling prices; Cost Sheet and Manufacturing Account (including preparation of these statements)
+3 | Materials |  | Receiving; Inspection; Acceptance; Return; Transfer etc. of Material and related Documents; Stores organization and Stores Routine Purchase; Cost of Material; Issue of Materials and related Documents; Various methods of Pricing (FIFO, Weighted Average); Stores Records (Bin Card, Stores Ledger)
+4 | Labour |  | Introduction; Recruitment; Various Methods of Remuneration; Various Incentive Schemes (Incentives); Calculation of wages; Accounting Treatment and Control of Labour Costs; Labour Turnover; Meaning; Causes; Effects and methods
+5 | Overheads |  | Definitions and classification; Various Sources of Collection; Various Methods of Grouping and Codification; Allocation; Apportionment (Various Principles, Bases and Rates); Under and Over Absorptions (reasons, treatment in Cost Accounting and measures to avoid); Control of Overheads; Factory Overhead; Departmentalization; Primary Distribution
+
+= C/BCOM/302/MJC-4
+1 | Issue and redemption of preference shares, Issue of Bonus share | 12 | Accounting for issue of debentures Cost of issue of debentures and its treatment; Redemption
+2 | Debentures | 8 | Absorption; Amalgamation and Merger; Reconstruction of Companies both Internal and External
+3 | Reconstruction) | 20 | Miscellaneous; Investment Account; Profits prior to incorporation; Employees stock option
+4 | Scheme, Share buyback | 10 |
+5 | Supply | 15 |
+6 | Demand | 10 | Production and Cost; Production; Firm as an agent of production; Concepts of Production function; Law of variable proportions; Isoquants; Return to scale; Economics and Diseconomies of scale; Costs; Costs in the short run
+7 | Minimization | 15 | Equilibrium of the firm; Technological Change; Very long run 4; Market Structure; Perfect Competition; Assumption; Demand and Revenue; Equilibrium of the firm in the short run and long run; Long run industry supply curve; Increasing
+
+= C/BCOM/401/MJC-5
+1 | Cost Accounting Procedure |  | Integrated Accounting System; Maintaining Ledgers (including Control Accounts) under this systems; Reconciliation of Cost and Financial Accounts; Features; Advantages and Disadvantages; Accounting Procedures; [Total
+2 | Various Methods of Costing |  | Job Costing; Job order; Job Ledger; Preparation of job Cost; Accounts and Cost Control Accounts; Batch costing; Presentation of Contract particulars in the Balance Sheet; Retention money; Cost Plus contract; Escalation clauses
+3 | Budgetary Control |  | Introduction; Define Budget & Budgetary Control; Factors to be considered for preparing budgets; Functional; Fixed & Flexible; Zero-Base Budgets; [Total
+4 | Standard Costing |  | Introduction; Concept and Uses of Standard Costing; Setting up of Standards Cost Accounting Methods; Computation of Variances relating to Material and Labour; [Total
+5 | Marginal Costing |  | Basic Concepts of marginal costing; Break-Even Analysis limitation of Break Even Analysis; Application for managerial decision making (simple type); [Total
+
+= C/BCOM/402/MJC-6
+1 | Valuation of Goodwill and Shares | 16 |
+2 | Preparation of Consolidated Balance Sheet of Holding Company and Subsidiary Company (excluding chain holding) | 12 |
+3 | Liquidation of Companies | 10 | Concept and types of liquidation; Liquidator's Final Statement of Account
+4 | Insurance Claims | 12 | Loss of Stock; Loss of Profit Policy
+5 | Double accounts system | 10 |
+
+= C/BCOM/403/MJC-7
+1 | Series | 6 |
+2 | Logarithms | 6 | Base and index of logarithm; General properties of logarithm hours]
+3 | Bionomial Theorem, Simple and Compound interest | 10 |
+4 | Permutations and Combinations |  | Permutations; Factorial notation; Theorems on permutation; Permutations with repetitions; Restricted permutations; Combinations; Theorems on combination; Basic identities; Restricted combinations
+5 | Set Theory |  | Sets and subsets; Set operations -Venn diagram; Laws of algebra of sets
+6 | Determinants and Matrix |  | Determinants; Definition-Types- Operations; Adjoint and inverse of a matrix; Solution of a system of linear equations by inverse matrix method (up to three variables)
+
+= C/BCOM/404/MJC-8
+1 | Basic Concepts and National Income Determination |  | Macroeconomics; Concepts; Scope; Macroeconomic variables- GDP; Interest rate; Income; Expenditure etc; Difference between Microeconomics and Macroeconomics; National Income
+2 | Consumption Function |  | Keynesian consumption function and its properties; Factors affecting consumption expenditure; Saving function and its properties; Concepts of MPS; MPC and APC; Determination of equilibrium level of income; Nature of equilibrium; Stability of equilibrium; Concept of Multiplier; Investment multiplier
+3 | Economy in the Short Run and IS |  | LM framework; Meaning; AD-AS approach- Determination of aggregate demand; Shifts in aggregate demand; Aggregate supply in the shortrun and long-run; Aggregate demand- Aggregate supply analysis; Properties; Derivation of IS and LM Functions
+4 | Demand for money and Supply of money | 8 | Keynesian theory of demand for money; Supply of money- Measures of money supply by RBI; Money multiplier
+5 | Inflation, Unemployment |  | Inflation-Causes and effects; Demand pull and cost push inflation; Measures to control inflation; Social costs of inflation; Unemployment; Natural rate of unemployment; Types of unemployment
+
+= C/BCOM/501/MJC-9
+1 | Basic Concepts and Definition |  | Introduction- Income Tax Act; Assessee; Person; Previous year; Assessment year; Income; Earned and unearned income; Casual income; Capital receipt and revenue receipt; Heads of Income
+2 | Scope of Total Income and Residential Status |  | Determination of residential status of an individual and HUF; Incidence of tax on the basis of residential status
+3 | Computation of Taxable Income under the head of Income from salary | 20 |
+4 | Computation of Taxable Income under the head of Income from House Property [16 |  |
+5 | Tax Planning | 8 | Concept of tax planning; Tax planning aspects in respect of residential status; Income from salary
+
+= C/BCOM/502/MJC-10
+1 | Introduction |  | Management Accounting; Scope; Functions; Advantages Limitations; Techniques and need; Comparison with Financial Accounting and Cost Accounting –Role of Management Accountant
+2 | Working Capital Management |  | Meaning and classification of working capital; Concept and importance of working capital management; Determinants of working capital requirement –Estimating working capital requirement
+3 | Accounting Ratio Analysis |  | Meaning; Advantages and Limitations; Classification of accounting ratios from different viewpoints; Important accounting ratios used in analysing liquidity; Solvency; Profitability; Managerial efficiency; Capital structure; Computation and interpretation of important accounting ratios
+4 | Fund Flow Analysis | 12 | Concepts of fund; Meaning; Nature; Importance and Limitations of fund flow statement; Various sources and uses of fund; Preparation of fund flow statement
+5 | Cash Flow Analysis |  | Meaning; Various sources and uses of cash; Preparation of cash flow statement; Conventional approach and approach as per AS-3
+
+= C/BCOM/503/MJC-11
+1 | Function | 6 | Domain and Range; Mathematical functions and their types-linear; Quadratic; Polynomial; Exponential; Logarithmic functions; Even and odd Functions (Trigonometric functions excluded)
+2 | Limit of a function |  | Existence; Evaluation by factorization and rationalization; Limit when x→ ∞ Standard limits (Trigonometric functions excluded)
+3 | Continuity of a function |  | Continuity at a point and in an interval; Geometrical interpretation Simple examples; (Trigonometric functions excluded)
+4 | Differentiation |  | Geometrical interpretation; Derivatives of composite and parametric functions; Logarithmic differentiation; Higher order derivative
+5 | Integration | 12 | Indefinite Integration as the inverse process of differentiation; Illustration with integral of simple algebraic functions; Definite Integral (for simple algebraic and exponential functions)
+6 | Linear Programming | 12 | Formulation of linear programming problem (LPP); Graphical solution to LPP
+
+= C/BCOM/504/MJC-12
+1 | Meaning and Scope of Auditing |  | Concept of auditing; Relationship of auditing with accounting; Nature and scope of Auditing; Advantages of auditing; Role of auditing in protecting the interest of stakeholders; Limitations of auditing; Audit in computerized environment
+2 | Classification of Audit |  | Statutory and Non-statutory audit; Continuous audit; Final audit; Periodical audit; Internal audit; Interim audit
+3 | Commencement of Audit and Audit Procedure |  | Steps to be undertaken before actual commencement of audit of sole proprietorship; Partnership and company; Checking of important documents; Routine checking and test checking; Audit note book; Audit working papers
+4 | Internal Check and Internal Control |  | Concepts of internal check; Internal control and internal audit; Role of internal checking and internal control in conducting audit; Internal checking system adopted by concerns in regard to sales; Purchases; Stores and wage payments
+5 | Vouching |  | Importance of vouching in auditing; Factors to be considered for vouching; Vouching of different items (receipts and payment related)
+6 | Verification and Valuation of Assets and Liabilities |  | Meaning Importance of verification of assets and liabilities in auditing; Verification of contingent assets and contingent liabilities; Meaning and importance of valuation of assets and liabilities; Difference between valuation and verification; Valuation of assets and liabilities
+
+= C/BCOM/601/MJC-13
+1 | Computation of Income under head of Profits and Gains of Business or Profession | 16 |
+2 | Computation of Income under head of Capital Gain | 12 |
+3 | Computation of Income under head of Income from Other Sources |  |
+4 | Agricultural Income | 8 | Concept of agricultural income and its tax treatment
+5 | Set-off and Carry forward of losses |  | Meaning; Inter-source adjustment
+6 | Rebate and Return of Income |  | Different types of returns; Due dates for submission of return; Return by whom to be signed
+
+= C/BCOM/602/MJC-14
+1 | Financial System |  | Components of the financial System; Direct and indirect finance Financial intermediaries; Economic basis of financial intermediation; Financial system and Economic Development; Structure of Indian Financial System
+2 | Financial Institutions |  | Commercial Banking; Functions; Reserve Bank of India; Development Financial Institution in India; NABARD; EXIM Bank; SIDBI; Mutual Fund
+3 | Money Market |  | Characteristics; Importance of Money Market; Money Market Instruments; Structure of Indian Money Market; Call Money Market; Treasury Bill Market and Commercial Paper and Certificate of Deposit Market
+4 | Capital Market |  | Distinction between Money market and Capital Market; Security Market; Government Security Market; Private Security Market; Primary Market and Secondary Market; Capital Market in India; Stock Exchanges in India; SEBI; Functions and Regulations
+5 | Financial Services |  | Merchant Banks; Functions; Role
+
+= C/BCOM/603/MJC-15
+1 | Collection and Presentation of Data |  | Definition of Statistics; Uses and Importance of Statistics; Primary and Secondary data
+2 | Measures of Central tendency |  | Mean; Median; Mode; Geometric mean and harmonic mean; Different properties; Quartiles; Deciles; Percentiles
+3 | Measures of Dispersion |  | Range; Quartile deviation; Mean absolute deviation; Standard deviation Measures of relative dispersion; Different properties
+4 | Moments, Skewness and Kurtosis |  | Raw moments and central moments; Relationship; Different measures of Skewness and Kurtosis
+5 | Correlation and Regression |  | Scatter diagram; Two-way table; Marginal and Conditional distributions; Simple correlation coefficient and its properties; Simple regression lines and properties; Spearman's rank correlation
+6 | Index numbers |  | Tests of index numbers; Consumer price index and its uses
+7 | Probability |  | Events and sample space; Additive law of probability; Conditional probability (including Bayes' Theorem); Expectation and Variance of Random Variable
+
+= C/BCOM/604/MJC-16
+1 | Company Auditor |  | Qualification and disqualification of company auditor; Appointment removal; Remuneration of company auditor; Rights and duties of a company auditor
+2 | Divisible Profit and Dividend |  | Concept of divisible profit; Declaration and payment of dividend; Audit of dividend payment
+3 | Auditor's Report | 10 | Concept of audit report; Types of Reports (Clean, Qualified, Disclaimer Negative and Piecemeal); Auditor's certificate; Distinction between auditor's report and auditor's certificate
+4 | Audit Programme of Specific Enterprises |  | Club; Hospital; Library; Educational institution; Hotel and restaurant; Transport Company
+5 | Other Area of Audit |  | Cost Audit- Concepts; Advantages; Relevant Provisions of Companies Act; Management Audit- Tax Audit- Systems Audit- Social Audit- Environment Audit; Ethics in Auditing; Auditor's Independence; Comptroller and Auditor General and its constitutional Role
+
+= C/BCOM/701/MJC-17
+1 | Basic Concept of Indirect tax and Goods & Services Tax |  | Basic Concept of Indirect tax and Goods & Services Tax (GST) Concept of indirect tax; GST indirect tax structure in India; Major defects in of indirect tax prior to GST; Rationale for GST; Post GST indirect tax structure in India; Structure and Types of GST; Taxes subsumed into GST; Application of IGST; CGST
+2 | GST Council and Basic definitions |  | Concepts and Composition and Compensation of Cess; Definitions; Business; Capital goods; Casual taxable person; Goods; Input; Input tax; Output tax; Person
+3 | Taxable Event and Supply, Levy of GST |  | Meaning of taxable event; Supply; Definition negative list; Intra/ inter-state supply; Different types of supply; Taxable supply; Zero rated supply; Exempted supply; Composite and mixed supply; Place of supply
+4 | Documentary requirements |  | Goods and services ineligible for ITC; SGST/UTGST and IGST and determination of tax liability
+5 | Composition levy (Composition Scheme) and Payment of tax |  | Concept of composition scheme; Threshold limit for registration under composition scheme; Determination of aggregate turnover (Simple Problem); Persons eligible to opt composition scheme; Conditions and restrictions of composition scheme; Rates of composition scheme; Effective date and lapse of composition scheme; Time of payment of tax
+6 | Basic Concept |  | Types and Valuation of Customs Duty Basic concepts of Customs duty; Definitions; Import; Export; Customs area; Customs station; Territorial water; Indian customs water; Taxable Event in customs
+
+= C/BCOM/702/MJC-18
+1 | Introduction | 10 | Financial Management; Meaning; Core elements
+2 | Sources of Finance and Cost of Capital |  | Different sources of finance; Long term and short term sources– Cost of Capital; Meaning
+3 | Capital Structure Analysis | 10 | DTL and trading on equity
+4 | Capital Budgeting Decision |  | Meaning and importance of capital budgeting decisions– Capital budgeting appraisal methods; Payback period method; Accounting rate of return method; Net present value method; Internal rate of return method and profitability index method– Capital rationing
+5 | Dividend Decisions |  | Meaning; Nature and Types of Dividend; Dividend and Retention; Concept of pay-out ratio; Retention ratio and growth; Dividend policies and formulating a dividend policy; Dividend Theories; Walter's Model; Gordon's Model and M-M Model (Ignore Tax)
+
+= C/BCOM/703/MJC-19
+1 | Time Series Analysis | 10 | Importance; Components; Trend analysis Method of Least Squares (Linear trend, Parabolic trend, Exponential trend); Moving averages; Measurement of seasonal variations
+2 | Theoretical Distributions |  | Binomial; Poisson; Normal; Random variable and Probability; Distribution; Poisson and Normal Distribution
+3 | Sampling Theory |  | Meaning and Object of Sampling; Sampling Error and Bias –Different types of Sampling; Method of drawing Random Sample; Sampling Distribution
+4 | Test of Significance |  | Large Sample Test using Normal distribution and Chi-square distribution; Small Sample Test using Normal distribution; T distribution and Chi-square distribution
+5 | Analysis of Variance | 10 | Introduction; Different sources of variation; Technique in one-way classified data and steps in computation; Technique in Two-way classified data and steps in computation
+
+= C/BCOM/704/MJC-20
+1 | Introduction |  | Characteristics of good research studies; Types of Research Studies; Scientific & non scientific methods; Research Methods & Research Methodology; Literature review; Selection of the problem; Techniques involved; Need; Features of Research Design
+2 | Sampling Design |  | Definitions and Need for Sampling; Different types of sampling; Concepts of statistic; Parameter; Standard Error; Important Sampling Distributions; Meaning and definition of measurement and scaling; Types of data and measurement scales; Characteristics and Methods of Descriptive Research Design with examples
+3 | Data Collection |  | Measurement and Scaling; Primary scales of Measurement; Scales for Measurements of Constructs- Likert; Semantic Differential Scale and Staple; Reliability and Validity; Meaning and Sources of Primary and Secondary Data; Census and Survey Method; Types of Sampling Techniques; Sample Size Determination
+4 | Data Analysis | 12 | Data Preparation and Cleaning; Graphical Presentation of Data; Frequency Distribution; Descriptive Statistics; Steps in Hypothesis Testing; Hypothesis Testingparametric and non-parametric
+5 | Report Writing and Ethics |  | Types of Reports; Steps in Report Writing; Format and Presentation of Report; Referencing; Ethics in Business Research

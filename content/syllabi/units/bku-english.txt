@@ -1,0 +1,112 @@
+# Units and topics of the papers of bku-english. See ../README.md for the format.
+
+= A/ENG/101/MJC-1
+1 | Reading Poetry |  | Poetry; Elements of Poetry e; Lexical; Visual/metaphorical and rhythmic dimensions; Various forms of poetry; Lyric; Shakespeare's "Sonnet no. 29"; John Donne's "Ecstasy"; John Keats's "Ode to a Nighhngale"; "The Terror of Death"
+2 | Understanding Fiction |  | Fichon; Types of Fichon and Elements of Fichon such as Plot; Narrator; Character; Point of View; Newness and the novel; Mary Shelley's Frankenstein/Ruskin Bond's The Room on the Roof; Short stories e; James Joyce's "Araby"; O Henry's "The Last Leaf"
+3 | Engaging with Drama |  | Drama
+
+= A/ENG/201/MJC-2
+1 | Kalidasa |  | Abhijnanasakuntalam
+2 | Vyasa |  | "The Dicing"; "The Temptahon of Karna"
+3 | Indian Epic Tradihon [The Ramayana, The Mahabharata, Kalidasa's Kumarsambhava] |  | Epic Tradihon in Bengal (Sri Aurobindo, Madhusudan Duq)
+
+= A/ENG/301/MJC-3
+1 | Geoffrey Chaucer |  | "Prologue" to The Nun's Priest's Tale; Edmund Spenser; Amoretti XXII; "This Holy Season"; Henry Vaughan; "The Retreat"; William Shakespeare; Sonnet Nos
+2 | William Shakespeare |  | Othello; Merchant of Venice
+3 | History of English Literature (from Old English Period to Elizabethan Age) |  |
+
+= A/ENG/302/MJC-4
+1 | John Milton |  | Paradise Lost; Book I; Alexander Pope; Epistle to Dr. Arbuthnot
+2 | Thomas Otway |  | Venice Preserved
+3 | History of English Literature (from Jacobean Age to Restoration Period) |  |
+4 | Rhetoric and Prosody (also for Internal Examination) |  |
+
+= A/ENG/401/MJC-5
+1 | Jonathan Swift |  | Gulliver's Travels (Books I & II); Olaudah Equiano; Interesting Narrative of the Life of Olaudah Equiano
+2 | Samuel Johnson |  | 'London'; Thomas Gray; 'Elegy Written in a Country Churchyard'
+
+= A/ENG/402/MJC-6
+1 | William Blake |  | 'Chimney Sweeper' poems; William Wordsworth; 'Immortality Ode'; Samuel Taylor Coleridge; 'Christabel'; Lord George Gordon Byron; 'On the Castle of Chillon'; Percy Bysshe Shelley; 'Ode to the West Wind'; John Keats
+2 | Thomas Love Peacock |  | Nightmare Abbey; Charles Lamb; 'Dream Children; Reverie'; 'Old China'
+3 | History of English Literature (Romantic Period) |  |
+
+= A/ENG/403/MJC-7
+1 | Jane Austen |  | Emma; Charles Dickens; Tale of Two Cities
+2 | Alfred Tennyson |  | 'The Lady of Shalott'; 'Ulysses'; Robert Browning; 'Caliban Upon Setebos'; 'The Last Ride Together'; Dante Gabriel Rossetti; 'The Blessed Damozel'
+3 | History of English Literature (Victorian Period) |  |
+
+= A/ENG/404/MJC-8
+1 | Adventures of Huckleberry Finn |  | Ernest Hemingway; Old Man and the Sea; Stephen Crane; Red Badge of Courage
+2 | Ralph Waldo Emerson |  | American Scholar; William Faulkner; 'Dry September'; Walt Whitman; 'O Captain; My Captain'; 'Passage to India' (lines 1-68)
+
+= A/ENG/501/MJC-9
+1 | James Joyce |  | Portrait of the Artist as a Young Man; Bernard Shaw; Candida
+2 | W.B. Yeats |  | "The Wild Swans at Coole"; "An Acre of Grass"; T.S. Eliot; "The Love Song of J. Alfred Prufrock"; Virginia Woolf; "Street Haunting; London Adventure"
+3 | History of English Literature |  | Early 20th century (Till 1940s)
+
+= A/ENG/502/MJC-10
+1 | R.K. Narayan |  | Man Eater of Malgudi; Anita Desai; Fire on the Mountain
+2 | H.L.V. Derozio |  | "Freedom to the Slave"; "The Orphan Girl"; Kamala Das; "My Grandmother's House"; "The Anamalai Hills"; Nissim Ezekiel; "Soap"; "Enterprise"
+3 | Mulk Raj Anand |  | "Two Lady Rams"; Khuswant Singh; 'A Bride For The Sahib'
+
+= A/ENG/503/MJC-11
+1 | V.S. Naipaul |  | House for Mr. Biswas; Kiran Desai; Inheritance of Loss
+2 | Essay / Short Stories |  | Salman Rushdie; "The Riddle of Midnight"; Jhumpa Lahiri; "Unaccustomed Earth" (Unaccustomed Earth); Rohinton Mistry; "Swimming Lessons"; Deepak Unnikrishnan; 'Birds' (Temporary People)
+3 | Poems |  | K. Ramanujan; "Take care"; Uma Parameswaran; "This Land whereon I Stand"; Sujata Bhatt; "The One who Goes Away"; "A Different History"; Suggested Topics and Background Prose Readings (for Internal Examination); Diaspora; Nostalgia / Memory
+
+= A/ENG/504/MJC-12
+1 | Kazuo Ishiguro |  | Remains of the Day; Douglas Adams; Hitchhiker's Guide to the Galaxy
+2 | Phillip Larkin |  | "An Arundel Tomb"; "Aubade"; Ted Hughes; "Hawk Roosting"; "Thought Fox"; Seamus Heaney; "Bogland"; "Punishment"; Carol Anne Duffy; "Text"
+3 | History of English Literature |  | Post 1950s British Literature; Suggested Topics and Background Prose Readings (for Internal Examination); Postmodernism in British Literature; Britishness after 1960s; Multiculturalism and the Rise of the Other; Literature and Counterculture; South Asian Diaspora in Britain
+
+= A/ENG/601/MJC-13
+1 | Utpal Dutt |  | Barricade; Translated by Ananda Lal; Vijay Tendulkar; Silence! The Court Is In Session; Translated by Priya Adarkar
+2 | Rabindranath Nath Tagore |  | "Light; Oh Where is the Light?" and "When My; Play was with Thee"; Translated by William Radice; M. Muktibodh; "The Void; " Translated by Vinay Dharwadker; Thangjam Ibopishak Singh; "Dali; Hussain
+3 | Premchand |  | "The Shroud; " Translated by M. Asaduddin; Fakir Mohan Senapati; "Rebati; " Translated by Kishori Charan Das; Ismat Chugtai; 'The Quilt'; Suggested Topics and Background Prose Readings (for Internal Examination); Aesthetics and Politics of Translation; Linguistic Regions and Languages
+
+= A/ENG/602/MJC-14
+1 | Ngũgĩ wa Thiong'o |  | Petals of Blood; Monica Ali; Brick Lane
+2 | Pablo Neruda |  | "Tonight I can Write"; "The United Fruit Co; David Malouf; "Revolving Days"; "Wild Lemons"; Mamang Dai; "Small Towns and the River"; "The Voice of the Mountain"
+3 | Background Prose Readings |  | De-colonization; Globalisation and Literature; Region; Race and Religion; Women and Postcolonialism/Gender and Identity; English and Bhasha; Languages of Postcolonialism; Postcolonialism and Resistance; Literature and Identity Politics From Unit No
+
+= A/ENG/603/MJC-15
+1 | Manjula Padmanabhan |  | "Exile"; Wells; War of the Worlds
+2 | Arthur Conan Doyle |  | Sign of Four; Agatha Christie
+3 | Saradindu Bandyopadhyay |  | "Shajarur Kanta" (The Quills of the Porcupine); Translated by Sreejata Guha; Suggested Topics and Background Prose Readings (for Internal Examination); Crime across the Media; Constructions of Criminal Identity; Cultural Stereotypes in Crime Fiction; Science Fiction and the Present; Science Fiction and Utopia/Dystopia; Technology and Science Fiction; Crime Fiction and Ethics
+
+= A/ENG/604/MJC-16
+1 | Khushwant Singh |  | Train to Pakistan; Anis Kidwai
+2 | Dibyendu Palit |  | "Alam's Own House"; Manik Bandyopadhyay; "The Final Solution"; Sa'adat Hasan Manto; "Toba Tek Singh"; Vswajyoti Ghosh (edited collection); "A Good Education"; "The Taboo"; "The Last Circus"
+3 | Faiz Ahmad Faiz |  | "For Your Lanes; My Country"; Jibanananda Das; "I Shall Return to This Bengal"; Gulzar; "Toba Tek Singh"; Amrita Pritam; "To Waris Shah"; Suggested Topics and Readings for Class Presentation Topics (Internals) Colonialism; Nationalism
+
+= A/ENG/701/MJC-17
+1 | Pilgrimage, Power, and the Epic th |  | Geoffrey Chaucer; General Prologue to The Canterbury Tales (The Social "I") -14 C John Donne; "The Canonization"; "The Flea"; "A Valediction Forbidding Mourning" (The th Metaphysical "I") -17 C th Andrew Marvell; "The Garden"; "An Horatian Ode" (Nature vs. Politics); "Prometheus"; "The Erl-King" (The Rebel and the Gothic)
+2 | The Romantic Sublime and its Decadence |  | William Blake; Songs of Innocence and Experience; "The Lamb"; "The Tyger"; "London" (The Contraries); William Wordsworth; Prelude Book I (The Growth of the Mind); S.T. Coleridge; "The Rime of the Ancient Mariner" (The Supernatural) John Keats; "Ode to Autumn"
+
+= A/ENG/702/MJC-18
+1 | The Victorian Crisis & The Spiritual Self |  | Robert Browning; "Fra Lippo Lippi"; "Andrea Del Sarto" (The flawed artist) Emily Brontë; "No Coward Soul is Mine"; "Remembrance" (Stoicism); Matthew Arnold; "Dover Beach"; "The Scholar Gypsy" (Existential doubt) G.M. Hopkins; "The Windhover"; "I Wake and Feel the Fell of Dark" (Inscape and spiritual struggle)
+2 | Modernism, Trauma, and Global Reclamations |  | Charles Baudelaire; "The Swan" (Le Cygne); "Correspondences" (Correspondances) (From The Flowers of Evil) (The Modern Spleen); T.S. Eliot; Waste Land (A foundational Modernist text); Wilfred Owen; "Strange Meeting" (The pity of war); W.H. Auden; "Refugee Blues" (The political/migrant experience); Shu Ting
+
+= A/ENG/703/MJC-19
+1 | The Tragic Vision |  | Power and the Individual; Christopher Marlowe; Tragical History of the Life and Death of Doctor Faustus (1592) John Webster; Duchess of Malfi (1612); Pedro Calderón de la Barca; Life is a Dream (1635); Henrik Ibsen; Doll's House (1879)
+2 | Satire and the City |  | Colonial Modernity; Ben Jonson; Every Man in His Humour (1598); Molière; Tartuffe (1664); William Congreve; Way of the World (1700); Krishnamohan Banerjea; Persecuted (1831)
+
+= A/ENG/704/MJC-20
+1 | Foundations and Mechanics of Research |  | Research Framework; Defining Investigation; Analysis; Exploration; Role of the Hypothesis and the Problem Statement; Data Classification; Identifying and evaluating Primary vs. Secondary Data; Methods of data collection and classification; Science of Documentation; Reference Lists
+2 | Methodology, Ethics, and the Writing Process |  | Language and Logic; Achieving Clarity; Correctness; Coherence in academic prose; Ethics in Research; Definition and types of Plagiarism; Importance of Research Ethics and academic integrity; Disciplinary Trends; Methods in Language Research (Stylistics, Discourse Analysis) Disciplinary Trends; Execution Phase
+
+= A/ENG/801/MJC-21
+1 | The Modernist Break |  | Ideology and the Absurd; George Bernard Shaw; Major Barbara (1907); Bertolt Brecht; Good Woman of Szechwan (1943); Samuel Beckett; Waiting for Godot (1953); Eugène Ionesco; Chairs (1952)
+2 | Late Modernism |  | Anger; History; Individual and Identity; John Osborne; Look Back in Anger (1956); Dario Fo; Accidental Death of an Anarchist (1970); Peter Shaffer; Amadeus (1979); Athol Fugard
+
+= A/ENG/802/MJC-22
+1 | The Genesis of the Modern Novel |  | Miguel de Cervantes; Don Quixote (1605/1615) (Adventure and Metafiction) Voltaire; Candide (1759) (Philosophy and Global Satire); Jane Austen; Northanger Abbey (1817) (Parody and the Gothic); Emily Brontë
+2 | The Global 19th Century |  | Moral Uncertainty; Urbanity; Abyss; Fyodor Dostoevsky; Crime and Punishment (1866) (The Polyphonic Novel) Thomas Hardy; Mayor of Casterbridge (1886) (Naturalism and Tragedy) Kaliprasanna Singha; Hutum Pyachar Naksha (The Observant Owl, 1862) (The Colonial Flâneur); Joseph Conrad; Heart of Darkness (1899) (The Modernist Break); Total No
+
+= A/ENG/803/MJC-23
+1 | Empire, Industry, and the Inward Turn |  | Rudyard Kipling; Kim (1901) (The Picaresque of Empire); Lawrence; Sons and Lovers (1913) (The Freudian Turn); M. Forster; Passage to India 1924 Empire and Cross-cultural encounters Franz Kafka; Trial (1925) (The Surrealist Break)
+2 | The Fragmented Self and Post-War Realities |  | Virginia Woolf; Lord of the Flies (1954) (The Anti-Pastoral / Allegory) Saul Bellow; Herzog (1964) (The Intellectual Picaresque); Haruki Murakami; Kafka on the Shore (2002) (Global/Modern); Total No
+
+= A/ENG/804/MJC-24
+1 | The Tempest |  | Macbeth; Richard III
+2 | Sonnets |  | Shakespearean Stage Conventions; Canonical Critics of Shakespeare; Samuel Johnson; S.T. Coleridge; Bradley; John Drakakis; Total No

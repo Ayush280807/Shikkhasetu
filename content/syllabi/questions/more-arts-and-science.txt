@@ -1,0 +1,151 @@
+# Geology, forestry, music, social work, physical education, commerce and literature. Written for ShikkhaSetu; not past papers.
+
+## mineralogy-petrology | Mineralogy, Crystallography and Petrology
+a* Minerals | Which mineral has the hardness 7 on the Mohs scale? | Quartz.
+a* Crystals | How many crystal systems are there? | Seven, or six if trigonal is counted with hexagonal.
+a Rocks | Name the volcanic rock with the same composition as gabbro. | Basalt.
+b* Silicates | Classify the silicate minerals by structure with examples. | Isolated tetrahedra: olivine, garnet; pairs: epidote group; rings: beryl; single chains: pyroxene; double chains: amphibole; sheets: mica; framework: quartz, feldspar; ratio of silicon to oxygen
+b* Magma | Explain Bowen's reaction series. | Discontinuous: olivine, pyroxene, amphibole, biotite; continuous: calcium-rich to sodium-rich plagioclase; then potassium feldspar, muscovite, quartz; falling temperature; fractional crystallisation; diversity of rocks; weathering in the reverse order
+b Sedimentary rocks | Classify sandstones and explain what they say about their origin. | Quartz, feldspar, rock fragments; arenite and wacke; quartz arenite: long transport; arkose: granite near by, quick burial; greywacke: turbidity currents; sorting, rounding, cement
+c* Metamorphism | Describe metamorphism: agents, types, facies and textures. | Heat, pressure, fluids; contact, regional, dynamic; index minerals and Barrow's zones: chlorite, biotite, garnet, staurolite, kyanite, sillimanite; facies: greenschist, amphibolite, granulite, blueschist, eclogite; foliation: slate, phyllite, schist, gneiss; hornfels, marble, quartzite; plate tectonics
+c Optical mineralogy | Explain the study of minerals in thin section with a petrological microscope. | Polariser and analyser; plane polarised light: colour, pleochroism, relief, cleavage; crossed polars: isotropic and anisotropic, birefringence, interference colours, extinction, twinning; uniaxial and biaxial, interference figure; examples: quartz, plagioclase, biotite, garnet
+
+## stratigraphy-palaeontology | Stratigraphy and Palaeontology
+a* Principles | What does the law of superposition say? | In undisturbed layers the oldest rock lies at the bottom.
+a* Fossils | What makes a good index fossil? | It lived for a short time, spread widely, was common, and is easy to recognise.
+a India | In which rocks are most coal seams of India found? | In the Gondwana rocks, mainly of Permian age.
+b* Gondwana | Describe the Gondwana supergroup of India. | Upper Carboniferous to Lower Cretaceous; Talchir with glacial tillite, Barakar with coal, Raniganj, Panchet; Glossopteris and Ptilophyllum flora; Damodar, Son-Mahanadi, Godavari valleys; rivers in rift basins; climate from cold to warm; evidence for Gondwanaland
+b* Fossilisation | Explain how fossils form and why they are important. | Hard parts, quick burial; unaltered, permineralised, replaced, moulds and casts, carbon film, traces; age and correlation; old environment and climate; evolution; search for oil; limits of the record
+b Deccan Traps | Describe the Deccan Traps. | Basalt flows of about 66 million years; area about 500,000 km², thickness up to 2 km in the west; hot spot of Réunion; inter-trappean beds with fossils; mass extinction; black soil, building stone, water
+c* Precambrian India | Describe the Precambrian geology of India. | Cratons: Dharwar, Singhbhum, Bastar, Bundelkhand, Aravalli; gneiss and greenstone belts; iron ore, gold, manganese; mobile belts, Eastern Ghats; Cuddapah and Vindhyan basins: limestone, diamonds, stromatolites; dating; economic value
+c Evolution of the horse and man | Trace the evolution of the horse and of humans from fossils. | Eocene Hyracotherium, four toes, leaf eater; Mesohippus, Merychippus, Pliohippus, Equus; size, one toe, high-crowned teeth, grassland; Siwalik fossils; Australopithecus, Homo habilis, erectus, Neanderthal, sapiens; upright walk, brain, tools; branching, not a ladder; gaps in the record
+
+## economic-geology-geochemistry | Economic Geology and Geochemistry
+a* Ores | What is the chief ore of aluminium? | Bauxite.
+a* Fuels | Name the ranks of coal in rising order. | Peat, lignite, bituminous coal, anthracite.
+a Geochemistry | Which element is the most common in the Earth's crust? | Oxygen, followed by silicon.
+b* Ore formation | Classify the processes that form mineral deposits. | Magmatic: chromite, platinum; pegmatite: mica; hydrothermal: copper, lead, zinc, gold; sedimentary: iron, manganese; placer: gold, monazite; residual: bauxite; supergene enrichment; metamorphic: graphite
+b* Petroleum | Explain source rock, reservoir rock, cap rock and trap. | Shale with organic matter, oil window about 60 to 120 °C; migration; porous sandstone or limestone; shale or salt above; anticline, fault, salt dome, stratigraphic trap; Indian basins: Assam, Cambay, Mumbai High, Krishna-Godavari
+b Goldschmidt | Explain Goldschmidt's classification of the elements. | Siderophile: iron, nickel, gold in the core; chalcophile: copper, zinc, lead with sulphur; lithophile: silicon, sodium, calcium in the crust; atmophile: nitrogen, noble gases; use in ore search; ionic radius and charge
+c* Mineral wealth of India | Describe the distribution of iron ore, coal, copper and mica in India. | Haematite in Jharkhand, Odisha, Chhattisgarh, Karnataka, Goa; magnetite in the south; coal: Raniganj, Jharia, Talcher, Singrauli, Tertiary coal of Assam and lignite of Neyveli; copper: Malanjkhand, Khetri, Singhbhum; mica: Jharkhand, Andhra Pradesh, Rajasthan; use, reserves, conservation, environment
+c Exploration | Describe the methods of mineral exploration. | Maps, remote sensing; geological mapping; geochemical: stream sediment, soil, anomalies, pathfinders; geophysical: gravity, magnetic, electrical, seismic, radiometric; drilling, core logging, sampling; reserve estimation: proved, probable, possible; economics, environmental permission
+
+## silviculture-forest-management | Silviculture and Forest Management
+a* Basics | What is a rotation in forestry? | The planned number of years between the start of a crop and its final felling.
+a* Policy | Which share of its land should India have under forest or tree cover by the National Forest Policy of 1988? | One third.
+a Regeneration | What is coppice? | A new crop of shoots from the stumps of felled trees.
+b* Regeneration | Compare natural and artificial regeneration. | Seed, coppice, root suckers against sowing and planting; cheap, local adaptation, mixed against quick, chosen species, even crop; slow, uneven against costly, pests; conditions: seed year, seed bed, protection; examples: sal, teak
+b* Tending | Explain weeding, cleaning and thinning. | Weeding in the seedling stage; cleaning in the sapling stage: climbers, bad stems; thinning: space for the best trees; mechanical, low, crown thinning; grade; effects on diameter and quality; time
+b Silvicultural systems | Describe the clear-felling and the selection system. | Whole area at once, even-aged, simple, erosion, light demanders; single trees or groups, uneven-aged, soil protection, wildlife, hills, difficult work; shelterwood in between; choice by species and aim
+c* Joint forest management | Discuss joint forest management in India with the example of Arabari. | Background: conflict, loss of forest; Arabari in Paschim Medinipur in the 1970s, sal; share of the harvest and of minor forest products; forest protection committees; resolution of 1990; role of women; success: regrowth, income; problems: power, money, conflicts; Forest Rights Act, 2006
+c Working plan | Describe the preparation and contents of a forest working plan. | Purpose; survey, maps, compartments, inventory, sampling; growth, yield tables; normal forest, sustained yield; yield regulation by area and volume; working circles, felling and planting plan; wildlife, people; ten years; control, revision, national working plan code
+
+## wood-science-products | Wood Science and Forest Products
+a* Structure | What is the difference between heartwood and sapwood? | Sapwood conducts water and is living in part; heartwood is dead, often darker and more durable.
+a* Moisture | What is the fibre saturation point? | The moisture content, about 25 to 30%, at which the cell walls are full of water but the cavities are empty.
+a Products | From which tree is katha (catechu) made? | From khair, Senegalia (Acacia) catechu.
+b* Seasoning | Compare air seasoning and kiln seasoning. | Stacking under a roof against heated chamber; months against days; cheap, no control against costly, exact moisture; to about 12 to 18% against below 12%; defects: checks, warping, honeycomb; schedule
+b* Hardwood and softwood | Compare softwood and hardwood in structure. | Conifers against broad-leaved trees; tracheids, no vessels against vessels, fibres; resin canals; simple against varied rays; ring and diffuse porous; uses: paper, packing, furniture
+b Preservation | Describe wood preservatives and methods of treatment. | Enemies: fungi, termites, borers; oil type: creosote; water-borne: CCA, borates; organic solvents; brushing, dipping, hot and cold bath, sap displacement, pressure: full-cell and empty-cell; penetration, retention; safety and environment
+c* Composite wood | Describe the making and uses of plywood, particle board and fibre board. | Logs, peeling, veneer, drying, glue, cross layers, hot press; chips, resin, mat, press; fibres: hard board, MDF; adhesives, formaldehyde; properties against solid wood: stable, large sheets; uses; raw material from plantations and waste; standards
+c Non-timber products | Discuss the non-timber forest products of India and their role for people. | Bamboo, cane, tendu leaves, sal seeds and leaves, lac, honey, gums, resins, oils, dyes, medicines; collection seasons; income of forest villages and women; processing, marketing, federations, minimum support price; over-use, sustainable harvest, rights; West Bengal examples
+
+## hindustani-music-theory | Theory of Hindustani Music
+a* Swara | How many shuddha swaras and how many swaras in all are used in an octave? | Seven shuddha swaras, and twelve with the komal and tivra ones.
+a* Tala | How many matras has teental, and how are they divided? | Sixteen matras in four groups of four.
+a Thaat | How many thaats did Bhatkhande describe? | Ten.
+b* Raga | Define raga and explain its main features. | Melody with fixed notes and character; aroha, avaroha; vadi, samvadi, anuvadi, vivadi; pakad; jati: audav, shadav, sampurna; time and season; thaat; rasa; at least five notes, not both madhyam in a row as a rule
+b* Khayal and dhrupad | Compare dhrupad and khayal. | Old, serious, four parts, pakhawaj, chautal, nom-tom alap, layakari; freer, sthayi and antara, tabla, bada and chhota khayal, taan, sargam; schools: Dagar, against Gwalior, Agra, Kirana, Jaipur; famous singers
+b Notation | Compare the notation systems of Bhatkhande and Paluskar. | Signs for komal and tivra, octave, length, meend; signs for sam, tali, khali; simple and widely used against more exact; value and limits of notation; akarmatrik notation in Bengal
+c* History | Trace the history of Hindustani music from the Vedic age to the twentieth century. | Samagana; Bharata's Natyashastra, Matanga's Brihaddeshi, Sharngadeva's Sangita Ratnakara; Amir Khusrau; Gopal Nayak, Swami Haridas, Tansen; Sadarang and khayal; gharanas; thumri, tappa, Nidhu Babu; Bhatkhande, Paluskar; radio, records, concerts
+c Instruments | Classify Indian musical instruments and describe the tanpura, sitar and tabla. | Tata, sushira, avanaddha, ghana; tanpura: four strings, drone, overtones, jawari; sitar: frets, sympathetic strings, mizrab, techniques, artists; tabla: dayan and bayan, syahi, bols, gharanas, solo and accompaniment
+
+## bengali-songs | Rabindra Sangeet and the Songs of Bengal
+a* Tagore | Under which title are the songs of Rabindranath Tagore collected? | Gitabitan.
+a* Notation | In which collection is the notation of Rabindra Sangeet printed? | In Swarabitan.
+a Nazrul | Which form of Persian love song did Kazi Nazrul Islam bring into Bengali music? | The ghazal.
+b* Parts of a song | Explain sthayi, antara, sanchari and abhog in a song of Tagore. | Four parts as in dhrupad; opening and refrain; second part, higher; third, low and middle register, new thought; last part like antara; many songs without sanchari; relation of words and melody
+b* Baul | Describe Baul songs and their influence on Tagore. | Wandering singers, man of the heart, Lalon; ektara, duggi, dotara; simple language, riddles; Birbhum, Nadia; Tagore in Shilaidah; tunes such as "Amar Sonar Bangla" after Gagan Harkara; UNESCO list
+b Folk songs | Compare Bhatiyali, Bhawaiya and Jhumur. | Boatmen of the eastern rivers, long free notes; northern Bengal, carts, dotara, broken voice; western Bengal, dance, dhamsa and madal, tribal influence; themes; festivals: Tusu, Bhadu
+c* Rabindra Sangeet | Discuss the variety and development of Rabindra Sangeet. | Early influence: dhrupad, Western tunes, Vishnupur; themes: worship, love, nature, homeland, variety, ceremonies; Baul, kirtan, Carnatic; own talas: shashthi, rupakra, navatal, ekadashi, navapancha; dance dramas and song plays: Valmiki Pratibha, Shyama, Chitrangada; union of word and tune; singers, Visva-Bharati
+c Five poets of songs | Describe the songs of Dwijendralal Ray, Rajanikanta Sen, Atul Prasad Sen and Kazi Nazrul Islam. | Dwijendralal: patriotic and comic songs, Western chorus; Rajanikanta: devotion, simple language; Atul Prasad: thumri style, sorrow; Nazrul: rebellion, ghazals, Shyama Sangeet, Islamic songs, new ragas, number of songs; comparison with Tagore; place in Bengali culture
+
+## social-work-methods | Methods of Social Work
+a* Methods | Name the three primary methods of social work. | Case work, group work and community organisation.
+a* Case work | Who wrote "Social Diagnosis" (1917)? | Mary Richmond.
+a Case work | Which are the four components (four Ps) of case work by Perlman? | Person, problem, place and process.
+b* Principles | Explain the principles of social case work. | By Biestek: individualisation; purposeful expression of feelings; controlled emotional involvement; acceptance; non-judgmental attitude; self-determination of the client; confidentiality; examples and limits
+b* Group work | Describe the stages of a group and the role of the worker. | Planning; beginning: trust, goals; storming; norms; performing; ending, evaluation; worker as enabler, guide, mediator; programme as a tool; group dynamics: leadership, cohesion; records
+b Community organisation | Compare Rothman's models of community organisation. | Locality development: self-help, participation; social planning: experts, data; social action: power, protest; roles: enabler, planner, advocate; examples from India; mixed use
+c* Case work process | Describe the process of social case work with an example. | Intake, relationship; study: interview, home visit, records; assessment, social diagnosis; plan, contract; intervention: support, resources, counselling, change of the environment; evaluation, termination, follow-up; example: a school drop-out; recording; transference, limits
+c Social work profession | Trace the development of professional social work in the world and in India. | Charity Organisation Society, settlement houses: Toynbee Hall, Hull House; training schools; professional values and ethics; India: religious charity, reformers: Rammohun Roy, Vidyasagar, Vivekananda, Gandhi; Tata Institute 1936, Clifford Manshardt; fields: health, school, labour, family; problems: recognition, council
+
+## social-welfare-community | Social Welfare and Community Development
+a* Programme | When did the Community Development Programme of India begin? | On 2 October 1952.
+a* Employment | How many days of work a year did the MGNREGA of 2005 guarantee to a rural household? | 100 days.
+a Children | What does ICDS stand for? | Integrated Child Development Services, started in 1975.
+b* Panchayati raj | Explain the 73rd Amendment and the three levels of panchayats. | 1992, in force 1993; gram panchayat, panchayat samiti, zilla parishad; gram sabha; five-year elections; reservation for SC, ST and at least one third for women; finance commission, 29 subjects; problems
+b* Self-help groups | Describe self-help groups and their role for women. | 10 to 20 members, savings, small loans; bank linkage by NABARD; National Rural Livelihoods Mission, Anandadhara in West Bengal; income, confidence, voice; problems: debt, marketing, dependence
+b Welfare of children | Describe the laws that protect children in India. | Juvenile Justice Act, 2015; POCSO Act, 2012; child labour law of 1986, changed 2016; Right to Education Act, 2009; child marriage law, 2006; child welfare committee, Childline 1098; role of the social worker
+c* Participation | Discuss people's participation in development and the technique of PRA. | Meaning, levels of participation; why projects fail; participatory rural appraisal: social map, resource map, seasonal calendar, ranking, Venn diagram, transect walk; Robert Chambers; attitudes, triangulation; planning, monitoring, social audit; limits: time, power, tokenism
+c Social policy | Discuss social welfare policy in India for weaker groups. | Constitution: directive principles; five-year plans; schemes for SC, ST, OBC, women, older people, disabled people; reservation; food security act; pensions, housing, health insurance; Kanyashree and other schemes of West Bengal; role of NGOs; targeting, leakage, evaluation; rights approach
+
+## yoga-games | Yoga, Kinesiology and Games
+a* Yoga | Who wrote the Yoga Sutras? | Patanjali.
+a* Yoga | When is the International Day of Yoga? | On 21 June.
+a Football | How many players of a football team are on the field, and how long is a match? | Eleven, and two halves of 45 minutes.
+b* Ashtanga yoga | Explain the eight limbs of yoga. | Yama, niyama; asana; pranayama; pratyahara; dharana, dhyana, samadhi; outer and inner limbs; meaning for health, concentration and conduct
+b* Muscles in movement | Analyse a squat jump: joints, muscles and type of contraction. | Going down: hip, knee, ankle bend, eccentric work of gluteus maximus, quadriceps, calf; push-off: concentric extension of the same muscles; flight; landing eccentric; stretch-shortening cycle; levers, Newton's third law
+b Tournaments | Compare knock-out and league tournaments. | Loser leaves against everyone plays everyone; n − 1 matches against n(n − 1)/2; short, cheap against long, costly; chance against true ranking; byes and seeding; combination; fixture for a number of teams
+c* Asanas and health | Describe the effects of asana and pranayama on the body and their safe practice. | Classification: meditative, relaxing, cultural; examples: Bhujangasana, Sarvangasana, Shavasana; joints, posture, breathing, heart rate, stress; pranayama: Anulom-Vilom, Kapalabhati; preparation: empty stomach, clothing, sequence; contraindications: hypertension, hernia, pregnancy; comparison with exercise; evidence and limits
+c Sports management | Describe the organisation of a sports meet of a college. | Committees: finance, grounds, officials, first aid, publicity; date, budget, entries; layout of the 400 m track, lanes, stagger; events, heats; officials, equipment, results, prizes; safety, inclusion; report and evaluation
+
+## business-mathematics | Business Mathematics
+a* Interest | Give the formula of the amount under compound interest. | $A = P(1+i)^n$, with principal $P$, interest per period $i$ and $n$ periods.
+a* Progressions | What is the sum of the first n terms of an arithmetic progression? | $S_n = \frac{n}{2}\,[2a + (n-1)d]$.
+a Sets | How many subsets has a set with n elements? | $2^n$.
+b* Annuity | Derive the present value of an ordinary annuity. | Payments $A$ at the end of each period; discounted: $\frac{A}{1+i} + \dots + \frac{A}{(1+i)^n}$; geometric series; $PV = A\,\frac{1-(1+i)^{-n}}{i}$; use: loans, equal instalments
+b* Permutations | Explain permutation and combination with an example of each. | Order matters: $^nP_r = \frac{n!}{(n-r)!}$; order does not matter: $^nC_r = \frac{n!}{r!\,(n-r)!}$; three winners from ten runners: 720; three members from ten people: 120; $^nC_r = {}^nC_{n-r}$
+b Logarithm | State the laws of logarithms and use them to find how long money takes to double at 8% a year. | $\log ab = \log a + \log b$; $\log\frac{a}{b} = \log a - \log b$; $\log a^n = n\log a$; $2 = 1.08^n$; $n = \frac{\log 2}{\log 1.08} \approx 9$ years
+c* Matrices | Show how matrices solve a system of linear equations in business, with a method and an example. | Unknown prices or quantities as $AX = B$; determinant not zero; $X = A^{-1}B$; Cramer's rule; example: $2x+y=8$, $x+3y=9$ gives $x=3$, $y=2$; check; no solution and many solutions; input-output analysis
+c Calculus | Use calculus to find the output of largest profit when revenue and cost are given. | Profit $\pi = R - C$; condition $R' = C'$; second derivative negative; example: $R = 50q - q^2$, $C = 10q + 40$; $q = 20$, profit 360; marginal and average cost; elasticity of demand; least average cost; meaning for the firm
+
+## labour-law | Labour and Industrial Law
+a* Codes | Into how many labour codes did India combine its central labour laws in 2019 and 2020? | Four: wages, industrial relations, social security, and occupational safety and health.
+a* Factories | How many hours a week may an adult work at most under the Factories Act, 1948? | 48 hours.
+a Gratuity | After how many years of service is gratuity normally paid under the Act of 1972? | After five years of continuous service.
+b* Trade unions | Describe the registration and the rights of a trade union under the Act of 1926. | Seven or more members, rules, application to the registrar; certificate; legal person; funds for named purposes, political fund; protection in civil and criminal cases; duties: accounts, returns; cancellation
+b* Disputes | Explain strike, lock-out, lay-off and retrenchment. | Stop of work by workers; closing by the employer; no work for lack of material, half pay; end of service of surplus workers, notice and compensation; legal and illegal strike; public utility notice; example
+b Wages | Explain minimum, fair and living wage. | Lowest level for life and work; between minimum and living, by capacity to pay; health, education, comfort; committee of 1948; Minimum Wages Act, 1948; dearness allowance; payment in time, allowed deductions
+c* Settlement of disputes | Describe the ways to settle industrial disputes in India. | Causes: wages, conditions, discipline; prevention: works committee, standing orders, grievance procedure; collective bargaining; conciliation officer and board; court of inquiry; voluntary arbitration; labour court, tribunal, national tribunal; award; strengths and delays; changes by the Industrial Relations Code, 2020
+c Factories Act | Discuss the provisions of the Factories Act on health, safety and welfare. | Definition of a factory; health: cleanliness, air, light, water, latrines; safety: fencing of machines, lifts, fire, hazardous processes; welfare: washing, first aid, canteen with 250, crèche with 30 women, rest room; hours, overtime at double rate, weekly holiday; women, children; leave; inspector, penalties
+
+## american-literature | American Literature and the Novel
+a* Novel | Who wrote "The Great Gatsby"? | F. Scott Fitzgerald, in 1925.
+a* Poetry | Which long poem did Walt Whitman publish in "Leaves of Grass" as its centre? | "Song of Myself".
+a Drama | Who wrote "Death of a Salesman"? | Arthur Miller, in 1949.
+b* Transcendentalism | Explain American transcendentalism. | New England about 1836 to 1860; Emerson: "Nature", self-reliance, over-soul; Thoreau: "Walden", civil disobedience; nature, intuition, individual; against materialism; influence on Whitman, Gandhi
+b* American dream | Discuss the American dream in "Death of a Salesman". | Success by being liked; Willy's illusions; Ben and the jungle; Biff's discovery; consumer debt; memory and present on the stage; common man as tragic hero; criticism of society
+b Whitman and Dickinson | Compare the poetry of Whitman and Dickinson. | Long free verse, catalogues against short stanzas, slant rhyme, dashes; public "I" against private voice; democracy, body against death, nature, faith; publication; both as founders of modern poetry
+c* Black writing | Discuss the African American experience in literature. | Slave narratives: Frederick Douglass; Harlem Renaissance: Langston Hughes; Wright, Ellison: invisibility; Hansberry: "A Raisin in the Sun"; Toni Morrison: "Beloved", memory; Alice Walker; language, music, folklore; race, gender, identity; influence
+c Hemingway | Discuss "The Old Man and the Sea" as a story of defeat and dignity. | Plot: 84 days, marlin, sharks; Santiago's code: courage, skill, grace under pressure; brotherhood with the fish; Manolin; symbols: sea, lions, Christ; style: iceberg, simple sentences; victory in loss; different readings
+
+## bengali-literature | বাংলা সাহিত্য ও ভাষা
+a* চর্যাপদ | চর্যাপদের পুঁথি কে, কোথা থেকে আবিষ্কার করেন? | হরপ্রসাদ শাস্ত্রী, ১৯০৭ সালে নেপালের রাজদরবারের গ্রন্থাগার থেকে।
+a* উপন্যাস | বঙ্কিমচন্দ্রের প্রথম সার্থক বাংলা উপন্যাস কোনটি? | ‘দুর্গেশনন্দিনী’ (১৮৬৫)।
+a ছন্দ | বাংলা ছন্দের প্রধান তিনটি রীতি কী কী? | অক্ষরবৃত্ত, মাত্রাবৃত্ত ও স্বরবৃত্ত।
+b* মধ্যযুগ | মঙ্গলকাব্যের সাধারণ বৈশিষ্ট্যগুলি লেখো। | দেবদেবীর মাহাত্ম্য ও পূজা প্রচার; দেবখণ্ড ও নরখণ্ড; বন্দনা, আত্মপরিচয়, বারোমাস্যা, চৌতিশা; মনসা, চণ্ডী ও ধর্মমঙ্গল; প্রধান কবি: বিজয় গুপ্ত, মুকুন্দ চক্রবর্তী, ঘনরাম চক্রবর্তী, ভারতচন্দ্র; সমকালীন সমাজের ছবি
+b* মধুসূদন | বাংলা কাব্যে মধুসূদন দত্তের অবদান আলোচনা করো। | ‘মেঘনাদবধ কাব্য’ (১৮৬১), সাহিত্যিক মহাকাব্য; অমিত্রাক্ষর ছন্দ; রাবণ ও মেঘনাদের নতুন মূল্যায়ন; ‘বীরাঙ্গনা’ পত্রকাব্য; বাংলা সনেট; পাশ্চাত্য ও দেশীয় ঐতিহ্যের মিলন
+b ভাষাতত্ত্ব | বাংলা ভাষার প্রধান উপভাষাগুলির পরিচয় দাও। | রাঢ়ী, বঙ্গালী, বরেন্দ্রী, ঝাড়খণ্ডী, কামরূপী বা রাজবংশী; অঞ্চল; ধ্বনিতাত্ত্বিক বৈশিষ্ট্য: অভিশ্রুতি, অপিনিহিতি, নাসিক্যভবন; রূপতাত্ত্বিক বৈশিষ্ট্য; উদাহরণ; মান্য চলিত ভাষার ভিত্তি রাঢ়ী
+c* রবীন্দ্রনাথ | ছোটগল্পকার রবীন্দ্রনাথের বৈশিষ্ট্য দৃষ্টান্তসহ আলোচনা করো। | বাংলা ছোটগল্পের প্রথম সার্থক স্রষ্টা; ‘গল্পগুচ্ছ’; পল্লিজীবন ও শিলাইদহ পর্ব; মানবসম্পর্ক: ‘কাবুলিওয়ালা’, ‘পোস্টমাস্টার’; সমাজসমস্যা: ‘দেনাপাওনা’; অতিপ্রাকৃত: ‘ক্ষুধিত পাষাণ’; নারীর ব্যক্তিত্ব: ‘স্ত্রীর পত্র’; প্রকৃতি, গীতিময়তা, ব্যঞ্জনাময় সমাপ্তি; ভাষা ও আঙ্গিক
+c বৈষ্ণব পদাবলি | বৈষ্ণব পদাবলির বিষয়, রস ও প্রধান কবিদের পরিচয় দাও। | রাধাকৃষ্ণের প্রেমলীলা; চৈতন্য-পূর্ব ও চৈতন্যোত্তর যুগ; পূর্বরাগ, অভিসার, মান, মাথুর, ভাবসম্মিলন; পঞ্চরস, মধুর রস; বিদ্যাপতি: ব্রজবুলি, সুখের কবি; চণ্ডীদাস: সহজ ভাষা, দুঃখের কবি; জ্ঞানদাস ও গোবিন্দদাস; গৌরচন্দ্রিকা; সাহিত্যমূল্য ও ধর্মীয় তাৎপর্য
+
+## bengali-modern-literature | আধুনিক বাংলা সাহিত্য, নাটক ও লোকসংস্কৃতি
+a* নাটক | ‘নীলদর্পণ’ নাটকের রচয়িতা কে এবং এর বিষয় কী? | দীনবন্ধু মিত্র (১৮৬০); নীলচাষিদের উপর নীলকর সাহেবদের অত্যাচার।
+a* কবিতা | জীবনানন্দ দাশের ‘বনলতা সেন’ কবিতাটি প্রথম কোন পত্রিকায় প্রকাশিত হয়? | বুদ্ধদেব বসু সম্পাদিত ‘কবিতা’ পত্রিকায়, ১৯৩৫ সালে।
+a লোকসাহিত্য | ‘ঠাকুরমার ঝুলি’-র সংগ্রাহক কে? | দক্ষিণারঞ্জন মিত্র মজুমদার (১৯০৭)।
+b* গদ্য | বাংলা গদ্যের বিকাশে ফোর্ট উইলিয়াম কলেজ ও বিদ্যাসাগরের ভূমিকা লেখো। | ১৮০০ সালে প্রতিষ্ঠা; উইলিয়াম কেরি, রামরাম বসু, মৃত্যুঞ্জয় বিদ্যালঙ্কার; পাঠ্যপুস্তক; রামমোহনের যুক্তিনিষ্ঠ গদ্য; বিদ্যাসাগর: যতিচিহ্ন, ছন্দস্রোত, ‘বেতাল পঞ্চবিংশতি’, ‘শকুন্তলা’, ‘সীতার বনবাস’; সাধু গদ্যের শিল্পরূপ
+b* লোকসংস্কৃতি | লোকসংস্কৃতি বলতে কী বোঝো? এর শ্রেণিবিভাগ করো। | গোষ্ঠীর ঐতিহ্যনির্ভর, মুখে মুখে প্রবাহিত সংস্কৃতি; বাককেন্দ্রিক: ছড়া, ধাঁধা, প্রবাদ, লোককথা, গীতিকা; বস্তুগত: পট, টেরাকোটা, ডোকরা; বিশ্বাস ও আচার: ব্রত; অভিনয় ও নৃত্য: ছৌ, গম্ভীরা, আলকাপ; বাঁকুড়া-পুরুলিয়ার টুসু, ভাদু, ঝুমুর
+b প্রবন্ধ | প্রবন্ধ ও রম্যরচনার পার্থক্য উদাহরণসহ বোঝাও। | যুক্তি ও তথ্য বনাম ব্যক্তিগত মেজাজ; বিষয়গৌরব বনাম ভঙ্গি; বঙ্কিমচন্দ্র, রামেন্দ্রসুন্দর ত্রিবেদী, প্রমথ চৌধুরী; ‘কমলাকান্তের দপ্তর’, সৈয়দ মুজতবা আলীর ‘পঞ্চতন্ত্র’; ভাষা ও রস
+c* উপন্যাস | তিন বন্দ্যোপাধ্যায়ের উপন্যাসের বৈশিষ্ট্য আলোচনা করো। | বিভূতিভূষণ: ‘পথের পাঁচালী’, ‘আরণ্যক’, প্রকৃতি ও মানুষ; তারাশঙ্কর: ‘গণদেবতা’, ‘হাঁসুলী বাঁকের উপকথা’, রাঢ়ের সমাজ, ভাঙনের ইতিহাস; মানিক: ‘পদ্মানদীর মাঝি’, ‘পুতুলনাচের ইতিকথা’, মনস্তত্ত্ব ও শ্রেণিচেতনা; আঞ্চলিকতা, ভাষা; শরৎচন্দ্র থেকে পার্থক্য
+c আধুনিক কবিতা | রবীন্দ্রোত্তর আধুনিক বাংলা কবিতার লক্ষণ ও প্রধান কবিদের পরিচয় দাও। | কল্লোল যুগ, দুই বিশ্বযুদ্ধের অভিঘাত; নাগরিকতা, ক্লান্তি, সংশয়; জীবনানন্দ: ইন্দ্রিয়ঘন চিত্রকল্প, রূপসী বাংলা; সুধীন্দ্রনাথ: মননশীলতা; বুদ্ধদেব বসু: প্রেম; বিষ্ণু দে: মার্কসীয় চেতনা; অমিয় চক্রবর্তী; সুভাষ মুখোপাধ্যায়, সুকান্ত; গদ্যছন্দ ও নতুন ভাষা

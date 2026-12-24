@@ -1,0 +1,118 @@
+# Units and topics of the papers of bku-education. See ../README.md for the format.
+
+= A/EDN/101/MJC-1
+1 | Concept, Scope, and Aims of Education | 15 | Nature; Functions and scope of education; Narrow and broader concept of education; Aims of education; Special emphasis on Individualistic and socialistic aims of education; Aims of Education with special reference to Delor's Commission; Millennium goals of Education (2000)
+2 | Factors of Education | 15 | Child; Influence of heredity and environment on the learner; Teacher; Qualities and responsibilities; Curriculum; Types and Co-curricular activities; Educational Institutions; Types and role of educational institutions
+3 | Forms and Agencies of Education | 15 | Forms of Education; Informal; Formal; Non-formal and their interrelation; Agencies of education; Home; School; State; Religious institutions; Mass media- Television
+4 | Child-Centricism and Play-Way in Education | 15 | Child-Centricism in education; Characteristics and significance; Play and playway in education; Kindergarten; Montessori and Project Method; S. Seetharamu- Philosophies of Education; J. C. Aggarwal- Theory and Principles of Education; Foundations of Education; S. S. Chandra & Rajendra
+
+= A/EDN/201/MJC-2
+1 | Philosophy and Education | 16 | Scope and Function 5 Branches of Philosophy- Metaphysics; Epistemology and Axiology
+2 | Western Schools of Philosophy | 12 | Idealism; Realism; Naturalism and Pragmatism with special reference to the principles; Aims of education; Curriculum; Teaching method; Role of teacher and discipline
+3 | Indian Schools of Philosophy | 20 | Buddhism; Jainism; Sankhya; Yoga; Naya; Vaiseshika and Vedanta in terms of knowledge; Reality; Values and their Educational implications
+4 | National Values | 12 | Democracy; J. C. Aggarwal; Philosophical and Sociological Bases of Education; K. K. Shrivastava- Philosophical Foundations of Education; M. Sharma; Educational Practices of Classical Indian Philosophies; S. Gupta- Education in Emerging India; Satis Chandra Chatterjee & Dhirendramohan Datta- An Introduction to Indian Philosophy
+
+= A/EDN/301/MJC-3
+1 | Education and Sociology |  | Meaning and concept of Sociology; Relationship between Education and Sociology; Educational Sociology –Meaning; Concept and Scope; Sociology of Education- Concept; Emil Durkheim as a Sociologist
+2 | Society and Education |  | Culture and Education; Education and Politics; Education and National Integration; Social Groups; Meaning and definition; Types of Social groups; Primary; Secondary and Tertiary; Socialization Process
+3 | Social Change and Education |  | Social Change- Meaning; Characteristics; Constrains and role of Education; Social stratification and Social Mobility- Meaning and Concept; Westernization; Modernization and Globalization- Concept and their educational Implications
+4 | Social Issues and Education |  | Equality of educational opportunity; Education for Socially and Economically backward classes; Disadvantage section of Indian society (SC, ST, OBC, Women, Rural); Poverty; Unemployment; Population Explosion
+
+= A/EDN/302/MJC-4
+1 | Education in Ancient India |  | Brahmanic System of Education- Aims; Curriculum; Teacher and methods of teaching; Institutions; Women education and Evaluation system; Buddhistic System of Education- Aims; Institutions (Nalanda, Bikramsila)
+2 | Education in Medieval India |  | Islamic Education; Aims; Characteristics; Organization Structure and Educational Institutions; Education during Sultanate Period (1206-1526); Contribution of Allauddin Khilji and Firoz Shah Tughlak; Education during Mughal Period (1526-1757); Contribution of Akbar and Aurangzeb
+3 | Education in 19th Century in India |  | Charter Act of 1813 and its educational significance; Bengal Renaissance- Concept; Causes and its impact on Education; Contribution of Raja Rammohan Roy and Vidyasagar in Education; Wood's Despatch (1854) and its impact on education; Indian Education Commission (1882-83) and its impact on education
+4 | Education in 20th Century in India (1901-1944) |  | Educational reformer- Lord Curzon; National education movement- Characteristics of National Education Movement; Causes of National Education Movement; Different phases of National Education Movement; Impact of National Education Movement; Basic Education- Concept; Characteristics; Merits and demerits; Sadlar Commission or Calcutta University Commission (1917-19); Sargent Plan Report (1944)
+
+= A/EDN/401/MJC-5
+1 | Educational Psychology |  | Definition of Psychology; Relationship between Psychology and Education; Meaning; Nature; Scope and methods of educational psychology; Growth and Development; Stages and aspects of development in human life; Physical; Social; Emotional
+2 | Learning |  | Definition and characteristics of Learning; Factors influencing learning; Theories of learning; Classical and Operant conditioning; Trial and Error; Insightful Learning; Transfer of Learning; Concept & Types
+3 | Intelligence and Creativity |  | Intelligence; Theories of Intelligence- Spearman; Thurstone; Guilford and Gardner; Measurement of Intelligence; Creativity; Meaning; Nature; Factors and Development of Creativity
+4 | Personality |  | Meaning and nature; Development of personality; Trait theories of personality (Allport and Eysenck)
+
+= A/EDN/402/MJC-6
+1 | Teaching & Instruction |  | Pedagogy and Andragogy; Etymology and concept; Relationship between teaching and learning; Concept of teaching and instruction; Instructional Design- Direct and Indirect; General principles of teaching; Maxims of Teaching; Fundamentals of teaching
+2 | Stages and Levels of Teaching |  | Stages of teaching- Pre-active; Interactive; Post-active 2; Levels of teaching- Memory; Understanding; Reflective
+3 | Teacher Behaviour |  | Observation of classroom behaviour; Flander's Interaction analysis; Characteristics of good teacher-behaviour; Micro teaching- Concept; Characteristics; Stages and Micro teaching Cycle; Differences between Macro Teaching and Micro Teaching
+4 | Teacher and Teaching Methods |  | Teaching Methods; Lecture; Demonstration; Problem solving and programme instruction (Linear and Branching); Function of a teacher as a planner
+
+= A/EDN/403/MJC-7
+1 | Education and Constitution |  | Preamble and various Articles on Education in Indian Constitution; Constitutional Provision with special reference to RTE Act
+2 | Education Commission in post Independent India |  | University Education Commission (1948-49); Secondary Education Commission (1952-53); Indian Education Commission (1964-66)
+3 | National Policies on Education |  | National Policy on Education (1986); Programme of Action (POA)- 1992 3; National Education Policy-2020
+4 | Education in West Bengal |  | Structure; Administration and Progress of primary and secondary education in West Bengal; Asoke Mitra Commission (1991-92); Pabitra Sarkar Committee (1999); Educational Bodies in West Bengal; SCERT; DIET; WBBPE; WBBSE; WBCHSE f WBSCHE
+
+= A/EDN/404/MJC-8
+1 | Universalization of Elementary Education (UEE) |  | Meaning; Importance of UEE; RTE Act-2009 3; Role of DPEP; SSA-SSM; Problems regarding implementation
+2 | Universalization of Secondary Education (USE) |  | Meaning; Significance of USE; RMSA- Concept and Roles of RMSA
+3 | Higher Education |  | Role; Problems of Higher Education; Knowledge Commission & Higher Education; RUSA; Concept and Roles of RUSA; Role of NAAC in higher education
+4 | Issues in Education |  | Sustainable Development; Meaning; Role of Education in Sustainable Development; Equality and Equity in Education; Importance; Causes of inequality; Role of education to remove inequality in education; Women Empowerment; Importance and problems
+
+= A/EDN/501/MJC-9
+1 | Measurement and Evaluation in Education |  | Measurement; Purpose and scales of measurement; Evaluation; Types and its role in education; Interrelationship between measurement and evaluation
+2 | Tools and Techniques of Evaluation |  | Tools; Techniques; Observation; Interview; Inquiry; Concept and use
+3 | Characteristics of a Good Test and its construction |  | Characteristics of a good test –Validity; Reliability; Objectivity; Usability and norms; General principles of test construction and standardization
+4 | Current Trends in Evaluation |  | Grading System
+
+= A/EDN/502/MJC-10
+1 | Educational Technology |  | Meaning; Nature and scope 2; Systems Approach to education; Definition of systems approach; Need for systems approach; Classification of systems and components of system
+2 | Meaning |  | Instructional Strategy; (Lecture, Team Teaching, Seminar, Discussion, Panel Discussion, and Tutorial)
+3 | Technological Communication |  | Communication; Components; Role of communication in effective teaching learning process; Factors affecting classroom communication; Teaching Aids; Projected and Non-Projected; Computer and its role in education
+4 | Models of Teaching |  | Features; Families; Elements of models of teaching; Teaching Model; Basic Teaching Model (Robert Glaser); Advance Organizer Model (Asubel) and Concept Attainment Model (Bruner); Application in education
+
+= A/EDN/503/MJC-11
+1 | Critical study of the educational thoughts of the following Indian great educators and their contributions in Education |  | Rabindranath Tagore; M. K. Gandhi; Swami Vivekananda; Rishi Arabinda; Savitribai Phule
+2 | Critical study of the educational thoughts of the following Western great educators and their contributions in Education |  | Rousseau; Froebel; John Dewey; Bertrand Russell and v; Paulo Freire
+
+= A/EDN/504/MJC-12
+1 | Introduction to Inclusive Education |  | Meaning and concept of Inclusive Education; Principles; Need; Characteristics & advantages of Inclusive Education; Difference among special education; Integrated education and inclusive education
+2 | Children with Diverse Needs |  | Concept of Impairment; Disability and Challenged; General causes of disabilities; Types of disabilities; Orthopedic; Visual; Auditory; Cerebral Palsy; Intellectual; Autism
+3 | Inclusive Education and its Practices |  | Differentiated Instruction; Individualized Instruction; Peer Tutoring; Co-operative learning; Collaborative learning; Inclusive Instructional Strategies at school level; Remedial teaching; Team Teaching; Circles of Friends
+4 | Inclusive School Environment |  | Infrastructural facilities for an ideal Inclusive School; Teachers' Role and problem faced by the teachers in an Inclusive Schools; Role of technology in inclusive classroom; Aids and appliances; Singh; J. & Virk J. K. (2016); Inclusive Education Paperback; Twenty First Century Publication; Mangal S. K. & Mangal; Creating an Inclusive School Paperback
+
+= A/EDN/601/MJC-13
+1 | Educational Statistics |  | Scope and Need of Educational Statistics; Organization and Tabulation of Data- Frequency distribution table; Graphical Representation of Data- Pie diagram; Bar graph; Histogram; Frequency Polygon and Ogive (Using 75% rule)
+2 | Descriptive Statistics |  | Meaning of Central Tendency- Concept and Application; Measure of Variability- Concept and Application
+3 | Normal Distribution (NPC) and Derived Score |  | Normal Distribution- Concept; Properties and Uses of NPC; Divergence from Normality- Skewness and Kurtosis; Derived Scores- Z-Score; Standard Score (Meaning, Calculation and Uses)
+4 | Relationship and Inferential Statistics |  | Bivariate Distribution- Concept of Correlation; Interpretation of Co-efficient of Correlation; Parametric and Non-Parametric Test- (only Concept and Uses); T-test- Calculation and Uses
+
+= A/EDN/602/MJC-14
+1 | Educational Planning |  | Education Planningconcept; Need; Institutional Planning; Meaning; Nature; Scope and Need of Institutional Planning; Resource management in educational institutions; Budget; Allocation
+2 | Educational Administration |  | Meaning; Nature; Functions; Types and Fields of educational administration; Structure and processes of educational administration at Undergraduate level; Administrative responsibilities; Central Government and state Government & Local bodies; Supervision mechanisms; Role of educational administration in ensuring quality and equity in education
+3 | Educational Management |  | Nature; Need; Scope; Types (centralized, decentralized); Theories of management- Taylor; Fayol; Total Quality in educational management (TQM); Relationship among planning; Administration and management
+4 | Educational Policy |  | Introduction to Educational Policy 2; Evolution of Educational Policy in India 3; Impact of NEP 2020 on educational planning; Administration; Management
+
+= A/EDN/603/MJC-15
+1 | Research-meaning and nature |  | Meaning and nature of Research; Sources of Knowledge (Authority, Tradition, Personal Experience, Deduction, Induction.); Need of Research in Education
+2 | Educational Research |  | Meaning; Nature and types; Nature & scope of Educational Research; Types of Research; Basic; Applied & Action Research; Historical; Descriptive and Experimental research (meaning only); Importance of Educational Research
+3 | Basic Ideas of Research |  | Characteristics of a good Research Problem; Review of related Literature; Purpose; Variable; Concept and types; Population; Sample and Sampling- Concept
+4 | Research Data |  | Qualitative and Quantitative data; Descriptive and Inferential statistics (meaning only)
+
+= A/EDN/604/MJC-16
+1 | Mental Health and Hygiene |  | Mental Health; Meaning; Elements; Nature; Characteristics and causes of poor mental health; Symptoms of good Mental Health; Mental Hygiene; Aims and scope of mental hygiene; Relationship among mental health; Mental hygiene and education
+2 | Stress and Stress Management |  | Stress; Meaning; Nature; Factors influencing stress; Causes of stress; Effect of stress on mental health; Stress management through education; Role of parents; Teachers and institutions in Preservation of Mental Health
+3 | Mental Disorders |  | Problem Behaviors; Stealing; Lying; Temper Tantrum; Negativism; Overdependence; Dominance & Aggressiveness; Sleep Disorder; Eating Disorder; ADHD
+4 | Psychology of Adjustment |  | Adjustment; Meaning; Methods and process; Maladjustment; Causes and remedial measures; Defense mechanisms –Displacement; Repression; Projection; Sublimation and Rationalization
+
+= A/EDN/701/MJC-17
+1 | Schools of Philosophy | 24 | Important Philosophical Issues regarding God; Universe; Self; Law of Karma; Rebirth; Liberation; Nyaya (Epistemology); Sankhya (Metaphysics); Yoga (Metaphysics); Vaiseshika (Metaphysics)
+2 | Logical Reasoning | 12 | Logic; Terms; Sentences; Propositions; Understanding the structure of arguments; Argument forms; Distribution of terms; Truth & validity; Structure of categorical propositions; Mood and figure
+3 | Society and Education | 12 | Meaning; Nature and scope of Society; Relationship between Society and Education; Societal factors and their educational implications- Population; Location; Religion; Class; Culture; Technology and Economy
+4 | Indian Social Thinkers and Their Educational Ideas | 12 | S. Ghurey; Views on caste; Culture; Social integration; Tradition; Modernity; Education; R. Ambedkar; Education for social justice and equality; Radhaballav Singha
+
+= A/EDN/702/MJC-18
+1 | Motivation | 10 | Types and factors affecting motivation; Maslow's Hierarchy of learning with its educational implications
+2 | Intelligence and creativity | 15 | Emotional and social intelligence; Goldman theory of emotional intelligence 2; Measurement of Intelligence; Verbal and non-verbal test; Binet-Simon scale; Cattell's Culture fair test 3; Measurement of Creativity; TTCT and Baqer Mehdis Verbal and Non-verbal Test of Creativity
+3 | Personality | 15 | Assessment of personality; Projected and Non-projected test
+
+= A/EDN/703/MJC-19
+1 | Research Designs | 12 | Historical Research; Descriptive Research; Experimental Research; True Experimental Design and Quasi-Experimental Design
+2 | Research Approaches in Education | 15 | Case Study Method; Ethnographic Research; Phenomenological Research; Mixed Method Research
+3 | Tool Construction and Data Analysis | 13 | Steps in Tool Construction; Test of Reliability and Validity; Scaling Techniques (Likert, Rating Scale); Interview; Observation and Focus Group Discussion; Content Analysis
+4 | Research Proposal, Reporting and Ethics | 20 | Structure of Research Proposal; Identification and Formulation of Research Problem; Review of Literature Writing; Plagiarism and Academic Integrity; Research Ethics in Educational Research; Uses of ICT Tools in Research
+
+= A/EDN/704/MJDSE-1
+1 | Concept and Development of Teacher Education | 20 | Meaning; Nature and Scope of Teacher Education; Need of Teachers' Training; Recommendations on Teacher Education Programmes; Kothari Commission; NPE-1986; NCFTE-2009
+2 | NCTE Set Norms and Standards for Teacher Education | 12 | General and Specific Norms and Standards at the levels; Elementary; Secondary and Tertiary (NCTE Regulation – 2014)
+3 | Teacher Education Programme | 12 | Types and Modes 1; Pre-service and In-service Teacher Education 2; Teacher Education through Regular Mode; Open and Distance Learning Mode
+4 | Professional Preparation of Teachers | 16 | Modification of teacher's behaviors- Micro Teaching; Simulation; Interaction Analysis; Team Teaching; Capacity Building Programme; Orientation; Refresher Course; Online Course; Conference; Seminar

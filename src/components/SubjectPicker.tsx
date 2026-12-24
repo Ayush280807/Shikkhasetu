@@ -6,6 +6,8 @@ import {
   admissionYears,
   type Stream,
   streamName,
+  type TermKind,
+  termName,
   universityName,
   type Subject,
   useStreams,
@@ -47,10 +49,10 @@ export const streamOptions = (streams: Stream[]) =>
     (stream) => [universityName(stream.universities), stream.area].filter(Boolean).join(': '),
     (stream) => [stream.id, streamName(stream)],
   )
-const subjectOptions = (subjects: Subject[]) =>
+const subjectOptions = (subjects: Subject[], kind: TermKind) =>
   grouped(
     subjects,
-    (subject) => `Semester ${subject.semester}`,
+    (subject) => termName(kind, subject.semester),
     (subject) => [subject.id, `${subject.name} (${subject.code})`],
   )
 
@@ -112,7 +114,7 @@ export function SubjectPicker({
           onChange={(event) => onChange(event.target.value)}
           options={[
             ['', subjects.isPending ? 'Loading' : 'Choose a subject'],
-            ...subjectOptions(subjects.data ?? []),
+            ...subjectOptions(subjects.data ?? [], stream.term_kind),
           ]}
         />
       )}

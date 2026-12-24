@@ -1,0 +1,355 @@
+# Units and topics of the papers of bku-bba. See ../README.md for the format.
+
+= BBA/101/MJC-1
+1 | Nature, Scope and Process of Management |  | Concept of Management; Role and Importance of Management; Functions and Levels of Management; Managementa science and an art; Distinction between Management and Administration; Classification of Management Functions; Managerial and operative functions
+2 | Overview of Planning, Organizing and Staffing |  | Process of planning; Features and importance of Planning; Steps of planning; Types of planning; Formal and Informal organizations; Line and Staff Organization; Committee organization; Project organization; Common organizational structures; Principles of Delegation
+3 | Evolution of Management Thought |  | Early contributors to Management Thought; Emergence of Management Thought; Scientific management; Administrative theory of management; Bureaucratic Organization; Behavioral approach; Human Relations Movement; Behavioral Science Approach; Modern Approach to management- System Approach and contingency approach
+4 | Introduction to Organizational Behavior |  | Importance of Organizational Behavior; Challenges and opportunities of organizational behavior; Issues in developing an OB Model; Characteristics of Human Behavior
+5 | Coordination, Directing and Controlling |  | Principles of Direction; Supervision; Concept and features of Coordination; Relationship between Planning and Control; Elements of Control System; Leadership; Basic concepts of Leadership; Leadership Functions; Importance of Leadership; Leadership Styles
+6 | Individual in Organization Personality |  | Determinants; Personality Traits; Models; Perception; Process; Factors influencing Perception; Learning; Attitude and Values; Concepts
+7 | Groups and Teams |  | Difference between Groups and Teams; Stages of Group development Group Synergy; Work Teams vs. Work Groups; Communication; Process; Barriers
+
+= BBA/201/MJC-2
+1 | Introduction |  | Nature and importance of business and business environment; Types of environment; General and task environment; Internal and external environment; Basic elements of environment; Socio-cultural; Political; Legal; Economic and technological elements
+2 | Business and Culture |  | Concept and nature of culture; Impact of culture on business; Traditional values and its impact cultural resources
+3 | Political and Legal Environment of Business |  | Constitution of India; Fundamental Rights and Directive Principles of State Policy; State intervention in economic affairs; Role of the government in creating proper business environment; Economic planning in India; Changing legal environment of business; Key concepts and features; Intellectual property laws; Elementary concepts and features of copyrights; Patent
+4 | Economic Environment and system of Business |  | Concept and elements of economic environment; Different economic systems; Meanings and characteristics; New Industrial Policy; Economic reforms initiated in India; Liberalization; Privatization and disinvestment; Concepts and trends
+5 | Consumerism and Consumer Protection |  | Consumerism and consumer rights in India; Consumer protection; UN guidelines for consumer protection
+6 | International Environment of Business |  | Globalization as a part of the New Industrial Policy; Concept and nature of globalization; Why companies go global; Strategies for entering foreign markets; Exporting; Licensing and franchising; Contract manufacturing; Management contracting; Joint venture; Merger and acquisition
+7 | Technological Environment of Business |  | Concept and features of technology; Impact of technology on business and society; Basic Idea and Types
+
+= BBA/301/MJC-3
+1 | Introduction to Financial Accounting |  | Introduction; Meaning of Book Keeping; Accounting and Accountancy; Distinction between Book Keeping and Accounting; Accounting Process; Various users of Accounting Information; Limitations of Accounting; Accounting Terminologies
+2 | Accounting Concepts, Principles and Conventions |  | Introduction; Meaning of Accounting; Concepts; Principles; Conventions; Types of Accounting Concepts; Types of Accounting Principles; Types of Accounting Conventions; Accounting standards
+3 | Recording of Transactions |  | Introduction; Meaning of Assets; Liabilities; Equity; Accounting; Equation; Classification of Accounts; Difference between Double entry system and Single entry System; Secondary Books; Secondary
+4 | Trial Balance |  | Introduction; Necessity of preparation of Trial Balance Limitations of Trial Balance; Preparation of Trial Balance
+5 | Final Accounts |  | Introduction; Meaning; Profit and Loss Account; Balance Sheet; Treatment of Adjustments
+6 | Bank Reconciliation Statement |  | Introduction; Meaning of Bank Reconciliation Statement; Importance of Bank Reconciliation Statement; Reasons for Difference; Procedure for Reconciliation
+7 | Accounting for Non-Profit seeking Concern |  | Difference between Receipt and Payment A/c and Income and expenditure A/c; Capital expenditure; Revenue Expenditure; Receipt and Income
+8 | Partnership Accounts-I |  | Profit and Loss Appropriation A/c and Capital A/c and Cur rent A/c
+
+= BBA/302/MJC-4
+1 | Introduction to Business Economics |  | Nature and scope of Business economics; Economic terms and concepts; Overview of Micro and Macro economics
+2 | Demand and Supply |  | Law of demand and Law of supply and its' exceptions; Elasticity of Demand; Price elasticity; Income elasticity and cross price elasticity of demand; Measurement of elasticity; Arc price elasticity; Point price elasticity; Factors determining Demand elasticity; Demand forecasting; Importance and meaning
+3 | Cost and Production |  | Production Function; Law of variable proportions; Total Product; Average Product; Marginal Product and their relations; Isocost; Isoquant Lines and choice of optimum input combination; Return to scale; Cobb- Douglas Production function and its important properties; Cost function
+4 | Market Function |  | Short run and Long run Equilibrium of the firm under perfect competition Monopoly; Price discrimination; Market equilibrium; Demand and Supply function
+5 | Introduction to Macroeconomics |  | Nature and Scope of Macroeconomic study; Output and expenditure flows in a simple economy; Macroeconomic variables
+6 | Overview of National Income |  | Measurement of national income; Circular flow of national income; Consumption function; Saving function; Simple Keynesian Model- Equilibrium and Stability; Investment multiplier
+7 | Macroeconomic Policy |  | Fiscal Policy and Monetary Policy
+8 | Money |  | Definitions; Classification and functions of money
+9 | Banking |  | Functions of commercial Banks and central Bank
+
+= BBA/401/MJC-5
+1 | Introduction |  | Concepts of entrepreneur; Entrepreneurship; Characteristics and competencies of a successful entrepreneur; General functions of an entrepreneur; Type of entrepreneurs; Role of entrepreneur in economic development; Distinction between an entrepreneur and manager; Entrepreneur and Intrapreneur
+2 | Entrepreneurship Development |  | Emergence of entrepreneurship; Growth of entrepreneurship in India; Economic and Non- Economic factors for stimulating entrepreneurship development; Obstacles to entrepreneurship development in India
+3 | Women and Entrepreneurship |  | Concept of women entrepreneurship; Reasons for growth of woman entrepreneurship; Problems faced by women entrepreneurship and remedial measures
+4 | Role of the Government in Entrepreneurship Development |  | Concept and meaning of entrepreneurship development programs; Need for entrepreneurship development programs (EDPs); Organizations for EDPs in India; NIESBUD; SISI- Concept; Roles and activities
+5 | Organization Assistance |  | New Ventures; Industrial Park (Meaning, Features, & Examples); Small Industries Development Bank of India (SIDBI); State Small Industries Development Corporation(SSIDC)
+6 | Venture Promotion and Project Formulation |  | Concept of projects classification of projects and project report; Project identification and selection; Constraints in project identification; Techniques of Project identification; Significance; Contents; Formulation of project report; Need for project formulation; Elements of Project Formulation; Project Appraisal
+7 | Enterprise Financing |  | Need for Financial Planning; Sources of short-term and long-term finance to entrepreneurs; Institutional finance to entrepreneurs; Role of commercial banks and financial institutions like IDBI; IFCI; ICICI; SFCs; Concept of venture capital; Role of govt; Atmanirbhar Bharat
+
+= BBA/402/MJC-6
+1 | Introduction |  | Nature; Scope and Importance of Marketing; Evolution of Marketing; Core marketing concepts; Company orientation; Production concept; Product concept; Selling concept; Marketing concept; Holistic marketing concept
+2 | Segmentation, Targeting and Positioning |  | Levels of Market Segmentation; Basis for Segmenting; Consumer Markets; Difference between Segmentation; Targeting and Positioning; Developing marketing opportunities and strategies; Marketing Information System and Marketing research
+3 | Marketing of Services |  | Unique Characteristics of Services; Marketing strategies for service firms –7Ps
+4 | Pricing |  | Pricing considerations and approaches; Strategies and methods
+5 | Distribution Channels |  | Concept of Distribution Channel; Managing distribution channel; Factors influencing the channel of Distribution- Wholesaling and Retailing
+6 | The Marketing Communication |  | Communication process; Developing effective communication deciding on the marketing communication mix; Managing advertising; Sales promotion and public relations (PR); Managing the sales force
+7 | New Trends in Marketing |  | Global Marketing; Direct marketing; Tele marketing; Basics of Digital Marketing; Email marketing; Social media marketing; Content marketing; Search Engine marketing; APP Marketing
+
+= BBA/403/MJC-7
+1 | HRM Concept |  | Nature; Scope; Evaluation of HRM; Roles; Functions and qualities of human resource Manager; Difference between Human Resource Management and Personal Management
+2 | Human Resource Planning |  | Meaning
+3 | Recruitment, Selection &Orientation |  | Meaning and purpose of Selection; Selection Process; Steps in Selection; Selection Techniques and Induction
+4 | Training and Development |  | Meaning; Steps in training; Organizing Training programmer; Training vs Development; Training needs assessment; Training methods; Evaluation of training programs; Techniques of Management Development; Career Planning
+5 | Performance Appraisal |  | Features; Traditional and Modern methods; Problems with performance appraisal; Potential Appraisal
+6 | Compensation Management |  | Factors affecting compensation; Job evaluation- Concept and process; Methods of wage payment; Fringe benefits and incentive plans
+7 | Industrial Relations |  | Introduction to Industrial Relations; Trade unions role; Functions problems; Industrial disputeconcept; Causes & machinery for settlement of disputesgrievance; Concepts; Causes & grievance redressal machinery; Discipline concept; Aspect of discipline &Disciplinary procedure
+8 | Human Resource Development |  | Goals of HRD; HRD mechanisms or subsystems; Linkage between HRD mechanisms; HRD department and its task
+
+= BBA/404/MJC-8
+1 | Nature and Scope of Business Research |  | Scope; Limitation & Types; Research; Process; Application of Business Research
+2 | Research Design |  | Primary & Secondary Methods
+3 | Collection of Data |  | Primary Data and Its sources; Secondary Data and Its sources
+4 | Measurement & Scaling |  | Scaling; Meaning of scaling; Important scaling techniques; Population and Sample; Types of Sampling Techniques; Sampling Theory of Estimation
+5 | Data Analysis |  | Hypothesis testing; Type I & Type II error; Descriptive statistics; Frequency analysis; Z test; T test; Chi square test; Correlation; Regression etc. Use of SPSS /related software for data analysis
+6 | Communicating the Research |  | Data Preparation; Tabulation; Coding; Editing; Report Writing and Presentation
+7 | Report Writing |  | Formatting; Abstract; Body; Introduction; Methods; Sample; Measures Design; Results; Conclusions
+8 | Presentation of Report |  | Skills and Methods; Practice Sessions on Assignments (Two per student)
+
+= BBA/501/MJC-9
+1 | Introduction to Business Law |  | Introduction; Meaning and Nature of Law; Sources of Indian; Legal Environment of Business; Mercantile Law; Some Basic Legal Concepts; Essentials of Law
+2 | Law of contract |  | Introduction; Formation of a Contract; Definition of a Valid Contract; Essential elements of a valid contract; Classification of contract; Offer and Acceptance; Capacity to Contract; Consent; Consideration; Performance of Contracts
+3 | Contracts of Bailment and Pledge |  | Introduction; Bailment and its Kinds; Definition of bailment; Kinds of bailment; Bailor and Bailee; Termination of Bailment; Finder of Lost Goods; Pledge or Pawn; Pledge by Non-owners; Pledgor and Pledgee
+4 | Contract of Agency |  | Introduction; Agent and Agency; Kinds of Agencies; Classification of Agents; Duties and Rights of Agents; Principal's Duties to the Agent and his Liability to Third Parties; Personal Liability of Agent; Termination of Agency; Power of Attorney
+5 | Law of Sales of Goods |  | Contract of sale; Goods and their classification; Meaning of price Conditions and Warranties; Transfer of property in goods; Transfer of title by non -owners; Performance of a contract of sale; Unpaid seller and his rights; Remedies for breach of contract
+6 | Law of Partnership |  | Introduction; Meaning and Nature of Partnerships; Rights and duties of a partners; Registration of Firms; Partnership Deed; Relations of Partners to One Another; Relations of Partners to Third Parties; Changes in a Firm; Dissolution
+7 | Law of Negotiable Instruments |  | Negotiable instruments; Definition and characteristics; Promissory notes; Bills of exchange; Cheques; Negotiation; Presentment; Dishonor; Crossing of cheques; Paying banker
+8 | Consumer Protection Act |  | Introduction; Definitions; Features; Rights of Consumers; Nature and Scope of Complaints; Foreign Exchange Management Act; Overview of Regulation and Management of Foreign Exchange
+9 | The Company's Act |  | Introduction; Formation of a Company; Memorandum of Association; Articles of Association; Prospectus; Shares; Directors; Appointment
+
+= BBA/502/MJC-10
+1 | Overview or Introduction of Production Management |  | Historical Evaluation of Production; Management; Concept of Production; Production System; Classification of Production System; Product and process Design
+2 | Production Planning &Control |  | Production System; Types of Production; Need for PPC; Phases and functions of PPC; Capacity Planning; Measurement of Capacity; Process of Capacity Planning; Scheduling Principles and Types of Scheduling; Numerical problems on scheduling
+3 | Plant Location and Layout |  | Introduction and meaning; Approaches to location; Choice; Selection; Plant design; Factors influencing Plant location; Principles and types of layout; Advantages and limitations of each type of layout; Criteria for a good layout
+4 | Work Study |  | Introduction; Advantages; Method Study; Scope; Steps or procedure involved in Method Study; Charts used in Method Study; Work Measurement; Time Study- Introduction and Meaning; Steps in Making Time Study- Introduction and Meaning; Steps in Making Time Study
+5 | Inspection & Quality Control |  | Need for Controlling Quality; Steps in Quality Control; Statistical Process Control; Control Charts- Characteristics; Quality Circles; Introduction to Total Quality Management (TQM); Benefits
+6 | Materials Management |  | Introduction; Meaning and Scope; Role of Materials Management; Classes of Materials; Codification; Advantages; Methodology; Standardization; Relevance
+7 | Materials Planning |  | Introduction to Planning; Advantages; Bills of Materials; Introduction to Material Requirement Planning (MRP); Parameters; Procedure; Selection of Suppliers
+8 | Inventory Control |  | Need for Inventory; Right quantity; Different Functions and Types; Economic Order Quantity (EOQ); Justin- Time (JIT) Inventory System; Numerical problems on EOQ
+
+= BBA/503/MJC-11/MM
+1 | Introduction to Sales Management |  | Nature; Role and importance; Sales force structure and Size management process; Sales Management functions selling Process; Different techniques of handling customer objections and closing the sales; Follow-up
+2 | Sales Organization |  | Formal; Informal; Horizontal; Vertical; Centralized; Decentralized; Geographic customer; Product; Combination; Organizations
+3 | Sales Forecasting & market demand |  | Importance; Forecasting process; Planning and recruitment of sales force; Job analysis specification; Job description; Sources of recruitment; Selection of sales person; Sales training; Designing training programme
+4 | Sales force Management and Motivation |  | Nature; Importance; Factor's influencing the motivation; Sales; Force; Determination of Sales Force Size; Compensations; Compensations plan
+5 | Evaluation of sales forces performance |  | Qualitative and quantitative bases to evaluate Sales force control and budget
+6 | Retailing and Whole Selling |  | Retail types; Developing and implementing merchandise strategy strategies in retain outlet; Whole selling Functions; Marketing trend
+7 | Distributions channel |  | Importance; Channel strategy Market Logistic; Planning customer oriented inventory management decision; Transportation decision
+
+= BBA/503/MJC-11/FM
+1 | Concept, Nature, Scope |  | Nature; Scope; Comparison among Cost Accounting; Management Accounting and Financial Accounting; Cost Unit and Cost Centre; Classification & Difference; Methods and Techniques of Costing; Installation of a Cost Accounting System
+2 | Material Control |  | Planned Purchasing System; Perpetual & Periodic Inventory Systems; Concept Difference; Bin Card and Stores Ledger; Concept & Difference; Stock Levels; Concept & Determination; Pricing of material issues; FIFO; LIFO
+3 | Definition, Classification, Accounting and Control of Overheads |  | Allocation; Apportionment and Re apportionment of Overheads; Determination of Overhead Recovery Rates; Under and Over absorption of Overhead; Concept and Accounting Treatments
+4 | Job Costing |  | Features; Applicability and Job Cost Sheet; Contract Costing Concept; Features Applicability; Preparation of Contract Account and other related accounts; Determination of Profit or Loss on incomplete contract; Presentation of Contract particulars in the Balance Sheet; Treatment of Retention money; Escalation Clause
+5 | Process Costing |  | Features & Applicability; Process Losses; Types (viz. Normal & Abnormal); Process Gain; Concept and Accounting Treatment
+6 | Concept of Budget |  | Budgeting; Budgetary Control; Advantages and Limitations of Budget and Budgetary Control; Principal Budget Factor; Concept & Significance; Classification of Budgets; Preparation of Cash Budget and Flexible Budget
+7 | Marginal Cost |  | Marginal Costing; Concept and Features; Differences between Marginal Costing and Absorption Costing; Marginal Cost Equation; CVP Analysis; Assumptions; Computation of Contribution; Profit-Volume Ratio; Break-even Analysis
+
+= BBA/503/MJC-11/HRM
+1 | Industrial Relations |  | Meaning; Characteristics; Importance of harmonious industrial relations
+2 | Industrial Disputes |  | Forms; Settlement and Prevention of industrial disputes; Causes of industrial dispute; Methods for prevention and settlement of industrial dispute
+3 | Trade Unionism |  | Approaches and problems of trade union; Approach to trade union; Growth and problems of trade union movement in India; Regulations of Trade unions; Industrial Dispute and standing orders; Trade Unions Act 1926
+4 | Workers' Participation in Management |  | New Scheme of workers' participations in management; Prerequisites for workers' participation in management
+5 | The Industrial Dispute Act 1947 |  | Settlement of Industrial disputes; Strikes; Lockout; Gherao; Layoff retrenchment; Closure; Discharge; Dismissal
+6 | The Industrial Employment (standing orders) Act, 1946 |  | Concept and nature of Standing Order; Scope and Coverage of the Act; Certification process; Operation and binding effect; Modification and temperance application of Model Standing Orders
+
+= BBA/504/MJC-12/MM
+1 | Introduction to Advertising |  | Meaning; Types & classification of advertisement
+2 | Marketing Mix and Promotion Mix |  | Integrated Marketing Communication (IMC)- Concept; Developing an IMC plan based on promotional mix of a firm
+3 | Overview of Advertising Management |  | Choosing an advertising agency; Advertising planning and research; Roles of advertising accounts; Executives; Communication budget
+4 | Advertising Design |  | Advertising theories; Advertising appeal; Advertising executional frameworks creating an advertisement; Advertising media selection and types
+5 | Trade and Consumer Sales Promotions |  | Types of trade promotion; Trade allowances; Trade contest; Trade incentives; Training programme; Vendor support programme; Promotion; Types of consumer promotion; Coupons; Premiums
+6 | Personal Selling |  | Steps in personal selling process; Retain selling; Business to business selling; Principles of personal selling; Personal selling in International market
+7 | Public Relation |  | Publics on PR; PR tools; Jobs of PR executives and PR agency; Sponsorship and event management
+8 | Corporate Image and Brand management |  | Corporate image component; Promoting the desired images and corporate names and logos; Branding; Brand equity; Extension; Co-branding
+
+= BBA/504/MJC-12/FM
+1 | Basic Concepts |  | Direct Tax; Indirect Tax; Union/ Central & State-level Taxes; Assesse; Person; Previous Year; Assessment Year; Income; Sources of Income; Heads of Income
+2 | Residential Status of individual |  | Significance; Types & Determination; Incidence or Scope of Taxation
+3 | Direct Tax |  | Basics of income tax; Assessment year; Previous year; Person; Assesse; Charge of income tax; Residential status and incidence of tax; Income deemed to accrue or arise in India; Exempted income; Income tax authorities
+4 | Business Tax Procedure |  | Advance tax liability; Due Date for payment of Advance Tax; Applicability of TDS; TDS Rate; Income Tax Return forms for different types of assesse
+5 | Indirect Tax |  | Introduction to Indirect Tax; Pre-GST indirect tax structure in India; Constitution and GST Key terms definition; Goods; Services; Supplier; Supply; Deemed Supply; Exempt Supply; Aggregate Turnover
+6 | Registration & Levy and Collection of Tax |  | Person not liable for registration; Compulsory registration in certain cases; Procedure for registration; Cancellation or suspension of Registration; Scope of Supply; Tax liability on Composition and mixed supplies; Levy and collection
+
+= BBA/504/MJC-12/HRM
+1 | Concept, Scope and Significance of Human Resource Development |  | HRD subsystem; Characteristics of HRD Culture; Types of Organizational Culture; OCTAPACE culture; Meaning
+2 | Training |  | Importance and need for training; Training vs. Development; Issues in identifying training needs; Structure and functions of Training department; Role; Responsibilities and Challenges of Training Managers
+3 | Training methods |  | Importance and application merits and demerits of each method- Training Evaluation; Basic Issues
+4 | Management Development |  | Concept and importance; Management development programmestypes; Importance and methods; Merits and demerits of each method
+5 | Potential Appraisal, Career Planning and Development |  | Concept and Importance; Potential; Appraisal; Issues and Principles -Steps; Advantages and Limitations of Career planning; Career Anchors; Career Development cycles; Career Need Assessment and Opportunities; Experiences in Career planning; Succession Planning
+6 | Performance Management |  | Conceptual; Forced Distribution -Paired Comparison; Check List; Critical Incident; Graphic Rating Scale; BARS; Human Resource Accounting; Definition & uses of 360 degree feedback; Rationale for 360 degree feedback; Advantage and disadvantage of 360 degree
+7 | Organization Development and change |  | Conceptual Issues—-Model of Planned change-Designing an Intervention Strategy; Issues and Considerations—Types of Interventions; Basic concept of each type of Intervention
+
+= BBA/601/MJC-13
+1 | Business Ethics |  | Meaning of ethics; Why ethical problems occur in business; Ethical principles in business; Utilitarianism; Weighing social cost and benefits; Rights and duties; Justice and fairness; Ethics of care; Integrating utility; Rights
+2 | Values |  | Ethics and Values; Personal values; Social Values; Moral Values; Spiritual Values Values and Behavior
+3 | Corporate social responsibility |  | Meaning; Evolution of corporate social responsibility; Common indicators for measuring business social performance; Reporting social responsibility measures in annual report; Indian perspective of corporate social responsibility
+4 | Corporate governance |  | Need to improve corporate governance standards; Features of good governance; Role played by regulators to improve corporate governance; Accounting standards and corporate governance; Corporate disclosure; Insider trading
+5 | Theories of ethics and moral development |  | Traditional Ethical Theories; Ethical Egoism; Ethics of Duties; Ethics of Rights and Justice; Contemporary Ethical Theories; Virtue Ethics; Feminist Ethics; Normative Theories of Business Ethics; Stockholder Theory; Stakeholder Theory
+6 | Role of auditors in enhancing corporate governance |  | Duties and responsibilities of auditors; Corporate governance and internal auditors; Whistle blowing; Kinds of whistle blowing; Precluding the need for whistle blowing; Discrimination; Affirmative action; Reverse discrimination; Equal employment opportunity; Preferential hiring
+
+= BBA/602/MJC-14
+1 | Strategy and Strategic Management |  | Basic concept of strategic management; Conceptual issues; Strategic Management Process; Mission; Vision; Impact of globalization; Strategic Decision Making
+2 | Levels of strategy |  | Functional-Level Strategy; Business-Level Strategy and Corporate-Level Strategy
+3 | Strategy Formulation & Environmental Analysis |  | Concept and Issues; Environmental factors; Synthesis of External Factors; Concept of industry; Industry life-cycle analysis; Macro environment; SWOT analysis– Internal &External Environmental Analysis; Analyzing Companies Resource in Competitive Position- Concept of Stretch; Leverage and Fit; Strategic Analysis and Choice
+4 | Strategic Options |  | Alternative grand strategies; Stability; Growth; Retrenchment and combinations Mergers; Acquisition; Joint Ventures
+5 | Choice of Strategy |  | Process of Strategic choice; Portfolio Analysis
+6 | Strategy Implementation |  | Overview; Issues; Interrelationship between Formulation and Implementation; Important Issues in Strategy Implementation; Resource Allocation; Leadership Implementation; Structural considerations
+7 | Strategy Implementation Functional Strategies |  | Marketing; Human Resources; Production /; Operations and R & D; Finance / Accounting and other issues; Basic concept; Basic Idea about strategy evaluation
+8 | Case studies |  |
+
+= BBA/603/MJC-15/MM
+1 | Introducing Service Marketing |  | Nature of Services Marketing Introduction; Definition and Characteristics of Services; Classification of Services; Services environment; Evolution of services
+2 | Segmentation, Targeting and Positioning |  | Strategic Aspects of Services Marketing; Segment Selection or targeting a few Segments; Positioning a Service in the Marketplace; Targeting Customers and Building Relationships; Importance of Services Marking in Indian Economy; Growth of service sector in Indian Economy
+3 | The Services Marketing Mix |  | Service Product; Service Products; Bundled with Conventional Products and Standalone; Service Life Cycle; Service Design; General Framework; Service quality issues and the human dimension in Services; Customer loyalty and profitability
+4 | Service Quality |  | Parasuraman; Berry and Zeithami Models; Customization versus Standardization defects; Failures and Recovery; Service Guarantees; Managing supply and demand; Services theatre and service experience; Gap between expected and perceived service; Customers' role in service delivery
+5 | Place, Promotion and Pricing issues in Services Marketing |  | Understanding Costs and Developing; Pricing Strategies; Communicating and Promoting Services
+6 | People |  | Key to a Service Business; Services and the Importance of the People Component; Internal Marketing; Employee Motivation and Implication for Service Delivery
+7 | Physical Evidence |  | Services Capes Designed for Employees and for Customers; Process; Customer's Point of View Blueprinting; Managing the Waiting Process; Use of Information Technology (IT); Offering Greater Choice a Major Service Process; Complaints Management and Service Recovery
+
+= BBA/603/MJC-15/FM
+1 | Introduction to Financial Management |  | Scope; Functions; Capital Structure; Concepts; Component of Capital; Leverage; Models of Capital Structure
+2 | Introduction to Corporate Finance |  | Meaning of Corporation; Role of Financial Manager; Agency; Problem
+3 | NPV as Investment Decision Criteria |  | Comparing NPV with other methods of Investment Decisions; Problems of multiple rates of Return; Mutually Exclusive Projects; Capital Rationing
+4 | Alignment of Managers and Owners Goal |  | Information and Capital Investment; Incentives and their role in agency Problem; Measuring and Rewarding Performance; Pros and Cons of EVA
+5 | Market efficiency and Corporate Financing Basics of EMH, The Anomalies |  | Market efficiency and Corporate Financing Basics of EMH; Anomalies; Lessons; Corporate Manager; Financing Decision; Financing Process; Financing Mix; Tradeoffs and Theory; Optimal Financing Mix; Financing Mix and Choices
+
+= BBA/603/MJC-15/HRM
+1 | Meaning and Concept of Wage and Salary |  | Nature; Scope; Principles and importance of Wage and Salary Administration; Theories of Wage and Salary
+2 | Employee Reward System |  | Components; Elements of Employee Reward Factors affecting the Rate of Pay; Process of Wage and Salary Determination; Wage and Salary Structure; Essentials of a sound
+
+= BBA/604/MJC-16/MM
+1 | Introduction to Retailing, Definition, Characteristics |  | Introduction to Retailing; Characteristics; Evolution of Retailing in India; Retailing in India; Emerging Trends in Retailing; Factors Behind the change of Indian Retail Industry
+2 | Retail Formats |  | Retail Sales by ownership; Non store Based retail mix & Nontraditional selling
+3 | Store Planning |  | Design & Layout; Location Planning and its importance; Retailing image mix; Effective Retail Space Management; Floor Space Management
+4 | Retail Marketing |  | Advertising & Sales Promotion; Store Positioning; CRM Advertising in Retailing
+5 | Retail Merchandising |  | Buying function; Markups & Markdown in merchandise management; Shrinkage in Retail merchandise management
+6 | Merchandise Pricing |  | Concept of Merchandise Pricing; Pricing Options; Pricing Strategies; Types of Pricing
+7 | Retail Operation |  | Elements/Components of Retail Store Operation; Store Administration; Store Manager –Responsibilities; Inventory Management; Management of Receipts; Customer Service; Management of Retail Outlet/Store; Store Maintenance; Store Security
+
+= BBA/604/MJC-16/FM
+1 | Stock Market Behavior |  | Efficient market theory; Basic concepts; Random Walk Theory; Weak form Efficiency Market Hypothesis; Semi strong; Strong; Market inefficiencies
+2 | Fundamental Analysis |  | Economy; Industry and Company analysis
+3 | Technical Analysis |  | Dow Theory; Support & resistance level; Bar and line charts; Relative strength analysis; Market breadth
+4 | Bond valuation |  | Yield to maturity; Bond return; Bond value theorems; Term structure and Put crest rate (yield curve)
+5 | Stock return and valuation |  | Anticipated return; PV of the return; Multiple year holding period constant growth model; Three phase model; P/E ratio
+6 | Risk |  | Risk measurement; Types of investors; Systematic and unsystematic risk; Characteristics regression line (Beta & Standard Deviation)
+7 | Derivatives |  | Concept of forwards; Futures; Valuation of futures; Options; Types of options Problems on call and put options with different strategies; Black Scholes Option pricing model AS 32; Financial Instruments; PORTFOLIO MANAGEMENT
+8 | Portfolio construction |  | Objectivesselection of portfolio
+9 | Portfolio Construction using Markowitz Model |  | Portfolio return; Portfolio risk co-efficient of variance; Co-variance; Correlation coefficient; Correlation and diversification; Minimum risk portfolio; Utility analysis and indifference map
+10 | Models |  | Sharpe Index Model; Capital Asset Pricing Model (CAPM) and assumption; Security and Capital market line; Arbitrage pricing model
+11 | Portfolio Evaluation |  | Mutual fund and measurement of its performance --Sharpe performance index Treynor's index; Jensen's Performance index
+
+= BBA/604/MJC-16/HRM
+1 | Introduction to Employee Training and Development |  | Designing Training; Needs Assessment; Training; Process; Conceptual Models
+2 | Pre Training |  | Expectations and Motivations; Training; Exposure to opportunities for learning Training Process for the Participant's Organization; Motivation; Training Post Training Support and organizational; Adjustments
+3 | Training Strategy |  | External; Establishing Training Goals; Defining Training specifications; Internal Organizing Training Inputs; Pre Training Phase; Organizational collaboration through clarifying needs; Individual Motivation
+4 | Training methods training requirements |  | Business; Game lab training; Training for Personnel and OD; Incidents Cases; Seminars and Lectures; Sampling Real Life; Role Playing Sensitivity Training; Designing the Programme-Building Training Groups
+5 | Training phase |  | Developing the Group; Social Process; Standards of Behaviour; Indicators of Group Development; Post Training Phase; Support and Evaluation; Input Overload; Unrealistic Goals; Linkage Failure; E-Learning and Use of Technology in Training
+
+= BBA/701/MJC-17
+1 | Financial Management |  | Meaning; Scope; Functions; Significance; Relationship of Financial Management with other related disciplines; Role of Chief Financial Officer
+2 | Time Value of Money |  | Concept & Significance; Concept of Interest; Compounding & Discounting Techniques
+3 | Sources of Finance |  | Longterm & Short-term Sources; Special Sources-Lease financing & Venture Capital financing
+4 | Cost of Capital |  | Features; Significance; Classification of cost of capital; Factors affecting cost of capital of a firm; Weighted Marginal Cost of Capital
+5 | Capital Structure |  | Components & Factors affecting capital structure of a firm; Capital Structure vs. Financial Structure; Optimum Capital Structure; Concept & Features; Capital Structure Theories- Net Income; Net Operating Income; Traditional; Modigliani-Miller Approach; Capital Structure Planning Tools
+6 | Business Risk & Financial Risk |  | Leverage- Concept & Significance; Types of Leverage; Operating; Financial and Combined; Combined effect of Operating & Financial leverage
+7 | Capital Budgeting |  | Significance; Capital Rationing- Concept
+8 | Working Capital |  | Meaning; Components; Determination; Estimation of working capital; Working Capital Management; Concept & Classification
+9 | Fund Flow Statement |  | Meaning of Fund; Definition of Fund Flow Statement; Advantages of Fund Flow Statement; Limitations of Fund Flow Statement; Preparation of Fund Flow Statement
+
+= BBA/702/MJC-18/MM
+1 | CRM concepts |  | Acquiring customers; Customer loyalty and optimizing customer relationships; CRM defined; Success factors; Three levels of Service/ Sales Profiling; Service Level Agreements (SLAs); Creating and managing effective SLAs
+2 | CRM in Marketing |  | One-to-one Relationship Marketing; Cross Selling & Up Selling; Customer Retention; Behaviour Prediction; Customer Profitability & Value Modeling; Channel Optimization; Eventbased marketing; CRM and Customer Service; Call Centre; Call Scripting
+3 | Sales Force Automation |  | Sales Process; Activity; Contact- Lead and Knowledge Management; Field Force Automation; CRM links in e-Business; E-Commerce and Customer Relationships on the Internet; Enterprise Resource Planning (ERP); Supply Chain Management (SCM); Supplier Relationship Management (SRM); Partner relationship Management (PRM)
+4 | Analytical CRM |  | Managing and sharing customer data; Customer information databases; Ethics and legalities of data use; Data Warehousing and Data Mining concepts; Data analysis; Market Basket Analysis (MBA); Click stream Analysis; Personalization and Collaborative Filtering
+5 | CRM Implementation |  | Defining success factors; Preparing a business plan requirements; Justification and processes; Choosing CRM tools; Defining functionalities; Homegrown versus out-sourced approaches; Managing customer relationships; Conflict; Complacency; Resetting the CRM strategy
+
+= BBA/702/MJC-18/FM
+1 | Appraisal |  | Introduction; Project appraisal and evaluation; Project cycle; Identification of investment opportunities; Industry analysis review of project profiles; Feasibility study; Project identification and formulation; Generation of Project ideas; Basic Principals of Project Analysis Entrepreneurship
+2 | Market Analysis |  | Market analysis of a project; Need for market analysis; Demand and supply analysis Collection analysis; Primary /secondary data; Forecasting techniques Technical appraisal of a project; Business and Technology Acquisition and management of technology
+3 | Investment appraisal |  | Introduction and techniques; DCF and non DCF methods; Sensitivity Analysis Financial needs of a Project; Investment criteria; Project Appraisal parameters of select Financial Institutions; Social cost benefit analysis; Value added concept; Social surplus indirect impact of Projects; Rationale of SCBA; Efficiency and Equity in Project Appraisal
+4 | Monitoring and Evaluation of a Project |  | PERT / CPM; Monitoring mechanism; Evaluation ad Lessons; Preparation of project report; Case Analysis
+
+= BBA/702/MJC-18/HRM
+1 | Meaning and importance of talent management, Talent management Grid |  | Meaning and importance of talent management; Talent management Grid; Creating talent management system; Strategies of talent management
+2 | Competency model, Competency mapping |  | Competency model; Competency mapping; Role of leaders in talent management; Talent management and competitive advantage
+3 | Elements of knowledge management, Advantages of knowledge management |  | Elements of knowledge management; Advantages of knowledge management; Knowledge; Management in learning organizations; Types of Knowledge; Tacit and Explicit; Managing knowledge workers
+4 | Knowledge management process, Approaches to knowledge management |  | Knowledge management solutions; Knowledge creation; Knowledge sharing; Knowledge dissemination; Knowledge management life cycle; Nonaka's model of knowledge; Knowledge capturing techniques; Brainstorming; Protocol analysis; Consensus decision making
+5 | Knowledge management strategies |  | Aligning individual needs with organization; Reward systems for knowledge management; Knowledge audit; Benchmarking; Balance score card; Gap analysis
+
+= BBA/703/MJC-19/MM
+1 | Consumer Behavior |  | Nature; Scope & application; Importance of consumer behaviour in marketing decisions; Characteristics of consumer behaviour; Role of consumer research; Introduction to 'Industrial Buying Behavior'; Market Segmentation
+2 | Consumer Needs & Motivation |  | Characteristics of motivation; Arousal of motives; Theories of needs motivation; Maslow's hierarchy of needs; Murray's list of psychogenic needs; Bayton's classification of motives; Self-concept & its importance; Types of involvement; Personality & Consumer Behavior; Importance of personality
+3 | Group Dynamics &Consumer Reference Groups |  | Different types of reference groups; Factors affecting reference group influence; Reference group influence on products & brands; Application of reference groups; Family & Consumer Behavior; Consumer socialization process; Consumer roles within a family; Purchase influences and role played by children; Family life cycle
+4 | Social Class & Consumer Behaviour |  | Determinants of social class; Measuring & characteristics of social class; Culture & Consumer Behavior; Characteristics of culture; Core values held by society & the influence on consumer behaviour; Introduction to sub-cultural & cross-cultural influences; Opinion Leadership Process; Characteristics & needs of opinion leaders & opinion receivers; Interpersonal flow of communication
+5 | Diffusion of Innovation |  | Definition of innovation; Product characteristics influencing diffusion resistance to innovation; Adoption process; Consumer Decision making process; Process problem recognition; Pre-purchase search influences; Information evaluation; Post purchase evaluation; Situational Influences
+
+= BBA/703/MJC-19/FM
+1 | Indian Financial System |  | Overview of Indian Financial System; Financial intermediaries; Financial markets; Financial Instruments and Regulators of Financial System; Evolution of Indian Financial System; History and growth of Indian Financial System and regulatory infrastructure
+2 | Financial markets and intermediaries |  | Types of financial markets- Money; Capital- Primary and Secondary; Classification and functions of different intermediaries like banks; NBFCs
+3 | Financial instruments |  | Bonds; Shares; Mutual funds; GDR and other innovative instruments in India and outside
+4 | Asset financing services |  | Leasing and Hire purchase financing; Factoring and other financing options Financial services
+5 | Financial Regulation |  | Regulatory authorities in the financial system- RBI; SEBI; IRDA; Forward market commission etc
+
+= BBA/703/MJC-19/HRM
+1 | Counseling |  | Introduction; Approaches to Counseling; Goals of Counseling; Counseling Procedures and Skills; Organizational Application of Counseling Skills
+2 | Process of Counseling |  | RUC model; Counseling Procedures; Counseling Skills; Role Conflicts in Counseling; Changing Behaviors Through Counseling; Organizational Application of Counseling Skills
+3 | Changing Behaviors through Counseling; Specific Techniques of Counseling |  | Changing Behaviors through Counseling; Specific Techniques of Counseling; Role conflicts; Managers and Counseling; Application of Counseling in Specific Organizational Situations; Dealing with problem Subordinates; Performance Management; Alcoholism and Other Substance Abuse; Ethics in Counseling
+4 | Negotiation |  | Introduction; Nature and need for negotiation; Negotiation process; Types and styles of negotiation; Strategies and tactics; Barriers in effective negotiation; Communication Style; Breaking Deadlocks
+5 | Role of trust in negotiations; negotiation and IT; ethics in negotiation |  | Role of trust in negotiations; Negotiation and IT; Ethics in negotiation; Cultural differences; Negotiation styles; Gender in negotiations; Context of mediation; Negotiation as persuasion
+6 | Counseling and Negotiation Issues across Culture and miscellaneous issues |  | International and Cross; Cultural Negotiation; Resolving Differences; Managing Negotiation Impasses; Managing Negotiation Mismatches; Third Party Approaches to Managing Difficult Negotiations; Dealing with Problem Subordinates; Performance Management; Alcoholism and Other Substance Abuse; Ethics in Counseling
+
+= BBA/704/MJC-20/MM
+1 | Nature of Business Marketing |  | Business Marketing Concept; Business vs. Consumer Marketing; Economics of Industrial demand; Types of Industrial Markets; Types of Business Customers; Classifying Industrial Products and Services; Business customers' purchase orientations; Organizational Procurement Characteristics; Environment Analysis in Business Marketing
+2 | Organizational Buying Behavior |  | Organizational Buying Process; Types of purchases/buying situations Buying Centre Concept; Inter Personal Dynamics of Business Buying Behaviour; Roles of Buying centre; Conflict Resolution in Decision; Webster and Wind model of Organizational Buying Behaviour; Ethics in Purchasing
+3 | Market Segmentation |  | Segmenting; Targeting and Positioning of Business Market; Value based segmentation; Model for segmenting the organizational Market
+4 | Product Policy of established products |  | Classification of the product types; Life cycle of the product; Management products; Strategies for established products; Product policy of new product development; Strategies for the development of new products; Marketing systems; Marketing of engineering services
+5 | Pricing Strategy, The Promotional Strategies, Management of Sales Force |  | Pricing Strategy; Promotional Strategies; Management of Sales Force; B2B through E Commerce; Business-to-Business forms of E-Commerce; Models for B2B ecommerce; Marketing strategy for the electronic market place
+
+= BBA/704/MJC-20/FM
+1 | Introduction |  | Financial Time Series and Their Characteristics; Asset Returns; Distributional Properties of Returns; Review of Statistical Distributions and Their Moments; Distributions of Returns; Multivariate Returns; Likelihood Function of Returns and Empirical Properties of Returns
+2 | Linear Time Series Analysis and Its Applications |  | Stationarity; Correlation and Autocorrelation Function; White Noise and Linear Time Series; Simple Autoregressive Models; Properties of AR; ARMA and ARIMA Models; Goodness of Fit; Basic Concepts of Stochastic Process
+3 | Financial Derivatives |  | Introduction; Various underlings and strategies; Forwards and Futures; Interest rate futures and currency futures; Determination of forward and futures prices; Options and related terminology; Calculating the pay-off from options and diagrammatic representation
+4 | Pricing of Options |  | Binomial model and Black-Scholes model; Trading strategies involving options Exotic Options; Introduction to Swaps; Interest rate swaps; Currency swaps; Cross currency swaps; Forward rate agreements (FRA); Interest rate caps; Floors; Collars
+5 | The basic concepts of Greek Letters |  | Delta; Theta & Gamma and relationships among them
+
+= BBA/704/MJC-20/HRM
+1 | Challenges in strategic Human Resource Management |  | Impact of Geopolitics on Business; Impact; Technology; Challenges related to technology; Behaviour; Demographic change and diversity
+2 | Importance of strategic planning for business success |  | Business strategy-Market driven strategy; Resource driven strategy; Human resource environment of business; Human resource systemits macro and micro dimensions; Strategic management of HR; Strategic HR planning
+3 | Strategic approach to manpower acquisition |  | Recruitment and selection; Strategic development of human resources; Strategic approach to management structure; Job design and work system; Strategic management of performance; Strategic approach to compensation and benefits
+4 | Strategic approach to Talent management system |  | Uses data to focus on key measures for evaluation of L&D; Identifies the appropriateness of relevant social media to enhance branding; Learning effectiveness; Evaluate quality and utility of e-learning alternatives
+5 | Strategic approach to Industrial relations |  | Outsourcing and its HR implications; Mergers and acquisitions and HRM
+
+= BBA/801/MJC-21
+1 | Introduction to blockchain |  | Evolution of Blockchain; Types of Blockchain
+2 | Blockchain Technology and frameworks |  | Introduction to popular Blockchain technologies; Smart; Contracts & DApps; Identity and Anonymity on Blockchain; Governance and Consensus
+3 | Use cases of blockchain in business applications |  | Blockchain and Cryptocurrency (Bitcoin, Ethereum); Blockchain and NFT; Blockchain in Supply Chain and Manufacturing; Blockchain in Fintech; Blockchain in Healthcare; Blockchain in Government and Public Service
+4 | Block chain in Financial Software and Systems (FSS) |  | Settlements; Capital markets; Insurance, Block chain in trade/supply chain; Provenance of goods; Visibility; Trade/supply chain finance; Invoice management/discounting
+5 | Block chain for Government |  | Digital identity; Land records and other kinds of record keeping between government entities; Public distribution system / social welfare systems; Block chain Cryptography; Privacy and Security on Block chain
+
+= BBA/802/MJC-22/MM
+1 | Fundamentals of Digital Marketing |  | History; Implementation and benefits of digital marketing
+2 | Search Engine optimization |  | Concept of Search Engines optimization; How SEO operates; Website domain; File name; Design layouts; Optimized keywords; Keyword frequency weightage; Prominence; Placement of keywords; Finding keyword
+3 | Social Media Marketing |  | Importance of social media marketing; Social marketing strategy (SMO) for business; SMO key concepts; Business profile creation; Brand awareness; Social engagement; Viral marketing; Tools of measurement of popularity; Traffic
+4 | Facebook and Instagram marketing |  | Overview-types of facebook pages; Growth of business through facebook and Instagram; Profile page setup; Influencer; Ad options; Identity target; Likes philosophy; Create and engaging fans
+5 | Twitter Marketing |  | Advantages; Implementation of twitter; Create of twitter account follower growth; Hash tags; Sponsor of twitter/hash tags
+6 | Linkedin |  | Benefits; Promotion and growth of business using linkedin
+
+= BBA/802/MJC-22/FM
+1 | Introduction |  | Concept of International trade; International Business; International Finance and differences among them; Theories of International trade; International trade financing in India; Balance of payments (of India) International Monetary System; Different types of Exchange rate mechanismsthe gold standard; Gold exchange standard; Bretton Woods System; Current monetary system
+2 | Foreign Exchange Management |  | Forex market; Wholesale and Domestic market; Quotations-direct indirect and cross currency; Various kinds of transactions and their settlement dates; Forward rates; Swaps; Quotes for various kinds of Merchant transactions; Early delivery; Extension or cancellation of Forward contracts Exchange Rate determination and Forecasting; Purchasing power parity and Interest rate parity
+3 | Foreign Exchange Exposures |  | Financial Accounting and Foreign Exchange-Alternative Currency; Translation Methods; Statement of Financial Accounting; Standards No; Statement of Financial Accounting Standards No; Transaction Exposure; Managing Accounting Exposure- Managing Transaction and Translation Exposure; Designing a Hedging Strategy; Measuring and managing Economic Exposure- Foreign Exchange Risk and Economic Exposure; Identifying Economic Exposure
+4 | International Investment Management |  | International Portfolio Investment- Issues in Foreign; Investment Analysis; International Bond Investing; Strategies for Direct Investment; Bond Investment & Portfolio Investment; International project appraisal- IRR and APV methods; Managing Political Risk- Measuring Political Risk; Country Risk Analysis; Managing Political Risk; Post expropriation Policies
+5 | Multinational Working Capital Management |  | Current Asset Management for the Multinational; International Cash Management; Accounts receivables Management; Inventory Management
+
+= BBA/802/MJC-22/HRM
+1 | Organization Theory |  | Classical Theories; Scientific Management; Administrative Principles; Human Relations Approach; Modern Theories; Systems Approach; Information processing Approach; Contingency Approach; Managerial Implications
+2 | The Bureaucratic model, dysfunctions of Specialization, Hierarchy, Rules |  | Bureaucratic model; Dysfunctions of Specialization; Hierarchy; Rules; Impersonal characteristics; Modern view of Bureaucracies; Modifications of Bureaucratic structuring; Types of centralization and decentralization; Optimum degree of decentralization; Flat and tall structures
+3 | Organizational Structure and Design |  | Understanding organizational structure; Elements of Designs of organization's structure; Work Specialization; Departmentalization; Chain of command; Span of control; Centralization and Decentralization; Formalization Understanding Departmentalization by Function; Product; Location
+4 | Emerging Organizational Designs |  | Horizontal design; Network design; Virtual Organization; Boundary less Organization; Learning Organisation; Empowered Organizations
+5 | E-Organization |  | Implications for Individual Behaviour; Effects on interpersonal relationships; Restructuring Indian Organisations; Regrouping business activities; Strategic business units; Managerial Implications
+
+= BBA/803/MJC-23/MM
+1 | Introduction to Supply chain and logistics management |  | Supply Chain performance
+2 | Supply chain drivers and obstacles, Supply chain network configuration |  | Supply chain drivers and obstacles; Supply chain network configuration; Planning and managing; Inventories in a supply chain; Supply Chain Planning; Demand Planning; Collaborative Planning; Scope of Planning Initiatives in SCM
+3 | Managing uncertainty in the supply chain |  | Sourcing decision in supply chain; Logistics and transportations; Coordination in supply chain
+4 | Strategic partnership and trust in supply chain, Supply Chain Strategy |  | Strategic Decisions in SCM; Relating Supply Chain Strategies with Corporate Strategies; SBU Strategies and Functional Strategies; Information technology and supply chain
+
+= BBA/803/MJC-23/HRM
+1 | Introduction to PMS, Overview, principle |  | Introduction to PMS; Overview; Principle; Measuring performance versus measuring action; Contribution of Performance management to competitive advantage; Difference between Performance Management and Performance Appraisal; PMS Cycle; Performance appraisal; Traditional and modern methods; Multi-rater performance appraisal
+2 | Performance review and feedback, Performance counseling |  | Performance review and feedback; Performance counseling; Performance metrics; Strategic PMS; Competency based PMS
+3 | Performance based compensation, Reward management |  | Meaning; Importance; Reward recognition; Financial and non-financial rewards; Performance pay; Competency-based pay; Reward management process; PMS succession planning and career development; Ethical Practices; New age PMS
+4 | Balance Scorecard |  | Balance Scorecard approach to PMS; HR score card; Malcom Baldrige business excellence model
+
+= BBA/804/MJC-24/MM
+1 | Concept of brand, Product Vs Brand, Product mix |  | Concept of brand; Product Vs Brand; Product mix; Product Life Cycle and its role in branding; Product Development (NPD)
+2 | Managing Brand |  | Concept & function of Brand Management; Brand creation; Brand Name; Brand attributes; Awareness; Loyalty; Personality association; Brand extension; Co-branding; Branding commodities
+3 | Strategic Brand Management Process |  | Developing brand strategy Positioning concept; Positioning statement; Positioning process and steps; Brand Identity; Roles of brand; Building Brand image; Brand dimensions
+4 | Key concepts of brand elements |  | Positioning; Identity; Image; Association; Personality; Loyalty extension; Value and equity; Brand failures and revival; Brand Communication; Strategy
+5 | Global Brands |  | Concept of global brand; Benefits; Advantages of global branding; Building on successful global branding global brand strategy
+
+= BBA/804/MJC-24/FM
+1 | Structure of Indian Financial System |  | Financial Markets; Structure and Regulatory Bodies; Overview of the Indian financial system; Financial sector reforms; Context; Issues in financial reforms and restructuring; Future agenda of reforms
+2 | Evaluation and Nationalization of Banks in India |  | Indian Banking evaluation history
+3 | Banks & NBFCs |  | Introduction and Role of RBI as a central banker; Structures of Indian Banking Sector Products offered by Banks and FIs; Retail banking and corporate banking products; Functions of Commercial Banks; Universal Banking; Need; Importance; Trends and RBI guidelines; Core banking solution (CBS); RTGS and internet banking
+4 | Introduction to Financial Markets in India |  | Role and Importance of Financial Markets; Financial; Markets; Money Market; Capital Market; Factors affecting Financial Markets; Currency Market; Debt Marketrole and functions of these markets; Primary Market and Secondary Market
+5 | Money Market& Capital Market |  | Functions; Intermediaries and Instruments; Stock; Exchanges; Leading Stock Exchanges in India; Role; SEBI; Functions (Relevant regulations)
+6 | Debt Market |  | Corporate debt market; Public Sector Undertakings debt market; Government Securities Market
+
+= BBA/804/MJC-24/HRM
+1 | The meaning and relevance of leadership |  | Meaning and relevance of leadership; Global and cross-cultural leadership; Personal attributes; Leaders; Charismatic and transformational aspects of leaders
+2 | The moral aspects of leadership, Enhancing teamwork within the group |  | Moral aspects of leadership; Enhancing teamwork within the group; Leader as a motivator and coach; Leadership actions; Attitudes and styles
+3 | How leaders respond to the situation at hand |  | How leaders exert influence; How leaders attain and maintain power
+4 | Communicating with others and resolving conflict |  | Creative and innovative aspects of leaders; Thinking strategically and managing knowledge; Development of leaders and succession planning

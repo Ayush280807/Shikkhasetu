@@ -52,6 +52,9 @@ const supabaseStandIn = `
     $$ select (string_to_array(name, '/'))[1:array_length(string_to_array(name, '/'), 1) - 1] $$;
 `
 
+/** The live database collects these numbers by itself. Without them it chooses slow plans. */
+const collectStatistics = 'analyze'
+
 export type Row = Record<string, unknown>
 type Web = 'reads' | 'writes'
 export type Database = Awaited<ReturnType<typeof createDatabase>>
@@ -63,7 +66,11 @@ export async function prepareSnapshot() {
   const folder = join(process.cwd(), 'supabase/migrations')
   const files = readdirSync(folder).sort()
   const sql = files.map((file) => readFileSync(join(folder, file), 'utf8'))
-  const hash = createHash('sha256').update(supabaseStandIn).update(sql.join('')).digest('hex')
+  const hash = createHash('sha256')
+    .update(supabaseStandIn)
+    .update(sql.join(''))
+    .update(collectStatistics)
+    .digest('hex')
   const cache = join(process.cwd(), 'node_modules/.cache/test-database')
   const snapshot = join(cache, `${hash.slice(0, 16)}.tar`)
   if (existsSync(snapshot)) return snapshot
@@ -76,6 +83,7 @@ export async function prepareSnapshot() {
       throw new Error(`${file}: ${(error as Error).message}`, { cause: error })
     }
   }
+  await db.exec(collectStatistics)
   mkdirSync(cache, { recursive: true })
   // Renamed at the end, so that nobody ever reads half a file.
   const draft = `${snapshot}.${process.pid}`

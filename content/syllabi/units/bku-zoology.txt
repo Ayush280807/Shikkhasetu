@@ -1,0 +1,175 @@
+# Units and topics of the papers of bku-zoology. See ../README.md for the format.
+
+= S/ZOO/101/MJC-1
+1 | Introduction |  | Coelom; Evolution and significance
+2 | Basics of Animal Classification |  | Definitions; Classification; Systematics and Taxonomy; Taxonomic Hierarchy; Taxonomic types; Codes of Zoological Nomenclature; Principle of priority; Synonymy and Homonymy; Six kingdom concept of classification (Carl Woese)
+3 | Protista |  | Protozoa; Paramoecium and Amoeba; Conjugation in Paramoecium
+4 | Porifera |  | General characteristics and classification up to Classes (Hyman1940); Canal system and spicules in sponges
+5 | Cnidaria |  | General characteristics and classification up to classes; Metagenesis in Obelia; Corals and coral reef diversity; Function & conservation
+6 | Platyhelminthes |  | General characteristics and classification up to classes
+7 | Nematoda |  | General characteristics and classification up to classes; Parasitic adaptations in helminthes
+8 | Annelida |  | General characteristics and classification up to classes; Reproduction in earthworm
+9 | Arthropoda |  | General characteristics and classification up to classes; Social life in termite; Insect Metamorphosis
+10 | Onychophora |  |
+11 | Mollusca |  | General characteristics and Classification up to classes; Nervous system and torsion in Gastropoda
+12 | Echinodermata |  | General characteristics and Classification up to classes; Water-vascular system in Asterias
+13 | Hemichordata |  | General characteristics of phylum Hemichordata; Evolutionary significance of Hemichordates; Classification to be followed from Barnes and Ruppert 1994
+
+= S/ZOO/201/MJC-2
+1 | Introduction to Chordates |  | Origin of Chordate (Dipleurula concept and the Echinoderm theory)
+2 | Urochordata and Cephalochordata |  | Retrogressive metamorphosis in Ascidia
+3 | Agnatha |  | General characteristics and classification of cyclostomes up to order
+4 | Pisces |  | Migration in fishes; Structure and function of Swim bladder
+5 | Amphibia |  | General characteristics and classification up to living Orders; Parental care in Amphibia
+6 | Reptilia |  | General characteristics and classification up to living Orders; Poison apparatus and biting mechanism in snakes
+7 | Aves |  | General characteristics and classification upto Sub-Classes; Migration in birds; Aerodynamics of flight
+8 | Mammals |  | General characters and classification up to living orders; Affinities and phylogeny of Monotremata; Echolocation in microchiropterans
+9 | Integumentary System |  | Structure; Function and derivatives of integument in amphibian; Birds and mammals
+10 | Skeletal System |  | General idea of Axial and appendicular Skeleton
+11 | Digestive System |  | Ruminating stomach
+12 | Respiratory System |  | Respiratory organs in fish; Amphibian; Birds
+13 | Circulatory System |  | Comparative account of heart and aortic arches
+14 | Urinogenital System |  | Archinephros; Pronephros; Mesonephros and Metanephros; Evolution of urinogenital ducts
+
+= S/ZOO/301/MJC-3
+1 | Introduction to Ecology |  | History of ecology; Autecology and synecology; Levels of organization; Study of Physical factors (Temperature and Light); Laws of limiting factors; Concept of Biosphere
+2 | Ecosystem |  | Types of ecosystem w; T forest and marine ecosystem; Food chain; Detritus and grazing food chains; Food-web; Energy flow through the ecosystem with special emphasis on Linear and Yshaped food chain; Ecological pyramids and ecological efficiencies
+3 | Community |  | Community characteristics; Species diversity; Abundance; Dominance; Richness; Concept of community stratification; Ecotone and edge effect; Ecological succession with one example (Forest)
+4 | Population |  | Characteristics; Growth forms; Exponential and logistic growth; Equation and patterns; R and K strategies population regulation; Density-dependent and independent factors; Population Interactions; Gause's Principle with laboratory and field examples; Lotka-Volterra equation for competition
+5 | Applied Ecology |  | Concept of wild life; Biodiversity; Wetland Conservation; Management strategies for tiger conservation; Wild life protection act (1972)
+
+= S/ZOO/302/MJC-4
+1 | Carbohydrates |  | Structure and Biological importance; Monosaccharides; Disaccharides; Polysaccharides; Derivatives of Monosachharides 2; Carbohydrate metabolism; Glycolysis; Citric acid cycle; Pentose phosphate pathway; Gluconeogenesis
+2 | Lipids |  | Structure and Significance; Physiologically important saturated and unsaturated fatty acids; Triacyl glycerols; Phospholipids; Sphingolipid; Glycolipids; Steroids; Eicosanoids and terpinoids; Lipid metabolism; Β-oxidation of fatty acids
+3 | Proteins |  | Amino acids; Structure; Classification; General and Electrochemical properties of α-amino acids; Physiological importance of essential and non-essential amino acids; Bonds stabilizing protein structure; Levels of organization; Protein metabolism; Transamination; Deamination
+4 | Nucleic Acids |  | Structure; Purines and pyrimidines; Nucleosides; Nucleotides; Types of DNA and RNA; Complementarily of DNA; Hypo-Hyper chromaticity of DNA
+5 | Enzymes |  | Nomenclature and classification; Cofactors; Specificity of enzyme action; Isozymes; Mechanism of enzyme action; Enzyme kinetics; Derivation of Michaelis- Menten Equation; Lineweaver-Burk plot; Factors affecting rate of enzymecatalyzed reactions; Enzyme inhibition
+
+= S/ZOO/401/MJC-5
+1 | Overview of Cell |  | Basic structure of Prokaryotic and Eukaryotic cell
+2 | Plasma Membrane |  | Ultra-structure of Plasma membrane; Fluid mosaic model; Transport across membrane; Active and Passive transport; Cell junctions; Tight junctions; Gap junctions; Desmosomes and Hemidesmosome
+3 | Cytoplasmic organelles |  | Brief idea on Endoplasmic Reticulum; Ribosome; Golgi Apparatus; Lysosomes; Mitochondria; Structure; Semi-autonomous nature; Endosymbiotic hypothesis; Mitochondrial Respiratory Chain; Chemi-osmotic hypothesis
+4 | Nucleus |  | Structure of Nucleus; Nuclear envelope; Nuclear pore complex; Nucleolus; Chromatin; Euchromatin and Hetrochromatin; Chromosome condensation
+5 | Cell Cycle |  | Spindle apparatus and basic idea of molecular motors; Role of spindle apparatus in chromosome separation; Cell cycle and its regulation; Mitosis and Meiosis; Basic process and their significance
+6 | Apoptosis and Cancer |  | Apoptosis
+7 | Cell Signaling |  | Cell signaling transduction pathways; Types of signaling molecules and receptors; GPCR and Role of second messenger (cAMP); Extra cellular matrix-cell interactions
+
+= S/ZOO/402/MJC-6
+1 | Physiology of Digestion |  | Mechanical and chemical digestion of food along with the role of digestive enzymes; Absorption of Carbohydrates; Lipids and Protein
+2 | Physiology of Respiration |  | Mechanism of Respiration; Transport of Oxygen and Carbon di oxide in blood; Dissociation curves and the factors influencing it; Carbon monoxide poisoning
+3 | Physiology of Circulation |  | Components of Blood and their functions; Structure and functions of haemoglobin; Haemostasis; Blood clotting system 3; Haemopoiesis; Basic steps and its regulation 4; Blood groups; ABO and Rh factor
+4 | Physiology of Heart |  | Structure and working of conducting myocardial fibres; Origin and conduction of cardiac impulses; Cardiac Cycle and cardiac output; Blood pressure and its regulation
+5 | Thermoregulation & Osmoregulation |  | Physiological classification of vertebrates based on thermal biology; Osmoregulation in aquatic vertebrates
+6 | Renal Physiology |  | Mechanism of urine formation; Regulation of acid-base balance
+
+= S/ZOO/403/MJC-7
+1 | Introduction |  | Basic concepts; Phases of Development
+2 | Early Embryonic Development |  | Gametogenesis; Spermatogenesis; Oogenesis; Types of eggs; Egg membranes; Fertilization (External and Internal); Prevention of polyspermy; Planes and patterns of cleavage; Types of Blastula; Fate maps (including Techniques)
+3 | Late Embryonic Development |  | Fate of Germ Layers (Brief idea); Extra-embryonic membranes in birds; Implantation of embryo in human; Placenta (Structure, types and functions)
+4 | Post Embryonic Development |  | Development of brain and Eye in Chick; Brief idea of regeneration; Types and examples
+5 | Implications of Developmental Biology |  | Teratogenesis; Teratogenic agents and their effects on embryonic development; Invitro fertilization; Stem cell (ESC); Basic concept of Amniocentesis
+
+= S/ZOO/404/MJC-8
+1 | Origin of life |  | Evolution of life forms and present status
+2 | Evolutionary concepts |  | Lamarckism; Darwinism and Neo Darwinism
+3 | Geological time scale |  | Origin and Evolution of Man; Comparative account of hominid characteristics and primate characteristics; Molecular clock
+4 | Population genetics |  |
+5 | Species concept |  | Isolating mechanisms; Modes of speciation; Adaptive radiation; Macroevolution (exemplified by Galapagos finches); Microevolution
+6 | Basic concept of extinctions |  | Background and mass extinctions (causes and effects); K-T extinction
+7 | Phylogenetic trees |  | Convergent; Divergent and Parallel evolution
+
+= S/ZOO/501/MJC-9
+1 | Overview of molecular Biology |  | Emergence; Historical growth of the discipline and scope
+2 | DNA Replication |  | Concept of DNA Replication; Semi-conservative; Bidirectional; Discontinuous; Mechanism of replication in Prokaryotes; Replication of telomeres in Eukaryotes
+3 | Transcription |  | Mechanism of Transcription in prokaryotes; Mechanism of Transcription in eukaryotes and role of Transcription factors
+4 | Translation |  | Genetic code; Properties; Degeneracy of the genetic code and Wobble Hypothesis; Mechanism of protein synthesis in prokaryotes; Fidelity of protein synthesis; Aminoacyl t-RNA synthetase and charging of t-RNA; Proteins involved in initiation; Elongation and termination of polypeptide chain; Inhibitors of protein synthesis
+5 | Post Transcriptional Modifications and Processing of Eukaryotic RNA |  | Capping and Poly-A tail formation in mRNA; Split genes; Concept of introns and exons; Splicing mechanism; Alternative splicing and differential gene expression; RNA editing
+6 | Gene Regulation |  | Regulation of Transcription in prokaryotes; Lac operon and trp operon; Regulation of Transcription in eukaryotes; Activators; Enhancers; Silencer; Repressors; Mi RNA mediated gene silencing; Genomic imprinting
+7 | DNA Repair Mechanisms |  | Types of DNA repair mechanisms; Nucleotide and base excision repair; SOS repair
+
+= S/ZOO/502/MJC-10
+1 | Mendelian Genetics and its Extension |  | History of Genetics and its scope 2; Mendel's Theory of inheritance; Multiple alleles; Lethal alleles; Epistasis; Pleiotropy; Sexlinked; Sex-influenced and sex-limited inheritance; Polygenic Inheritance; Cytoplasmic inheritance
+2 | Linkage, Crossing Over and Chromosomal Mapping |  | Linkage and Crossing Over; Molecular basis of crossing over (Holiday model) 2; Measuring recombination frequency and linkage intensity using three-factor crosses; Interference and coincidence
+3 | Mutations |  | Types of gene mutations (Classification); Types of chromosomal aberrations (Classification with one suitable example of each); Molecular basis of mutations in relation to UV light and chemical mutagens
+4 | Sex Determination |  | Mechanisms of sex determination in Drosophila; Genic balance theory; Sex determination in human; Dosage compensation in Drosophila & Human
+5 | Drosophila Genetics |  | Genetic basis of eye colour and bar eye in Drosophila
+6 | Transposable Genetic Elements |  | Basic idea of Transposable mechanism; Transposable elements in Bacteria; Ac-Ds elements in maize; P-element in Drosophila; Retroposons; LINEs; SINEs; Alu elements in humans
+
+= S/ZOO/503/MJC-11
+1 | Introduction to Animal Behaviour |  | Origin and history of Ethology; Proximate and ultimate causes of behaviour
+2 | Patterns of Behaviour |  | Stereotyped Behaviours (Orientation, Reflexes); Individual Behavioural patterns; Instinct vs. Learned Behaviour; Habituation; Imprinting
+3 | Social and Sexual Behaviour |  | Social Behaviour; Concept of Society; Various modes of animal communication; Altruism; Insects' society with Honey bee as an example; Foraging in honey bee and bee dance; Sexual Behaviour; Asymmetry of sex; Sexual dimorphism; Mate choice
+4 | Biological Rhythm |  | Types and characteristics of biological rhythms; Shortand Longterm rhythms; Circadian rhythms; Tidal rhythms and Lunar rhythms; Circannual rhythms 2; Concept of synchronization and masking; Photic and non-photic zeitgebers; Photoperiod and regulation of seasonal reproduction of vertebrates; Role of melatonin and serotonin; Adaptive Significance of Biological Clock
+
+= S/ZOO/504/MJC-12
+1 | Introduction to Endocrinology |  | General idea of Endocrine systems; Classification of Hormones
+2 | Epiphysis, Hypothalamo-hypophysial Axis |  | Structure of pineal gland; Secretions and their functions in biological rhythms and reproduction; Structure and functions of hypothalamus and Hypothalamic nuclei; Regulation of neuro endocrine glands; Feedback mechanisms; Structure of pituitary gland; Hormones and their functions; Hypothalamo-hypophysial portal system
+3 | Peripheral Endocrine Glands |  | Structure; Hormones; Functions and Regulation; Thyroid gland; Parathyroid; Adrenal; Pancreas; Ovary and Testis 2; Hormones in homeostasis; Disorders of endocrine glands
+4 | Regulation of Hormone Action |  | Mechanism of action of steroidal; Non-steroidal hormones with receptors
+
+= S/ZOO/601/MJC-13
+1 | Overview of Immune System |  | Basic concepts of health and diseases; Brief idea of lymphoid organs
+2 | Innate and Adaptive Immunity |  | Components of innate immunity; Inflammation; Cell and molecules involved in Adaptive immunity (Cell mediated and humoral)
+3 | Antigens |  | Antigenicity and immunogenicity; Immunogens; Adjuvants and haptens; Factors influencing immunogenicity; B and T-Cell epitopes
+4 | Immunoglobulins |  | Structure and functions of major classes of immunoglobulins; Antigenantibody interactions; Hybridoma technique; Concept of monoclonal antibody
+5 | Major Histocompatibility Complex |  | Structure and functions of MHC molecules; Structure of T cell Receptor and it's signaling
+6 | Cytokines |  | Properties and functions of cytokines
+7 | Complement System |  | Components and pathways of complement activation
+8 | Hypersensitivity |  |
+9 | Vaccines |  | Various types of vaccines; Active & passive immunization (Artificial and natural)
+
+= S/ZOO/602/MJC-14
+1 | Introduction |  | General Features of Insects; Success of Insects on the Earth; Role of insect in human welfare
+2 | Insect Taxonomy |  | Basis of insect classification; Classification of insects up to orders (according to Ruppert and Barnes)
+3 | General Morphology of Insects |  | External Features; Head; Eyes; Types of antennae; Mouth parts w; Feeding habits; Thorax; Wings and wing articulation; Types of Legs adapted to diverse habitat; Spiracles and genitalia
+4 | Physiology of Insects |  | Structure and physiology of Insect; Integumentary; Digestive; Excretory; Circulatory; Respiratory; Endocrine; Reproductive; Nervous system; Photoreceptors
+5 | Insect Society |  | Bee Dance; Round Dance and Waggle Dance; Trophallaxis in social insects such as ants
+6 | Insect Plant Interaction |  | Role of allelochemicals in host plant mediation; Host-plant selection by phytophagous insects
+7 | Insects as Vectors |  | Brief discussion on Diptera as a carrier of disease and control
+
+= S/ZOO/603/MJC-15
+1 | Introduction to Parasitology |  | Brief introduction of Parasitism; Parasite; Host; Parasitoid and Vectors (mechanical and biological vector); Host parasite relationship
+2 | Parasitic Protozoans |  | Study of Trypanosoma gambiense; Leishmania donovani; Morphology; Life Cycle; Epidemiology; Pathogenicity; Control
+3 | Parasitic Platyhelminthes |  | Study of Schistosoma haematobium; Taenia solium; Morphology; Life Cycle; Epidemiology; Pathogenicity and control
+4 | Parasitic Nematodes |  | Study of Ascaris lumbricoides and Ancylostoma duodenale; Morphology; Life Cycle; Epidemiology; Pathogenicity and control 2; Nematode plant interaction; Gall formation
+5 | Parasitic Arthropods |  | Biology; Importance and control of ticks (Soft tick Ornithodoros, Hard tick Ixodes); Mites (Sarcoptes); Lice (Pediculus) and Bug (Cimex)
+6 | Parasitic Vertebrates |  | Brief account of Vampire bat
+
+= S/ZOO/604/MJC-16
+1 | Introduction to Microbiology |  | History and scope of Microbiology; Contributions of Leeuwenhoek; Pasteur; Koch; Jenner
+2 | Bacteriology |  | Morphology and structure of Gram-positive and Gram-negative Bacteria; Brief Idea of Bacterial Plasmid; Control of microbes; Physical and chemical methods
+3 | Virology |  | Structure and classification of viruses; Bacteriophages and their life cycle (Molecular Mechanism of Lytic & Lysogeny); Prions and Viroids
+4 | Medical Microbiology |  | Symptoms; Pathogenicity and prevention; Sexually transmitted diseases- AIDS and Gonorrhea; Role of microbiology in vaccines and antibiotics
+5 | Microbial Genetics |  | Conjugation; Transformation; Transduction; Complementation test in Bacteriophage
+6 | Introduction to Industrial Microbiology |  | Role of microorganisms in Industry; Brief idea; Microbes in Diary Industry; Basic concept; Microbial production of Biofuels
+
+= S/ZOO/701/MJC-17
+1 | Molecular Techniques in Gene manipulation |  | Introduction to Biotechnology; Basic steps of genetic engineering and recombinant DNA technology; Restriction endonucleases; DNA modifying enzymes; Cloning Vectors; Plasmids; Phage vectors; Restriction enzymes; Nomenclature
+2 | Animal Cell Culture and Transgenic Animal Technology |  | Types of media used in animal cell culture; Preparation of primary and secondary culture system; Maintenance of cell culture and sub culture; Production of transgenic animals; Nuclear transplantation of Dolly
+3 | Applications of Biotechnology |  | Transgenic animals (Transgenic Fish); Transgenic plants (cry protein); Production of Human Recombinant insulin; Applications of Gene Therapy in SCID; Molecular diagnosis of genetic diseases Sickle cell anaemia; Basic concepts of Genomic libraries and cDNA libraries
+4 | Intellectual Property Right and Management of Biotechnology |  | IPR- IPP; Forms of Protection; Patenting strategy; Copy right; WIPO; GATT; Role and regulation of Indian Patent; Biosafety guideline and regulation Group B; Bioinformatics
+5 | Introduction |  | Basic concept of Bioinformatics; Importance of bioinformatics in zoology; Medicine; Public health
+6 | Biological Databases |  | Nucleic acid sequence databases; GenBank; EMBL; DDBJ; Protein sequence and structure databases; UniProt; PDB; Molecular Data File Format; FASTA; SDF and CIF
+7 | Sequence Alignment & Analysis |  | Basic Concept of Sequence alignment; Global and Local alignment; Typespairwise and Multiple Sequence Alignment 2 Alignment Tools; BLAST; Purpose and applications; FASTA format; Basic Structure and Clustal omega; Phylogenetic Tree; Phylogram dendogram and Cladogram
+8 | Applications |  | Basic idea; Health informatics & Nutrigenomics; Role of Bioinformatics in Taxonomy; Zoology Major-17; MJC-17
+
+= S/ZOO/702/MJC-18
+1 | Concept of data and its distribution |  | Definition of data; Classification of Data; Continuous and discrete; Qualititative and quantitave; Primary and secondary; Grouped and ungrouped; Presentation of data; Tabular and graphical; Methods of sampling
+2 | Measures of Central Tendency |  | Mean; Median; Mode; Standard deviation; Standard error with simple problems
+3 | Analytical Methods |  | Chi square Test; Student's t test (Paired and Unpaired); Types of Analysis of variance (ANOVA); Simple problems on ANOVA; Correlation; Regression
+4 | Biophysical Chemistry |  | PH and Buffer; Concepts of Osmosis; Diffusion; Donnan membrane equilibrium; Laws of Thermodynamics; Concept of free energy; Entropy and enthalpy
+5 | Microscopy techniques |  | Microscopy; Light (Bright-field, Dark-field and Phase contrast); Electron (SEM and TEM)
+
+= S/ZOO/703/MJC-19
+1 | Fixation and Tissue preparation for histology |  | Purpose of tissue fixation; Types of fixation Mechanism of tissue Fixation Fresh-frozen sections; Decalcification; Gum-sucrose/gelatin and paraffin wax embedding; Basic concept of fixative and preservative
+2 | Microtomy |  | Methods; Problems and remedies of microtomy including cryostat freezing microtome
+3 | Biological dyes and stains |  | Characteristic features of biological dyes and stain; Principle of staining ( single, double,triple); Orthochromatic vs metachromatic staining; Mordant and Mordanting; Properties; Source and use of haematoxylin; Eosin and fuchsin; Orange G; Aniline blue in single; Double and triple staining
+4 | Principles and methods of histochemical localization and identification of the following |  | Carbohydrate moieties; Glycogen and glycoproteins by Periodic acid Schiff method; Nucleic acids; Feulgen reaction for DNA; Enzymes; Metallic and Azo dye methods for acid and alkaline phosphatases
+5 | Immunohistochemistry |  | Fluorescence histochemistry Basic principles and applications; Preparation of biological material for TEM and SEM
+
+= S/ZOO/704/MJC-20
+1 | Morphology and Physiology |  | Types of scales; Use of scales in classification and determination of age of fish; Electric organs; Bioluminescence; Osmoregulation
+2 | Fisheries |  | Inland fisheries; Marine fisheries; Application of remote sensing and GIS in fisheries
+3 | Aquaculture |  | Definition of Pisciculture; Ichthyology and Fisheries; Fresh water prawn culture; Fish culture in paddy fields; Composite fish culture; Induced breeding of fish; Pearl culture
+4 | Fish Pathology and Transgenesis |  | Fish diseases; Bacterial; Viral; Fungal and parasites; Preservation; Diagnosis and treatment; Fishery by-products; Transgenic fish; Zebra fish as a model organism in research
+5 | Fishery Management |  | Fish food organisms and their production; Transport of fish seed and Brood fish; Zoology Major-20; MJC-20

@@ -61,6 +61,8 @@ describe('the search behind the tutor', () => {
     )
     // Words of another script or language must not hide the term that matters.
     expect((await topics('ডেডলক deadlock কী?', true))[0]).toBe('Operating systems: Deadlock')
+    expect((await topics('বাংলা ছন্দ ব্যাখ্যা করো', true))[0]).toBe('বাংলা সাহিত্য ও ভাষা: ছন্দ')
+    expect(await topics('এটা কী? বুঝিয়ে বলো', true)).toEqual([])
     expect(await topics('Recursion ko simple bhasha mein samjhao', true)).toContain(
       'Programming in C: Recursion',
     )

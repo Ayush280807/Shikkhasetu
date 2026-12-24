@@ -1,0 +1,296 @@
+= BMM101
+1 | Basics of Cell Biology (structure & function) |  | Discovery of cell and Cell Theory
+2 | Comparison between plant and animal cells; cytosol, compartmentalization of eukaryotic cells, cell fractionation |  | 
+3 | Cell Membrane and Permeability |  | Chemical components of biological membranes; Organization and Fluid Mosaic Model; Membrane as a dynamic entity; Cell recognition and membrane transport
+4 | Cell wall; Plasma membrane; Modification of plasma membrane and intracellular junctions |  | 
+5 | Endoplasmic reticulum |  | Structure; Function including role in protein segregation
+6 | Golgi complex |  | Structure; Biogenesis and functions including role in protein secretion
+7 | Lysosomes |  | Vacuoles and micro bodies: Structure and functions
+8 | Ribosomes |  | Structures and function
+9 | Mitochondria |  | Structure and function
+10 | Nucleus |  | Structure and function; Chromosomes and their structure
+11 | Extracellular Matrix |  | Composition; Macromolecules
+= BMM102
+1 | Introduction to the subject of anatomy |  | 
+2 | Orientation |  | Systems of the body; Anatomical terminologies; Learning methodologies in anatomy; Embryology
+3 | Microscopic Anatomy |  | Structure of cell; Types of tissues; Cell cycle and division; Introduction to genetics
+4 | Respiratory system |  | Gross and microscopic structures of the lungs
+5 | Circulatory system |  | Parts; Microscopic anatomy of vessels; Gross and microscopic structure of heart; Blood vessels- both arteries and veins
+6 | Digestive system |  | Location; Parts and functions of the system; Gross and microscopic structure; Location of digestive glands- gross and microscopic structure
+7 | Urogenital system |  | Reproductive system: gross and microscopic parts; Urinary system and its parts; Kidney, gross and microscopic structure; Applied aspects
+8 | Musculoskeletal systems |  | Classification; Location of the bones and muscles in the body
+9 | Nervous systems |  | Parts and division into central nervous system; Gross and microscopy of brain and spinal cord; Naming of cranial nerves; Functions served by each of them
+10 | Endocrinology |  | Brief outline of location and function of the endocrine glands
+11 | Brief outline of special senses |  | Eye; Ear; Nose; Tongue
+= BMM103
+1 | Blood |  | Composition of blood and body fluid; Structure and function of RBC; WBC and platelets; Lymphatic system; Haemoglobinopathies; Bleeding disorders
+2 | Cardiovascular system |  | Nerve supply to heart; Cardiac cycle and regulation of arterial blood pressure; Cardiac output; Heart rate
+3 | Respiratory system |  | Physiological anatomy; Pulmonary ventilation; Mechanism of respiratory regulations; Transport of blood gases; Hypoxia; Cyanosis; Asphyxia; Artificial respiration
+4 | Digestive system |  | General structure of the GI tract; Composition; Regulation of secretion & functions of salivary juice; Gastric juice; Pancreatic juice; Motor functions of GIT; Peptic ulcer; Gastritis
+5 | Excretory system |  | Structure & functions of kidney; Formation of urine; Renal function test; Mechanism of micturition & abnormalities
+6 | Muscle |  | Structure of muscles; NMJ; Mechanism of skeletal muscle contraction and relaxation; Myasthenia gravis; Muscular dystrophy; Fatigue
+7 | Nervous system |  | Structure of neurons; Neuronal organization at spinal cord level; Synapse; Receptors; Reflexes; Sensations and tracts; Physiology of pain; Functions of different parts of brain; Autonomic nervous system; CSF
+8 | Special senses |  | Fundamental knowledge of vision; Hearing; Taste and smell
+9 | Endocrine system |  | Brief functions of pituitary; Thyroid; Adrenal glands; Pancreatic hormones and disorders
+10 | Reproductive system |  | Menstrual cycle; Functions of ovarian hormones; Spermatogenesis
+11 | Skin and temperature |  | Body temperature regulation and function of skin
+= BMM104
+1 | General characters and classification of Bacteria |  | 
+2 | Characteristics of Bacteria, Morphology-structure of a typical bacterial cell |  | Size; Shape; Arrangement; Flagella; Pili; Cell-wall; Cytoplasmic membrane; Spore; Capsule; Prokaryotic cellular reserve materials
+3 | Sterilization and Disinfection |  | 
+4 | Physical agents |  | Sunlight; Temperature; Steam at atmospheric pressure and steam under pressure; Irradiation; Filtration
+5 | Chemical Agents |  | Alcohol; Aldehyde; Dyes; Halogens; Phenols; Ethylene oxide
+6 | Culture Media |  | Definition; Uses; Basic requirements; Classification; Agar; Peptone; Transport Media; Anaerobic Media; Forms of Media
+7 | Staining Methods |  | Simple; Grams staining; Ziehl-Neelsen staining; Negative Staining
+8 | Collection and Transportation of Specimen |  | General Principles; Containers; Rejection; Urine, faeces, sputum, pus, body fluids, swab and blood
+9 | Disposal of Laboratory/Hospital Waste |  | Non-infectious waste; Infected sharp waste disposal; Infected non-sharp waste disposal
+= BMM195
+1 | Identification of surface land marks of a human body |  | 
+2 | Demonstration on muscles of trunk, lower and upper extremities and face |  | 
+3 | Study on bone on human body with special reference to the origin and insertion of muscles and ligaments |  | 
+4 | Study on gross anatomy of respiratory, digestive, endocrine, urinary and genital system on a dissected human body |  | 
+5 | Demonstration on the anatomy of CNS and PNS |  | 
+= BMM196
+1 | Staining methods |  | Simple staining; Grams staining; Capsule staining; Spore staining; Spirochete staining; Methods of motility testing: hanging drop preparation
+2 | Preparation of common culture media |  | 
+3 | Sterilization methods |  | 
+4 | Culture methods |  | 
+5 | Cultivation of bacteria and in laboratory |  | 
+6 | Biochemical test used for identification of bacteria |  | 
+7 | Anaerobic culture methods |  | 
+8 | Maintenance & preservation of bacterial cultures |  | 
+= BMM201
+1 | Carbohydrates |  | Classification; Chemistry; Properties of mono-, di- and polysaccharides
+2 | Proteins |  | Classification of proteins and amino acids; Structure of proteins and amino acids; Plasma proteins; General reactions of amino acids
+3 | Lipids |  | Classification of lipids; Properties of fatty acids; Phospholipids and sterols; Lipoproteins
+4 | Enzymes |  | General properties and classification
+5 | Vitamins and minerals |  | Fat soluble and water soluble; Chemistry; Functions; Dietary sources; Daily requirements; Deficiency manifestations; Minerals and trace elements
+6 | Nucleic acids |  | Chemistry of purines and pyrimidines; Nucleosides; Nucleotides; DNA and RNA; Types of RNA
+7 | Acids and bases |  | Definition; Ionization of acids; Ionic product of water; H+ concentration; Strong acids and bases; Weak acids and bases; Strength of acids; Titration curves of acids and bases
+8 | pH |  | Definition and pH scale; Calculation of pH; Henderson-Hasselbalch equation; pH measurement
+9 | Buffers |  | Definition; Components; Mechanism of action; Buffer capacity; pK of buffers; Preparation of buffers; Buffers in biological system; Commonly used buffers in lab
+= BMM202
+1 | Carbohydrates Metabolism |  | Reactions; Energetics and regulation; Glycolysis: Fate of pyruvate under aerobic and anaerobic conditions; Pentose phosphate pathway and its significance; Gluconeogenesis; Glycogenolysis and glycogen synthesis; TCA cycle; Electron Transport Chain; Oxidative phosphorylation; Beta oxidation of fatty acids
+2 | Lipid Metabolism |  | Structures and roles of Fatty acids & glycerols; Beta oxidation of saturated fatty acids; Oxidation of unsaturated fatty acids; Oxidation of odd chain fatty acids; Energy yield; Ketone bodies
+3 | Amino acid Metabolism |  | Amino acid breakdown (amino acid deamination, Urea cycle, metabolic breakdown of individual amino acids – glucogenic & ketogenic amino acids); Amino acids as biosynthetic precursors (haem biosynthesis & degradation, biosynthesis of epinephrine, dopamine, serotonin, GABA, histamine, glutathione); Biosynthesis of essential & non-essential amino acids
+4 | Nucleotide Metabolism |  | Biosynthesis of purine & pyrimidine (de novo & salvage pathway); Degradation of purine & pyrimidine
+= BMM203
+1 | Study of common equipment used in microbiology lab |  | Incubators; Hot air oven; Autoclave; Anaerobic cultivation apparatus; Biological safety cabinet
+2 | Microscopy |  | Principle; Resolving power; Magnification; Types of microscope; Staining and specimen preparation for electron microscope
+3 | Centrifugation |  | Principle; RCF; RPM; Types of centrifuges; Applications of centrifugation
+4 | Chromatography |  | General principle; Types of chromatography; HPLC
+5 | Electrophoresis |  | Theory; Principle; Gel electrophoresis- types of gels; Tracking dyes; PAGE; Applications of gel electrophoresis
+6 | Colorimetry and spectrophotometry |  | Absorption and transmission of light; Principle of colorimetry; Beer- Lamberts law; Selection of filters
+7 | pH meters and pH measurements |  | Parts; Technique and application
+= BMM204
+1 | Growth and cell division |  | Measurement of growth; Cell division; Growth yields; Steady state growth; Batch and continuous growth
+2 | Cultivation of microbes |  | Aerobic; Anaerobic and facultative; Pure culture and its characteristics; Nutritional types; Culture media; Measurement of growth (direct and indirect) and factors affecting growth
+3 | Microbial stress responses |  | Osmotic stress and osmoregulation; Aerobic to anaerobic transitions; Oxidative stress; pH stress and acid tolerance; Thermal stress and heat shock response; Nutrient stress and starvation stress
+4 | Intercellular signalling |  | Two component system; Quorum sensing in bacteria; Sporulation in Bacillus subtilis; Mechanism of bacterial competence
+= BMM295
+1 | Demonstration of analytical instruments (principles and applications) available in the Department |  | 
+2 | Estimation of total protein, DNA and RNA of a bacterial cell |  | 
+3 | Determination of activity of enzyme. Effect of pH, temperature on enzyme activity |  | 
+4 | Purification of protein (demonstration only) |  | 
+5 | Determination of molecular weight of protein by PAGE |  | 
+6 | Study of enzyme by native gel electrophoresis (zymogram) |  | 
+= BMM296
+1 | Biochemistry Laboratory instruments |  | Photometry, centrifuge, water bath; Professionalism in the biochemistry laboratory; Calibration of pipettes and other volumetric apparatus; General approach to specimen collection; Transport and disposal; Anticoagulants
+2 | Biochemical Estimation |  | Estimation of blood sugar; Glucose tolerance tests (GTT); Glycosylated haemoglobin (HbA1C); Lipid determination of serum lipids – cholesterol; Triglycerides and lipoprotein fractionation
+3 | Liver Function Tests |  | Total protein, albumin and A/G ratio; Total and conjugated bilirubin; Renal function test: blood urea, serum creatinine and serum uric acid
+4 | Enzymes |  | Determination of Alkaline phosphatase; Acid phosphatase; SGOT; SGPT; Salivary Amylase
+= BMM301
+1 | Total quality management framework of the laboratory |  | Quality control of product and chemical reagents; Good, reliable and authentic report
+2 | Quality assurance programme |  | Internal quality control; Control of preanalytical variables; Laboratory precision, accuracy and sensitivity; Validation method
+3 | Quality control chart, Cusum chart |  | 
+4 | Internal and External factors for quality control |  | 
+5 | Co-operation and working relationship with other health professionals |  | 
+6 | Dignity and privacy of patient |  | 
+7 | Institutional ethical committee and its role |  | 
+8 | Laboratory ethics of Bio-Safety |  | 
+9 | Code of good and safe laboratory practice |  | 
+10 | ISO rules for laboratory |  | 
+11 | Laboratory Biosafety Level Criteria (BSL-1-4) |  | 
+12 | Handling, transfer and shipment of specimen |  | Decontamination and disposal; Treatment and disposal technologies for health-care waste
+13 | Chemical, electrical, fire and radiation safety. Safety organization |  | 
+14 | Laboratory first-aid measures and kit |  | 
+15 | Safety equipment, Safety signs |  | 
+= BMM302
+1 | Morphology & reproduction of fungi |  | 
+2 | Isolation & identification of fungi |  | 
+3 | Medical importance of Candida, Cryptococcus, Malassezia, Trichosporon, Saccharomyces |  | 
+4 | Medical importance of Aspergillus, Zygomycetes, Pseudoallescheria, Fusarium, Piedra |  | 
+5 | Dimorphic fungi |  | 
+6 | Dermatophytes |  | 
+7 | Fungi causing mycetoma, keratomycosis & otomycosis |  | 
+= BMM303
+1 | General properties of viruses |  | Classification of viruses; Morphology and virus structure
+2 | Viroids, virusoids, prions, satellite viruses |  | 
+3 | Principal events involved in viral maturation, Host response to viral infection |  | 
+4 | Important viruses |  | Herpesvirus; Poliovirus; SV40 and adenovirus; Poxviruses; Hepatitis viruses; Coronaviruses; Retroviruses
+5 | Orthomyxo and paramyxo viral diseases (Influenza, Mumps, Measles) including vaccines |  | 
+6 | Retrovirus |  | HIV infection & AIDS
+7 | Oncoviruses |  | Examples & properties
+8 | Bacteriophage |  | 
+= BMM304
+1 | Types of animal associations |  | Types of parasites; Classification of protozoa and helminthes
+2 | Structure, life history and identification of parasites |  | 
+3 | Protozoa |  | Entamoeba; Dientamoeba; Iodamoeba; Acanthamoeba and Naegleria
+4 | Flagellates |  | Giardia; Trichomonas; Chilomastix; Enteromonas; Trypanosome; Leishmania
+5 | Sporozoa |  | Plasmodium; Isospora; Eimeria; Balantidium
+6 | Collection and preservation of specimens for parasitological examinations |  | Preservation of parasitic eggs and embryos; Preserving fluids; Transport of specimen
+7 | Detection of intestinal parasites |  | Detection and identification of amoeba and other intestinal protozoans and parasites
+8 | Examination of blood parasites |  | Thick and thin smear preparations for malaria and filarial; Other parasites and concentration methods
+9 | Examination of biopsy material and other body fluids |  | Brief account of spleen puncture for diagnosis of kala azar; Skin biopsy for parasites; Examination of vaginal swabs
+= BMM395
+1 | Collection and transport of specimens |  | 
+2 | Processing of samples for microscopy and culture |  | 
+3 | Direct examination of specimens by KOH, Giemsa, Lactophenol cotton blue |  | 
+4 | Examination of histopathology slides for fungal infections |  | 
+5 | Isolation and identification of medically important fungi & common laboratory contaminants |  | 
+6 | Demonstration of animal cell cultures and cell line |  | 
+7 | Detection of Measles Virus by ELISA |  | 
+8 | Detection of Dengue Virus by ELISA |  | 
+9 | Detection of HIV by ELISA |  | 
+= BMM396
+1 | Identification of different disease causing arthropods (Housefly, Mosquito etc.) |  | 
+2 | Identification of different disease causing Helminth and Protozoan parasites |  | 
+3 | Identification of different phases of life cycle of arthropods, protozoa and helminths of medical importance |  | 
+4 | Slide identification of microfilaria, Taenia solium, ascaris, and different stages of malaria |  | 
+5 | Examination of stool for OPV (Ova parasite Cyst) |  | 
+= BMM401
+1 | Introduction |  | Classification of arthropods of public health importance
+2 | Role of arthropods in the transmission of diseases |  | 
+3 | Mosquito |  | Morphology; Life cycle; Bionomics and public health importance of anopheles, Culex, Aedes and Mansonia
+4 | Insecticides used for the control of arthropods of public health importance |  | 
+5 | Mosquito borne diseases and their control |  | 
+6 | Phlebotomus (sand fly) |  | Morphology; Life history; Public health importance and control
+7 | House fly |  | Morphology; Life history; Disease relationship; Public health importance and control
+8 | Fleas |  | Morphology; Life cycle; Disease transmitted and control
+= BMM402
+1 | DNA replication, transcription and translation |  | Post transcriptional modification: capping, polyadenylation, splicing; Post translational modification
+2 | Transcriptional regulation in prokaryotes, Operon concept |  | Lac operon; Trp operon
+3 | DNA damage and repair |  | Photoreactivation; Excision – BER and NER; Recombination; SOS repair; Mismatch; Methyl-directed mismatch repair; Very short patch repair; rDNA methylation; Transposition; Site directed mutagenesis
+4 | Mechanism of genetic exchange |  | Plasmid and bacterial sex; F plasmid and R plasmid; Col plasmid; Mobilization of non-conjugative plasmid; Copy number and incompatibility; Episomes
+5 | Transduction (Generalized transduction, Specialized Transduction) |  | Gene mapping
+= BMM403
+1 | Gram positive cocci of medical importance including Staphylococcus, Pneumococcus, Streptococcus |  | 
+2 | Gram negative cocci of medical importance including Neisseria, Haemophilus |  | 
+3 | Gram positive bacilli of medical importance including Clostridium, Bacillus, Corynebacterium |  | 
+4 | Gram negative bacilli of medical importance including Vibrios, Brucella, Pseudomonas, Bacteroides |  | 
+5 | Enterobacteriaceae |  | 
+6 | Mycobacterium |  | 
+7 | Spirochaetes |  | 
+8 | Chlamydiae |  | 
+9 | Mycoplasma |  | 
+10 | Rickettsiae |  | 
+= BMM404
+1 | Introduction to immunology, Infection |  | Definition; Classification; Sources; Methods of transmission; Factors predisposing to microbial pathogenicity; Types of infectious diseases
+2 | Immunity |  | Mechanisms of innate immunity; Acquired immunity; Measurement of immunity; Herd immunity
+3 | Antigens |  | Determinants of antigenicity; Biological classes
+4 | Antibodies |  | Structure; Classes; Abnormal immunoglobulins; Immunoglobulin specificities
+5 | Antigen-antibody reaction |  | General features; Measurement; Serological reactions
+6 | Complement system |  | General properties; Components; Complement activation; Classical, alternative and lectin pathways
+7 | Structure and functions of the immune system |  | Central and peripheral lymphoid organs; Cells of the lympho reticular system; T and B cell maturation; Null cells; MHC and MHC restriction
+8 | Immune response |  | Humoral immune response; Production of antibody; Monoclonal antibodies; Cellular immune response; Cytokines
+9 | Autoimmunity |  | Mechanism; Classification and pathogenesis of autoimmune diseases
+= BMM495
+1 | Isolation of mutant (UV/ NTG / HNO2/ Dyes) |  | 
+2 | DNA isolation (plasmid & chromosomal) |  | 
+3 | Agarose gel electrophoresis for DNA |  | 
+4 | Amplification of DNA / RNA by PCR |  | 
+5 | Restriction analysis of bacterial DNA |  | 
+6 | Demonstration of transformation and transduction process |  | 
+7 | Induction of beta-galactosidase in E. coli |  | 
+= BMM496
+1 | Collection of blood by venepuncture, separation of serum and preservation of serum for short and long periods |  | 
+2 | Performance of serological tests viz. Widal, VDRL, ASO, Enzyme linked immunosorbent assay |  | 
+3 | Latex agglutination tests |  | 
+4 | Separation of lymphocytes by centrifugation |  | 
+5 | Separation and characterization of blood cell |  | 
+6 | Estimation of TC & DC |  | 
+7 | Separation of macrophage |  | 
+8 | Ouchterlony double diffusion technique |  | 
+9 | Detection of immunoglobulins by ELISA |  | 
+10 | Precipitation techniques |  | Immunodiffusion; Immuno electrophoretic method
+= BMM501
+1 | Basic concept of Computer System |  | Introduction; Characteristics of Computer; Components of Computer; Basic organization of Computer System (I/P, O/P, Memory & CPU units)
+2 | Generation of Computer |  | 1st to 4th generations with characteristics
+3 | Operating System |  | Introduction; Operations of OS; Evolution of OS – Batch processing; Multiprogramming
+4 | Process Management |  | Process concept; Process States; Process control block (PCB)
+5 | Process Synchronization |  | Cooperating process; Critical-Section problem and solution; Semaphores (Binary & counting)
+6 | Use of software |  | MS Word; MS Excel: bar, pie and line diagrams; MS PowerPoint
+= BMM502
+1 | Introduction to bioinformatics |  | 
+2 | Data Generation and Data Retrieval |  | Sequence submission tools (BankIt, Sequin); Sequence file format (flat file, FASTA, Genbank, Genpept, EMBL, Swiss-Prot); Data retrieval systems (NCBI Entrez)
+3 | Sequence Alignment and Pattern recognition |  | Sequence similarity searching; Methods of Alignment (Dot matrix, Dynamic Programming, BLAST and FASTA algorithm); Local and global alignment; Pairwise and multiple sequence alignments (without algorithm); Concept of identity and homology of sequences
+4 | Ligand-protein interaction |  | 
+= BMM503
+1 | Aims and objectives of the study of pathology. Meaning of terms, etiology, pathogenesis and lesions |  | 
+2 | Causes of disease and cell injury |  | Features of cell injury; Mechanism of cell injury – hypoxia; Free radical injury; Necrosis and gangrene
+3 | Inflammation |  | Definition; Events of acute inflammation; Chemical mediator of inflammation; Morphological types of acute inflammation; Chronic inflammation; Difference between acute and chronic inflammation
+4 | Repair |  | Primary healing; Secondary healing; Factors affecting healing and repair; Healing of skin, muscle and bone
+5 | Fluid and hemodynamic derangements |  | Oedema; Hyperemia; Haemorrhage; Shock; Embolism; Thrombosis; Infarction
+6 | Neoplasia |  | Characteristic of benign and malignant tumors; Grading and staging of malignant tumors; A brief outline of the carcinogenic agents and methods of diagnosis of malignancy and general effects of malignancy on the host
+7 | Nutritional disorders |  | Protein deficiency; Vitamin deficiency (A, B, C, D, E); Causes and features; A brief outline of the methods of diagnosis
+= BMM504
+1 | Introduction to Biostatistics |  | Definition; Role of statistics in health science
+2 | Sampling |  | Population; Sample; Sampling; Reasons for sampling; Probability and non- probability sampling; Methods of probability sampling-simple random
+3 | Measures of location |  | Arithmetic mean; Median; Mode; Quartiles and percentiles – definition
+4 | Measures of variation |  | Range; Inter-quartile range; Variance; Standard deviation; Coefficient of variation- definition
+5 | Tests of significance |  | Basic of testing of hypothesis - Null and alternate hypothesis; One way analysis of variance (ANOVA)
+6 | Correlation and Regression |  | Concept and properties of correlation coefficient; Testing the significance of correlation coefficient; Linear and multiple regressions
+7 | Application of Statistics |  | Application of SPSS; Origin lab; Software; Use of software for pathological data analysis
+= BMM595
+1 | Operation of personal computer |  | 
+2 | Data storage, reporting, data presentation in computer |  | 
+3 | Application of MS-office in pathological laboratories |  | 
+4 | Problem solving on mean, median, SEM, SD |  | 
+5 | Problem solving on 't' test |  | Match group; Single group study; Population mean study
+= BMM601
+1 | Disease control by vaccination |  | National vaccination schedules; Live and attenuated vaccines; Genetically modified organisms; Protein, edible and synthetic vaccines; Naked DNA, recombinant and anti-idiotype vaccines; Hazards of immunization
+2 | Epitope design, immunodiagnosis tests and immunotechniques |  | Agglutination; Precipitation; Immunoflurosence; ELISA
+3 | Western blot, FACS and immunohistochemical methods |  | 
+4 | Epidemiology and symptomatology of microbial diseases |  | Meningitis; Tuberculosis; Leprosy; Urinary tract infection; Cholera; Ringworm; Syphilis; Diphtheria; Malarial parasite; Giardia and Leishmania
+= BMM602
+1 | Normal microbial flora of the human body |  | 
+2 | Epidemiology of communicable diseases |  | Host; Reservoir; Carrier; Vector; Infective agents- modes and routes of infection; Pathogenesis and symptoms; Control and eradications of infectious diseases
+3 | Hospital acquired infections |  | 
+4 | Sample collection, transportation and laboratory diagnosis |  | Upper and lower respiratory tract infection; Genital tract infection; Infections of the eye and ear; Skin and soft tissue infection; Pyogenic infection
+5 | Laboratory procedures in the diagnosis of viral infections |  | 
+6 | Laboratory diagnosis of fungal infections |  | 
+7 | Quality control in microbiology laboratory |  | 
+8 | Sterility test |  | 
+9 | Automation in microbiology |  | 
+= BMM603
+1 | Collection of urine and stool specimen, types of urine and stool specimen and preservation of urine and stool |  | 
+2 | Routine examination of urine |  | Physical and Microscopic examination
+3 | Chemical test of urine for glucose, protein, Ketone bodies, bilirubin, urobilinogen & blood |  | 
+4 | Laboratory investigation, Serous fluid and Gastric juice |  | 
+5 | Collection and processing of CSF and its laboratory investigation |  | 
+6 | Routine test for stool and occult blood test |  | 
+7 | Examination of Sputum |  | Routine and special test
+8 | Semen Examination |  | Routine and special test
+9 | Various methods of detecting HCG level |  | 
+= BMM604
+1 | Blood Vessels |  | Atherosclerosis; Thromboangiitis obliterans; Varicose vein; DVT; Thrombophlebitis; Lymphoedema
+2 | Disease of Heart |  | Congestive cardiac failure; Ischemic heart disease; Rheumatic heart disease; Infective heart disease (pericarditis, myocarditis, endocarditis)
+3 | Respiratory System |  | Pneumonias; Bronchiectasis; Emphysema; Chronic bronchitis; Asthma; Tuberculosis
+4 | Joints Disorders |  | Arthritis- types and their features
+5 | Bone Disorders |  | Osteoporosis; Paget’s disease; Osteogenesis Imperfecta; Osteomyelitis; Osteosarcoma; Chondrosarcoma; Ewings sarcoma; Multiple myeloma
+6 | Muscles |  | Muscular dystrophy; Myasthenia gravis
+7 | Nervous System |  | Meningitis; Encephalitis; Vascular diseases of brain; Poliomyelitis; Nerve injuries
+= BMM695
+1 | Antimicrobial susceptibility testing, MIC |  | 
+2 | Identification of E. coli, P. aeruginosa, S. aureus, Salmonella sp. by biochemical tests (IMVIC Test) |  | 
+3 | Disposal of contaminated materials like cultures |  | 
+4 | Disposal of infectious waste |  | 
+5 | Bacteriological tests for water and milk |  | 
+6 | Grouping of Streptococci by latex agglutination test |  | 
+= BMM696
+1 | Physical examination of urine |  | 
+2 | Microscopic examination of urine sediment |  | 
+3 | Laboratory testing of serous fluid |  | 
+4 | Laboratory testing of synovial fluid, gastric juice and pleural fluid |  | 
+5 | Routine examination of sputum |  | 
+6 | Routine test for stool and occult blood test |  | 

@@ -1,0 +1,95 @@
+# Units and topics of the papers of bku-forestry. See ../README.md for the format.
+
+= S/FST/101/MJC-1
+1 | Forests and Forestry-definitions, role, benefits | 15 | Direct and indirect; History of Forestry; Divisions and interrelationships; Classification of forests on different basis- Age; Origin; Composition; Legal; Management; Growing Stock etc; Forest type of India
+2 | Definition and scope of Agroforestry | 10 | Social; Ecological; Economic benefit of agroforestry; History of agroforestry; Components of Agroforestry- Provisioning and regulator services of agroforestry; Classification of agroforestry systems; Major Agroforestry practices in different agro-ecological zones of India
+3 | Tree-crop interaction in agroforestry | 10 | Kind of interaction; Positive & Negative interactions; Aboveground & belowground interactions- Manipulation of density; Space; Crown and roots
+4 | Agroforestry practices for wasteland reclamation | 10 | Non-wood forest products based agroforestry; Soil fertility improvement and water conservation through agroforestry; Socio-economic analysis of various agroforestry systems; National Agroforestry Policy 2014; National and International organizations in Agroforestry
+
+= S/FST/201/MJC-2
+1 | Silviculture | 10 | Site factors; Climatic; Edaphic; Physiographic; Biotic and their interactions; Trees and their distinguishing features; Growth and development
+2 | Silvicultural systems-definition, scope and classification | 10 | Canopy lifting system in Andaman; Silvicultural systems followed in other countries
+3 | Regeneration of forests | 10 | Ecology of regeneration natural and artificial regeneration; Natural regeneration-seed production; Seed dispersal; Germination and establishment; Requirement for natural regeneration; Advance growth; Coppice; Root sucker; Regeneration survey; Natural regeneration supplemented by artificial regeneration
+4 | Artificial regeneration | 5 | Object of artificial regeneration advantages; Factors governing the choice of regeneration techniques; Cleaning–liberation cutting
+5 | Origin, distribution, general description, phenology, silvicultural | 10 | Characters; Regeneration methods; Conifers; Fast growing and MPTs of India
+
+= S/FST/301/MJC-3
+1 | Forest Mensuration | 10 | Scales of measurement; Units of measurements; Precision; Bias and accuracy aimed and reasons; Diameter and girth measurements; Breast height measurements; Instruments used
+2 | Measurement of height | 10 | Definitions; Methods of measurement of height; Ocular; Non instrumental and instrumental methods; Sources of error in height measurement; Height measurement of leaning trees
+3 | Tree stem form | 10 | Metzger's theory; Form factor; Types of form factor; Form height; Form quotient; Form class; Area measurement in trees and timber; Cross sectional and basal area; Volume table
+4 | Volume measurement of standing trees | 15 | Volume of felled logs; Branch wood; Increment; CAI & MAI -Increment Percent; Instruments and methods; Increment Borer; Stump analysis; Stem analysis; Increment Boring; Yield tablesdefinition- Preparation of yield table
+
+= S/FST/302/MJC-4
+1 | Plant classification and systematic. Botanical Nomenclature | 10 | ICBN (International code of Botanical Nomenclature); Rules and Codes of ICBN; Binomial and Polynomials; Systems of classification; Natural; Artificial and Phylogenetic classification; Principles of systematics; Demerits and merits of plant classification as given by Engler and Prantl; Bentham and Hooker; Outline classification Bentham and Hooker
+2 | Morphology as a tool for tree identification | 10 | Field characters; Branching pattern; Leaf; Fruit and Bark; Role of reproductive characters; Flower types; Floral formulas and floral diagrams; General form of woody trunk and deviations like buttresses; Flutes; Crooks
+3 | Herbarium techniques -Collection | 10 | Processing and preservation of plant material; General study of herbarium; Arboretum; Palmetum; Fruticetum; Bambusetum and Xylarium; Origin; Geographical distribution; Phylogenetic position
+4 | Origin | 15 | Geographical distribution; Phylogenetic position; Magnoliaceae; Rhizophoraceae; Ebenaceae; Caesalpiniaceae; Santalaceae; Mimosaceae; Fabaceae
+
+= S/FST/401/MJC-5
+1 | Basics and introduction of wood anatomy | 15 | Classification of plant kingdom; Gymnosperms versus angiosperms; Kinds of woody plants; Plant body; Tree and its various parts; Meristems -Promeristem; Primary meristem; Secondary meristem; Simple tissues; Parenchyma
+2 | Mechanism of wood formation | 10 | Special reference to typical dicot stem; Ray initials and fusiform initials -Anticlinal and periclinal division; Physiological significance of wood formation; Macroscopic features of wood; Sapwood; Heartwood; Pith; Early wood; Late wood; Growth rings
+3 | Prosenchymatous elements, tracheids, vessels, fibers | 10 | Prosenchymatous elements; Tracheids; Vessels; Fibers; Parenchyma and rays; Resin; Canals; Gum canals; Latex canals and infiltrants in wood; Three dimensional features of wood
+4 | Comparative anatomy of gymnosperms and angiosperms | 10 | Anatomical features of common Indian timbers; Classification into porous and non-porous woods; Ring porous and diffuse porous woods; Effect of growth rate on wood properties; Juvenile wood and mature wood; Reaction wood; Bark structure; Composition and functions
+
+= S/FST/402/MJC-6
+1 | Historical development of ecology as a science | 15 | Levels of biological organization; Major forest Ecosystem; Forest environment-major abiotic and biotic components and their interaction; Nutrient cycling; Trophic levels; Food webs; Ecological pyramids and energy flow
+2 | Population ecology | 10 | Population dynamics and carrying capacity; Preparation of life table and its importance in forest management; Community ecology-species interactions; Ecological succession; Terminology; Basic concepts; Theories of successionclimax vegetation types; Forest management and succession
+3 | Island Biogeography | 10 | Autecology of important tree species; Perturbation ecology- Biodiversity and conservation; Levels of study; Distribution of diversity in life forms; Hotspots of biodiversity; Measurement of diversity and diversity indices
+4 | Principles of conservation biology, Ex-situ and In-situ methods | 10 | Conservation; Genetic and evolutionary principle sin conservation; Biosphere concept; Conservation–efforts in India and worldwide; Sacred groves-concept-uses; Efforts in India and worldwide; National Biodiversity Authority (NBA); Salient features of NB Act; Convention on biological diversity (CBD) -Access and benefit sharing (ABS)
+
+= S/FST/403/MJC-7
+1 | Introduction to plant/tree physiology | 10 | Photosynthesis-C3; C4 and CAM plants–Photorespiration- Factors affecting photo synthesis; Respirationenergetic of dark respiration; Plant-water relations; Concept of water potential; Ascent of sap and water balance; Stomatal physiology; Stomatal conductance; Resistance
+2 | Mineral nutrition macro and micro nutrients Arnon's criteria | 10 | Essentiality– deficiency and deficiency symptom of macro and micro elements; Plant growth regulators- Role of hormone in growth regulation and development; Tree structure; Growth and development growth kinetics; Growth regulation and co-ordination- Plant growth analysis Canopy architecture; Forest Biomes; Light interactions models of forest canopies; Sun plants and shade plants shade tolerance; Temperature influence on forest development energy budgets low and high temperature; Physiological adaptations for high temperature chilling injury
+3 | Water stress –Mechanism of drought tolerance and drought resistances | 15 | Physiological basis of drought avoidance and tolerance; Water relations of forest trees; Transpiration from-forest canopies– Evapo-transpiration models of forest stands; Water use efficiency of forest stands; Salinity stresses its effects on tree growth; Resistance to salinity; Forest and micro climate; Carbon balance and dry matter production in forest trees; Dry matter production and partitioning; Source/sink
+4 | Chemistry of carbohydrates, lipids, amino acids, proteins nucleic acids | 10 | Classification; Function and structure
+
+= S/FST/404/MJC-8
+1 | Uses of wood in different sectors | 15 | Growth of wood based industry in India effect of globalization; Importance of forest based industries in relation to Indian economy; Wood as a source of energy and chemicals; Wood as raw material; Furniture; Bamboo; Sports goods; Pencil making; Match box and splint making; Use of wood of lesser known forest species for commercial purposes
+2 | Adhesives used in manufacture of composite wood | 5 | Improved wood; Compressed wood; Impregnated wood etc; Manufacturing process; Uses and properties; Nano technology in wood; Manufacture of rayon and match; Wood carving and handicrafts; Destructive distillation of wood; Saccharification of wood
+3 | Introduction, management and importance of Non-Timber Forest Products | 20 | (NTFP) methods of collection; Fodder; Canes and bamboos; Essential Oils; Essential oils methods of extraction; Storage; Uses; Gums and resins; Resins and Oleoresins; Classification
+4 | Animal products | 5 | Honey and waxfish; Trophies like tiger; Panthers; Elephants etcminor products; Types of markets for timber and non-timber forest produce; Resource quantification techniques and methods for NWFPs; Domestic demand and trade in non-timber forest products; International demand and trade in non-timber forest produce
+
+= S/FST/501/MJC-9
+1 | Introduction–Importance of f or e s t protection in Indian Forestry | 15 | Classification of injurious agencies; Factors that determines the forest protection; Deforestation; Causes of deforestation; Effects of deforestation; Preventive and remedial measures; Effect and control of lopping; Encroachment; Illegal felling etc. Shifting Cultivation; Causes
+2 | Importance of Forest Pathology, tree disease classification | 15 | Importance of Forest Pathology; Tree disease classification; Principles of tree; Disease management; Causes and symptomslosses due to forest tree diseases; Root diseases (wilt, rootand butt rot); Symptoms; Mode of spread; Epidemiology and management; Including chemical
+3 | Forest Entomology in India | 15 | Methods and principles of pest control; Mechanical; Physical; Silvicultural; Legal; Biological and chemical; Principles and techniques of Integrated Pest Management in forests; Classification of forest pests; Types of damages and symptoms; Factors for outbreak of pests
+
+= S/FST/502/MJC-10
+1 | Wood | 15 | Natural defects in wood; Electrical; Thermal and acoustic properties of wood; Mechanical properties of wood like tension; Compression; Bending; Shearing; Cleavage; Hardness; Impact resistance
+2 | Durability and treatability of wood | 15 | Natural defects and wood deterioration; Wood seasoning; Merits; Principles; Seasoning of timber; Introduction and history of seasoning in India; Purpose and scope; Factors influencing seasoning; Mechanism of drying and types; Selection and preparation of material for seasoning
+3 | Wood preservation; Introduction | 15 | Development and progress of wood preservation in India; Mechanism of wood preservation; Preparation of wood for preservative treatment principles; Processes; Need; Types of wood preservatives (Water soluble, oil based, etc.); General idea about fire retardants and their usage; Durability of timbers; Boucherie method; Pressure method-Full cell process
+
+= S/FST/503/MJC-11
+1 | Definition of genetics, heredity, inheritance, cytology, cytogenetics | 15 | Definition of genetics; Heredity; Inheritance; Cytology; Cytogenetics; Brief history; Mendel's principles of inheritance– segregation–independent assortment; Cell; Structure and functions; Cell reproduction
+2 | Structure of DNA and types and its replication | 5 | Chromosomes– its structure and function; Fine structure of gene; Gene expression and their functions; RNA its structure function and types; Gene action–protein synthesis; Mutation; Classification and uses
+3 | Concepts and history of Plant Biotechnology | 15 | Scope and importance in tree Improvement; Totipotency and Morphogenesis; Nutritional requirements of in-vitro cultures; Techniques of invitrocultures; Micro propagation; Anther culture; Pollen culture; Ovule culture; Embryo culture; Test tube fertilization
+4 | Applications in tree improvement | 10 | Genetic engineering; Restriction enzymes; Applications; Achievements and bio safety regulations; DNA based markers–RFLP; AFLP; RAPD; VNTRS; CAPS
+
+= S/FST/504/MJC-12
+1 | Execution | 15 | Phases of harvesting; Tools and Implements used in harvesting operation; Traditional and improved tools; Axes; Saws; Types of saws; Accessory implements; Mechanized felling machines and operations; Felling rules
+2 | Conversion, cross cutting, hand and machine sawing, conversion of specialized | 10 | Logs; Measurement and description of converted material; Recent trends in timber harvesting; Reduced impact logging (RIL); Impediments to adoption; Difference between reduced impact logging and conventional logging; Criteria and Indicators; Operations and ITTO guidelines; Steps beyond reduced impact logging towards Sustaining timber yield (STY)
+3 | Timber logistics; types and means of transport of timber, off and on road | 15 | Transportation; Minor transportation methods carts; Dragging; Skidding; Overhead transport; Ropeways; Skylines; Major transportation methods; Transport by road and railways; Transport by water
+4 | Ergonomics | 5 | Components and provision of energy; Requirement of energy and rest periods; Effect of heavy work; Posture; Weather and nutrition; Personal protective equipments; Safety helmets; Ear and eye protections; Accidents
+
+= S/FST/601/MJC-13
+1 | Definition, scope, history and development of remote sensing | 15 | Electromagnetic radiation (EMR) and electromagnetic spectrum; EMR interaction with atmosphere and earth surface; Types of remote sensing; Principles and applications of optical; Thermal & microwave remote sensing; Aerial photographs; Scale; & resolution; Photo interpretation
+2 | Visual and digital image processing; Application of satellite based remote | 15 | Sensing techniques in forestry; Vegetation mapping using satellite imagery; Forest cover monitoring and Forest fire damage assessment; Microwave remote sensing; Studies of different vegetation indices like NDVI; Wild life assessment
+3 | Introduction to GIS | 15 | Components of GIS; Hardwares and software's; Differences between GIS and conventional cartography; Spatial and nonspatial data; Integration of attribute data with spatial data; Spatial data; Raster and Vector data; Maps-its projection; Topo sheet and Map reading; Global Positioning System (GPS) applications in resource inventory
+
+= S/FST/602/MJC-14
+1 | Organization of state forestssustained yield-definition | 10 | Principles and limitations; Sustainable forest management-criteria and indicators- Increasing and progressive yields; Silvicultural system in relation to yield regulation
+2 | Rotation -definitions-various types of rotations | 10 | Length of rotations-choice of type and kind of rotation; Normal forest-definitions basic factors of normality; Factors governing the yield and growth of forest stands-Methods of yield regulation; Yield regulation in regular and irregular forests; Joint forest management-concept and principles- Modern tools in forest management; Forest management for environment; Soil and water conservation
+3 | Necessity of a Forest policy in a country. National forest policies- scope | 15 | Importance -Indian judicial system- Legal definitions; Application of penal code to forests; General principles of criminal law; Legal principles of punishment; Criminal procedure code; Law of evidence and the Indian Evidence Act; Indian Forest Act; Code of Civil procedure; Forest (Conservation) Act
+4 | Scope and importance of major forest laws of regional | 10 | National and international significance; Study of West Bengal forest Act; Law and Rule; Wildlife protection act'1972; National Green Tribunal (NGT) its role in forest protection/conservation
+
+= S/FST/603/MJC-15
+1 | Wildlife | 15 | Free living; Captive; Domesticated and feral animals; History of Wildlife studies in India; Classification of Indian Mammals; Basic requirements of wildlife; Food; Water
+2 | Definition | 10 | History of wildlife management and conservation in India; Values of wildlife; Zoogeographic regions of the world; Major biomes of the world –Biogeographic zones of India; Habitat requirements of animals; Red Data Book and red listing; IUCN revised red list categories; Wildlife census-Sample and total counts-Purpose; Techniques
+3 | Zoos and safari parks. Captive breeding for conservation. Central Zoo | 5 | Authority of India; Wildlife (Protection) Act; Special projects for wildlife conservation- Project Tiger and Musk Deer Project; Introduction and reintroduction of species; Wild Animals Protected areas concept; Wildlife sanctuaries and national parks; Biosphere reserves; Major protected areas of India
+4 | Definition, scope and importance | 15 | Cattle and fodder resources of India grassland types of India and their distribution; Ecological status of Indian grasslands; Principles of grassland management for maximizing forage yield and quality; Feeding habit and grazing behavior of range animals; Carrying capacity; Method of calculation; Establishment and management of grasslands; Storage of fodder; Silage and hay
+
+= S/FST/604/MJC-16
+1 | Tree Breeding | 10 | Tree Improvement; History and development –its relation to other disciplines of forestry; Essential of Tree improvement; Advantages; Disadvantages; Limitations; Important tree breeding program in the Global and India; ICFRE and State Agricultural and Forestry Universities; Introduction; Domestication
+2 | Exotic forest species | 20 | Advantages; Problems; Reproductive systems; Devices of pollination control; Anthesis; Pollination; Self-pollination and cross pollination; Variation and its uses; Breeding methods; Introduction
+3 | Mating design | 5 | Advantages and disadvantages; Heritability; Genetic gain; Genetic advance; Genetic tests; Provenance test; Seed source evaluation test; Progeny test; Clonal test
+4 | Experimental design | 10 | Procedure and Protocol; Released tree varieties of regional and national importance; Varietal registration (PPVFRA); Breeder's variety; Famer's variety; Traditional variety; Tribal varieties; Essentially derived varieties; Descriptors

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.14.0 - 2026-12-25
+
+Bankura University and the University of Health Sciences.
+
+- **Bankura University:** 32 four-year courses with 708 major papers, 649 of them with units and topics.
+- **University of Health Sciences:** seven courses, listed in full: physiotherapy, operation theatre, critical care, perfusion, physician assistant, medical microbiology and hospital administration.
+- **Courses that count in years:** the pages say "Year 2" where a course has no semesters.
+- **369 new questions** in 44 sets, mostly for health sciences, geology, forestry, music and social work, and two sets in Bengali.
+- **The tutor's search** ignores the small words of Bengali questions, so that a question finds its topic and not every entry with the word "what".
+- Nothing of this has been checked by a teacher yet, and the pages say so. The records of the other universities have not changed.
+
 ## 0.13.0 - 2026-12-24
 
 Syllabi for the first universities besides MAKAUT.

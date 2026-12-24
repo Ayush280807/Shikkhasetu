@@ -5,6 +5,8 @@ import {
   type ExamPattern,
   type Stream,
   type Subject,
+  type TermKind,
+  termName,
   type UniversityName,
   universityName,
 } from '@/features/student/academics'
@@ -29,6 +31,7 @@ export type Paper = {
   code: string
   name: string
   semester: number
+  term_kind: TermKind
   elective_group: string
   stream: string
   programme: string
@@ -127,6 +130,7 @@ function aboutPaper({
   code,
   stream,
   semester,
+  term_kind,
   university,
   version,
   units,
@@ -144,7 +148,7 @@ function aboutPaper({
   // Two syllabi of one course can have a paper with the same code, so the year is part of both.
   return {
     title: `${name} (${code}): ${questions.length ? `${version.from_year} syllabus and questions` : `${version.from_year} syllabus`}, ${stream}, ${universityName(university)}`,
-    description: `${name} (${code}), semester ${semester} of ${stream}, ${universityName(university)}, admission from ${version.from_year}: ${what.join(' and ')}.`,
+    description: `${name} (${code}), ${termName(term_kind, semester).toLowerCase()} of ${stream}, ${universityName(university)}, admission from ${version.from_year}: ${what.join(' and ')}.`,
   }
 }
 

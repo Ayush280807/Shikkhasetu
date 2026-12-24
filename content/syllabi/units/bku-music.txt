@@ -1,0 +1,101 @@
+# Units and topics of the papers of bku-music. See ../README.md for the format.
+
+= A/MUS/101/MJC-1
+1 | History of Indian Music |  | Music during Indus Valley Civilization; Musicin in Vedic Period; Information about music as available in the epics & purans; Gandharv Sangeet and its development
+2 | Detailed theoretical knowledge of the following Talas |  | Jhaptal; Ektal; Dadra; Kaharwa; Rupak; Teora; Sangeet; Nada; Swara; Saptak
+
+= A/MUS/201/MJC-2
+1 | Playing of manual tanpura |  | Basic knowledge of tanpura & it's tuning is compulsory
+2 | Introduction to proper voice culture through different vocal exercises & different Laya (Palta with alankar) |  |
+3 | Ability to sing Drut Khayals with alap, Vistar & Taans of the following Raga |  | Alhiya Bilawal; Yaman; Bhairav; Bhupali; Bihag; Ashabari; Bhimpalasi
+4 | General study of the following taals with the ability to recite the thekas in Barabar, Dugun, Chougun laya |  | Trital; Ektal; Jhaptal; Rupak; Teora; Choutal
+5 | Knowledge about Raga Analysis of above mentioned Ragas |  |
+
+= A/MUS/301/MJC-3
+1 | History of Indian Music |  | Development of music in Sultani period and Mughal period; Marga and deshi sangeet; Prabandha and Dhruba gaan
+2 | Detailed theoretical knowledge of the following Talas & comparative study of similar type of Talas |  | Surfaktal-Jhaptal; Rupak- Teora; Dhamar-Jhumra; Jhampak-Ardha-jhaptal; Ektal-Choutal; Rupakra-Kaharwa
+3 | Detailed theoretical knowledge of following Musical terms |  | Nayaki; Gayaki; Bagyakar; Nibandha Gaan; Anibadha Gaan; Alankar; Taan; Gram; Murchhana; Ansh
+4 | Detailed theoretical knowledge about Notation system i) Akarmatrik |  | Bhatkhande/Hindustani; Dandamatrik
+5 | About life sketch & Musical contribution of the following i) V.D Palushkar, ii) Khetramohan Goswami |  | Krishnadhan Bandopadhyay; Ramshankar Bhattacharya; U.Faiaz Khan; U. Bade Ghulam Ali Khan
+
+= A/MUS/302/MJC-4
+1 | Introduction to Vilambit & Drut khayal |  | Vister; Taan; Tarana in different talas of the following; Vilambit & Drut; Yaman; Bhairav; Alhiya bilawal; Bihag (any two); Drut bandis; Kafi
+2 | General study of the following taals with the ability to recite the thekas in Barabar |  | Dugun; Chougun laya; Jhaptal; Rupak; Jhumra; Tilwada
+3 | Ability to sing Bhajan in different talas of the following |  | Meerabai; Surdas; Kabir; Nanak; Prachalit Bhajan; Introduction to musicological terms
+
+= A/MUS/401/MJC-5
+1 | Thematic variation of Tagore's music |  | Puja; Prem; Swadesh; Prakriti; Bichitra; Anushthanik
+2 | Knowledge about Tagore's family and music teachers of Tagore |  |
+3 | Tagore's experiments of Rhythms and Talas |  |
+4 | Study with illustration of the influence of different musical forms and style |  |
+
+= A/MUS/402/MJC-6
+1 | Detailed knowledge about Gharana system |  | Gwalior; Kirana; Jaipur; Agra; Patiyala; Bishnupur; Rampur
+2 | Origin and development of the compositional forms (style) |  | Dhrupad; Dhamar; Khayal; Thumri; Tappa
+3 | Life sketch and musical contribution of the following musicians |  | U.Amir Khan; Sadrang; Adrang; Sourindra Mohan Tagore; Hassu Khan; Haddu khan; Omkarnath Thakur; Abdul Karim Khan; Bhimsen Joshi
+4 | Detailed knowledge about musical instruments |  | Taat; Abanaddha; Ghana; Sushir
+
+= A/MUS/403/MJC-7
+1 | To sing Rabindra sangeet from different Parjay as mentioned below |  | Puja; Prem; Swadesh; Prakriti; Bichitra; Anushthanik
+2 | To sing Rabindra sangeet as mentioned below (Two from each) |  | Dhrupadanga; Dhamarango; Khayalanga; Tappanga; Kirtanaga; Baulanga; Thumriango
+3 | One Pradeshik and One Paschatya Rabindra Sangeet |  |
+4 | To sing two songs from Bhanusingher Padabali |  |
+5 | Demonstrate any selected scene from One Gitinatya & One Nrityanatya |  |
+
+= A/MUS/404/MJC-8
+1 | Introduction to Vilambit & Drut khayal |  | Vister; Taan; Tarana in different talas of the following; Vilambit & Drut; Ramkali; Jounpuri; Malkouns; Purvi; (any two); Drut bandis
+2 | General study of the following taals with the ability to recite the thekas in Barabar |  | Dugun; Chougun laya; Teora; Surfaktal; Jhumra; Tilwada
+3 | Ability to sing Bhajan in different talas of the following |  | Meerabai; Surdas; Kabir; Nanak; Brhmmananda
+
+= A/MUS/501/MJC-9
+1 | Knowledge of Carnatic Swaras and their comparison with the North Indian Swaras |  |
+2 | Carnatic concept s of tala with reference to the system of tala sab divisions, Tala jaatis |  | Brief knowledge of the following talas; Dhruva; Matta; Rupaka; Triputa; Jhampa; Ata and Ektaal
+3 | Knowledge of the following |  | Katapayadi; Varnam; Kriti; Tillana and Javali
+4 | Musical contributions of Purandar Das, Tyagaraja, Shyama Shastri |  | Musical contributions of Purandar Das; Tyagaraja; Shyama Shastri; Muthuswamy; Dixitar
+5 | Brief knowledge of the following musical instruments of Carnatic music |  | Carnatic Veena; Vichitra Veena; Mridangam; Ghatam and Nagaswaram
+
+= A/MUS/502/MJC-10
+1 | Folk Songs of Rarh-Bengal |  | Baul; Bhadu; Tusu; Jhumur; Leto; Potua
+
+= A/MUS/503/MJC-11
+1 | Introduction to Vilambit & Drut khayal |  | Vister; Taan; Tarana in different talas of the following; Ahir Bhairav; Miyan-ki-Todi; Multani; Marwa; Puriya; Sohini; Patdeep
+2 | General study of the following talas with the ability to recite the thekas in Barabar |  | Dugun; Chougun laya; Deepchandi; Addha; Jatt; Teora; Surfaktaal; Tilwada
+3 | Ability to sing Bhajan in different talas of the following |  | Meerabai; Surdas; Kabir
+4 | Knowledge of Raga |  | Bhairav Anga; Bhairav; Ramkali; Ahir Bhairav; Nat Bhairav; Bilawal Anga; Alahiya Bilawal; Durga; Devgiri Bilawal; Yamni Bilawal
+
+= A/MUS/504/MJC-12
+1 | Folk and Regional Music |  | Diverse folk and regional music traditions in West Bengal; Regional instruments, vocal styles and dance forms; Role of folk music in cultural celebrations and rituals; Case studies of prominent regional musicians of folk traditions
+
+= A/MUS/601/MJC-13
+1 | General Aesthetics |  | Definition of aesthetics; Universality in art; Relation between art and aesthetics; Definition of art; Theory of imitation
+
+= A/MUS/602/MJC-14
+1 | Time Theory of Raga and Raga Vargikaran |  |
+2 | Ten Essential Characters of Raga and Comparative Study of Similar Ragas |  |
+3 | Hindustani and Carnatic Music |  | Comparative study of shuddha and vikrita swaras; Carnatic equivalents of the ten Hindustani thaats
+4 | Merits and Demerits of a Singer |  |
+5 | Taals and Talalipi |  | Deepchandi; Ada-Chautal; Surphak taal; Jhumra; Dhamar; Ada, Kuada and Viada laya
+
+= A/MUS/603/MJC-15
+1 | Introduction to Vilambit & Drut khayal |  | Vister; Taan; Tarana in different talas of the following; Gujri-Todi; Madhuwanti; Nat Bhairav; Bivas; Shyamkalyan; Goud Sarang; Puriya-Dhaneshree
+
+= A/MUS/604/MJC-16
+1 | To sing Purarani Gaan of the following |  | Dasharathi Roy; Kamalakanto; Sridhar Kathak; Girish Ghosh; Ramprasadi
+2 | To sing Brahma Sangeet of the following |  | Debendranath Thakur; Jyotirindranath Thakur; Ram Mohan Roy; Satyendranath Thakur 3; Rabindranath; Nazrul Islam; Dwijendralal Roy; Rajanikanta Sen; Atulprasad Sen
+
+= A/MUS/701/MJC-17
+1 | Dhrupad and Dhamar Compositions |  | Yaman; Bhairav; Vrindavani Sarang; Malkauns; Shuddha Sarang; Todi
+2 | Taals |  | Choutala; Jhaptaal; Dhamar; Surfaktaal; Recitation in Barabar, Dwigun and Chougun laya
+
+= A/MUS/702/MJC-18
+1 | Ability to write precise notation (Swaralipi) of Bandishes, Alaps |  | Ability to write precise notation (Swaralipi) of Bandishes; Alaps; Structural variations learned in class
+2 | Detailed and comparative classification of Ragas (Gram-Raga, Mela |  | Thaat; Raga-Ragini systems
+3 | Ten principle features (Dashapran) of Taal |  |
+4 | Historical study of music scholars, their contributions, and their |  | Textual traditions; Dattil; Someshwardev; Damodar; Shreenivas; Vinayak Rao Patvardhan; Acharya Brihaspati
+5 | Thorough knowledge of Hindustani Taals and the technical ability to compose Taal-lipi notation showing various Layakaris |  | Paper 3; Theoretical Knowledge of Acoustics; Propagation; Physical vibration mechanisms; Human ear; Acoustic design of Indian musical instruments
+
+= A/MUS/703/MJC-19
+1 | Research |  | Meaning; Scope in music; Major methodologies of research in music; Historical; Ethnographic; Analytical approaches
+2 | Selection of a research problem; formulation of hypotheses |  | Baseline assumptions; Systematic survey and review of related literature
+3 | Research design |  | Core principles; Purposes; Conceptual frameworks/models
+4 | Concept of variables, target population mapping, sampling techniques |  | Concept of variables; Target population mapping; Sampling techniques; Sample collection guidelines

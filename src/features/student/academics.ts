@@ -39,8 +39,21 @@ export type SyllabusVersion = {
   notes: string
   verification: Verification
 }
-export const paperNote = (subject: Pick<Subject, 'code' | 'semester'>) =>
-  subject.code ? `${subject.code}, semester ${subject.semester}` : `Semester ${subject.semester}`
+/** Most courses count in semesters, some in years. */
+export type TermKind = 'semester' | 'year'
+export const termName = (kind: TermKind | undefined, number: number) =>
+  `${kind === 'year' ? 'Year' : 'Semester'} ${number}`
+/** The code of a paper and when it is taught. */
+export function usePaperNote() {
+  const streams = useStreams().data
+  return (subject: Pick<Subject, 'code' | 'semester' | 'syllabus_version_id'>) => {
+    const kind = streams?.find((stream) =>
+      stream.versions.some((version) => version.id === subject.syllabus_version_id),
+    )?.term_kind
+    const term = termName(kind, subject.semester)
+    return subject.code ? `${subject.code}, ${term.toLowerCase()}` : term
+  }
+}
 export const isChecked = (record: { verification: Verification }) =>
   record.verification === 'verified' || record.verification === 'approved'
 
@@ -53,6 +66,7 @@ export type Stream = {
   degree: string
   branch: string
   semesters: number
+  term_kind: TermKind
   /** Used in web addresses. A stream without one has no public pages. */
   slug: string | null
   short_name: string
@@ -98,7 +112,7 @@ export const streamsQuery = queryOptions({
         openDb()
           .from('programmes')
           .select(
-            'id, university_id, degree, branch, semesters, slug, short_name, area, universities (name, short_name, slug)',
+            'id, university_id, degree, branch, semesters, term_kind, slug, short_name, area, universities (name, short_name, slug)',
           )
           .eq('is_active', true)
           .eq('has_syllabus', true)
@@ -288,7 +302,7 @@ export type Curriculum = {
   college: string
   exam_authority: string
   course: string
-  term_kind: 'semester' | 'year'
+  term_kind: TermKind
   semester: number
   admission_year: number
   lateral_entry: boolean

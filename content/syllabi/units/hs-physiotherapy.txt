@@ -1,0 +1,165 @@
+= Y1-1
+1 | General Introduction | 15 | Histology; Osteology; Classification of joints; General embryology
+2 | Systems of the Human Body | 40 | Cardiovascular system; Respiratory system; Digestive system; Urogenital system; Endocrine system; Integumentary system
+3 | Neuro-anatomy | 20 | Peripheral nerves; Spinal cord segments; Brainstem; Cerebellum; Thalamus and hypothalamus; Cerebral hemispheres; Meninges and ventricles; Blood supply of the brain; Internal capsule; Pyramidal and extra-pyramidal systems; Sympathetic and parasympathetic system; Cranial nerves
+4 | Musculoskeletal System | 40 | Muscles of the upper limb, lower limb and trunk; Muscles of head, neck, face and eye; Bones and attachments; Classification and movements of joints; Joints of the upper and lower limb; Shoulder and pelvic girdle; Temporomandibular joints; Joints of the trunk
+5 | Surface and Radiological Anatomy | 15 | 
+= Y1-2
+1 | General Introduction | 20 | Cell; Skin; Blood and lymph
+2 | Systems of the body | 45 | Digestion; Circulation; Excretion; Respiration; Endocrine system; General metabolism
+3 | Neuro-physiology | 20 | Neuron and action potential; Motor units; Reflex and synapse; Supraspinal control; Cerebellum and basal ganglia; Autonomic nervous system; Somatic sensation; Pain; Special senses
+4 | Muscle Physiology | 15 | Structure and function of skeletal and cardiac muscle; Chemical processes; Contraction
+5 | Exercise and Work | 20 | Neuromuscular activity; Circulatory and respiratory response; Metabolic and environmental aspects; Effects of training, fatigue and recovery; Fitness and health
+= Y1-3
+1 | Biophysics | 2 | 
+2 | Cell | 2 | 
+3 | Carbohydrates | 2 | 
+4 | Lipids | 2 | 
+5 | Proteins | 2 | 
+6 | Nucleic acid | 3 | 
+7 | Enzymes | 2 | 
+8 | Vitamins | 3 | 
+9 | Bioenergetics | 3 | 
+10 | Carbohydrate metabolism | 4 | 
+11 | Lipid metabolism | 4 | 
+12 | Protein metabolism | 4 | 
+13 | Water and electrolyte | 3 | 
+14 | Nutrition | 5 | 
+15 | Connective tissue | 2 | 
+16 | Nerve tissue | 2 | 
+17 | Hormones | 3 | 
+18 | Isotopes | 2 | 
+= Y1-4
+1 | Introduction and Movements | 40 | Principles and assessment; Fundamental and derived positions; Analysis of joint motion; Active, passive, active assisted and resisted movement; Suspension therapy
+2 | Manual Muscle Testing | 15 | 
+3 | Goniometry | 15 | 
+4 | Soft Tissue Manipulation | 20 | History; Physiological effects; Effleurage; Petrissage; Friction; Tapotement; Indications and contraindications
+5 | Relaxation and Therapeutic Gymnasium | 10 | 
+= Y1-5
+1 | Fundamentals of Electrotherapy and Electro Physiology | 15 | Properties of matter; Static and current electricity; Ohm's law; Semiconductors; Capacitance; Electromagnetic induction; Sound, light and the electromagnetic spectrum; Electrode tissue interface; Dangers and safety; Action potential
+2 | Therapeutic currents | 55 | Faradic current; Foot and hand bath; Faradism under pressure; Interrupted direct current; Galvanic current; HVPGS; Functional electrical stimulation; Iontophoresis; Diadynamic and sinusoidal currents; TENS; Electro-diagnostic tests and S-D curve
+3 | Actinotherapy, Superficial Heat, Cryotherapy | 30 | Infra-red; Ultraviolet; Paraffin wax bath; Moist heat; Contrast bath; Heating pads; Whirlpool bath; Fluidotherapy; Cryotherapy
+= Y1-6
+1 | Healthcare delivery system in India |  | Primary, secondary and tertiary care; Community participation; National Health Mission; National Health Policy
+2 | National Health Programmes |  | 
+3 | AYUSH systems |  | 
+4 | Yoga |  | 
+5 | English communication skill |  | Grammar; Conversations and presentations; Letters, e-mails and reports; Case study; Principles of communication; Types and process of communication; Therapeutic communication; Patient education
+= Y1-7
+1 | Computer Applications |  | Hardware and software; Operating systems; MS Word; Excel; PowerPoint; Multimedia; Web searching for literature
+= Y2-1
+1 | Therapeutic Exercise | 50 | Aerobic and anaerobic exercise; Stretching; Assessment; Muscle insufficiency; Neuromuscular incoordination; Functional re-education
+2 | Posture, Balance, Gait | 30 | Normal and abnormal posture; Static and dynamic balance; Gait and its deviations; Walking aids
+3 | Hydrotherapy | 10 | 
+4 | Special Techniques | 60 | Joint mobility; Maitland and Kaltenborn mobilization; Proprioceptive neuromuscular facilitation; Traction; Breathing exercises; Postural drainage; Group therapy; Exercises for the normal person
+= Y2-2
+1 | Interferential therapy and Russian current | 20 | Interferential therapy; Russian current; Rebox current
+2 | Shortwave and microwave diathermy | 30 | Short wave diathermy; Pulsed shortwave; Long wave; Micro wave diathermy
+3 | LASER, ultrasonic and shock wave therapy | 20 | LASER; Ultrasonic therapy; Phonophoresis; Extracorporeal shock wave therapy
+4 | Pneumatic compression and mechanical traction | 15 | Intermittent pneumatic compression; Mechanical traction
+5 | EMG, nerve conduction studies and biofeedback | 15 | EMG; Nerve conduction studies; Biofeedback
+= Y2-3
+1 | Mechanics | 10 | Forces; Newton's laws; Centre of gravity; Stability
+2 | Joint Structure and Function | 20 | Joint design; Tissues; Classification; Kinematic chains and range of motion
+3 | Muscle Structure and Function | 15 | 
+4 | Biomechanics of Complexes |  | Vertebral column; Shoulder; Elbow; Wrist and hand; Temporomandibular joint; Hip; Knee; Ankle
+5 | Posture and Gait | 30 | 
+6 | Ergonomics | 10 | 
+= Y2-4
+1 | General Psychology |  | Definition; Heredity and environment; Learning; Memory; Perception; Emotion; Motivation; Intelligence; Personality
+2 | Child Psychology |  | 
+3 | Industrial Psychology |  | Human engineering; Decision making; Stress; Work culture; Guidance and counselling
+4 | Rehabilitation Psychology |  | 
+5 | Sociology |  | Introduction; Sociology and health; Socialization; Social groups; Family; Culture; Caste system; Social control; Social problems; Social security
+= Y2-5
+1 | General Pathology |  | Cell injury; Inflammation; Repair; Fluid and haemodynamic derangements; Immunity; Neoplasia; Nutritional disorders
+2 | Systemic Pathology |  | Blood; Blood vessels; Heart; Respiratory system; Joints; Bone; Muscles; Nervous system
+3 | Microbiology |  | Classification; Infection; Prevention, disinfection and sterilization; Outline of infectious diseases
+4 | Pharmacology |  | General pharmacology; Autonomic nervous system; Central and peripheral nervous system; Cardiovascular system; Respiratory system; Antibiotics; Hormones; Gastrointestinal system; Immunomodulators; Vitamin D, calcium and iron; Heavy metals; Muscle relaxants
+= Y3-1
+1 | Introduction and principles of operative treatment |  | Orthopaedic terminology and investigations; Arthrodesis; Arthroplasty; Osteotomy; Bone grafting; Tendon transfers; Arthroscopy
+2 | Sprains, muscle strains and sports injuries |  | 
+3 | Fractures and dislocations |  | General principles; Upper limb; Lower limb; Spine; Recurrent dislocations
+4 | Amputations |  | 
+5 | Bone and joint infections |  | Septic arthritis; Osteomyelitis; Tuberculosis
+6 | Bone and joint tumours |  | Osteoma; Osteosarcoma; Osteoclastoma; Ewing's sarcoma; Multiple myeloma
+7 | Chronic arthritis |  | Rheumatoid arthritis; Osteoarthritis; Ankylosing spondylitis
+8 | Neck and back pain and soft tissue conditions |  | Painful arc syndrome; Tendinitis; Fasciitis; Spasmodic torticollis
+9 | Spinal and other deformities |  | Scoliosis; Kyphosis and lordosis; Cervical rib; Acquired deformities of the limbs
+10 | Poliomyelitis |  | Pathology and prevention; Residual paralysis and orthosis; Muscle transfers and corrective surgery
+11 | Congenital deformities |  | Congenital talipes equinovarus; Congenital dislocation of the hip; Flat foot and vertical talus; Limb deficiency; Meningomyelocele; Arthrogryposis multiplex congenita; Osteogenesis imperfecta
+12 | Peripheral nerve injuries |  | Radial, median and ulnar nerve lesions; Sciatic and lateral popliteal lesions; Brachial plexus injuries
+13 | Hand injuries |  | Skin and soft tissue injury; Tendon injury; Bone and joint injury
+14 | Leprosy |  | Neuritis; Muscle paralysis; Trophic ulceration; Deformities of hand and feet
+= Y3-2
+1 | General Medicine |  | Respiratory diseases; Gastrointestinal and hepato-biliary diseases; Diseases of the kidney; Haematological diseases; Endocrine and metabolic diseases; Nutritional diseases; Connective tissue diseases; Infectious diseases; Environmental factors and poisons
+2 | Cardiology |  | Coronary circulation; Rheumatic fever; Valvular heart disease; Ischaemic heart disease; Hypertension; Congestive heart failure; Peripheral vascular disease and deep vein thrombosis; Arrhythmias
+3 | Paediatrics |  | Growth and development; High-risk pregnancy; Neonatal and maternal infections; Community programmes and immunization; Cerebral palsy; Muscular dystrophy; Spina bifida; Still's disease; Acute CNS infection; Normal diet; Lung infections; Distress syndrome
+= Y3-3
+1 | General Surgery |  | Principles, anaesthesia and blood transfusion; Pre-operative and post-operative complications; Wounds and burns; Abdominal surgery; Role of physiotherapy
+2 | Cardiothoracic Surgery |  | 
+3 | Plastic Surgery |  | Burns; Skin grafts and flaps; Tendon transfer; Hand surgery
+4 | Obstetrics and Gynaecology |  | Pelvic floor; Menstrual cycle; Pregnancy and labour; Menopause; Maternal physiology; Complications of childbirth; Birth control; Hysterectomy
+= Y3-4
+1 | Neurology |  | Assessment; Cerebrovascular disease and hemiplegia; Infections of the nervous system; Head and spine injury, paraplegia; Parkinsonism; Multiple sclerosis; Amyotrophic lateral sclerosis; Peripheral nerves and Guillain-Barre syndrome; Myasthenia gravis; Muscle diseases; Dementia; Cerebral palsy; Spondylosis and disc prolapse; Intracranial tumours
+2 | Neurosurgery |  | Cranial and spinal trauma; Neurosurgical intensive care; Brain tumours and cord compression; Minimally invasive surgery; Developmental anomalies; Peripheral nerve injury; Degenerative spine; Pain syndrome
+= Y3-5
+1 | Assessment and evaluation |  | Importance and types of assessment; Subjective examination; Communication; Examination of joints, muscles, blood vessels and nerves; Clinical reasoning; Clinical decision making; Difference between assessment and evaluation
+2 | Regional physical assessment |  | Cervical spine and temporomandibular joint; Thoracic spine and rib cage; Lumbar spine and pelvis; Shoulder; Elbow and forearm; Wrist and hand; Hip; Knee; Ankle and foot
+3 | Schools of thought in musculoskeletal physiotherapy |  | Maitland concept; McKenzie concept; Cyriax concept; Mulligan concept; Neural mobilization
+4 | Approaches of neurological physiotherapy |  | Bobath and NDT; Motor relearning process; Rood's approach; Brunnstrom's movement therapy
+5 | Assessment of integrated human functions |  | Sensory examination; Motor examination; Coordination; Balance; Gait and locomotion; Posture; Activities of daily living, Barthel index and FIM; Pain assessment
+6 | Ergonomics and Occupational Health |  | Definition, types and importance; Common workplace problems and ergonomic solutions; Work-related musculoskeletal disorders; Anthropometry
+= Y3-6
+1 | Research Methodology: introduction | 15 | Importance of research in clinical practice; Ethical issues and informed consent; Structure of a research proposal; Types of research; Study design
+2 | Research Methodology: question and measurement | 15 | Research question and literature review; Measurement, reliability and validity; Types of sampling; Types of hypothesis; Types of variables
+3 | Biostatistics | 20 | Descriptive statistics; Parametric and non-parametric tests; Comparison of means and t-tests; Analysis of variance; Multiple comparisons; Non-parametric statistics; Correlations; Statistical tools and programs
+= Y4-1
+1 | Principles of operative treatment |  | Arthrodesis; Arthroplasty; Osteotomy; Bone grafting; Tendon transfers; Arthroscopy
+2 | Sprains and muscle strains |  | Tennis elbow and golfer's elbow; De Quervain's disease; Trigger finger; Carpal tunnel syndrome; Plantar fasciitis
+3 | Sports injuries |  | Sports medicine team and model; Acute and overuse injuries; Principles of injury prevention; Principles of diagnosis; Physiotherapy treatment of sports injuries
+4 | Fractures and dislocations |  | Types of fractures; Signs and symptoms; Principles of management; Prevention and treatment of complications; Fracture healing
+5 | Upper limb fractures and dislocations |  | 
+6 | Lower limb fractures and dislocations |  | 
+7 | Spinal fractures and dislocations |  | 
+8 | Recurrent dislocations |  | Shoulder; Patella
+9 | Amputations |  | Classification and indications; Pre-operative, operative and prosthetic management; Prevention and treatment of complications
+10 | Bone and joint infections |  | Septic arthritis; Osteomyelitis; Tuberculosis
+11 | Bone and joint tumours |  | 
+12 | Chronic arthritis |  | Rheumatoid arthritis; Osteoarthritis; Ankylosing spondylitis
+13 | Neck and back pain and soft tissue conditions |  | Painful arc syndrome; Tendinitis; Fasciitis; Spasmodic torticollis
+14 | Spinal and other deformities |  | Scoliosis; Kyphosis and lordosis; Cervical rib; Acquired deformities of the limbs
+15 | Congenital deformities |  | Congenital talipes equinovarus; Congenital dislocation of the hip; Flat foot and vertical talus; Limb deficiency
+16 | Hand injuries |  | Skin and soft tissue injury; Tendon injury; Bone and joint injury
+= Y4-2
+1 | Investigations and tests | 6 | Exercise tolerance testing; Radiographs; Pulmonary function test; Arterial blood gas; ECG; Haematological and biochemical tests
+2 | Physiotherapy techniques to increase lung volume | 3 | Controlled mobilization and positioning; Breathing exercises; Neurophysiological facilitation of respiration; Incentive spirometry, CPAP and IPPB
+3 | Physiotherapy techniques to decrease the work of breathing | 3 | Balance between energy supply and demand; Positioning; Breathing re-education; IPPB, CPAP and BiPAP
+4 | Physiotherapy techniques to clear secretions | 3 | Hydration, humidification and nebulisation; Postural drainage; Percussion, vibration and shaking; ACBT and autogenic drainage; PEP, flutter and IPPB; Cough and huff; Nasopharyngeal suctioning
+5 | Abdominal surgery and others | 15 | Gastrectomy; Appendicectomy; Cholecystectomy; Colostomy; Herniorrhaphy and hernioplasty; Nephrectomy; Mastectomy; Prostatectomy
+6 | Cardiothoracic surgery | 20 | Incisions, drainage tubes and bottles; Ventilators and weaning; Pulmonary rehabilitation; Thoracotomy, lobectomy and pneumonectomy; Atelectasis and pneumothorax; Cardiac rehabilitation; Angiography and angioplasty; Open-heart surgery, CABG and valve replacement
+7 | Introduction to ICU | 5 | Bronchial hygiene; Continuous monitoring of the patient
+8 | Plastic surgery | 15 | Burns and their physiotherapy; Skin grafting and skin flaps; Physiotherapy after reconstructive surgery
+9 | Management of wound ulcers | 5 | Care of wounds and ulcers; Care of surgical scars; Healing of wounds, keloids and scar tissue mobilization
+10 | Obstetrics and Gynaecology | 15 | Hysterectomy; Prolapsed uterus; Antenatal and postnatal care; Caesarean section and diastasis recti; Complications of childbirth; Pelvic floor muscle re-education
+11 | Physiotherapy assessment and management of incontinence | 5 | 
+12 | Physiotherapeutic management of peripheral vascular disease | 5 | 
+= Y4-3
+1 | General Medicine |  | Inflammation; Oedema; Common conditions of the skin; Deficiency diseases; Carcinoma
+2 | Respiratory conditions |  | Mechanism of normal respiration; Respiratory rehabilitation; Cardio-respiratory examination and chest physiotherapy; Respiratory devices; Investigative procedures; Critical care units; Mechanical ventilation; Cardiopulmonary resuscitation; Obstructive disorders; Restrictive disorders; Tuberculosis, lung abscess and ARDS; Respiratory failure; Chest wall deformities
+3 | Cardiovascular conditions |  | Anatomy and physiology of the cardiovascular system; Cardiac rehabilitation; Investigative procedures; Thrombosis and embolism; Buerger's disease; Myocardial infarction; Congestive cardiac failure; Hypertension; Aneurysm; Cardiomyopathy
+4 | Paediatrics |  | Examination and assessment of a paediatric patient; Congenital heart disease; Nutritional, metabolic and vitamin deficiency disorders
+= Y4-4
+1 | Physiotherapy in Adult Neurology |  | Neurological assessment and outcome measures; Cerebrovascular accidents; Multiple sclerosis; Extrapyramidal movement disorders; Cerebellar, sensory and congenital ataxia; Infectious diseases of the nervous system; Peripheral neuropathy; Disorders of muscle; Motor neuron disease; Disorders of the spinal cord; Nerve injuries; Benign paroxysmal positional vertigo
+2 | Physiotherapy in Paediatric Neurology |  | High risk infants; Cerebral palsy; Down syndrome; Spina bifida; Hydrocephalus and microcephalus; ADHD and autism; Delayed milestones; Muscular dystrophy; Meningitis and encephalitis; Paediatric assessment
+3 | Physiotherapy in Psychosomatic disorders |  | Psychosis; Dementia; Alzheimer's disease
+4 | Physiotherapy in Neurosurgery |  | Neurosurgical assessment and investigations; Brain injury; Spinal cord injury; Peripheral nerve injury
+= Y4-5
+1 | Physiotherapy Ethics | 20 | History of physiotherapy; Philosophy; Major ethical principles; Rules of professional conduct; Scope of practice; Relationships with patients and colleagues; Sale of goods; Personnel and professional standards
+2 | Physiotherapy Administration | 10 | Responsibility and confidentiality; Provision of services and advertising; Licensing, accreditation and education standards; Laws and legal concepts; Consumer Protection Act; Liability and documentation
+3 | Principles of Rehabilitation: framework | 20 | RPD Act and models of rehabilitation; Epidemiology of disability; Prevention of disability; Community based and institutional rehabilitation; Statutory provisions; Role of NGOs; Administration and finance
+4 | Orthotics, prosthetics and wheelchairs | 15 | Principles of orthotics; Fabrication of simple splints; Principles of prosthetics; Wheelchairs
+5 | Communication, vocation and nursing | 10 | Mechanisms of speech and hearing; Disorders of speech and hearing; Vocational problems; Rehabilitation nursing
+6 | Rehabilitation of the mentally subnormal | 10 | Identification, assessment and classification; Principles of management and prevention; Vocational training and home education
+7 | Activities of Daily Living | 15 | Definition, scope and importance; Wheelchair, bed and transfer activities; Locomotor and self care activities
+8 | Health and community | 20 | Health programmes in India; Demography and family planning; Nutrition and health; Environment and health; Hospital waste management; Disaster management; Mental health; Health education; Geriatrics

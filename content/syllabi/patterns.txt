@@ -42,3 +42,18 @@ Group B | 8 | 8 | 5
 = wbsu-political-science | 50 |
 Short | 5 | 4 | 2
 Long | 10 | 8 | 4
+
+= bku-philosophy | 40 |
+Short | 2 | 8 | 5
+Medium | 5 | 6 | 4
+Long | 10 | 2 | 1
+
+= bku-sanskrit | 40 |
+Short | 2 | 7 | 5
+Medium | 5 | 7 | 4
+Long | 10 | 3 | 1
+
+= hs-medical-microbiology | 40 |
+Short | 2 | 6 | 4
+Medium | 4 | 6 | 4
+Long | 8 | 3 | 2

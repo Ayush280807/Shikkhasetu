@@ -6,13 +6,13 @@ ShikkhaSetu ("bridge of learning") gives university students of West Bengal, sta
 
 ## Scope of the pilot
 
-| Area       | Decision                                                                                                                                                                                                                      |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| University | All 62 universities of West Bengal are listed. MAKAUT, Calcutta, Kalyani and West Bengal State University have syllabi. Others are added in the admin area without new code. See [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md) |
-| Programmes | All 36 B.Tech streams in MAKAUT's published course lists, and 73 honours courses of the three others, by admission year                                                                                                       |
-| Subjects   | 4,050 papers, almost all with important questions. Units and topics for 1,417 papers, three of them at MAKAUT                                                                                                                 |
-| Languages  | The tutor answers in English, Bengali and Hindi, and understands mixed messages. Menus are in English                                                                                                                         |
-| Age        | 18 or over. This is a starting policy, not a permanent limit                                                                                                                                                                  |
+| Area       | Decision                                                                                                                                                                             |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| University | All 62 universities of West Bengal are listed. MAKAUT and 5 others have syllabi. More are added in the admin area without new code. See [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md) |
+| Programmes | All 36 B.Tech streams in MAKAUT's published course lists, and 112 courses of the others, by admission year                                                                           |
+| Subjects   | 4,902 papers, almost all with important questions. Units and topics for 2,204 papers, 3 of them at MAKAUT                                                                            |
+| Languages  | The tutor answers in English, Bengali and Hindi, and understands mixed messages. Menus are in English                                                                                |
+| Age        | 18 or over. This is a starting policy, not a permanent limit                                                                                                                         |
 
 ## Principles
 

@@ -14,7 +14,7 @@ import { OfficialPattern } from './OfficialPattern'
 import {
   type ExamPattern,
   isChecked,
-  paperNote,
+  usePaperNote,
   practiceLink,
   type Subject,
   type SyllabusVersion,
@@ -76,6 +76,7 @@ function AddSubject() {
 export function SubjectsPage() {
   const subjects = useMySubjects()
   const enrolment = useEnrolment()
+  const paperNote = usePaperNote()
   const hasSyllabus = Boolean(enrolment.data?.version)
   return (
     <Page
@@ -193,6 +194,7 @@ export function SubjectPage() {
           .order('title'),
       ),
   })
+  const paperNote = usePaperNote()
   return (
     <Loaded query={subject}>
       {(data) => (

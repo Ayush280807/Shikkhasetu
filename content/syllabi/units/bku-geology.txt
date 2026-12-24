@@ -1,0 +1,180 @@
+# Units and topics of the papers of bku-geology. See ../README.md for the format.
+
+= S/GEL/101/MJC-1
+1 | Introduction to Earth System Science | 8 | General characteristics and origin of the Universe; Solar System and its planets; Terrestrial and jovian planets; Meteorites and Asteroids; Earth in the solar system; Origin; Size; Shape; Mass; Density
+2 | Solid Earth and associated spheres | 15 | Internal structure of the Earth; Crust; Mantle and core; Major and minor discontinuities in the Earth; Seismic wave velocity inside the Earth; Layering of the Earth based on rheological properties of earth material; Lithosphere; Asthenosphere; Mesosphere and centrosphere; Convection in Earth's core and mantle
+3 | Earth's processes | 10 | Surface processes; Weathering; Erosion; Mass wasting and deposition; Endogenic and exogenic processes; Geological action of river; Wind and glacier; Geomorphological features of Earth; Concept of geoid; Topography
+4 | Tectonics and magmatism in the Earth | 15 | Elementary idea of the concept of continental drift; Sea-floor spreading and plate tectonics; Concept of plates and plate boundaries; Definition of important geodynamic elements of the Earth e; Mid Oceanic Ridges (MOR); Trenches; Transform faults; Island arcs; Volcanic islands; Oceanic plateau
+5 | Earth's Resources | 5 | Brief introduction of minerals and rocks of economic importance; Fossil fuel and nuclear fuel
+6 | Understanding the past histories from geologic records | 7 | Brief history of development of concepts of Plutonism and Neptunism; Stratigraphy; Definition and scope; Fundamental laws of stratigraphy; Concept of uniformitarianism; Laws of superposition and faunal succession Geological time scale; Absolute and relative time in geology; Preliminary concept of geochronology and its application in geological studies
+
+= S/GEL/201/MJC-2
+1 | Crystallography ] | 10 | Concept of crystalline and amorphous matter; Definition of crystal; Crystal faces and edges; Form and zone; Elementary ideas about crystal morphology in relation to internal structures; Crystal lattice and concept of space group; Classification of crystals into crystal systems and classes; Stereographic projection of crystal faces; Symmetry elements and forms; Hermann Mauguin notation
+2 | Atomic arrangements and Mineralogical structure | 10 | Atomic arrangements; FCC and HCP; Ionic radius and coordination; Pauling's rules; Solid solution; Substitution principles; Goldschmidt's rule of substitution of elements; Partitioning of elements between coexisting phases; Brief idea about isomorphism; Polymorphism and pseudomorphism
+3 | Rock forming minerals | 10 | Minerals; Oxides; Carbonates; Sulphides; Sulphates and phosphates; Silicate structures and its classification; Structural formula; Members of the mineral groups; Structure
+4 | Optical Mineralogy | 15 | Optical behaviour of crystals; Isotropic and anisotropic minerals; Uniaxial and biaxial minerals; Relation between crystallographic and optic axes of crystals; Optical microscope; Nicol prism and its principle of construction; Polaroid in microscope; Refractive index/indices of minerals; Pleochroism and pleochroic scheme; Interference and interference colour
+
+= S/GEL/301/MJC-3
+1 | Basic concepts | 15 | Introduction to properties of elements; Periodic table; Chemical bonding; States of matter and atomic environment of elements; Cosmic abundance of elements; Geochemical classification of elements; Major elements; Minor elements and trace elements; Chemistry of common meteorites
+2 | Layered structure of Earth and geochemistry | 15 | Bulk composition of the Earth; Composition of crust; Continental and oceanic crust; Composition of mantle; Depleted; Enriched and fertile mantle; Composition of core; Radiogenic and stable isotopes in Earth materials; Isotopic and elemental fractionation; General principles of radiometric dating of rocks and minerals
+3 | Element transport | 10 | Advection and diffusion; Aqueous geochemistry; Basic concepts on Eh; PH and their relations
+4 | Geochemistry of solid Earth | 10 | Geochemical variability of magma and its products; Geochemical substitutions for elements; Compatible and incompatible elements; Concept of partition coefficient (Kd)
+5 | Geochemical behaviour of selected elements | 5 | Silicon (Si); Aluminium (Al); Potassium (K); Sodium (Na); Calcium (Ca); Iron (Fe); Magnesium (Mg); Titanium (Ti)
+6 | Brief introduction to geochemical analytical techniques | 5 | Atomic Absorption Spectroscopy (AAS); Neutron Activation Analysis (NAA); X-ray Fluorescence (XRF); Inductively Coupled Plasma Emission Spectroscopy (ICPES)
+
+= S/GEL/302/MJC-4
+1 | Introduction | 5 | Diastrophic and non-diastrophic structures; Penetrative and nonpenetrative planar and linear structures; Spatial orientation of planes and lines; Trend; Strike; True dip; Apparent dip; Plunge and pitch; Uses of primary sedimentary and igneous structures in structural geology; Scale of structures
+2 | Stress and strain in rocks | 10 | Definition of stress and strain; Normal stress and Shear stress; Principal axes of stress; Strain; Longitudinal strain and shear strain; Sign convention of strain; Types of strain; Homogeneous and inhomogeneous strain; Rotational and irrotational strain; Finite and incremental strain
+3 | Folds | 15 | Different elements of folds; Structural elements of folds on a single layer and on multilayers; Qualitative description of fold geometry based; Sense of curvature; Plunge of fold axis; Geometry of axial plane of folds; Interlimb angle; Shape of the hinge; Folds with single
+
+= S/GEL/401/MJC-5
+1 | Introduction to igneous petrology | 5 | Concept of magma; Physical properties of magma; Comparison of igneous; Metamorphic and sedimentary domains; Principal modes of magma formation in the crust and upper mantle; Compositional aspects of igneous rocks; Whole-rock chemical composition; Mineralogical composition
+2 | Form and structure of igneous bodies | 5 | Classification of igneous bodies based; Place of crystallisation; Depth and temperature of country rocks; Sill; Dyke; Cone sheet; Ring dike; Vein; Laccolith; Lopolith
+3 | Texture and microstructure of igneous rocks | 15 | Primary and secondary igneous textures; Crystallinity; Granularity; Shapes and mutual relations of grains/crystals; Nucleation and growth of igneous minerals; Porphyritic; Poikilitic; Ophitic; Sub-ophitic
+4 | Classification of igneous rocks | 15 | Bases of classification of igneous rocks; Mineralogical; Textural; Chemical; Chemicomineralogical and associational; Norm and mode; Standard classification schemes; Hatch; Wells & Wells and IUGS; TAS diagram
+5 | Phase Diagrams and igneous processes | 15 | Lever rule; Phase rule and its application to eutectic; Peritectic and solid solution systems; Phase equilibria in the following binary and ternary systems; Petrogenetic significance; Diopside-anorthite; Forsterite-silica; Albite-anorthite; Albite-orthoclase; Diopsidealbite-anorthite
+6 | Petrogenesis of igneous rocks | 5 | Processes of magma-rise and emplacement; 'Room Problem'; Petrogenesis of granitoids; Basalt; Anorthosite; Lamproite and anorthosite; Magmas in different plate tectonic settings; Worldwide distribution of volcanoes; Igneous rocks in space and time
+
+= S/GEL/402/MJC-6
+1 | Introduction to sedimentology | 10 | Outline of sedimentation process; Definition of sediment; Origin of sediments; Mechanical and chemical weathering; Source rocks or provenance; Soil and paleosol
+2 | Sedimentary textures | 10 | Sedimentary texture; Clastic and nonclastic; Grain size scale; Textural parameters; Granulometry
+3 | Basic hydraulics, sedimentary structures and environments | 15 | Fluid flow; Laminar and turbulent flow; Subcritical; Critical and supercritical flows; Concept of mean flow velocity; Flow profile and flow separation; Particle entrainment; Transport and deposition; Bedform stability diagram; Mass flow
+4 | Sedimentary rocks | 15 | Siliciclastic rocks; Components and classification(s) of conglomerates and sandstones; General introduction to mudrocks; BIF and chert; Carbonate rocks; Controlling factors of carbonate deposition; Siliciclastic vs. carbonate sedimentation; Components and classifications of limestone; Dolomite; Dolomitisation
+5 | Diagenesis | 10 | Concepts of diagenesis; Stages of diagenesis; Diagenetic changes in sand and carbonate deposits
+
+= S/GEL/403/MJC-7
+1 | Introduction to metamorphic petrology | 10 | Definition of metamorphism as per IUGS-SCMR; Agents of Metamorphism; Temperature; Pressure; Deviatoric stress and fluids; Metamorphic grade; Metamorphic zones; Barrovian and Buchan metamorphisms; Metamorphic facies
+2 | Types of metamorphism | 5 | Classification of metamorphism based; Principal metamorphic agents; Geologic setting and plate tectonic setting
+3 | Structure and texture of metamorphic rocks | 10 | Processes of Deformation; Recovery and recrystallisation; Crystalloblastic series; Common textural terms; Textures of non-foliated rocks; Textures of dynamic metamorphism; Textures of regional metamorphism
+4 | Classification or nomenclature of metamorphic rocks | 10 | Introduction; Nomenclature of different metamorphic rocks; Foliated and lineated rocks; Nonfoliated and non-lineated rocks and high-strain rocks; Specific metamorphic rock types; Special terms used in nomenclature of metamorphic rocks
+5 | Metamorphic reactions | 5 | Phase transformation reactions; Exsolution reactions; Solid-solid net transfer reactions; Devolatilization reactions; Ion-exchange reactions; Oxidation-reduction reactions; Reactions involving dissolved species; Progressive and retrogressive metamorphism; Petrogenetic grid; Relationship between metamorphism and deformation
+6 | Stable mineral assemblages, phase rule and chemographic diagrams | 10 | Equilibrium mineral assemblages; Phase rule in metamorphic systems; Chemographic diagrams; AKF and AFM; Selection of appropriate compatibility diagram
+7 | Metamophism of some common precursor rocks | 5 | Mineralogical and textural changes of pelitic; Calcareous and mafic rocks during metamorphism; Brief idea of crustal anatexis; Migmatites and their origin
+8 | Metamorphic rock associations and plate tectonic settings | 5 | Regional occurrence and tectonic significance of metamorphic rocks; Along convergent plate margins
+
+= S/GEL/404/MJC-8
+1 | Scale of maps | 10 | Topographic and geographic maps of various scales; Topographic map indexing; Interpretation of topographic maps
+2 | Outcrop patterns of planes on topographic maps, V-rules | 30 | Outcrop patterns of planes on topographic maps; V-rules; Graphical methods to solve; True dip and apparent dip problems; Fold and fault-related problems
+3 | Stereographic projections of planes and lines for measuring true dip | 30 | Apparent dip; Pitch
+
+= S/GEL/501/MJC-9
+1 | Fossilization and fossil record | 5 | Fossilization; Definition of fossil; Fossilization processes and modes of preservation; Nature and importance of fossil record; Taphonomy; Different types of taphonomic filters
+2 | Taxonomy and systematics | 5 | Taxonomy; Concept of taxonomy and taxonomic hierarchy; Species concept with special
+3 | Evolution and history of life | 10 | Organic evolution interpreted from fossil record; Theories; Concepts of adaptation and variation; Natural selection; Doubtful organic traces of life during the Precambrian; Ediacaran fauna; Palaeozoic-Cambrian explosion of life; Plants; Appearance of angiosperm and gymnosperm; Appearance of fish
+4 | Invertebrates and vertebrates | 10 | Introduction to important invertebrate groups; Bivalvia; Gastropoda; Cephalopoda; Brachiopoda; Functional aspects; Brief introduction to trilobites and echinodermata; Origin of vertebrates and major steps in vertebrate evolution; Evolution of horse; Human evolution
+5 | Palaeobotany and ichnology | 5 | Gondwana flora; Introduction to ichnology
+6 | Application of fossils in stratigraphy | 10 | Biostratigraphy; Biozones; Index fossils; Stratigraphic correlation; Role of fossils in paleoenvironmental analysis; Palaeoclimatology and sequence stratigraphy; Paleoecology; Biotic interactions; Abiotic controlling factors; Application of trace fossils in palaeoecology
+
+= S/GEL/502/MJC-10
+1 | Igneous petrology lab | 40 | Study of important igneous rocks in hand specimen and thin section; Granite; Granodiorite; Diorite; Syenite; Nepheline syenite; Gabbro; Dolerite; Anorthosites; Dunite
+2 | Metamorphic petrology lab | 40 | Study of important metamorphic rocks in hand specimen and thin section; Slate; Phyllite; Schist; Gneiss; Amphibolite; Charnockite; Khondalite; Mafic granulite; Eclogite and marble
+3 | Sedimentology lab | 40 | Identification of sedimentary structures in hand specimen; Identification of diagenetic features; Particle size distribution and statistical analysis; Paleocurrent analysis; Data acquisition; Methodology and interpretation; Petrographic study of sedimentary rocks in hand specimens and in thin sections; Sandstone (quartz arenite, arkose, lithic arenite and greywacke) and limestone
+
+= S/GEL/503/MJC-11
+1 | Introduction | 15 | Continents and oceans; Continental and oceanic crust; Lithosphere and asthenosphere; Petrologic and seismic Moho; Earth's internal processes; Heat flow and geothermal gradient; Concept of plate; Hot spot; Hot spot traces and mantle plume
+2 | Continental drift | 10 | Continental positions in the past
+3 | Sea floor spreading | 5 | Palaeomagnetism; Palaeomagnetic time scale; Sea-floor spreading process and its evidences
+4 | Plate tectonics | 15 | Plate tectonics model and its evidences; Distribution of plates on the Earth; Macroand microplates; Physical character of plates; Plate boundaries; Character; Identification of plate boundaries; Plate tectonics and mantle convection; Movement of plates along their boundaries
+5 | Geodynamic elements | 5 | Volcanic arcs; Island arcs; Trenches; Accretionary prisms; Oceanic ridges; Transform faults
+6 | Plate motion | 5 | Driving mechanisms of plates; Supercontinents and their breakup and assembly; Wilson cycle
+7 | Neotectonics | 5 | Study of recent and ongoing tectonic activities; Earthquake; Crustal deformation; Formation of landscape
+
+= S/GEL/504/MJC-12
+1 | Introduction to Geomorphology | 5 |
+2 | Topographic variation on earth surface | 5 | Geoid; Topography; Hypsometry; Major morphological features of the earth surface
+
+= S/GEL/601/MJC-13
+1 | Principles of stratigraphy | 15 | Fundamental laws of stratigraphy; Concept of uniformitarianism; Laws of superposition; Faunal succession and their validity; Fundamentals of lithostratigraphy; Biostratigraphy and chronostratigraphy; Introduction to concepts of dynamic stratigraphy; Sequence stratigraphy; Seismic stratigraphy; Chemostratigraphy
+2 | Code of stratigraphic nomenclature | 5 | International Stratigraphic Code; Development of a standardized stratigraphic nomenclature; Concepts of stratotypes; Global Stratotype Section and Point (GSSP)
+3 | Facies concept in stratigraphy | 5 | Introduction to sedimentary facies; Walther's law of facies; Concept of paleogeographic reconstruction
+4 | Stratigraphic boundaries in India | 5 | Archaean-Proterozoic boundary; Precambrian-Cambrian boundary and their status in global perspective
+5 | Physiographic and tectonic subdivisions of India | 15 | Brief introduction to the physiographic and tectonic subdivisions of India; Distribution of Indian shields; Cratons and other Precambrian belts; Proterozoic basins of India
+6 | Geologic evolution of important Precambrian terrains | 15 | Study of Proterozoic supercontinent reconstructions; Evolution of Indian sub-continent; Geologic evolution with emphasis on sedimentation; Lithology; Magmatism; Structure; Metamorphism; Mineral deposit and geochronology of Dharwar; Aravalli; Bundelkhand
+
+= S/GEL/602/MJC-14
+1 | Stratigraphic boundaries | 15 | Phanerozoic time scale; Important Stratigraphic boundaries during Phanerozoic period in India; Permian-Triassic and Cretaceous-Tertiary boundaries
+2 | Phanerozoic successions in India | 25 | Study of important Palaeozoic successions in India with emphasis on succession; Lithology; Flora and fauna; Correlation and palaeoenvironment; Kashmir and its correlatives from Spiti and Zanskar in Extra-peninsular India; Stratigraphy; Structure; Coal and hydrocarbon potential of different Gondwana basins in peninsular India; Mesozoic stratigraphy of India; Such
+3 | Volcanic provinces of India and the intertrappeans | 10 | Deccan; Rajmahal and Sylhet Traps and important intertrappeans beds
+4 | Quaternary Geology | 10 | Principles of sub-division of Quaternary succession in India
+
+= S/GEL/603/MJC-15
+1 | Energy Resources | 5 | Different sources of energy; Global and Indian scenario of energy resources
+2 | Coal | 10 | Definition and origin; Grade and rank; Basic classification based on rank; Fundamentals of coal petrology; Lithotypes; Microlithotypes and macerals; Proximate and ultimate analyses; Seyler's and Indian classification of coal; Major coal basins of India
+3 | Coal as a fuel | 10 | Concept of clean coal technology; Coal Bed Methane (CBM); Underground coal gasification; Liquefaction of coal
+4 | Petroleum | 10 | Chemical composition and physical properties of crudes oil; Origin; Kerogen; Maturation; Biogenic and thermal effect
+5 | Petroleum system | 15 | Source rocks; Reservoir rocks; Cap Rocks; Migration; Entrapment; Traps; Structural; Stratigraphic; Combination and hydrodynamic; Plate tectonics and global distribution of hydrocarbon reserves
+6 | Nuclear fuels | 10 | Geochemistry and mineralogy of uranium and thorium; Modes of occurrence and Indian occurrences of uranium and thorium-bearing minerals; Radioactive waste management
+7 | Other fuels | 10 | Shale gas and Gas hydrate; Proper and optimal utilization of fuel keeping environment in mind
+
+= S/GEL/604/MJC-16
+1 | Fundamentals of ocean | 5 | Concept of land and ocean; Land-ocean distribution; Marine provinces; Plate tectonics and sea floor spreading; Ocean dynamics; Marine sediments; Sea-air interaction
+2 | Waves, Tides and Coasts | 10 | Ocean circulation; Waves and water dynamics; Ocean energy; Tides; Controlling factors; Equilibrium and dynamic theories; Coast; Beach; Shoreline
+3 | Oceanic currents | 5 | Oceanic circulation; Types and controlling factors
+4 | Marine Geology | 15 | Morphological and tectonic domains of the ocean floor; Mid oceanic ridge systems; Hydrothermal vents and seawater-basalt interaction; Modes and rates of sedimentation in the oceans; Nature of deep-sea sediments and processes regulating sedimentary composition
+5 | Marine Resources | 10 | Types of marine resources; Physical; Energy; Biological and non-extractive resources; Laws related to oceans
+6 | Marine Chemistry | 15 | Sea water chemistry; Major and minor constituents of sea water and their residence times; Processes controlling the composition of sea water; Dissolved gases in sea water; Interrelationships between ocean circulations; Primary productivity and chemical composition of the atmosphere and ocean; Marine pollution; Pathways of transfer of various pollutants and their fates in the sea
+
+= S/GEL/701/MJC-17
+1 | Introduction | 5 | Definitions; Protore; Gangue minerals; Assay; Tenor; Grade; Resource; Reserve; Critical and strategic minerals with Indian examples
+2 | Nature and morphology of ore deposits | 10 | Hypogene and supergene deposits; Epigenetic and syngenetic deposits; Hydrothermal deposits; Hypothermal; Epithermal; Mesothermal and telethermal deposits; Discordant orebodies; Regularly and irregularly shaped; Concordant orebodies; Igneous rock-hosted
+3 | Texture and structure of ore and gangue minerals | 5 | Open space filling; Replacement; Different types of wall rock alteration; Texture of assemblage of ore minerals; Alteration of ore minerals
+4 | Processes of formation of ore deposits | 15 | Internal processes; Magmatic concentration; Crystallisation and segregation; Hydrothermal; Metamorphism and contact metamorphism; Lateral secretion; Surface processes; Residual and mechanical concentration; Sedimentary precipitates; Secondary or supergene enrichment
+5 | Metallic and non-metallic mineral deposits of India | 10 | Geologic set up; Mode of occurrence; Mineralogy and genesis of iron ores in Singhbhum and Karnataka; Manganese ores in central India; Copper ores in Malanjkhand; Lead-zinc in Zawar area; Non-metallic and industrial rocks and minerals in India
+
+= S/GEL/702/MJC-18
+1 | Introduction and basic concepts | 5 | Scope of hydrogeology and its societal relevance; Hydrologic cycle; Precipitation; Evapotranspiration; Run-off; Infiltration; Vertical distribution of subsurface water; Genetic classification of groundwater; Water table and piezometric surface
+2 | Rock properties affecting groundwater flow | 12 | Definitions; Porosity; Void ratio; Permeability; Hydraulic conductivity; Transmissivity; Specific storage; Specific yield; Specific retention; Storativity
+3 | Groundwater flow | 15 | Darcy's law and its validity; Reynold's Number; Laminar and turbulent flow of groundwater; Measurement of hydraulic conductivity in laboratory; Constant head permeameter and falling (variable) head permeameter; Equations of groundwater flow-steady state and transient state; Flownet; Refraction of flowline
+4 | Well hydraulics and Groundwater exploration | 10 | Basic concepts on drawdown and specific capacity; Surface and subsurface techniques of groundwater exploration
+5 | Groundwater chemistry | 8 | Physical; Chemical and bacteriological properties of water and water quality; Groundwater sampling and preservation; Water quality standard (BIS, WHO); Elementary concept on groundwater pollution (natural and anthropogenic); Arsenic; Fluoride and nitrate; Sea water intrusion in coastal aquifers; Ghyben-Herzberg relation
+6 | Groundwater management | 8 | Recharge and discharge areas; Groundwater level fluctuations; Effects of climate change on groundwater; Basic concepts of water balance studies; Issues related to groundwater resources development and management; Rainwater harvesting and artificial recharge of groundwater; Groundwater budget; Groundwater provinces in India and West Bengal
+7 | Groundwater Modelling | 2 | Basic Concept of Groundwater modelling
+
+= S/GEL/703/MJC-19
+1 | Introduction | 5 | Prospecting and Exploration; Stages of exploration; Principal steps in extraction of mineral deposits; Exploration strategies; Area selection; Study of political; Sovereign and associated risks; Target generation on regional scale; Resource evaluation; Reserve identification
+2 | Mineral resources and reserves | 5 | Definition and types of mineral resources and mineral reserves; Mineral resources in industries; Historical perspective and present scenario; History of India's mineral sectors
+3 | Sampling | 10 | Pitting; Trenching; Channel and groove sampling; Sample preparation; Chemical analyses and representation of analytical data; Statistical analyses of sampling data; Mean; Median; Mode; Standard deviation and variance
+4 | Techniques of exploration | 20 | Geological exploration; Advantages and limitations of use of remote sensing in mineral exploration; Geochemical exploration; Geochemical environments and geochemical cycle; Geochemical dispersion; Pathfinder elements; Primary and secondary dispersion patterns; Conventional methods of geochemical exploration; Lithogeochemical; Pedogeochemical
+5 | Drilling and Logging | 5 | Core and non-core drilling; Planning of bore holes and location of boreholes on ground; Recovery of samples; Core recovery; Core logging and sampling
+6 | Reserve estimations and Errors | 5 | Principles of reserve estimation; Factors affecting reliability of reserve estimation; Cross-sectional area and Longitudinal-vertical section methods; Regular and irregular grid patterns; Statistics and error estimation
+7 | Mineral Resources and ore reserve classification | 5 | Conventional classification; Developed; Proved; Probable and possible; USGS / USBM resource classification; United nations framework classification (UNFC); Minerals (Evidence of Mineral Contents) Rules; Government of India
+8 | Outline of exploration techniques for specific minerals | 5 | Ferrous metals; Limestone; Coal; Coal bed methane (CBM) and petroleum
+
+= S/GEL/704/MJC-20
+1 | Introduction |  | Role of engineering geologists in planning; Design and construction of major man-made structural features; Role of engineering geology in civil constructions and mining; Underground structures; Geological factors influence engineering structures; Site investigation and characterization; Rock strength and failure criteria; Mechanical properties of rocks; Different types of laboratory tests to determine rock mechanical properties; Uniaxial and triaxial strength
+2 | Properties of construction and building materials |  | Significance of construction material; Properties of building materials; Physical properties; Compositions and structures of materials; Significance of building or dimension stone; Roofing and facing materials; Rock aggregates
+3 | Rock Quality Designation (RQD) |  | Mechanism and significance; Rock Structure Rating (RSR); Rock Mass Rating (RMR); Tunnelling Quality Index (Q); Classification based on RQD; Geological strength index (GSI)
+4 | Dams and Reservoirs |  | Definitions and purposes of dams and reservoirs; Geological conditions for the selection of dam and reservoir sites; Terminologies associated with dams; Types of dams; Masonry; Gravity; Buttress; Arch and earth dams; Indian examples; Components of a modern dam structure
+5 | Tunnel |  | Different parts of tunnel; Types of tunnel; Geological investigations for site selection for tunnel; Problems related to tunnelling; Factors effectıng excavatıon of rocks while tunnelling; Geological factors influence on tunnelling
+6 | Landslides and mass wasting |  | Slope stability; Factor of safety; Factors affecting Slope Stability; Types of failure; Different parts of landslide body; Causes and preventive measures landslides
+7 | Foundation treatments |  | Grouting; Rock bolting; Waterproofing; Reinforcement and other support mechanisms; Types of failure
+8 | Earthquakes |  | Causes and effects of earthquake; Mitigating of damage caused by Earthquake; Earthquake resistant design and construction; National building code
+
+= S/GEL/801/MJC-21
+1 | Introduction | 10 | Meaning; Approaches and significance of research; Research methods versus methodology; Research processes; Criteria of good research; Selection of research problem; Techniques involved in defining a research problem; Literature review; Purpose
+2 | Research design | 10 | Meaning and need of research design; Features of good design; Important concepts relating to research design; Different types of research design; Basic principles of experimental design; Important experimental design; General idea about patent application and patenting
+3 | Plagiarism and research ethics | 10 | Importance of plagiarism detection; Methods of plagiarism detection; Manual and automatic; Types of plagiarism; Research ethics; Respect for Intellectual Property; Plagiarism and the Indian context
+4 | Sampling, data collection and analysis | 15 | Types and sources of data; Primary and secondary data; Methods of collecting data; Concept of sampling and sampling methods; Sampling errors; Characteristics of good sample; Different types of sampling; Classification and tabulation of data; Representation of data; Graphs and charts
+5 | Computer application in research | 15 | Introduction to MS Excel; Features for statistical data analysis; Generating charts/graphs; Introduction to MS Word; Features and functions; Writing research report in MS Word; Authentic use of AI while writing research article; Making presentations in MS Power Point
+
+= S/GEL/802/MJC-22
+1 | Introduction | 10 | History and development of medical geology; Interaction between geological environments and human health; Few examples of studies of medical geology; Theoretical principles of medical geology; Goal; Task and significance of medical geology
+2 | Geological environment, bioavailability of trace elements and risk assessment | 20 | Basic features of geological environments; Biological classification of elements; Geochemobiological pathways; Characteristics of geological factors and their influence on human health; Biogeochemical interactions and nutrient anomalies; Anthropogenic degradation of geological environments; Bioaccumulation; Bioavailability; Risk assessment; Aspects of epidemiology in medical geology
+3 | Health issues arising from selected elements | 15 | Geological materials and processes; Excessiveness of arsenic with a few case studies in India; Iodine Deficiency Disorder (IDD); Deficiency and excessiveness of selenium; Toxicity effects of excess fluoride; Health effects of cadmium and radon gas; Geophagy; Geophagy among human; Geophagy among animals; Ingestion of geomaterials for human health-the medical concerns
+4 | Water and health | 10 | Medical impacts of water quality; Geogenic and anthropogenic contamination of groundwater; Water hardness in relation to human cardiovascular diseases and urinary stones; Radionuclides and deuterium/tritium ratio as causative factors for cancer; Geological controls on waterborne diseases; Assessment of water quality for public health
+5 | Techniques and tools used in medical geology | 5 | Geochemical sampling and analysis; Spectroscopy; X-ray analytical techniques; GIS applications in medical geology; Spatial mapping of disease distribution and geogenic hazards; Remediation and mitigation strategies; Environmental management and sustainable practices
+
+= S/GEL/803/MJC-23
+1 | Introduction | 10 | Aims; Objects and sub-divisions of climatology; Meteorology and climatology; Concept of Weather and Climate; Weather elements; Climatic controls; Climate and civilization; Effect of individual climatic elements on human life
+2 | Atmosphere | 15 | Layered structure of atmosphere; Modern views regarding the structure of atmosphere; Variation in air pressure and weather; Basic atmospheric pressure patterns; General characteristics of cyclones and anticyclones; Vertical and horizontal variation in air-pressure; Winds; Factors affecting wind motion; Wind observation and measurement; Earth's normal surface wind systems
+3 | Insolation, heat budget and temperature of atmosphere | 10 | Insolation and its distribution; Atmospheric depletion of solar radiation; Heat budget; Latitudinal heat balance; Processes of transfer of heat energy; Heating and cooling of atmosphere; Control of temperatures; Horizontal and vertical distribution of temperature; Seasonal distribution of temperature; Temperature inversion
+4 | Fog and clouds | 5 | Necessary conditions for condensation; Forms of condensation; Different classifications of fog and clouds; Fog dissipation processes; Distribution of fog; Clouds as an aid to weather forecasting
+5 | The monsoon | 10 | Monsoon-its different meanings; Economic importance of the monsoon; Different concepts of the origin of monsoon; Indian monsoon; Classical and recent theories of Indian monsoon; Seasonal changes in India; Pseudo-monsoon areas of the world; Climatic significance of monsoon; Different weather forecasting methods
+6 | Climate changes, orbital cyclicity and other controls on climate | 10 | Different climate classification schemes; Climatic types and their distribution; Reconstruction of past climates; Different theories of climate change; Milankovitch cycles and variability in the climate; Climatic changes through geologic time; Glacial-interglacial periods; Last Glacial Maximum (LGM); Pleistocene glacial-interglacial cycles
+
+= S/GEL/804/MJC-24
+1 | Introduction | 10 | Fundamental concepts of environmental geology; Human population growth; Sustainability; Earth as a system; Hazardous Earth processes; Scientific knowledge and values; Plate tectonics and environmental geology; Geology and biodiversity; Ecological restoration
+2 | Earth processes and natural hazards | 20 | Hazards; Disasters and natural processes; Human responses to hazards; Hazards related to population increase and land-use changes; Earthquake and related phenomena; Earthquake caused by human activities; Effects of earthquake; Earthquake risk and earthquake prediction; Response to earthquake hazards; Mitigation of earthquake
+3 | Resources and pollution | 15 | Water resources and water pollution; Future water management; Water and ecosystem; Emerging global water shortage; Mineral resources; Environmental impact of mineral development; Recycling of mineral resources; Minerals and sustainability; Geological impacts on environment related to energy resources; Soils
+4 | Global climate change | 10 | Tools for studying global climate change; Global warming; Causes and effects; CO2 increase in the present atmosphere; Levels of present and past atmospheric carbon-dioxides; Ozone depletion; Meaning and importance of carbon sequestration; Carbon sequestration processes; Biologic and geologic
+5 | Geology, society and the future | 5 | Geology and environmental health; Environmental impact analysis; Land-use and planning; Environmental legislations; Role of Geology for the sustainable future

@@ -203,14 +203,14 @@ export function FeaturesPage() {
           checked its questions.
         </li>
         <li>
-          Syllabi have been added for the B.Tech courses of MAKAUT and for many honours courses of
-          the University of Calcutta, the University of Kalyani and West Bengal State University.
-          For other courses you add your own subjects. An autonomous college can have its own
-          syllabus.
+          Syllabi have been added for the B.Tech courses of MAKAUT and for many courses of other
+          universities. The page Universities shows which ones. For other courses you add your own
+          subjects. An autonomous college can have its own syllabus.
         </li>
         <li>
-          Outside MAKAUT only the major papers are listed, with their units and topics where the
-          official document could be read. For MAKAUT only three CSE (AI & ML) subjects have units.
+          Of four-year courses outside MAKAUT only the major papers are listed. Units and topics are
+          there where the official document could be read. For MAKAUT only three CSE (AI & ML)
+          subjects have units.
         </li>
         <li>
           The tutor teaches from general knowledge wherever no document has been added, and it says

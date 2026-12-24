@@ -1,0 +1,356 @@
+# Bankura University: major papers of the four-year courses under NEP 2020.
+#
+# Source: https://www.bankurauniv.ac.in/get-page-details-sub-category-item/syllabus/u-g-/7 (read on
+# 25 December 2026). See README.md for the format. The letters after the codes of the B.B.A. electives
+# name their stream: MM marketing, FM finance, HRM human resources.
+
+university U-0772 | Bankura University | https://www.bankurauniv.ac.in/get-page-details-sub-category-item/syllabus/u-g-/7 | NEP 2020 curriculum | Curriculum and Credit Framework for Undergraduate Programmes under the National Education Policy 2020
+new bku-forestry; bku-microbiology; bku-nutrition; bku-physiology; bku-physical-education-and-sports; bku-music; bku-social-work; bku-bba
+
+= bku-botany | B.Sc. (Honours) | Botany | Botany | Life science | 2023 | bku-botany-1-8
+1 S/BOT/101/MJC-1 Phycology and Microbiology
+2 S/BOT/201/MJC-2 Mycology and Phytopathology
+3 S/BOT/301/MJC-3 Archegoniate and Palaeobotany; S/BOT/302/MJC-4 Biomolecules and Cell Biology
+4 S/BOT/401/MJC-5 Morphology and Anatomy of Angiosperms; S/BOT/402/MJC-6 Plant Ecology and Phytogeography; S/BOT/403/MJC-7 Genetics and Plant Breeding; S/BOT/404/MJC-8 Economic Botany and Pharmacognosy
+5 S/BOT/501/MJC-9 Plant Systematics; S/BOT/502/MJC-10 Molecular Biology; S/BOT/503/MJC-11 Reproductive Biology of Angiosperms; S/BOT/504/MJC-12 Plant Physiology
+6 S/BOT/601/MJC-13 Plant Metabolism; S/BOT/602/MJC-14 Plant Biotechnology; S/BOT/603/MJC-15 Industrial and Environmental Microbiology; S/BOT/604/MJC-16 Natural Resource Management
+7 S/BOT/701/MJC-17 Crop Science and Management; S/BOT/702/MJC-18 Analytical Technique in Plant Science; S/BOT/703/MJC-19 Research Methodology; S/BOT/704/MJC-20 Forestry and Ethnobotany
+8 S/BOT/801/MJC-21 Nursery and Gardening; S/BOT/802/MJC-22 Plant Defence and Immunology; S/BOT/803/MJC-23 Bioinformatics and Biostatistics; S/BOT/804/MJC-24 Stress Biology
+
+= bku-chemistry | B.Sc. (Honours) | Chemistry | Chemistry | Science | 2023 | bku-chemistry-1-6
+1 S/CHEM/101/MJC-1 Fundamentals of Chemistry I
+2 S/CHEM/201/MJC-2 Fundamentals of Chemistry II
+3 S/CHEM/301/MJC-3 Organic Chemistry I; S/CHEM/302/MJC-4 Physical Chemistry I
+4 S/CHEM/401/MJC-5 Inorganic Chemistry I; S/CHEM/402/MJC-6 Inorganic Chemistry II; S/CHEM/403/MJC-7 Organic Chemistry II; S/CHEM/404/MJC-8 Physical Chemistry II
+5 S/CHEM/501/MJC-9 Inorganic Chemistry III; S/CHEM/502/MJC-10 Organic Chemistry III; S/CHEM/503/MJC-11 Physical Chemistry III; S/CHEM/504/MJC-12 Analytical Chemistry
+6 S/CHEM/601/MJC-13 Inorganic Chemistry IV; S/CHEM/602/MJC-14 Organic Chemistry IV; S/CHEM/603/MJC-15 Physical Chemistry IV; S/CHEM/604/MJC-16 Polymer Chemistry
+= bku-chemistry | | | | | | bku-chemistry-7
+7 S/CHEM/701/MJC-17 Inorganic Chemistry V; S/CHEM/702/MJC-18 Organic Chemistry V; S/CHEM/703/MJC-19 Physical Chemistry V; S/CHEM/704/MJC-20 Green Chemistry
+
+= bku-computer-science | B.Sc. (Honours) | Computer Science | Computer Science | Science | 2023 | bku-computer-science-1-2
+1 CSC/101/MJC-01 Introduction to Programming with C
+2 CSC/201/MJC-02 Data Structure using C
+= bku-computer-science | | | | | | bku-computer-science-3-4
+3 CSC/301/MJC-03 Computer Organization and Architecture; CSC/302/MJC-04 Object Oriented Programming using Java
+4 CSC/401/MJC-05 Numerical Methods; CSC/402/MJC-06 Database Management Systems; CSC/403/MJC-07 Computer Networks; CSC/404/MJC-08 Operating System Concepts
+= bku-computer-science | | | | | | bku-computer-science-5-6
+5 CSC/501/MJC-09 Discrete Mathematics; CSC/502/MJC-10 Computer Graphics; CSC/503/MJC-11 Web Technologies; CSC/504/MJC-12 Software Engineering
+6 CSC/601/MJC-13 Design and Analysis of Algorithms; CSC/602/MJC-14 Theory of Computations; CSC/603/MJC-15 Information Security using Cryptography; CSC/604/MJC-16 Artificial Intelligence
+= bku-computer-science | | | | | | bku-computer-science-7
+7 CSC/701/MJC-17 Machine Learning; CSC/702/MJC-18 Compiler Design; CSC/703/MJC-19 Operations Research; CSC/704/MJC-20 Microprocessor
+
+= bku-economics | B.Sc. (Honours)+B.A. (Honours) | Economics | Economics | Social science | 2023 | bku-economics-1-2
+1 S/ECO/101/MJC-1 Introductory Economics
+2 S/ECO/201/MJC-2 Contemporary Indian Economy
+= bku-economics | | | | | | bku-economics-3-4
+3 S/ECO/301/MJC-3 Intermediate Microeconomics; S/ECO/302/MJC-4 Intermediate Macroeconomics
+4 S/ECO/401/MJC-5 International Economics; S/ECO/402/MJC-6 Mathematical Economics; S/ECO/403/MJC-7 Statistics-I; S/ECO/404/MJC-8 Development Economics-I
+= bku-economics | | | | | | bku-economics-5-6
+5 S/ECO/501/MJC-09 Mathematical Economics-II; S/ECO/502/MJC-10 Statistics-II; S/ECO/503/MJC-11 Public Economics; S/ECO/504/MJC-12 Money and Banking
+6 S/ECO/601/MJC-13 Basic Econometrics; S/ECO/602/MJC-14 Development Economics-II; S/ECO/603/MJC-15 Environmental Economics; S/ECO/604/MJC-16 Political Economy
+= bku-economics | | | | | | bku-economics-7
+7 S/ECO/701/MJC-17 Advanced Microeconomics; S/ECO/702/MJC-18 Decision Theory; S/ECO/703/MJC-19 Research Methodology; S/ECO/704/MJC-20 Social Economics
+
+= bku-electronics | B.Sc. (Honours) | Electronics | Electronics | Science | 2023 | bku-electronics-1-2
+1 S/ELE/101/MJC-1 Basic Circuit Theory and Network Analysis
+2 S/ELE/201/MJC-2 Mathematics Foundation for Electronics
+= bku-electronics | | | | | | bku-electronics-3-4
+3 S/ELE/301/MJC-3 Semiconductor Devices; S/ELE/302/MJC-4 Electronics Circuits
+4 S/ELE/401/MJC-5 Signals and Systems; S/ELE/402/MJC-6 Digital Electronics; S/ELE/403/MJC-7 C Programming and Data Structures; S/ELE/404/MJC-8 Operational Amplifiers and Applications
+= bku-electronics | | | | | | bku-electronics-5-6
+5 S/ELE/501/MJC-9 Microprocessor and Microcontrollers; S/ELE/502/MJC-10 Electromagnetics; S/ELE/503/MJE-11 Power Electronics; S/ELE/504/MJE-12 Electronic Instrumentation
+6 S/ELE/601/MJC-13 Communication Electronics; S/ELE/602/MJC-14 Photonics; S/ELE/603/MJE-15 Control Systems; S/ELE/604/MJE-16 Numerical Techniques
+= bku-electronics | | | | | | bku-electronics-7
+7 S/ELE/701/MJC-17 Transmission Lines, Antenna and Wave Propagation; S/ELE/702/MJC-18 Modern Communication Systems; S/ELE/703/MJC-19 Digital Signal Processing; S/ELE/704/MJC-20 Applied Physics
+
+= bku-environmental-science | B.Sc. (Honours) | Environmental Science | Environmental Science | Life science | 2023 | bku-environmental-science-1-6
+1 S/ENV/101/MJC-1 Earth and Earth Surface Processes
+2 S/ENV/201/MJC-2 Physics and Chemistry of Environment
+3 S/ENV/301/MJC-3 Water and Water Resources; S/ENV/302/MJC-4 Land and Soil Conservation and Management
+4 S/ENV/401/MJC-5 Ecology and Ecosystem; S/ENV/402/MJC-6 Environmental Biotechnology; S/ENV/403/MJC-7 Atmosphere and Global Climate Change; S/ENV/404/MJC-8 Systematics and Biogeography
+5 S/ENV/501/MJC-9 Urban Ecosystem; S/ENV/502/MJC-10 Environmental Legislation and Policy; S/ENV/503/DSE-1 Energy and Environment; S/ENV/504/DSE-2 Environmental Economics
+6 S/ENV/601/MJC-11 Biodiversity and Conservation; S/ENV/602/MJC-12 Organismal and Evolutionary Biology; S/ENV/603/DSE-3 Natural Hazards and Disaster Management; S/ENV/604/DSE-4 Solid Waste Management
+= bku-environmental-science | | | | | | bku-environmental-science-7
+7 S/ENV/701/MJC-17 Environmental Pollution and Human Health; S/ENV/702/MJC-18 Green Technologies; S/ENV/703/MJC-19 Environmental Statistics; S/ENV/704/MJC-20 Sustainable Development
+= bku-environmental-science | | | | | | bku-environmental-science-8
+8 S/ENV/801/MJC-21 Ecotoxicology and Environmental Health; S/ENV/802/MJC-22 Occupational Health and Environmental Safety; S/ENV/803/MJC-23 Contemporary Environmental Initiatives; S/ENV/804/MJC-24 Research Methodology
+
+= bku-forestry | B.Sc. (Honours) | Forestry | Forestry | Life science | 2024 | bku-forestry-1-2
+1 S/FST/101/MJC-1 Introduction to Forestry and Agroforestry
+2 S/FST/201/MJC-2 Silviculture
+= bku-forestry | | | | | | bku-forestry-3-6
+3 S/FST/301/MJC-3 Forest Measurements and Inventory; S/FST/302/MJC-4 Forest Plant Biology
+4 S/FST/401/MJC-5 Wood Anatomy and Identification; S/FST/402/MJC-6 Forest Ecology and Management; S/FST/403/MJC-7 Plant Physiology and Biochemistry; S/FST/404/MJC-8 Commercial Forest Products and NTFP
+5 S/FST/501/MJC-9 Forest Health and Protection; S/FST/502/MJC-10 Wood Science and Technology; S/FST/503/MJC-11 Fundamentals of Forest Genetics and Biotechnology; S/FST/504/MJC-12 Forest Logging and Ergonomics
+6 S/FST/601/MJC-13 Remote Sensing and GIS; S/FST/602/MJC-14 Forest Resource Management, Laws and Policies; S/FST/603/MJC-15 Wildlife and Rangeland Management; S/FST/604/MJC-16 Tree Improvement
+
+= bku-geography | B.Sc. (Honours)+B.A. (Honours) | Geography | Geography | Social science | 2023 | bku-geography-1-2
+1 S/GEO/101/MJC-1T Fundamentals of Physical Geography
+2 S/GEO/201/MJC-2T Fundamentals of Human Geography
+= bku-geography | | | | | | bku-geography-3-4
+3 S/GEO/301/MJC-3T Geomorphology; S/GEO/302/MJC-4P Statistical Methods in Geography
+4 S/GEO/401/MJC-5T Climatology; S/GEO/402/MJC-6T Soil and Biogeography; S/GEO/403/MJC-7P Cartographic Techniques in Geography; S/GEO/404/MJC-8P Map Interpretation in Geography
+= bku-geography | | | | | | bku-geography-5-6
+5 S/GEO/501/MJC-9T Hydrology and Oceanography; S/GEO/502/MJC-10T Geography of Economic Activities; S/GEO/503/MJC-11T Geography of India and West Bengal; S/GEO/504/MJC-12P Techniques in Environmental Geography
+6 S/GEO/601/MJC-13T Evolution of Geographical Thought; S/GEO/602/MJC-14T Cultural and Settlement Geography; S/GEO/603/MJC-15T Urban Geography; S/GEO/604/MJC-16P Remote Sensing Techniques
+= bku-geography | | | | | | bku-geography-7
+7 S/GEO/701/MJC-17T Population Geography; S/GEO/702/MJC-18T Geography of Tourism; S/GEO/703/MJC-19T Regional Planning and Rural Development; S/GEO/704/MJC-20P Research Methodology and Field Work
+= bku-geography | | | | | | bku-geography-5-6
+8 S/GEO/801/MJC-21T Disaster Management; S/GEO/802/MJC-22T Agricultural Geography; S/GEO/803/MJC-23T Medical Geography; S/GEO/804/MJC-24T Political Geography
+
+= bku-geology | B.Sc. (Honours) | Geology | Geology | Science | 2023 | bku-geology-1-2
+1 S/GEL/101/MJC-1 Earth System Science
+2 S/GEL/201/MJC-2 Mineral Science
+= bku-geology | | | | | | bku-geology-3-4
+3 S/GEL/301/MJC-3 Elements of Geochemistry; S/GEL/302/MJC-4 Structural Geology
+4 S/GEL/401/MJC-5 Igneous Petrology; S/GEL/402/MJC-6 Sedimentology; S/GEL/403/MJC-7 Metamorphic Petrology; S/GEL/404/MJC-8 Structural Geology Lab
+= bku-geology | | | | | | bku-geology-5-6
+5 S/GEL/501/MJC-9 Palaeontology; S/GEL/502/MJC-10 Petrology Lab; S/GEL/503/MJC-11 Geodynamics; S/GEL/504/MJC-12 Geomorphology, Remote Sensing and GIS
+6 S/GEL/601/MJC-13 Principles of Stratigraphy and Precambrian Stratigraphy of India; S/GEL/602/MJC-14 Phanerozoic Stratigraphy of India; S/GEL/603/MJC-15 Fuel Geology; S/GEL/604/MJC-16 Oceanography
+= bku-geology | | | | | | bku-geology-7
+7 S/GEL/701/MJC-17 Economic Geology; S/GEL/702/MJC-18 Hydrogeology; S/GEL/703/MJC-19 Exploration Geology; S/GEL/704/MJC-20 Engineering Geology
+= bku-geology | | | | | | bku-geology-8
+8 S/GEL/801/MJC-21 Research Methodology; S/GEL/802/MJC-22 Medical Geology; S/GEL/803/MJC-23 Climatology; S/GEL/804/MJC-24 Environmental Geology
+
+= bku-mathematics | B.Sc. (Honours) | Mathematics | Mathematics | Science | 2023 | bku-mathematics-1-2
+1 S/MTH/101/MJC-1 Calculus, Geometry and Vector Analysis
+2 S/MTH/201/MJC-2 Algebra
+= bku-mathematics | | | | | | bku-mathematics-3-4
+3 S/MTH/301/MJC-3 Analysis of Real Numbers and Real Functions; S/MTH/302/MJC-4 Ordinary Differential Equations
+4 S/MTH/401/MJC-5 Riemann Integration and Series of Functions; S/MTH/402/MJC-6 Group Theory; S/MTH/403/MJC-7 Multivariate Calculus; S/MTH/404/MJC-8 Mechanics
+= bku-mathematics | | | | | | bku-mathematics-5-6
+5 S/MTH/501/MJC-9 Ring Theory; S/MTH/502/MJC-10 Linear Algebra; S/MTH/503/MJC-11 Partial Differential Equations; S/MTH/504/MJC-12 Numerical Analysis
+6 S/MTH/601/MJC-13 Operations Research; S/MTH/602/MJC-14 Metric Spaces and Functional Analysis; S/MTH/603/MJC-15 Probability and Statistics; S/MTH/604/MJC-16 Complex Analysis
+= bku-mathematics | | | | | | bku-mathematics-7
+7 S/MTH/701/MJC-17 Advanced Real Analysis; S/MTH/702/MJC-18 Group Theory-II and Ring Theory-II; S/MTH/703/MJC-19 Integral Transforms and Integral Equations; S/MTH/704/MJC-20 Advanced Mechanics
+
+= bku-microbiology | B.Sc. (Honours) | Microbiology | Microbiology | Life science | 2023 | bku-microbiology-1-8
+1 S/MCB/101/MJC-1 Introduction to Microbiology and Microbial Diversity
+2 S/MCB/201/MJC-2 Bacteriology
+3 S/MCB/301/MJC-3 Biochemistry; S/MCB/302/MJC-4 Virology
+4 S/MCB/401/MJC-5 Microbial Physiology and Metabolism; S/MCB/402/MJC-6 Food and Dairy Microbiology; S/MCB/403/MJC-7 Environmental Microbiology; S/MCB/404/MJC-8 Bacterial Pathogenesis
+5 S/MCB/501/MJC-9 Molecular Biology; S/MCB/502/MJC-10 Fundamentals of Immunology; S/MCB/503/MJC-11 Instrumentation and Biotechniques; S/MCB/504/MJC-12 Fungal, Protozoan and Viral Pathogenesis
+6 S/MCB/601/MJC-13 Microbial Genetics; S/MCB/602/MJC-14 Extreme Microbiology; S/MCB/603/MJC-15 Advanced Immunology; S/MCB/604/MJC-16 Recombinant DNA Technology
+7 S/MCB/701/MJC-17 Traditional and Industrial Microbiology; S/MCB/702/MJC-18 Bioinformatics; S/MCB/703/MJC-19 Aquatic Microbiology; S/MCB/704/MJC-20 Research Methodology
+8 S/MCB/801/MJC-21 Cell Biology; S/MCB/802/MJC-22 Pharmaceutical Microbiology; S/MCB/803/MJC-23 Microbes in Sustainable Agriculture and Development; S/MCB/804/MJC-24 Infectious Diseases
+
+= bku-nutrition | B.Sc. (Honours) | Nutrition | Nutrition | Life science | 2023 | bku-nutrition-1-2
+1 S/NUT/101/MJC-1 Food Science and Basic Nutrition I
+2 S/NUT/201/MJC-2 Food Science and Basic Nutrition II
+= bku-nutrition | | | | | | bku-nutrition-3-4
+3 S/NUT/301/MJC-3 Human Nutrition; S/NUT/302/MJC-4 Human Physiology I
+4 S/NUT/401/MJC-5 Human Physiology II; S/NUT/402/MJC-6 Food Commodities; S/NUT/403/MJC-7 Community Nutrition; S/NUT/404/MJC-8 Food Safety and Sustainable Nutrition
+= bku-nutrition | | | | | | bku-nutrition-5-6
+5 S/NUT/501/MJC-9 Nutritional Biochemistry I; S/NUT/502/MJC-10 Diet Therapy I; S/NUT/503/MJC-11 Maternal and Child Nutrition; S/NUT/504/MJC-12 Public Health Nutrition
+6 S/NUT/601/MJC-13 Nutritional Biochemistry II; S/NUT/602/MJC-14 Diet Therapy II; S/NUT/603/MJC-15 Epidemiology; S/NUT/604/MJC-16 Food Microbiology
+= bku-nutrition | | | | | | bku-nutrition-7
+7 S/NUT/701/MJC-17 Inborn Errors of Metabolism and Food Allergies; S/NUT/702/MJC-18 Advanced Techniques in Food Technology; S/NUT/703/MJC-19 Research Methodology; S/NUT/704/MJC-20 Biostatistics
+= bku-nutrition | | | | | | bku-nutrition-8
+8 S/NUT/801/MJC-21 Food Toxicology; S/NUT/802/MJC-22 Nutraceuticals, Functional Foods and Nutrigenomics; S/NUT/803/MJC-23 Nutrition for Sports and Fitness; S/NUT/804/MJC-24 Advanced Nutrition and Dietetics
+
+= bku-physics | B.Sc. (Honours) | Physics | Physics | Science | 2023 | bku-physics-1-6
+1 S/PHS/101/MJC-1 Mechanics and General Properties of Matter
+2 S/PHS/201/MJC-2 Electricity and Magnetism
+3 S/PHS/301/MJC-3 Mathematical Physics-I; S/PHS/302/MJC-4 Waves and Oscillation
+4 S/PHS/401/MJC-5 Mathematical Physics-II; S/PHS/402/MJC-6 Heat and Thermodynamics; S/PHS/403/MJC-7 Classical Mechanics; S/PHS/404/MJC-8 Analog Electronics Systems and Applications
+5 S/PHS/501/MJC-9 Mathematical Physics-III; S/PHS/502/MJC-10 Quantum Mechanics-I; S/PHS/503/MJC-11 Digital Systems and Applications; S/PHS/504/MJC-12 Optics and Electromagnetic Theory
+6 S/PHS/601/MJC-13 Statistical Mechanics; S/PHS/602/MJC-14 Nuclear and Particle Physics; S/PHS/603/MJC-15 Solid State Physics; S/PHS/604/MJC-16 Quantum Mechanics-II
+= bku-physics | | | | | | bku-physics-7
+7 S/PHS/701/MJC-17 Advanced Quantum Mechanics; S/PHS/702/MJC-18 Molecular Spectroscopy; S/PHS/703/MJC-19 Advanced Classical Electrodynamics; S/PHS/704/MJC-20 Advanced Classical Mechanics
+
+= bku-physiology | B.Sc. (Honours) | Physiology | Physiology | Life science | 2023 | bku-physiology-1-6
+1 S/PHY/101/MJC-1 Cellular Basis of Physiology
+2 S/PHY/201/MJC-2 Circulating Body Fluids
+3 S/PHY/301/MJC-3 Biophysics and Enzymes; S/PHY/302/MJC-4 Chemistry of Biomolecules
+4 S/PHY/401/MJC-5 Nerve and Muscle Physiology; S/PHY/402/MJC-6 Cardiovascular and Respiratory Physiology; S/PHY/403/MJC-7 Gastrointestinal Physiology; S/PHY/404/MJC-8 Energy Balance and Metabolism
+5 S/PHY/501/MJC-9 Physiology of Nervous System; S/PHY/502/MJC-10 Special Senses; S/PHY/503/MJC-11 Microbiology and Immunology; S/PHY/504/MJC-12 Human Nutrition and Dietetics
+6 S/PHY/601/MJC-13 Endocrinology; S/PHY/602/MJC-14 Reproductive Physiology and Embryology; S/PHY/603/MJC-15 Excretory System and Body Temperature Regulation; S/PHY/604/MJC-16 Biostatistics and Computer Application
+= bku-physiology | | | | | | bku-physiology-7
+7 S/PHY/701/MJC-17 Ergonomics and Sports Physiology; S/PHY/702/MJC-18 Instrumentation; S/PHY/703/MJC-19 Genetics, Molecular Biology and Biotechnology; S/PHY/704/MJC-20 Research Methodology and Research Ethics
+= bku-physiology | | | | | | bku-physiology-1-6
+8 S/PHY/801/MJC-21 Social Physiology; S/PHY/802/MJC-22 Nanobiotechnology; S/PHY/803/MJC-23 Physiological Basis of Pharmacology and Toxicology; S/PHY/804/MJC-24 Environmental Physiology
+
+= bku-zoology | B.Sc. (Honours) | Zoology | Zoology | Life science | 2023 | bku-zoology-1-6
+1 S/ZOO/101/MJC-1 Nonchordate Diversity
+2 S/ZOO/201/MJC-2 Comparative Anatomy of Vertebrates
+3 S/ZOO/301/MJC-3 Ecology; S/ZOO/302/MJC-4 Fundamentals of Biochemistry
+4 S/ZOO/401/MJC-5 Cell Biology; S/ZOO/402/MJC-6 Animal Physiology: Life Sustaining System; S/ZOO/403/MJC-7 Developmental Biology; S/ZOO/404/MJC-8 Evolutionary Biology
+5 S/ZOO/501/MJC-9 Molecular Biology; S/ZOO/502/MJC-10 Genetics; S/ZOO/503/MJC-11 Chronobiology; S/ZOO/504/MJC-12 Endocrinology
+6 S/ZOO/601/MJC-13 Immunology; S/ZOO/602/MJC-14 Biology of Insecta; S/ZOO/603/MJC-15 Parasitology; S/ZOO/604/MJC-16 Microbiology
+= bku-zoology | | | | | | bku-zoology-7
+7 S/ZOO/701/MJC-17 Biotechnology and Bioinformatics; S/ZOO/702/MJC-18 Biostatistics and Biophysics; S/ZOO/703/MJC-19 Histology-Histochemistry; S/ZOO/704/MJC-20 Fish and Fisheries
+
+= bku-bengali | B.A. (Honours) | Bengali | Bengali | Arts | 2023 | bku-bengali-3-4
+1 A/BNG/101/MJC-1 প্রাচীন ও মধ্যযুগের বাংলা সাহিত্যের ইতিহাস
+2 A/BNG/201/MJC-2 আধুনিক যুগের বাংলা সাহিত্যের ইতিহাস
+3 A/BNG/301/MJC-3 মধ্যযুগের বাংলা সাহিত্য; A/BNG/302/MJC-4 সংস্কৃত ও ইংরেজি সাহিত্যের ইতিহাস, ছন্দ ও অলঙ্কার
+4 A/BNG/401/MJC-5 ভাষাবিজ্ঞান; A/BNG/402/MJC-6 ঊনিশ শতকের কাব্য ও নাটক; A/BNG/403/MJC-7 বাংলার লোকসংস্কৃতি; A/BNG/404/MJC-8 বাংলা জীবনী, পত্র ও ভ্রমণসাহিত্য
+= bku-bengali | | | | | | bku-bengali-5-6
+5 A/BNG/501/MJC-9 বাংলা গদ্য; A/BNG/502/MJC-10 উনিশ ও বিশ শতকের বাংলা উপন্যাস; A/BNG/502/MJC-11 বাংলা সাহিত্যে কল্পবিজ্ঞান, গোয়েন্দা কাহিনি, অতিপ্রাকৃত আখ্যান ও শিশুকিশোর সাহিত্য; A/BNG/502/MJC-12 রবীন্দ্র সাহিত্য
+6 A/BNG/601/MJC-13 প্রবন্ধ সাহিত্য ও রম্যরচনা; A/BNG/602/MJC-14 আধুনিক বাংলা কবিতা; A/BNG/603/MJC-15 কথাসাহিত্য (ছোটগল্প); A/BNG/604/MJC-16 বাংলা নাটক
+= bku-bengali | | | | | | bku-bengali-7
+7 A/BNJ/701/MJC-17 রবীন্দ্র সাহিত্য; A/BNJ/702/MJC-18 সাহিত্যতত্ত্ব ও সাহিত্যের রূপ-রীতি; A/BNJ/703/MJC-19 বাংলা উপন্যাস; A/BNJ/704/MJC-20 বাংলা নাটক
+
+= bku-english | B.A. (Honours) | English | English | Arts | 2023 | bku-english-1-2
+1 A/ENG/101/MJC-1 Introduction to Literary Studies
+2 A/ENG/201/MJC-2 Indian Classical Literature
+= bku-english | | | | | | bku-english-3-4
+3 A/ENG/301/MJC-3 British Poetry and Drama: From Old English Period to 17th Century; A/ENG/302/MJC-4 British Poetry and Drama: 17th and 18th Centuries
+4 A/ENG/401/MJC-5 British Literature: 18th Century; A/ENG/402/MJC-6 British Romantic Literature; A/ENG/403/MJC-7 British Literature: 19th Century; A/ENG/404/MJC-8 American Literature
+= bku-english | | | | | | bku-english-5-6
+5 A/ENG/501/MJC-9 British Literature: The Early 20th Century; A/ENG/502/MJC-10 Indian Writing in English; A/ENG/503/MJC-11 Literature of the Indian Diaspora; A/ENG/504/MJC-12 British Literature: Post World War II
+6 A/ENG/601/MJC-13 Modern Indian Writing in English Translation; A/ENG/602/MJC-14 Postcolonial Literatures; A/ENG/603/MJC-15 Science Fiction and Detective Literature; A/ENG/604/MJC-16 Partition Literature
+= bku-english | | | | | | bku-english-7
+7 A/ENG/701/MJC-17 Reading Poetry I; A/ENG/702/MJC-18 Reading Poetry II; A/ENG/703/MJC-19 Reading Drama I; A/ENG/704/MJC-20 Research Methodology in Language and Literature
+8 A/ENG/801/MJC-21 Reading Drama II (20th Century); A/ENG/802/MJC-22 Reading Novel I; A/ENG/803/MJC-23 Reading Novel II; A/ENG/804/MJC-24 Shakespeare I (Plays, Sonnets, Performance and Criticism)
+
+= bku-education | B.A. (Honours) | Education | Education | Social science | 2023 | bku-education-1-6
+1 A/EDN/101/MJC-1 Principles of Education
+2 A/EDN/201/MJC-2 Philosophical Foundations of Education
+3 A/EDN/301/MJC-3 Sociological Foundations of Education; A/EDN/302/MJC-4 Education in Pre-Independent India
+4 A/EDN/401/MJC-5 Psychological Foundations of Education; A/EDN/402/MJC-6 Psychology of Teaching and Instruction; A/EDN/403/MJC-7 Education in Post-Independent India; A/EDN/404/MJC-8 Modern Trends in Education
+5 A/EDN/501/MJC-9 Measurement and Evaluation in Education; A/EDN/502/MJC-10 Educational Technology; A/EDN/503/MJC-11 Great Educators; A/EDN/504/MJC-12 Inclusive Education
+6 A/EDN/601/MJC-13 Statistics in Education; A/EDN/602/MJC-14 Educational Planning, Administration and Management; A/EDN/603/MJC-15 Methodology of Research in Education; A/EDN/604/MJC-16 Mental Health and Hygiene
+= bku-education | | | | | | bku-education-7
+7 A/EDN/701/MJC-17 Philosophical and Sociological Perspectives in Education; A/EDN/702/MJC-18 Psychological Perspectives in Education; A/EDN/703/MJC-19 Advanced Research Methodology in Education; A/EDN/704/MJDSE-1 Teacher Education
+
+= bku-history | B.A. (Honours) | History | History | Social science | 2023 | bku-history-1-2
+1 A/HIS/101/MJC-1 Idea of Bharatvarsha
+2 A/HIS/201/MJC-2 History of World Civilizations (Earliest Times to Early Medieval Times)
+= bku-history | | | | | | bku-history-3-4
+3 A/HIS/301/MJC-3 History of India (Earliest Times to 550 CE); A/HIS/302/MJC-4 History of India (550 CE to 1200 CE)
+4 A/HIS/401/MJC-5 History of Europe (15th to 18th Century); A/HIS/402/MJC-6 History of Europe (1789-1919); A/HIS/403/MJC-7 History of India: Polity, Society and Economy (1200-1707); A/HIS/404/MJC-8 History of India (1707-1857)
+= bku-history | | | | | | bku-history-5-6
+5 A/HIS/501/MJC-9 History of India (1858 CE-1950 CE); A/HIS/502/MJC-10 Themes on Contemporary India (1951 CE to 2000 CE); A/HIS/503/MJC-11 History of South-West Bengal (1740-1956); A/HIS/504/MJC-12 Cultural Heritage of India
+6 A/HIS/601/MJC-13 Communication in India: A Historical Perspective; A/HIS/602/MJC-14 Environmental Issues in India; A/HIS/603/MJC-15 Issues in Contemporary World (1919 CE-2000 CE); A/HIS/604/MJE-1 History of Modern East Asia: China (1840 CE-2001 CE)
+= bku-history | | | | | | bku-history-7
+7 A/HIS/701/MJC-17 History of Bengal (Earliest Times to 1757 CE); A/HIS/702/MJC-18 History of Bengal (1757 CE-1947 CE); A/HIS/703/MJC-19 Women in Indian History; A/HIS/704/MJC-20 History of Modern East Asia II: Japan (1868 CE-2000 CE)
+
+= bku-political-science | B.A. (Honours) | Political Science | Political Science | Social science | 2023 | bku-political-science-1-2
+1 APLS/101/MJC-1 Understanding Political Theory
+2 APLS/201/MJC-2 Political Process in India
+= bku-political-science | | | | | | bku-political-science-3-4
+3 APLS/301/MJC-3 Western Political Thought: Ancient and Medieval; APLS/302/MJC-4 International Relations: Concepts and Theories
+4 APLS/401/MJC-5 Western Political Thought: Modern; APLS/402/MJC-6 Indian Political Tradition: I; APLS/403/MJC-7 Indian Government and Politics; APLS/404/MJC-8 Public Administration: Theories and Practice
+= bku-political-science | | | | | | bku-political-science-5-6
+5 APLS/501/MJC-9 Political Sociology; APLS/502/MJC-10 Indian Political Tradition-II; APLS/503/MJC-11 Nationalist Struggle in India; APLS/504/MJC-12 International and Regional Organizations in World Politics
+6 A/PLS/601/MJC-13 Indian Administration; A/PLS/602/MJC-14 Indian Foreign Policy: Post-Cold War Era; A/PLS/603/MJC-15 Gender and Politics in India; A/PLS/604/MJC-16 Research Methodology: An Introduction
+= bku-political-science | | | | | | bku-political-science-7
+7 A/PLS/701/MJC-17 Public Institutions in India; A/PLS/702/MJC-18 Strategic Studies; A/PLS/703/MJC-19 Environment and Politics with Special Reference to India; A/PLS/704/MJC-20 Disaster Management and the Role of the State
+
+= bku-physical-education-and-sports | B.A. (Honours) | Physical Education and Sports | Physical Education and Sports | Social science | 2023 | bku-physical-education-and-sports-1-2
+1 A/PHES/101/MJC-1 History and Foundation of Physical Education and Sports
+2 A/PHES/201/MJC/2 Management of Physical Education and Sports
+= bku-physical-education-and-sports | | | | | | bku-physical-education-and-sports-3-4
+3 A/PHES/301/MJC-3 Basic and Systematic Anatomy, Physiology and Exercise Physiology; A/PHES/301/MJC-4 Kinesiology and Sports Biomechanics
+4 A/PHES/401/MJC/5 Yoga Education; A/PHES/401/MJC/6 Yogasana, Pranayam and Gymnastics; A/PHES/401/MJC/7 Sports Training; A/PHES/401/MJC/8 Ball Game-2
+= bku-physical-education-and-sports | | | | | | bku-physical-education-and-sports-5-6
+5 A/PHES/501/MJC-9 Test, Measurement and Evaluation in Physical Education and Sports; A/PHES/501/MJC-10 Sports Medicine, Physiotherapy and Rehabilitation; A/PHES/501/MJC-11 Inclusive Physical Education and Sports and First Aid Management; A/PHES/501/MJC-12 Ground Marking and Lab Practical
+6 A/PHES/601/MJC/13 Sports Psychology and Sports Sociology; A/PHES/601/MJC/14 Computer Applications and AI in Physical Education and Sports; A/PHES/601/MJC/15 Weight Training, Combative Sports, Indoor Games and Traditional Activity; A/PHES/601/MJC/16 Officiating and Coaching in Games and Sports and Leadership Camp
+= bku-physical-education-and-sports | | | | | | bku-physical-education-and-sports-7
+7 A/PHES/701/MJC-17 Basics of Research and Applied Statistics in Physical Education and Sports; A/PHES/702/MJC-18 Sports Nutrition and Diet; A/PHES/703/MJC-19 Talent Identification in Sports and Games; A/PHES/704/MJC-20 Major Sports, Games and Yoga Specialization
+
+= bku-philosophy | B.A. (Honours) | Philosophy | Philosophy | Arts | 2023 | bku-philosophy-1-2
+1 A/PHI/101/MJC-1 Outlines of Indian Philosophy-I
+2 A/PHI/201/MJC-2 History of Western Philosophy-I
+= bku-philosophy | | | | | | bku-philosophy-3-4
+3 A/PHI/301/MJC-3 Outlines of Indian Philosophy-II; A/PHI/302/MJC-4 History of Western Philosophy-II
+4 A/PHI/401/MJC-5 Indian Ethics; A/PHI/402/MJC-6 Western Ethics; A/PHI/403/MJC-7 Western Logic (Deductive); A/PHI/404/MJC-8 Indian Logic-I
+= bku-philosophy | | | | | | bku-philosophy-5-6
+5 A/PHI/501/MJC-9 Western Logic (Induction); A/PHI/502/MJC-10 Indian Logic-II; A/PHI/503/MJC-11 Psychology; A/PHI/504/MJC-12 Vedāntasāra
+6 A/PHI/601/MJC-13 Philosophy of Religion; A/PHI/602/MJC-14 Contemporary Indian Philosophy; A/PHI/603/MJC-15 Contemporary Western Philosophy; A/PHI/604/MJC-16 Textual Study
+= bku-philosophy | | | | | | bku-philosophy-7
+7 A/PHI/701/MJC-17 Nyāya Sūtra with Commentary of Vātsyāyana (Vol. I, Āhnika I); A/PHI/702/MJC-18 Sāṃkhyakārikā with Sāṃkhyatattvakaumudī (Kārikās 1-22); A/PHI/703/MJC-19 Critique of Pure Reason: Immanuel Kant; A/PHI/704/MJC-20 Social and Political Philosophy
+
+= bku-sanskrit | B.A. (Honours) | Sanskrit | Sanskrit | Arts | 2023 | bku-sanskrit-1-2
+1 A/SNS/101/MJC-1 General Grammar with Translation and Metre
+2 A/SNS/201/MJC-2 History of Vedic Literature and Classical Sanskrit Literature
+= bku-sanskrit | | | | | | bku-sanskrit-3-4
+3 A/SNS/301/MJC-3 Sanskrit Poetics Part-I; A/SNS/302/MJC-4 Sanskrit Poetics Part-II
+4 A/SNS/401/MJC-5 Drama and Prose; A/SNS/402/MJC-6 Drama and Poetry; A/SNS/403/MJC-7 Poetry and Prose; A/SNS/404/MJC-8 Prose and Poetry
+= bku-sanskrit | | | | | | bku-sanskrit-5-6
+5 A/SNS/501/MJC-9 Vedic Literature; A/SNS/502/MJC-10 Sanskrit Grammar and Linguistics; A/SNS/503/MJC-11 History of Indian Philosophy: History and Text; A/SNS/504/MJC-12 Indian Epigraphy, Palaeography and Chronology
+6 A/SNS/601/MJC-13 Karmakāṇḍa and Jñānakāṇḍa; A/SNS/602/MJC-14 Sanskrit Grammar; A/SNS/603/MJC-15 Yoga and Vedānta; A/SNS/604/MJC-16 Indian Social Institution and Polity
+= bku-sanskrit | | | | | | bku-sanskrit-7
+7 A/SNS/701/MJC-17 Vedic Studies; A/SNS/702/MJC-18 Grammar; A/SNS/703/MJC-19 Philosophy; A/SNS/704/MJC-20 Kāvya
+= bku-sanskrit | | | | | | bku-sanskrit-8
+8 A/SNS/801/MJC-21 Research Methodology; A/SNS/802/MJC-22 Upaniṣad; A/SNS/803/MJC-23 Grammar; A/SNS/804/MJC-24 Kāvya
+
+= bku-santali | B.A. | Santali | Santali | Arts | 2023 | bku-santali-3-4
+1 A/SNT/101/MJC-1 Origin of Santali Language
+2 A/SNT/201/MJC-2 History of Santali Literature
+3 A/SNT/301/MJC-3 Pre-Independence Santali Literature; A/SNT/302/MJC-4 L.O. Skrefsrud and P.O. Bodding and their Literature
+4 A/SNT/401/MJC-5 Sadhuram Chand Murmu and his Literature; A/SNT/402/MJC-6 History of Santali Magazine (1890-1970); A/SNT/403/MJC-7 Santali Poetry Literature; A/SNT/404/MJC-8 Santali Short Stories (from the Beginning to 1970)
+= bku-santali | | | | | | bku-santali-5-6
+5 A/SNT/501/MJC-9 Theory of Literature; A/SNT/502/MJC-10 Early Drama Literature; A/SNT/503/MJC-11 Life and Literature of Pandit Raghunath Murmu; A/SNT/504/MJC-12 Early Novel Literature
+6 A/SNT/601/MJC-13 Grammar and Linguistic; A/SNT/602/MJC-14 Early One Act Play Literature; A/SNT/603/MJC-15 Early Essay Literature; A/SNT/604/MJC-16 Children Literature
+= bku-santali | | | | | | bku-santali-7
+7 A/SNT/701/MJC-17 Second Phase of Novel Literature; A/SNT/702/MJC-18 Translated Literature; A/SNT/703/MJC-19 Travel Literature; A/SNT/704/MJC-20 Life and Literature of Sarada Prasad Kisku
+
+= bku-sociology | B.A. (Honours) | Sociology | Sociology | Social science | 2023 | bku-sociology-1-2
+1 A/SOC/101/MJC-1 Understanding Sociology
+2 A/SOC/201/MJC-2 Classical Sociological Thought I
+= bku-sociology | | | | | | bku-sociology-3-4
+3 A/SOC/301/MJC-3 Understanding Everyday Life; A/SOC/302/MJC-4 Perspectives in Indian Sociology I
+4 A/SOC/401/MJC-5 Classical Sociological Thought II; A/SOC/402/MJC-6 Indian Society and Culture I; A/SOC/403/MJC-7 Social Issues in India I; A/SOC/404/MJC-8 Perspectives in Indian Sociology II
+= bku-sociology | | | | | | bku-sociology-5-8
+5 A/SOC/501/MJC-9 Contemporary Indian Society and Culture; A/SOC/502/MJC-10 Sociological Research Method; A/SOC/503/MJC-11 Modern Sociological Theory I; A/SOC/504/MJC-12 Project Work with Extension Outreach
+6 A/SOC/601/MJC-13 Population, Society and Environment; A/SOC/602/MJC-14 Modern Sociological Theory II; A/SOC/603/MJC-15 Quantitative Methods in Sociological Research; A/SOC/604/MJC-16 Social Problems in India
+7 A/SOC/701/MJC-17 Sociology of Development; A/SOC/702/MJC-18 Postmodern Social Thought I; A/SOC/703/MJC-19 Qualitative Research Methods; A/SOC/704/MJC-20 Field Report: Dissertation Work
+8 A/SOC/801/MJC-21 Social Movements in India; A/SOC/802/MJC-22 Postmodern Social Thought II; A/SOC/803/MJC-23 Visual Sociology; A/SOC/804/MJC-24 Writing a Research Paper and Seminar Presentation
+
+= bku-music | B.A. (Honours) | Music | Music | Arts | 2023 | bku-music-1-2
+1 A/MUS/101/MJC-1 General Theory-1
+2 A/MUS/201/MJC-2 Fundamentals of Hindustani Classical Vocal Music Part-I
+= bku-music | | | | | | bku-music-3-4
+3 A/MUS/301/MJC-3 General Theory-2; A/MUS/302/MJC-4 Fundamentals of Hindustani Classical Vocal Music Part-II
+4 A/MUS/401/MJC-5 General Theory-3; A/MUS/402/MJC-6 General Theory-4; A/MUS/403/MJC-7 Practical Knowledge of Rabindra Sangeet; A/MUS/404/MJC-8 Fundamentals of Hindustani Classical Vocal Music Part-III
+= bku-music | | | | | | bku-music-5-6
+5 A/MUS/501/MJC-9 Theory of Carnatic Music; A/MUS/502/MJC-10 Practical Knowledge about Folk Songs of Rarh-Bengal; A/MUS/503/MJC-11 Fundamentals of Hindustani Classical Vocal Music Part-IV; A/MUS/504/MJC-12 Folk and Regional Music
+6 A/MUS/601/MJC-13 General Study on Aesthetics; A/MUS/602/MJC-14 History of Music and Musicology; A/MUS/603/MJC-15 Fundamentals of Hindustani Classical Vocal Music Part-V; A/MUS/604/MJC-16 Practical Knowledge of Traditional Bangla Gaan
+= bku-music | | | | | | bku-music-7
+7 A/MUS/701/MJC-17 Advanced Training in Dhrupad and Dhamar; A/MUS/702/MJC-18 Theory of Hindustani Classical Music (IKS-I); A/MUS/703/MJC-19 Fundamentals of Research; A/MUS/704/MJC-20 Preparation and Presentation of Research Proposal
+
+= bku-social-work | B.A. (Honours) | Social Work | Social Work | Social science | 2023 | bku-social-work-1-2
+1 A/SW/101/MJC-1 Philosophy and Practice of Social Work
+2 A/SW/201/MJC-2 Understanding Society for Social Work Practice
+= bku-social-work | | | | | | bku-social-work-3-4
+3 A/SW/301/MJC-3 Social Group Work; A/SW/302/MJC-4 Open Community Field Work and Viva-voce
+4 A/SW/401/MJC-5 Working with Communities; A/SW/402/MJC-6 Understanding Psychology for Social Work Practice; A/SW/403/MJC-7 Social Welfare Administration; A/SW/404/MJC-8 Open Community Field Work and Viva-voce
+= bku-social-work | | | | | | bku-social-work-5-6
+5 A/SW/501/MJC-9 Social Action and Social Movements; A/SW/502/MJC-10 Rural and Urban Development; A/SW/503/MJC-11 Social Work with Elderly; A/SW/504/MJC-12 Agency Field Work and Viva-voce-I
+6 A/SW/601/MJC-13 Social Work Research; A/SW/602/MJC-14 Human Rights and Social Justice; A/SW/603/MJC-15 NGO Management; A/SW/604/MJC-16 Agency Field Work and Viva-voce-II
+= bku-social-work | | | | | | bku-social-work-7
+7 A/SW/701/MJC-17 Human Resource Management; A/SW/702/MJC-18 Social Policy and Planning; A/SW/703/MJC-19 Advanced Research Methodology; A/SW/704/MJC-20 Gender and Development
+
+= bku-commerce | B.Com. (Honours) |  | B.Com. Honours | Commerce and management | 2023 | bku-commerce-1-2
+1 C/BCOM/101/MJC-1 Financial Accounting-I
+2 C/BCOM/201/MJC-2 Financial Accounting-II
+= bku-commerce | | | | | | bku-commerce-3-4
+3 C/BCOM/301/MJC-3 Cost Accounting-I; C/BCOM/302/MJC-4 Corporate Accounting-I
+4 C/BCOM/401/MJC-5 Cost Accounting-II; C/BCOM/402/MJC-6 Corporate Accounting-II; C/BCOM/403/MJC-7 Business Mathematics-I; C/BCOM/404/MJC-8 Macro Economics
+= bku-commerce | | | | | | bku-commerce-5-6
+5 C/BCOM/501/MJC-9 Taxation-I; C/BCOM/502/MJC-10 Management Accounting; C/BCOM/503/MJC-11 Business Mathematics-II; C/BCOM/504/MJC-12 Auditing-I
+6 C/BCOM/601/MJC-13 Taxation-II; C/BCOM/602/MJC-14 Indian Financial System; C/BCOM/603/MJC-15 Business Statistics; C/BCOM/604/MJC-16 Auditing-II
+= bku-commerce | | | | | | bku-commerce-7
+7 C/BCOM/701/MJC-17 Indirect Tax; C/BCOM/702/MJC-18 Financial Management; C/BCOM/703/MJC-19 Advanced Business Statistics; C/BCOM/704/MJC-20 Research Methodology
+
+= bku-computer-application | B.C.A. |  | B.C.A. | Science | 2023 | bku-bca-1-6
+1 BCA/101/MJC-1 Computer Fundamentals
+2 BCA/201/MJC-2 Programming and Problem Solving through C Language
+3 BCA/301/MJC-3 Digital Logic; BCA/302/MJC-4 Object Oriented Programming using C++
+4 BCA/401/MJC-5 Operating System; BCA/402/MJC-6 Software Engineering; BCA/403/MJC-7 Data Structure and Algorithm through C++; BCA/404/MJC-8 Computer Networks
+5 BCA/501/MJC-9 Computer Graphics and Multimedia; BCA/502/MJC-10 Database Management Systems; BCA/503/MJC-11 Microprocessor and System Software; BCA/504/MJC-12 Introduction to Internet of Things
+6 BCA/601/MJC-13 Programming in Java; BCA/602/MJC-14 Internet Systems; BCA/603/MJC-15 .NET Technologies; BCA/604/MJC-16 Object Oriented Database Management
+7 BCA/701/MJC-17 Theory of Computation; BCA/702/MJC-18 Python Programming; BCA/703/MJC-19 Digital Image Processing; BCA/704/MJC-20 Cloud Computing
+8 BCA/801/MJC-21 Distributed Systems; BCA/802/MJC-22 Unix and Shell Programming; BCA/803/MJC-23 Database Programming with PL/SQL; BCA/804/MJC-24 Web Technologies
+
+= bku-bba | B.B.A. (Honours) |  | B.B.A. Honours | Commerce and management | 2023 | bku-bba-1-6
+1 BBA/101/MJC-1 Fundamentals of Management and Organizational Behavior
+2 BBA/201/MJC-2 Business Environment
+3 BBA/301/MJC-3 Accounting for Managers; BBA/302/MJC-4 Managerial Economics
+4 BBA/401/MJC-5 Entrepreneurship Development; BBA/402/MJC-6 Marketing Management; BBA/403/MJC-7 Human Resource Management; BBA/404/MJC-8 Business Research Methodology
+5 BBA/501/MJC-9 Legal Aspect of Business; BBA/502/MJC-10 Production and Material Management; {BBA/503/MJC-11/MM Sales and Distribution Management|BBA/503/MJC-11/FM Cost and Management Accounting|BBA/503/MJC-11/HRM Industrial Relations and Labour Laws}; {BBA/504/MJC-12/MM Integrated Marketing Communication|BBA/504/MJC-12/FM Taxation|BBA/504/MJC-12/HRM Human Resource Development}
+6 BBA/601/MJC-13 Ethics and Corporate Social Responsibility; BBA/602/MJC-14 Strategic Management; {BBA/603/MJC-15/MM Marketing of Services|BBA/603/MJC-15/FM Corporate Finance|BBA/603/MJC-15/HRM Compensation Management and Wage Laws}; {BBA/604/MJC-16/MM Retail Management|BBA/604/MJC-16/FM Security Analysis and Portfolio Management|BBA/604/MJC-16/HRM Training and Development}
+7 BBA/701/MJC-17 Financial Management; {BBA/702/MJC-18/MM Customer Relationship Management|BBA/702/MJC-18/FM Project Appraisal|BBA/702/MJC-18/HRM Talent and Knowledge Management}; {BBA/703/MJC-19/MM Consumer Behaviour|BBA/703/MJC-19/FM Indian Financial System|BBA/703/MJC-19/HRM Counseling and Negotiation Skills for Managers}; {BBA/704/MJC-20/MM Industrial Marketing|BBA/704/MJC-20/FM Financial Modeling and Derivatives|BBA/704/MJC-20/HRM Strategic Human Resource Management}
+8 BBA/801/MJC-21 Application of Block Chain Technology in Business; {BBA/802/MJC-22/MM Digital Marketing|BBA/802/MJC-22/FM International Financial Management|BBA/802/MJC-22/HRM Organizational Design}; {BBA/803/MJC-23/MM Supply Chain and Logistics Management|BBA/803/MJC-23/FM Merger, Acquisition and Corporate Restructuring|BBA/803/MJC-23/HRM Performance Management}; {BBA/804/MJC-24/MM Product and Brand Management|BBA/804/MJC-24/FM Financial Markets, Institutions and Services|BBA/804/MJC-24/HRM Leadership in Organization}

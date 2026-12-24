@@ -23,7 +23,8 @@ in `outputs` of the script.
 - A paper without units in `units/` has none in the official document, or they could not be read
   without doubt. Nothing is filled in by guessing.
 - The major papers are listed. Minor, multidisciplinary, skill, ability and value-added papers are
-  not, because students choose them from pools that differ between colleges.
+  not, because students choose them from pools that differ between colleges. Courses outside the
+  four-year frame, such as physiotherapy, are listed in full.
 
 ## The lists
 
@@ -31,7 +32,7 @@ in `outputs` of the script.
 university AISHE code | short name | page with the documents | name of the curriculum | its full name
 new slug; slug
 
-= slug | degree | subject | short name | area | batches | document
+= slug | degree | subject | short name | area | batches | document | length
 semester CODE Name; CODE Name; {CODE Name|CODE Name}
 ```
 
@@ -42,6 +43,10 @@ semester CODE Name; CODE Name; {CODE Name|CODE Name}
 - `degree`: two degrees with the same syllabus are joined with `+`, the one with more colleges first.
   Each gets its own copy. If their subjects have different names, those are joined with `+` too.
 - `batches`: `2023` means "admitted in 2023 or later", `2023-2024` only these two.
+- `length`: only for a course outside the four-year frame, such as `6 semesters` or `4 years`. In a
+  course that counts in years, the lines start with the year.
+- Where a document prints no codes, a code only gives the place in the list: `S1-2` is the second paper
+  of the first semester and `Y1-2` the second paper of the first year.
 - `{A|B}`: the student takes one of these papers.
 - A block with empty fields continues the block above it: a syllabus published in several documents.
 
@@ -58,7 +63,8 @@ number | title | hours, if printed | topic; topic; topic
 - `notes.txt`: what a student should know about one syllabus.
 - `patterns.txt`: how the written examination is built, only where the document says it for all major
   papers. The marks have to add up.
-- `questions/*.txt`: sets of questions in the format of `content/important-questions`. They were written
+- `questions/*.txt`: sets of questions in the format of `content/important-questions`. A new file also
+  needs an entry in `questionOutputs` of the script. They were written
   for ShikkhaSetu with AI help. They are not past papers.
 - `questions/links.txt`: which sets belong to a paper, at most three, the best fitting first. Sets of
   `content/important-questions` can be used too.

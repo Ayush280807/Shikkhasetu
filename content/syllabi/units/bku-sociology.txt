@@ -1,0 +1,144 @@
+# Units and topics of the papers of bku-sociology. See ../README.md for the format.
+
+= A/SOC/101/MJC-1
+1 | Emergence and Understanding of Sociology |  | Romantic conservative reaction; Industrial revolution and French revolution; Defining Sociology; Common sense roots of Sociology; Nature and Scope of Sociology; Developing a Sociological Outlook; Sociological imagination; Necessity of a scientific study of society; Sociology and Science; Sociology and Other Social Sciences
+2 | Thinking Sociologically |  | Development of human societies; Pre-modern; Modern and postmodern societies Theories of society and sociological perspectives; Functionalism; Marxism; Interactionism; Postmodernism; Conflict perspective; Feminist Perspective; Views of human behavior
+3 | Basic Concepts in Sociology |  | Society and Institutions; Community and Association; Concept of Aggregate Categories; Groups and Its Forms; Social Structure and Social Processes; Status and Role; Social interaction; Nature of social interaction; Theories of social interaction; Structure of social interaction
+4 | Culture and Socialization |  | Meaning of culture; Components of Culture; Beliefs; Values; Language and Norms Evolutionist; Diffusionist and Functionalist Perspectives on Culture; Cultural change; Cultural diversity; Towards a global Culture; Socialization
+
+= A/SOC/301/MJC-3
+1 | Social Interaction and Everyday Life |  | What is Social Interaction? Conceptualizing Interactionism; Construction of Meaning; Importance of Social Interaction to study everyday life; Perspectives of Social Interaction and Everyday Life; Harold Garfinkel and Erving Goffman; Study of Everyday Life; Modes of Communication; Face; Body and Space in Communication; Social Interaction in Cyberspace
+2 | Social Stratification |  | System of Stratification; Slavery; Caste; Estates and Class; Concept of Social Inequality Social Differentiation and Social Stratification; Characteristics and Forms of Social Stratification; Gender and Stratification; Theories of class and stratification; Karl Marx; Max Weber
+3 | Crime, Deviance and Social Control |  | Basic concepts; Deviance and Social Order; Theories of Crime and Deviance; Functionalist and Interactionist theory; Structural and subcultural theories of deviance; Delinquency and drift- David Matza; Prison and Punishment; Gender and Crime; Youth and Crime; White-collar Crime
+4 | Gender and Sexuality |  | Basic concepts; Sex and Gender Differences; Sociobiology; Gender Socialization; Gender Identity and Sexuality; Gender inequality; Concepts and theories; Theorizing Patriarchy-Sylvia walby; Theories of Freud and Chodorow; Postmodernism
+5 | Social Change, Movement and Mass Media |  | Concept and Types of Social Change; Factors of Social Change; Revolution and Social Movements; Theories of social movements; Relative Deprivation theory & Resource Mobilization theory; New social movements; Queer movement; Role of Mass-Media; Popular Culture; Theories of Media and Social change
+
+= A/SOC/302/MJC-4
+1 | Pre-Sociological Reference Groups of Indian Sociology |  | Role of Social Reformers and Religious reformers to understand Indian society and culture; Ideas of Raja Rammohan Roy; Views on Child marriage; Abolition of Sati System; Ishwar Chandra Vidyasagar; Women's Education; Abolition of Child marriage; Widow remarriage; Abolition of Polygamy; Rabindranath Tagore
+2 | Growth of Sociology and Social Anthropology in India |  | Colonial heritage; Indigenous social thought and renaissance; Institutionalization; Teaching and research initiatives; Indigenization; International co-operation; Future of Indian Sociology
+3 | G.S |  | Ghurye; Indological/Textual Perspective; Caste and Race; Tribes of India; Dynamics of Culture and Society Civilizational Unity of Indian Society
+4 | Benoy Kumar Sarkar | 10 | Indological Perspective; Notion of Positivism; Interpretation of Indian Tradition
+5 | Radhakamal Mukherjee |  | Trans-disciplinary approach; Methodology; Indian Culture and Civilization; Personality Society and values; Urban; Social and Ecological Problems; Major Contributions
+
+= A/SOC/401/MJC-5
+1 | Vilfredo Pareto | 10 | Logical and Non-logical Action; Residues and Derivations; Circulation of Elites
+2 | Max Weber |  | Methodology; Concept and Types of Social Action; Protestant Ethics and Capitalism; Class; Status and Party; Structures of Authority; Rationalization
+3 | Georg Simmel |  | Formal Sociology; Sociation; Modern Culture; Simmel; Weber and Veblen
+4 | Thorstein Veblen | 10 | Anatomy of Competition
+5 | Charles Horton Cooley | 10 | Looking Glass Self; Organic View of Society; Primary Group; Sociological Method Social Process
+
+= A/SOC/402/MJC-6
+1 | Society and Culture | 15 | Structure of Indian society; Past to present; Class Structure in Pre-British and in modern India; Impact of British Rule on Indian Society; Status of women; Changing pattern; Rise of New Social Classes; Role of middle class
+2 | Pluralism |  | Linguistic; Regional; Religious and Cultural Diversity; Significance of Pluralism for Indian Culture Unity in Diversity; Threads and threats of Unity
+3 | Family, Kinship and Marriage in India |  | Forms of Family and Marriage; Alternative forms of family and marriage; Types and Features of Joint Family; Advantages and Disadvantages; Changes in Family and Marriage; Factors Responsible; Kinship Organizations in India; Regional Variation of Kinship Organisation; Kinship in Modern India; Change
+4 | Tribes in India |  | Problems in Defining a Tribe in India; Tribe; Caste Continuum; Major Social Units; Sub-Tribe; Moiety; Phratry; Tribal Family structure and change; Scheduled Tribe; Provisions for Scheduted tribe in India
+
+= A/SOC/403/MJC-7
+1 | Child Abuse and Child Labour |  | Child Abuse; Incidence; Causes; Area of Child Labour; Consequences of Child Labour; Policy on Child Labour
+2 | Women | 10 | Violence Against Women; Dowry; Status of Women; Policy on Women
+3 | Poverty | 10 | Concept & Magnitude; Causes & Consequences; Strategies for Alleviating Poverty
+4 | Unemployment | 10 | Concept & Types; Magnitude; Causes & Consequences; Strategies for Tackling Unemployment
+5 | Communalism and Secularism |  | Concept & Varieties of Communalism; Problem of Communalism; Secularisation; Process and Its Impact on Society
+
+= A/SOC/404/MJC-8
+1 | Approaches to the study of Indian society |  | Indological; Culturalogical; Structural-functional perspective; Subaltern perspective- B.R. Ambedkar and Ranajit Guha; Civilisational perspective- N.K. Bose
+2 | D.P |  | Mukherji; Marxist/Marxologist Perspective; Nature and Scope of Sociology; Methodology; Personality Tradition and Social Change; Major Contributions
+3 | M.N |  | Srinivas; Structural functional perspective; Caste and Varna; Changes in caste system; Sanskritization Dominant Caste; Village; Westernization and Social change; Major Contributions
+
+= A/SOC/501/MJC-9
+1 | Caste in Modern India |  | Nature and Features; Varna and Jati; Jajmani System; Relations; Functions; Changes in Jajmani System; Jati Mobility; Factors; Sanskritization; Dominant Caste
+2 | Social Change in India |  | Evolution and diffusion; Westernization; Modernization and development; Impact of Westernization and Modernization; Cultural Modernization in India; Great Tradition and Little Tradition; Cultural Changes in the Age of Globalization; Social transformation and globalization; Process of secularization; Nirmal Kumar Bose
+3 | Work and Industry |  | Industrialization and Social Change in India; Micro and Small scale Industrial Development in India; Role of SHG; Factory and Industry System; Effect of Liberalization; Globalization in India; Impact on Society and Industry; New economic policy; Technology and organization; Technological Development
+4 | Science, Technology and Society |  | Virtual community; Influence of social media; Technology and education Online education; Visual media; E-Governance and Surveillance; Effect of technology on political process; Digital divide and inclusion; Technology and health care system; Technology and Environment; Food and technology
+
+= A/SOC/502/MJC-10
+1 | Social Research |  | Nature and Scope; Characteristic; Major Types of Social Research; Quantitative and Qualitative Research; Steps of Social Research; Methods of social research; Qualitative; Quantitative; Historical and Comparative
+2 | Varieties of Social Research |  | Types of Social Research; Survey research; Characteristic; Experimental research characteristic; Ethnography and participant observation; Roles of ethnographer
+3 | Selection of research topic and area of research |  | Selecting a research topic; Problem and challenges; Reading social science research; Data and documents; Use of library; Sources of information; Official documents and statistics; Use of other documents; Review of literature; Selecting area of research
+4 | Research design |  | Characteristic and criteria; Experimental; Cross-sectional; Longitudinal; Case-study Comparative design; Ethics and politics in social research
+5 | Sampling; Concept and characteristic; Selecting the Samples |  | Types of Probability and Non-probability sampling; Size of the Samples; Merits and demerits of Sampling; Sampling error
+
+= A/SOC/503/MJC-11
+1 | Sociological Theory |  | What is sociological theory? Meaning and characteristics of sociological theory; Social forces in the development of sociological theory; Intellectual forces and the rise of sociological theory; Early th American sociological theory; Journey of sociological theory from mid 19 century to the present era; Types of theories; Speculative and grounded theory; Grand theory and miniature theory; Macro and micro theories; Functions of theories
+2 | System Theory |  | General system theory; Models of system analysis; Mechanistic model; Organismic model and structural model; Talcott Parrsons's system theory
+3 | Functionalism and structural functionalism |  | What is functionalism? Propositions of functionalism; Functional theory of stratification; Contribution of Bronislaw Malinoswski; R. Radcliffe Brown and Claude Levi Strauss; Talcott Parrsons's structural functionalism; Robert Merton's structural functionalism; Neofunctionalism; Neofunctionalism and after
+4 | Conflict Theory |  | Historical background; Types of conflict; Principles & assumptions of conflict; Major propositions of conflict theory; Work of Ralf Dahrendorf; C Wright Mills; Power elite; Varieties of conflict theory; Frankfurt school and critical theory; Major criticism of social and intellectual life
+5 | Exchange and Network Theory |  | Intellectual background; Frazer; Malinowski; Mauss and Lavi-Strauss Behaviorism and Rational Choice Theory; Behavioural perspective; George C Homans; Structural perspective; Peter Blau; Major concerns and focus of Network theory
+
+= A/SOC/601/MJC-13
+1 | Introduction to population studies | 10 | Nature; Scope and Importance of Demography
+2 | Demography and Sociology | 15 | Some basic concepts of demographic analysis; Fertility; Mortality; Morbidity Migration; Urbanisation; Population distribution and projection; Dependency; Reproduction; Life expectancy
+3 | Population Theories |  | Malthusian Theory of Population; Optimum Theory of Population; Marxist Theory of Surplus Population
+4 | Migration |  | Lee's Theory of Migration; Determinants of Migration; Consequences and Impact of Migration on Society; Ecological degradation and migration
+5 | Population, Socio |  | Economic Development and its impact on Environment; Environmental degradation Environmental pollution; Climate change and international policies; Social and cultural ecology; Technological change; Agriculture and biodiversity; Indigenous Knowledge System and ethno medicine; Gender and environment; Forest policy; Adivasis and exclusion
+
+= A/SOC/602/MJC-14
+1 | Neo-Marxism |  | Introduction; Economic determinism; Georg Lukacs; Reification; Antonio Gramsci Hegemony; Neo-Marxian economic Sociology; Capital and Labour; Fordism and Post-Fordism; Postmodern Marxism; Concept and criticism
+2 | Symbolic Interactionism |  | Introduction; Major historical roots; Idea of George Herbert Mead; Basic principles of symbolic interactionism; Formalization of symbolic interaction theory; Blumer and Chicago school; Manford Kuhn and the Iowa school; Goffman and dramaturgy
+3 | Phenomenology and Ethnomethodology |  | Introduction; Basic propositions of Phenomenology and Ethnomethodology; Work; Edmund Husserl; Alfred Schutz; Harold Garfinkel
+4 | Feminist Theory | 12 | Introduction; Varieties of contemporary feminist theory; Gender difference; Gender inequality; Gender oppression; Different Types of Feminism; Liberal; Radical and Socialist; Third wave of feminism
+5 | Postmodernism and Poststructuralism |  | Introduction; Juggernaut of modernity; Risk society; Hyperrationality; Mcdonaldization; Americanization; Modernity and the holocaust; Habermas- Modernity as an unfinished project; Poststructuralism; Michel Foucault
+
+= A/SOC/603/MJC-15
+1 | Quantitative Research |  | Introduction; Steps; Concept and measurement; Reliability and validity; Preoccupations Critique; Sampling in quantitative research
+2 | Techniques of data collection; Structured interviewing |  | Guidelines for Interviews; Advantages and Limitations of Interview; Interview schedule; Structured observation; Content analysis
+3 | Quantitative data analysis | 10 | Introduction; Types of variable; Univariate analysis; Bivariate analysis; Multivariate analysis
+4 | Use of Statistics in Sociology |  | Use and Misuse of Statistics; Statistical Tables; Grouping of Data; Graphic Presentation of Data; Measures of Central Tendency; Standard Deviation
+
+= A/SOC/604/MJC-16
+1 | Sociology of Health and Medicine |  | Disease; Sickness and Illness; Social and Cultural Dimensions of Illness and Medicine; Negotiating Health and Illness; AI generated Problems; Impact of AI on Health care system; Health Policy in India
+2 | Rural and Urban Social problems |  | Concept & Process; Local self Government; Rural caste based politics Urbanization and urbanism; Characteristic; Uneven Growth of urban areas; Social effects of urbanisation; Problem of urbanisation; Causes of urban problem; Urban renewal; Rural Urban Continuum
+3 | Illiteracy |  | Magnitude and cause; Literacy and population growth; National policy on education; Adult education programme; Government's Future plan
+4 | Crime and Criminals |  | Concept of crime; Criminals and criminology; Theoretical explanation of criminal behaviour; Sociological explanation; Confinement and correction of criminals
+5 | Some Contemporary Issues |  | Juvenile delinquency; Child Marriage; Govt; Initiatives; Alcoholism; Corruption Drug Addiction; AIDS; Terrorism; Magnitude
+
+= A/SOC/701/MJC-17
+1 | Concepts and Ideas of Development |  | Nature and Types; Development and Economic Growth; Human; Development; Social Development & Sustainable Development
+2 | Theories of Development and Under-development |  | Modernization; Dependency and World Systems; Post- Developmentalism
+3 | Alternatives to Development-Indian Perspectives |  | Tagore; Gandhi & Vivekananda
+4 | Alternatives in Development |  | Role of Civil Society and NGOs
+5 | Development and Displacement |  | Urbanization; Industrialization
+6 | Digital capitalism and development; Futures of development |  | Digital capitalism and development; Futures of development; Globalisation and development
+
+= A/SOC/702/MJC-18
+1 | Postmodern Social Theory and Sociological Theory |  | Fundamental Concepts; Definitions; Development of postmodern social theory; Contributions of Friedrich Nietzsche; Richard Rorty and Sigmund Freud
+2 | Michel Foucault |  | Poststructuralism; Power and Knowledge; Archaeology of knowledge; Genealogy of power Madness and civilization; Birth of clinic; Discipline and punish
+3 | Pierre Bourdieu |  | Poststructuralism; Outline of a theory of practice
+4 | Jean Baudrillard |  | Consumer society- Hyperreality; Break with Marx and Marxism; Symbolic exchange The Code; Fashion; Simulacra and Simulation
+5 | Jacques Darrida |  | Grammatology and writing
+
+= A/SOC/703/MJC-19
+1 | Introduction |  | Defining qualitative research; Concepts in qualitative research
+2 | Forms of Qualitative research |  | Field studies and Ethnography; Action research; Grounded theory research Phenomenological research
+3 | Validity and Reliability in Qualitative research |  |
+4 | Sampling in qualitative research |  |
+5 | Observation in Qualitative research |  | Participant observation
+6 | Interviewing in Qualitative research |  |
+7 | Focus Groups Discussion |  | Conducting focus groups discussion; Limitations of focus groups discussion
+8 | Conversation analysis and Discourse analysis |  |
+9 | Documents as sources of data in qualitative research |  |
+10 | Data analysis in Qualitative research |  |
+
+= A/SOC/801/MJC-21
+1 | Social Movements |  | Concept and Characteristic of Social Movement; Vital Elements and Issues of Social Movement; Theories of social movements
+2 | New Social Movements |  | Types and Issues; Caste; Ethnicity; Gender; Ideology; Disability Religion; Region; Human rights; Environmental Sustainability; Revival of Marginalised Communities
+3 | Peasant & Worker's Movements |  | History of Peasant and Working Class Movements in India; Issues of Some Major Peasant and Working Class Movements in India; Emerging Challenges of these movements in India Today
+4 | Dalit & Ethnic Movements | 15 | History of Dalit and Ethnic Movements in India; Issues of Some; Major Dalit and Ethnic Movements in India; Emerging Challenges of these movements in India Today
+5 | Women & Environmental Movements |  | History of Women and Environmental Movements in India; Issues of Some Major Women and Environmental Movements in India; Emerging Challenges of these movements in India Today
+
+= A/SOC/802/MJC-22
+1 | Jean Francois Lyotard |  | Death of the grand narrative
+2 | Jacques Lacan |  | Imaginary; Symbolic; Real
+3 | Anthony Giddens |  | Modernity and self identity
+4 | Ulrich Beck |  | Globalization; Cosmopolitan perspective
+5 | Manuel Castells |  | Globalization; New society
+6 | Zygmunt Bauman |  | Postmodern ethics
+7 | Jeffrey C |  | Alexander; Rethinking power; Performance and power
+8 | Edwaed Said |  | Postcoloniality; Orientalism
+
+= A/SOC/803/MJC-23
+1 | Visual Sociology as Method of Sociological Enquiry |  | Introduction to Visual; Sociology; Documentary photography and visual sociology
+2 | Sociological analysis of visual representation |  | Vision; Visuality; Visual cultures; Classes
+3 | Ways of seeing | 10 | John Berger
+4 | Visual ethnography | 10 | Douglas Harper
+5 | Methodological tools for Visual Sociology -Site, Production, Image | 10 | Production; Image; Photography; Audience; Modalities

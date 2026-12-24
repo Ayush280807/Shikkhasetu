@@ -1,8 +1,8 @@
 # Academic coverage of West Bengal
 
-Counted on 24 December 2026 in a fresh database with all migrations. The page **Universities** on the website always shows the current state.
+Counted on 25 December 2026 in a fresh database with all migrations. The page **Universities** on the website always shows the current state.
 
-**In short:** all 62 universities are listed and 59 have courses. **Four have syllabi and questions:** MAKAUT, the University of Calcutta, the University of Kalyani and West Bengal State University. No syllabus has been compared with its official document by a person yet, so no university is fully supported.
+**In short:** all 62 universities are listed and 59 have courses. **6 have syllabi and questions:** MAKAUT and the five universities below. No syllabus has been compared with its official document by a second person yet, so all of them are marked as not verified.
 
 | Step                                        | Universities |
 | ------------------------------------------- | ------------ |
@@ -10,19 +10,19 @@ Counted on 24 December 2026 in a fresh database with all migrations. The page **
 | 2. Officially verified: two registers agree | 54           |
 | 3. Colleges added                           | 22           |
 | 4. Courses added                            | 59           |
-| 5. Syllabus available                       | 4            |
+| 5. Syllabus available                       | 6            |
 | 6. Syllabus checked by a person             | 0            |
 | 7. Fully supported                          | 0            |
 
-| Records                           | Number            | State                                      |
-| --------------------------------- | ----------------- | ------------------------------------------ |
-| Colleges                          | 1,585             | Imported, waiting for a review             |
-| Courses                           | 1,953             | 109 have a syllabus                        |
-| Which college offers which course | 5,923             | From the same register                     |
-| Syllabus versions                 | 142               | Not verified                               |
-| Papers in them                    | 4,050             | 2,490 of MAKAUT, 1,560 of the three others |
-| Papers with units and topics      | 1,417             | 3 of MAKAUT, 1,414 of the three others     |
-| Important questions               | 4,884 in 516 sets | Not checked by teachers                    |
+| Records                           | Number            | State                                |
+| --------------------------------- | ----------------- | ------------------------------------ |
+| Colleges                          | 1,585             | Imported, waiting for a review       |
+| Courses                           | 1,964             | 148 have a syllabus                  |
+| Which college offers which course | 5,923             | From the same register               |
+| Syllabus versions                 | 181               | Not verified                         |
+| Papers in them                    | 4,902             | 2,490 of MAKAUT, 2,412 of the others |
+| Papers with units and topics      | 2,204             | 3 of MAKAUT, 2,201 of the others     |
+| Important questions               | 5,253 in 560 sets | Not checked by teachers              |
 
 ## Sources
 
@@ -32,11 +32,64 @@ Counted on 24 December 2026 in a fresh database with all migrations. The page **
 
 54 universities stand in both registers. The eight institutes of national importance are not part of the UGC's list, so they wait for a review. Being listed here is no statement about recognition. Check that with the UGC.
 
-## The three universities added in version 0.13
+## What each university has
 
-Only the major papers of undergraduate courses are listed. Minor, multidisciplinary, skill, ability and value-added papers differ from student to student.
+Of four-year undergraduate courses only the major papers are listed, because minor, multidisciplinary, skill, ability and value-added papers differ from student to student. Other courses are listed in full.
 
-"Ready" means that every listed paper has its units and questions. "Partly ready" means that some papers have none, because the document does not print them or they could not be read without doubt. Two degrees with the same syllabus are two courses here.
+"Ready" means that every listed paper has its units and questions. "Partly ready" means that some papers have none, because the document does not print them, they could not be read without doubt, or the paper is a project or a visit. Two degrees with the same syllabus are two courses here.
+
+### Bankura University
+
+32 syllabi with 708 papers, 649 of them with units.
+
+| Course                                                                                                               | Batches   | Papers | With units | With questions | State        |
+| -------------------------------------------------------------------------------------------------------------------- | --------- | ------ | ---------- | -------------- | ------------ |
+| [B.B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755925312.pdf)                              | from 2023 | 44     | 43         | 44             | Partly ready |
+| [B.C.A.](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751136024.pdf)                                      | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [B.Com. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751135105.pdf)                              | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Bengali, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1725441226.pdf)                       | from 2023 | 20     | 0          | 16             | Partly ready |
+| [Botany, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1798112210.pdf)                       | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Chemistry, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751135643.pdf)                    | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Computer Science, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755925133.pdf)             | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Economics, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755926622.pdf)                     | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Economics, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755926622.pdf)                    | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Education, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753464637.pdf)                     | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Electronics, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755925261.pdf)                  | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [English, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753464348.pdf)                       | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Environmental Science, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755926328.pdf)        | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Forestry, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753081310.pdf)                     | from 2024 | 16     | 16         | 14             | Partly ready |
+| [Geography, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753588305.pdf)                     | from 2023 | 24     | 21         | 23             | Partly ready |
+| [Geography, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753588305.pdf)                    | from 2023 | 24     | 21         | 23             | Partly ready |
+| [Geology, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751135045.pdf)                      | from 2023 | 24     | 24         | 23             | Partly ready |
+| [History, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753081209.pdf)                       | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Mathematics, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756536033.pdf)                  | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Microbiology, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1798112291.pdf)                 | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Music, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756536240.pdf)                         | from 2023 | 20     | 19         | 20             | Partly ready |
+| [Nutrition, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1754139469.pdf)                    | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Philosophy, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756218471.pdf)                    | from 2023 | 20     | 19         | 20             | Partly ready |
+| [Physical Education and Sports, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1755925384.pdf) | from 2023 | 20     | 20         | 17             | Partly ready |
+| [Physics, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751135966.pdf)                      | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Physiology, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756219138.pdf)                   | from 2023 | 24     | 20         | 22             | Partly ready |
+| [Political Science, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753081131.pdf)             | from 2023 | 20     | 20         | 20             | **Ready**    |
+| [Sanskrit, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1751136120.pdf)                      | from 2023 | 24     | 24         | 24             | **Ready**    |
+| [Santali, B.A.](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1725524557.pdf)                               | from 2023 | 20     | 0          | 0              | Partly ready |
+| [Social Work, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1753081034.pdf)                   | from 2023 | 20     | 18         | 16             | Partly ready |
+| [Sociology, B.A. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756742380.pdf)                     | from 2023 | 24     | 20         | 22             | Partly ready |
+| [Zoology, B.Sc. Honours](https://www.bankurauniv.ac.in/uploads/tempimagepdflink/1756218706.pdf)                      | from 2023 | 20     | 20         | 20             | **Ready**    |
+
+### The West Bengal University of Health Sciences
+
+7 syllabi with 144 papers, 138 of them with units.
+
+| Course                                                                                                                                                                                                                               | Batches   | Papers | With units | With questions | State        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | ------ | ---------- | -------------- | ------------ |
+| [Critical Care Technology, B.Sc.](https://wbuhs.ac.in/wp-content/uploads/2026/04/B.Sc_CCT_OTT_PA_PT-3.pdf)                                                                                                                           | from 2026 | 12     | 12         | 12             | **Ready**    |
+| [Hospital Administration, B.H.A. Hospital Administration](https://wbuhs.ac.in/wp-content/uploads/2021/08/Syllabus-BHA-WBUHS-FINAL.pdf)                                                                                               | from 2021 | 37     | 32         | 32             | Partly ready |
+| [Medical Microbiology, B.Sc.](https://wbuhs.ac.in/wp-content/uploads/2021/09/Syllabus-for-B.Sc-Medical-Microbiology_after-correction-2.pdf)                                                                                          | from 2021 | 36     | 35         | 35             | Partly ready |
+| [Operation Theatre Technology, B.Sc.](https://wbuhs.ac.in/wp-content/uploads/2026/04/B.Sc_CCT_OTT_PA_PT-3.pdf)                                                                                                                       | from 2026 | 12     | 12         | 12             | **Ready**    |
+| [Perfusion Technology, B.Sc.](https://wbuhs.ac.in/wp-content/uploads/2026/04/B.Sc_CCT_OTT_PA_PT-3.pdf)                                                                                                                               | from 2026 | 12     | 12         | 12             | **Ready**    |
+| [Physician Assistant, B.Sc. Physician Assistant or Emergency and Trauma Care](https://wbuhs.ac.in/wp-content/uploads/2021/03/Letter-to-Registrar-Paramedical-Council-regarding-final-syllabus-for-BSc-PA-course-run-under-WBUHS.pdf) | from 2021 | 12     | 12         | 12             | **Ready**    |
+| [Physiotherapy, B.P.T.](https://wbuhs.ac.in/wp-content/uploads/2018/08/BPT-Syllabus.pdf)                                                                                                                                             | from 2023 | 23     | 23         | 23             | **Ready**    |
 
 ### University of Calcutta
 
@@ -138,9 +191,12 @@ Only the major papers of undergraduate courses are listed. Minor, multidisciplin
 ## What is missing
 
 - **University of Calcutta:** the syllabi of Bengali and Hindi, and three semesters of Computer Science, were not found. The document of Psychology that could be read has only the list of the papers.
-- **All three:** courses that are not in the tables, the three-year general courses, and all postgraduate courses.
-- **Not read yet:** Baba Saheb Ambedkar Education University (565 colleges), the University of Health Sciences (263), Bankura University and the others.
-- **Must not or could not be read automatically:** the website of North Bengal shuts out automatic readers by name, Burdwan's answers them with an error, and Vidyasagar's page said that its content was being updated.
+- **Bankura University:** the units of Bengali and Santali are printed in letters that a program cannot read without mistakes, so only the papers are listed.
+- **University of Health Sciences:** medicine, dentistry, nursing, pharmacy, homoeopathy and ayurveda. National councils set these courses, and their documents have not been added yet.
+- **Baba Saheb Ambedkar Education University (565 colleges):** its pages for the B.Ed. and M.Ed. curriculum only say that they are coming.
+- **All universities but MAKAUT:** courses that are not in the tables, the three-year general courses, and all postgraduate courses.
+- **Must not or could not be read automatically:** the websites of North Bengal, Sidho-Kanho-Birsha and Sister Nivedita shut out automatic readers, and Burdwan's answers them with an error.
+- **Not read yet:** the other universities.
 - **MAKAUT:** units for all but three papers, and the later years of the 2026 curriculum.
 - The number of semesters of most imported courses.
 - 16 colleges that the register names only in its list of courses, and possibly one page of 20 courses that could not be read.
@@ -158,7 +214,7 @@ Students of all other courses write down their own subjects, and the tutor says 
 | All India Institute of Medical Sciences, Kalyani                         | Waiting           | 0        | 2       | 0               | Link only   |
 | Amity University, Kolkata                                                | Yes               | 0        | 49      | 0               | Link only   |
 | Baba Saheb Ambedkar Education University                                 | Yes               | 565      | 10      | 0               | Can be read |
-| Bankura University                                                       | Yes               | 27       | 52      | 0               | Can be read |
+| Bankura University                                                       | Yes               | 27       | 60      | 32              | Can be read |
 | Bidhan Chandra Krishi Viswavidyalaya                                     | Yes               | 1        | 6       | 0               | Can be read |
 | Biswa Bangla Biswabidyalay                                               | Yes               | 0        | 15      | 0               | Can be read |
 | Brainware University                                                     | Yes               | 0        | 46      | 0               | Link only   |
@@ -203,7 +259,7 @@ Students of all other courses write down their own subjects, and the tutor says 
 | The Sanskrit College and University                                      | Yes               | 0        | 13      | 0               | Can be read |
 | The University of Burdwan                                                | Yes               | 73       | 95      | 0               | Link only   |
 | The West Bengal National University of Juridical Sciences                | Yes               | 0        | 3       | 0               | Can be read |
-| The West Bengal University of Health Sciences                            | Yes               | 263      | 36      | 0               | Can be read |
+| The West Bengal University of Health Sciences                            | Yes               | 263      | 39      | 7               | Can be read |
 | University of Calcutta                                                   | Yes               | 154      | 121     | 29              | Link only   |
 | University of Engineering and Management, Kolkata                        | Yes               | 1        | 14      | 0               | Can be read |
 | University of Gour Banga                                                 | Yes               | 26       | 50      | 0               | Can be read |
