@@ -1,4 +1,4 @@
-import { PGlite } from '@electric-sql/pglite'
+import { PGlite, type Transaction } from '@electric-sql/pglite'
 import { pg_trgm } from '@electric-sql/pglite/contrib/pg_trgm'
 import { pgcrypto } from '@electric-sql/pglite/contrib/pgcrypto'
 import { vector } from '@electric-sql/pglite-pgvector'
@@ -22,6 +22,7 @@ import { join } from 'node:path'
  */
 const supabaseStandIn = `
   create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;
+  create role authenticator nologin;
   create schema extensions; create schema auth; create schema storage;
   create extension pgcrypto with schema extensions;
   grant usage on schema extensions, auth, storage to anon, authenticated, service_role;
@@ -52,6 +53,7 @@ const supabaseStandIn = `
 `
 
 export type Row = Record<string, unknown>
+type Web = 'reads' | 'writes'
 export type Database = Awaited<ReturnType<typeof createDatabase>>
 
 const extensions = { vector, pg_trgm, pgcrypto }
@@ -91,6 +93,12 @@ export async function createDatabase() {
   const snapshot = readFileSync(await prepareSnapshot())
   const db = await PGlite.create({ extensions, loadDataDir: new Blob([snapshot]) })
 
+  /** What the web API does before a request. One that only reads cannot write anything. */
+  async function beforeRequest(tx: Transaction, web: Web) {
+    if (web === 'reads') await tx.exec('set transaction read only')
+    await tx.exec('select public.count_request()')
+  }
+
   /**
    * Runs SQL exactly as the public API would for this user: same role, same RLS. The level
    * "aal2" means the code from an authenticator app was entered, "aal1" only the password.
@@ -100,6 +108,7 @@ export async function createDatabase() {
     sql: string,
     params: unknown[] = [],
     level: 'aal1' | 'aal2' = 'aal2',
+    web?: Web,
   ) {
     return db.transaction(async (tx) => {
       await tx.query(
@@ -107,12 +116,14 @@ export async function createDatabase() {
         [user ?? '', user ? level : ''],
       )
       await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
+      if (web) await beforeRequest(tx, web)
       return (await tx.query<T>(sql, params)).rows
     })
   }
-  async function asService<T = Row>(sql: string, params: unknown[] = []) {
+  async function asService<T = Row>(sql: string, params: unknown[] = [], web?: Web) {
     return db.transaction(async (tx) => {
       await tx.exec('set local role service_role')
+      if (web) await beforeRequest(tx, web)
       return (await tx.query<T>(sql, params)).rows
     })
   }

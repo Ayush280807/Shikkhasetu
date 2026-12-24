@@ -1,7 +1,7 @@
 {
   "name": "shikkhasetu",
   "private": true,
-  "version": "0.11.0",
+  "version": "0.12.0",
   "description": "Multilingual learning platform for B.Tech students and teachers.",
   "type": "module",
   "engines": {
@@ -19,6 +19,9 @@
     "test:watch": "vitest",
     "test:journeys": "node --no-warnings tests/journeys/run.ts",
     "test:browser": "node --no-warnings scripts/browser-check.mjs",
+    "test:secrets": "node scripts/check-secrets.mjs",
+    "test:load": "node --no-warnings tests/load/run.ts",
+    "test:pages": "node --no-warnings tests/load/pages.ts",
     "docs:pdf": "node scripts/docs-pdf.mjs"
   },
   "dependencies": {

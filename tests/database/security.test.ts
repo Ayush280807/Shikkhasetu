@@ -75,13 +75,14 @@ describe('visitors who are not signed in', () => {
     await expect(d.as(null, `update programmes set branch = 'x'`)).rejects.toThrow(denied)
   })
 
-  it('can call only three functions that read public records', async () => {
+  it('can call only three functions that read public records, and the check before a request', async () => {
     const functions = await d.setup<{ name: string }>(
       `select p.proname as name from pg_proc p where pronamespace = 'public'::regnamespace
          and has_function_privilege('anon', p.oid, 'execute') order by 1`,
     )
     expect(functions.map((f) => f.name)).toEqual([
       'academic_coverage',
+      'count_request',
       'exam_paper',
       'search_papers',
     ])
@@ -358,6 +359,7 @@ it('checks the caller in every function that runs with extra rights', async () =
      order by 1`,
   )
   expect(unchecked.map((f) => f.name)).toEqual([
+    'count_request', // Only counts, for the caller alone.
     'my_ai_usage', // Counts only the caller's own requests.
     'start_as_teacher', // Hands over to apply_as_teacher, which checks.
   ])

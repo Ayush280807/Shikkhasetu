@@ -6,22 +6,18 @@
  *
  * Usage: npm run test:journeys [-- folder-for-screenshots]
  */
-import { spawn } from 'node:child_process'
 import { randomUUID } from 'node:crypto'
-import { once } from 'node:events'
 import { mkdirSync } from 'node:fs'
 import { readFile } from 'node:fs/promises'
-import { createServer } from 'node:http'
-import { join, resolve } from 'node:path'
-import { Readable } from 'node:stream'
+import { join } from 'node:path'
 import { isDeepStrictEqual } from 'node:util'
 import axe from 'axe-core'
 import { type BrowserContext, chromium, type Page } from 'playwright-core'
 import { createApi, hash } from '../support/api.ts'
 import { createDatabase } from '../support/database.ts'
 import { fakeProvider } from '../support/fakeProvider.ts'
-import { createSite } from '../support/site.ts'
 import { makautPaper } from '../support/papers.ts'
+import { startServer } from '../support/server.ts'
 import { totpCode } from '../support/totp.ts'
 
 const PORT = 4599
@@ -46,49 +42,10 @@ await d.setup(
 )
 await d.setup('update public.ai_limits set per_minute = 60, per_day = 200')
 
-// One address for the website and the backend.
-let openSite: Awaited<ReturnType<typeof createSite>> | null = null
-const server = createServer((request, response) => {
-  void (async () => {
-    const { pathname } = new URL(request.url!, base)
-    if (/^\/(rest|auth|storage|functions)\/v1\//.test(pathname)) {
-      const chunks: Buffer[] = []
-      for await (const chunk of request) chunks.push(chunk as Buffer)
-      const answer = await api.fetch(base + request.url, {
-        method: request.method,
-        headers: request.headers as Record<string, string>,
-        body: chunks.length ? Buffer.concat(chunks) : undefined,
-      })
-      // 502 is the planned answer when the AI company has a problem.
-      if (answer.status === 500) failures.push(`${pathname} answered ${answer.status}`)
-      response.writeHead(answer.status, Object.fromEntries(answer.headers))
-      if (answer.body) Readable.fromWeb(answer.body as never).pipe(response)
-      else response.end()
-      return
-    }
-    await openSite!(request, response)
-  })().catch((error: Error) => {
-    failures.push(`server: ${error.message}`)
-    response.destroy()
-  })
-})
-await new Promise<void>((done) => server.listen(PORT, '127.0.0.1', done))
-
-// The build asks the backend for the lists of papers, so it runs while the backend answers.
-// It goes to a cache folder, never to dist/, so test settings cannot be deployed.
-const site = resolve('node_modules/.cache/journey-site')
-// All papers are built the same way, so a part of them is enough here.
-const build = spawn(process.execPath, ['scripts/build.mjs', site, '150'], {
-  env: {
-    ...process.env,
-    VITE_SUPABASE_URL: base,
-    VITE_SUPABASE_PUBLISHABLE_KEY: 'test-public-key',
-  },
-  stdio: 'inherit',
-})
-const [problem] = (await once(build, 'exit')) as [number | null]
-if (problem !== 0) throw new Error('The website could not be built')
-openSite = await createSite(site)
+const server = await startServer(
+  { api, port: PORT, onProblem: (problem) => failures.push(problem) },
+  { folder: 'node_modules/.cache/journey-site', papers: 150 },
+)
 // The microphone of this browser plays a beep every second, so recordings are real files.
 const launch = (channel: string) =>
   chromium.launch({ channel, args: ['--use-fake-device-for-media-stream'] })
@@ -1919,7 +1876,6 @@ try {
   if (going) await walk(others.slice(firstAdmin))
 } finally {
   await browser.close()
-  server.closeAllConnections()
   server.close()
   await d.close()
 }

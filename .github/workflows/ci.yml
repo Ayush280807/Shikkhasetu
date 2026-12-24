@@ -25,5 +25,8 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - run: npm run test:secrets
       - run: npm run test:browser
       - run: npm run test:journeys
+      # The short try against the stand-in: every request of the load test has to work.
+      - run: npm run test:load

@@ -24,7 +24,7 @@ const files = [
   'SECURITY_GUIDE',
   'SECURITY_AUDIT',
   'TESTING_REPORT',
-  'LOAD_TESTING_REPORT',
+  'LOAD_TESTING',
 ]
 const sections = await Promise.all(
   files.map(async (name) => marked.parse(await readFile(`docs/${name}.md`, 'utf8'))),

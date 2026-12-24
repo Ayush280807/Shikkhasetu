@@ -51,11 +51,27 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   let passwordAge = 0
 
   type Caller = Session | null | 'service'
-  const run = (user: Caller, sql: string, params: unknown[] = []) =>
-    user === 'service' ? d.asService(sql, params) : d.as(user?.id ?? null, sql, params, user?.level)
+  const run = (user: Caller, sql: string, params: unknown[] = [], web?: 'reads' | 'writes') =>
+    user === 'service'
+      ? d.asService(sql, params, web)
+      : d.as(user?.id ?? null, sql, params, user?.level, web)
 
+  const types = new Map<string, string>()
+  /** The type of a column. Comparing in this type lets the database use its indexes. */
+  async function typeOf(table: string, column: string) {
+    const key = `${table}.${column}`
+    if (!types.has(key)) {
+      const [row] = await d.setup<{ type: string }>(
+        `select format_type(atttypid, atttypmod) as type from pg_attribute
+         where attrelid = $1::regclass and attname = $2`,
+        [table, column],
+      )
+      types.set(key, row?.type ?? 'text')
+    }
+    return types.get(key)!
+  }
   /** Turns ?status=eq.open&order=created_at.desc into SQL. */
-  function conditions(query: URLSearchParams, params: unknown[]) {
+  async function conditions(query: URLSearchParams, params: unknown[], table: string) {
     const where: string[] = []
     const compare: Record<string, string> = {
       eq: '=',
@@ -74,12 +90,10 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       let sql: string
       if (operator === 'is') sql = `${name(key)} is ${value === 'null' ? 'null' : value === 'true'}`
       else if (operator === 'in') {
-        const values = value
-          .slice(1, -1)
-          .split(',')
-          .map((v) => v.replace(/^"|"$/g, ''))
+        const list = value.slice(1, -1)
+        const values = list ? list.split(',').map((v) => v.replace(/^"|"$/g, '')) : []
         params.push(values)
-        sql = `${name(key)}::text = any ($${params.length})`
+        sql = `${name(key)} = any ($${params.length}::${await typeOf(table, key)}[])`
       } else if (operator && compare[operator]) {
         params.push(operator === 'ilike' ? value.replaceAll('*', '%') : value)
         sql = `${name(key)} ${compare[operator]} $${params.length}`
@@ -117,8 +131,9 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     if (path.startsWith('rpc/')) {
       const call = path.slice(4)
       const args = (await request.json()) as Record<string, unknown>
-      const [info] = await d.setup<{ types: Record<string, string>; many: boolean }>(
-        `select proretset as many, (select coalesce(json_object_agg(n, format_type(t, null)), '{}')
+      type Info = { types: Record<string, string>; many: boolean; writes: boolean }
+      const [info] = await d.setup<Info>(
+        `select proretset as many, provolatile = 'v' as writes, (select coalesce(json_object_agg(n, format_type(t, null)), '{}')
            from unnest(proargnames[1:pronargs], proargtypes::oid[]) as x(n, t)) as types
          from pg_proc where proname = $1 and pronamespace = 'public'::regnamespace`,
         [call],
@@ -132,13 +147,13 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       const sql = info.many
         ? `select coalesce(json_agg(r), '[]') as result from ${from ? `${from}, lateral ` : ''}${name(call)}(${list}) r`
         : `select to_json(${name(call)}(${list})) as result${from ? ` from ${from}` : ''}`
-      const [row] = await run(user, sql, params)
+      const [row] = await run(user, sql, params, info.writes ? 'writes' : 'reads')
       return reply(200, row!.result ?? null)
     }
 
     const table = name(path)
     if (request.method === 'GET' || request.method === 'HEAD') {
-      const where = conditions(query, params)
+      const where = await conditions(query, params, table)
       const order = (query.get('order') ?? '')
         .split(',')
         .filter(Boolean)
@@ -155,6 +170,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
             : ''
         }`,
         params,
+        'reads',
       )
       const rows = row!.rows as unknown[]
       if (request.headers.get('accept')?.includes('pgrst.object')) {
@@ -172,14 +188,15 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     }
 
     let sql: string
-    if (request.method === 'DELETE') sql = `delete from ${table}${conditions(query, params)}`
+    if (request.method === 'DELETE')
+      sql = `delete from ${table}${await conditions(query, params, table)}`
     else {
       const body = await request.json()
       const fields = Object.keys(Array.isArray(body) ? body[0] : body).map(name)
       params.push(JSON.stringify(Array.isArray(body) ? body : [body]))
       const source = `json_populate_recordset(null::${table}, $1::json)`
       if (request.method === 'PATCH') {
-        sql = `update ${table} set ${fields.map((f) => `${f} = (select ${f} from ${source})`).join(', ')}${conditions(query, params)}`
+        sql = `update ${table} set ${fields.map((f) => `${f} = (select ${f} from ${source})`).join(', ')}${await conditions(query, params, table)}`
       } else {
         sql = `insert into ${table} (${fields.join(', ')}) select ${fields.join(', ')} from ${source}`
         if (prefer.includes('merge-duplicates')) {
@@ -194,13 +211,14 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
       }
     }
     if (!prefer.includes('return=representation')) {
-      await run(user, sql, params)
+      await run(user, sql, params, 'writes')
       return reply(request.method === 'POST' ? 201 : 204)
     }
     const [row] = await run(
       user,
       `with changed as (${sql} returning ${await columns(query, table)}) select coalesce(json_agg(changed), '[]') as rows from changed`,
       params,
+      'writes',
     )
     const rows = row!.rows as unknown[]
     if (!request.headers.get('accept')?.includes('pgrst.object')) return reply(200, rows)

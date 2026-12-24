@@ -488,6 +488,7 @@ describe('the security check', () => {
     public_buckets: string[]
     visitor_functions: string[]
     log_is_locked: boolean
+    requests_are_counted: boolean
     passwords: number
     passwords_unsafe: number
     team: { name: string; roles: string[]; has_two_step: boolean }[]
@@ -506,8 +507,9 @@ describe('the security check', () => {
     expect(state).toMatchObject({
       tables_without_rules: [],
       public_buckets: [],
-      visitor_functions: ['academic_coverage', 'exam_paper', 'search_papers'],
+      visitor_functions: ['academic_coverage', 'count_request', 'exam_paper', 'search_papers'],
       log_is_locked: true,
+      requests_are_counted: true,
       passwords: 1,
       passwords_unsafe: 0,
     })
@@ -522,11 +524,13 @@ describe('the security check', () => {
     await d.setup(`insert into storage.buckets (id, name, public) values ('open', 'open', true)`)
     await d.setup(`update auth.users set encrypted_password = 'plain' where id = $1`, [bimal])
     await d.setup('alter table activity_logs disable trigger keep')
+    await d.setup('alter role authenticator reset pgrst.db_pre_request')
     await d.asService(`select log_refused($1, 'needs.admin')`, [asha])
     expect(await check()).toMatchObject({
       tables_without_rules: ['forgotten'],
       public_buckets: ['open'],
       log_is_locked: false,
+      requests_are_counted: false,
       passwords_unsafe: 1,
       refused: [expect.objectContaining({ action: 'needs.admin', times: 1 })],
     })
