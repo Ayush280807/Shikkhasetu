@@ -13,6 +13,18 @@ Run on 24 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, 
 
 No real AI model, speech service, email or hosted project was part of these tests.
 
+## Checked on the live site, with version 0.13
+
+| What                   | Result                                                                                                           |
+| ---------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Database update        | All 5 migrations applied. MAKAUT's 2,490 papers and the profiles of the students are exactly as before           |
+| Public pages in Chrome | 18 page audits, 319 pages for search engines and 63 links passed                                                 |
+| New papers             | 45 of the 1,340 new pages, spread over the whole list, show the units, topics and source that the database holds |
+| Access                 | Visitors can read units and topics, but cannot change them or read private tables                                |
+| Speed                  | A paper or a search takes about 0.4 seconds in the database, measured from the development PC                    |
+
+The first release of the day was packed from an old copy of the code and showed wrong headings for a few minutes. The earlier release was put back at once, and the right one followed. Since then the version number is checked before packing. The tutor has not been tried with the new syllabi on the live site, because that needs a log-in.
+
 ## Checked on the live site, with version 0.12
 
 | What                   | Result                                                                                   |
