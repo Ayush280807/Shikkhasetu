@@ -423,7 +423,10 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.page.getByLabel(/^Find one of \d+ colleges$/).fill('bankura')
       await p.audit('university')
       const answer = await fetch(`${base}/universities/university-of-burdwan`)
-      check((await answer.text()).includes('The University of Burdwan'), 'the page has no title')
+      check(
+        (await answer.text()).includes('<h1>The University of Burdwan</h1>'),
+        'the finished page has no heading',
+      )
     },
   ],
   [

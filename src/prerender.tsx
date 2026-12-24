@@ -4,6 +4,7 @@
  * them. The browser then takes over the same HTML, see main.tsx.
  */
 import { dehydrate, type QueryClient, type QueryKey } from '@tanstack/react-query'
+import type { ReactNode } from 'react'
 import { renderToStaticMarkup, renderToString } from 'react-dom/server'
 import {
   createStaticHandler,
@@ -102,11 +103,16 @@ export async function renderSite(template: string, mathsStyles: string, most = I
         () => `<div id="root" data-page="${mark}">${body}</div>${data}`,
       )
   // For pages that the browser draws. It connects to the database while the scripts still load.
-  const unfinished = (head: string) =>
+  const unfinished = (head: string, intro?: ReactNode) =>
     fill(
       head + (isConfigured ? `<link rel="preconnect" crossorigin href="${DATABASE}" />` : ''),
       '',
-      renderToStaticMarkup(<PageLoading />),
+      renderToStaticMarkup(
+        <>
+          {intro}
+          <PageLoading />
+        </>,
+      ),
     )
 
   async function write(file: string, path: string, queries = createQueries(), mark = path) {
@@ -138,16 +144,23 @@ export async function renderSite(template: string, mathsStyles: string, most = I
       shownOn[path] && only(...shownOn[path]),
     )
   const addresses = [...listed]
-  // The browser draws the page of a university. Search engines and link previews get its title.
+  // The browser draws the page of a university. Search engines get its name and what is on it.
   for (const university of queries.getQueryData(universitiesQuery.queryKey) ?? []) {
     if (!university.slug) continue
     const path = `/universities/${university.slug}`
+    const about = universityHead(university)
     const head = renderToString(
       <StaticRouter location={path}>
-        <Head {...universityHead(university)} />
+        <Head {...about} />
       </StaticRouter>,
     )
-    files.set(`${path.slice(1)}/index.html`, unfinished(head))
+    const intro = (
+      <div className="sr-only">
+        <h1>{university.name}</h1>
+        <p>{about.description}</p>
+      </div>
+    )
+    files.set(`${path.slice(1)}/index.html`, unfinished(head, intro))
     addresses.push(path)
   }
   for (const stream of streams) {

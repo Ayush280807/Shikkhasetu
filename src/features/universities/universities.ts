@@ -159,8 +159,8 @@ export const useCollegeCourses = (college: string | undefined) =>
 
 /** The title and description of a university's page, also used for link previews. */
 export const universityHead = (u: University): HeadProps => ({
-  title: `${u.name}: courses and colleges`,
-  description: `${universityKinds[u.kind]}${u.district ? ` in ${u.district}` : ''}, West Bengal. Courses, colleges and the syllabi that ShikkhaSetu covers for each admission year.`,
+  title: u.name.length > 55 ? u.name : `${u.name}: courses and colleges`,
+  description: `${u.name}: ${universityKinds[u.kind]}${u.district ? ` in ${u.district}` : ''}, West Bengal. Courses, colleges and the syllabi that ShikkhaSetu covers for each admission year.`,
 })
 
 export const courseName = (course: Pick<Course, 'degree' | 'branch' | 'short_name'>) =>
