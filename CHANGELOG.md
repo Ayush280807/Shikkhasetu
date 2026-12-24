@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.13.0 - 2026-12-24
+
+Syllabi for the first universities besides MAKAUT.
+
+- **Honours courses of three universities:** the University of Calcutta, the University of Kalyani and West Bengal State University. 73 courses with 1,560 major papers, read from the documents that the universities have published. Each syllabus links to its document.
+- **Units and topics** of a paper stand on its page, for everyone. The tutor knows them too.
+- **1,005 new questions** for arts, science, commerce and management. They are sorted into short, medium and long, because each university has its own marks.
+- **Examination patterns** for nine courses, where the document prints one pattern for all major papers.
+- **Choosing a university** on the page of the important questions. Someone who is signed in sees their own first.
+- Nothing of this has been checked by a teacher yet, and the pages say so. MAKAUT's records have not changed.
+
 ## 0.12.0 - 2026-12-24
 
 For every university of West Bengal.

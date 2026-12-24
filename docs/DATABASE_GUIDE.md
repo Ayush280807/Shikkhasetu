@@ -1,36 +1,41 @@
 # Database guide
 
-The database is defined by the files in `supabase/migrations/`, applied in order. Version 0.10 is live and ends with `…000900`. Everything after it is applied when version 0.12 is published.
+The database is defined by the files in `supabase/migrations/`, applied in order. Files that the live database already has are never changed. A correction is a new file.
 
-| File                               | Contents                                                                                                     |
-| ---------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| `20261223000100_identity`          | Profiles, roles, teacher applications, preferences, activity log                                             |
-| `…000200_academic`                 | Universities to topics, enrolments, documents, chunks, knowledge search                                      |
-| `…000300_learning`                 | Conversations, progress, questions, quizzes, classes, assignments, reports                                   |
-| `…000400_actions`                  | Functions for quizzes, marking, classes, reports and the dashboard                                           |
-| `…000500_ai_control`               | AI models, limits, budget, usage records, storage rules, suspended accounts                                  |
-| `…000550_services`                 | Functions that only the backend may call                                                                     |
-| `…000600_pilot_syllabus`           | The MAKAUT pilot syllabus (unverified) and 18 draft questions                                                |
-| `…000700_two_step`                 | Two-step verification, enforced for every access rule                                                        |
-| `…000750_ai_providers`             | Backup, picture and search models, and the Groq and OpenAI settings                                          |
-| `…000800_important_questions`      | Tables, access rules and functions for important questions                                                   |
-| `…000900_curriculum_and_questions` | 36 programmes, 2,490 papers and 3,879 questions. Written by `scripts/build-content.mjs`                      |
-| `…001000_hardening`                | Class tests, limits for ordinary actions and for all changes of a person together, file names                |
-| `…001100_admin_panel`              | Switches for the whole site, limits for one person, accounts, figures and system state for administrators    |
-| `…001200_always_an_answer`         | Several models behind each other, answers from the library when no model is free, running total of the costs |
-| `…001300_staff_roles`              | The roles `reviewer` and `owner`                                                                             |
-| `…001400_owner`                    | One owner from the server's settings, rights of reviewers, a log that nobody can change                      |
-| `…001450_owner_settings`           | Maintenance, closing single parts, languages, notifications, limits for question papers                      |
-| `…001500_record_states`            | The states of a record: imported, unverified, verified, approved, archived                                   |
-| `…001600_west_bengal`              | Sources and reviews for all academic records, a syllabus for each batch, own subjects, coverage              |
-| `…001700_imports`                  | Imports from CSV and JSON files, with a trial and a way back                                                 |
-| `…001800_west_bengal_records`      | 62 universities, their colleges and courses. Written by `scripts/build-institutions.mjs`                     |
-| `…001900_question_papers`          | Previous question papers, their questions, and work in the background                                        |
-| `20261224000100_university_news`   | Sources, notices, reviews, notifications, the timer                                                          |
-| `…000200_news_sources`             | The addresses of the notice pages                                                                            |
-| `…000300_voice`                    | Speech models, agreement to voice input                                                                      |
-| `…000400_owner_overview`           | Statistics, jobs, security page, searching the log, exports                                                  |
-| `…000500_speed`                    | Rules that ask once instead of once for each record                                                          |
+| File                                  | Contents                                                                                                                  |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `20261223000100_identity`             | Profiles, roles, teacher applications, preferences, activity log                                                          |
+| `…000200_academic`                    | Universities to topics, enrolments, documents, chunks, knowledge search                                                   |
+| `…000300_learning`                    | Conversations, progress, questions, quizzes, classes, assignments, reports                                                |
+| `…000400_actions`                     | Functions for quizzes, marking, classes, reports and the dashboard                                                        |
+| `…000500_ai_control`                  | AI models, limits, budget, usage records, storage rules, suspended accounts                                               |
+| `…000550_services`                    | Functions that only the backend may call                                                                                  |
+| `…000600_pilot_syllabus`              | The MAKAUT pilot syllabus (unverified) and 18 draft questions                                                             |
+| `…000700_two_step`                    | Two-step verification, enforced for every access rule                                                                     |
+| `…000750_ai_providers`                | Backup, picture and search models, and the Groq and OpenAI settings                                                       |
+| `…000800_important_questions`         | Tables, access rules and functions for important questions                                                                |
+| `…000900_curriculum_and_questions`    | 36 programmes, 2,490 papers and 3,879 questions. Written by `scripts/build-content.mjs`                                   |
+| `…001000_hardening`                   | Class tests, limits for ordinary actions and for all changes of a person together, file names                             |
+| `…001100_admin_panel`                 | Switches for the whole site, limits for one person, accounts, figures and system state for administrators                 |
+| `…001200_always_an_answer`            | Several models behind each other, answers from the library when no model is free, running total of the costs              |
+| `…001300_staff_roles`                 | The roles `reviewer` and `owner`                                                                                          |
+| `…001400_owner`                       | One owner from the server's settings, rights of reviewers, a log that nobody can change                                   |
+| `…001450_owner_settings`              | Maintenance, closing single parts, languages, notifications, limits for question papers                                   |
+| `…001500_record_states`               | The states of a record: imported, unverified, verified, approved, archived                                                |
+| `…001600_west_bengal`                 | Sources and reviews for all academic records, a syllabus for each batch, own subjects, coverage                           |
+| `…001700_imports`                     | Imports from CSV and JSON files, with a trial and a way back                                                              |
+| `…001800_west_bengal_records`         | 62 universities, their colleges and courses. Written by `scripts/build-institutions.mjs`                                  |
+| `…001900_question_papers`             | Previous question papers, their questions, and work in the background                                                     |
+| `20261224000100_university_news`      | Sources, notices, reviews, notifications, the timer                                                                       |
+| `…000200_news_sources`                | The addresses of the notice pages                                                                                         |
+| `…000300_voice`                       | Speech models, agreement to voice input                                                                                   |
+| `…000400_owner_overview`              | Statistics, jobs, security page, searching the log, exports                                                               |
+| `…000500_speed`                       | Rules that ask once instead of once for each record                                                                       |
+| `…000600_papers_of_every_university`  | Units and topics for visitors, papers with their university, the functions that load syllabi                              |
+| `…000700_questions_for_more_subjects` | 1,005 questions for subjects outside engineering. This file and the next three are written by `scripts/build-syllabi.mjs` |
+| `…000800_syllabi_calcutta`            | 29 courses of the University of Calcutta                                                                                  |
+| `…000900_syllabi_kalyani`             | 17 courses of the University of Kalyani                                                                                   |
+| `…001000_syllabi_west_bengal_state`   | 27 courses of West Bengal State University                                                                                |
 
 ## Main tables
 

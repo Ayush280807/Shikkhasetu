@@ -20,7 +20,7 @@ A **set** covers one topic area, such as Data structures, and is used by every p
 
 The first 404 sets came from the text files in `content/`. `node scripts/build-content.mjs` checks these files and reports papers without questions. They show how the first version was made: the database is now the only current copy, so make changes in the admin area.
 
-The paper lists come from the course structures on https://makautexam.net/aicte_details/. The questions were written for this project with AI help. They are not past papers.
+The paper lists come from the course structures on https://makautexam.net/aicte_details/. Another 112 sets for arts, science, commerce and management came with the syllabi of three more universities. They are in `content/syllabi`, whose [README](../content/syllabi/README.md) explains the format, and `scripts/build-syllabi.mjs` checks them. All questions were written for this project with AI help. They are not past papers.
 
 ## Question datasets (Admin > Question bank > Import)
 

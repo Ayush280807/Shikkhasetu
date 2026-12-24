@@ -1,15 +1,15 @@
-# Testing report: version 0.12
+# Testing report: version 0.13
 
 Run on 24 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, Chrome). These are actual results, and everything ran locally. The figures of version 0.11 are in the [release report](RELEASE_REPORT.md).
 
-| Check                              | Command                 | Result                                                         |
-| ---------------------------------- | ----------------------- | -------------------------------------------------------------- |
-| Frontend tests                     | `npm test`              | 141 of 141 passed                                              |
-| Database and access-rule tests     | `npm test`              | 227 of 227 passed                                              |
-| AI and backend function tests      | `npm test`              | 277 of 277 passed                                              |
-| Whole product in a real browser    | `npm run test:journeys` | 39 of 39 journeys passed                                       |
-| Known vulnerabilities              | `npm audit`             | 0 found                                                        |
-| Load try with 12 invented students | `npm run test:load`     | 1,813 requests, no errors. See [load testing](LOAD_TESTING.md) |
+| Check                              | Command                 | Result                                                                       |
+| ---------------------------------- | ----------------------- | ---------------------------------------------------------------------------- |
+| Frontend tests                     | `npm test`              | 144 of 144 passed                                                            |
+| Database and access-rule tests     | `npm test`              | 238 of 238 passed                                                            |
+| AI and backend function tests      | `npm test`              | 277 of 277 passed                                                            |
+| Whole product in a real browser    | `npm run test:journeys` | 41 of 41 journeys passed                                                     |
+| Known vulnerabilities              | `npm audit`             | 0 found                                                                      |
+| Load try with 12 invented students | `npm run test:load`     | Version 0.12: 1,813 requests, no errors. See [load testing](LOAD_TESTING.md) |
 
 No real AI model, speech service, email or hosted project was part of these tests.
 
@@ -53,6 +53,7 @@ These checks belong to version 0.10.
 - **Access rules:** visitors, students, teachers and administrators each try to read and change what they should not, including forged messages, roles, answers, other people's files and backend-only functions.
 - **Findings of the security audit:** reading a class test early or trying it out first, paths into other folders, wrong class codes without end, failed AI requests without end, too large requests, foreign websites, an old log-in.
 - **Administrators:** every switch, own limits, suspension, logging out, help with lost access, deletion, the log, and that nobody else can use any of it.
+- **Syllabi of other universities:** every paper has a place in one semester of one batch, a batch never sees the papers of another one, papers of two universities are never mixed, every syllabus names its document and is marked as not verified, patterns add up, MAKAUT's records are unchanged, visitors can read units but not change them.
 - **Finished pages:** 150 papers are compared with the database word by word, React takes over without drawing again, titles, main addresses, sitemap, "not found", redirects and security headers.
 - **Important questions:** every paper has questions of all three kinds, every admission year has one syllabus, reading without an account, search, print view, full answers saved once for everyone, reports, corrections that remove the "checked" mark and old answers.
 - **Learning:** hidden answers, marking, progress, weak topics, time limits, class work from start to finish.

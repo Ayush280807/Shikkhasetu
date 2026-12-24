@@ -24,19 +24,21 @@ Browser (React)
 
 ## Decisions
 
-| Decision                                              | Reason                                                                                                                          |
-| ----------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Finished HTML from our own build script               | A framework that draws pages on a server would cost more and add parts to secure. Everything behind log-in stays in the browser |
-| A paper has one main address                          | The same paper belongs to many streams. Search engines are told which address counts, so 2,490 addresses become 1,414 pages     |
-| Groq's free plan first, OpenAI as a one-button change | The pilot costs nothing. The free plan has a backup model, because its daily limits are small                                   |
-| Free search model `gte-small` inside Supabase         | No extra key or cost. It understands English only; OpenAI's search model handles Bengali and Hindi                              |
-| Important questions are open to everyone              | Students can revise without an account, and the AI is not needed to read them                                                   |
-| One question set can serve many papers                | 404 sets cover 2,490 papers. A correction reaches every stream at once                                                          |
-| Documents are prepared in small batches               | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue     |
-| PDF text is extracted in the admin's browser          | It costs nothing and avoids the function limits. Only scanned pages use the AI                                                  |
-| Limits are counted in the database                    | They hold on every server and cannot be skipped by calling the database directly                                                |
-| React Router 7, TypeScript 6                          | Newer versions need a newer Node.js or are not supported by the linting tools yet                                               |
-| Tests run Postgres inside the test process            | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                            |
+| Decision                                              | Reason                                                                                                                                                                           |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Finished HTML from our own build script               | A framework that draws pages on a server would cost more and add parts to secure. Everything behind log-in stays in the browser                                                  |
+| A paper has one main address                          | The same paper belongs to many streams. Search engines are told which address counts, so 4,050 addresses become 2,754 pages. Papers of two universities are never the same paper |
+| Groq's free plan first, OpenAI as a one-button change | The pilot costs nothing. The free plan has a backup model, because its daily limits are small                                                                                    |
+| Free search model `gte-small` inside Supabase         | No extra key or cost. It understands English only; OpenAI's search model handles Bengali and Hindi                                                                               |
+| Important questions are open to everyone              | Students can revise without an account, and the AI is not needed to read them                                                                                                    |
+| Codes in addresses have hyphens for `/` and `.`       | A slash would divide the address, and a dot looks like the end of a file name                                                                                                    |
+| Official documents are linked, not copied             | Only papers, units, hours and topics are taken over. The text belongs to the university                                                                                          |
+| One question set can serve many papers                | 516 sets cover 4,036 papers. A correction reaches every stream at once                                                                                                           |
+| Documents are prepared in small batches               | Edge Functions have short time and memory limits. The admin page asks for one batch at a time, and work can always continue                                                      |
+| PDF text is extracted in the admin's browser          | It costs nothing and avoids the function limits. Only scanned pages use the AI                                                                                                   |
+| Limits are counted in the database                    | They hold on every server and cannot be skipped by calling the database directly                                                                                                 |
+| React Router 7, TypeScript 6                          | Newer versions need a newer Node.js or are not supported by the linting tools yet                                                                                                |
+| Tests run Postgres inside the test process            | The development PC cannot run Docker comfortably. The real SQL, rules and functions are still tested                                                                             |
 
 ## More detail
 

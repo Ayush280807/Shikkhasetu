@@ -2,7 +2,7 @@
 
 Two students of the same course can have different syllabi, because the university changed it between their years. ShikkhaSetu therefore never asks "which syllabus is the newest?" but "which syllabus applied when this student's batch started?"
 
-**State:** implemented and tested. Only MAKAUT has syllabi so far. See the [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md).
+**State:** implemented and tested. Four universities have syllabi so far. See the [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md).
 
 ## The parts of a syllabus
 
@@ -56,7 +56,7 @@ The tutor gets the student's university, course, semester, batch and syllabus. D
 
 ## The examination pattern
 
-Each syllabus can have an official pattern: full marks, time, and the groups with their marks and choices. It needs an official address. It is used for mock papers and shown to the students. **Without it, no pattern is assumed.** MAKAUT's usual pattern is never used for others.
+Each syllabus can have an official pattern: full marks, time if the document says it, and the groups with their marks and choices. It needs an official address. It is used for mock papers and shown to the students. **Without it, no pattern is assumed.** MAKAUT's usual pattern is never used for others.
 
 ## For administrators
 

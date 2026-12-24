@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 24 December 2026, version 0.12.0. What changed is in the [changelog](../CHANGELOG.md).
+**Updated:** 24 December 2026, version 0.13.0. What changed is in the [changelog](../CHANGELOG.md).
 
 Website: https://shikkhasetu-learn.vercel.app. Version 0.12 was published there on 24 December 2026.
 
@@ -8,7 +8,8 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.12 was published there 
 
 "Tested" means with the project's test server and stand-ins for the AI and for foreign websites. See the [testing report](TESTING_REPORT.md).
 
-- **Important questions:** 3,879 questions for 2,490 papers in 36 MAKAUT B.Tech streams
+- **Important questions:** 4,884 questions. They cover 2,490 papers in 36 MAKAUT B.Tech streams and 1,546 papers in 73 honours courses of Calcutta, Kalyani and West Bengal State University
+- **Units and topics:** for 1,414 of the 1,560 papers of those three universities
 - **Universities:** all 62 of West Bengal, and a syllabus that follows from the batch. See [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md)
 - **Tutor:** general and syllabus questions in three languages, several models, and answers from the question library when none is available
 - **Question papers:** upload, correction, analysis, mock papers, practice, sharing after a review
@@ -20,25 +21,25 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.12 was published there 
 
 | What                                             | Missing                                                      |
 | ------------------------------------------------ | ------------------------------------------------------------ |
-| Quality of AI answers, marking and reading scans | The AI key, and real questions in three languages            |
-| Voice input. Switched off until then             | The AI key, and a test with real speakers                    |
+| Quality of AI answers, marking and reading scans | Real questions in three languages, read by teachers          |
+| Voice input. Switched off until then             | A test with real speakers                                    |
 | Daily look at the notice pages                   | Shown to work only when **Admin > News > Sources** has times |
 | Load of 500 to 2,000 students                    | A second Supabase project                                    |
 
 ## Only the owner can do this
 
-| #   | What                                                                          | Where                                            |
-| --- | ----------------------------------------------------------------------------- | ------------------------------------------------ |
-| 1   | **Groq key**, as `AI_COMPATIBLE_API_KEY`                                      | [Deployment guide](DEPLOYMENT_GUIDE.md), step 4  |
-| 2   | **`OWNER_ADMIN_EMAIL`**, then two-step verification and one visit to `/admin` | Step 4 and [owner's guide](OWNER_ADMIN_PANEL.md) |
-| 3   | **Email sender**. Until then new students get no confirmation                 | Step 3                                           |
-| 4   | Checking syllabi and questions with teachers                                  | Admin                                            |
-| 5   | Legal review of privacy and terms                                             | A qualified person                               |
+| #   | What                                                          | Where                                           |
+| --- | ------------------------------------------------------------- | ----------------------------------------------- |
+| 1   | **Email sender**. Until then new students get no confirmation | [Deployment guide](DEPLOYMENT_GUIDE.md), step 3 |
+| 2   | Checking syllabi and questions with teachers                  | Admin                                           |
+| 3   | Legal review of privacy and terms                             | A qualified person                              |
+
+The Groq key and the owner's address have been set, and the owner uses two-step verification.
 
 ## Known limits
 
-- The important questions are not past papers. They were written with AI help from the names of the papers, and no teacher has checked them.
-- No syllabus is verified, and only MAKAUT has any. Unit-by-unit text exists for three papers.
+- The important questions are not past papers. They were written with AI help from the published syllabi, and no teacher has checked them.
+- No syllabus is verified. Four universities have some. Outside MAKAUT only the major papers are listed, and three papers of MAKAUT have units.
 - The free AI plan answers about 200 to 300 questions a day for all students together.
 - The free document search understands English only, and no documents are loaded yet.
 - No email or push notifications. Menus are in English only.

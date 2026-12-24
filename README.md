@@ -2,11 +2,11 @@
 
 > Every student deserves a teacher who never gives up.
 
-A learning platform for university students and teachers in West Bengal: important questions for every MAKAUT B.Tech stream, analysis of old question papers, university news, and step-by-step help in Bengali, Hindi and English.
+A learning platform for university students and teachers in West Bengal: syllabi and important questions for MAKAUT B.Tech and for honours courses of three more universities, analysis of old question papers, university news, and step-by-step help in Bengali, Hindi and English.
 
 **Live site:** https://shikkhasetu-learn.vercel.app
 
-**Status:** the important questions are open to everyone, and log-in works. New AI answers need the owner's key, and new students need an email sender. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
+**Status:** the syllabi and important questions are open to everyone, and log-in and the tutor work. New students need an email sender. See [PROJECT_STATUS](docs/PROJECT_STATUS.md).
 
 ## Run it
 
