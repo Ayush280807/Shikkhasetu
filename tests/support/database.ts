@@ -157,7 +157,9 @@ export async function createDatabase() {
       `select id from public.programmes where slug = 'cse-aiml'`,
     )
     const subjects = await setup<{ id: string; code: string }>(
-      'select id, code from public.subjects s where exists (select 1 from public.units u where u.subject_id = s.id)',
+      `select s.id, s.code from public.subjects s join public.syllabus_versions v on v.id = s.syllabus_version_id
+       where v.programme_id = $1 and exists (select 1 from public.units u where u.subject_id = s.id)`,
+      [programme!.id],
     )
     await as(
       user,

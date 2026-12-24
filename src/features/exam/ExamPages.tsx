@@ -14,7 +14,10 @@ import { useAuth } from '@/features/auth/auth'
 import {
   admissionYears,
   type Stream,
+  streamName,
   type Subject,
+  type UniversityName,
+  universityName,
   useEnrolment,
   useMySubjects,
   useStreams,
@@ -25,45 +28,58 @@ import { ReportButton } from '@/features/student/ReportButton'
 import { ReadAloud } from '@/features/voice/ReadAloud'
 import { browserStore } from '@/lib/browserStore'
 import { backend, load } from '@/lib/data'
-import { type Language, plural } from '@/lib/format'
+import type { Language } from '@/lib/format'
 import { useLanguages } from '@/lib/platform'
 import { openDb } from '@/lib/openDb'
 import {
   asList,
-  examGroups,
+  codeInPath,
   type ExamQuestion,
+  groupsOf,
   inParts,
   type Marks,
   type Paper,
   paperHead,
   paperPath,
+  questionSizes,
   useExamBase,
   usePaper,
+  usesTheseMarks,
 } from './exam'
+import { PaperPattern, PaperSyllabus } from './PaperSyllabus'
 
 const link = 'text-link'
 const PATTERN = 'https://makautexam.net/aicte_details/Syllabus/CSEAI/AllSem22.pdf'
 
 /** What these questions are, and what they are not. Shown wherever they can be found. */
-function AboutTheQuestions() {
+function AboutTheQuestions({ university }: { university?: UniversityName }) {
   const signedIn = useAuth().status === 'signedIn'
+  const isMakaut = !university || usesTheseMarks(university)
   return (
     <Section title="About these questions">
       <Card className="grid gap-3">
         <p>
-          They were written for ShikkhaSetu from the papers in MAKAUT’s published course lists. They
-          are <strong>not past papers</strong>, they do not come from the university, and nobody can
+          They were written for ShikkhaSetu from the papers in the published syllabi. They are{' '}
+          <strong>not past papers</strong>, they do not come from a university, and nobody can
           promise that one of them will be in your exam. Use them to find out what you cannot
           explain yet.
         </p>
-        <p>
-          They follow the pattern printed in{' '}
-          <a href={PATTERN} target="_blank" rel="noopener noreferrer" className={link}>
-            MAKAUT’s CSE (AI) syllabus of 2022
-          </a>
-          : 70 marks in 3 hours, with ten 1-mark questions, three of five 5-mark questions and three
-          of five 15-mark questions. Some papers differ, so check your own syllabus.
-        </p>
+        {isMakaut && (
+          <p>
+            {university ? 'They' : 'Those for MAKAUT'} follow the pattern printed in{' '}
+            <a href={PATTERN} target="_blank" rel="noopener noreferrer" className={link}>
+              MAKAUT’s CSE (AI) syllabus of 2022
+            </a>
+            : 70 marks in 3 hours, with ten 1-mark questions, three of five 5-mark questions and
+            three of five 15-mark questions. Some papers differ, so check your own syllabus.
+          </p>
+        )}
+        {(!university || !isMakaut) && (
+          <p>
+            {university ? 'They' : 'Those for other universities'} are sorted into short, medium and
+            long questions. The marks in your exam depend on the pattern of your university.
+          </p>
+        )}
         <p>
           “Checked” means that a teacher read the questions and answers. The others can contain
           mistakes.{' '}
@@ -87,11 +103,11 @@ export function StreamsPage() {
   return (
     <Page
       title="Important questions"
-      intro="Exam suggestions for every MAKAUT B.Tech stream: 1-mark, 5-mark and 15-mark questions for each paper, with the points a good answer needs."
+      intro="Choose your university and course. Each paper has questions with the points a good answer needs, and its units and topics where they have been added."
       head={{
-        title: 'Important questions for MAKAUT B.Tech',
+        title: 'Important questions and syllabi for colleges in West Bengal',
         description:
-          'Free important questions for every MAKAUT B.Tech stream and semester: 1-mark, 5-mark and 15-mark questions for each paper, with the points of a good answer.',
+          'Free important questions with answers, and the syllabus of each paper, for MAKAUT B.Tech and for honours courses of Calcutta, Kalyani and West Bengal State University.',
       }}
     >
       <form
@@ -122,34 +138,104 @@ export function StreamsPage() {
       <Loaded query={streams}>
         {(list) => {
           const shown = list.filter((stream) => stream.slug && stream.versions.length)
-          const inArea = (area: string) => shown.filter((stream) => stream.area === area)
-          // The largest group first, because most visitors look for something in it.
-          const areas = [...new Set(shown.map((stream) => stream.area))].sort(
-            (a, b) => inArea(b).length - inArea(a).length,
-          )
-          return areas.map((area) => (
-            <Section key={area} title={area}>
-              <ul className="max-sm:divide-y max-sm:divide-line max-sm:overflow-hidden max-sm:panel sm:grid sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
-                {inArea(area).map((stream) => (
-                  <li key={stream.id}>
-                    <Link
-                      to={`${base}/${stream.slug}`}
-                      className="block h-full px-5 py-3.5 max-sm:active:bg-raised sm:panel sm:py-4 sm:lift"
-                    >
-                      <span className="block font-display text-lg font-bold text-heading">
-                        {stream.short_name}
-                      </span>
-                      <span className="text-sm text-muted">{stream.branch}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </Section>
-          ))
+          return signedIn ? <WithMine streams={shown} /> : <Universities streams={shown} />
         }}
       </Loaded>
       <AboutTheQuestions />
     </Page>
+  )
+}
+
+/** A row of links of which one is chosen. The choice is part of the address. */
+function Choices({ label, options }: { label: string; options: [string, string, boolean][] }) {
+  return (
+    <nav aria-label={label}>
+      <ul className="flex flex-wrap gap-2">
+        {options.map(([name, search, isChosen]) => (
+          <li key={name}>
+            <Link
+              to={{ search }}
+              replace
+              preventScrollReset
+              aria-current={isChosen ? 'page' : undefined}
+              className={`inline-flex min-h-11 items-center rounded-lg border px-4 font-semibold text-heading transition-colors ${isChosen ? 'border-accent bg-accent-soft' : 'border-edge/70 bg-surface hover:border-accent hover:bg-raised'}`}
+            >
+              {name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+/** The courses of one university: the chosen one, the own one, or the one with the most courses. */
+function Universities({ streams, mine }: { streams: Stream[]; mine?: string }) {
+  const [params] = useSearchParams()
+  const universities = largestFirst(streams, (stream) => stream.university_id).map(
+    ([id, courses]) => ({ id, courses, ...courses[0]!.universities }),
+  )
+  const shown =
+    universities.find((u) => u.slug === params.get('university')) ??
+    universities.find((u) => u.id === mine) ??
+    universities[0]
+  if (!shown) return null
+  return (
+    <>
+      <Choices
+        label="Universities"
+        options={universities.map((u) => [
+          universityName(u),
+          String(new URLSearchParams({ university: u.slug ?? '' })),
+          u === shown,
+        ])}
+      />
+      <Section title={shown.name}>
+        <div className="grid gap-7">
+          {largestFirst(shown.courses, (stream) => stream.area).map(([area, streams]) => (
+            <div key={area}>
+              <h3 className="mb-3 font-semibold text-muted">{area}</h3>
+              <StreamCards streams={streams} />
+            </div>
+          ))}
+        </div>
+      </Section>
+    </>
+  )
+}
+
+function WithMine({ streams }: { streams: Stream[] }) {
+  return <Universities streams={streams} mine={useEnrolment().data?.university_id} />
+}
+
+/** Groups with the most entries first, because most visitors look for something in them. */
+function largestFirst(streams: Stream[], key: (stream: Stream) => string) {
+  const groups = new Map<string, Stream[]>()
+  for (const stream of streams)
+    groups.set(key(stream), [...(groups.get(key(stream)) ?? []), stream])
+  return [...groups].sort(([, a], [, b]) => b.length - a.length)
+}
+
+function StreamCards({ streams }: { streams: Stream[] }) {
+  const base = useExamBase()
+  return (
+    <ul className="max-sm:divide-y max-sm:divide-line max-sm:overflow-hidden max-sm:panel sm:grid sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
+      {streams.map((stream) => (
+        <li key={stream.id}>
+          <Link
+            to={`${base}/${stream.slug}`}
+            className="block h-full px-5 py-3.5 max-sm:active:bg-raised sm:panel sm:py-4 sm:lift"
+          >
+            <span className="block font-display text-lg font-bold text-heading">
+              {stream.short_name}
+            </span>
+            <span className="text-sm text-muted">
+              {stream.degree === 'B.Tech' ? stream.branch : stream.degree}
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   )
 }
 
@@ -160,6 +246,7 @@ type Found = {
   slug: string
   stream: string
   year: number
+  university: string
 }
 const MOST = 60
 
@@ -178,13 +265,11 @@ function Results({ term }: { term: string }) {
               <List>
                 {list.map((paper) => (
                   <li key={`${paper.slug}${paper.year}${paper.code}`}>
-                    <RowLink
-                      to={`${base}/${paper.slug}/${paper.year}/${encodeURIComponent(paper.code)}`}
-                    >
+                    <RowLink to={`${base}/${paper.slug}/${paper.year}/${codeInPath(paper.code)}`}>
                       <span className="block font-semibold text-heading">{paper.name}</span>
                       <span className="text-sm text-muted">
-                        {paper.stream}, semester {paper.semester}, {paper.code}, admitted from{' '}
-                        {paper.year}
+                        {paper.stream}, {paper.university}, semester {paper.semester}, {paper.code},
+                        admitted from {paper.year}
                       </span>
                     </RowLink>
                   </li>
@@ -198,7 +283,7 @@ function Results({ term }: { term: string }) {
             </>
           ) : (
             <Empty title="No paper matches">
-              Try one word of its name, or open your stream below.
+              Try one word of its name, or open your course below.
             </Empty>
           )
         }
@@ -259,7 +344,7 @@ function NotFound({ children }: { children: ReactNode }) {
     <Page title="Not found" head={{ hidden: true }}>
       <Notice tone="warning">{children}</Notice>
       <ButtonLink to={base} className="justify-self-start">
-        See all streams
+        See all courses
       </ButtonLink>
     </Page>
   )
@@ -278,6 +363,9 @@ export function StreamPage() {
   return stream ? <OneStream stream={stream} /> : <NotFound>There is no such stream.</NotFound>
 }
 
+const years = (version: Stream['versions'][number]) =>
+  version.from_year === version.to_year ? `in ${version.from_year}` : admissionYears(version)
+
 function OneStream({ stream }: { stream: Stream }) {
   const base = useExamBase()
   const [params, setParams] = useSearchParams()
@@ -285,14 +373,24 @@ function OneStream({ stream }: { stream: Stream }) {
     stream.versions.find((v) => String(v.from_year) === params.get('admitted')) ??
     usualVersion(stream)!
   const papers = useVersionSubjects(version.id)
+  const { universities: university } = stream
+  const name = streamName(stream)
+  const place = universityName(university)
   return (
     <Page
-      title={`${stream.short_name}: important questions`}
-      back={{ to: base, label: 'All streams' }}
-      intro={`${stream.degree} in ${stream.branch}`}
+      title={`${stream.short_name}: ${usesTheseMarks(university) ? 'important questions' : 'syllabus and questions'}`}
+      back={{ to: `${base}?university=${university.slug}`, label: 'All courses' }}
+      intro={`${[stream.degree, stream.branch].filter(Boolean).join(' in ')}, ${place}`}
       head={{
-        title: `${stream.short_name} important questions for MAKAUT B.Tech`,
-        description: `Important questions for ${stream.degree} in ${stream.branch} at MAKAUT, semester by semester: 1, 5 and 15 marks, with the points a good answer needs.`,
+        ...(usesTheseMarks(university)
+          ? {
+              title: `${stream.short_name} important questions for MAKAUT B.Tech`,
+              description: `Important questions for ${stream.degree} in ${stream.branch} at MAKAUT, semester by semester: 1, 5 and 15 marks, with the points a good answer needs.`,
+            }
+          : {
+              title: `${name.replace(' Honours)', ')')}, ${place}: syllabus`,
+              description: `${name} at ${place}: the major papers of each semester, with their units and topics and with important questions and answers.`,
+            }),
         facts: breadcrumbs([
           { name: 'Important questions', path: '/important-questions' },
           { name: stream.short_name, path: `/important-questions/${stream.slug}` },
@@ -320,30 +418,19 @@ function OneStream({ stream }: { stream: Stream }) {
           const groups = [...new Set(here.map((paper) => paper.elective_group))].filter(Boolean)
           return (
             <>
-              <nav aria-label="Semesters">
-                <ul className="flex flex-wrap gap-2">
-                  {semesters.map((n) => (
-                    <li key={n}>
-                      <Link
-                        to={{
-                          search: String(
-                            new URLSearchParams({
-                              admitted: String(version.from_year),
-                              semester: String(n),
-                            }),
-                          ),
-                        }}
-                        replace
-                        preventScrollReset
-                        aria-current={n === semester ? 'page' : undefined}
-                        className={`inline-flex min-h-11 items-center rounded-lg border px-4 font-semibold text-heading transition-colors ${n === semester ? 'border-accent bg-accent-soft' : 'border-edge/70 bg-surface hover:border-accent hover:bg-raised'}`}
-                      >
-                        Semester {n}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </nav>
+              <Choices
+                label="Semesters"
+                options={semesters.map((n) => [
+                  `Semester ${n}`,
+                  String(
+                    new URLSearchParams({
+                      admitted: String(version.from_year),
+                      semester: String(n),
+                    }),
+                  ),
+                  n === semester,
+                ])}
+              />
               <Section title={`Semester ${semester}`}>
                 <PaperList papers={here.filter((paper) => !paper.elective_group)} />
                 {groups.map((group) => (
@@ -358,9 +445,9 @@ function OneStream({ stream }: { stream: Stream }) {
         }}
       </Loaded>
       <p className="text-muted">
-        Paper list: {version.label}, from the{' '}
+        Paper list: {version.label}, for students admitted {years(version)}, from the{' '}
         <a href={version.source_url} target="_blank" rel="noopener noreferrer" className={link}>
-          official course structure
+          official {usesTheseMarks(university) ? 'course structure' : 'syllabus'}
         </a>
         .{' '}
         {version.verification === 'verified'
@@ -368,7 +455,7 @@ function OneStream({ stream }: { stream: Stream }) {
           : 'It has not been compared with the original by an administrator yet.'}{' '}
         {version.notes}
       </p>
-      <AboutTheQuestions />
+      <AboutTheQuestions university={university} />
     </Page>
   )
 }
@@ -428,6 +515,7 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
   const [revised, toggle] = useRevised(paper.id)
   const [hideRevised, setHideRevised] = useState(false)
   const done = paper.questions.filter((q) => revised.includes(q.id)).length
+  const groups = groupsOf(paper.university)
   const checked = paper.sets.length > 0 && paper.sets.every((set) => set.checked)
   const shown = paper.questions.filter(
     (q) =>
@@ -442,7 +530,7 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
         to: `${base}/${back}&semester=${paper.semester}`,
         label: `${paper.stream}, semester ${paper.semester}`,
       }}
-      intro={paper.code}
+      intro={`${paper.code}, ${universityName(paper.university)}`}
       head={paperHead(paper, pathname.replace(/^\/app/, ''))}
       actions={
         <Button variant="secondary" onClick={() => window.print()}>
@@ -451,44 +539,62 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
         </Button>
       }
     >
-      <Notice tone={checked ? 'info' : 'warning'}>
-        {checked
-          ? 'A teacher checked these questions. '
-          : 'No teacher has checked these questions yet, so an answer can be wrong. '}
-        They were written for practice. They are not past papers or a prediction of your exam.
-      </Notice>
-      <div className="grid gap-3 print:hidden sm:grid-cols-3">
-        <div className="mb-2 sm:col-span-3">
-          <Meter
-            label={`${done} of ${paper.questions.length} revised`}
-            value={Math.round((100 * done) / Math.max(paper.questions.length, 1))}
-            note="Kept in this browser only."
-          />
-        </div>
-        <Select
-          label="Show"
-          className="sm:col-span-3 sm:max-w-xs"
-          value={marks}
-          onChange={(event) => setMarks(event.target.value)}
-          options={[
-            ['', `All ${paper.questions.length} questions`],
-            ...([1, 5, 15] as const).map((n) => [String(n), `${plural(n, 'mark')} each`] as const),
-          ]}
-        />
-        <Choice checked={coreOnly} onChange={(event) => setCoreOnly(event.target.checked)}>
-          Only what to revise first
-        </Choice>
-        <Choice checked={answers} onChange={(event) => setAnswers(event.target.checked)}>
-          Show all answers
-        </Choice>
-        <Choice checked={hideRevised} onChange={(event) => setHideRevised(event.target.checked)}>
-          Hide what I have revised
-        </Choice>
-      </div>
-      {!shown.length && (
-        <Empty title="Nothing left to show">Change the choices above to see more questions.</Empty>
+      {/* The papers of MAKAUT came without units. There the questions are what a visitor wants. */}
+      {(paper.units.length > 0 || !usesTheseMarks(paper.university)) && (
+        <PaperSyllabus paper={paper} />
       )}
-      {([1, 5, 15] as const).map((n) => (
+      <PaperPattern paper={paper} />
+      {paper.questions.length ? (
+        <>
+          <Notice tone={checked ? 'info' : 'warning'}>
+            {checked
+              ? 'A teacher checked these questions. '
+              : 'No teacher has checked these questions yet, so an answer can be wrong. '}
+            They were written for practice. They are not past papers or a prediction of your exam.
+          </Notice>
+          <div className="grid gap-3 print:hidden sm:grid-cols-3">
+            <div className="mb-2 sm:col-span-3">
+              <Meter
+                label={`${done} of ${paper.questions.length} revised`}
+                value={Math.round((100 * done) / paper.questions.length)}
+                note="Kept in this browser only."
+              />
+            </div>
+            <Select
+              label="Show"
+              className="sm:col-span-3 sm:max-w-xs"
+              value={marks}
+              onChange={(event) => setMarks(event.target.value)}
+              options={[
+                ['', `All ${paper.questions.length} questions`],
+                ...questionSizes.map((n) => [String(n), groups[n].option] as const),
+              ]}
+            />
+            <Choice checked={coreOnly} onChange={(event) => setCoreOnly(event.target.checked)}>
+              Only what to revise first
+            </Choice>
+            <Choice checked={answers} onChange={(event) => setAnswers(event.target.checked)}>
+              Show all answers
+            </Choice>
+            <Choice
+              checked={hideRevised}
+              onChange={(event) => setHideRevised(event.target.checked)}
+            >
+              Hide what I have revised
+            </Choice>
+          </div>
+          {!shown.length && (
+            <Empty title="Nothing left to show">
+              Change the choices above to see more questions.
+            </Empty>
+          )}
+        </>
+      ) : (
+        <Empty title="No questions yet">
+          Questions for this paper have not been written yet. The tutor can still help you with it.
+        </Empty>
+      )}
+      {questionSizes.map((n) => (
         <Group
           key={n}
           marks={n}
@@ -499,7 +605,7 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
           onRevised={toggle}
         />
       ))}
-      <AboutTheQuestions />
+      {paper.questions.length > 0 && <AboutTheQuestions university={paper.university} />}
     </Page>
   )
 }
@@ -520,9 +626,10 @@ function Group({
   onRevised: (question: string) => void
 }) {
   if (!questions.length) return null
+  const { title, usual } = groupsOf(paper.university)[marks]
   return (
-    <Section title={examGroups[marks].title}>
-      <p className="-mt-2 mb-4 text-muted">{examGroups[marks].usual}</p>
+    <Section title={title}>
+      <p className="-mt-2 mb-4 text-muted">{usual}</p>
       <ol className="grid grid-cols-1 gap-4">
         {questions.map((question, i) => (
           <li key={question.id} className="waits-outside break-inside-avoid">
@@ -575,7 +682,8 @@ function More({ question, paper }: { question: ExamQuestion; paper: Paper }) {
   const [language, setLanguage] = useState<Language | null>(null)
   const offered = useLanguages()
   const signedIn = status === 'signedIn'
-  const ask = `Help me understand this ${question.marks}-mark question: ${question.prompt}`
+  const { one } = groupsOf(paper.university)[question.marks]
+  const ask = `Help me understand this ${one}: ${question.prompt}`
   const inside = pathname.startsWith('/app/') ? pathname : `/app${pathname}`
   return (
     <div className="mt-3 print:hidden">

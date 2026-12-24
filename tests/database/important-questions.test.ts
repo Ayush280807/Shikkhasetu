@@ -4,12 +4,19 @@ import { createDatabase, type Database } from '../support/database'
 
 let d: Database
 let student: string, admin: string
+let makaut: string
+/** Courses whose newest known syllabus is only for the batches up to this year. */
+const endedCourses: Record<string, number> = { 'cu-physiology': 2024 }
 
 beforeAll(async () => {
   d = await createDatabase()
   student = await d.createUser('Student')
   admin = await d.createUser('Admin', ['admin'])
   await d.onboard(student)
+  const [row] = await d.setup<{ id: string }>(
+    `select id from universities where short_name = 'MAKAUT'`,
+  )
+  makaut = row!.id
 }, 60_000)
 afterAll(() => d.close())
 
@@ -46,13 +53,18 @@ describe('the search behind the tutor', () => {
     const topics = async (query: string, mixed?: boolean) =>
       (await search(query, mixed)).map((hit) => `${hit.title}: ${hit.topic}`)
     expect(await topics('Explain deadlock conditions')).toContain('Operating systems: Deadlock')
-    expect(await topics('what is photosynthesis?')).toContain('Biology for engineers: Energy')
+    expect(await topics('what is photosynthesis?')).toContain(
+      'Plant Physiology and Metabolism: Photosynthesis',
+    )
+    expect(await topics('Who is the prime minister?')).toContain(
+      'Indian Constitution and Politics: Parliament and executive',
+    )
     // Words of another script or language must not hide the term that matters.
     expect((await topics('ডেডলক deadlock কী?', true))[0]).toBe('Operating systems: Deadlock')
     expect(await topics('Recursion ko simple bhasha mein samjhao', true)).toContain(
       'Programming in C: Recursion',
     )
-    for (const other of ['What is the capital of France?', 'Who is the prime minister?', '???', ''])
+    for (const other of ['What is the capital of France?', 'Who won the match?', '???', ''])
       expect(await search(other), other).toEqual([])
   })
 
@@ -73,15 +85,23 @@ describe('the search behind the tutor', () => {
 describe('the curriculum', () => {
   it('has all 36 streams, and every paper has 1-mark, 5-mark and 15-mark questions', async () => {
     const [streams] = await d.setup(
-      `select count(*)::int as n from programmes where slug is not null and short_name <> '' and area <> ''`,
+      `select count(*)::int as n from programmes where university_id = $1
+         and slug is not null and short_name <> '' and area <> ''`,
+      [makaut],
     )
     expect(streams).toEqual({ n: 36 })
-    const [papers] = await d.setup<{ all: number; complete: number }>(`
+    const [papers] = await d.setup<{ all: number; complete: number }>(
+      `
       with groups as (
         select l.subject_id, count(distinct q.marks) as n from subject_question_sets l
-        join (select distinct set_id, marks from important_questions) q on q.set_id = l.set_id group by 1)
-      select (select count(*)::int from subjects) as all, (select count(*)::int from groups where n = 3) as complete`)
-    expect(papers!.all).toBeGreaterThan(2400)
+        join (select distinct set_id, marks from important_questions) q on q.set_id = l.set_id group by 1),
+      own as (select s.id from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
+        join programmes p on p.id = v.programme_id where p.university_id = $1)
+      select (select count(*)::int from own) as all,
+        (select count(*)::int from groups where n = 3 and subject_id in (select id from own)) as complete`,
+      [makaut],
+    )
+    expect(papers!.all).toBe(2490)
     expect(papers!.complete).toBe(papers!.all)
   })
 
@@ -90,7 +110,7 @@ describe('the curriculum', () => {
       select s.code, jsonb_agg(jsonb_build_object('slug', p.slug, 'year', v.from_year)) as places
       from subjects s join syllabus_versions v on v.id = s.syllabus_version_id
       join programmes p on p.id = v.programme_id
-      group by s.code, s.name, array(select set_id from subject_question_sets where subject_id = s.id order by 1)
+      group by p.university_id, s.code, s.name, array(select set_id from subject_question_sets where subject_id = s.id order by 1)
       order by count(*) desc limit 1`)
     expect(shared!.places.length).toBeGreaterThan(5)
     const all = await Promise.all(
@@ -111,16 +131,21 @@ describe('the curriculum', () => {
       const own = versions.filter((v) => v.slug === slug)
       own.forEach((v, i) => {
         const next = own[i + 1]
-        expect(v.to_year, `${slug} ${v.from_year}`).toBe(next ? next.from_year - 1 : null)
+        const end = next ? next.from_year - 1 : (endedCourses[slug] ?? null)
+        expect(v.to_year, `${slug} ${v.from_year}`).toBe(end)
       })
     }
   })
 
   it('keeps the three subjects that were already there, with their units and new questions', async () => {
-    const rows = await d.setup(`
+    const rows = await d.setup(
+      `
       select s.code, count(distinct u.id)::int as units, count(distinct l.set_id) > 0 as questions
       from subjects s join units u on u.subject_id = s.id left join subject_question_sets l on l.subject_id = s.id
-      group by s.id order by s.code`)
+      join syllabus_versions v on v.id = s.syllabus_version_id join programmes p on p.id = v.programme_id
+      where p.university_id = $1 group by s.id order by s.code`,
+      [makaut],
+    )
     expect(rows).toEqual([
       { code: 'PCC-CS301', units: 4, questions: true },
       { code: 'PCC-CS401', units: 5, questions: true },

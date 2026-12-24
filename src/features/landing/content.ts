@@ -27,7 +27,7 @@ export const learningModes = [
 /** Streams that have important questions. Each link opens the page of that stream. */
 export const streamAreas = [
   {
-    name: 'Computing',
+    name: 'MAKAUT: computing',
     streams: [
       ['CSE', 'cse'],
       ['IT', 'it'],
@@ -38,7 +38,7 @@ export const streamAreas = [
     ],
   },
   {
-    name: 'Electronics and electrical',
+    name: 'MAKAUT: electronics and electrical',
     streams: [
       ['ECE', 'ece'],
       ['EE', 'ee'],
@@ -48,7 +48,7 @@ export const streamAreas = [
     ],
   },
   {
-    name: 'Mechanical, civil and more',
+    name: 'MAKAUT: mechanical, civil and more',
     streams: [
       ['Mechanical', 'me'],
       ['Automobile', 'ae'],
@@ -57,6 +57,35 @@ export const streamAreas = [
       ['Food Technology', 'ft'],
       ['Biotechnology', 'bt'],
       ['Textile', 'tt'],
+    ],
+  },
+  {
+    name: 'University of Calcutta',
+    streams: [
+      ['B.Com.', 'cu-commerce'],
+      ['BBA', 'cu-bba'],
+      ['English', 'cu-english'],
+      ['History', 'cu-history'],
+      ['Chemistry', 'cu-chemistry'],
+      ['Physics', 'cu-physics'],
+    ],
+  },
+  {
+    name: 'University of Kalyani',
+    streams: [
+      ['English', 'ku-english'],
+      ['Education', 'ku-education'],
+      ['Computer Science', 'ku-computer-science'],
+      ['Botany', 'ku-botany'],
+    ],
+  },
+  {
+    name: 'West Bengal State University',
+    streams: [
+      ['B.Com.', 'wbsu-commerce'],
+      ['Political Science', 'wbsu-political-science'],
+      ['Mathematics', 'wbsu-mathematics'],
+      ['Zoology', 'wbsu-zoology'],
     ],
   },
 ] as const
@@ -105,12 +134,12 @@ export const faqs = [
   {
     question: 'Who is it for?',
     answer:
-      'Students of every university in West Bengal, in any subject. The important questions are for MAKAUT B.Tech papers and open to everyone. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
+      'Students of every university in West Bengal, in any subject. The syllabi and important questions cover MAKAUT B.Tech and many honours courses of Calcutta, Kalyani and West Bengal State University, and they are open to everyone. With another course you add your own subjects. An account is for people aged 18 or over, because younger students need parental consent and extra safeguards that we have not built yet.',
   },
   {
     question: 'Are the important questions from past papers?',
     answer:
-      'No. They were written for ShikkhaSetu in the pattern of a MAKAUT paper. They show what to revise, but nobody can promise that one of them will be in your exam. A label says whether a teacher has checked them.',
+      'No. They were written for ShikkhaSetu from the published syllabi. They show what to revise, but nobody can promise that one of them will be in your exam. A label says whether a teacher has checked them.',
   },
   {
     question: 'Which languages does it support?',

@@ -1,7 +1,7 @@
 {
   "name": "ShikkhaSetu",
   "short_name": "ShikkhaSetu",
-  "description": "AI tutor and important questions for MAKAUT B.Tech, in Bengali, Hindi and English.",
+  "description": "AI tutor, syllabi and important questions for colleges in West Bengal, in Bengali, Hindi and English.",
   "lang": "en",
   "start_url": "/app",
   "scope": "/",

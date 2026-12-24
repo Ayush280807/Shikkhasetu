@@ -126,7 +126,8 @@ const features = [
     items: [
       'The universities, colleges and courses of West Bengal, each with its official source',
       'The syllabus of your own batch where it has been added, and your own subjects where not',
-      'Important questions for the papers of 36 MAKAUT B.Tech streams, open to everyone',
+      'Important questions for MAKAUT B.Tech and for honours courses of three more universities, open to everyone',
+      'The units and topics of each paper where the official syllabus prints them',
       'A mark for the questions you have revised, kept in your own browser',
       'An AI tutor with four modes: explain, practise, test and revise',
       'Answers in English, Bengali or Hindi, including questions that mix them',
@@ -202,12 +203,18 @@ export function FeaturesPage() {
           checked its questions.
         </li>
         <li>
-          Syllabi have been added only for the B.Tech courses of MAKAUT, from its published course
-          structures. An autonomous college can have its own.
+          Syllabi have been added for the B.Tech courses of MAKAUT and for many honours courses of
+          the University of Calcutta, the University of Kalyani and West Bengal State University.
+          For other courses you add your own subjects. An autonomous college can have its own
+          syllabus.
         </li>
         <li>
-          Unit-by-unit text has been added for three CSE (AI & ML) subjects. Everything else is
-          taught from general knowledge, and the tutor says so.
+          Outside MAKAUT only the major papers are listed, with their units and topics where the
+          official document could be read. For MAKAUT only three CSE (AI & ML) subjects have units.
+        </li>
+        <li>
+          The tutor teaches from general knowledge wherever no document has been added, and it says
+          so.
         </li>
         <li>Students must be 18 or over.</li>
         <li>Menus and buttons are in English. The tutor’s answers are multilingual.</li>

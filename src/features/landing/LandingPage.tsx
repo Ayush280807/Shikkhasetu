@@ -121,11 +121,11 @@ function Streams() {
       <Container className="grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
         <div>
           <h2 id="streams-title" className={heading}>
-            Important questions for every B.Tech stream
+            Your syllabus and important questions
           </h2>
           <p className="mt-4 text-lg text-muted">
-            Open your MAKAUT paper and revise the 1-mark, 5-mark and 15-mark questions, with the
-            points a good answer needs. You do not need an account.
+            Open your paper to revise short and long questions, with the points a good answer needs.
+            Many papers also list their units and topics. You do not need an account.
           </p>
           <form
             role="search"
@@ -155,7 +155,7 @@ function Streams() {
             to="/important-questions"
             className="mt-2 inline-flex min-h-11 items-center text-link"
           >
-            See all streams
+            See all courses
           </Link>
         </div>
         <dl className="grid content-start gap-7">

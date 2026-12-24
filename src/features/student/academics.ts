@@ -44,6 +44,8 @@ export const paperNote = (subject: Pick<Subject, 'code' | 'semester'>) =>
 export const isChecked = (record: { verification: Verification }) =>
   record.verification === 'verified' || record.verification === 'approved'
 
+export type UniversityName = { name: string; short_name: string; slug: string | null }
+
 /** A programme and branch, such as B.Tech in Civil Engineering, with all its syllabus versions. */
 export type Stream = {
   id: string
@@ -55,12 +57,14 @@ export type Stream = {
   slug: string | null
   short_name: string
   area: string
+  universities: UniversityName
   versions: SyllabusVersion[]
 }
 /** How written examinations are built. The database accepts no other shape. */
 export type ExamPattern = {
   marks: number
-  minutes: number
+  /** Missing when the official document does not say it. */
+  minutes?: number
   groups: { name: string; marks: number; ask: number; answer: number }[]
   source_url: string
 }
@@ -93,11 +97,14 @@ export const streamsQuery = queryOptions({
       load<Omit<Stream, 'versions'>[]>(
         openDb()
           .from('programmes')
-          .select('id, university_id, degree, branch, semesters, slug, short_name, area')
+          .select(
+            'id, university_id, degree, branch, semesters, slug, short_name, area, universities (name, short_name, slug)',
+          )
           .eq('is_active', true)
           .eq('has_syllabus', true)
           .order('area')
-          .order('branch'),
+          .order('branch')
+          .order('slug'),
       ),
       load<SyllabusVersion[]>(
         openDb()
@@ -116,10 +123,21 @@ export const streamsQuery = queryOptions({
 })
 export const useStreams = () => useQuery(streamsQuery)
 
-export const streamName = (stream: Pick<Stream, 'short_name' | 'degree' | 'branch'>) =>
-  stream.short_name
-    ? `${stream.short_name}: ${stream.branch}`
-    : [stream.degree, stream.branch].filter(Boolean).join(' in ')
+/** The full name of a university, or the short one where the full one does not fit. */
+export const universityName = (university: Pick<UniversityName, 'name' | 'short_name'>) =>
+  university.name.length > 40 ? university.short_name : university.name
+
+/** Such as "CSE: Computer Science & Engineering", "History (B.A. Honours)" or "B.Com. Honours". */
+export function streamName({
+  short_name,
+  degree,
+  branch,
+}: Pick<Stream, 'short_name' | 'degree' | 'branch'>) {
+  if (!short_name) return [degree, branch].filter(Boolean).join(' in ')
+  if (degree === 'B.Tech') return `${short_name}: ${branch}`
+  const plain = degree.replace(/[()]/g, '')
+  return short_name === plain ? plain : `${short_name} (${plain})`
+}
 
 /**
  * The syllabus of a batch: the last one that had started when the batch did. The database decides

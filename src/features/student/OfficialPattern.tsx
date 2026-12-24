@@ -5,7 +5,7 @@ import type { ExamPattern } from './academics'
 const inHours = (minutes: number) =>
   minutes % 60 ? `${minutes} minutes` : plural(minutes / 60, 'hour')
 
-/** How a written examination is built, as an administrator entered it from an official document. */
+/** How a written examination is built, as an official document describes it. */
 export function OfficialPattern({
   pattern,
   checked,
@@ -17,7 +17,8 @@ export function OfficialPattern({
   return (
     <Card>
       <p className="text-lg font-semibold text-heading">
-        {plural(pattern.marks, 'mark')} in {inHours(pattern.minutes)}
+        {plural(pattern.marks, 'mark')}
+        {pattern.minutes && ` in ${inHours(pattern.minutes)}`}
       </p>
       <ul className="mt-3 grid gap-1.5">
         {pattern.groups.map(({ name, ask, answer, marks }) => (

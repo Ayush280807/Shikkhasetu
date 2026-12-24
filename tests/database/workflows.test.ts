@@ -540,17 +540,20 @@ describe('deleting', () => {
   })
 
   it('lets an admin remove a programme only when nobody is enrolled in it', async () => {
-    await expect(d.as(admin, 'delete from programmes')).rejects.toThrow(/enrolments/)
+    const remove = `delete from programmes where slug = 'cse-aiml'`
+    await expect(d.as(admin, remove)).rejects.toThrow(/enrolments/)
     await d.setup('delete from student_enrolments')
-    await d.as(admin, 'delete from programmes')
-    for (const table of [
-      'syllabus_versions',
-      'subjects',
-      'topics',
-      'questions',
-      'academic_resources',
-    ]) {
-      expect(await d.setup(`select 1 from ${table}`)).toEqual([])
+    // The questions and documents of these tests all belong to this programme.
+    const left = {
+      syllabus_versions: `select 1 from syllabus_versions v join programmes p on p.id = v.programme_id where p.slug = 'cse-aiml'`,
+      units: `select 1 from units where content like 'Stacks and Queues: ADT%'`,
+      topics: `select 1 from topics t join units u on u.id = t.unit_id where u.content like 'Stacks and Queues: ADT%'`,
+      questions: 'select 1 from questions',
+      academic_resources: 'select 1 from academic_resources',
     }
+    for (const [table, sql] of Object.entries(left))
+      expect((await d.setup(sql)).length, table).toBeGreaterThan(0)
+    await d.as(admin, remove)
+    for (const [table, sql] of Object.entries(left)) expect(await d.setup(sql), table).toEqual([])
   })
 })

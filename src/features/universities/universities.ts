@@ -163,11 +163,16 @@ export const universityHead = (u: University): HeadProps => ({
   description: `${u.name}: ${universityKinds[u.kind]}${u.district ? ` in ${u.district}` : ''}, West Bengal. Courses, colleges and the syllabi that ShikkhaSetu covers for each admission year.`,
 })
 
-export const courseName = (course: Pick<Course, 'degree' | 'branch' | 'short_name'>) =>
+/** The short name follows only where it says something new, such as "(CSE)". */
+export const courseName = ({
+  degree,
+  branch,
+  short_name: short,
+}: Pick<Course, 'degree' | 'branch' | 'short_name'>) =>
   [
-    course.degree,
-    course.branch && `in ${course.branch}`,
-    course.short_name && `(${course.short_name})`,
+    degree,
+    branch && `in ${branch}`,
+    short && short !== branch && short !== degree.replace(/[()]/g, '') && `(${short})`,
   ]
     .filter(Boolean)
     .join(' ')

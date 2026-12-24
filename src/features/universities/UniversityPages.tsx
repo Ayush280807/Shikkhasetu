@@ -322,11 +322,19 @@ function Courses({ list }: { list: Course[] }) {
           {degrees.map((degree) => {
             const inDegree = list.filter((c) => c.degree === degree)
             const branches = inDegree.filter((c) => c.branch)
+            // Some degrees have no branches, such as the B.Com.
+            const whole = inDegree.find((c) => !c.branch && c.slug && c.has_syllabus)
             const regulator = inDegree.find((c) => c.regulator)?.regulator
             return (
               <div key={degree}>
                 <dt className="font-semibold text-heading">
-                  {degree}
+                  {whole ? (
+                    <Link to={`/important-questions/${whole.slug}`} className="text-link">
+                      {degree}
+                    </Link>
+                  ) : (
+                    degree
+                  )}
                   {regulator && (
                     <span className="font-normal text-muted">
                       {' '}

@@ -24,7 +24,7 @@ const draftOf = (pattern: ExamPattern | null): Draft => ({
 })
 const patternOf = (draft: Draft): ExamPattern => ({
   marks: Number(draft.marks),
-  minutes: Number(draft.minutes),
+  ...(draft.minutes && { minutes: Number(draft.minutes) }),
   source_url: draft.source_url.trim(),
   groups: draft.groups.map((group) => ({
     name: group.name.trim(),
@@ -66,7 +66,7 @@ export function PatternField({ name, start }: { name: string; start: ExamPattern
             <TextField
               label="Time in minutes"
               type="number"
-              required
+              hint="Leave it empty if the document does not say it."
               min={10}
               max={600}
               value={draft.minutes}

@@ -6,6 +6,7 @@ import {
   admissionYears,
   type Stream,
   streamName,
+  universityName,
   type Subject,
   useStreams,
   useSubject,
@@ -43,7 +44,7 @@ function grouped<T>(
 export const streamOptions = (streams: Stream[]) =>
   grouped(
     streams,
-    (stream) => stream.area || 'Other',
+    (stream) => [universityName(stream.universities), stream.area].filter(Boolean).join(': '),
     (stream) => [stream.id, streamName(stream)],
   )
 const subjectOptions = (subjects: Subject[]) =>

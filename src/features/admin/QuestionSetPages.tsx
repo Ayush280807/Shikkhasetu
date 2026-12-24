@@ -413,7 +413,9 @@ function Papers({ set }: { set: string }) {
       s.versions.some((v) => v.id === paper.syllabus_version_id),
     )
     const version = stream?.versions.find((v) => v.id === paper.syllabus_version_id)
-    return stream && version ? `${stream.short_name || stream.branch}, ${version.label}` : ''
+    return stream && version
+      ? `${stream.short_name || stream.branch}, ${stream.universities.short_name}, ${version.label}`
+      : ''
   }
   return (
     <Loaded query={papers}>

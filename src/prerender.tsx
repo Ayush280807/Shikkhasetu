@@ -172,12 +172,20 @@ export async function renderSite(template: string, mathsStyles: string, most = I
 
   // Each paper is a finished page under its home address. The same paper under other addresses
   // has only its title and description, for link previews. The browser draws the rest.
+  // A paper that the official document only names is not worth finding.
+  const homes = [...papers]
+    .filter(([end, { home, units, questions }]) => {
+      return end.startsWith(`${home}/`) && units.length + questions.length > 0
+    })
+    .map(([end]) => end)
+  // A test that wants fewer gets some of every university.
+  const step = Math.max(1, Math.floor(homes.length / most))
+  const finished = new Set(homes.filter((_, i) => i % step === 0).slice(0, most))
+  addresses.push(...homes.map((end) => `/important-questions/${end}`))
   for (const [end, paper] of papers) {
     const path = `/important-questions/${end}`
     const file = `${decodeURIComponent(path).slice(1)}/index.html`
-    const isHome = end.startsWith(`${paper.home}/`)
-    if (isHome) addresses.push(path)
-    if (isHome && most-- > 0) {
+    if (finished.has(end)) {
       const one = createQueries()
       one.setQueryData(['exam-paper', ...end.split('/').map(decodeURIComponent)], paper)
       await write(file, path, one)

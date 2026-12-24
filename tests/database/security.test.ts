@@ -27,6 +27,8 @@ describe('visitors who are not signed in', () => {
     programmes: 'id, branch, slug',
     syllabus_versions: 'id, label, source_url, verification',
     subjects: 'id, name, code',
+    units: 'id, number, title, hours',
+    topics: 'id, name, position',
     question_sets: 'id, title, verification',
     important_questions: 'id, prompt, answer',
     subject_question_sets: 'subject_id, set_id',
@@ -64,6 +66,8 @@ describe('visitors who are not signed in', () => {
       'curriculum_transitions',
     ])
       await expect(d.as(null, `select verified_by from ${table}`), table).rejects.toThrow(denied)
+    // The text of a unit is only for people who are signed in. Its title and topics are public facts.
+    await expect(d.as(null, 'select content from units')).rejects.toThrow(denied)
     for (const column of ['note', 'problem', 'failures', 'robots', 'etag'])
       await expect(d.as(null, `select ${column} from news_sources`), column).rejects.toThrow(denied)
     await expect(d.as(null, 'select reviewed_by from news_items')).rejects.toThrow(denied)
