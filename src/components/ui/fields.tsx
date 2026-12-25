@@ -46,18 +46,20 @@ export function TextField({ label, hint, className, ...input }: Common & Compone
   )
 }
 
-/** A password box with a button that shows what was typed. */
+/** A password box with a button that shows what was typed. The `tool` stands above it. */
 export function PasswordField({
   label,
   hint,
   className,
+  tool,
   ...input
-}: Common & ComponentProps<'input'>) {
+}: Common & ComponentProps<'input'> & { tool?: ReactNode }) {
   const id = useId()
   const [shown, setShown] = useState(false)
+  const [capitals, setCapitals] = useState(false)
   const Icon = shown ? EyeOff : Eye
   return (
-    <Labelled {...{ id, label, hint, className }}>
+    <Labelled {...{ id, label, hint, className, tool }}>
       <div className="relative">
         <input
           id={id}
@@ -65,6 +67,8 @@ export function PasswordField({
           aria-describedby={hint ? `${id}-hint` : undefined}
           autoCapitalize="none"
           spellCheck={false}
+          onKeyUp={(event) => setCapitals(event.getModifierState('CapsLock'))}
+          onBlur={() => setCapitals(false)}
           className={`${box} h-12 pr-13`}
           {...input}
         />
@@ -78,6 +82,9 @@ export function PasswordField({
           <Icon aria-hidden="true" className="size-5" />
         </button>
       </div>
+      <p role="status" className="text-sm font-semibold text-sun-ink not-empty:mt-1.5">
+        {capitals && 'Caps Lock is on.'}
+      </p>
     </Labelled>
   )
 }

@@ -1,17 +1,18 @@
 import { useMutation, useQuery } from '@tanstack/react-query'
-import { type FormEvent, type ReactNode, useState } from 'react'
+import { type ComponentProps, type FormEvent, useState } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
 import { PageLoading } from '@/app/PageLoading'
-import { Head } from '@/components/Head'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { ActionError, Loading, Notice } from '@/components/ui/feedback'
 import { Choice, PasswordField, TextField } from '@/components/ui/fields'
 import { UserError } from '@/lib/data'
-import { useEntrance } from '@/lib/entrance'
+import { setSharedDevice } from '@/lib/loginStore'
 import { usePlatform } from '@/lib/platform'
 import { db, isConfigured } from '@/lib/supabase'
 import { safeNext, useAuth } from './auth'
+import { AuthFrame } from './AuthFrame'
+import { NewPasswordField } from './NewPasswordField'
 import { passwordRule, requireGoodPassword } from './password'
 import { signOut } from './session'
 import { CodeForm } from './TwoStep'
@@ -55,32 +56,9 @@ const registerPage = {
     'Create a free ShikkhaSetu account: ask an AI tutor in Bengali, Hindi or English, practise your college subjects and see your progress. For people aged 18 or over.',
 }
 
-function AuthPage({
-  title,
-  description,
-  intro,
-  children,
-}: {
-  title: string
-  description?: string
-  intro?: ReactNode
-  children: ReactNode
-}) {
-  const entrance = useEntrance()
-  return (
-    // The lamp of the home page, shining on the form.
-    <div className="bg-[radial-gradient(46rem_30rem_at_50%_-6rem,rgb(242_184_75/0.17),transparent)]">
-      <Head title={title} description={description} hidden={!description} />
-      <div className={`mx-auto w-full max-w-md ${entrance} px-4 pt-12 pb-20 sm:pt-20 sm:pb-28`}>
-        <h1 className="text-center text-4xl font-extrabold">{title}</h1>
-        {intro && <div className="mt-3 text-center text-pretty text-muted">{intro}</div>}
-        <div className="mt-8 rounded-2xl border border-line bg-surface p-5 shadow-float sm:p-8">
-          {isConfigured ? children : <NotOpenYet />}
-        </div>
-      </div>
-    </div>
-  )
-}
+const AuthPage = ({ children, ...frame }: ComponentProps<typeof AuthFrame>) => (
+  <AuthFrame {...frame}>{isConfigured ? children : <NotOpenYet />}</AuthFrame>
+)
 
 function NotOpenYet() {
   return (
@@ -170,10 +148,12 @@ function useSignedInRedirect(page: { title: string; description: string }) {
 export function LoginPage() {
   const [params] = useSearchParams()
   const login = useMutation({
-    mutationFn: async ({ email, password }: Record<string, string>) =>
+    mutationFn: async ({ email, password, stay }: Record<string, string>) => {
+      setSharedDevice(!stay)
       check(
         (await db().auth.signInWithPassword({ email: email!.trim(), password: password! })).error,
-      ),
+      )
+    },
   })
   const redirect = useSignedInRedirect(loginPage)
   const needsCode = useAuth().status === 'needsCode'
@@ -197,14 +177,36 @@ export function LoginPage() {
           <Notice tone="error">Sign-in was not completed. Please try again.</Notice>
         )}
         <TextField label="Email" name="email" type="email" autoComplete="email" required />
-        <PasswordField label="Password" name="password" autoComplete="current-password" required />
+        <PasswordField
+          label="Password"
+          name="password"
+          autoComplete="current-password"
+          required
+          tool={
+            <Link to="/forgot-password" className={quietLink}>
+              Forgot your password?
+            </Link>
+          }
+        />
+        <label className="flex cursor-pointer items-start gap-3 py-1">
+          <input
+            type="checkbox"
+            name="stay"
+            defaultChecked
+            className="mt-0.5 tick size-5 shrink-0"
+          />
+          <span>
+            <span className="font-semibold text-heading">Keep me logged in</span>
+            <span className="block text-sm text-muted">
+              Untick this on a shared computer. You are then logged out when you close the tab, or
+              after 20 minutes without activity.
+            </span>
+          </span>
+        </label>
         <ActionError error={login.error} />
         <Button type="submit" busy={login.isPending}>
           Log in
         </Button>
-        <Link to="/forgot-password" className={`${quietLink} justify-self-center py-2`}>
-          Forgot your password?
-        </Link>
       </form>
     </AuthPage>
   )
@@ -271,6 +273,7 @@ export function RegisterPage() {
   return (
     <AuthPage
       {...registerPage}
+      isNew
       intro={
         <>
           Already registered?{' '}
@@ -291,15 +294,7 @@ export function RegisterPage() {
           maxLength={100}
         />
         <TextField label="Email" name="email" type="email" autoComplete="email" required />
-        <PasswordField
-          label="Password"
-          name="password"
-          autoComplete="new-password"
-          required
-          minLength={10}
-          maxLength={72}
-          hint={passwordRule}
-        />
+        <NewPasswordField label="Password" name="password" />
         <Choice name="confirmed" required>
           I am 18 or over, and I accept the{' '}
           <Link to="/terms" className={quietLink}>
@@ -392,15 +387,7 @@ export function ResetPasswordPage() {
             if (password === again) save.mutate(password!)
           }}
         >
-          <PasswordField
-            label="New password"
-            name="password"
-            autoComplete="new-password"
-            required
-            minLength={10}
-            maxLength={72}
-            hint={passwordRule}
-          />
+          <NewPasswordField label="New password" name="password" />
           <PasswordField
             label="New password again"
             name="again"

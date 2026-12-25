@@ -1,8 +1,9 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { createMemoryRouter, RouterProvider } from 'react-router'
+import { createMemoryRouter, type RouteObject, RouterProvider } from 'react-router'
 import { afterEach, expect, it, vi } from 'vitest'
 import { navigation } from '@/components/layout/navigation'
+import { RequireUser } from '@/features/auth/RequireUser'
 import { Providers } from './Providers'
 import { RouteError } from './RouteError'
 import { routes } from './routes'
@@ -52,6 +53,34 @@ it.each(['/app', '/teach', '/admin/users', '/onboarding'])(
     )
   },
 )
+
+it('has a guard in front of every page of the study area, for teachers and in the control panel', () => {
+  type Guard = { role?: string }
+  const found: Record<string, Guard[]> = {}
+  function walk(list: RouteObject[], guards: Guard[]) {
+    for (const route of list) {
+      const element = route.element as { type?: unknown; props?: Guard } | undefined
+      const now = element?.type === RequireUser ? [...guards, element.props!] : guards
+      if (route.path) found[route.path] = now
+      walk(route.children ?? [], now)
+    }
+  }
+  walk(routes, [])
+  const inside = Object.entries(found).filter(([path]) =>
+    /^\/(app|teach|admin|onboarding)(\/|$)/.test(path),
+  )
+  expect(inside.length).toBeGreaterThan(50)
+  for (const [path, guards] of inside) {
+    expect(guards.length, path).toBeGreaterThan(0)
+    const roles = guards.map(({ role }) => role)
+    if (path.startsWith('/teach')) expect(roles, path).toContain('teacher')
+    if (path.startsWith('/admin'))
+      expect(
+        roles.some((role) => role === 'reviewer' || role === 'admin' || role === 'owner'),
+        path,
+      ).toBe(true)
+  }
+})
 
 it('says plainly that accounts are not open when no database is connected', async () => {
   open('/register')

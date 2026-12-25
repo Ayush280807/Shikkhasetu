@@ -43,9 +43,11 @@
 
 ## Design system
 
-The idea is **a study desk at night**: dark blue with one warm lamp. The lamp colour marks what to do next. Teal marks what can be opened. The bridge stands for the name ("Setu" means bridge).
+The idea is **a study desk at night**: dark blue with one warm lamp. The lamp colour marks what to do next. Teal marks what can be opened. The bridge stands for the name ("Setu" means bridge). `BridgeScene` draws the Vidyasagar Setu for the log-in page, the dashboard and the end of the home page.
 
-Colours are defined once, in `src/styles/index.css`. Tailwind turns each into classes, so `--color-surface` gives `bg-surface`. The light theme changes the same names, so a page needs no extra code for it. Printed pages always use the light theme.
+Colours are defined once, in `src/styles/index.css`. Tailwind turns each into classes, so `--color-surface` gives `bg-surface`. The light colours change the same names, so a page needs no extra code for them. The class `night` gives one box the dark colours on a light page. Printed pages always use the light colours.
+
+**Display:** the colours follow the device until the person chooses light or dark. The text has three sizes. Both are in the menu **Colours and text size** and in the settings, and stay in the browser. `public/theme.js` applies them before the first drawing, and `src/lib/display.ts` changes them. Sizes in `rem` grow with the text, so do not write heights in pixels.
 
 | Token                         | Use                                              |
 | ----------------------------- | ------------------------------------------------ |
@@ -57,8 +59,9 @@ Colours are defined once, in `src/styles/index.css`. Tailwind turns each into cl
 | `sun-ink`, `sun-soft`         | Warnings and what comes next                     |
 | `danger`, `danger-soft`       | Errors, and buttons that delete                  |
 | `mark`                        | Bars in charts                                   |
+| `violet`, `leaf`, `rose`      | Tiles that tell the areas apart, never a meaning |
 
-They grow from the brand colours navy `#123B63`, teal `#167D8D`, mist `#F2F7FA` and sun `#F2B84B`. Text has a contrast of at least 5.5 to 1 in both themes, and borders of controls at least 3 to 1. The browser test checks this.
+They grow from the brand colours navy `#123B63`, teal `#167D8D`, mist `#F2F7FA` and sun `#F2B84B`. Text has a contrast of at least 5.5 to 1 in both sets of colours, and borders of controls at least 3 to 1. The browser test checks this.
 
 **Movement** is short, answers something the person did, and stops when the device asks for less movement.
 

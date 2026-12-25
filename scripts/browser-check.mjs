@@ -135,7 +135,7 @@ async function openPage(width, path) {
   return { page, label, close: () => context.close() }
 }
 
-/** Layout and accessibility on every page, screen size and in both colour themes. */
+/** Layout and accessibility on every page, screen size and in both sets of colours. */
 async function auditPage(width, path) {
   const { page, label, close } = await openPage(width, path)
   const overflow = await page.evaluate(
@@ -148,10 +148,12 @@ async function auditPage(width, path) {
   await page.evaluate(() => document.querySelectorAll('details').forEach((d) => (d.open = true)))
   await page.evaluate(axe.source)
   const violations = await page.evaluate(async () => {
+    // The page starts in the colours of the device, which are light here.
+    const root = document.documentElement
+    delete root.dataset.theme
     const dark = await window.axe.run()
-    document.documentElement.dataset.theme = 'light'
+    root.dataset.theme = 'light'
     const light = await window.axe.run({ runOnly: ['color-contrast'] })
-    delete document.documentElement.dataset.theme
     return [...dark.violations, ...light.violations.map((v) => ({ ...v, id: `light ${v.id}` }))]
   })
   for (const v of violations) {

@@ -7,7 +7,7 @@ import { useAuth } from '@/features/auth/auth'
 import { glide } from '@/lib/glide'
 import { Logo } from './Logo'
 import { navigation } from './navigation'
-import { ThemeToggle } from './ThemeToggle'
+import { DisplayMenu } from './DisplayMenu'
 
 /** The section of the landing page that is in the middle of the screen. */
 function useSectionInView(pathname: string) {
@@ -96,7 +96,7 @@ export function Header() {
               </li>
             ))}
             <li>
-              <ThemeToggle className="mr-2" />
+              <DisplayMenu className="mr-2" />
             </li>
             <li>
               <ButtonLink to={account.at(-1)!.to} size="small">
@@ -107,7 +107,7 @@ export function Header() {
         </nav>
 
         <div className="-mr-2 flex items-center lg:hidden">
-          <ThemeToggle />
+          <DisplayMenu />
           <button
             ref={toggle}
             type="button"

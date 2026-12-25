@@ -1,11 +1,15 @@
 import { useQuery } from '@tanstack/react-query'
+import type { ReactNode } from 'react'
 import { useAiUsage } from '@/components/AiNotice'
+import { DisplayFields } from '@/components/layout/DisplayFields'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Empty, Loaded, Notice } from '@/components/ui/feedback'
-import { PasswordField, TextField } from '@/components/ui/fields'
+import { TextField } from '@/components/ui/fields'
 import { Card, List, Meter, Page, Section } from '@/components/ui/Page'
 import { useMe } from '@/features/auth/auth'
-import { passwordRule, requireGoodPassword } from '@/features/auth/password'
+import { NewPasswordField } from '@/features/auth/NewPasswordField'
+import { requireGoodPassword } from '@/features/auth/password'
+import { Protection } from '@/features/auth/Protection'
 import { signOut } from '@/features/auth/session'
 import { TwoStepSettings } from '@/features/auth/TwoStep'
 import { VoiceSettings } from '@/features/voice/VoiceSettings'
@@ -14,19 +18,65 @@ import { saveFile } from '@/lib/files'
 import { formatCount, formatDateTime, plural } from '@/lib/format'
 import { db } from '@/lib/supabase'
 
+const parts = [
+  { id: 'display', label: 'Display' },
+  { id: 'protection', label: 'Protection' },
+  { id: 'ai', label: 'AI and memory' },
+  { id: 'voice', label: 'Voice' },
+  { id: 'data', label: 'Your data' },
+]
+
 export function SettingsPage() {
   return (
     <Page title="Settings and privacy">
-      <Usage />
-      <Security />
-      <Memory />
-      <VoiceSettings />
-      <Uploads />
-      <YourData />
-      <DeleteAccount />
+      <nav aria-label="Parts of this page" className="-mt-3">
+        <ul className="flex flex-wrap gap-2">
+          {parts.map(({ id, label }) => (
+            <li key={id}>
+              <a
+                href={`#${id}`}
+                className="inline-flex min-h-11 items-center rounded-full border border-line bg-surface px-4 font-semibold text-ink transition-colors hover:border-accent hover:text-heading"
+              >
+                {label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <Part id="display">
+        <Section title="Display">
+          <Card className="max-w-xl">
+            <DisplayFields />
+          </Card>
+        </Section>
+      </Part>
+      <Part id="protection">
+        <Section title="Protection of your account">
+          <Protection />
+        </Section>
+        <Security />
+      </Part>
+      <Part id="ai">
+        <Usage />
+        <Memory />
+      </Part>
+      <Part id="voice">
+        <VoiceSettings />
+      </Part>
+      <Part id="data">
+        <Uploads />
+        <YourData />
+        <DeleteAccount />
+      </Part>
     </Page>
   )
 }
+
+const Part = ({ id, children }: { id: string; children: ReactNode }) => (
+  <div id={id} className="grid grid-cols-1 gap-9">
+    {children}
+  </div>
+)
 
 function Usage() {
   const usage = useAiUsage()
@@ -80,15 +130,7 @@ function Security() {
               })
             }}
           >
-            <PasswordField
-              label="New password"
-              name="password"
-              autoComplete="new-password"
-              required
-              minLength={10}
-              maxLength={72}
-              hint={passwordRule}
-            />
+            <NewPasswordField label="New password" name="password" />
             <div className="flex flex-wrap gap-3">
               <Button type="submit" variant="secondary" busy={password.isPending}>
                 Change password

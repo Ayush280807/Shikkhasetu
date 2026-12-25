@@ -1,6 +1,6 @@
 # Owner and administration
 
-The administration is at `/admin`. Every right is checked in the database or in the backend. The website only hides what somebody cannot use.
+The control panel is at `/admin`. It opens with four key figures, the state of the system, and what is waiting: people first, then content. Every right is checked in the database or in the backend. The website only hides what somebody cannot use.
 
 ## Roles
 

@@ -1,4 +1,4 @@
-import { useMutation, useQuery } from '@tanstack/react-query'
+import { queryOptions, useMutation, useQuery } from '@tanstack/react-query'
 import { type FormEvent, useState } from 'react'
 import { Button } from '@/components/ui/Button'
 import { ActionError, ConfirmButton, Loaded, Notice } from '@/components/ui/feedback'
@@ -68,16 +68,20 @@ export function CodeForm() {
   )
 }
 
+/** The authenticator apps of an account. An account without one uses only its password. */
+export const factorsQuery = (user: string) =>
+  queryOptions({
+    queryKey: ['two-step', user],
+    queryFn: async () => check(await db().auth.mfa.listFactors()),
+  })
+
 type NewFactor = { id: string; totp: { qr_code: string; secret: string } }
 
 /** Switches two-step verification on and off in the settings. */
 export function TwoStepSettings() {
   const me = useMe()
   const [adding, setAdding] = useState<NewFactor | null>(null)
-  const factors = useQuery({
-    queryKey: ['two-step', me.id],
-    queryFn: async () => check(await db().auth.mfa.listFactors()),
-  })
+  const factors = useQuery(factorsQuery(me.id))
   const start = useMutation({
     mutationFn: async () => {
       // An earlier attempt that was never finished would block a new one.

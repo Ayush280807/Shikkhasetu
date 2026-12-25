@@ -1,5 +1,21 @@
 import { useQuery } from '@tanstack/react-query'
-import { CircleAlert, CircleCheck, KeyRound } from 'lucide-react'
+import {
+  BookOpen,
+  Bot,
+  CircleAlert,
+  CircleCheck,
+  Coins,
+  FileSearch,
+  FileText,
+  Flag,
+  GraduationCap,
+  KeyRound,
+  ListChecks,
+  type LucideIcon,
+  Newspaper,
+  UserCheck,
+  UsersRound,
+} from 'lucide-react'
 import { type ReactNode, useState } from 'react'
 import { Link } from 'react-router'
 import { aiFeatures } from '@/components/AiNotice'
@@ -7,8 +23,9 @@ import { type Point, RankedBars, TimeChart } from '@/components/ui/Charts'
 import { groupsFor } from '@/components/layout/areas'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
 import { Segmented } from '@/components/ui/fields'
-import { Card, List, Meter, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
+import { Card, List, Page, RowLink, Section, Stat, Stats } from '@/components/ui/Page'
 import { Table } from '@/components/ui/Table'
+import { Tile, type Tone } from '@/components/ui/Tile'
 import { useMe } from '@/features/auth/auth'
 import { useStaff } from '@/features/auth/staff'
 import { load } from '@/lib/data'
@@ -127,10 +144,15 @@ function Overview() {
     queryFn: () => load<System>(db().rpc('admin_system')),
   })
   return (
-    <Page title="Administration" wide>
+    <Page
+      title="Control panel"
+      wide
+      intro={system.data ? <Health system={system.data} /> : 'What is going on, and what waits.'}
+    >
       <OwnerNotice />
+      <KeyFigures overview={overview.data} />
       <div
-        className={`grid grid-cols-1 items-start gap-9 xl:gap-8 ${isOwner ? 'xl:grid-cols-[minmax(0,1fr)_24rem]' : ''}`}
+        className={`grid grid-cols-1 items-start gap-9 xl:gap-8 ${isOwner ? 'xl:grid-cols-[minmax(0,1fr)_25rem]' : ''}`}
       >
         <Section title="Needs your attention">
           <Loaded query={overview}>
@@ -143,27 +165,105 @@ function Overview() {
           </Section>
         )}
       </div>
-      <Platform />
       <Activity />
-      <Section title="System">
-        <div className="grid grid-cols-1 gap-5">
+      <Platform />
+      <div id="system">
+        <Section title="System">
           <Loaded query={system}>{(data) => <SystemStatus system={data} />}</Loaded>
-          {overview.data && (
-            <Card>
-              <Meter
-                label="AI budget used this month"
-                value={
-                  overview.data.budget_usd > 0
-                    ? percent(overview.data.spent_usd, overview.data.budget_usd)
-                    : 100
-                }
-                note={`${formatUsd(overview.data.spent_usd)} of ${formatUsd(overview.data.budget_usd)}, calculated from token prices`}
-              />
-            </Card>
-          )}
-        </div>
-      </Section>
+        </Section>
+      </div>
     </Page>
+  )
+}
+
+/** One sentence that says whether anything is wrong. The details are at the end of the page. */
+function Health({ system }: { system: System }) {
+  const wrong = useChecks(system).filter((check) => !check.ok)
+  const Icon = wrong.length ? CircleAlert : CircleCheck
+  return (
+    <p className="flex items-start gap-2">
+      <Icon
+        aria-hidden="true"
+        className={`mt-0.5 size-5 shrink-0 ${wrong.length ? 'text-sun-ink' : 'text-leaf'}`}
+      />
+      <span>
+        {wrong.length ? (
+          <>
+            {plural(wrong.length, 'part')} of the system to look at:{' '}
+            {wrong.map((check) => check.title).join(', ')}.{' '}
+            <a href="#system" className="text-link">
+              Show details
+            </a>
+          </>
+        ) : (
+          'Every part of the system is working.'
+        )}
+      </span>
+    </p>
+  )
+}
+
+/** The four numbers that an administrator looks at first. Each opens the page behind it. */
+function KeyFigures({ overview }: { overview?: Counts }) {
+  const isOwner = useMe().roles.includes('owner')
+  const { data } = useFigures()
+  const week = data?.use.find((period) => period.days === 7)
+  if (!data || !week || !overview) return null
+  const spent =
+    overview.budget_usd > 0 ? (percent(overview.spent_usd, overview.budget_usd) ?? 0) : 100
+  const figures = [
+    {
+      label: 'Students',
+      value: formatCount(data.students),
+      note: `${plural(week.joined, 'new account')} in 7 days`,
+      to: '/admin/users',
+      icon: GraduationCap,
+      tone: 'violet',
+    },
+    {
+      label: 'Active people',
+      value: formatCount(week.active),
+      note: 'in the last 7 days',
+      to: '/admin/logs',
+      icon: UsersRound,
+      tone: 'leaf',
+    },
+    {
+      label: 'AI answers',
+      value: formatCount(week.answers),
+      note: week.failures
+        ? `${plural(week.failures, 'request')} failed in 7 days`
+        : 'in 7 days, none failed',
+      to: '/admin/usage',
+      icon: Bot,
+      tone: 'teal',
+    },
+    {
+      label: 'AI budget used',
+      value: `${spent}%`,
+      note: `${formatUsd(overview.spent_usd)} of ${formatUsd(overview.budget_usd)} this month`,
+      to: isOwner ? '/admin/ai' : '/admin/usage',
+      icon: Coins,
+      tone: 'sun',
+    },
+  ] as const
+  return (
+    <ul aria-label="Key figures" className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">
+      {figures.map(({ label, value, note, to, icon, tone }) => (
+        <li key={label}>
+          <Link to={to} className="flex h-full flex-col gap-4 panel p-4 lift sm:flex-row sm:p-5">
+            <Tile icon={icon} tone={tone} />
+            <span className="min-w-0">
+              <span className="block text-3xl leading-tight font-semibold tracking-tight text-heading tabular-nums">
+                {value}
+              </span>
+              <span className="mt-0.5 block font-semibold text-heading">{label}</span>
+              <span className="block text-sm text-muted">{note}</span>
+            </span>
+          </Link>
+        </li>
+      ))}
+    </ul>
   )
 }
 
@@ -242,71 +342,146 @@ function Platform() {
 }
 
 type TasksProps = { overview: Counts; system?: System; isOwner: boolean }
+type Task = {
+  label: string
+  to: string
+  icon: LucideIcon
+  tone: Tone
+  count?: number
+  note?: string
+}
 
+/** People who wait come first. Checking the content is long work that can go on beside it. */
 function Tasks({ overview: o, system, isOwner }: TasksProps) {
   const missing = useMissingKeys()
-  const tasks: { label: string; to: string; count?: number; note?: string }[] = [
-    ...(isOwner ? missing : []).map((service) => ({
+  const open = (tasks: (Task & { count: number })[]) => tasks.filter((task) => task.count > 0)
+  const urgent: Task[] = [
+    ...(isOwner ? missing : []).map((service): Task => ({
       label: `Save a key for ${services[service]}`,
       to: '/admin/ai',
+      icon: KeyRound,
+      tone: 'rose',
       note: 'The AI tutor cannot answer before that.',
     })),
-    ...[
-      { count: o.pending_teachers, label: 'Teacher applications to review', to: '/admin/teachers' },
-      { count: o.open_reports, label: 'Reports to answer', to: '/admin/reports' },
-      { count: o.papers_waiting, label: 'Question papers to review', to: '/admin/papers' },
-      { count: o.news_waiting, label: 'Official notices to review', to: '/admin/news' },
+    ...open([
+      {
+        count: o.pending_teachers,
+        label: 'Teacher applications to review',
+        to: '/admin/teachers',
+        icon: UserCheck,
+        tone: 'violet',
+      },
+      {
+        count: o.open_reports,
+        label: 'Reports to answer',
+        to: '/admin/reports',
+        icon: Flag,
+        tone: 'rose',
+      },
+      {
+        count: o.papers_waiting,
+        label: 'Question papers to review',
+        to: '/admin/papers',
+        icon: FileSearch,
+        tone: 'leaf',
+      },
+      {
+        count: o.news_waiting,
+        label: 'Official notices to review',
+        to: '/admin/news',
+        icon: Newspaper,
+        tone: 'sun',
+      },
       {
         count: o.sources_failing,
         label: 'Official pages that cannot be read',
         to: '/admin/news/sources',
+        icon: CircleAlert,
+        tone: 'rose',
       },
-      { count: o.jobs_failed, label: 'Background work that failed', to: '/admin/work' },
+      {
+        count: o.jobs_failed,
+        label: 'Background work that failed',
+        to: '/admin/work',
+        icon: CircleAlert,
+        tone: 'rose',
+      },
       {
         count: system?.documents_failed ?? 0,
         label: 'Documents that could not be processed',
         to: '/admin/documents?status=failed',
+        icon: CircleAlert,
+        tone: 'rose',
       },
-      {
-        count: o.documents_waiting,
-        label: 'Documents to review',
-        to: '/admin/documents?status=review',
-      },
-      {
-        count: o.unverified_syllabi,
-        label: 'Syllabus versions to verify',
-        to: '/admin/academic',
-      },
-      {
-        count: o.unchecked_sets,
-        label: 'Sets of important questions to check',
-        to: '/admin/important-questions?show=unverified',
-      },
-    ].filter((task) => task.count > 0),
+    ]),
   ]
-  if (!tasks.length) return <Empty title="Everything is up to date" />
+  const content = open([
+    {
+      count: o.documents_waiting,
+      label: 'Documents to review',
+      to: '/admin/documents?status=review',
+      icon: FileText,
+      tone: 'teal',
+    },
+    {
+      count: o.unverified_syllabi,
+      label: 'Syllabus versions to verify',
+      to: '/admin/academic',
+      icon: BookOpen,
+      tone: 'teal',
+    },
+    {
+      count: o.unchecked_sets,
+      label: 'Sets of important questions to check',
+      to: '/admin/important-questions?show=unverified',
+      icon: ListChecks,
+      tone: 'teal',
+    },
+  ])
+  if (!urgent.length && !content.length) return <Empty title="Everything is up to date" />
   return (
-    <List>
-      {tasks.map((task) => (
-        <li key={task.label}>
-          <RowLink
-            to={task.to}
-            aside={
-              task.count !== undefined && (
-                <span className="font-semibold text-heading tabular-nums">
-                  {formatCount(task.count)}
-                </span>
-              )
-            }
-          >
-            <span className="font-semibold text-heading">{task.label}</span>
-            {task.note && <span className="block text-sm text-muted">{task.note}</span>}
-          </RowLink>
-        </li>
-      ))}
-    </List>
+    <div className="grid gap-6">
+      {urgent.length ? <TaskList tasks={urgent} /> : <Empty title="Nobody is waiting for you" />}
+      {content.length > 0 && (
+        <div>
+          <h3 className="mb-1 text-lg font-bold">Content to check</h3>
+          <p className="mb-3 text-muted">
+            Students can already use it. It shows “not checked” until someone compares it with the
+            official source.
+          </p>
+          <TaskList tasks={content} />
+        </div>
+      )}
+    </div>
   )
 }
+
+const TaskList = ({ tasks }: { tasks: Task[] }) => (
+  <List>
+    {tasks.map(({ label, to, icon, tone, count, note }) => (
+      <li key={label}>
+        <RowLink
+          to={to}
+          aside={
+            count !== undefined && (
+              <span className="text-lg font-semibold text-heading tabular-nums">
+                {formatCount(count)}
+              </span>
+            )
+          }
+        >
+          <span className="flex items-center gap-4">
+            <Tile icon={icon} tone={tone} />
+            <span className="min-w-0">
+              <span className="block font-semibold text-heading">{label}</span>
+              {note && <span className="block text-sm text-muted">{note}</span>}
+            </span>
+          </span>
+        </RowLink>
+      </li>
+    ))}
+  </List>
+)
 
 function Controls() {
   const settings = useAiSettings()
@@ -418,7 +593,10 @@ function Figure({ title, value, children }: { title: string; value: number; chil
   )
 }
 
-function SystemStatus({ system: s }: { system: System }) {
+type Check = { title: string; ok: boolean; text: ReactNode }
+
+/** Every part of the system with its state, for the sentence at the top and the list below. */
+function useChecks(s: System): Check[] {
   const settings = useAiSettings()
   const keys = useAiKeys()
   const missing = useMissingKeys()
@@ -427,7 +605,7 @@ function SystemStatus({ system: s }: { system: System }) {
   const waiting = work.data?.kinds.reduce((sum, kind) => sum + kind.waiting, 0) ?? 0
   const people = (count: number, words: string, state: string) =>
     count > 0 && (
-      <Link key={state} to={`/admin/users?state=${state}`} className="text-link">
+      <Link key={state} to={`/admin/users?state=${state}`} className="block text-link">
         {formatCount(count)} {words}
       </Link>
     )
@@ -435,62 +613,81 @@ function SystemStatus({ system: s }: { system: System }) {
     people(s.unconfirmed, 'without a confirmed email', 'unconfirmed'),
     people(s.suspended, 'suspended', 'suspended'),
   ].filter(Boolean)
-  return (
-    <dl className="grid grid-cols-1 overflow-hidden panel sm:grid-cols-2 lg:grid-cols-3">
-      <Status title="Backend" ok={!keys.error}>
-        {keys.isPending
-          ? 'Checking'
-          : keys.error
-            ? `The functions did not answer: ${keys.error.message}`
-            : 'The functions answer'}
-      </Status>
-      <Status
-        title="AI service"
-        ok={Boolean(settings.data?.limits.is_enabled) && !missing.length && !s.failures_24h}
-      >
-        {settings.data && !settings.data.limits.is_enabled
-          ? 'Switched off'
-          : missing.length
-            ? `No key for ${missing.map((name) => services[name]).join(' and ')}`
-            : s.failures_24h
-              ? `${plural(s.failures_24h, 'request')} failed in 24 hours, last: ${s.last_failure ?? 'unknown'}`
-              : `${plural(s.answers_24h, 'answer')} in 24 hours`}
-        {s.last_answer_at && (
-          <span className="block">Last answer {formatAgo(s.last_answer_at)}</span>
-        )}
-      </Status>
-      <Status title="Administrators" ok={s.administrators_ready === s.administrators}>
-        Two-step verification is on for {s.administrators_ready} of {s.administrators}
-      </Status>
-      <Status title="Accounts" ok={!s.unconfirmed}>
-        {accounts.length
-          ? accounts.map((link, i) => (
-              <span key={i} className="block">
-                {link}
-              </span>
-            ))
-          : 'Every email address is confirmed'}
-      </Status>
-      <Status title="Documents" ok={!s.documents_failed}>
-        {s.documents_processing || s.documents_failed
+  return [
+    {
+      title: 'Backend',
+      ok: !keys.error,
+      text: keys.isPending
+        ? 'Checking'
+        : keys.error
+          ? `The functions did not answer: ${keys.error.message}`
+          : 'The functions answer',
+    },
+    {
+      title: 'AI service',
+      ok: settings.data?.limits.is_enabled !== false && !missing.length && !s.failures_24h,
+      text: (
+        <>
+          {settings.data && !settings.data.limits.is_enabled
+            ? 'Switched off'
+            : missing.length
+              ? `No key for ${missing.map((name) => services[name]).join(' and ')}`
+              : s.failures_24h
+                ? `${plural(s.failures_24h, 'request')} failed in 24 hours, last: ${s.last_failure ?? 'unknown'}`
+                : `${plural(s.answers_24h, 'answer')} in 24 hours`}
+          {s.last_answer_at && (
+            <span className="block">Last answer {formatAgo(s.last_answer_at)}</span>
+          )}
+        </>
+      ),
+    },
+    {
+      title: 'Administrators',
+      ok: s.administrators_ready === s.administrators,
+      text: `Two-step verification is on for ${s.administrators_ready} of ${s.administrators}`,
+    },
+    {
+      title: 'Accounts',
+      ok: !s.unconfirmed,
+      text: accounts.length ? accounts : 'Every email address is confirmed',
+    },
+    {
+      title: 'Documents',
+      ok: !s.documents_failed,
+      text:
+        s.documents_processing || s.documents_failed
           ? `${formatCount(s.documents_processing)} processing, ${formatCount(s.documents_failed)} failed`
-          : 'Nothing is waiting to be processed'}
-      </Status>
-      <Status title="Background work" ok={timer?.[0] ?? true}>
-        {timer ? timer[1] : 'Checking'}
-        <span className="block">
-          <Link to="/admin/work" className="text-link">
+          : 'Nothing is waiting to be processed',
+    },
+    {
+      title: 'Background work',
+      ok: timer?.[0] ?? true,
+      text: (
+        <>
+          {timer ? timer[1] : 'Checking'}
+          <Link to="/admin/work" className="block text-link">
             {plural(waiting, 'piece')} of work waiting
           </Link>
-        </span>
-      </Status>
-      <Status title="Storage" ok>
-        {formatBytes(s.database_bytes)} in the database, {formatBytes(s.file_bytes)} in{' '}
-        {plural(s.files, 'file')}
-      </Status>
-    </dl>
-  )
+        </>
+      ),
+    },
+    {
+      title: 'Storage',
+      ok: true,
+      text: `${formatBytes(s.database_bytes)} in the database, ${formatBytes(s.file_bytes)} in ${plural(s.files, 'file')}`,
+    },
+  ]
 }
+
+const SystemStatus = ({ system }: { system: System }) => (
+  <dl className="grid grid-cols-1 overflow-hidden panel sm:grid-cols-2 lg:grid-cols-4">
+    {useChecks(system).map(({ title, ok, text }) => (
+      <Status key={title} title={title} ok={ok}>
+        {text}
+      </Status>
+    ))}
+  </dl>
+)
 
 /** One part of the system. The words carry the meaning, the icon only repeats it. */
 function Status({ title, ok, children }: { title: string; ok: boolean; children: ReactNode }) {
@@ -500,7 +697,7 @@ function Status({ title, ok, children }: { title: string; ok: boolean; children:
       <dt className="font-semibold text-heading">
         <Icon
           aria-hidden="true"
-          className={`absolute top-5.5 left-5 size-5 ${ok ? 'text-accent' : 'text-sun-ink'}`}
+          className={`absolute top-5.5 left-5 size-5 ${ok ? 'text-leaf' : 'text-sun-ink'}`}
         />
         {title}
       </dt>

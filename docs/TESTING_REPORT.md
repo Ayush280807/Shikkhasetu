@@ -1,17 +1,19 @@
-# Testing report: version 0.13
+# Testing report: version 0.15
 
-Run on 24 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, Chrome). These are actual results, and everything ran locally. The figures of version 0.11 are in the [release report](RELEASE_REPORT.md).
+Run on 26 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, Chrome). These are actual results, and everything ran locally. The figures of version 0.11 are in the [release report](RELEASE_REPORT.md).
 
 | Check                              | Command                 | Result                                                                       |
 | ---------------------------------- | ----------------------- | ---------------------------------------------------------------------------- |
-| Frontend tests                     | `npm test`              | 144 of 144 passed                                                            |
-| Database and access-rule tests     | `npm test`              | 238 of 238 passed                                                            |
+| Frontend tests                     | `npm test`              | 158 of 158 passed                                                            |
+| Database and access-rule tests     | `npm test`              | 240 of 240 passed                                                            |
 | AI and backend function tests      | `npm test`              | 277 of 277 passed                                                            |
-| Whole product in a real browser    | `npm run test:journeys` | 41 of 41 journeys passed                                                     |
+| Whole product in a real browser    | `npm run test:journeys` | 43 of 43 journeys passed                                                     |
 | Known vulnerabilities              | `npm audit`             | 0 found                                                                      |
 | Load try with 12 invented students | `npm run test:load`     | Version 0.12: 1,813 requests, no errors. See [load testing](LOAD_TESTING.md) |
 
 No real AI model, speech service, email or hosted project was part of these tests.
+
+In an earlier run of the same day, one journey stopped because the list of reports was still loading after 12 seconds. It did not happen again: not in the next three full runs, and not in 187 repetitions with a busy processor, of which the slowest took 0.7 seconds. The cause is not proven.
 
 ## Checked on the live site, with version 0.13
 
@@ -72,7 +74,9 @@ These checks belong to version 0.10.
 - **AI:** all three languages and mixed messages, both services, model choice, the backup model, limits, budget, repeated requests, outages, a missing key, cut-off answers, unverified syllabus, made-up citations, pictures, instructions hidden in answers.
 - **Documents and datasets:** processing, failures, approval, corrections, broken and repeated questions.
 - **Journeys:** a visitor finds and prints a paper. A student registers, sets up a profile, asks the tutor, sends a picture, practises, sees progress, joins a class, gets a cited answer, exports data and deletes the account. A teacher applies, writes questions, builds a quiz, sets an assignment and reviews work. An administrator approves, imports, uploads, changes settings, suspends and restores an account.
-- **Accessibility and phones:** axe-core in the dark theme, contrast in the light theme, and a 360-pixel-wide screen on more than 30 signed-in pages. Ten pages were also walked through by keyboard, and pages of every area were looked at in both themes on a computer, a tablet and a phone.
+- **Privacy of the study area:** every page inside needs a login and the right role, read from the list of pages. After the journeys, another student and an administrator try to read the student's rows in every table that names a person.
+- **Shared computers:** the login is not in the lasting storage of the browser, a new tab has none, a closed tab that comes back later has none, and 20 minutes without activity end it.
+- **Accessibility and phones:** axe-core in the dark colours, contrast in the light ones, and a 360-pixel-wide screen on more than 30 signed-in pages. Ten pages were also walked through by keyboard, and pages of every area were looked at in both themes on a computer, a tablet and a phone.
 
 ## Problems found by testing, and fixed
 

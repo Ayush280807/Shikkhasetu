@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.15.0 - 2026-12-26
+
+A clearer, friendlier design, and more protection on shared computers.
+
+- **Log-in and registration:** a new page with the Vidyasagar Setu at night. The password rules are ticked off while typing, and the page says when Caps Lock is on.
+- **Shared computers:** without "Keep me logged in", the login ends with the browser tab or after 20 minutes without activity.
+- **Dashboard:** the question box first, four coloured ways to start, one next step, and a card for each subject.
+- **Menu** in three groups: Learn, Exams and Keep track.
+- **Colours and text size:** the colours follow the device, or can be chosen. The text can be made larger on every page.
+- **Settings** show how the account is protected, with links to each part.
+- **Control panel:** key figures and the state of the system first. People who are waiting stand before content to check.
+- **Adding question papers:** each file appears as soon as it is open, and the page says which one it is opening.
+- Fixed: shadows stayed black in the light colours.
+
 ## 0.14.0 - 2026-12-25
 
 Bankura University and the University of Health Sciences.

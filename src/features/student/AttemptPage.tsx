@@ -372,14 +372,15 @@ function Results({ attempt }: { attempt: Attempt }) {
                   </Part>
                 </div>
               )}
-              <ReadAloud
-                text={[q.feedback, q.model_answer, q.explanation].filter(Boolean).join('\n\n')}
-                className="mt-2 -ml-3.5"
-              />
-              {attempt.is_teacher && q.kind !== 'mcq' ? (
+              <div className="mt-1 flex flex-wrap items-start gap-x-2">
+                <ReadAloud
+                  text={[q.feedback, q.model_answer, q.explanation].filter(Boolean).join('\n\n')}
+                  className="mt-1 -ml-3.5"
+                />
+                {!attempt.is_teacher && <ReportButton questionId={q.id} className="" />}
+              </div>
+              {attempt.is_teacher && q.kind !== 'mcq' && (
                 <TeacherMark attempt={attempt.id} question={q} />
-              ) : (
-                !attempt.is_teacher && <ReportButton questionId={q.id} />
               )}
             </Card>
           </li>

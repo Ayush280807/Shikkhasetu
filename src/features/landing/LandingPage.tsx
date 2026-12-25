@@ -1,5 +1,6 @@
 import { Check, ChevronDown, Search } from 'lucide-react'
 import { Link, useNavigate } from 'react-router'
+import { BridgeScene } from '@/components/BridgeScene'
 import { Head } from '@/components/Head'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
@@ -289,13 +290,14 @@ function Closing() {
   return (
     <section aria-labelledby="closing-title" className="pb-20 sm:pb-28">
       <Container>
-        <div className="reveal flex flex-col items-start justify-between gap-7 rounded-2xl border border-line bg-[radial-gradient(38rem_16rem_at_85%_0%,rgb(242_184_75/0.16),transparent)] bg-surface p-7 sm:flex-row sm:items-center sm:p-12">
-          <h2 id="closing-title" className="max-w-lg text-2xl font-extrabold sm:text-4xl">
+        <div className="reveal relative isolate overflow-hidden rounded-2xl night bg-[linear-gradient(#07121f,#0c2740_75%)] p-7 pb-60 sm:p-14 sm:pb-14 lg:py-24">
+          <h2 id="closing-title" className="max-w-md text-3xl font-extrabold sm:text-4xl">
             Start with the question you are stuck on
           </h2>
-          <ButtonLink to="/register" className="shrink-0">
+          <ButtonLink to="/register" className="mt-7">
             Create your free account
           </ButtonLink>
+          <BridgeScene className="absolute right-0 bottom-0 -z-10 h-60 w-full sm:h-[115%] sm:w-auto sm:mask-[linear-gradient(90deg,transparent,black_45%)]" />
         </div>
       </Container>
     </section>

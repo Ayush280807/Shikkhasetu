@@ -57,6 +57,7 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
   const [files, setFiles] = useState<Chosen[]>([])
   const [mode, setMode] = useState<'each' | 'one'>('each')
   const [progress, setProgress] = useState('')
+  const [opening, setOpening] = useState('')
   const [other, setOther] = useState({ university: study?.university_id ?? '', course: '' })
   const universities = useUniversities()
   const courses = useCourses(subject === OTHER ? other.university || undefined : undefined)
@@ -70,10 +71,15 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
 
   const choose = useAction(async (chosen: File[]) => {
     const opened: Chosen[] = []
+    // Each file is shown as soon as it is open, because a long PDF takes a while on a slow phone.
     try {
-      for (const file of chosen) opened.push(await openFile(file))
+      for (const [i, file] of chosen.entries()) {
+        setOpening(`Opening file ${i + 1} of ${chosen.length}`)
+        const next = await openFile(file)
+        opened.push(next)
+        setFiles((all) => [...all, next])
+      }
     } finally {
-      setFiles((all) => [...all, ...opened])
       // Several photos are nearly always the pages of one paper.
       if (opened.length > 1 && opened.every((file) => !file.pdf)) setMode('one')
     }
@@ -133,7 +139,10 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
       }}
     >
       <Card>
-        <DropArea isBusy={choose.isPending} onFiles={(chosen) => choose.mutate(chosen)} />
+        <DropArea
+          busy={choose.isPending ? opening : ''}
+          onFiles={(chosen) => choose.mutate(chosen)}
+        />
         <div className="mt-5 grid gap-5 empty:hidden">
           <ActionError error={choose.error} />
           {files.length > 1 && (
@@ -273,7 +282,14 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
   )
 }
 
-function DropArea({ isBusy, onFiles }: { isBusy: boolean; onFiles: (files: File[]) => void }) {
+function DropArea({
+  busy,
+  onFiles,
+}: {
+  /** What is being opened right now. Empty while nothing is. */
+  busy: string
+  onFiles: (files: File[]) => void
+}) {
   const [isOver, setIsOver] = useState(false)
   useEffect(() => {
     const onPaste = (event: ClipboardEvent) => {
@@ -299,7 +315,7 @@ function DropArea({ isBusy, onFiles }: { isBusy: boolean; onFiles: (files: File[
     >
       <FileUp aria-hidden="true" className="mb-1 size-9 text-accent" />
       <span className="font-display text-xl font-bold text-heading">
-        {isBusy ? 'Opening the files' : 'Choose files or take photos'}
+        {busy || 'Choose files or take photos'}
       </span>
       <span className="text-muted">You can choose several, drop them here or paste a picture.</span>
       <span className="text-sm text-muted">

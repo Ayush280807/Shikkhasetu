@@ -61,6 +61,8 @@ Every one of these steps is written to **Admin > Activity log** with the person 
 - AI output is shown as Markdown without raw HTML. Links and formulas cannot run code.
 - Security headers in `vercel.json`: a Content Security Policy that starts with "nothing" and names each allowed address, no framing, no content sniffing, strict referrers, no access to camera or location. The microphone is open only for our own pages, and the browser still asks the person first.
 - Logging out removes unfinished answers and drafts from the browser.
+- **Shared computers:** somebody who unticks **Keep me logged in** has a login only in that browser tab. It ends when the tab is closed, or after 20 minutes without activity. Browsers can bring a closed tab back with what it held, so a login that was left for more than a minute is dropped as well. Within that minute somebody could still bring it back, so logging out stays the safest way. This protects against the next person at the same computer, not against a computer that is itself infected.
+- Every page of the study area, for teachers and in the control panel stands behind a check of the login and the role. A test reads the list of pages, so a new one cannot be forgotten. The data itself is protected by the database, not by these checks.
 - After log-in, people are sent only to addresses inside this website.
 - Text in documents, papers, web pages, pictures and answers is treated as material, not as instructions to the AI. This lowers the risk of prompt injection, but cannot remove it. The AI has no tools, so it cannot act on such text.
 

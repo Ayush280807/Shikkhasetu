@@ -50,7 +50,8 @@ const privacy = [
         <p>
           We do not use advertising or tracking cookies. Your browser keeps your sign-in, unsent
           quiz answers, the questions you marked as revised, your voice settings and your choice of
-          light or dark on your own device.
+          colours and text size on your own device. If you untick “Keep me logged in”, the sign-in
+          is only kept until you close the tab, or for 20 minutes without activity.
         </p>
       </>
     ),

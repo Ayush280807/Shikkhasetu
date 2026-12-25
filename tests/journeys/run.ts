@@ -132,11 +132,11 @@ async function person(name: string) {
         const { axe: tool } = window as unknown as { axe: typeof axe }
         const root = document.documentElement
         const before = root.dataset.theme
+        delete root.dataset.theme
         const dark = await tool.run()
         root.dataset.theme = 'light'
         const light = await tool.run({ runOnly: ['color-contrast'] })
-        if (before) root.dataset.theme = before
-        else delete root.dataset.theme
+        if (!before) delete root.dataset.theme
         const all = [
           ...dark.violations,
           ...light.violations.map((v) => ({ ...v, id: `light ${v.id}` })),
@@ -271,13 +271,29 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Search')
       await p.heading('Papers matching “PC-EE503”')
       await p.page.goBack()
-      // The light colours stay after the page is loaded again.
-      const light = () => p.page.evaluate(() => document.documentElement.dataset.theme === 'light')
-      await p.click('Use light colours')
+      // Colours follow the device. A choice stays after the page is loaded again.
+      const display = () =>
+        p.page.evaluate(() => {
+          const { theme = 'dark', text = 'normal' } = document.documentElement.dataset
+          return `${theme} ${text} ${getComputedStyle(document.documentElement).fontSize}`
+        })
+      check((await display()) === 'light normal 16px', 'the colours do not follow the device')
+      await p.page.emulateMedia({ colorScheme: 'dark' })
+      // The browser tells the page about it a moment later.
+      await p.page
+        .waitForFunction(() => !document.documentElement.dataset.theme, null, { timeout: 3000 })
+        .catch(() => check(false, 'the colours do not change with the device'))
+      await p.page.emulateMedia({ colorScheme: 'light' })
+      await p.click('Colours and text size')
+      await p.tick('Dark')
+      await p.tick('Largest')
       await p.page.reload()
-      check(await light(), 'the light colours were forgotten')
-      await p.click('Use dark colours')
-      check(!(await light()), 'the dark colours did not come back')
+      check((await display()) === 'dark largest 20px', 'the chosen display was forgotten')
+      await p.click('Colours and text size')
+      await p.tick('Automatic')
+      await p.tick('Normal')
+      check((await display()) === 'light normal 16px', 'the usual display did not come back')
+      await p.click('Close')
       const finished = async (path: string) => {
         const answer = await fetch(base + path)
         return `${answer.status} ${await answer.text()}`
@@ -507,7 +523,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.tick(/I am 18 or over/)
       await p.click('Start learning')
       await p.heading('Welcome, Rina')
-      await p.see('No conversations yet')
+      await p.heading('Your next step')
       await p.audit('dashboard-new')
     },
   ],
@@ -771,6 +787,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await paper.close()
       await p.page.locator('input[type=file]').setInputFiles(files)
       const years = p.page.getByLabel('Year', { exact: true })
+      // The program that reads PDFs has to load and start first, which is slow on a busy computer.
+      await years.nth(2).waitFor({ timeout: 45_000 })
       await years.nth(2).fill('2022')
       check((await years.first().inputValue()) === '2023', 'the year of a file name is not used')
       await p.choose('Subject', 'Data Structure')
@@ -923,7 +941,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.click('Continue')
       await p.heading('Welcome, Admin')
       await p.go('/admin')
-      await p.heading('Administration')
+      await p.heading('Control panel')
       await p.see('Teacher applications to review')
       await p.audit('admin')
       await p.link('Teacher applications')
@@ -1423,7 +1441,7 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
     admin,
     async (p) => {
       await p.link('Overview')
-      await p.heading('Administration')
+      await p.heading('Control panel')
       await p.see('The functions answer')
       await p.heading('Quick controls')
       await p.page.getByLabel('7 days', { exact: true }).check()
@@ -1857,6 +1875,76 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await student.heading('History')
       await p.page.reload()
       await p.heading('Platform settings')
+    },
+  ],
+  [
+    'nobody else can read what a student has saved',
+    student,
+    async () => {
+      const idOf = async (email: string) =>
+        (await d.setup<{ id: string }>('select id from auth.users where email = $1', [email]))[0]!
+          .id
+      const rina = await idOf('rina@example.test')
+      const tables = await d.setup<{ name: string; owner: string }>(
+        `select c.relname as name, a.attname as owner
+         from pg_class c join pg_attribute a on a.attrelid = c.oid and not a.attisdropped
+         where c.relnamespace = 'public'::regnamespace and c.relkind = 'r'
+           and a.attname in ('user_id', 'student_id', 'owner_id')`,
+      )
+      const others = {
+        'another student': await idOf('sumana@example.test'),
+        'an administrator': await idOf('admin@example.test'),
+      }
+      // Administrators need these to look after accounts, limits and background work. They hold
+      // roles, numbers and states, and nothing that a student has written.
+      const forAdmins = /^(user_roles|teacher_profiles|ai_allowances|ai_requests|background_jobs)$/
+      let filled = 0
+      for (const { name, owner } of tables) {
+        const count = `select count(*)::int as n from public.${name} where ${owner} = $1`
+        const [own] = await d.setup<{ n: number }>(count, [rina])
+        if (!own!.n) continue
+        filled++
+        for (const [who, id] of Object.entries(others)) {
+          if (who === 'an administrator' && forAdmins.test(name)) continue
+          // A table that is closed for everyone refuses the question itself.
+          const seen = await d.as<{ n: number }>(id, count, [rina]).catch(() => [{ n: 0 }])
+          check(!seen[0]!.n, `${who} can read ${seen[0]!.n} rows of a student in ${name}`)
+        }
+      }
+      check(filled >= 12, `only ${filled} tables hold something of the student`)
+    },
+  ],
+  [
+    'a login on a shared computer ends with the tab',
+    guest,
+    async () => {
+      const p = await person('Shared computer')
+      const logins = () =>
+        p.page.evaluate(() =>
+          [localStorage, sessionStorage].map(
+            (store) => Object.keys(store).filter((name) => name.endsWith('-auth-token')).length,
+          ),
+        )
+      await p.go('/login')
+      await p.page.getByLabel('Keep me logged in').uncheck()
+      await logIn(p, 'sumana@example.test')
+      await p.heading('Welcome, Sumana')
+      check(isDeepStrictEqual(await logins(), [0, 1]), 'the login of a shared computer is kept')
+      await p.page.reload()
+      await p.heading('Welcome, Sumana')
+      await p.go('/app/settings')
+      await p.see('This is a shared computer')
+      await p.audit('settings-shared')
+      const next = await p.page.context().newPage()
+      await next.goto(`${base}/app/history`)
+      await next.getByRole('heading', { name: 'Log in' }).waitFor()
+      await next.close()
+      // A browser can bring a closed tab back with everything it held. This is such a tab, later.
+      await p.page.goto(`${base}/theme.js`)
+      await p.page.evaluate(() => sessionStorage.setItem('left-at', String(Date.now() - 61_000)))
+      await p.page.goto(`${base}/app`)
+      await p.heading('Log in')
+      check(isDeepStrictEqual(await logins(), [0, 0]), 'a closed tab brings the login back')
     },
   ],
   [

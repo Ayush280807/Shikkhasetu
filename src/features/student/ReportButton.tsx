@@ -45,7 +45,7 @@ export function ReportButton({
   )
   if (report.isSuccess) {
     return (
-      <p role="status" className="mt-2 text-sm text-muted">
+      <p role="status" className="mt-1 flex min-h-11 items-center text-sm text-muted sm:min-h-10">
         Reported. Thank you.
       </p>
     )

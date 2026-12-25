@@ -4,6 +4,13 @@ import { UserError } from '@/lib/data'
 export const passwordRule =
   'At least 10 characters, with a capital letter, a small letter and a number.'
 
+export const passwordParts = [
+  { text: '10 characters', isIn: (password: string) => password.length >= 10 },
+  { text: 'a capital letter', isIn: (password: string) => /[A-Z]/.test(password) },
+  { text: 'a small letter', isIn: (password: string) => /[a-z]/.test(password) },
+  { text: 'a number', isIn: (password: string) => /\d/.test(password) },
+]
+
 export function passwordProblem(password: string) {
   if (password.length < 10) return 'Use at least 10 characters.'
   if (!/[a-z]/.test(password) || !/[A-Z]/.test(password) || !/\d/.test(password))

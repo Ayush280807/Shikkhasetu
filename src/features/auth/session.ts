@@ -1,5 +1,6 @@
 import { browserStore } from '@/lib/browserStore'
 import { UserError } from '@/lib/data'
+import { forgetLogin } from '@/lib/loginStore'
 import { db } from '@/lib/supabase'
 
 /** Logs out here, everywhere, or everywhere but here. */
@@ -10,7 +11,6 @@ export async function signOut(scope: 'local' | 'global' | 'others' = 'local') {
   if (scope !== 'local')
     throw new UserError('That did not work. Check your connection and try again.')
   // Without a connection the server cannot be told, but this device must forget the person.
-  for (const name of Object.keys(localStorage))
-    if (name.startsWith('sb-')) localStorage.removeItem(name)
+  forgetLogin()
   window.location.assign('/')
 }

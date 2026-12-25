@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query'
 import { Button } from '@/components/ui/Button'
 import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { TextArea, TextField } from '@/components/ui/fields'
-import { Card, Page, Section } from '@/components/ui/Page'
+import { Card, Disclosure, Page, Section } from '@/components/ui/Page'
 import { isStaff, useMe } from '@/features/auth/auth'
 import { load, useAction } from '@/lib/data'
 import { usePlatform } from '@/lib/platform'
@@ -14,11 +14,22 @@ import { MyCurriculum } from './MyCurriculum'
 export function ProfilePage() {
   const me = useMe()
   const enrolment = useEnrolment()
+  const application = useApplication()
+  // Most people here are students, so an application that nobody has begun stays folded.
+  const isFolded = Boolean(enrolment.data) && !application.data
   const teaching = (
     <Section title="Teaching">
-      <Card className="sm:p-7">
-        <TeacherForm />
-      </Card>
+      {isFolded ? (
+        <div className="overflow-hidden panel">
+          <Disclosure title="I teach at a college or university">
+            <TeacherForm />
+          </Disclosure>
+        </div>
+      ) : (
+        <Card className="sm:p-7">
+          <TeacherForm />
+        </Card>
+      )}
     </Section>
   )
   return (
@@ -43,20 +54,25 @@ type Application = {
   review_note: string
 }
 
-/** The application to become a teacher, and later the teacher's own profile. */
-export function TeacherForm() {
-  const me = useMe()
-  const application = useQuery({
+function useApplication() {
+  const { id } = useMe()
+  return useQuery({
     queryKey: ['teacher-application'],
     queryFn: () =>
       load<Application | null>(
         db()
           .from('teacher_profiles')
           .select('institution_name, expertise, message, status, review_note')
-          .eq('user_id', me.id)
+          .eq('user_id', id)
           .maybeSingle(),
       ),
   })
+}
+
+/** The application to become a teacher, and later the teacher's own profile. */
+export function TeacherForm() {
+  const me = useMe()
+  const application = useApplication()
   const platform = usePlatform()
   // Someone who only teaches gives their name and consent here instead of a study profile.
   const isSetup = !me.onboarded && !isStaff(me.roles)

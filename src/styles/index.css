@@ -3,10 +3,11 @@
 /*
  * Design tokens. Each one becomes a Tailwind class: --color-surface -> bg-surface.
  *
- * The design is a study desk at night: deep navy with one warm lamp. The lamp colour marks
- * what to do next, and teal marks what can be opened. All of it grows from the brand colours
- * navy #123b63, teal #167d8d, mist #f2f7fa and sun #f2b84b. Every pair of text and background
- * has a contrast of at least 5.5:1, and borders of controls at least 3:1.
+ * The name means "bridge of learning", so the pictures show the Vidyasagar Setu in the evening:
+ * deep navy, one warm lamp colour and the teal of the river. The lamp colour marks what to do
+ * next, and teal marks what can be opened. All of it grows from the brand colours navy #123b63,
+ * teal #167d8d, mist #f4f8fb and sun #f2b84b. Every pair of text and background has a contrast
+ * of at least 5.5:1, and borders of controls at least 3:1.
  */
 @theme {
   --color-*: initial;
@@ -36,9 +37,18 @@
   --color-code: #050d17;
   --color-mark: #2a9fb0; /* bars and lines of charts */
 
-  --shadow-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.3);
-  --shadow-float: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -20px rgb(0 0 0 / 0.75);
-  --shadow-lamp: 0 10px 28px -12px rgb(242 184 75 / 0.55);
+  /* Every part of the study area has its own colour, always together with its symbol and name. */
+  --color-violet: #b9adff;
+  --color-violet-soft: #241f4a;
+  --color-leaf: #7fd8a3;
+  --color-leaf-soft: #113325;
+  --color-rose: #ffa3b8;
+  --color-rose-soft: #3d1a28;
+
+  /* The values are below, because they differ between night and day. */
+  --shadow-card: var(--depth-card);
+  --shadow-float: var(--depth-float);
+  --shadow-lamp: var(--depth-action);
 
   --radius-lg: 0.625rem;
   --radius-xl: 1rem;
@@ -54,14 +64,41 @@
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* The night as it is above, also for a dark picture or panel on a page in daylight. */
+@utility night {
+  color-scheme: dark;
+  color: var(--color-ink);
+  --color-canvas: #07121f;
+  --color-surface: #0d1c2d;
+  --color-raised: #152a40;
+  --color-well: #091726;
+  --color-line: #24405b;
+  --color-edge: #6d8aa4;
+  --color-heading: #f4f8fb;
+  --color-ink: #d6e2ec;
+  --color-muted: #a5bacd;
+  --color-accent: #58c7d3;
+  --color-accent-soft: #0f303c;
+  --color-action: #f2b84b;
+  --color-action-hover: #ffcd6e;
+  --color-on-action: #0b1b2c;
+  --color-sun-ink: #f2b84b;
+  --color-sun-soft: #33280f;
+  --color-danger: #ff9d92;
+  --color-danger-soft: #3b1a1a;
+  --depth-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.3);
+  --depth-float: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -20px rgb(0 0 0 / 0.75);
+  --depth-action: 0 10px 28px -12px rgb(242 184 75 / 0.55);
+}
+
 /* The same tokens for reading in daylight, and for paper. */
 @utility daylight {
   color-scheme: light;
-  --color-canvas: #f2f7fa;
+  --color-canvas: #f4f8fb;
   --color-surface: #ffffff;
-  --color-raised: #e8f0f5;
+  --color-raised: #e9f1f6;
   --color-well: #ffffff;
-  --color-line: #d3e0e8;
+  --color-line: #d7e2ea;
   --color-edge: #73899d;
   --color-heading: #123b63;
   --color-ink: #17293b;
@@ -77,17 +114,37 @@
   --color-danger-soft: #fbe9e7;
   --color-code: #0d2c4b;
   --color-mark: #007f9c;
-  --shadow-card: 0 1px 2px rgb(18 59 99 / 0.06);
-  --shadow-float: 0 24px 60px -24px rgb(18 59 99 / 0.4);
-  --shadow-lamp: 0 10px 24px -14px rgb(18 59 99 / 0.7);
+  --color-violet: #5440b3;
+  --color-violet-soft: #ece8fc;
+  --color-leaf: #17633c;
+  --color-leaf-soft: #dcf3e5;
+  --color-rose: #a02650;
+  --color-rose-soft: #fce6ed;
+  --depth-card: 0 1px 2px rgb(18 59 99 / 0.05), 0 6px 20px -14px rgb(18 59 99 / 0.22);
+  --depth-float: 0 24px 60px -24px rgb(18 59 99 / 0.35);
+  --depth-action: 0 10px 24px -14px rgb(18 59 99 / 0.7);
 }
 
 @layer base {
   :root {
-    color-scheme: dark;
+    @apply night;
   }
   :root[data-theme='light'] {
     @apply daylight;
+  }
+  /* Everything is measured in rem, so the whole page grows with the letters. */
+  :root[data-text='large'] {
+    font-size: 112.5%;
+  }
+  :root[data-text='largest'] {
+    font-size: 125%;
+  }
+  /* For people who ask their device for more contrast. */
+  @media (prefers-contrast: more) {
+    :root:root {
+      --color-muted: var(--color-ink);
+      --color-line: var(--color-edge);
+    }
   }
   @media print {
     :root:root {

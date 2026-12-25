@@ -5,17 +5,18 @@ import { Notice } from '@/components/ui/feedback'
 import { Page } from '@/components/ui/Page'
 import { useClosed, useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
+import { useIdleLogout } from '@/features/auth/useIdleLogout'
 import { type Part, partOf, parts, usePlatform } from '@/lib/platform'
 import { type Area, areaNames, areaOf, areasFor, groupsFor } from './areas'
 import { BellLink } from './BellLink'
 import { CommandMenu } from './CommandMenu'
 import { Logo } from './Logo'
-import { ThemeToggle } from './ThemeToggle'
+import { DisplayMenu } from './DisplayMenu'
 
 const row =
-  'group flex min-h-11 w-full items-center gap-3 rounded-lg px-3 font-medium lg:min-h-9.5 text-ink transition-colors hover:bg-raised hover:text-heading aria-[current=page]:bg-raised aria-[current=page]:text-heading'
+  'group flex min-h-11 w-full items-center gap-3 rounded-lg px-3 font-medium lg:min-h-9.5 text-ink transition-colors hover:bg-raised hover:text-heading aria-[current=page]:bg-accent-soft aria-[current=page]:font-semibold aria-[current=page]:text-heading'
 const symbol =
-  'size-5 shrink-0 text-muted transition-colors group-hover:text-accent group-aria-[current=page]:text-sun-ink'
+  'size-5 shrink-0 text-muted transition-colors group-hover:text-accent group-aria-[current=page]:text-accent'
 const accountRow = `${row} lg:justify-center lg:px-1 lg:text-sm`
 const accountSymbol = `${symbol} lg:hidden`
 /** Pages where people concentrate. On a phone the bar at the bottom makes room for them. */
@@ -37,6 +38,7 @@ export function AppLayout() {
   const platform = usePlatform()
   const part = partOf(pathname)
   const hasBar = !quiet.test(pathname)
+  useIdleLogout()
 
   useEffect(() => {
     if (previousPath.current === pathname) return
@@ -109,14 +111,17 @@ export function AppLayout() {
             </kbd>
           </button>
           {available.length > 1 && (
-            <nav aria-label="Areas" className="mb-4 flex gap-1 rounded-lg bg-well p-1">
+            <nav
+              aria-label="Areas"
+              className="mb-4 flex gap-1 rounded-lg border border-line bg-canvas p-1"
+            >
               {available.map((name) => (
                 <Link
                   key={name}
                   to={`/${name}`}
                   onClick={close}
                   aria-current={name === area ? 'true' : undefined}
-                  className="flex min-h-10 flex-1 items-center justify-center rounded-md font-semibold text-muted transition-colors hover:text-heading aria-current:bg-raised aria-current:text-heading"
+                  className="flex min-h-10 flex-1 items-center justify-center rounded-md font-semibold text-muted transition-colors hover:text-heading aria-current:bg-surface aria-current:text-heading aria-current:shadow-card"
                 >
                   {areaNames[name]}
                 </Link>
@@ -162,7 +167,7 @@ export function AppLayout() {
                 </span>
                 <span className="block truncate text-sm text-muted">{me.email}</span>
               </p>
-              <ThemeToggle />
+              <DisplayMenu />
             </div>
             <ul className="grid gap-0.5 lg:grid-cols-3">
               <li>

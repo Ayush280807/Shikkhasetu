@@ -1,5 +1,5 @@
 import { useQuery, useQueryClient } from '@tanstack/react-query'
-import { Camera, LibraryBig, Plus, RotateCw, Send, Square } from 'lucide-react'
+import { Bot, Camera, LibraryBig, Plus, RotateCw, Send, Square } from 'lucide-react'
 import { useEffect, useEffectEvent, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { AiNotice } from '@/components/AiNotice'
@@ -11,6 +11,7 @@ import { ActionError, Loaded, Notice } from '@/components/ui/feedback'
 import { Head } from '@/components/Head'
 import { Segmented, Select } from '@/components/ui/fields'
 import { RichText } from '@/components/ui/RichText'
+import { Tile } from '@/components/ui/Tile'
 import { ReadAloud } from '@/features/voice/ReadAloud'
 import { VoiceInput } from '@/features/voice/VoiceInput'
 import { load } from '@/lib/data'
@@ -272,15 +273,14 @@ function Conversation({ session }: { session: Session | null }) {
     <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-3xl flex-col px-4 sm:px-8 lg:min-h-dvh">
       <Head title={session?.title ?? 'AI tutor'} />
       <div className="flex items-start justify-between gap-4 pt-6 pb-5 sm:pt-9">
-        <h1
-          className={
-            session
-              ? 'min-w-0 text-2xl font-bold break-words'
-              : 'text-3xl font-extrabold sm:text-[2.5rem]'
-          }
-        >
-          {session ? session.title : 'AI tutor'}
-        </h1>
+        {session ? (
+          <h1 className="min-w-0 text-2xl font-bold break-words">{session.title}</h1>
+        ) : (
+          <div className="flex items-center gap-4">
+            <Tile icon={Bot} size="large" />
+            <h1 className="text-3xl font-extrabold sm:text-[2.25rem]">AI tutor</h1>
+          </div>
+        )}
         {session && (
           <ButtonLink to="/app/tutor" variant="secondary" size="small" className="shrink-0">
             <Plus aria-hidden="true" className="size-5" />

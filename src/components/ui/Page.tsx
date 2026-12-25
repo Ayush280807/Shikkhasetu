@@ -1,9 +1,11 @@
 import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react'
 import type { ReactNode } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { Head, type HeadProps } from '@/components/Head'
+import { itemAt } from '@/components/layout/areas'
 import { useEntrance } from '@/lib/entrance'
 import { Button } from './Button'
+import { Tile } from './Tile'
 
 /** The heading and spacing shared by every page inside the app. */
 export function Page({
@@ -27,6 +29,7 @@ export function Page({
   children: ReactNode
 }) {
   const entrance = useEntrance()
+  const item = itemAt(useLocation().pathname)
   return (
     <div
       className={`mx-auto w-full ${entrance} px-4 pt-6 pb-12 sm:px-8 sm:pt-10 ${wide ? 'max-w-7xl' : 'max-w-(--page-width,64rem)'}`}
@@ -42,9 +45,16 @@ export function Page({
         </Link>
       )}
       <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="max-w-2xl min-w-0">
-          <h1 className="text-3xl font-extrabold break-words sm:text-[2.5rem]">{title}</h1>
-          {intro && <div className="mt-2.5 text-muted">{intro}</div>}
+        <div className="flex max-w-3xl min-w-0 gap-4">
+          {item && !item.end && (
+            <span className="hidden sm:block">
+              <Tile icon={item.icon} tone={item.tone} size="large" />
+            </span>
+          )}
+          <div className="min-w-0 sm:pt-1.5">
+            <h1 className="text-3xl font-extrabold break-words sm:text-[2.25rem]">{title}</h1>
+            {intro && <div className="mt-2 text-muted">{intro}</div>}
+          </div>
         </div>
         {actions && <div className="flex flex-wrap gap-3 print:hidden">{actions}</div>}
       </div>
@@ -171,16 +181,52 @@ export function TabLinks({
 
 export function Stat({ label, value, note }: { label: string; value: ReactNode; note?: string }) {
   return (
-    <div className="min-w-0">
-      <dt className="text-muted">{label}</dt>
-      <dd className="mt-0.5 text-3xl font-semibold tracking-tight text-heading">{value}</dd>
-      {note && <dd className="text-sm text-muted">{note}</dd>}
+    // The number stands first, so that numbers side by side stay in one line.
+    <div className="flex min-w-0 flex-col">
+      <dt className="order-2 mt-1 leading-snug text-muted">{label}</dt>
+      <dd className="order-1 text-3xl leading-tight font-semibold tracking-tight text-heading tabular-nums">
+        {value}
+      </dd>
+      {note && <dd className="order-3 mt-0.5 text-sm text-muted">{note}</dd>}
     </div>
   )
 }
-export const Stats = ({ children }: { children: ReactNode }) => (
-  <dl className="grid grid-cols-2 gap-x-6 gap-y-6 panel p-5 sm:grid-cols-4 sm:p-6">{children}</dl>
-)
+export const Stats = ({
+  children,
+  className = 'grid-cols-2 sm:grid-cols-4',
+}: {
+  children: ReactNode
+  className?: string
+}) => <dl className={`grid gap-6 panel p-5 sm:p-6 ${className}`}>{children}</dl>
+
+/** A percentage as a ring, for places where a bar would be too wide. */
+export function Ring({ value }: { value: number }) {
+  return (
+    <span className="relative grid size-13 shrink-0 place-items-center text-sm font-semibold text-heading tabular-nums">
+      <svg
+        viewBox="0 0 40 40"
+        fill="none"
+        aria-hidden="true"
+        className="absolute inset-0 -rotate-90"
+      >
+        <circle cx="20" cy="20" r="17.5" strokeWidth="3.6" className="stroke-accent-soft" />
+        {value > 0 && (
+          <circle
+            cx="20"
+            cy="20"
+            r="17.5"
+            strokeWidth="3.6"
+            strokeLinecap="round"
+            pathLength="100"
+            strokeDasharray={`${Math.min(value, 100)} 100`}
+            className="stroke-mark"
+          />
+        )}
+      </svg>
+      {value}%
+    </span>
+  )
+}
 
 /** A percentage with a bar. The number is always written out, so colour is never the only clue. */
 export function Meter({

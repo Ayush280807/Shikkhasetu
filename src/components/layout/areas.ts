@@ -26,6 +26,7 @@ import {
   UserCheck,
   Users,
 } from 'lucide-react'
+import type { Tone } from '@/components/ui/Tile'
 import { covers, isStaff, type Role } from '@/features/auth/auth'
 import { type Part, partOf } from '@/lib/platform'
 
@@ -33,6 +34,8 @@ export type Item = {
   to: string
   label: string
   icon: LucideIcon
+  /** The colour behind the symbol at the top of the page. */
+  tone?: Tone
   /** Only this exact address counts as open, not the pages below it. */
   end?: boolean
   /** The role that this page of the administration needs. Without one, every administrator. */
@@ -43,15 +46,19 @@ export type Item = {
 export type Area = 'app' | 'teach' | 'admin'
 
 /** Every page of the signed-in website, by area and group. */
-export const areas: Record<Area, { group: string; items: Item[] }[]> = {
+export const areas: Record<Area, { group: string; tone?: Tone; items: Item[] }[]> = {
   app: [
     {
       group: '',
+      items: [{ to: '/app', label: 'Dashboard', icon: House, end: true, short: 'Home' }],
+    },
+    {
+      group: 'Learn',
       items: [
-        { to: '/app', label: 'Dashboard', icon: House, end: true, short: 'Home' },
         { to: '/app/tutor', label: 'AI tutor', icon: Bot, short: 'Tutor' },
-        { to: '/app/snap', label: 'Snap & Learn', icon: Camera, short: 'Snap' },
-        { to: '/app/news', label: 'University news', icon: Newspaper },
+        { to: '/app/snap', label: 'Snap & Learn', icon: Camera, tone: 'sun', short: 'Snap' },
+        { to: '/app/subjects', label: 'Subjects', icon: BookOpen, tone: 'violet' },
+        { to: '/app/classes', label: 'My classes', icon: Users, tone: 'rose' },
       ],
     },
     {
@@ -61,20 +68,26 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
           to: '/app/important-questions',
           label: 'Important questions',
           icon: ListChecks,
+          tone: 'rose',
           short: 'Exams',
         },
-        { to: '/app/papers', label: 'PYQ analysis', icon: FileSearch },
-        { to: '/app/practice', label: 'Practice', icon: PencilLine, short: 'Practice' },
+        {
+          to: '/app/practice',
+          label: 'Practice',
+          icon: PencilLine,
+          tone: 'violet',
+          short: 'Practice',
+        },
         { to: '/app/quizzes', label: 'Quizzes and results', icon: ClipboardList },
+        { to: '/app/papers', label: 'PYQ analysis', icon: FileSearch, tone: 'leaf' },
       ],
     },
     {
-      group: 'Your studies',
+      group: 'Keep track',
       items: [
-        { to: '/app/classes', label: 'My classes', icon: Users },
-        { to: '/app/subjects', label: 'Subjects', icon: BookOpen },
-        { to: '/app/progress', label: 'Progress', icon: ChartNoAxesColumn },
+        { to: '/app/progress', label: 'Progress', icon: ChartNoAxesColumn, tone: 'leaf' },
         { to: '/app/history', label: 'History', icon: History },
+        { to: '/app/news', label: 'University news', icon: Newspaper, tone: 'sun' },
       ],
     },
   ],
@@ -111,6 +124,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
     },
     {
       group: 'People',
+      tone: 'violet',
       items: [
         { to: '/admin/users', label: 'Users and roles', icon: Users, short: 'Users' },
         { to: '/admin/teachers', label: 'Teacher applications', icon: UserCheck },
@@ -119,6 +133,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
     },
     {
       group: 'Content',
+      tone: 'sun',
       items: [
         { to: '/admin/academic', label: 'Academic structure', icon: BookOpen },
         { to: '/admin/imports', label: 'Import and export', icon: FileInput },
@@ -166,6 +181,7 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
     },
     {
       group: 'Website',
+      tone: 'rose',
       items: [
         {
           to: '/admin/settings',
@@ -182,6 +198,12 @@ export const areas: Record<Area, { group: string; items: Item[] }[]> = {
   ],
 }
 export const areaNames = { app: 'Learn', teach: 'Teach', admin: 'Admin' } as const
+
+/** The entry of the menu that opens exactly this page. */
+export const itemAt = (pathname: string) =>
+  areas[areaOf(pathname)]
+    .flatMap(({ tone, items }) => items.map((item): Item => ({ tone, ...item })))
+    .find(({ to }) => to === pathname)
 
 export const areaOf = (pathname: string): Area =>
   pathname.startsWith('/teach') ? 'teach' : pathname.startsWith('/admin') ? 'admin' : 'app'

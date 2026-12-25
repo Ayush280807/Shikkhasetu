@@ -1,4 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
+import { loginStore } from './loginStore'
 
 const url = import.meta.env.VITE_SUPABASE_URL
 const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
@@ -19,7 +20,9 @@ export const connected = new Promise<SupabaseClient>((resolve) => (announce = re
  */
 export function connect(): Promise<SupabaseClient> {
   attempt ??= import('@supabase/supabase-js').then(({ createClient }) => {
-    client = createClient(url!, key!, { auth: { flowType: 'pkce' } })
+    client = createClient(url!, key!, {
+      auth: { flowType: 'pkce', storage: loginStore },
+    })
     announce(client)
     return client
   })

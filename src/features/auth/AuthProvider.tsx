@@ -3,6 +3,7 @@ import type { Session } from '@supabase/supabase-js'
 import { type ReactNode, useEffect, useState } from 'react'
 import { browserStore } from '@/lib/browserStore'
 import { load } from '@/lib/data'
+import { hasLogin } from '@/lib/loginStore'
 import { connect, connected, db, isConfigured } from '@/lib/supabase'
 import { AuthContext, type AuthState, type Me, type Role } from './auth'
 
@@ -51,14 +52,7 @@ async function loadMe({ id, email, twoStep }: User): Promise<Me> {
 }
 
 /** False for a browser without a saved sign-in, unless a link from an email just opened. */
-function mayBeSignedIn() {
-  if (/[?&]code=/.test(window.location.search)) return true
-  try {
-    return Object.keys(localStorage).some((name) => /^sb-.+-auth-token$/.test(name))
-  } catch {
-    return false
-  }
-}
+const mayBeSignedIn = () => /[?&]code=/.test(window.location.search) || hasLogin()
 
 /** Follows the Supabase session and loads the person's profile and roles. */
 export function AuthProvider({ children }: { children: ReactNode }) {

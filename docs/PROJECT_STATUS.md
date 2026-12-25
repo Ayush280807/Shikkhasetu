@@ -1,6 +1,6 @@
 # Project status
 
-**Updated:** 25 December 2026, version 0.14.0. What changed is in the [changelog](../CHANGELOG.md).
+**Updated:** 26 December 2026, version 0.15.0. What changed is in the [changelog](../CHANGELOG.md).
 
 Website: https://shikkhasetu-learn.vercel.app. Version 0.13 was published there on 25 December 2026.
 
@@ -14,6 +14,8 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.13 was published there 
 - **Tutor:** general and syllabus questions in three languages, several models, and answers from the question library when none is available
 - **Question papers:** upload, correction, analysis, mock papers, practice, sharing after a review
 - **News:** sources, reviews, notifications inside the website
+- **Display:** colours of the device or an own choice, three text sizes, on every page
+- **Shared computers:** a login that ends with the browser tab or after 20 minutes without activity
 - **Students and teachers:** accounts, dashboard, practice, tests, classes, assignments, progress, history, settings, export, deletion
 - **Administration:** owner, administrators, reviewers, imports, AI budget, background work, security page, activity log
 
