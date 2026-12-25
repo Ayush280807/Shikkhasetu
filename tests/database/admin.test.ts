@@ -197,6 +197,10 @@ it('finds accounts by role and state', async () => {
         [search, role, state],
       )
     ).map((user) => user.full_name)
+  // On a fast computer both accounts are made in the same millisecond, and the newest comes first.
+  await d.setup(`update profiles set created_at = created_at - interval '1 minute' where id = $1`, [
+    admin,
+  ])
   // The owner is an administrator as well.
   expect(await list('admin', null)).toEqual(['Owner', 'Admin'])
   expect(await list('owner', null)).toEqual(['Owner'])
