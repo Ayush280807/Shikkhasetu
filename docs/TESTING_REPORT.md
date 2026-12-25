@@ -6,7 +6,7 @@ Run on 26 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, 
 | ---------------------------------- | ----------------------- | ---------------------------------------------------------------------------- |
 | Frontend tests                     | `npm test`              | 158 of 158 passed                                                            |
 | Database and access-rule tests     | `npm test`              | 240 of 240 passed                                                            |
-| AI and backend function tests      | `npm test`              | 277 of 277 passed                                                            |
+| AI and backend function tests      | `npm test`              | Version 0.15.1: 279 of 279 passed                                            |
 | Whole product in a real browser    | `npm run test:journeys` | 43 of 43 journeys passed                                                     |
 | Known vulnerabilities              | `npm audit`             | 0 found                                                                      |
 | Load try with 12 invented students | `npm run test:load`     | Version 0.12: 1,813 requests, no errors. See [load testing](LOAD_TESTING.md) |
@@ -14,6 +14,20 @@ Run on 26 December 2026 on the development PC (Windows 11, 2 cores, Node 22.19, 
 No real AI model, speech service, email or hosted project was part of these tests.
 
 In an earlier run of the same day, one journey stopped because the list of reports was still loading after 12 seconds. It did not happen again: not in the next three full runs, and not in 187 repetitions with a busy processor, of which the slowest took 0.7 seconds. The cause is not proven.
+
+In the first full run of version 0.15.1, one journey failed: it looked for the old reply while the full answer was still being written below it. The website worked as designed. The test now waits until the answer is complete, and the next full run passed.
+
+## Checked on the live site, with version 0.15.1
+
+| What                       | Result                                                                                                                                               |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Attempts of a stranger     | 172 of 172 refused or answered correctly: private tables, changes, administrator functions, forged logins, file stores, hidden files, other websites |
+| Rules in the live database | Row level security on all 63 tables. Visitors can change nothing. All three file stores are private                                                  |
+| Names and keys             | No secret key in any version of the code on GitHub. One contributor                                                                                  |
+| Records                    | Accounts, enrolments, MAKAUT's papers and all counts are exactly as before                                                                           |
+| Public pages in Chrome     | 18 page audits, 396 pages for search engines and 71 links passed                                                                                     |
+
+Not tested yet: a real confirmation email, and real AI answers of this version. Both need a real account.
 
 ## Checked on the live site, with version 0.15
 

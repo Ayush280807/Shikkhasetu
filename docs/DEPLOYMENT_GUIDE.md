@@ -11,7 +11,7 @@ Never put a secret in chat, in code or in Vercel. Run all commands in `C:\dev\sh
 | Step                               | State on 23 December 2026                                                                                                         |
 | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | 1, 2. Supabase project and backend | Done. Project `ncuvnmquuvveoqguxvzw`, Mumbai, free plan                                                                           |
-| 3. Sign-in settings                | Done, except the **email sender**. Until you add one, new students do not get their email code                                    |
+| 3. Sign-in settings                | Done. The **email sender** was added on 26 December 2026. Test it with a new account                                              |
 | 4. AI key                          | **Yours to do.** The AI answers nothing until the key is there                                                                    |
 | 5. Website settings in Vercel      | Done. GitHub is not connected to Vercel yet (point 2 of the step), so a push does not update the site by itself                   |
 | 6. First administrator             | Done: the owner's account has the role. **Yours to do:** turn on two-step verification, because the admin area opens only with it |

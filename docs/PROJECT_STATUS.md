@@ -1,8 +1,8 @@
 # Project status
 
-**Updated:** 26 December 2026, version 0.15.0. What changed is in the [changelog](../CHANGELOG.md).
+**Updated:** 26 December 2026, version 0.15.1. What changed is in the [changelog](../CHANGELOG.md).
 
-Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there on 26 December 2026.
+Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there on 26 December 2026, and the server functions of version 0.15.1 on the same day.
 
 ## Implemented and tested
 
@@ -30,11 +30,11 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there 
 
 ## Only the owner can do this
 
-| #   | What                                                          | Where                                           |
-| --- | ------------------------------------------------------------- | ----------------------------------------------- |
-| 1   | **Email sender**. Until then new students get no confirmation | [Deployment guide](DEPLOYMENT_GUIDE.md), step 3 |
-| 2   | Checking syllabi and questions with teachers                  | Admin                                           |
-| 3   | Legal review of privacy and terms                             | A qualified person                              |
+| #   | What                                                                        | Where                          |
+| --- | --------------------------------------------------------------------------- | ------------------------------ |
+| 1   | **Test the email sender**. It is set up, but no email has been sent with it | Register with a second address |
+| 2   | Checking syllabi and questions with teachers                                | Admin                          |
+| 3   | Legal review of privacy and terms                                           | A qualified person             |
 
 The Groq key and the owner's address have been set, and the owner uses two-step verification.
 
