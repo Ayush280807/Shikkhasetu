@@ -15,6 +15,17 @@ No real AI model, speech service, email or hosted project was part of these test
 
 In an earlier run of the same day, one journey stopped because the list of reports was still loading after 12 seconds. It did not happen again: not in the next three full runs, and not in 187 repetitions with a busy processor, of which the slowest took 0.7 seconds. The cause is not proven.
 
+## Checked on the live site, with version 0.15
+
+| What                   | Result                                                                                                                            |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
+| Database update        | All 5 migrations of version 0.14 applied. MAKAUT's papers, the accounts and the profiles of the students are exactly as before    |
+| Public pages in Chrome | 18 page audits, 396 pages for search engines and 71 links passed                                                                  |
+| New papers             | 45 of the 751 new pages, spread over the whole list, show the units, topics and source that the database holds                    |
+| Access                 | Visitors are sent from the study area, the teacher area and the control panel to the log-in page. Nine private tables refuse them |
+
+The pages behind the log-in were tested only with the project's test server. On the live site they need a real account.
+
 ## Checked on the live site, with version 0.13
 
 | What                   | Result                                                                                                           |

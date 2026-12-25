@@ -2,7 +2,7 @@
 
 **Updated:** 26 December 2026, version 0.15.0. What changed is in the [changelog](../CHANGELOG.md).
 
-Website: https://shikkhasetu-learn.vercel.app. Version 0.13 was published there on 25 December 2026.
+Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there on 26 December 2026.
 
 ## Implemented and tested
 
