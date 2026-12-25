@@ -12,6 +12,7 @@ import {
   slots,
   transcribe,
 } from '../_shared/control.ts'
+import { fieldRules } from '../_shared/fields.ts'
 import {
   type Caller,
   endpoint,
@@ -116,6 +117,7 @@ Topics:\n${topics.map((t, i) => `${i + 1}. ${t.name}`).join('\n')}`
 - hint: a nudge that does not give the answer away.
 - topic_number: the number of the listed topic that fits best, or 0 when the topics have no numbers.
 - Use Markdown, with maths in $...$ and code in fenced blocks.
+- Ask what examinations in this field ask, such as problems in science, cases in law and accounts in commerce. Never make up a quotation, a section, a case, a date or a reference.
 - Do not claim that a question comes from a real past paper.
 - Write in ${languageNames[language]}. Keep formulas, code and common English technical terms unchanged.`,
       turns: [
@@ -292,7 +294,8 @@ async function examAnswer(input: Input) {
       slot: question.marks === 15 ? 'advanced' : 'default',
     },
     {
-      system: `You write model answers for B.Tech examinations in India.
+      system: `You write model answers for university examinations in India, in the way the subject's own field expects them.
+${fieldRules}
 - Write what a very good student would write in the exam: 200 to 300 words for 5 marks, 600 to 800 words for 15 marks. Give every part of the question its own heading.
 - Cover every point in the notes, in a sensible order. Define the terms first. Add a small example, table or text diagram where it helps.
 - Solve numerical parts step by step, with units, and check the result before you write it.

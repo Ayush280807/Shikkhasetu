@@ -38,7 +38,14 @@ beforeAll(async () => {
 afterAll(() => d.close())
 beforeEach(async () => {
   ai.requests.length = 0
-  Object.assign(ai.settings, { fail: false, cutOff: false, answer: '', busy: [], wait: 30 })
+  Object.assign(ai.settings, {
+    fail: false,
+    cutOff: false,
+    answer: '',
+    busy: [],
+    empty: [],
+    wait: 30,
+  })
   await wake()
 })
 /** Every model may be asked again. */
@@ -206,6 +213,9 @@ describe('tutor', () => {
     const { system } = ai.requests[0]!
     expect(system).toContain('Never turn a question away because it is not in the syllabus')
     expect(system).toContain('You cannot look anything up on the internet')
+    // Every stream is taught the way it is examined, not only engineering.
+    for (const field of ['engineering', 'Law', 'Commerce', 'nursing', 'Literature'])
+      expect(system).toContain(field)
   })
 
   it('marks an answer that was cut off', async () => {
@@ -272,6 +282,61 @@ describe('tutor', () => {
     )
     expect(reasons).toMatchObject({ default: 'http_429', backup: 'http_429', spare: null })
     expect((await asStudent.rpc('admin_ai_models')).error?.code).toBe('42501')
+    await use('openai')
+  })
+
+  it('asks another model when one ends without a word', async () => {
+    await use('groq')
+    const [large, small, third] = [
+      'openai/gpt-oss-120b',
+      'openai/gpt-oss-20b',
+      'qwen/qwen3.8-27b',
+    ] as const
+    ai.settings.empty = [large]
+    const session = await newSession()
+    const { last } = await ask(session, 'Prove that the sum of two even numbers is even')
+    expect(last).toMatchObject({ type: 'done', origin: 'ai', incomplete: false })
+    // The first one thought too long, so the others are told to think less.
+    expect(ai.requests.map((r) => [r.model, r.effort])).toEqual([
+      [large, 'medium'],
+      [large, 'low'],
+      [small, 'low'],
+    ])
+    // The tokens were used, so they are written down, and the model does not have to rest.
+    expect(
+      await d.setup(
+        'select slot, status, error_code, output_tokens from ai_requests order by id desc limit 3',
+      ),
+    ).toEqual([
+      { slot: 'backup', status: 'ok', error_code: null, output_tokens: 300 },
+      { slot: 'default', status: 'failed', error_code: 'empty', output_tokens: 1800 },
+      { slot: 'advanced', status: 'failed', error_code: 'empty', output_tokens: 1800 },
+    ])
+    expect(await d.setup('select model from private.ai_rests')).toEqual([])
+
+    ai.settings.empty = [large, small, third]
+    const search = 'Explain the time complexity of binary search'
+    expect((await ask(session, search)).last).toMatchObject({ origin: 'library' })
+    await use('openai')
+  })
+
+  it('leaves out extras instead of refusing a question', async () => {
+    await use('groq')
+    const session = await newSession()
+    for (let i = 0; i < 3; i++) {
+      await d.setup(
+        `insert into learning_summaries (session_id, user_id, subject_id, summary, covers_message_id)
+         select $1, $2, subject_id, $3, 0 from learning_sessions where id = $1`,
+        [i ? await newSession() : session, student, 'long note '.repeat(390)],
+      )
+    }
+    const question = 'স্ট্যাক কী? '.repeat(100)
+    expect((await ask(session, question)).last).toMatchObject({ type: 'done', origin: 'ai' })
+    const { system, turns } = ai.requests[0]!
+    expect(turns.at(-1)!.content).toBe(question.trim())
+    expect(system).not.toContain("Notes from the student's earlier conversations")
+    expect(system).toContain('Subject: Data Structure')
+    await d.setup('delete from learning_summaries')
     await use('openai')
   })
 
@@ -731,6 +796,9 @@ describe('full answers to important questions', () => {
     expect(ai.requests).toHaveLength(1)
     expect(ai.requests[0]!.model).toBe('gpt-6.1-terra')
     expect(ai.requests[0]!.turns[0]!.content).toContain(question.prompt)
+    // The question sets belong to many kinds of courses.
+    expect(ai.requests[0]!.system).not.toContain('B.Tech')
+    expect(ai.requests[0]!.system).toContain('Law: the rule with its Act and section')
     expect((await full(question.id, asTeacher)).last.answer).toBe('The complete answer.')
     expect(ai.requests).toHaveLength(1)
     // Another language is another answer, and a 5-mark question uses the everyday model.

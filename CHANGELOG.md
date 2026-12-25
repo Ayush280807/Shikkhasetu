@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.15.1 - 2026-12-26
+
+The AI for every stream. Only the server functions changed.
+
+- **Every field of study:** the tutor is told what a good answer looks like in science, engineering, law, commerce, health, languages and social science, and never to make up a section, a case or a quotation.
+- **Study questions about medicine and law** are answered as study questions, without advice to see a professional.
+- Fixed: full answers to important questions were written for B.Tech examinations, whatever the course. None had been saved.
+- Fixed: when a model ended without writing a word, the student saw an error. Now the next model answers.
+- Fixed: many notes together with a long question in Bengali or Hindi could be refused as too long.
+
 ## 0.15.0 - 2026-12-26
 
 A clearer, friendlier design, and more protection on shared computers.

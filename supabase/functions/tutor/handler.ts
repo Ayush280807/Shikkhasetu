@@ -17,6 +17,7 @@ import {
 import { type Entry, libraryAnswer, reasonFor } from './library.ts'
 import {
   buildSystemPrompt,
+  fitContext,
   needsAdvancedModel,
   type PastPapers,
   removeInvalidCitations,
@@ -232,6 +233,9 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
     tutor.past = data as PastPapers | null
   }
 
+  // The original stays as it is, because the notes on the conversation are written from it.
+  const shown = fitContext(tutor, language, question, room)
+
   // If search fails, the tutor still answers. It simply has no sources to cite, and says so.
   let sources: Source[] = []
   let searchFailed = false
@@ -242,7 +246,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
       searchFailed = true
     }
     // The best sources that fit, with some room left for the conversation so far.
-    let left = 0.6 * (room - estimateTokens(buildSystemPrompt(tutor, language, []) + question))
+    let left = 0.6 * (room - estimateTokens(buildSystemPrompt(shown, language, []) + question))
     sources = sources.filter((source) => (left -= estimateTokens(source.content) + 40) >= 0)
   }
 
@@ -253,7 +257,7 @@ export const handler = endpoint(async ({ user, body, request, context }) => {
     {
       // Bengali and Hindi need more tokens for the same text.
       maxOutput: demanding ? undefined : language === 'en' ? 1800 : 3000,
-      system: buildSystemPrompt(tutor, language, sources),
+      system: buildSystemPrompt(shown, language, sources),
       turns: [
         ...tutor.messages.map((m) => ({ role: m.role, content: m.content.slice(0, 6000) })),
         { role: 'user' as const, content: question },

@@ -131,7 +131,7 @@ function explain(error: unknown) {
 
 /** Problems of the service itself. Another model may still be able to answer. */
 const isServiceFailure = (code: string) =>
-  /^(no_key|network|timeout|stream_ended|provider_failed|http_(400|401|403|404|408|429|5\d\d))$/.test(
+  /^(no_key|network|timeout|stream_ended|provider_failed|empty|http_(400|401|403|404|408|429|5\d\d))$/.test(
     code,
   )
 
@@ -141,7 +141,7 @@ function restFor({ code, wait }: ProviderError) {
   if (/^(no_key|http_40[13])$/.test(code)) return 60
   if (code === 'http_404') return 900
   // The request itself may be the reason, so everyone else can still use this model.
-  return code === 'http_400' ? 0 : 15
+  return code === 'http_400' || code === 'empty' ? 0 : 15
 }
 
 /** Checks the result of a database call. Details go to the log, never to the user. */
@@ -259,12 +259,14 @@ async function fail(
   request: Awaited<ReturnType<typeof begin>>,
   error: unknown,
   used: Usage,
+  /** Whether the student has already seen a part of the answer. */
+  written: boolean,
 ) {
   const code = error instanceof ProviderError ? error.code : (error as Error).name
   console.error('ai', job.purpose, request.model.model, code)
   await request.finish('failed', used, code)
   const problem = explain(error)
-  if (used === nothing && error instanceof ProviderError && isServiceFailure(code)) {
+  if (!written && error instanceof ProviderError && isServiceFailure(code)) {
     problem.refusedBy = request.model.slot
     const seconds = restFor(error)
     if (seconds && job.purpose !== 'test') {
@@ -322,6 +324,7 @@ export async function* generateWith(
     throw tooLong()
   }
   let written = ''
+  let used = nothing
   // Used when the provider never reports usage, for example when the student closes the page.
   const guess = () => ({ input: size, cached: 0, output: estimateTokens(written) })
   try {
@@ -337,8 +340,20 @@ export async function* generateWith(
       signal: prompt.signal ? AbortSignal.any([prompt.signal, limit]) : limit,
     })
     for await (const event of stream) {
-      if (event.type === 'text') written += event.text
-      else await request.finish(event.incomplete ? 'incomplete' : 'ok', event.usage)
+      const seen = written.trim() !== ''
+      if (event.type === 'text') {
+        written += event.text
+        // Blank lines are held back, because another model can only take over before the first word.
+        if (written.trim())
+          yield { ...event, text: seen ? event.text : written, model: request.model.model }
+        continue
+      }
+      if (!seen) {
+        // All the room went into thinking. The tokens were still used.
+        used = event.usage
+        throw new ProviderError('empty')
+      }
+      await request.finish(event.incomplete ? 'incomplete' : 'ok', event.usage)
       yield { ...event, model: request.model.model }
     }
   } catch (error) {
@@ -347,7 +362,8 @@ export async function* generateWith(
       await request.finish('incomplete', guess(), 'stopped')
       return
     }
-    throw await fail(services, job, request, error, written ? guess() : nothing)
+    const seen = written.trim() !== ''
+    throw await fail(services, job, request, error, seen ? guess() : used, seen)
   } finally {
     // Reached without finishing only when the reader stopped early.
     await request.finish('incomplete', guess(), 'stopped')
@@ -368,6 +384,8 @@ export async function* generate(services: Services, job: Job, prompt: Prompt) {
       if (error.refusedBy) {
         refused.push(error.refusedBy)
         reason ??= error
+        // It thought until no room was left, so the next one should think less.
+        if (error.detail === 'empty' && job.slot === 'advanced') job = { ...job, slot: 'default' }
         continue
       }
       const short = error.wait !== undefined && error.wait <= patience
@@ -429,7 +447,7 @@ export async function transcribe(services: Services, job: Job, recording: Record
       await request.finish('ok', nothing, null, seconds)
       return text
     } catch (error) {
-      const problem = await fail(services, job, request, error, nothing)
+      const problem = await fail(services, job, request, error, nothing, false)
       if (!problem.refusedBy || job.purpose === 'test') throw problem
       refused.push(problem.refusedBy)
     }

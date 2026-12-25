@@ -132,12 +132,16 @@ const heard = {
 export function fakeProvider() {
   const requests: GenerateRequest[] = []
   const recordings: (Recording & { model: string })[] = []
-  /** busy: model ids that refuse because their limit has been reached, for `wait` seconds. */
+  /**
+   * busy: model ids that refuse because their limit has been reached, for `wait` seconds.
+   * empty: model ids that end without writing a word.
+   */
   const settings = {
     fail: false,
     cutOff: false,
     answer: '',
     busy: [] as string[],
+    empty: [] as string[],
     wait: 30,
     /** How long every recording is, in seconds. */
     seconds: 4,
@@ -159,6 +163,15 @@ export function fakeProvider() {
       requests.push(request)
       if (settings.busy.includes(request.model)) throw new ProviderError('http_429', settings.wait)
       if (settings.fail) throw new ProviderError('http_500')
+      if (settings.empty.includes(request.model)) {
+        yield { type: 'text', text: '\n' }
+        yield {
+          type: 'end',
+          usage: { input: 1000, cached: 0, output: 1800 },
+          incomplete: true,
+        }
+        return
+      }
       const text = request.schema
         ? JSON.stringify(structured(request, settings.answer))
         : settings.answer ||

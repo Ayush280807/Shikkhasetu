@@ -9,8 +9,8 @@
 5. **Search approved documents**, if the subject has any. See [RAG_AND_KNOWLEDGE_BASE](RAG_AND_KNOWLEDGE_BASE.md). If search fails, the tutor still answers and the student is told that there are no sources.
 6. **Choose the model.** Proofs, derivations, recurrences, debugging and messages over 1,500 characters use the stronger settings.
 7. **Reserve the request**: account, limits, monthly budget and repeated ids are checked together, under a lock, before anything is sent.
-8. **Build the instructions**: teaching rules, honesty rules, syllabus, mode, level, sources, language. Older messages and long sources are shortened to fit the model.
-9. **Stream the answer**, with a two-minute limit. If the service is busy or down before the first word, the backup model answers.
+8. **Build the instructions**: teaching rules, what each field of study expects, honesty rules, syllabus, mode, level, sources, language. Older messages, notes and long sources are shortened to fit the model, so that a long question in Bengali still gets an answer.
+9. **Stream the answer**, with a two-minute limit. If the service is busy or down, or ends without writing a word, the next model answers.
 10. **Remove citation numbers** that match no source.
 11. **Save** the question and answer together, then **record** tokens, cost and time.
 12. After 12 messages, **older messages become short notes**, so long conversations stay small.
@@ -56,4 +56,4 @@ A failed request does not use up the daily limit. But it counts in the limit per
 
 ## Not measured yet
 
-Everything here was tested with a stand-in that returns fixed text. The quality, speed and limits of real answers, especially in Bengali and Hindi, are unknown until the key is added. The check to run is in [TESTING_REPORT](TESTING_REPORT.md).
+The automatic tests use a stand-in that returns fixed text. The key was added on 24 December 2026 and the first real answers came back without errors, but there are too few to judge the quality, especially in Bengali and Hindi. The check to run is in [TESTING_REPORT](TESTING_REPORT.md).

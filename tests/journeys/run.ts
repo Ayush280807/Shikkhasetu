@@ -668,7 +668,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.audit('tutor-library')
       // The page asks again by itself, and the full answer takes the place of the first one.
       await p.page.getByText('test answer').waitFor({ timeout: 40_000 })
-      check(!(await p.page.getByText('From the question bank').count()), 'the first reply stayed')
+      // The first reply stays above the new answer until that is complete and saved.
+      await p.page.getByText('From the question bank').waitFor({ state: 'detached' })
     },
   ],
   [
