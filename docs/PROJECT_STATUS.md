@@ -45,7 +45,7 @@ The Groq key and the owner's address have been set, and the owner uses two-step 
 ## Known limits
 
 - The important questions are not past papers. They were written with AI help from the published syllabi, and no teacher has checked them.
-- No syllabus is verified. Four universities have some. Outside MAKAUT only the major papers are listed, and three papers of MAKAUT have units.
+- No syllabus is verified. Six universities have some. Outside MAKAUT only the major papers are listed, and three papers of MAKAUT have units.
 - The free AI plan answers about 200 to 300 questions a day for all students together.
 - The free document search understands English only, and no documents are loaded yet.
 - No email or push notifications. Menus are in English only.

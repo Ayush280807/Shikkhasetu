@@ -2,7 +2,7 @@
   "name": "shikkhasetu",
   "private": true,
   "version": "0.16.0",
-  "description": "Multilingual learning platform for B.Tech students and teachers.",
+  "description": "Multilingual learning platform for university students and teachers in West Bengal.",
   "type": "module",
   "engines": {
     "node": ">=22.18.0"

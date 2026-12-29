@@ -58,7 +58,7 @@ These steps were tried with a database on the development computer, not with a s
 
 | What      | How                                                                                               |
 | --------- | ------------------------------------------------------------------------------------------------- |
-| Website   | Vercel > Deployments > the version before > **Promote**. It takes seconds                         |
+| Website   | Vercel > Deployments > the last one of the version you want > **Promote**. It takes seconds       |
 | Functions | `git checkout` of the version before, then `npx supabase functions deploy --use-api`              |
 | Database  | A new migration that turns the change back. Never edit or delete a migration that is already live |
 

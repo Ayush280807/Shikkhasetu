@@ -2,7 +2,7 @@
 
 Two students of the same course can have different syllabi, because the university changed it between their years. ShikkhaSetu therefore never asks "which syllabus is the newest?" but "which syllabus applied when this student's batch started?"
 
-**State:** implemented and tested. Four universities have syllabi so far. See the [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md).
+**State:** implemented and tested. Six universities have syllabi so far. See the [coverage](WEST_BENGAL_ACADEMIC_COVERAGE.md).
 
 ## The parts of a syllabus
 
