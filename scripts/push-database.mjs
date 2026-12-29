@@ -6,16 +6,19 @@
 //        npm run push:database -- --yes    does it
 import { execFileSync } from 'node:child_process'
 
-/** An address that nobody can connect from. */
-const NOBODY = '127.0.0.1/32'
+/** Addresses that nobody can connect from, one for each kind. */
+const NOBODY = ['127.0.0.1/32', '::1/128']
 const supabase = (...words) =>
   execFileSync(process.env.SUPABASE_CLI ?? 'npx supabase', words, {
     encoding: 'utf8',
     shell: true,
     stdio: ['ignore', 'pipe', 'inherit'],
   })
-const allow = (address) =>
-  supabase('network-restrictions', 'update', '--experimental', '--db-allow-cidr', address)
+const allow = (addresses) =>
+  supabase(
+    ...['network-restrictions', 'update', '--experimental', '--yes'],
+    ...addresses.flatMap((address) => ['--db-allow-cidr', address]),
+  )
 
 if (!process.argv.includes('--yes')) {
   console.log(supabase('migration', 'list', '--remote'))
@@ -26,7 +29,7 @@ if (!process.argv.includes('--yes')) {
   if (!/^\d{1,3}(\.\d{1,3}){3}$/.test(address))
     throw new Error('The address of this computer could not be found.')
   try {
-    allow(`${address}/32`)
+    allow([`${address}/32`, '::1/128'])
     // The change needs some seconds to reach every server.
     await new Promise((done) => setTimeout(done, 15_000))
     console.log(supabase('db', 'push', '--remote', '--yes'))

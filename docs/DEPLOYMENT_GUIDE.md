@@ -69,7 +69,7 @@ npx supabase functions deploy --use-api
    ```
 
    ```powershell
-   npx supabase network-restrictions update --db-allow-cidr 127.0.0.1/32 --experimental
+   npx supabase network-restrictions update --db-allow-cidr 127.0.0.1/32 --db-allow-cidr ::1/128 --experimental
    ```
 
 4. **Google (optional, free).** In https://console.cloud.google.com, create an OAuth client of type "Web application". Add the callback address that Supabase shows under **Sign In / Providers > Google** as an authorised redirect URI. Paste the client ID and secret into that Supabase page.
