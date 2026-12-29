@@ -226,6 +226,27 @@ describe('provider protocols', () => {
       usage: { input: 3, cached: 0, output: 2 },
     })
   })
+  it('knows Groq only by its real address', async () => {
+    const sent: string[] = []
+    for (const baseUrl of ['https://api.groq.com/openai/v1', 'https://api.groq.com.test/v1'])
+      await collect(
+        compatible({
+          baseUrl,
+          apiKey: 'k',
+          fetch: (async (_url: string, init: RequestInit) => {
+            sent.push(init.body as string)
+            return Response.json({
+              choices: [{ message: { content: '{}' }, finish_reason: 'stop' }],
+            })
+          }) as typeof fetch,
+        }).generate({
+          ...request,
+          schema: { name: 'x', schema: {} },
+          model: 'openai/gpt-oss-120b',
+        }),
+      )
+    expect(sent.map((body) => body.includes('include_reasoning'))).toEqual([true, false])
+  })
   it('gives Groq what it needs, and other services nothing they do not know', async () => {
     const sent: Record<string, unknown>[] = []
     const answer = {

@@ -12,6 +12,11 @@ updates:
     groups:
       small-updates:
         update-types: [minor, patch]
+    # Large steps change how packages work together, so a person plans them. This does not hold back
+    # repairs of known weaknesses.
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: github-actions
     directory: /
     schedule:

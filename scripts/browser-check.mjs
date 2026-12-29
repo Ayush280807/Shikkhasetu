@@ -304,7 +304,8 @@ async function checkWeight() {
 }
 
 const MISSING = '/no-such-page'
-const MOST = 300
+/** KB that a first visit may download. Vercel packs the same files less tightly than our server. */
+const MOST = process.env.SITE_URL ? 320 : 300
 const widths = [375, 768, 1280]
 const paths = ['/', '/important-questions', '/features', '/register', '/privacy', MISSING]
 let links = 0

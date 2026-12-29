@@ -247,7 +247,7 @@ function groqThinking(model: string, effort: GenerateRequest['effort']) {
 
 /** Any provider that offers the widely copied "chat completions" format, such as Groq. */
 export function compatible(settings: Settings): Provider {
-  const groq = settings.baseUrl.includes('api.groq.com')
+  const groq = /^https:\/\/api\.groq\.com(\/|$)/.test(settings.baseUrl)
   return {
     embed: (model, texts, signal) => embed(settings, model, texts, signal),
     // The long answer also tells how long the recording was and which parts were silent.

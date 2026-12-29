@@ -3,7 +3,7 @@
 //
 // Usage: node scripts/check-secrets.mjs [--history]
 import { execFileSync, spawn } from 'node:child_process'
-import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { createInterface } from 'node:readline'
 
@@ -47,8 +47,16 @@ const files = [
 ]
 let read = 0
 for (const file of new Set(files)) {
-  if (!existsSync(file) || statSync(file).size > 2e7) continue
-  look(readFileSync(file, 'latin1'), file)
+  let text
+  try {
+    text = readFileSync(file, 'latin1')
+  } catch (error) {
+    // Git still lists a file that was deleted and not committed yet.
+    if (error.code === 'ENOENT') continue
+    throw error
+  }
+  if (text.length > 2e7) continue
+  look(text, file)
   read++
 }
 const forbidden = files.filter((file) =>
