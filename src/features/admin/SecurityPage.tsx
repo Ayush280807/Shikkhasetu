@@ -34,6 +34,19 @@ type State = {
     has_two_step: boolean
   }[]
   refused: { action: string; times: number; last_at: string }[]
+  old_logins: number
+  /** What happened to accounts in the last seven days. */
+  week: Record<keyof typeof events, number>
+}
+
+/** What can be a sign of an attack when there is much more of it than usual. */
+const events = {
+  new_accounts: 'New accounts',
+  password_resets: 'People who asked for a new password',
+  password_changes: 'Changed passwords',
+  two_step_off: 'Two-step verification switched off',
+  limits: 'People who reached a limit against overuse',
+  ai_used_up: 'People who used up their AI questions (last 24 hours)',
 }
 
 /** What visitors may ask the database. They return only public study material. */
@@ -80,6 +93,13 @@ function checksOf(s: State): Check[] {
       text: s.requests_are_counted
         ? 'In one minute nobody can change more than 300 things or ask the services of the backend more than 120 times.'
         : 'The database does not count how often one person changes something.',
+    },
+    {
+      title: 'Forgotten logins',
+      isFine: !s.old_logins,
+      text: s.old_logins
+        ? `${plural(s.old_logins, 'login')} should have ended already. Look at Admin > Background work, whether the timer runs.`
+        : 'A login ends after 30 days without use, and in the team after 12 hours. Logging out ends it at once.',
     },
     {
       title: 'Passwords',
@@ -205,6 +225,29 @@ export function SecurityPage() {
                 <p className="mt-3 text-sm text-muted">
                   Failed logins are not in this list. You find them in Supabase under
                   Authentication, Logs.
+                </p>
+              </Section>
+              <Section
+                title="Accounts in the last 7 days"
+                action={
+                  <Link to="/admin/logs?kind=people" className="text-link">
+                    All entries
+                  </Link>
+                }
+              >
+                <List>
+                  {Object.entries(events).map(([name, text]) => (
+                    <li key={name} className="flex justify-between gap-x-6 px-5 py-4">
+                      <span className="font-semibold text-heading">{text}</span>
+                      <span className="text-muted">
+                        {formatCount(data.week[name as keyof typeof events])}
+                      </span>
+                    </li>
+                  ))}
+                </List>
+                <p className="mt-3 text-sm text-muted">
+                  Look closer when a number is much higher than usual. The activity log says when it
+                  happened and to whom.
                 </p>
               </Section>
               <Section title="Logins">

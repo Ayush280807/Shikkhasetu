@@ -7,6 +7,7 @@ import {
   loginStore,
   noteLeaving,
   noteReturn,
+  noteTeamUse,
   setSharedDevice,
 } from './loginStore'
 
@@ -77,6 +78,23 @@ describe('the login in the browser', () => {
     vi.resetModules()
     await import('./loginStore')
     expect(hasLogin()).toBe(true)
+  })
+
+  it('of the team ends after 30 minutes without use, also when the browser was closed', async () => {
+    vi.useFakeTimers()
+    loginStore.setItem(login, 'team')
+    noteTeamUse()
+    vi.advanceTimersByTime(29 * 60_000)
+    expect(isLoginOver()).toBe(false)
+    noteTeamUse()
+    vi.advanceTimersByTime(29 * 60_000)
+    expect(isLoginOver(), 'used in between, in any tab').toBe(false)
+    vi.advanceTimersByTime(60_000)
+    expect(isLoginOver()).toBe(true)
+    vi.resetModules()
+    await import('./loginStore')
+    expect(hasLogin()).toBe(false)
+    expect(isLoginOver(), 'the next person starts fresh').toBe(false)
   })
 
   it('moves back when the same person stays logged in the next time', () => {

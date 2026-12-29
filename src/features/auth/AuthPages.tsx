@@ -264,6 +264,13 @@ export function RegisterPage() {
           We sent a link to <strong className="break-all">{register.data.email}</strong>. Open it to
           confirm your address, then log in. If it does not arrive, look in your spam folder.
         </p>
+        <p className="mt-3 text-muted">
+          An address that already has an account gets no new link. Then log in, or{' '}
+          <Link to="/forgot-password" className={quietLink}>
+            reset your password
+          </Link>
+          .
+        </p>
         <ButtonLink to="/login" className="mt-5 w-full">
           Go to log in
         </ButtonLink>

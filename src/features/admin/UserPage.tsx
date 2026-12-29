@@ -344,7 +344,7 @@ function Controls({ user }: { user: Account }) {
       note: 'For a lost or stolen device. The password stays the same.',
       button: 'Log out all devices',
       ask: 'Log this person out everywhere?',
-      warning: `${name} has to log in again on every device. A page that is open now can keep working for up to an hour.`,
+      warning: `${name} has to log in again on every device. Pages that are open now stop working at once.`,
       confirm: 'Log out all devices',
       run: async () => {
         const ended = await load<number>(db().rpc('admin_end_sessions', { p_user: user.id }))

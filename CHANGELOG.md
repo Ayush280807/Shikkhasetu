@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.16.0 - 2026-12-29
+
+A new look with moving pictures, and a complete security check.
+
+**Look**
+
+- **Every page in the style of a poster of Kolkata**, with its own colours, letters and painted scenes: the bridge, the tram, the taxi, the book stalls of College Street.
+- **The home page is a drive over the bridge** from evening to morning, moved by scrolling.
+- Sections, lists and numbers arrive with a short movement. Devices that ask for less movement show complete, still pages.
+
+**Security**
+
+- **A login that was ended stops working at once.** Before, a copied pass still opened the person's own records for up to an hour.
+- **Forgotten logins end by themselves:** after 30 days without use, and in the team after 12 hours. In the browser, the team is logged out after 30 minutes without activity.
+- **An email** tells people when the password, the address or the second step of their account changes. The activity log notes it too.
+- **Admin > Security** shows what happened to accounts in the last seven days, and the activity log shows who reached a limit.
+- **Backups:** `npm run backup` saves the live database in an encrypted file, and proves that it can be restored.
+- **Direct connections to the database** are closed and need encryption.
+- **GitHub** looks for insecure code and weak packages on every change. Packages may not run programs while they are installed.
+- Other websites can no longer read the files of the website with a script.
+- New guides: [what to do when something goes wrong](docs/INCIDENT_RESPONSE.md), [backup and recovery](docs/BACKUP_AND_RECOVERY.md), and the [security report](docs/SECURITY_REPORT.md).
+- Six of our packages, and what they need themselves, were updated to their newest small version.
+
 ## 0.15.1 - 2026-12-26
 
 The AI for every stream. Only the server functions changed.

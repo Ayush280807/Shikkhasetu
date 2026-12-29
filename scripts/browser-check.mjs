@@ -282,7 +282,12 @@ async function checkMotion() {
   await Promise.all([ride(375, 553), ride(1280, 800)])
   await Promise.all([ride(568, 588), ride(1024, 600)])
   await Promise.all([read('/'), read('/features')])
-  await Promise.all([read('/universities'), read('/privacy')])
+  // Without the live records, as in the check on GitHub, the list of universities is empty.
+  const list = await (await fetch(`${base}/universities`)).text()
+  await Promise.all([
+    read(list.includes('data-rise') ? '/universities' : '/terms'),
+    read('/privacy'),
+  ])
 }
 async function checkWeight() {
   const { page, close } = await openPage(375, '/', 'no-preference')
@@ -319,7 +324,7 @@ const tasks = [
 // Two pages at a time: faster than one by one, without overloading a small laptop.
 async function worker() {
   for (let task = tasks.shift(); task; task = tasks.shift()) {
-    await task().catch((error) => failures.push(String(error)))
+    await task().catch((error) => failures.push(String(error.stack ?? error)))
   }
 }
 

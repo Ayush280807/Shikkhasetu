@@ -495,6 +495,7 @@ describe('work in the background', () => {
       expect(await d.setup('select name, plan from cron.planned order by name')).toEqual([
         { name: 'shikkhasetu-clean-up', plan: '17 21 * * *' },
         { name: 'shikkhasetu-jobs', plan: '* * * * *' },
+        { name: 'shikkhasetu-logins', plan: '13 * * * *' },
       ])
       const [secret, ...more] = await d.setup<{ decrypted_secret: string }>(
         'select * from vault.decrypted_secrets',

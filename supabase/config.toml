@@ -29,6 +29,16 @@ otp_length = 8
 otp_expiry = 3600
 
 # Two-step verification with an authenticator app.
+# An email after each change that a thief would make, so that the owner of the account notices it.
+[auth.email.notification.password_changed]
+enabled = true
+[auth.email.notification.email_changed]
+enabled = true
+[auth.email.notification.mfa_factor_enrolled]
+enabled = true
+[auth.email.notification.mfa_factor_unenrolled]
+enabled = true
+
 [auth.mfa]
 max_enrolled_factors = 5
 

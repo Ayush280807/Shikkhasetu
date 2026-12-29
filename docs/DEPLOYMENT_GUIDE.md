@@ -62,7 +62,17 @@ npx supabase functions deploy --use-api
 
    Keep "Confirm email" on. Without it, anyone could register with an address that is not theirs.
 
-3. **Google (optional, free).** In https://console.cloud.google.com, create an OAuth client of type "Web application". Add the callback address that Supabase shows under **Sign In / Providers > Google** as an authorised redirect URI. Paste the client ID and secret into that Supabase page.
+3. **Close the direct door to the database** (free). The website does not need it. The first command demands encryption, the second allows no address at all.
+
+   ```powershell
+   npx supabase ssl-enforcement update --enable-db-ssl-enforcement --experimental
+   ```
+
+   ```powershell
+   npx supabase network-restrictions update --db-allow-cidr 127.0.0.1/32 --experimental
+   ```
+
+4. **Google (optional, free).** In https://console.cloud.google.com, create an OAuth client of type "Web application". Add the callback address that Supabase shows under **Sign In / Providers > Google** as an authorised redirect URI. Paste the client ID and secret into that Supabase page.
 
 The website shows the Google button only after it is switched on here. Email and password work without it.
 
@@ -126,15 +136,21 @@ $env:SITE_URL = 'https://shikkhasetu-learn.vercel.app'; npm run test:browser; Re
 The order matters: the new website expects the new database.
 
 1. Run the checks in the [developer handbook](DEVELOPER_HANDBOOK.md#before-each-commit).
-2. **Database.** The first command only shows what would change.
+2. **Database.** Make a [backup](BACKUP_AND_RECOVERY.md) first. The second command only shows which changes are missing. The third one makes them.
 
    ```powershell
-   npx supabase db push --dry-run
+   npm run backup
    ```
 
    ```powershell
-   npx supabase db push
+   npm run push:database
    ```
+
+   ```powershell
+   npm run push:database -- --yes
+   ```
+
+   Direct connections to the database are closed for the whole world. The last command opens them for your computer only, and closes them again at the end. A plain `npx supabase db push` is refused.
 
 3. **Backend functions.**
 
@@ -172,4 +188,4 @@ Never use the production database for development or load tests.
 
 ## Undo a bad release
 
-In Vercel, open **Deployments** and promote the previous one. Database changes are not undone by this, so add a new migration that reverses them.
+In Vercel, open **Deployments** and promote the previous one. Database changes are not undone by this, so add a new migration that reverses them. More in [backup and recovery](BACKUP_AND_RECOVERY.md#undo-a-release).

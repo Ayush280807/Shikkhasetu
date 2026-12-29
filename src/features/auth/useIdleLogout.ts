@@ -1,19 +1,29 @@
 import { useEffect } from 'react'
-import { isLoginOver, isSharedDevice, noteLeaving, noteReturn, noteUse } from '@/lib/loginStore'
+import {
+  isLoginOver,
+  isSharedDevice,
+  noteLeaving,
+  noteReturn,
+  noteTeamUse,
+  noteUse,
+} from '@/lib/loginStore'
 import { signOut } from './session'
 
-/** Logs out by itself when nobody has used a shared computer for a while. */
-export function useIdleLogout() {
+/** Logs out by itself when nobody has used a shared computer, or a login of the team, for a while. */
+export function useIdleLogout(isTeam = false) {
   useEffect(() => {
-    if (!isSharedDevice()) return
+    if (!isSharedDevice() && !isTeam) return
     noteReturn()
+    if (isTeam) noteTeamUse()
     const end = () => {
       clearInterval(timer)
       void signOut()
     }
     const active = () => {
       // The computer may have slept. Then the first touch must not bring the login back.
-      if (!isLoginOver()) noteUse()
+      if (isLoginOver()) return
+      if (isSharedDevice()) noteUse()
+      if (isTeam) noteTeamUse()
     }
     // The browser can keep a page that was left, and show it again without loading it.
     const back = (event: PageTransitionEvent) => {
@@ -32,5 +42,5 @@ export function useIdleLogout() {
       window.removeEventListener('pagehide', noteLeaving)
       window.removeEventListener('pageshow', back)
     }
-  }, [])
+  }, [isTeam])
 }

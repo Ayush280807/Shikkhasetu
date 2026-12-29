@@ -1,7 +1,7 @@
 {
   "name": "shikkhasetu",
   "private": true,
-  "version": "0.15.1",
+  "version": "0.16.0",
   "description": "Multilingual learning platform for B.Tech students and teachers.",
   "type": "module",
   "engines": {
@@ -23,7 +23,8 @@
     "test:load": "node --no-warnings tests/load/run.ts",
     "test:pages": "node --no-warnings tests/load/pages.ts",
     "docs:pdf": "node scripts/docs-pdf.mjs",
-    "backup": "node --no-warnings scripts/backup.mjs"
+    "backup": "node --no-warnings scripts/backup.mjs",
+    "push:database": "node scripts/push-database.mjs"
   },
   "dependencies": {
     "@fontsource-variable/anek-latin": "^6.0.1",

@@ -1,6 +1,6 @@
 # Load testing
 
-**State on 24 December 2026:** the test with 500, 1,000 and 2,000 students is written and works, but it has **not been run**, because it needs a second Supabase project. So nobody knows how many students the platform can serve at once. The [scalability plan](SCALABILITY_PLAN.md) has an estimate.
+**State on 29 December 2026:** up to 200 students at once were tested on the development computer, without an error. The test with 500, 1,000 and 2,000 students is written and works, but it has **not been run**, because it needs a second Supabase project. So nobody knows how many students the platform can serve at once. The [scalability plan](SCALABILITY_PLAN.md) has an estimate.
 
 | What                                                              | State                                                            |
 | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
@@ -9,20 +9,23 @@
 | 500, 1,000 and 2,000 students at once, one hour, bursts           | **Not run.** Blocked: a staging project is missing               |
 | Real AI under load                                                | **Not run.** Blocked: the AI key is missing                      |
 
+**Never run a load test against the published website either.** The rules of Vercel's free plan forbid it.
+
 **Never run a load test against the real project.** It can lock out real students, use up the monthly limits and mix invented people into real figures. The program refuses the project in `.env.local` and the published website.
 
 ## The plans
 
 `npm run test:load -- <plan>`. Every invented student has an account, logs in, opens one part after the other and pauses 3 to 12 seconds between them, as a person does.
 
-| Plan        | Students at once                 | Time          | Question that it answers                           |
-| ----------- | -------------------------------- | ------------- | -------------------------------------------------- |
-| `try`       | 3, then 12, on your own computer | Half a minute | Does every request work? Runs without any settings |
-| `normal`    | 100, then 500                    | 11 minutes    | Is an ordinary busy hour fast enough?              |
-| `high`      | 250, then 1,000                  | 12 minutes    | And the evening before an examination?             |
-| `stress`    | 500, 1,000, 2,000                | 13 minutes    | Where does it break, and how?                      |
-| `burst`     | 100, suddenly 1,000, then 100    | 8 minutes     | Does it recover by itself after a rush?            |
-| `endurance` | 500                              | 61 minutes    | Does it become slower with time?                   |
+| Plan        | Students at once                   | Time          | Question that it answers                                               |
+| ----------- | ---------------------------------- | ------------- | ---------------------------------------------------------------------- |
+| `try`       | 3, then 12, on your own computer   | Half a minute | Does every request work? Runs without any settings                     |
+| `local`     | 50, 100, 200, on your own computer | 3 minutes     | Do whole classes get right answers at once? The same, without settings |
+| `normal`    | 100, then 500                      | 11 minutes    | Is an ordinary busy hour fast enough?                                  |
+| `high`      | 250, then 1,000                    | 12 minutes    | And the evening before an examination?                                 |
+| `stress`    | 500, 1,000, 2,000                  | 13 minutes    | Where does it break, and how?                                          |
+| `burst`     | 100, suddenly 1,000, then 100      | 8 minutes     | Does it recover by itself after a rush?                                |
+| `endurance` | 500                                | 61 minutes    | Does it become slower with time?                                       |
 
 These are targets of the tests and not promises.
 
@@ -78,6 +81,21 @@ node scripts/fake-ai.mjs remove
 **What only Supabase can show:** processor, memory, connections, disk and slow queries, under **Reports** and **Query Performance** in the dashboard. Write them down next to the report of the program.
 
 **Suggested limits for a good result:** fewer than 1 error in 200 requests, 95% of the ordinary requests under one second, the processor under 70%, and after a burst the old speed again within two minutes. The free plan allows 500,000 function calls and 5 GB of traffic a month. The complete set of plans can use up both, so begin with `normal`.
+
+## Result: whole classes on one computer
+
+On the development computer, 29 December 2026, with version 0.16. One program plays the database, the log-in, the backend and the pretend AI. The students read as slowly as people do. **The times say nothing about Supabase and Vercel.** They show that the answers stay right when many people use everything at once, and that the platform recovers.
+
+| Phase             | Requests | Requests a second | Refused | Errors | Too slow | Dashboard, median | Work of one processor |
+| ----------------- | -------- | ----------------- | ------- | ------ | -------- | ----------------- | --------------------- |
+| 50 students       | 1,360    | 34.0              | 0       | 0      | 0        | 39 ms             | 49%                   |
+| 100 students      | 2,515    | 62.9              | 0       | 0      | 0        | 48 ms             | 68%                   |
+| 200 students      | 5,271    | 87.7              | 0       | 0      | 0        | 602 ms            | 96%                   |
+| 50 students again | 1,016    | 33.9              | 0       | 0      | 0        | 33 ms             | 39%                   |
+
+With 200 students the computer itself was the limit, so requests had to queue for about half a second. Afterwards it was fast again within seconds. The new check of the login, which runs with every request, caused no errors.
+
+The short try of the same day: 1,922 requests, no errors.
 
 ## Result: the short try
 

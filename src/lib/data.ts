@@ -37,8 +37,7 @@ type Failure = { message: string; code?: string }
 export function explain(error: Failure): UserError {
   const code = error.code ?? ''
   // Raised on purpose by our own database functions, with messages meant for people.
-  if (code === '22023' || code === 'P0002' || code === 'PT429')
-    return new UserError(error.message, code)
+  if (['22023', 'P0002', 'PT401', 'PT429'].includes(code)) return new UserError(error.message, code)
   // The address holds an id that is damaged, or that belongs to something deleted or private.
   if (code === '22P02' || code === 'PGRST116')
     return new UserError(
@@ -63,12 +62,31 @@ export function explain(error: Failure): UserError {
   return new UserError(GENERIC, code)
 }
 
+/**
+ * Gets a new pass for this login. When the login was ended somewhere else there is none, so this
+ * browser logs out too, and the page leads to the log-in and back. Without a connection the status
+ * is 0, and nothing is decided.
+ */
+async function renewLogin() {
+  const { auth } = db()
+  const { data, error } = await auth.refreshSession()
+  if (!data.session && [400, 401, 403].includes(error?.status ?? 0))
+    await auth.signOut({ scope: 'local' })
+  return data.session
+}
+
+/** The database says that the login has ended, for example by "log out on all devices". */
+function explainRefusal(error: Failure) {
+  if (error.code === 'PT401') void renewLogin()
+  return explain(error)
+}
+
 /** Runs a database request and returns its data, or throws a readable error. */
 export async function load<T>(
   request: PromiseLike<{ data: unknown; error: Failure | null }>,
 ): Promise<T> {
   const { data, error } = await request
-  if (error) throw explain(error)
+  if (error) throw explainRefusal(error)
   return data as T
 }
 
@@ -88,7 +106,7 @@ export async function loadPage<T>(
   request: PromiseLike<{ data: unknown; count: number | null; error: Failure | null }>,
 ): Promise<Paged<T>> {
   const { data, count, error } = await request
-  if (error) throw explain(error)
+  if (error) throw explainRefusal(error)
   return { rows: data as T[], total: count ?? 0 }
 }
 
@@ -112,11 +130,8 @@ export async function callBackend(name: string, body: object, signal?: AbortSign
     response = await ask((await auth.getSession()).data.session)
     if (response.status === 401) {
       // The clock of this device may be wrong. Then a new session helps.
-      const { data, error } = await auth.refreshSession()
-      if (data.session) response = await ask(data.session)
-      // The session was ended somewhere else, so this browser logs out too. The page then leads
-      // to the log-in and back. Without a connection the status is 0, and nothing is decided.
-      else if ([400, 401, 403].includes(error?.status ?? 0)) await auth.signOut({ scope: 'local' })
+      const session = await renewLogin()
+      if (session) response = await ask(session)
     }
   } catch (error) {
     if (signal?.aborted) throw error

@@ -4,9 +4,10 @@
  * other, and pauses in between as a person does.
  *
  * Without settings it runs a short try against the stand-in of the tests on this computer. That
- * proves that every request works. Its times say nothing about Supabase.
+ * proves that every request works. Its times say nothing about Supabase. The plan "local" does the
+ * same with whole classes that read as slowly as people do.
  *
- * Usage: npm run test:load [-- try|normal|high|stress|burst|endurance]
+ * Usage: npm run test:load [-- try|local|normal|high|stress|burst|endurance]
  * For a staging project set LOAD_URL, LOAD_KEY and LOAD_CONFIRM: see docs/LOAD_TESTING.md.
  */
 import { randomBytes, randomUUID } from 'node:crypto'
@@ -19,6 +20,12 @@ const plans: Record<string, Phase[]> = {
   try: [
     ['3 students', 3, 8],
     ['12 students', 12, 20],
+  ],
+  local: [
+    ['50 students', 50, 40],
+    ['100 students', 100, 40],
+    ['200 students', 200, 60],
+    ['50 students again', 50, 30],
   ],
   normal: [
     ['warming up', 100, 60],
@@ -52,7 +59,8 @@ const plan = plans[name] ?? stop(`Choose one of these plans: ${Object.keys(plans
 let url = process.env.LOAD_URL?.replace(/\/$/, '') ?? ''
 const key = process.env.LOAD_KEY ?? 'test-public-key'
 const isLocal = !url
-if (isLocal && name !== 'try') stop('Set LOAD_URL and LOAD_KEY to a staging project first.')
+if (isLocal && !['try', 'local'].includes(name))
+  stop('Set LOAD_URL and LOAD_KEY to a staging project first.')
 if (!isLocal) {
   if (process.env.LOAD_CONFIRM !== 'this is staging') stop('Set LOAD_CONFIRM to "this is staging".')
   const own = existsSync('.env.local') ? readFileSync('.env.local', 'utf8') : ''
@@ -60,7 +68,8 @@ if (!isLocal) {
     stop('This looks like the real project. Load tests are only for a staging project.')
 }
 /** People read for some seconds before they open the next page. The short try does not wait. */
-const thinking = isLocal ? [0.1, 0.4] : [3, 12]
+const isHasty = isLocal && name === 'try'
+const thinking = isHasty ? [0.1, 0.4] : [3, 12]
 
 let close = async () => {}
 if (isLocal) {
@@ -623,7 +632,7 @@ async function study(student: Student, number: number) {
     try {
       if (!isHere) {
         // People do not all arrive in the same second.
-        await pause(Math.random() * (isLocal ? 1 : 10))
+        await pause(Math.random() * (isHasty ? 1 : 10))
         await logIn(student)
         await open(student, '1 opening the website')
         isHere = true

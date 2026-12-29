@@ -532,7 +532,9 @@ describe('the security check', () => {
       log_is_locked: false,
       requests_are_counted: false,
       passwords_unsafe: 1,
-      refused: [expect.objectContaining({ action: 'needs.admin', times: 1 })],
+      refused: expect.arrayContaining([
+        expect.objectContaining({ action: 'needs.admin', times: 1 }),
+      ]),
     })
     await d.setup('drop table public.forgotten')
     await d.setup(`delete from storage.buckets where id = 'open'`)

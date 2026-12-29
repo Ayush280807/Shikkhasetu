@@ -74,9 +74,11 @@ The database enforces these settings, so a changed or old page cannot avoid them
 What they do **not** do:
 
 - The public pages stay online during maintenance: the home page, the universities and the important questions. They are finished files without personal data.
-- A page that is already open can keep reading for up to an hour after "Log everyone out", until its short-lived pass runs out. A suspended account is refused at once.
+- After "Log everyone out", pages that are already open are refused with their next request. The same is true for a suspended account.
 
 ## In an emergency
+
+These are the quickest switches. The complete steps for a leaked key, a stolen account or visible data are in [what to do when something goes wrong](INCIDENT_RESPONSE.md).
 
 | Problem                                    | What to do                                                                                                           |
 | ------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |

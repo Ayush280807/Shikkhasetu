@@ -54,7 +54,7 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
   const run = (user: Caller, sql: string, params: unknown[] = [], web?: 'reads' | 'writes') =>
     user === 'service'
       ? d.asService(sql, params, web)
-      : d.as(user?.id ?? null, sql, params, user?.level, web)
+      : d.as(user?.id ?? null, sql, params, user?.level, web, user?.device)
 
   const types = new Map<string, string>()
   /** The type of a column. Comparing in this type lets the database use its indexes. */
@@ -335,7 +335,10 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
             msg: 'Invalid Refresh Token',
           })
     }
-    if (path === 'recover') return reply(200, {})
+    if (path === 'recover') {
+      await d.setup('update auth.users set recovery_sent_at = now() where email = $1', [body.email])
+      return reply(200, {})
+    }
     if (path === 'logout' && user && user !== 'service') {
       await d.setup(
         `delete from auth.sessions where user_id = $1 and
@@ -520,12 +523,15 @@ export function createApi(d: Database, provider: Provider | null, url = 'http://
     } catch (error) {
       const { code, message } = error as { code?: string; message: string }
       if (!code) console.error('test api:', message)
-      return reply(code === '42501' ? 403 : code === 'PT429' ? 429 : code ? 400 : 500, {
-        code: code ?? 'TEST',
-        message,
-        statusCode: '403',
-        error: message,
-      })
+      return reply(
+        code === '42501' ? 403 : Number(/^PT(\d+)$/.exec(code ?? '')?.[1] ?? (code ? 400 : 500)),
+        {
+          code: code ?? 'TEST',
+          message,
+          statusCode: '403',
+          error: message,
+        },
+      )
     }
   }
 

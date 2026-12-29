@@ -216,11 +216,11 @@ async function attempt(
   await d.db
     .transaction(async (tx) => {
       const user = idOf(viewer)
-      await tx.query(
-        `select set_config('request.jwt.claim.sub', $1, true), set_config('request.jwt.claim.aal', $2, true)`,
-        [user ?? '', user ? (viewer.level ?? 'aal2') : ''],
+      const { rows } = await tx.query<{ id: string }>(
+        'insert into auth.sessions (user_id) select id from auth.users where id = $1 returning id',
+        [user],
       )
-      await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
+      await d.claim(tx, user, viewer.level ?? 'aal2', rows[0]?.id)
       result = await tx.query<Record<string, unknown>>(sql, params)
       await tx.exec('reset role')
       count = Number((await tx.query<{ n: number }>(look)).rows[0]!.n)

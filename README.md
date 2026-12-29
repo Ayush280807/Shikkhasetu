@@ -38,6 +38,9 @@ Open the address it prints, usually http://localhost:5173.
 | [Learning memory](docs/MEMORY_SYSTEM.md)                   | What is remembered, and the student's control             |
 | [Security guide](docs/SECURITY_GUIDE.md)                   | Who can see what, and protections                         |
 | [Security audit](docs/SECURITY_AUDIT.md)                   | What was checked, found and fixed                         |
+| [Security report](docs/SECURITY_REPORT.md)                 | Version 0.16: what was found, fixed and is still open     |
+| [When something goes wrong](docs/INCIDENT_RESPONSE.md)     | Leaked keys, stolen accounts, visible data                |
+| [Backup and recovery](docs/BACKUP_AND_RECOVERY.md)         | Saving the database, and bringing it back                 |
 | [Release report](docs/RELEASE_REPORT.md)                   | Everything that changed in version 0.11, and what is open |
 | [Testing report](docs/TESTING_REPORT.md)                   | What was tested, with real results                        |
 | [Coverage](docs/WEST_BENGAL_ACADEMIC_COVERAGE.md)          | Which universities have what                              |

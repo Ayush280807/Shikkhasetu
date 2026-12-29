@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router'
 import { Notice } from '@/components/ui/feedback'
 import { Page } from '@/components/ui/Page'
-import { useClosed, useMe } from '@/features/auth/auth'
+import { isInTeam, useClosed, useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
 import { useIdleLogout } from '@/features/auth/useIdleLogout'
 import { type Part, partOf, parts, usePlatform } from '@/lib/platform'
@@ -40,7 +40,7 @@ export function AppLayout() {
   const platform = usePlatform()
   const part = partOf(pathname)
   const hasBar = !quiet.test(pathname)
-  useIdleLogout()
+  useIdleLogout(isInTeam(me))
 
   useEffect(() => {
     if (previousPath.current === pathname) return

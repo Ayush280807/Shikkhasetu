@@ -16,6 +16,8 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there 
 - **News:** sources, reviews, notifications inside the website
 - **Display:** colours of the device or an own choice, three text sizes, on every page
 - **Shared computers:** a login that ends with the browser tab or after 20 minutes without activity
+- **Logins:** ended ones stop at once, forgotten ones end by themselves, and the team is logged out after 30 minutes without activity
+- **Backups:** an encrypted copy of the live database, restored and compared with every run of `npm run backup`
 - **Students and teachers:** accounts, dashboard, practice, tests, classes, assignments, progress, history, settings, export, deletion
 - **Administration:** owner, administrators, reviewers, imports, AI budget, background work, security page, activity log
 
@@ -35,6 +37,8 @@ Website: https://shikkhasetu-learn.vercel.app. Version 0.15 was published there 
 | 1   | **Test the email sender**. It is set up, but no email has been sent with it | Register with a second address |
 | 2   | Checking syllabi and questions with teachers                                | Admin                          |
 | 3   | Legal review of privacy and terms                                           | A qualified person             |
+| 4   | A backup every week: `npm run backup`                                       | Own computer                   |
+| 5   | A new AI key, because the old one was once written into a chat              | Groq, then Supabase            |
 
 The Groq key and the owner's address have been set, and the owner uses two-step verification.
 
@@ -46,4 +50,4 @@ The Groq key and the owner's address have been set, and the owner uses two-step 
 - The free document search understands English only, and no documents are loaded yet.
 - No email or push notifications. Menus are in English only.
 - Firefox, Safari, real phones and screen readers have not been tested.
-- The free Supabase plan pauses after a week without use and has no backups. Vercel's free plan is only for non-commercial use.
+- The free Supabase plan pauses after a week without use and makes no backups of its own. Vercel's free plan is only for non-commercial use.

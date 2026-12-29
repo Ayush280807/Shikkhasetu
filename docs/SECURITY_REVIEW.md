@@ -88,7 +88,7 @@ New in this version: besides the limits for single actions there is one for all 
 - **The timer, the lookup of names and the count of changes on Supabase itself.** They use documented functions, but only a hosted project can show them working. **Admin > Security** and **Admin > Background work** show whether they do.
 - **Viruses.** Uploaded files are not searched for them. They are never executed, are private, and are opened only by the person who uploaded them, or by a reviewer after sharing.
 - **Failed log-ins** appear only in Supabase's own log, not in the activity log.
-- **After "log everyone out"**, an open page can keep working for up to an hour, until its access ends. A suspension works at once.
+- **After "log everyone out"**, an open page could keep working for up to an hour. Version 0.16 closed this: the login is checked with every request.
 - **An independent security review** and a legal review of privacy have not been done.
 
 ## Before each release

@@ -2,7 +2,7 @@ import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-quer
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { expect, it, vi } from 'vitest'
-import { backend, explain, useAction } from './data'
+import { backend, explain, load, useAction } from './data'
 
 const auth = vi.hoisted(() => ({ getSession: vi.fn(), refreshSession: vi.fn(), signOut: vi.fn() }))
 vi.mock('./supabase', () => ({ db: () => ({ auth }) }))
@@ -74,4 +74,18 @@ it('never shows raw database errors', () => {
     explain({ code: '42501', message: 'new row violates row-level security policy' }).message,
   ).toBe('You do not have permission to do this.')
   expect(explain({ code: '22023', message: 'Enter your name.' }).message).toBe('Enter your name.')
+})
+
+it('logs out when the database says that the login was ended somewhere else', async () => {
+  auth.signOut.mockClear()
+  const refused = Promise.resolve({ data: null, error: { code: 'PT401', message: 'It ended.' } })
+  auth.refreshSession.mockResolvedValueOnce({ data: { session: null }, error: { status: 400 } })
+  await expect(load(refused)).rejects.toThrow('It ended.')
+  await expect.poll(() => auth.signOut.mock.calls).toEqual([[{ scope: 'local' }]])
+  // Without a connection nobody knows, so the person stays logged in.
+  auth.signOut.mockClear()
+  auth.refreshSession.mockResolvedValueOnce({ data: { session: null }, error: { status: 0 } })
+  await expect(load(refused)).rejects.toThrow('It ended.')
+  await new Promise((done) => setTimeout(done, 20))
+  expect(auth.signOut).not.toHaveBeenCalled()
 })

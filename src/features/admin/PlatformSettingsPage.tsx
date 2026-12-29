@@ -354,8 +354,8 @@ function SignOutEverybody() {
           busy={end.isPending}
           onConfirm={() => end.mutate()}
         >
-          Every student, teacher and member of the team has to log in again. A page that is open can
-          keep working for up to an hour. Nothing they saved is lost.
+          Every student, teacher and member of the team has to log in again. Your own logins stay.
+          Pages that are open now stop working at once. Nothing they saved is lost.
         </ConfirmButton>
       </div>
       <ActionError error={end.error} />

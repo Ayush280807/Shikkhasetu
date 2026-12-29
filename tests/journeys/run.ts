@@ -1232,13 +1232,11 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
         'an account can be deleted without typing its address',
       )
       await p.see('Suspended an account')
-      // The student's browser learns about it with the next question, and comes back afterwards.
+      // The student's browser learns about it with the next page, and comes back afterwards.
       await student.go('/app/tutor')
-      await student.fill('Your question', 'Hello')
-      await student.click('Send')
       await student.heading('Log in')
       await logIn(student, 'rina@example.test')
-      await student.page.waitForURL(/\/app\/tutor\/./)
+      await student.page.waitForURL(/\/app\/tutor/)
       // Someone who should not be here is deleted.
       await d.createUser('Spam')
       await p.go('/admin/users?find=spam')
@@ -1558,6 +1556,8 @@ const steps: [name: string, who: Person, run: (p: Person) => Promise<void>][] = 
       await p.link('Security')
       await p.see('All protections that can be checked here are in place.')
       await p.see(/passwords are stored as a bcrypt hash of 60 characters/)
+      await p.see('Logging out ends it at once.')
+      await p.see('People who reached a limit against overuse')
       await p.audit('admin-security')
     },
   ],

@@ -20,7 +20,7 @@
 
 These rules are enforced by Row Level Security and checked database functions, and tested in `tests/database/`. `isolation.test.ts` holds this table a second time and compares it with what the database really gives. Hiding a button is never the protection.
 
-What was checked for version 0.12 is in the [security review](SECURITY_REVIEW.md), and for version 0.11 in the [security audit](SECURITY_AUDIT.md). How to become the owner, and what to do in an emergency, is in the [owner's guide](OWNER_ADMIN_PANEL.md).
+What was checked last is in the [security report](SECURITY_REPORT.md) of version 0.16. Older checks are in the [security review](SECURITY_REVIEW.md) of version 0.12 and the [security audit](SECURITY_AUDIT.md) of version 0.11. What to do in an emergency is in [what to do when something goes wrong](INCIDENT_RESPONSE.md), and how to become the owner in the [owner's guide](OWNER_ADMIN_PANEL.md).
 
 ## Powers of the team
 
@@ -42,6 +42,21 @@ Every one of these steps is written to **Admin > Activity log** with the person 
 - A password needs at least 10 characters with a capital letter, a small letter and a number. The website also refuses passwords from known data leaks. For this it sends only the first five characters of a one-way fingerprint to Have I Been Pwned, never the password.
 - Changing a password needs a recent log-in, and resetting it ends all other sessions. Changing an email address must be confirmed at both addresses.
 - **Two-step verification** with an authenticator app is open to everyone and required for the whole team. The database checks it, so it cannot be skipped by calling the API directly.
+
+## Logins
+
+- The browser holds a pass that is renewed every hour. The database checks with **every** request that the login behind it still exists. So logging out, "Log out on all devices", a suspension or a new password end the access at once, also for somebody who copied the pass.
+- A login ends by itself, checked every hour by a timer in the database:
+
+| Who                              | Without use | At the latest |
+| -------------------------------- | ----------- | ------------- |
+| Reviewers, administrators, owner | 12 hours    | 7 days        |
+| Everybody else                   | 30 days     | 180 days      |
+
+- In the browser, the team is logged out after **30 minutes** without activity. All open tabs count together.
+- **An email goes to the person** when the password, the address or the second step of their account changes. The activity log notes it too, also when it happened outside the website.
+- When somebody reaches a limit against overuse, this appears in the activity log. **Admin > Security** shows for the last seven days: new accounts, requests for a new password, changed passwords, second steps switched off, people who reached a limit, and people who used up their AI questions.
+- Failed logins are counted and slowed down by Supabase, and appear only in its own logs.
 
 ## Protections
 
@@ -68,16 +83,20 @@ Every one of these steps is written to **Admin > Activity log** with the person 
 
 **Supabase's own security check** (Advisors in the dashboard) warns about database functions that signed-in people can call and that run with extra rights. There were 31 in version 0.10. Version 0.12 has more, because it does more. This is intended: each one checks who is calling, and a test reads the list from the database, so a new one cannot be forgotten.
 
+**Direct connections to the database** are closed for every address and need encryption. The website, the functions and the dashboard do not use them. `npm run push:database` opens them for one computer while it brings a change to the database.
+
+**Other websites** cannot read our files with a script, because they are offered only to our own address.
+
+**Packages** may not run programs while they are installed (`.npmrc`). GitHub looks for known weaknesses in them and for insecure patterns in the code on every change and every Monday.
+
 ## If a key leaks
 
-1. **Revoke it first** in the provider's dashboard.
-2. Create a new one and save it as a function secret.
-3. Check usage and billing.
-4. Remove it from wherever it leaked.
+Follow [what to do when something goes wrong](INCIDENT_RESPONSE.md#a-key-became-public). Revoke the key first, then look for the cause.
 
 ## Still to do before a public launch
 
-- Set up an email sender of your own. See the [deployment guide](DEPLOYMENT_GUIDE.md).
+- Prove that the email sender works, by registering a second address.
+- Make a [backup](BACKUP_AND_RECOVERY.md) every week. The free plan has none.
 - Turn on two-step verification for the GitHub, Vercel, Supabase, Groq and Google accounts. Whoever controls these controls the website.
 - Raise the log-in limit for one network address before a class registers in a computer room. See the [scalability plan](SCALABILITY_PLAN.md).
 - If robots register accounts, turn on CAPTCHA protection in Supabase. The registration form needs a small addition first.

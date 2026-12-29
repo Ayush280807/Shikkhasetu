@@ -46,6 +46,18 @@ it('logs out when the browser shows a page again that was left for a while', () 
   expect(signOut).toHaveBeenCalledOnce()
 })
 
+it('logs the team out after 30 minutes without activity, on every computer', () => {
+  localStorage.clear()
+  renderHook(() => useIdleLogout(true))
+  minutes(29)
+  window.dispatchEvent(new Event('pointerdown'))
+  minutes(29)
+  expect(signOut).not.toHaveBeenCalled()
+  minutes(2)
+  expect(signOut).toHaveBeenCalledOnce()
+  localStorage.clear()
+})
+
 it('never logs out on the own device', () => {
   renderHook(() => useIdleLogout())
   minutes(300)

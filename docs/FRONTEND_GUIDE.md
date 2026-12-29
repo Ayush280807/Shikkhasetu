@@ -43,7 +43,7 @@
 
 ## Design system
 
-The idea is **a study desk at night**: dark blue with one warm lamp. The lamp colour marks what to do next. Teal marks what can be opened. The bridge stands for the name ("Setu" means bridge). `BridgeScene` draws the Vidyasagar Setu for the log-in page, the dashboard and the end of the home page.
+The idea is **a printed poster of Kolkata**: flat colours with hard edges, the blue of the river, the yellow of the taxis, the teal of the road signs and the red of the old buildings. Yellow marks what to do next. Teal marks what can be opened. The bridge stands for the name ("Setu" means bridge). The home page tells one drive over the bridge from evening to morning (`Crossing`), and every other public page has its own painted scene (`scenery`).
 
 Colours are defined once, in `src/styles/index.css`. Tailwind turns each into classes, so `--color-surface` gives `bg-surface`. The light colours change the same names, so a page needs no extra code for them. The class `night` gives one box the dark colours on a light page. Printed pages always use the light colours.
 
@@ -61,11 +61,11 @@ Colours are defined once, in `src/styles/index.css`. Tailwind turns each into cl
 | `mark`                        | Bars in charts                                   |
 | `violet`, `leaf`, `rose`      | Tiles that tell the areas apart, never a meaning |
 
-They grow from the brand colours navy `#123B63`, teal `#167D8D`, mist `#F2F7FA` and sun `#F2B84B`. Text has a contrast of at least 5.5 to 1 in both sets of colours, and borders of controls at least 3 to 1. The browser test checks this.
+Text has a contrast of at least 5.5 to 1 in both sets of colours, and borders of controls at least 3 to 1. The browser test checks this.
 
-**Movement** is short, answers something the person did, and stops when the device asks for less movement.
+**Movement:** the public pages tell a story while the reader scrolls (GSAP and Lenis). In the study area movement is short and answers something the person did. When the device asks for less movement, every page is complete and still. The licences are in [third party](THIRD_PARTY.md).
 
-**Type:** headings use Plus Jakarta Sans, body text uses Inter, and Noto Sans covers Bengali and Hindi. Fonts are served from our own site, and browsers download only the scripts a page uses.
+**Type:** headings use a wide cut of Anek Latin, body text uses Anek Latin, and Noto Sans covers Bengali and Hindi. Fonts are served from our own site, and browsers download only the scripts a page uses.
 
 **Always mark Bengali and Hindi text** with `lang="bn"` or `lang="hi"`. It sets the right line spacing and helps screen readers pronounce it.
 

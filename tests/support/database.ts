@@ -32,13 +32,15 @@ const supabaseStandIn = `
   alter default privileges in schema public grant all on sequences to anon, authenticated, service_role;
   create table auth.users (id uuid primary key default gen_random_uuid(), email text unique,
     encrypted_password text, raw_user_meta_data jsonb default '{}', created_at timestamptz default now(),
-    email_confirmed_at timestamptz default now(), last_sign_in_at timestamptz default now());
+    email_confirmed_at timestamptz default now(), last_sign_in_at timestamptz default now(), recovery_sent_at timestamptz);
   create table auth.sessions (id uuid primary key default gen_random_uuid(),
-    user_id uuid references auth.users on delete cascade, created_at timestamptz default now());
+    user_id uuid references auth.users on delete cascade, created_at timestamptz default now(),
+    updated_at timestamptz default now(), refreshed_at timestamp, not_after timestamptz);
   create function auth.uid() returns uuid language sql stable as
     $$ select nullif(current_setting('request.jwt.claim.sub', true), '')::uuid $$;
   create function auth.jwt() returns jsonb language sql stable as
-    $$ select jsonb_build_object('sub', auth.uid(), 'aal', nullif(current_setting('request.jwt.claim.aal', true), '')) $$;
+    $$ select jsonb_build_object('sub', auth.uid(), 'aal', nullif(current_setting('request.jwt.claim.aal', true), ''),
+      'session_id', nullif(current_setting('request.jwt.claim.session_id', true), '')) $$;
   create type auth.factor_status as enum ('unverified', 'verified');
   create table auth.mfa_factors (id uuid primary key default gen_random_uuid(), user_id uuid references auth.users on delete cascade,
     friendly_name text, status auth.factor_status not null default 'unverified', secret text,
@@ -107,9 +109,28 @@ export async function createDatabase() {
     await tx.exec('select public.count_request()')
   }
 
+  /** What the token of a person says, and the role that the web API takes for them. */
+  async function claim(tx: Transaction, user: string | null, level: string, login = '') {
+    await tx.query(
+      `select set_config('request.jwt.claim.sub', $1, true), set_config('request.jwt.claim.aal', $2, true),
+         set_config('request.jwt.claim.session_id', $3, true)`,
+      [user ?? '', user ? level : '', login],
+    )
+    await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
+  }
+  /** A login as the sign-in service keeps it. Accounts that do not exist cannot have one. */
+  async function logIn(user: string) {
+    const [row] = await setup<{ id: string }>(
+      'insert into auth.sessions (user_id) select id from auth.users where id = $1 returning id',
+      [user],
+    )
+    return row?.id
+  }
+
   /**
    * Runs SQL exactly as the public API would for this user: same role, same RLS. The level
    * "aal2" means the code from an authenticator app was entered, "aal1" only the password.
+   * Without a login of its own, the person logs in for this one request.
    */
   async function as<T = Row>(
     user: string | null,
@@ -117,16 +138,18 @@ export async function createDatabase() {
     params: unknown[] = [],
     level: 'aal1' | 'aal2' = 'aal2',
     web?: Web,
+    login?: string,
   ) {
-    return db.transaction(async (tx) => {
-      await tx.query(
-        `select set_config('request.jwt.claim.sub', $1, true), set_config('request.jwt.claim.aal', $2, true)`,
-        [user ?? '', user ? level : ''],
-      )
-      await tx.exec(`set local role ${user ? 'authenticated' : 'anon'}`)
-      if (web) await beforeRequest(tx, web)
-      return (await tx.query<T>(sql, params)).rows
-    })
+    const own = user && !login ? await logIn(user) : undefined
+    try {
+      return await db.transaction(async (tx) => {
+        await claim(tx, user, level, login ?? own)
+        if (web) await beforeRequest(tx, web)
+        return (await tx.query<T>(sql, params)).rows
+      })
+    } finally {
+      if (own) await setup('delete from auth.sessions where id = $1', [own])
+    }
   }
   async function asService<T = Row>(sql: string, params: unknown[] = [], web?: Web) {
     return db.transaction(async (tx) => {
@@ -177,5 +200,16 @@ export async function createDatabase() {
     return Object.fromEntries(subjects.map((s) => [s.code, s.id])) as Record<string, string>
   }
 
-  return { db, as, asService, setup, createUser, makeOwner, onboard, close: () => db.close() }
+  return {
+    db,
+    as,
+    asService,
+    claim,
+    logIn,
+    setup,
+    createUser,
+    makeOwner,
+    onboard,
+    close: () => db.close(),
+  }
 }

@@ -3,7 +3,7 @@ import type { Session } from '@supabase/supabase-js'
 import { type ReactNode, useEffect, useState } from 'react'
 import { browserStore } from '@/lib/browserStore'
 import { load } from '@/lib/data'
-import { hasLogin } from '@/lib/loginStore'
+import { endTeamUse, hasLogin } from '@/lib/loginStore'
 import { connect, connected, db, isConfigured } from '@/lib/supabase'
 import { AuthContext, type AuthState, type Me, type Role } from './auth'
 
@@ -73,6 +73,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         // On a shared computer, the next person must not see anything of this one.
         queries.clear()
         browserStore.clear()
+        endTeamUse()
       })
       leave.signal.addEventListener('abort', () => data.subscription.unsubscribe())
     })

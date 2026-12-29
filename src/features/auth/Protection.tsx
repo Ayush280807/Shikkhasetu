@@ -11,11 +11,13 @@ import { Link } from 'react-router'
 import { Tile, type Tone } from '@/components/ui/Tile'
 import { isSharedDevice } from '@/lib/loginStore'
 import { factorsQuery } from './TwoStep'
-import { useMe } from './auth'
+import { isInTeam, useMe } from './auth'
 
 /** What keeps the studies of this person private, and what they can still switch on. */
 export function Protection() {
-  const factors = useQuery(factorsQuery(useMe().id))
+  const me = useMe()
+  const isTeam = isInTeam(me)
+  const factors = useQuery(factorsQuery(me.id))
   const hasTwoSteps = Boolean(factors.data?.totp.length)
   return (
     <ul className="grid overflow-hidden panel sm:grid-cols-2">
@@ -45,11 +47,19 @@ export function Protection() {
       <Point
         icon={MonitorSmartphone}
         tone="rose"
-        title={isSharedDevice() ? 'This is a shared computer' : 'This device stays logged in'}
+        title={
+          isSharedDevice()
+            ? 'This is a shared computer'
+            : isTeam
+              ? 'Logins of the team are short'
+              : 'This device stays logged in'
+        }
       >
         {isSharedDevice()
           ? 'Your login ends with this tab, or after 20 minutes without activity. Log out before you leave, to be sure.'
-          : 'On a shared computer, untick “Keep me logged in” when you log in.'}
+          : isTeam
+            ? 'You can manage the platform, so you are logged out after 30 minutes without activity.'
+            : 'It ends after 30 days without use. On a shared computer, untick “Keep me logged in” when you log in.'}
       </Point>
     </ul>
   )
