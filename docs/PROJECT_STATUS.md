@@ -1,8 +1,8 @@
 # Project status
 
-**Updated:** 30 December 2026, version 0.16.0. What changed is in the [changelog](../CHANGELOG.md).
+**Updated:** 30 December 2026, version 0.16.1. What changed is in the [changelog](../CHANGELOG.md).
 
-Website: https://shikkhasetu-learn.vercel.app. Version 0.16 was published there on 29 December 2026. The [security report](SECURITY_REPORT.md) says what was checked.
+Website: https://shikkhasetu-learn.vercel.app. Version 0.16 was published there on 29 December 2026, and the small corrections of 0.16.1 on 30 December. The [security report](SECURITY_REPORT.md) says what was checked.
 
 ## Implemented and tested
 

@@ -111,7 +111,7 @@ const features = [
     items: [
       'The universities, colleges and courses of West Bengal, each with its official source',
       'The syllabus of your own batch where it has been added, and your own subjects where not',
-      'Important questions for MAKAUT B.Tech and for honours courses of three more universities, open to everyone',
+      'Important questions for MAKAUT B.Tech and for courses of five more universities, open to everyone',
       'The units and topics of each paper where the official syllabus prints them',
       'A mark for the questions you have revised, kept in your own browser',
       'An AI tutor with four modes: explain, practise, test and revise',

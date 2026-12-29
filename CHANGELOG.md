@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.1 - 2026-12-30
+
+- **The picture that appears when somebody shares a link** shows the new look, and no longer names only MAKAUT.
+- The page Features names the right number of universities with important questions: MAKAUT and five more.
+- The README explains the project to people who see it for the first time, with pictures, numbers and a diagram.
+
 ## 0.16.0 - 2026-12-29
 
 A new look with moving pictures, and a complete security check.
