@@ -31,6 +31,7 @@ import { ReadAloud } from '@/features/voice/ReadAloud'
 import { browserStore } from '@/lib/browserStore'
 import { backend, load } from '@/lib/data'
 import type { Language } from '@/lib/format'
+import { useAnimatedList } from '@/lib/motion'
 import { useLanguages } from '@/lib/platform'
 import { openDb } from '@/lib/openDb'
 import {
@@ -105,6 +106,7 @@ export function StreamsPage() {
   return (
     <Page
       title="Important questions"
+      place="books"
       intro="Choose your university and course. Each paper has questions with the points a good answer needs, and its units and topics where they have been added."
       head={{
         title: 'Important questions and syllabi for colleges in West Bengal',
@@ -160,7 +162,7 @@ function Choices({ label, options }: { label: string; options: [string, string, 
               replace
               preventScrollReset
               aria-current={isChosen ? 'page' : undefined}
-              className={`inline-flex min-h-11 items-center rounded-lg border px-4 font-semibold text-heading transition-colors ${isChosen ? 'border-accent bg-accent-soft' : 'border-edge/70 bg-surface hover:border-accent hover:bg-raised'}`}
+              className={`inline-flex min-h-11 items-center rounded-lg border-2 px-4 font-bold transition-colors ${isChosen ? 'border-sun bg-sun text-on-sun' : 'border-edge text-heading hover:border-heading hover:bg-heading hover:text-canvas'}`}
             >
               {name}
             </Link>
@@ -196,7 +198,9 @@ function Universities({ streams, mine }: { streams: Stream[]; mine?: string }) {
         <div className="grid gap-7">
           {largestFirst(shown.courses, (stream) => stream.area).map(([area, streams]) => (
             <div key={area}>
-              <h3 className="mb-3 font-semibold text-muted">{area}</h3>
+              <h3 data-rise className="mb-3 text-lg font-bold text-sun-ink">
+                {area}
+              </h3>
               <StreamCards streams={streams} />
             </div>
           ))}
@@ -221,17 +225,17 @@ function largestFirst(streams: Stream[], key: (stream: Stream) => string) {
 function StreamCards({ streams }: { streams: Stream[] }) {
   const base = useExamBase()
   return (
-    <ul className="max-sm:divide-y max-sm:divide-line max-sm:overflow-hidden max-sm:panel sm:grid sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
+    <ul data-rows className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
       {streams.map((stream) => (
-        <li key={stream.id}>
+        <li key={stream.id} className="border-t-2 border-line">
           <Link
             to={`${base}/${stream.slug}`}
-            className="block h-full px-5 py-3.5 max-sm:active:bg-raised sm:panel sm:py-4 sm:lift"
+            className="block h-full px-3 py-4 transition-[padding] duration-200 hover:painted-sun hover:pl-5"
           >
-            <span className="block font-display text-lg font-bold text-heading">
+            <span className="block font-display text-xl leading-tight font-extrabold text-heading sm:text-2xl">
               {stream.short_name}
             </span>
-            <span className="text-sm text-muted">
+            <span className="mt-1 block text-muted">
               {stream.degree === 'B.Tech' ? stream.branch : stream.degree}
             </span>
           </Link>
@@ -351,7 +355,7 @@ function PaperList({
 function NotFound({ children }: { children: ReactNode }) {
   const base = useExamBase()
   return (
-    <Page title="Not found" head={{ hidden: true }}>
+    <Page title="Not found" place="books" small head={{ hidden: true }}>
       <Notice tone="warning">{children}</Notice>
       <ButtonLink to={base} className="justify-self-start">
         See all courses
@@ -365,7 +369,7 @@ export function StreamPage() {
   const streams = useStreams()
   if (!streams.data)
     return (
-      <Page title="Important questions">
+      <Page title="Important questions" place="books" small>
         <Loaded query={streams}>{() => null}</Loaded>
       </Page>
     )
@@ -388,6 +392,8 @@ function OneStream({ stream }: { stream: Stream }) {
   const place = universityName(university)
   return (
     <Page
+      place="books"
+      small
       title={`${stream.short_name}: ${usesTheseMarks(university) ? 'important questions' : 'syllabus and questions'}`}
       back={{ to: `${base}?university=${university.slug}`, label: 'All courses' }}
       intro={`${[stream.degree, stream.branch].filter(Boolean).join(' in ')}, ${place}`}
@@ -478,7 +484,7 @@ export function PaperPage() {
   const paper = usePaper(stream, year, code)
   if (!paper.data && paper.data !== null)
     return (
-      <Page title="Important questions">
+      <Page title="Important questions" place="books" small>
         <Loaded query={paper}>{() => null}</Loaded>
       </Page>
     )
@@ -536,6 +542,8 @@ function OnePaper({ paper, back }: { paper: Paper; back: string }) {
   )
   return (
     <Page
+      place="books"
+      small
       title={paper.name}
       back={{
         to: `${base}/${back}&semester=${paper.semester}`,
@@ -636,12 +644,13 @@ function Group({
   revised: string[]
   onRevised: (question: string) => void
 }) {
+  const list = useAnimatedList<HTMLOListElement>()
   if (!questions.length) return null
   const { title, usual } = groupsOf(paper.university)[marks]
   return (
     <Section title={title}>
       <p className="-mt-2 mb-4 text-muted">{usual}</p>
-      <ol className="grid grid-cols-1 gap-4">
+      <ol ref={list} className="grid grid-cols-1 gap-4">
         {questions.map((question, i) => (
           <li key={question.id} className="waits-outside break-inside-avoid">
             <Card>

@@ -42,21 +42,22 @@ export function SampleLesson() {
     message = target > mid ? text.hintBigger(mid, target) : text.hintSmaller(mid, target)
 
   return (
-    <section
-      aria-labelledby="sample-title"
-      className="rounded-2xl border border-line bg-surface/90 p-4 shadow-float backdrop-blur-sm sm:p-7"
-    >
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <h2 id="sample-title" className="text-xl font-bold">
+    <section aria-labelledby="sample-title" className="grid gap-x-16 lg:grid-cols-[1fr_1.9fr]">
+      <div className="flex flex-col items-start gap-6">
+        <h2
+          id="sample-title"
+          data-rise
+          className="text-[length:clamp(2.25rem,5vw,4.25rem)] leading-[1.02]"
+        >
           Try it: binary search
         </h2>
-        <fieldset className="flex rounded-lg bg-canvas p-1">
+        <fieldset className="flex rounded-lg border-2 border-edge">
           <legend className="sr-only">Lesson language</legend>
           {lessonLanguages.map((code) => (
             <label
               key={code}
               lang={code}
-              className="flex min-h-9 cursor-pointer items-center rounded-md px-3 font-[family-name:system-ui] text-sm font-semibold text-muted transition-colors hover:text-heading has-checked:bg-raised has-checked:text-heading has-focus-visible:outline-3 has-focus-visible:outline-accent"
+              className="flex min-h-11 cursor-pointer items-center px-4 font-[family-name:system-ui] font-semibold text-ink transition-colors hover:text-heading has-checked:bg-heading has-checked:text-canvas has-focus-visible:outline-3 has-focus-visible:outline-accent"
             >
               <input
                 type="radio"
@@ -72,31 +73,35 @@ export function SampleLesson() {
         </fieldset>
       </div>
 
-      <div lang={language}>
-        <p id="pick-label" className="mt-5 text-muted">
+      <div lang={language} className="lg:row-span-2">
+        <p id="pick-label" className="text-lg max-lg:mt-8">
           {text.pick}
         </p>
-        <div role="group" aria-labelledby="pick-label" className="mt-2 grid grid-cols-9 gap-1">
+        <div
+          role="group"
+          aria-labelledby="pick-label"
+          className="mt-3 grid grid-cols-9 gap-1 sm:gap-2"
+        >
           {numbers.map((number, index) => {
             const inRange = index >= step.low && index <= step.high
             const isMid = index === step.mid
-            let look = 'bg-canvas text-muted line-through'
-            if (inRange) look = 'bg-accent-soft text-heading'
-            // The number under the lamp.
-            if (isMid) look = 'bg-sun text-on-sun shadow-[0_0_26px_-2px_rgb(242_184_75/0.6)]'
+            let look = 'border-line text-muted line-through'
+            if (inRange) look = 'border-heading bg-heading text-canvas'
+            if (isMid) look = 'border-sun bg-sun text-on-sun -translate-y-2.5'
             return (
               <button
                 key={number}
+                data-part="card"
                 type="button"
                 aria-pressed={number === target}
                 onClick={() => restart(number)}
-                className={`relative h-12 cursor-pointer rounded-md font-display font-bold tabular-nums transition duration-300 hover:ring-2 hover:ring-accent ${look}`}
+                className={`relative aspect-[3/4] cursor-pointer rounded-md border-2 font-display font-extrabold tabular-nums transition-[background-color,border-color,color,translate] duration-300 hover:border-accent sm:text-2xl lg:text-4xl ${look}`}
               >
                 {number}
                 {number === target && (
                   <span
                     aria-hidden="true"
-                    className="absolute inset-x-1.5 -bottom-2.5 h-1 rounded-full bg-accent"
+                    className="absolute inset-x-0 -bottom-3 h-1.5 bg-accent"
                   />
                 )}
               </button>
@@ -106,7 +111,7 @@ export function SampleLesson() {
 
         <div
           aria-live="polite"
-          className="mt-7 min-h-24 border-l-3 border-sun pl-4 text-lg text-heading"
+          className="mt-9 min-h-28 text-xl leading-snug font-semibold text-heading sm:min-h-24 sm:text-3xl"
         >
           <p key={message} className="animate-settle">
             {message}
@@ -133,7 +138,7 @@ export function SampleLesson() {
         </div>
       </div>
 
-      <p className="mt-4 text-sm text-muted">
+      <p className="mt-6 max-w-sm self-end text-muted">
         A pre-written sample of the teaching style. It is not a live AI answer.
       </p>
     </section>

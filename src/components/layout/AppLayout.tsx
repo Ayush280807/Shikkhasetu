@@ -7,6 +7,8 @@ import { useClosed, useMe } from '@/features/auth/auth'
 import { signOut } from '@/features/auth/session'
 import { useIdleLogout } from '@/features/auth/useIdleLogout'
 import { type Part, partOf, parts, usePlatform } from '@/lib/platform'
+import { Story } from '@/components/Story'
+import { placeOf } from '@/lib/place'
 import { type Area, areaNames, areaOf, areasFor, groupsFor } from './areas'
 import { BellLink } from './BellLink'
 import { CommandMenu } from './CommandMenu'
@@ -14,9 +16,9 @@ import { Logo } from './Logo'
 import { DisplayMenu } from './DisplayMenu'
 
 const row =
-  'group flex min-h-11 w-full items-center gap-3 rounded-lg px-3 font-medium lg:min-h-9.5 text-ink transition-colors hover:bg-raised hover:text-heading aria-[current=page]:bg-accent-soft aria-[current=page]:font-semibold aria-[current=page]:text-heading'
+  'group flex min-h-11 w-full items-center gap-3 rounded-lg px-3 font-medium lg:min-h-9.5 text-ink transition-colors hover:bg-raised hover:text-heading aria-[current=page]:bg-sun aria-[current=page]:font-bold aria-[current=page]:text-on-sun'
 const symbol =
-  'size-5 shrink-0 text-muted transition-colors group-hover:text-accent group-aria-[current=page]:text-accent'
+  'size-5 shrink-0 text-muted transition-colors group-hover:text-accent group-aria-[current=page]:text-on-sun'
 const accountRow = `${row} lg:justify-center lg:px-1 lg:text-sm`
 const accountSymbol = `${symbol} lg:hidden`
 /** Pages where people concentrate. On a phone the bar at the bottom makes room for them. */
@@ -61,7 +63,7 @@ export function AppLayout() {
         Skip to content
       </a>
       <header
-        className="sticky top-0 z-30 border-b border-line bg-canvas/90 backdrop-blur-md print:hidden lg:flex lg:h-dvh lg:flex-col lg:overflow-y-auto lg:border-r lg:border-b-0 lg:bg-surface lg:backdrop-blur-none"
+        className="sticky top-0 z-30 border-b-2 border-line bg-canvas print:hidden lg:flex lg:h-dvh lg:flex-col lg:overflow-y-auto lg:border-b-0 lg:bg-surface"
         onKeyDown={(event) => {
           if (event.key !== 'Escape' || !open) return
           close()
@@ -121,7 +123,7 @@ export function AppLayout() {
                   to={`/${name}`}
                   onClick={close}
                   aria-current={name === area ? 'true' : undefined}
-                  className="flex min-h-10 flex-1 items-center justify-center rounded-md font-semibold text-muted transition-colors hover:text-heading aria-current:bg-surface aria-current:text-heading aria-current:shadow-card"
+                  className="flex min-h-10 flex-1 items-center justify-center rounded-md font-semibold text-muted transition-colors hover:text-heading aria-current:bg-surface aria-current:text-heading "
                 >
                   {areaNames[name]}
                 </Link>
@@ -228,11 +230,17 @@ export function AppLayout() {
             </Notice>
           )
         )}
-        {part && closed.includes(part) ? <Closed part={part} /> : <Outlet />}
+        {part && closed.includes(part) ? (
+          <Closed part={part} />
+        ) : (
+          <Story page={pathname}>
+            <Outlet />
+          </Story>
+        )}
       </main>
       {hasBar && <BottomBar area={area} onOpen={close} />}
       <CommandMenu dialog={search} />
-      <ScrollRestoration />
+      <ScrollRestoration getKey={placeOf} />
     </div>
   )
 }
@@ -257,7 +265,7 @@ function BottomBar({ area, onOpen }: { area: Area; onOpen: () => void }) {
   return (
     <nav
       aria-label="Quick access"
-      className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-canvas/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-md lg:hidden print:hidden"
+      className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-line bg-canvas pb-[env(safe-area-inset-bottom)] lg:hidden print:hidden"
     >
       <ul className="mx-auto flex max-w-lg justify-between px-1.5">
         {items.map(({ to, short, icon: Icon, end }) => (

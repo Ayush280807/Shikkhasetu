@@ -18,6 +18,7 @@ import {
 import { courseName, useCourses, useUniversities } from '@/features/universities/universities'
 import { useAction, UserError } from '@/lib/data'
 import { formatCount, plural } from '@/lib/format'
+import { useAnimatedList } from '@/lib/motion'
 import { usePlatform } from '@/lib/platform'
 import { useGroups } from './papers'
 import { accepted, addPaper, type Chosen, type Details, MOST_PAGES, openFile } from './upload'
@@ -57,6 +58,7 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
   const [files, setFiles] = useState<Chosen[]>([])
   const [mode, setMode] = useState<'each' | 'one'>('each')
   const [progress, setProgress] = useState('')
+  const list = useAnimatedList<HTMLUListElement>()
   const [opening, setOpening] = useState('')
   const [other, setOther] = useState({ university: study?.university_id ?? '', course: '' })
   const universities = useUniversities()
@@ -157,7 +159,7 @@ function Form({ study, subjects }: { study: Enrolment | null; subjects: Subject[
             />
           )}
           {files.length > 0 && (
-            <ul className="grid gap-4">
+            <ul ref={list} className="grid gap-4">
               {files.map((file, i) => (
                 <FileRow
                   key={file.key}

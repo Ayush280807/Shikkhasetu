@@ -2,6 +2,7 @@ import { Menu, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation } from 'react-router'
 import { ButtonLink } from '@/components/ui/ButtonLink'
+import { Taxi } from '@/components/scenery/Taxi'
 import { Container } from '@/components/ui/Container'
 import { useAuth } from '@/features/auth/auth'
 import { glide } from '@/lib/glide'
@@ -21,11 +22,19 @@ function useSectionInView(pathname: string) {
       },
       { rootMargin: '-40% 0px -55% 0px' },
     )
-    for (const { to } of navigation) {
-      const element = document.getElementById(to.split('#')[1] ?? '')
-      if (element) watcher.observe(element)
+    // The drive over the bridge moves the place of its section (see lib/crossing.ts).
+    const watch = () => {
+      watcher.disconnect()
+      setSection('')
+      for (const { to } of navigation) {
+        const element = document.getElementById(to.split('#')[1] ?? '')
+        if (element) watcher.observe(element)
+      }
     }
+    watch()
+    window.addEventListener('sections', watch)
     return () => {
+      window.removeEventListener('sections', watch)
       watcher.disconnect()
       setSection('')
     }
@@ -69,7 +78,7 @@ export function Header() {
 
   return (
     <header
-      className="sticky top-0 z-40 border-b border-line/70 bg-canvas/85 backdrop-blur-md print:hidden"
+      className="sticky top-0 z-40 bg-canvas print:hidden"
       onKeyDown={(event) => {
         if (event.key !== 'Escape' || !open) return
         close()
@@ -89,7 +98,7 @@ export function Header() {
                   to={item.to}
                   onClick={() => follow(item.to)}
                   aria-current={isCurrent(item.to) ? 'true' : undefined}
-                  className="relative inline-flex min-h-11 items-center rounded-md px-3.5 font-medium whitespace-nowrap text-muted transition-colors after:absolute after:inset-x-3.5 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-sun after:transition-transform after:duration-300 hover:text-heading hover:after:scale-x-100 aria-current:text-heading aria-current:after:scale-x-100"
+                  className="relative inline-flex min-h-11 items-center rounded-md px-2 font-medium whitespace-nowrap text-muted transition-colors after:absolute after:inset-x-2 after:bottom-1 after:h-0.5 after:origin-left after:scale-x-0 after:rounded-full after:bg-sun after:transition-transform after:duration-300 hover:text-heading hover:after:scale-x-100 aria-current:text-heading aria-current:after:scale-x-100 xl:px-3.5 xl:after:inset-x-3.5"
                 >
                   {item.label}
                 </Link>
@@ -99,7 +108,7 @@ export function Header() {
               <DisplayMenu className="mr-2" />
             </li>
             <li>
-              <ButtonLink to={account.at(-1)!.to} size="small">
+              <ButtonLink to={account.at(-1)!.to} size="small" className="whitespace-nowrap">
                 {account.at(-1)!.label}
               </ButtonLink>
             </li>
@@ -125,6 +134,7 @@ export function Header() {
       <nav
         id="mobile-menu"
         aria-label="Mobile"
+        data-lenis-prevent
         hidden={!open}
         className="absolute inset-x-0 top-full h-[calc(100dvh-4rem)] overflow-y-auto bg-canvas lg:hidden"
       >
@@ -154,6 +164,15 @@ export function Header() {
           </ul>
         </Container>
       </nav>
+      <Way />
     </header>
   )
 }
+
+/** How far one has read: a taxi drives along the edge of the header while the page is scrolled. */
+const Way = () => (
+  <div aria-hidden="true" className="way">
+    <i className="way-line" />
+    <Taxi className="way-taxi" />
+  </div>
+)

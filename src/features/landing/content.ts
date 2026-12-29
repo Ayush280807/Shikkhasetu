@@ -4,21 +4,25 @@ import { isConfigured } from '@/lib/supabase'
 export const learningModes = [
   {
     name: 'Explain',
+    sign: { bn: 'ব্যাখ্যা', hi: 'व्याख्या' },
     ask: { lang: 'hi-Latn', text: 'Binary search kaise kaam karta hai?' },
     does: 'Breaks a concept into small steps, in the language you asked in.',
   },
   {
     name: 'Practise',
+    sign: { bn: 'অনুশীলন', hi: 'अभ्यास' },
     ask: { lang: 'en', text: 'Give me three problems on linked lists.' },
     does: 'Sets problems at your level and offers a hint before any solution.',
   },
   {
     name: 'Test',
+    sign: { bn: 'পরীক্ষা', hi: 'परीक्षा' },
     ask: { lang: 'en', text: 'Quiz me on graph theory.' },
     does: 'Checks your answers and shows which idea went wrong.',
   },
   {
     name: 'Revise',
+    sign: { bn: 'পুনরাবৃত্তি', hi: 'पुनरावृत्ति' },
     ask: { lang: 'bn', text: 'পরীক্ষার আগে কোনগুলো আবার দেখব?' },
     does: 'Brings back the topics you found hard, so you can go over them again.',
   },

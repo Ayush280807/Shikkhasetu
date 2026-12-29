@@ -8,5 +8,9 @@ export function Container({
   children: ReactNode
   className?: string
 }) {
-  return <div className={`mx-auto w-full max-w-6xl px-4 sm:px-8 ${className}`}>{children}</div>
+  return (
+    <div className={`mx-auto w-full max-w-[100rem] px-[max(1rem,5vw)] ${className}`}>
+      {children}
+    </div>
+  )
 }

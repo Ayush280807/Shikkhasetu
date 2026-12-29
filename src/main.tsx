@@ -1,5 +1,4 @@
-import '@fontsource-variable/inter'
-import '@fontsource-variable/plus-jakarta-sans'
+import '@fontsource-variable/anek-latin'
 import '@fontsource-variable/noto-sans-bengali'
 import '@fontsource-variable/noto-sans-devanagari'
 import '@/styles/index.css'

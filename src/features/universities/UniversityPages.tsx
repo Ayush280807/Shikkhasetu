@@ -36,6 +36,7 @@ export function UniversitiesPage() {
   return (
     <Page
       title="Universities of West Bengal"
+      place="campus"
       intro="Every university in the state that the official registers list, and how much of each one ShikkhaSetu covers today."
       head={{
         description:
@@ -189,7 +190,12 @@ export function UniversityPage() {
         return university ? (
           <Details university={university} />
         ) : (
-          <Page title="University not found" back={{ to: '/universities', label: 'Universities' }}>
+          <Page
+            title="University not found"
+            place="campus"
+            small
+            back={{ to: '/universities', label: 'Universities' }}
+          >
             <Empty title="There is no university at this address">
               Look for it in the list of all universities.
             </Empty>
@@ -207,6 +213,8 @@ function Details({ university: u }: { university: University }) {
   const own = coverage.data?.find((c) => c.university_id === u.id)
   return (
     <Page
+      place="campus"
+      small
       title={u.name}
       back={{ to: '/universities', label: 'Universities' }}
       intro={[universityKinds[u.kind], u.district && `${u.district}, West Bengal`]

@@ -35,7 +35,7 @@ export function SettingsPage() {
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="inline-flex min-h-11 items-center rounded-full border border-line bg-surface px-4 font-semibold text-ink transition-colors hover:border-accent hover:text-heading"
+                className="inline-flex min-h-11 items-center rounded-lg border-2 border-edge px-4 font-semibold text-heading transition-colors hover:border-heading hover:bg-heading hover:text-canvas"
               >
                 {label}
               </a>

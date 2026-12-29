@@ -1,12 +1,13 @@
 import { Link } from 'react-router'
+import { Road } from '@/components/scenery/Road'
 import { Container } from '@/components/ui/Container'
 import { Logo } from './Logo'
 import { footerLinks } from './navigation'
 
 export function Footer() {
   return (
-    <footer className="bg-surface print:hidden">
-      <Viaduct />
+    <footer className="night bg-[#071c30] print:hidden">
+      <Road />
       <Container className="flex flex-col gap-10 pt-10 pb-12 md:flex-row md:items-start md:justify-between">
         <div className="max-w-md">
           <Logo />
@@ -31,19 +32,5 @@ export function Footer() {
         </nav>
       </Container>
     </footer>
-  )
-}
-
-/** The bridge from the logo, repeated along the edge of the page. Decoration only. */
-function Viaduct() {
-  return (
-    <svg aria-hidden="true" className="block h-9 w-full bg-canvas text-line" fill="none">
-      <pattern id="arch" width="72" height="36" patternUnits="userSpaceOnUse">
-        <rect width="72" height="36" className="fill-surface" />
-        <path d="M6 36a30 28 0 0 1 60 0" className="fill-canvas" stroke="currentColor" />
-        <path d="M0 .5h72" stroke="currentColor" />
-      </pattern>
-      <rect width="100%" height="36" fill="url(#arch)" />
-    </svg>
   )
 }

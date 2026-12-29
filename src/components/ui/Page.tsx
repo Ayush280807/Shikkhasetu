@@ -1,10 +1,12 @@
 import { ChevronDown, ChevronLeft, ChevronRight } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { Link, useLocation } from 'react-router'
+import { Banner, type Place } from '@/components/Banner'
 import { Head, type HeadProps } from '@/components/Head'
 import { itemAt } from '@/components/layout/areas'
 import { useEntrance } from '@/lib/entrance'
 import { Button } from './Button'
+import { Container } from './Container'
 import { Tile } from './Tile'
 
 /** The heading and spacing shared by every page inside the app. */
@@ -15,6 +17,8 @@ export function Page({
   back,
   wide = false,
   head,
+  place,
+  small,
   children,
 }: {
   title: string
@@ -26,13 +30,30 @@ export function Page({
   wide?: boolean
   /** For pages that anyone can find with a search engine. */
   head?: Partial<HeadProps>
+  /** The picture at the top, for pages that everyone can open without logging in. */
+  place?: Place
+  small?: boolean
   children: ReactNode
 }) {
   const entrance = useEntrance()
-  const item = itemAt(useLocation().pathname)
+  const { pathname } = useLocation()
+  const item = itemAt(pathname)
+  // The same page inside the study area keeps the plain heading of that area.
+  if (place && !pathname.startsWith('/app'))
+    return (
+      <>
+        <Head title={title} {...head} />
+        <Banner place={place} small={small} title={title} back={back} actions={actions}>
+          {intro}
+        </Banner>
+        <Container className="grid grid-cols-1 gap-12 py-12 sm:gap-16 sm:py-16">
+          {children}
+        </Container>
+      </>
+    )
   return (
     <div
-      className={`mx-auto w-full ${entrance} px-4 pt-6 pb-12 sm:px-8 sm:pt-10 ${wide ? 'max-w-7xl' : 'max-w-(--page-width,64rem)'}`}
+      className={`mx-auto w-full ${entrance} px-(--page-gap,1rem) pt-6 pb-12 sm:px-(--page-gap,2rem) sm:pt-10 ${wide ? 'max-w-7xl' : 'max-w-(--page-width,64rem)'}`}
     >
       <Head title={title} {...head} />
       {back && (
@@ -52,7 +73,7 @@ export function Page({
             </span>
           )}
           <div className="min-w-0 sm:pt-1.5">
-            <h1 className="text-3xl font-extrabold break-words sm:text-[2.25rem]">{title}</h1>
+            <h1 className="text-3xl break-words sm:text-[2.5rem]">{title}</h1>
             {intro && <div className="mt-2 text-muted">{intro}</div>}
           </div>
         </div>
@@ -74,8 +95,8 @@ export function Section({
 }) {
   return (
     <section className="min-w-0">
-      <div className="mb-3.5 flex flex-wrap items-center justify-between gap-3">
-        <h2 className="text-xl font-bold">{title}</h2>
+      <div data-rise className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <h2 className="text-2xl">{title}</h2>
         {action}
       </div>
       {children}
@@ -84,12 +105,20 @@ export function Section({
 }
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <div className={`min-w-0 panel p-5 sm:p-6 ${className}`}>{children}</div>
+  return (
+    <div data-rise className={`min-w-0 panel p-5 sm:p-6 ${className}`}>
+      {children}
+    </div>
+  )
 }
 
-/** A plain list of rows, used wherever items are listed. */
+/** A plain list of rows between lines, used wherever items are listed. */
 export function List({ children }: { children: ReactNode }) {
-  return <ul className="divide-y divide-line overflow-hidden panel">{children}</ul>
+  return (
+    <ul data-rows className="divide-y-2 divide-line border-y-2 border-line">
+      {children}
+    </ul>
+  )
 }
 
 /** One row of a list that opens a page. The arrow moves a little under the pointer. */
@@ -105,13 +134,13 @@ export function RowLink({
   return (
     <Link
       to={to}
-      className="group flex items-center gap-4 px-5 py-4 transition-colors hover:bg-raised"
+      className="group flex items-center gap-4 px-3 py-4 transition-[padding] duration-200 hover:painted-sun hover:pl-6 sm:px-4"
     >
       <span className="min-w-0 flex-1">{children}</span>
       {aside && <span className="shrink-0 text-muted">{aside}</span>}
       <ChevronRight
         aria-hidden="true"
-        className="size-5 shrink-0 text-muted transition-transform group-hover:translate-x-1 group-hover:text-accent"
+        className="size-5 shrink-0 text-muted transition-transform group-hover:-translate-x-1 group-hover:text-heading"
       />
     </Link>
   )

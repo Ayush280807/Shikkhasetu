@@ -1,65 +1,72 @@
 @import 'tailwindcss';
 
+@font-face {
+  font-family: 'Anek Wide';
+  font-weight: 600 800;
+  font-display: swap;
+  src: url('../assets/fonts/anek-latin-wide.woff2') format('woff2');
+}
+
 /*
  * Design tokens. Each one becomes a Tailwind class: --color-surface -> bg-surface.
  *
- * The name means "bridge of learning", so the pictures show the Vidyasagar Setu in the evening:
- * deep navy, one warm lamp colour and the teal of the river. The lamp colour marks what to do
- * next, and teal marks what can be opened. All of it grows from the brand colours navy #123b63,
- * teal #167d8d, mist #f4f8fb and sun #f2b84b. Every pair of text and background has a contrast
- * of at least 5.5:1, and borders of controls at least 3:1.
+ * The name means "bridge of learning", so the website looks like a printed poster of the bridge
+ * of Kolkata: flat colours with hard edges, the blue of the river, the yellow of the taxis, the
+ * teal of the road signs and the red of the old buildings and of a teacher's pen. The letters are
+ * Anek, drawn in India for all of its scripts. Yellow marks what to do next, and teal marks what
+ * can be opened. Every pair of text and background has a contrast of at least 5.5:1, and borders
+ * of controls at least 3:1.
  */
 @theme {
   --color-*: initial;
 
-  --color-canvas: #07121f; /* the page */
-  --color-surface: #0d1c2d; /* cards and menus */
-  --color-raised: #152a40; /* hovered or selected */
-  --color-well: #091726; /* boxes to type in */
-  --color-line: #1f354c; /* quiet borders */
-  --color-edge: #5d7992; /* borders of controls */
-
-  --color-heading: #f2f7fa;
-  --color-ink: #d2dee8;
-  --color-muted: #9ab0c4;
-
-  --color-accent: #58c7d3; /* links, symbols, focus */
-  --color-accent-soft: #0f303c;
-  --color-action: #f2b84b; /* the main button */
-  --color-action-hover: #ffcd6e;
-  --color-on-action: #0b1b2c;
-  --color-sun: #f2b84b; /* the lamp itself, always with on-sun text */
-  --color-on-sun: #0b1b2c;
-  --color-sun-ink: #f2b84b; /* the lamp colour for text and symbols */
-  --color-sun-soft: #33280f;
-  --color-danger: #ff9d92;
-  --color-danger-soft: #3b1a1a;
-  --color-code: #050d17;
-  --color-mark: #2a9fb0; /* bars and lines of charts */
-
-  /* Every part of the study area has its own colour, always together with its symbol and name. */
-  --color-violet: #b9adff;
-  --color-violet-soft: #241f4a;
-  --color-leaf: #7fd8a3;
-  --color-leaf-soft: #113325;
-  --color-rose: #ffa3b8;
-  --color-rose-soft: #3d1a28;
+  --color-canvas: #0c2a45;
+  --color-surface: #123757;
+  --color-raised: #1a466c;
+  --color-well: #092238;
+  --color-line: #2c557b;
+  --color-edge: #7fa0bd;
+  --color-heading: #fdf8ec;
+  --color-ink: #e1eaf1;
+  --color-muted: #b3c8d9;
+  --color-accent: #7ad8da;
+  --color-accent-soft: #0f4756;
+  --color-action: #f7b92f;
+  --color-action-hover: #ffcf5c;
+  --color-on-action: #0c2a45;
+  --color-sun: #f7b92f; /* always with on-sun text */
+  --color-on-sun: #0c2a45;
+  --color-river: #0d6170;
+  --color-brick: #a5382a;
+  --color-paper: #fdf8ec;
+  --color-sun-ink: #f7b92f;
+  --color-sun-soft: #43360f;
+  --color-danger: #ffb1a6;
+  --color-danger-soft: #4c2128;
+  --color-code: #071c2f;
+  --color-mark: #35aebb;
+  --color-violet: #c9c0ff;
+  --color-violet-soft: #2f2868;
+  --color-leaf: #92e2b3;
+  --color-leaf-soft: #154632;
+  --color-rose: #ffb8c8;
+  --color-rose-soft: #52233a;
 
   /* The values are below, because they differ between night and day. */
-  --shadow-card: var(--depth-card);
   --shadow-float: var(--depth-float);
   --shadow-lamp: var(--depth-action);
 
-  --radius-lg: 0.625rem;
-  --radius-xl: 1rem;
-  --radius-2xl: 1.375rem;
+  --radius-md: 0.1875rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.375rem;
+  --radius-2xl: 0.5rem;
 
   --font-sans:
-    'Inter Variable', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable', system-ui,
+    'Anek Latin Variable', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable', system-ui,
     sans-serif;
   --font-display:
-    'Plus Jakarta Sans Variable', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable',
-    system-ui, sans-serif;
+    'Anek Wide', 'Noto Sans Bengali Variable', 'Noto Sans Devanagari Variable', system-ui,
+    sans-serif;
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -68,61 +75,125 @@
 @utility night {
   color-scheme: dark;
   color: var(--color-ink);
-  --color-canvas: #07121f;
-  --color-surface: #0d1c2d;
-  --color-raised: #152a40;
-  --color-well: #091726;
-  --color-line: #24405b;
-  --color-edge: #6d8aa4;
-  --color-heading: #f4f8fb;
-  --color-ink: #d6e2ec;
-  --color-muted: #a5bacd;
-  --color-accent: #58c7d3;
-  --color-accent-soft: #0f303c;
-  --color-action: #f2b84b;
-  --color-action-hover: #ffcd6e;
-  --color-on-action: #0b1b2c;
-  --color-sun-ink: #f2b84b;
-  --color-sun-soft: #33280f;
-  --color-danger: #ff9d92;
-  --color-danger-soft: #3b1a1a;
-  --depth-card: inset 0 1px 0 rgb(255 255 255 / 0.04), 0 1px 2px rgb(0 0 0 / 0.3);
-  --depth-float: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 24px 60px -20px rgb(0 0 0 / 0.75);
-  --depth-action: 0 10px 28px -12px rgb(242 184 75 / 0.55);
+  --color-canvas: #0c2a45;
+  --color-surface: #123757;
+  --color-raised: #1a466c;
+  --color-well: #092238;
+  --color-line: #2c557b;
+  --color-edge: #7fa0bd;
+  --color-heading: #fdf8ec;
+  --color-ink: #e1eaf1;
+  --color-muted: #b3c8d9;
+  --color-accent: #7ad8da;
+  --color-accent-soft: #0f4756;
+  --color-action: #f7b92f;
+  --color-action-hover: #ffcf5c;
+  --color-on-action: #0c2a45;
+  --color-sun-ink: #f7b92f;
+  --color-sun-soft: #43360f;
+  --color-danger: #ffb1a6;
+  --color-danger-soft: #4c2128;
+  --color-code: #071c2f;
+  --color-mark: #35aebb;
+  --color-violet: #c9c0ff;
+  --color-violet-soft: #2f2868;
+  --color-leaf: #92e2b3;
+  --color-leaf-soft: #154632;
+  --color-rose: #ffb8c8;
+  --color-rose-soft: #52233a;
+  --depth-float: 0 18px 40px -18px rgb(3 14 26 / 0.8);
+  --depth-action: 0 4px 0 #b0790a;
 }
 
 /* The same tokens for reading in daylight, and for paper. */
 @utility daylight {
   color-scheme: light;
-  --color-canvas: #f4f8fb;
+  color: var(--color-ink);
+  --color-canvas: #eaf2f6;
   --color-surface: #ffffff;
-  --color-raised: #e9f1f6;
+  --color-raised: #dbe8f0;
   --color-well: #ffffff;
-  --color-line: #d7e2ea;
-  --color-edge: #73899d;
-  --color-heading: #123b63;
-  --color-ink: #17293b;
-  --color-muted: #465c71;
-  --color-accent: #0f6674;
-  --color-accent-soft: #dff0f2;
-  --color-action: #123b63;
-  --color-action-hover: #0d2c4b;
-  --color-on-action: #ffffff;
-  --color-sun-ink: #7d5208;
-  --color-sun-soft: #fdf1d8;
-  --color-danger: #a32622;
-  --color-danger-soft: #fbe9e7;
-  --color-code: #0d2c4b;
+  --color-line: #c0d2df;
+  --color-edge: #667f96;
+  --color-heading: #0c2a45;
+  --color-ink: #17324c;
+  --color-muted: #41586e;
+  --color-accent: #0a5a6a;
+  --color-accent-soft: #d3ebee;
+  --color-action: #f7b92f;
+  --color-action-hover: #ffcf5c;
+  --color-on-action: #0c2a45;
+  --color-sun-ink: #744a02;
+  --color-sun-soft: #ffeebf;
+  --color-danger: #9c2418;
+  --color-danger-soft: #fbe3de;
+  --color-code: #0c2a45;
   --color-mark: #007f9c;
-  --color-violet: #5440b3;
-  --color-violet-soft: #ece8fc;
-  --color-leaf: #17633c;
-  --color-leaf-soft: #dcf3e5;
-  --color-rose: #a02650;
-  --color-rose-soft: #fce6ed;
-  --depth-card: 0 1px 2px rgb(18 59 99 / 0.05), 0 6px 20px -14px rgb(18 59 99 / 0.22);
-  --depth-float: 0 24px 60px -24px rgb(18 59 99 / 0.35);
-  --depth-action: 0 10px 24px -14px rgb(18 59 99 / 0.7);
+  --color-violet: #4c38ac;
+  --color-violet-soft: #e6e1fc;
+  --color-leaf: #135a36;
+  --color-leaf-soft: #d5f0df;
+  --color-rose: #97234b;
+  --color-rose-soft: #fbdfe8;
+  --depth-float: 0 18px 40px -18px rgb(12 42 69 / 0.45);
+  --depth-action: 0 4px 0 #b0790a;
+}
+
+/* Painted areas. Everything inside follows, because only the tokens change. */
+@utility painted-sun {
+  color-scheme: light;
+  background-color: var(--color-sun);
+  color: var(--color-ink);
+  --color-canvas: #f7b92f;
+  --color-surface: #ffcf5c;
+  --color-raised: #ffd778;
+  --color-well: #fffaf0;
+  --color-line: #b98410;
+  --color-edge: #6b4a00;
+  --color-heading: #0c2a45;
+  --color-ink: #0c2a45;
+  --color-muted: #1f3a4f;
+  --color-accent: #0c2a45;
+  --color-accent-soft: #ffdf96;
+  --color-sun-ink: #0c2a45;
+  --color-action: #0c2a45;
+  --color-action-hover: #17456e;
+  --color-on-action: #ffffff;
+  --depth-action: 0 4px 0 #6f4b00;
+}
+@utility painted-river {
+  color-scheme: dark;
+  background-color: var(--color-river);
+  color: var(--color-ink);
+  --color-canvas: #0d6170;
+  --color-surface: #0a4f5c;
+  --color-raised: #0a5260;
+  --color-well: #083f4a;
+  --color-line: #3b8a97;
+  --color-edge: #a5d3d9;
+  --color-heading: #ffffff;
+  --color-ink: #f2fafb;
+  --color-muted: #e0f1f3;
+  --color-accent: #ffffff;
+  --color-sun-ink: #ffe59a;
+  --depth-action: 0 4px 0 #06343d;
+}
+@utility painted-brick {
+  color-scheme: dark;
+  background-color: var(--color-brick);
+  color: var(--color-ink);
+  --color-canvas: #a5382a;
+  --color-surface: #8a2c20;
+  --color-raised: #912f22;
+  --color-well: #74231a;
+  --color-line: #cb6f60;
+  --color-edge: #f0c1b8;
+  --color-heading: #ffffff;
+  --color-ink: #fff5f3;
+  --color-muted: #fde7e3;
+  --color-accent: #ffffff;
+  --color-sun-ink: #ffe59a;
+  --depth-action: 0 4px 0 #571810;
 }
 
 @layer base {
@@ -180,9 +251,9 @@
   h3 {
     font-family: var(--font-display);
     color: var(--color-heading);
-    line-height: 1.15;
-    letter-spacing: -0.022em;
-    word-spacing: 0.08em;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
     text-wrap: balance;
   }
   p {
@@ -355,27 +426,27 @@
   }
 }
 
-/* A box with a quiet edge that catches a little light at the top. */
+/* A plain box with a clear edge, like a printed form. */
 @utility panel {
   border: 1px solid var(--color-line);
   border-radius: var(--radius-xl);
   background: var(--color-surface);
-  box-shadow: var(--shadow-card);
 }
 
-/* A panel that can be opened: it comes closer under the pointer. */
+/* A panel that can be opened: it is painted yellow under the pointer. */
 @utility lift {
   transition:
     transform 220ms var(--ease-out-soft),
-    border-color 160ms,
     background-color 160ms;
   &:hover {
-    transform: translateY(-3px);
-    border-color: var(--color-accent);
-    background: var(--color-raised);
+    @apply painted-sun;
+    border-color: var(--color-sun);
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0 color-mix(in oklab, var(--color-sun) 35%, #000);
   }
   &:active {
-    transform: translateY(0);
+    transform: none;
+    box-shadow: none;
   }
 }
 
@@ -420,47 +491,340 @@
   }
 }
 
-/*
- * Things that happen while scrolling. They run without JavaScript, and browsers that do not
- * know them, printers and people who prefer less motion simply see the finished page.
- */
-@keyframes reveal {
+/* The words of the headline rise one after the other, still in the light of the lamp. */
+@utility split-word {
+  display: inline-block;
+  animation: word-rise 750ms var(--ease-out-soft) backwards;
+  animation-delay: calc(80ms + var(--i) * 75ms);
+}
+@keyframes word-rise {
   from {
     opacity: 0;
-    transform: translateY(2rem);
+    transform: translateY(0.55em) rotate(3deg);
+    color: var(--color-sun-ink);
+  }
+  55% {
+    color: var(--color-sun-ink);
   }
 }
-@keyframes light-up {
+/* Scrolling hides these for a moment (see lib/story.ts), but paper has to show them all. */
+@media print {
+  [data-rise],
+  [data-rows] > * {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+/* The pictures build themselves up when a page opens. Each part has its turn --i. */
+@utility grow-up {
+  transform-box: fill-box;
+  animation: grow-up 900ms var(--ease-out-soft) backwards;
+  animation-delay: calc(120ms + var(--i, 0) * 55ms);
+}
+@keyframes grow-up {
   from {
-    background: var(--color-raised);
-    box-shadow: none;
+    translate: 0 105%;
+  }
+}
+@utility fly-in {
+  transform-box: fill-box;
+  animation: fly-in 1000ms var(--ease-out-soft) backwards;
+  animation-delay: calc(120ms + var(--i, 0) * 110ms);
+}
+@keyframes fly-in {
+  from {
+    translate: -140% -260%;
+    rotate: -40deg;
+  }
+}
+@utility drive-in {
+  animation: drive-in 1500ms cubic-bezier(0.16, 0.84, 0.3, 1) backwards;
+}
+@keyframes drive-in {
+  from {
+    translate: -100vw 0;
   }
 }
 @keyframes draw {
   from {
     stroke-dashoffset: 1;
+    /* A round line would already show its end as a dot. */
+    opacity: 0;
+  }
+  1% {
+    opacity: 1;
   }
 }
-@media screen and (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) {
-    .reveal {
-      animation: reveal linear backwards;
-      animation-timeline: view();
-      animation-range: entry 0 entry 12rem;
+
+/*
+ * The drive over the bridge on the home page (features/landing/Crossing.tsx). Without a script, or
+ * for people who want less motion, it is a poster with the four signs below it. The script sets
+ * data-playing, and then everything lies on one stage that stays while the page scrolls.
+ */
+@layer components {
+  .crossing {
+    --stage: calc(100svh - 4rem);
+    --u: max(calc(var(--stage) * 0.5 / 900), 0.36px);
+    position: relative;
+    background: #071c30;
+    @media (min-width: 48rem) {
+      --u: max(calc(var(--stage) / 900), 0.6px);
     }
-    .light-up {
-      animation: light-up linear backwards;
-      animation-timeline: --row;
-      animation-range: cover calc(12% + var(--i) * 7%) cover calc(19% + var(--i) * 7%);
+  }
+  .world {
+    position: absolute;
+    inset: 0 0 auto;
+    height: max(var(--stage), 34rem);
+    overflow: clip;
+  }
+  .world-sky {
+    position: absolute;
+    inset: 0 0 calc(var(--u) * 195);
+  }
+  /* Rings of flat colour around the sun, like on an old matchbox. */
+  .world-rings {
+    position: absolute;
+    bottom: calc(var(--u) * 195);
+    left: 72%;
+    width: calc(var(--u) * 1500);
+    aspect-ratio: 2;
+    translate: -50% 0;
+    border-radius: 100vmax 100vmax 0 0;
+    @media (max-width: 47.99rem) {
+      left: 62%;
     }
-    .draw {
-      stroke-dasharray: 1;
-      animation: draw linear backwards;
-      animation-timeline: --row;
-      animation-range: cover calc(17% + var(--i) * 7%) cover calc(24% + var(--i) * 7%);
+    /* Here the words come close to the sun, and they have to stay readable. */
+    @media (max-width: 47.99rem) and (max-height: 40rem) {
+      width: calc(var(--u) * 900);
     }
-    .lamp-row {
-      view-timeline-name: --row;
+  }
+  .world-sunset {
+    background: radial-gradient(
+      circle at 50% 100%,
+      #f7b92f 17%,
+      #ea8a3a 17.3% 27%,
+      #be4f37 27.3% 38%,
+      #7d4a5c 38.3% 50%,
+      #3c4c70 50.3% 60%,
+      #1d4570 60.3%
+    );
+  }
+  .world-sunrise {
+    background: radial-gradient(
+      circle at 50% 100%,
+      #fdf8ec 17%,
+      #ffd25f 17.3% 28%,
+      #fbb58a 28.3% 40%,
+      #f3cdb4 40.3% 53%,
+      #d5e4d8 53.3%
+    );
+  }
+  .world-layer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: calc(var(--u) * 900);
+    max-width: none;
+  }
+  .world-taxi {
+    position: absolute;
+    bottom: calc(var(--u) * 258);
+    left: 46%;
+    width: clamp(7.5rem, calc(var(--u) * 290), 20rem);
+    @media (max-width: 47.99rem) {
+      left: 34%;
+    }
+  }
+
+  .crossing-hero {
+    position: relative;
+    min-height: max(var(--stage), 34rem);
+    padding: clamp(1rem, 10svh - 2.3rem, 4.5rem) max(1rem, 5vw);
+  }
+  .crossing-how {
+    position: relative;
+    padding: 4rem max(1rem, 5vw) 5rem;
+  }
+  .crossing-caption {
+    max-width: 14em;
+    font-size: clamp(2rem, 4.4vw, 3.5rem);
+  }
+  .crossing-signs {
+    display: grid;
+    gap: 2.5rem 2rem;
+    margin-top: 2.5rem;
+    @media (min-width: 48rem) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  .crossing-sign {
+    display: flex;
+    flex-direction: column;
+  }
+  /* What the student asks. The tail points down to the taxi. */
+  .crossing-ask {
+    position: relative;
+    width: fit-content;
+    margin-bottom: 1.4rem;
+    border-radius: 0.5rem;
+    background: var(--color-paper);
+    padding: 0.7rem 1.1rem;
+    color: #0c2a45;
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 1.35;
+    &:is(:lang(bn), :lang(hi)) {
+      font-family: system-ui;
+    }
+    &::after {
+      content: '';
+      position: absolute;
+      top: calc(100% - 1px);
+      left: 1.6rem;
+      border: 0.8rem solid transparent;
+      border-top-color: var(--color-paper);
+      border-left-width: 0;
+    }
+  }
+  /* A road sign: a teal board with a white line inside its edge. */
+  .crossing-board {
+    flex: 1;
+    border-radius: 0.6rem;
+    outline: 3px solid #fff;
+    outline-offset: -0.6rem;
+    background: var(--color-river);
+    padding: 1.5rem 1.7rem 1.6rem;
+    & h3 {
+      color: #fff;
+    }
+  }
+  .crossing-scripts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.4rem;
+    font-family: system-ui;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: #ffe59a;
+  }
+  .crossing-arrival {
+    display: none;
+  }
+
+  .crossing[data-playing] {
+    height: calc(var(--stage) + var(--way, 560svh));
+    background: none;
+    & .crossing-stage {
+      position: sticky;
+      top: 4rem;
+      height: var(--stage);
+      overflow: clip;
+    }
+    & .world {
+      height: 100%;
+    }
+    & :is(.world-layer, .crossing-signs, .world-taxi, .crossing-hero) {
+      will-change: transform;
+    }
+    & .crossing-hero {
+      min-height: 0;
+    }
+    & .crossing-how {
+      position: absolute;
+      inset: 0;
+      padding: 0;
+    }
+    & .crossing-caption {
+      position: absolute;
+      top: 1.25rem;
+      left: max(1rem, 5vw);
+      font-size: clamp(1.45rem, min(3.1vw, 5.6svh), 3.2rem);
+      max-width: calc(100vw - 2rem);
+      @media (min-width: 48rem) {
+        top: 7svh;
+        max-width: 34vw;
+      }
+    }
+    & .crossing-signs {
+      position: absolute;
+      inset: 0 auto 0 0;
+      display: block;
+      margin: 0;
+    }
+    /* The posts of a sign stand on the road, 260 units above the lower edge. */
+    & .crossing-sign {
+      position: absolute;
+      --width: calc(100vw - 2rem);
+      top: 6rem;
+      bottom: calc(var(--u) * 252);
+      left: calc(var(--u) * var(--at) - var(--width));
+      width: var(--width);
+      display: block;
+      &::before {
+        content: '';
+        position: absolute;
+        inset: 0 14%;
+        border-inline: 10px solid #c4d3df;
+      }
+      @media (min-width: 48rem) {
+        --width: min(46vw, 46rem);
+        top: 13svh;
+      }
+    }
+    & .crossing-board {
+      position: relative;
+      @media (min-width: 48rem) {
+        padding: 2.2rem 2.6rem 2.4rem;
+      }
+    }
+    & .crossing-ask {
+      position: absolute;
+      z-index: 1;
+      margin: 0;
+      transform-origin: 1.6rem calc(100% + 1rem);
+      bottom: 5.2rem;
+      left: 1.2rem;
+      max-width: 84%;
+      @media (min-width: 48rem) {
+        right: calc(100% + 4vw);
+        left: auto;
+        bottom: calc(var(--u) * 130);
+        width: max-content;
+        max-width: 27vw;
+        font-size: clamp(1.2rem, 1.9vw, 1.7rem);
+      }
+    }
+    /* A small phone, or a low window. */
+    @media (max-width: 47.99rem) and (max-height: 40rem) {
+      & .crossing-caption {
+        top: 0.9rem;
+        font-size: 1.3rem;
+      }
+      & .crossing-sign {
+        top: 4.6rem;
+      }
+      & .crossing-board {
+        padding: 1.2rem 1.5rem 1.3rem;
+      }
+      & .crossing-ask {
+        bottom: 4.6rem;
+        padding: 0.5rem 0.9rem;
+        font-size: 1.1rem;
+      }
+    }
+    & .crossing-arrival {
+      position: absolute;
+      top: clamp(2rem, 11svh, 7rem);
+      left: max(1rem, 5vw);
+      display: block;
+      max-width: 11em;
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, min(6vw, 10svh), 5.6rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.02;
+      color: #0c2a45;
+      visibility: hidden;
     }
   }
 }
@@ -495,5 +859,52 @@
     animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition: none !important;
+  }
+}
+
+/* The taxi on the edge of the header. The browser moves it by itself, without any script. */
+.way {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .way {
+      display: block;
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      height: 3px;
+      background: var(--color-line);
+      pointer-events: none;
+    }
+    .way-line {
+      position: absolute;
+      inset: 0;
+      background: var(--color-sun);
+      transform-origin: 0 50%;
+      animation: way-line linear both;
+      animation-timeline: scroll(root);
+    }
+    .way-taxi {
+      position: absolute;
+      bottom: 2px;
+      left: 0;
+      width: 2.5rem;
+      animation: way-taxi linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes way-line {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes way-taxi {
+  from {
+    transform: translateX(0.25rem);
+  }
+  to {
+    transform: translateX(calc(100vw - 2.75rem));
   }
 }

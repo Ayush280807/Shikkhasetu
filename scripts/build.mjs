@@ -34,7 +34,7 @@ function find(start, end) {
   return `/assets/${file}`
 }
 // The two typefaces of every page. Without this the browser finds them only after the styles.
-const fonts = ['inter-latin-wght', 'plus-jakarta-sans-latin-wght'].map(
+const fonts = ['anek-latin-latin-wght', 'anek-latin-wide'].map(
   (name) =>
     `<link rel="preload" as="font" type="font/woff2" crossorigin href="${find(name, '.woff2')}" />`,
 )

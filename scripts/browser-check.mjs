@@ -111,11 +111,8 @@ async function checkAnswers() {
 const launch = (channel) => chromium.launch({ channel })
 const browser = await launch('chrome').catch(() => launch('msedge'))
 
-async function openPage(width, path) {
-  const context = await browser.newContext({
-    viewport: { width, height: 800 },
-    reducedMotion: 'reduce',
-  })
+async function openPage(width, path, reducedMotion = 'reduce', height = 800) {
+  const context = await browser.newContext({ viewport: { width, height }, reducedMotion })
   const page = await context.newPage()
   page.setDefaultTimeout(10_000)
   // The first page of a new browser can take a while on a busy computer.
@@ -222,9 +219,75 @@ async function checkLesson() {
   await close()
 }
 
-/** What a first visit downloads. More than this is slow on the phones of many students. */
+/** The page moves only for people who want that, and nothing stays hidden. */
+async function checkMotion() {
+  const hidden = () =>
+    [...document.querySelectorAll('[data-rise], [data-rows] > *')].filter(
+      (part) => getComputedStyle(part).opacity !== '1',
+    ).length
+  const extras = () =>
+    performance.getEntriesByType('resource').filter((e) => /\/(story|lenis)-/.test(e.name)).length
+  const rides = () => !!document.querySelector('.crossing[data-playing]')
+  const still = await openPage(1280, '/')
+  await still.page.waitForTimeout(3000)
+  check(!(await still.page.evaluate(hidden)), 'parts are hidden although less motion is wanted')
+  check(!(await still.page.evaluate(extras)), 'animations are downloaded for less motion')
+  check(!(await still.page.evaluate(rides)), 'the drive over the bridge plays for less motion')
+  await still.close()
+
+  // Every sign on the bridge has to come into full sight, also on a small phone or in a low window.
+  async function ride(width, height) {
+    const { page, close } = await openPage(width, '/', 'no-preference', height)
+    await page.waitForFunction(rides)
+    const seen = new Set()
+    const end = await page.evaluate(() => document.querySelector('.crossing').offsetHeight)
+    for (let y = 0; y < end; y += 60) {
+      await page.evaluate((top) => scrollTo({ top, behavior: 'instant' }), y)
+      await page.waitForTimeout(100)
+      const names = await page.evaluate(() =>
+        [...document.querySelectorAll('.crossing-sign')]
+          .filter((sign) => {
+            const { left, right, top } = sign.getBoundingClientRect()
+            return left >= -8 && right <= innerWidth + 8 && top >= 0
+          })
+          .map((sign) => sign.querySelector('h3').textContent),
+      )
+      names.forEach((name) => seen.add(name))
+    }
+    check(
+      seen.size === 4,
+      `at ${width} x ${height} only these signs are seen: ${[...seen].join(', ')}`,
+    )
+    await close()
+  }
+
+  async function read(path) {
+    const { page, close } = await openPage(1280, path, 'no-preference')
+    await page.waitForFunction(hidden)
+    // The page is read down to its end, and then opened again with one jump to the end.
+    for (let i = 0; i < 60 && (await page.evaluate(hidden)); i++) {
+      await page.mouse.wheel(0, 600)
+      await page.waitForTimeout(150)
+    }
+    await page.waitForTimeout(1200)
+    check(!(await page.evaluate(hidden)), `${path}: parts stay hidden after scrolling`)
+    await page.evaluate(() => scrollTo(0, 0))
+    await page.reload()
+    await page.waitForFunction(hidden)
+    await page.keyboard.press('End')
+    await page.waitForTimeout(2500)
+    check(!(await page.evaluate(hidden)), `${path}: parts stay hidden after a jump to the end`)
+    await close()
+  }
+  await Promise.all([ride(375, 553), ride(1280, 800)])
+  await Promise.all([ride(568, 588), ride(1024, 600)])
+  await Promise.all([read('/'), read('/features')])
+  await Promise.all([read('/universities'), read('/privacy')])
+}
 async function checkWeight() {
-  const { page, close } = await openPage(375, '/')
+  const { page, close } = await openPage(375, '/', 'no-preference')
+  // The animations come last.
+  await page.waitForFunction(() => document.querySelector('[data-rise][style*="opacity"]'))
   const kilobytes = await page.evaluate(() =>
     Math.round(
       performance.getEntries().reduce((sum, entry) => sum + (entry.transferSize ?? 0) / 1024, 0),
@@ -249,6 +312,7 @@ const tasks = [
   async () => (weight = await checkWeight()),
   checkNavigation,
   checkLesson,
+  checkMotion,
   ...widths.flatMap((width) => paths.map((path) => () => auditPage(width, path))),
 ]
 
@@ -272,6 +336,6 @@ if (failures.length) {
   process.exitCode = 1
 } else {
   console.log(
-    `PASSED: ${widths.length * paths.length} page audits, ${pages} pages for search engines, ${links} links, ${weight} KB first visit, mobile navigation, keyboard lesson`,
+    `PASSED: ${widths.length * paths.length} page audits, ${pages} pages for search engines, ${links} links, ${weight} KB first visit, mobile navigation, keyboard lesson, motion`,
   )
 }

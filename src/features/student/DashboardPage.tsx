@@ -9,7 +9,7 @@ import {
 } from 'lucide-react'
 import { Link, useNavigate } from 'react-router'
 import { AiNotice } from '@/components/AiNotice'
-import { BridgeScene } from '@/components/BridgeScene'
+import { Evening } from '@/components/scenery/Evening'
 import { Button } from '@/components/ui/Button'
 import { ButtonLink } from '@/components/ui/ButtonLink'
 import { Empty, Loaded, Notice } from '@/components/ui/feedback'
@@ -352,17 +352,17 @@ function AskBox() {
   const navigate = useNavigate()
   return (
     <form
-      className="relative isolate grid gap-4 overflow-hidden rounded-2xl night bg-[linear-gradient(100deg,#0a1c2f,#0f3350)] p-5 shadow-card sm:p-8"
+      className="relative isolate grid gap-4 overflow-hidden rounded-lg night bg-[#123b63] p-5 sm:p-8 sm:pb-28"
       onSubmit={(event) => {
         event.preventDefault()
         const send = (new FormData(event.currentTarget).get('question') as string).trim()
         if (send) void navigate('/app/tutor', { state: { send } })
       }}
     >
-      <BridgeScene className="absolute top-0 right-0 -z-10 hidden h-[155%] w-auto opacity-60 mask-[linear-gradient(90deg,transparent,black_60%)] sm:block" />
+      <Evening className="absolute inset-x-0 -bottom-32 -z-10 hidden h-96 sm:block" />
       <label
         htmlFor="ask"
-        className="font-display text-2xl font-extrabold tracking-tight text-heading sm:text-3xl"
+        className="font-display text-2xl font-extrabold tracking-tight text-heading sm:text-4xl"
       >
         What are you stuck on?
       </label>
