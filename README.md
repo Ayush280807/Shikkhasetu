@@ -56,12 +56,12 @@ The six are MAKAUT (36 B.Tech streams), Bankura University, the University of Ca
 ```mermaid
 flowchart LR
   you([Student or teacher]) --> site["Website<br/>React, on Vercel"]
-  site --> auth["Login<br/>Supabase Auth"]
-  site --> db[("Database<br/>Postgres with access rules")]
   site --> fn["Server functions<br/>Supabase Edge Functions"]
-  fn --> db
   fn --> control["Limits, budget<br/>and choice of model"]
   control --> ai["AI service<br/>Groq"]
+  fn --> db[("Database<br/>Postgres with access rules")]
+  site --> db
+  site --> auth["Login<br/>Supabase Auth"]
 ```
 
 - **The database is the rulebook.** Who may see or change something is decided in Postgres with Row Level Security, not by hiding buttons.
