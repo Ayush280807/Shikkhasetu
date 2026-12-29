@@ -105,7 +105,7 @@ Everything ran on 29 and 30 December 2026. "Locally" means on the development co
 
 | Test                                   | Where           | Result                                                                                                          |
 | -------------------------------------- | --------------- | --------------------------------------------------------------------------------------------------------------- |
-| Pages                                  | Locally         | 161 of 161 passed                                                                                               |
+| Pages                                  | Locally         | 162 of 162 passed                                                                                               |
 | Database and access rules              | Locally         | 251 of 251 passed. 11 are new and repeat the attacks of findings 1, 2, 5 and 6                                  |
 | AI and functions                       | Locally         | 280 of 280 passed                                                                                               |
 | Whole product in a real browser        | Locally         | 43 of 43 journeys passed                                                                                        |

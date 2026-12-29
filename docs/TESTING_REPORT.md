@@ -2,7 +2,7 @@
 
 ## Version 0.16
 
-Run on 29 and 30 December 2026. All results, also those of the live website and what was **not** tested, are in the [security report](SECURITY_REPORT.md#17-and-18-tests-and-results). In short: 692 automatic tests, 43 journeys in a real browser, 10,162 requests of up to 200 invented students and 200 attempts of a stranger, all as they should be.
+Run on 29 and 30 December 2026. All results, also those of the live website and what was **not** tested, are in the [security report](SECURITY_REPORT.md#17-and-18-tests-and-results). In short: 693 automatic tests, 43 journeys in a real browser, 10,162 requests of up to 200 invented students and 200 attempts of a stranger, all as they should be.
 
 The first visit downloads 265 KB from the test server and 307 KB from Vercel, because Vercel packs the same files less tightly. The limit of the check is 300 KB for our own build and 320 KB for the live website.
 
