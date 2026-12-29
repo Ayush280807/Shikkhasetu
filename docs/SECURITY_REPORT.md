@@ -49,13 +49,15 @@ No critical weakness was found. In particular, no way was found to read the reco
 
 **Changed for security:**
 
-| Part     | Files                                                                                                                                                               |
-| -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Website  | `src/lib/data.ts`, `src/lib/loginStore.ts`, `src/features/auth/`, `src/features/admin/` (security page, activity log, texts), `src/components/layout/AppLayout.tsx` |
-| Settings | `vercel.json`, `supabase/config.toml`, `package.json`, `package-lock.json`                                                                                          |
-| Tests    | `tests/support/`, `tests/database/`, `tests/journeys/run.ts`                                                                                                        |
+| Part      | Files                                                                                                                                                                 |
+| --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Website   | `src/lib/data.ts`, `src/lib/loginStore.ts`, `src/features/auth/`, `src/features/admin/` (security page, activity log, texts), `src/components/layout/AppLayout.tsx`   |
+| Settings  | `vercel.json`, `supabase/config.toml`, `package.json`, `package-lock.json`                                                                                            |
+| Functions | `supabase/functions/_shared/provider.ts`                                                                                                                              |
+| GitHub    | `.github/workflows/ci.yml`                                                                                                                                            |
+| Tests     | `tests/support/`, `tests/database/`, `tests/ai/units.test.ts`, `tests/journeys/run.ts`, `tests/load/run.ts`, `scripts/browser-check.mjs`, `scripts/check-secrets.mjs` |
 
-**New:** `supabase/migrations/20261229000100_logins_and_warnings.sql`, `tests/database/logins.test.ts`, `scripts/backup.mjs`, `scripts/push-database.mjs`, `.github/workflows/security.yml`, `.github/dependabot.yml`, `.npmrc`, `SECURITY.md`, `public/.well-known/security.txt`, and three guides.
+**New:** `supabase/migrations/20261229000100_logins_and_warnings.sql`, `tests/database/logins.test.ts`, `src/features/auth/AuthPages.test.tsx`, `scripts/backup.mjs`, `scripts/push-database.mjs`, `.github/workflows/security.yml`, `.github/dependabot.yml`, `.npmrc`, `SECURITY.md`, `public/.well-known/security.txt`, and three guides.
 
 The new look of the website is part of the same release. It changes no rule and no login.
 
@@ -83,7 +85,7 @@ Unchanged and checked again. New accounts are always students. Teachers need an 
 - **New rules:** `main` cannot be overwritten or deleted. Known weaknesses and malware in packages are reported, and GitHub suggests the repair. Weaknesses can be reported privately.
 - **New workflow "Security":** searches the code for insecure patterns, checks weaknesses and signatures of all packages, and looks at packages that a pull request adds. It runs with every change of `main` and every Monday.
 - **Already there:** the search for keys and the refusal of changes that contain one. No collaborators, workflows may only read, every action has a fixed version, and foreign contributors need an approval.
-- **The first search of the code** reported two places: a comparison of an address that only the settings of the server contain, and a file that could change while the search for keys reads it. Both were repaired on the same day.
+- **The first search of the code** reported two places: a comparison of an address that only the settings of the server contain, and a file that could change while the search for keys reads it. Both were repaired right away, and GitHub now shows 0 open findings.
 
 ## 14. Vercel
 
@@ -119,6 +121,7 @@ Everything ran on 29 and 30 December 2026. "Locally" means on the development co
 | Rules of the live database             | Live            | 214 access rules, 74 triggers, 552 rights on tables and all own functions are the same as in the tested version |
 | Direct door to the database            | Live            | Refused from outside, on all three ways                                                                         |
 | Public pages, accessibility and motion | Live            | 18 page audits, 396 pages for search engines, 71 links, keyboard and motion passed                              |
+| First run of the timer for old logins  | Live            | 30 December, 00:43 Indian time: succeeded, 2 of 3 logins ended                                                  |
 | Ended login with a real account        | Live            | **Not done**, because it needs the password of a person. The same rule was tested locally and is active live    |
 | Real emails                            | Live            | **Not done.** Somebody has to register with a second address                                                    |
 
@@ -132,7 +135,7 @@ In the first run, the browser check failed at one place. It expected the list of
 | Supabase | All 38 changes of the database are applied. Warning emails are on, the settings of the email sender were not touched. Functions published |
 | Vercel   | Version 0.16.0 with 5,126 finished pages at https://shikkhasetu-learn.vercel.app, built from `main`                                       |
 
-No account, conversation or record was deleted or changed. Logins that were too old ended, as intended.
+No account, conversation or record was deleted or changed. The timer ended 2 logins that were too old, as intended. Both accounts are still there.
 
 ## 20. Remaining risks
 
@@ -157,4 +160,4 @@ The live database was saved right before the change, on 29 December 2026 at 23:4
 
 ## 23. How to undo this release
 
-Website: promote the version before in Vercel. Functions: publish the version before. Database: a new migration. The commands are in [backup and recovery](BACKUP_AND_RECOVERY.md#undo-a-release).
+Website: promote the deployment of version 0.15.0 from 26 December in Vercel. There are two of version 0.16.0, so "the one before" is not it. Functions: publish the version before. Database: a new migration. The commands are in [backup and recovery](BACKUP_AND_RECOVERY.md#undo-a-release).
